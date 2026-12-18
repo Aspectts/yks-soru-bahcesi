@@ -19,15 +19,20 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 if BASE_DIR not in sys.path:
     sys.path.insert(0, BASE_DIR)
 from backend.services.math_generator import generate_basic_questions
+from backend.services.turso_db import TursoConnection
 FRONTEND_DIR = os.path.join(BASE_DIR, "frontend")
 DATA_DIR = os.path.join(BASE_DIR, "data")
 UPLOADS_DIR = os.path.join(BASE_DIR, "uploads")
 DB_PATH = os.path.join(BASE_DIR, "yks_study.db")
+TURSO_URL = os.environ.get("TURSO_DATABASE_URL", "").strip()
+TURSO_TOKEN = os.environ.get("TURSO_AUTH_TOKEN", "").strip()
 
 os.makedirs(UPLOADS_DIR, exist_ok=True)
 os.makedirs(FRONTEND_DIR, exist_ok=True)
 
 def get_db():
+    if TURSO_URL and TURSO_TOKEN:
+        return TursoConnection(TURSO_URL, TURSO_TOKEN)
     conn = sqlite3.connect(DB_PATH, timeout=30.0)
     conn.execute("PRAGMA journal_mode=WAL")
     conn.row_factory = sqlite3.Row
@@ -150,23 +155,30 @@ def init_db():
 
 def sync_json_questions():
     """data/ klasöründeki JSON soru dosyalarını veritabanıyla senkronize eder.
-    Mevcut konu ID'lerini, kullanıcı ilerlemesini ve özel soruları korur."""
+    Mevcut konu ID'lerini, kullanıcı ilerlemesini ve özel soruları korur;
+    sadece eksik soruları toplu (batch) olarak ekler."""
     conn = get_db()
     cursor = conn.cursor()
-    
+
+    cursor.execute("SELECT id, subject_id, name FROM topics")
+    topic_cache = {(r["subject_id"], r["name"]): r["id"] for r in cursor.fetchall()}
+
+    cursor.execute("SELECT id FROM questions")
+    existing_q_ids = {r["id"] for r in cursor.fetchall()}
+
     subject_map = {
         "matematik": 1,
         "biyoloji": 2,
         "kimya": 3
     }
-    
-    total_synced = 0
+
+    to_insert = []
+    total_in_json = 0
     for subj_slug, subj_id in subject_map.items():
         subj_dir = os.path.join(DATA_DIR, subj_slug)
         if not os.path.exists(subj_dir):
             continue
-            
-        # Dosyaları alfabetik sırada tara (01_..., 02_...)
+
         for fname in sorted(os.listdir(subj_dir)):
             if not fname.endswith(".json"):
                 continue
@@ -176,23 +188,23 @@ def sync_json_questions():
                     q_list = json.load(f)
                     if not isinstance(q_list, list):
                         continue
-                    
+
                     for item in q_list:
                         q_id = str(item.get("id", ""))
                         if not q_id:
                             continue
-                        
+                        total_in_json += 1
+                        if q_id in existing_q_ids:
+                            continue
+
                         topic_name = item.get("konu") or "Genel"
-                        # Konu tablosuna ekle / id bul
-                        cursor.execute("SELECT id FROM topics WHERE subject_id = ? AND name = ?", (subj_id, topic_name))
-                        row = cursor.fetchone()
-                        if row:
-                            topic_id = row["id"]
-                        else:
+                        topic_id = topic_cache.get((subj_id, topic_name))
+                        if not topic_id:
                             slug = topic_name.lower().replace(" ", "-").replace("ç", "c").replace("ğ", "g").replace("ı", "i").replace("ö", "o").replace("ş", "s").replace("ü", "u")
                             cursor.execute("INSERT INTO topics (subject_id, name, slug) VALUES (?, ?, ?)", (subj_id, topic_name, slug))
                             topic_id = cursor.lastrowid
-                        
+                            topic_cache[(subj_id, topic_name)] = topic_id
+
                         q_text = item.get("soru", "")
                         q_img = item.get("gorsel")
                         options = item.get("siklar", [])
@@ -200,18 +212,21 @@ def sync_json_questions():
                         explanation = item.get("aciklama") or item.get("biyologNotu") or ""
                         difficulty = item.get("seviye") or "Orta"
                         source = item.get("kaynak") or "YKS"
-                        
-                        cursor.execute('''
-                        INSERT OR REPLACE INTO questions (id, subject_id, topic_id, question_text, question_image, options_json, correct_option, explanation, difficulty, source)
-                        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-                        ''', (q_id, subj_id, topic_id, q_text, q_img, json.dumps(options, ensure_ascii=False), correct, explanation, difficulty, source))
-                        total_synced += 1
+
+                        to_insert.append((q_id, subj_id, topic_id, q_text, q_img, json.dumps(options, ensure_ascii=False), correct, explanation, difficulty, source))
+                        existing_q_ids.add(q_id)
             except Exception as e:
                 print(f"[Uyarı] {fname} okunurken hata: {e}")
-                
+
+    if to_insert:
+        cursor.executemany('''
+        INSERT OR IGNORE INTO questions (id, subject_id, topic_id, question_text, question_image, options_json, correct_option, explanation, difficulty, source)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        ''', to_insert)
+
     conn.commit()
     conn.close()
-    print(f"✅ Soru bankası veritabanı senkronize edildi. Toplam soru: {total_synced}")
+    print(f"✅ Soru bankası senkronize edildi. JSON toplam: {total_in_json}, Yeni eklenen: {len(to_insert)}")
 
 class AppHandler(BaseHTTPRequestHandler):
     def do_HEAD(self):
