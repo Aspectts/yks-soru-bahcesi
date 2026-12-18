@@ -1,0 +1,818 @@
+[
+  {
+    "id": "mat_19_3d_001",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Kolay",
+    "soru": "İki zarın havaya atılma olayında zarların üst yüzüne gelen sayıların çarpımının çift olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/8",
+      "B) 1/3",
+      "C) 3/8",
+      "D) 1/2",
+      "E) 3/4"
+    ],
+    "cevap": "E) 3/4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki zar atıldığında oluşabilecek tüm olası durumların sayısı: 6 × 6 = 36'dır.\n2) İki sayının çarpımının tek olması için her iki sayının da tek olması gerekir. Bir zardaki tek sayılar {1, 3, 5} olmak üzere 3 tanedir.\n3) Her iki zarın da tek gelme durumu sayısı: 3 × 3 = 9'dur.\n4) Çarpımın çift olduğu durumların sayısı: 36 - 9 = 27'dir.\n5) İstenen olasılık: 27/36 = 3/4 olur."
+  },
+  {
+    "id": "mat_19_3d_002",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Kolay",
+    "soru": "İki madeni paranın havaya atılma olayında paraların farklı gelme olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/8",
+      "B) 1/4",
+      "C) 1/2",
+      "D) 3/4",
+      "E) 1/6"
+    ],
+    "cevap": "C) 1/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki madeni para atıldığında örnek uzay: {YY, YT, TY, TT} olup toplam 4 durum vardır.\n2) Paraların farklı geldiği istenen durumlar: {YT, TY} olup 2 tanedir.\n3) İstenen olasılık: 2/4 = 1/2 olur."
+  },
+  {
+    "id": "mat_19_3d_003",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Kolay",
+    "soru": "3 kız ve 4 erkekten oluşan bir öğrenci grubundan rastgele seçilen 3 kişiden ikisinin kız ve birinin erkek olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12/35",
+      "B) 2/5",
+      "C) 1/7",
+      "D) 4/7",
+      "E) 26/35"
+    ],
+    "cevap": "A) 12/35",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplam 3 + 4 = 7 kişi arasından 3 kişi seçmenin tüm durumları: C(7, 3) = (7 × 6 × 5) ÷ (3 × 2 × 1) = 35'tir.\n2) 3 kızdan 2 kız ve 4 erkekten 1 erkek seçmenin durum sayısı: C(3, 2) × C(4, 1) = 3 × 4 = 12'dir.\n3) İstenen olasılık: 12/35 olur."
+  },
+  {
+    "id": "mat_19_3d_004",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Kolay",
+    "soru": "Üç madeni paranın havaya atılma olayında ikisinin yazı, birinin tura gelme olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/8",
+      "B) 1/4",
+      "C) 3/4",
+      "D) 1/2",
+      "E) 3/8"
+    ],
+    "cevap": "E) 3/8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Üç madeni para atıldığında tüm durumların sayısı: 2³ = 8'dir.\n2) İkisinin yazı, birinin tura geldiği durumlar: {YYT, YTY, TYY} olmak üzere 3 tanedir.\n3) İstenen olasılık: 3/8 olur."
+  },
+  {
+    "id": "mat_19_3d_005",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "a bir tam sayı ve\nA = {1, 2, 3, 4, 5}\nB = {0, 1, 2, 4, 6, 8}\nolmak üzere A × B kümesinin elemanlarından biri seçiliyor.\nBuna göre, seçilen elemanın (a, 2a) biçiminde olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2/15",
+      "B) 1/5",
+      "C) 4/15",
+      "D) 1/3",
+      "E) 2/5"
+    ],
+    "cevap": "A) 2/15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A × B kartezyen çarpımının toplam eleman sayısı: s(A) × s(B) = 5 × 6 = 30'dur.\n2) (a, 2a) biçimindeki elemanlarda birinci bileşen A kümesinden, ikinci bileşen B kümesinden seçilmelidir:\n   • a = 1 için (1, 2) → 2 ∈ B (uygun)\n   • a = 2 için (2, 4) → 4 ∈ B (uygun)\n   • a = 3 için (3, 6) → 6 ∈ B (uygun)\n   • a = 4 için (4, 8) → 8 ∈ B (uygun)\n   • a = 5 için (5, 10) → 10 ∉ B (uygun değil)\n3) İstenen koşulu sağlayan 4 eleman vardır.\n4) Olasılık: 4/30 = 2/15 olur."
+  },
+  {
+    "id": "mat_19_3d_006",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "Sıfırdan farklı rakamlar arasından a ve b biçiminde iki rakam seçiliyor.\nBuna göre seçilen rakamların C(a, b) = 1 eşitliğini sağlama olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/18",
+      "B) 1/15",
+      "C) 1/12",
+      "D) 1/10",
+      "E) 1/9"
+    ],
+    "cevap": "E) 1/9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sıfırdan farklı rakamlar {1, 2, 3, 4, 5, 6, 7, 8, 9} kümesini oluşturur (9 rakam).\n2) a ve b sıralı ikilisi için seçilebilecek tüm durumların sayısı: 9 × 9 = 81'dir.\n3) C(a, b) = 1 olması için b = 0 veya a = b olmalıdır. Rakamlar sıfırdan farklı olduğu için b ≠ 0'dır; dolayısıyla yalnızca a = b durumu sağlanır.\n4) a = b koşulunu sağlayan 9 durum vardır: (1, 1), (2, 2), ..., (9, 9).\n5) İstenen olasılık: 9/81 = 1/9 olur."
+  },
+  {
+    "id": "mat_19_3d_007",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "A = {x: x ∈ [-2, 4] ve x ∈ ℤ}\nB = {x: x ∈ [-3, 3] ve x ∈ ℕ}\nolmak üzere A ∪ B kümesinin üç elemanlı alt kümelerinden biri seçiliyor.\nBuna göre, seçilen kümenin A ∩ B kümesinin alt kümesi olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/7",
+      "B) 5/28",
+      "C) 3/14",
+      "D) 1/4",
+      "E) 4/35"
+    ],
+    "cevap": "E) 4/35",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kümelerin elemanlarını listeleyelim:\n   • A = {-2, -1, 0, 1, 2, 3, 4}\n   • B = {0, 1, 2, 3}\n2) Birleşim ve kesişim kümelerini bulalım:\n   • A ∪ B = {-2, -1, 0, 1, 2, 3, 4} (7 elemanlı)\n   • A ∩ B = {0, 1, 2, 3} (4 elemanlı)\n3) A ∪ B kümesinin 3 elemanlı alt küme sayısı: C(7, 3) = (7 × 6 × 5) ÷ 6 = 35'tir.\n4) A ∩ B kümesinin 3 elemanlı alt küme sayısı: C(4, 3) = 4'tür.\n5) İstenen olasılık: 4/35 olur."
+  },
+  {
+    "id": "mat_19_3d_008",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "İçerisinde 3 mavi, 4 sarı ve 2 kırmızı topun bulunduğu bir torbadan top çekme oyunu oynanıyor.\n• Oyuncu çekilen top geri bırakılmamak şartıyla 2 ya da 1 top çekecektir.\n• Oyuncu bir zarı havaya atıp üste gelen sayı tek ise 1 adet, üste gelen sayı çift ise 2 adet top çekecektir.\nBuna göre, oyuncunun çekeceği topların sarı renkli olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/4",
+      "B) 5/18",
+      "C) 11/36",
+      "D) 1/3",
+      "E) 7/18"
+    ],
+    "cevap": "C) 11/36",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Torbada toplam 3 + 4 + 2 = 9 top vardır ve bunların 4 tanesi sarıdır.\n2) Zarda tek sayı gelme olasılığı 3/6 = 1/2, çift sayı gelme olasılığı 3/6 = 1/2'dir.\n3) Zar tek gelirse (1/2 olasılık) 1 top çekilir ve bu topun sarı olma olasılığı 4/9'dur. Bu durumun olasılığı: (1/2) × (4/9) = 2/9 = 8/36.\n4) Zar çift gelirse (1/2 olasılık) geri bırakılmadan 2 top çekilir ve ikisinin de sarı olma olasılığı: (4/9) × (3/8) = 12/72 = 1/6. Bu durumun olasılığı: (1/2) × (1/6) = 1/12 = 3/36.\n5) Toplam olasılık: 8/36 + 3/36 = 11/36 olur."
+  },
+  {
+    "id": "mat_19_3d_009",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "Bir zarın havaya atılma olayında görünen yüzlerdeki sayıların toplamının asal sayı olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/6",
+      "B) 1/3",
+      "C) 1/2",
+      "D) 2/3",
+      "E) 5/6"
+    ],
+    "cevap": "B) 1/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir zar atıldığında 6 yüzünden biri zemine gelir, diğer 5 yüzü görünür. Zarın tüm yüzlerindeki sayıların toplamı 1 + 2 + 3 + 4 + 5 + 6 = 21'dir.\n2) Zemine gelen sayı x olursa görünen 5 yüzdeki sayıların toplamı 21 - x olur.\n3) x için olası 6 durum (1, 2, 3, 4, 5, 6) incelenir:\n   - x = 1 → 21 - 1 = 20 (asal değil)\n   - x = 2 → 21 - 2 = 19 (asal)\n   - x = 3 → 21 - 3 = 18 (asal değil)\n   - x = 4 → 21 - 4 = 17 (asal)\n   - x = 5 → 21 - 5 = 16 (asal değil)\n   - x = 6 → 21 - 6 = 15 (asal değil)\n4) İstenen durum sayısı 2 (toplamın 19 ve 17 olması), tüm durum sayısı 6'dır. Olasılık = 2/6 = 1/3 bulunur."
+  },
+  {
+    "id": "mat_19_3d_010",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "Hilesiz üç zarın havaya atılması olayında üst yüzlere gelen sayıların çarpımının 30 olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/18",
+      "B) 1/12",
+      "C) 1/9",
+      "D) 5/36",
+      "E) 17/36"
+    ],
+    "cevap": "A) 1/18",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Üç zar atıldığında tüm olası durumların sayısı 6 × 6 × 6 = 6³ = 216'dır.\n2) Üst yüzlere gelen 1 ile 6 arasındaki üç sayının çarpımı 30 olmalıdır. 30'u üç zar değerinin çarpımı olarak yazalım:\n   - (2, 3, 5) → kendi aralarında 3! = 6 farklı şekilde sıralanır.\n   - (1, 5, 6) → kendi aralarında 3! = 6 farklı şekilde sıralanır.\n3) İstenen toplam durum sayısı 6 + 6 = 12'dir.\n4) Olasılık = 12/216 = 1/18 bulunur."
+  },
+  {
+    "id": "mat_19_3d_011",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Kolay",
+    "soru": "İçinde 2 kırmızı, 4 sarı bilye bulunan bir torbadan, çekilen bilyeler geri atılmak koşuluyla art arda iki bilye çekiliyor. Buna göre, çekilen bilyelerin birincisinin sarı, ikincisinin kırmızı olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4/15",
+      "B) 1/4",
+      "C) 2/5",
+      "D) 2/9",
+      "E) 1/3"
+    ],
+    "cevap": "D) 2/9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Torbada toplam 2 + 4 = 6 bilye vardır.\n2) İlk çekilişte sarı gelme olasılığı 4/6 = 2/3'tür.\n3) Çekilen bilye geri atıldığı için ikinci çekilişte torbada yine 6 bilye vardır ve kırmızı gelme olasılığı 2/6 = 1/3'tür.\n4) İki bağımsız olayın birlikte gerçekleşme olasılığı: (2/3) × (1/3) = 2/9 bulunur."
+  },
+  {
+    "id": "mat_19_3d_012",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Kolay",
+    "soru": "İki cam vazodan ikisinin de içinde 6 top vardır. Vazonun birindeki toplar üzerine 1, 1, 3, 3, 5, 5 rakamları yazılmıştır. İkinci vazodaki topların üzerine aşağıdakilerden hangileri yazılırsa iki vazodan aynı anda birer top çekildiğinde toplar üzerine gelen sayıların toplamının tek sayı olma olasılığı en fazla olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3, 5, 7, 7, 8, 10",
+      "B) 1, 3, 5, 6, 8, 10",
+      "C) 1, 5, 5, 5, 7, 10",
+      "D) 1, 2, 6, 8, 10, 12",
+      "E) 1, 3, 2, 4, 6, 8"
+    ],
+    "cevap": "D) 1, 2, 6, 8, 10, 12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Birinci vazodaki tüm topların üzerindeki sayılar (1, 1, 3, 3, 5, 5) tek sayıdır. Dolayısıyla birinci vazodan çekilen top kesinlikle tek sayı olacaktır.\n2) İki sayının toplamının tek olması için (Tek + Çift = Tek) ikinci vazodan çekilen sayının çift sayı olması gerekir.\n3) Bu olasılığın en fazla olması için ikinci vazoda en çok sayıda çift sayı bulunmalıdır.\n4) Şıklardaki çift sayı adetleri: A'da 2, B'de 3, C'de 1, D'de 5, E'de 4 tanedir.\n5) En çok çift sayı D şıkkında (2, 6, 8, 10, 12 olmak üzere 5 adet) olduğu için doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_19_3d_013",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "Sekiz basamaklı 13695248 sayısının rakamlarından biri seçiliyor. Buna göre, seçilen rakamın bu sayıyı tam bölme olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/8",
+      "B) 1/4",
+      "C) 3/8",
+      "D) 1/2",
+      "E) 3/4"
+    ],
+    "cevap": "D) 1/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sayının rakamları 1, 3, 6, 9, 5, 2, 4, 8 olmak üzere 8 tanedir (tüm durum sayısı = 8).\n2) 13695248 sayısının rakamlar toplamı 1 + 3 + 6 + 9 + 5 + 2 + 4 + 8 = 38'dir. 38 sayısı 3'e bölünemediği için sayı 3, 6 ve 9'a tam bölünmez.\n3) Son basamağı 8 olduğu için sayı 2'ye tam bölünür, 5'e tam bölünmez.\n4) Son iki basamağı 48 sayısı 4'e tam bölündüğü için sayı 4'e tam bölünür.\n5) Son üç basamağı 248 sayısı 8'e tam bölündüğü (248 ÷ 8 = 31) için sayı 8'e tam bölünür.\n6) 1 her tam sayıyı böler. Böylece sayıyı tam bölen rakamlar 1, 2, 4 ve 8 olmak üzere 4 tanedir.\n7) Olasılık = 4/8 = 1/2 bulunur."
+  },
+  {
+    "id": "mat_19_3d_014",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Kolay",
+    "soru": "Dört madeni paranın havaya atılma olayında en az birinin tura gelme olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/16",
+      "B) 1/8",
+      "C) 1/4",
+      "D) 5/16",
+      "E) 15/16"
+    ],
+    "cevap": "E) 15/16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Dört madeni para atıldığında tüm durumların sayısı 2⁴ = 16'dır.\n2) 'En az birinin tura gelmesi' olayının tümleyeni 'hiçbirinin tura gelmemesi', yani dördünün de yazı gelmesidir.\n3) Dördünün de yazı gelme durumu yalnızca 1 tanedir (YYYY) ve olasılığı 1/16'dır.\n4) İstenen olasılık = 1 - 1/16 = 15/16 bulunur."
+  },
+  {
+    "id": "mat_19_3d_015",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "Herhangi üçü doğrusal olmayan 10 noktadan biri A, diğeri B'dir. Bu noktalar ile oluşturulabilecek üçgenlerden birisi seçiliyor. Buna göre, seçilen üçgenin bir köşesinin A olup B olmama olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/30",
+      "B) 2/15",
+      "C) 1/6",
+      "D) 1/5",
+      "E) 7/30"
+    ],
+    "cevap": "E) 7/30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Herhangi üçü doğrusal olmayan 10 nokta ile oluşturulabilecek tüm üçgenlerin sayısı C(10, 3) = (10 × 9 × 8) ÷ (3 × 2 × 1) = 120'dir.\n2) Köşelerinden biri A olan fakat B olmayan üçgenlerde, 1. köşe A olarak sabitlenir ve B noktası dışlanır. Geriye kalan 10 - 2 = 8 noktadan 2 nokta seçilir.\n3) İstenen üçgenlerin sayısı C(8, 2) = (8 × 7) ÷ 2 = 28'dir.\n4) Olasılık = 28/120 = 7/30 bulunur."
+  },
+  {
+    "id": "mat_19_3d_016",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "Boyutları birbirinden farklı olan 5 sarı ve 3 kırmızı boncuk bir ipe yan yana, rastgele diziliyor. Buna göre, bu dizilişte herhangi iki kırmızı boncuğun yan yana gelmeme olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3/14",
+      "B) 2/7",
+      "C) 5/14",
+      "D) 3/7",
+      "E) 1/2"
+    ],
+    "cevap": "C) 5/14",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Boyutları farklı olduğu için tüm 8 boncuk birbirinden farklıdır. Tüm dizilişlerin sayısı 8!'dir.\n2) İki kırmızı boncuğun yan yana gelmemesi için önce 5 sarı boncuk yan yana 5! farklı şekilde dizilir.\n3) 5 sarı boncuğun sağı, solu ve aralarında toplam 6 boşluk oluşur (_ S _ S _ S _ S _ S _).\n4) 3 kırmızı boncuk bu 6 boşluktan seçilecek 3 tanesine C(6, 3) × 3! = 6 × 5 × 4 = 120 farklı şekilde yerleştirilir.\n5) Olasılık = (5! × 6 × 5 × 4) ÷ 8! = (6 × 5 × 4) ÷ (8 × 7 × 6) = 20/56 = 5/14 bulunur."
+  },
+  {
+    "id": "mat_19_3d_017",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "Bir sırada bulunan tek kişilik 7 koltuk aşağıda verilmiştir. 5 kişi bu koltuklara rastgele oturduğunda yan yana iki boş koltuk kalma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/7",
+      "B) 2/7",
+      "C) 3/7",
+      "D) 4/7",
+      "E) 5/7"
+    ],
+    "cevap": "B) 2/7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 7 koltuktan 5'ine kişi oturduğunda geriye 2 boş koltuk kalır. Tüm durumları boş kalacak 2 koltuğu seçerek belirleyebiliriz: C(7, 2) = (7 × 6) ÷ 2 = 21.\n2) Boş kalacak 2 koltuğun yan yana olması için (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7) olmak üzere 6 farklı durum vardır.\n3) Olasılık = 6/21 = 2/7 bulunur."
+  },
+  {
+    "id": "mat_19_3d_018",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "Sarı, yeşil ve mavi renkli üçer yıldız kullanılarak 3 satır ve 3 sütundan oluşan desenler oluşturuluyor. Buna göre oluşturulan desenlerden seçilen birinin en alt satırındaki yıldızların yeşil renkli olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/96",
+      "B) 1/84",
+      "C) 1/80",
+      "D) 1/72",
+      "E) 1/60"
+    ],
+    "cevap": "B) 1/84",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplam 9 hücreli bir desende 3 sarı, 3 yeşil ve 3 mavi yıldız vardır. Oluşturulabilecek tüm desen sayısı 9! ÷ (3! × 3! × 3!) = 1680'dir.\n2) En alt satırdaki 3 hücrenin tamamı yeşil yıldızlarla doldurulduğunda bu satır 1 farklı şekilde oluşur.\n3) Kalan 6 hücreye 3 sarı ve 3 mavi yıldız 6! ÷ (3! × 3!) = 20 farklı şekilde yerleştirilir.\n4) Olasılık = 20/1680 = 1/84 bulunur. (Kısa yol: 9 yerden 3 yeşil yıldızın yeri C(9, 3) = 84 farklı şekilde seçilebilir; bunlardan 1'i en alt satırdır, dolayısıyla olasılık 1/84 olur.)"
+  },
+  {
+    "id": "mat_19_3d_019",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "Sadece beyaz ve kırmızı bilyelerin bulunduğu bir torba ile ilgili aşağıdaki bilgiler veriliyor:\n• Torbadan rastgele bir bilye alındığında bilyenin beyaz olma olasılığı 1/6'dır.\n• Torbadan rastgele iki bilye alındığında bilyelerin birinin beyaz, diğerinin kırmızı olma olasılığı 10/33'tür.\nBuna göre, torbada bulunan bilye sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 15",
+      "C) 18",
+      "D) 24",
+      "E) 30"
+    ],
+    "cevap": "A) 12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Torbadan çekilen 1 bilyenin beyaz olma olasılığı 1/6 olduğuna göre, beyaz bilye sayısına k dersek toplam bilye sayısı 6k, kırmızı bilye sayısı ise 6k - k = 5k olur.\n2) Torbadan çekilen iki bilyenin birinin beyaz, diğerinin kırmızı olma olasılığı:\n   [C(k, 1) × C(5k, 1)] ÷ C(6k, 2) = 10/33\n3) İfadeyi açalım:\n   (k × 5k) ÷ [6k × (6k - 1) ÷ 2] = 5k² ÷ [3k × (6k - 1)] = 5k ÷ [3 × (6k - 1)] = 10/33\n4) İçler dışlar çarpımı ve sadeleştirme yapalım:\n   k ÷ (6k - 1) = 2/11 → 11k = 12k - 2 → k = 2 bulunur.\n5) Torbada bulunan toplam bilye sayısı 6k = 6 × 2 = 12'dir."
+  },
+  {
+    "id": "mat_19_3d_020",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıda 1'den 12'ye kadar numaralanmış tek kişilik 12 koltuk gösterilmiştir. Ertuğrul ve Kerem bu koltuklara rastgele oturuyor. Buna göre, Ertuğrul ile Kerem'in oturdukları koltuk numaraları arasındaki farkın 3 olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 7/51",
+      "B) 1/16",
+      "C) 1/17",
+      "D) 3/22",
+      "E) 1/11"
+    ],
+    "cevap": "D) 3/22",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 12 koltuktan 2 tanesi C(12, 2) = (12 × 11) ÷ 2 = 66 farklı şekilde seçilebilir.\n2) Numaraları arasındaki farkın 3 olduğu koltuk ikilileri:\n   (1, 4), (2, 5), (3, 6), (4, 7), (5, 8), (6, 9), (7, 10), (8, 11), (9, 12)\n   olmak üzere 9 tanedir.\n3) İstenen olasılık = 9/66 = 3/22 bulunur."
+  },
+  {
+    "id": "mat_19_3d_021",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Kolay",
+    "soru": "İçinde 3 mavi, 2 sarı ve 1 turuncu bilye bulunan bir torbadan, çekilenler geri atılmak koşuluyla 3 bilye çekiliyor.\nBuna göre, bilyelerin mavi, turuncu, sarı sırasında gelme olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/36",
+      "B) 1/18",
+      "C) 1/12",
+      "D) 1/9",
+      "E) 5/36"
+    ],
+    "cevap": "A) 1/36",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Torbadaki toplam bilye sayısı: 3 + 2 + 1 = 6.\n2) Çekilen bilye geri atıldığı için her çekilişte torbada yine 6 bilye bulunur ve çekilişler birbirinden bağımsızdır.\n3) Sırasıyla olasılıklar:\n   · 1. çekilişte mavi gelme olasılığı: 3/6 = 1/2\n   · 2. çekilişte turuncu gelme olasılığı: 1/6\n   · 3. çekilişte sarı gelme olasılığı: 2/6 = 1/3\n4) İstenen sırada gelme olasılığı = (1/2) × (1/6) × (1/3) = 1/36."
+  },
+  {
+    "id": "mat_19_3d_022",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "5 farklı oyuncak Aslan ve Bahar adlı iki çocuğa rastgele dağıtılıyor.\nBuna göre, Aslan'ın Bahar'dan fazla oyuncak almama olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 15/32",
+      "B) 1/2",
+      "C) 9/16",
+      "D) 5/8",
+      "E) 21/32"
+    ],
+    "cevap": "B) 1/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 5 farklı oyuncağın her biri 2 çocuktan birine verilebileceğinden toplam dağıtım sayısı 2⁵ = 32'dir.\n2) Toplam oyuncak sayısı 5 (tek sayı) olduğu için Aslan ile Bahar'ın eşit sayıda oyuncak alması mümkün değildir.\n3) Aslan'ın Bahar'dan fazla oyuncak almaması, Aslan'ın 0, 1 veya 2 oyuncak (Bahar'ın ise sırasıyla 5, 4 veya 3 oyuncak) alması anlamına gelir.\n4) İstenen durum sayısı = C(5,0) + C(5,1) + C(5,2) = 1 + 5 + 10 = 16 (simetri gereği tüm durumların tam yarısı).\n5) İstenen olasılık = 16/32 = 1/2."
+  },
+  {
+    "id": "mat_19_3d_023",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "Bir elektronik tartı; her ölçümde üzerine konulan ağırlığı %10 olasılıkla gerçek ağırlığından 1 kilogram az, %30 olasılıkla gerçek ağırlığından 1 kilogram fazla, %60 olasılıkla doğru tartmaktadır.\nGerçek ağırlıkları sırasıyla 14 ve 13 kilogram olan A ve B paketleri bu tartıda birer kere tartılacaktır.\nBuna göre, ölçüm sonunda A ve B paketlerinin ağırlıklarının birbirine eşit olma olasılığı yüzde kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 12",
+      "C) 15",
+      "D) 24",
+      "E) 25"
+    ],
+    "cevap": "D) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A paketinin (gerçek ağırlığı 14 kg) ölçüm olasılıkları:\n   · 13 kg: %10\n   · 14 kg: %60\n   · 15 kg: %30\n2) B paketinin (gerçek ağırlığı 13 kg) ölçüm olasılıkları:\n   · 12 kg: %10\n   · 13 kg: %60\n   · 14 kg: %30\n3) Ölçülen ağırlıkların eşit olabilmesi için her ikisinin de 13 kg veya her ikisinin de 14 kg ölçülmesi gerekir:\n   · İkisinin de 13 kg ölçülme olasılığı = (10/100) × (60/100) = 6/100 (%6)\n   · İkisinin de 14 kg ölçülme olasılığı = (60/100) × (30/100) = 18/100 (%18)\n4) Toplam olasılık = %6 + %18 = %24."
+  },
+  {
+    "id": "mat_19_3d_024",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "ÇÖZÜMLE kelimesinin harflerinin yerleri değiştirilerek oluşan anlamlı ya da anlamsız 7 harfli kelimelerden biri seçiliyor.\nBuna göre, seçilen kelimenin sessiz harflerinin alfabetik sıraya göre soldan sağa doğru dizilme olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/36",
+      "B) 1/24",
+      "C) 1/18",
+      "D) 1/15",
+      "E) 1/12"
+    ],
+    "cevap": "B) 1/24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) ÇÖZÜMLE kelimesindeki 7 harfin tamamı birbirinden farklıdır: Ç, Ö, Z, Ü, M, L, E.\n2) Kelimedeki sessiz harfler Ç, Z, M, L olmak üzere 4 farklı harftir.\n3) Oluşturulan tüm 7! kelimede bu 4 sessiz harf kendi aralarında 4! = 24 farklı sırada dizilebilir ve her bir diziliş eşit olasılıklıdır.\n4) Bu 24 sıradan yalnızca 1 tanesi soldan sağa alfabetik sıradadır (Ç, L, M, Z).\n5) İstenen olasılık = 1 / 4! = 1/24."
+  },
+  {
+    "id": "mat_19_3d_025",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Zor",
+    "soru": "Bir salona giren üç kişi eldivenlerini vestiyere bırakıyor. Salondan çıkışta her birine eldivenlerden ikisi rastgele seçilerek bir çift eldiven veriliyor.\nBuna göre, her bir kişinin kendisine ait olan eldivenleri almış olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/120",
+      "B) 1/100",
+      "C) 1/90",
+      "D) 1/80",
+      "E) 1/60"
+    ],
+    "cevap": "C) 1/90",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 3 kişinin toplam 3 × 2 = 6 adet tek eldiveni vardır.\n2) Birinci kişiye 6 eldivenden kendi 2 eldiveninin verilme olasılığı = C(2,2) / C(6,2) = 1/15.\n3) İkinci kişiye kalan 4 eldivenden kendi 2 eldiveninin verilme olasılığı = C(2,2) / C(4,2) = 1/6.\n4) Üçüncü kişiye kalan son 2 eldiven verileceğinden kendi eldivenlerini alma olasılığı = 1.\n5) Her bir kişinin kendi eldivenlerini almış olma olasılığı = (1/15) × (1/6) × 1 = 1/90."
+  },
+  {
+    "id": "mat_19_3d_026",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Kolay",
+    "soru": "İki zarın havaya atılma olayında üst yüze gelen sayıların toplamının 7 olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/36",
+      "B) 1/18",
+      "C) 1/12",
+      "D) 1/9",
+      "E) 1/6"
+    ],
+    "cevap": "E) 1/6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki zar havaya atıldığında örnek uzayın eleman sayısı 6 × 6 = 36'dır.\n2) Üst yüze gelen sayıların toplamının 7 olduğu durumlar (1, 6), (2, 5), (3, 4), (4, 3), (5, 2) ve (6, 1) olmak üzere 6 tanedir.\n3) İstenen olasılık = 6/36 = 1/6 olur."
+  },
+  {
+    "id": "mat_19_3d_027",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Kolay",
+    "soru": "Beş madeni paranın havaya atılma olayında ilk üçünün yazı ve son ikisinin tura gelme olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/32",
+      "B) 1/16",
+      "C) 1/12",
+      "D) 1/9",
+      "E) 1/6"
+    ],
+    "cevap": "A) 1/32",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Beş madeni para atıldığında tüm olası durumların sayısı 2⁵ = 32'dir.\n2) İlk üçünün yazı ve son ikisinin tura gelmesi yalnızca (Y, Y, Y, T, T) şeklinde 1 durumdur.\n3) İstenen olasılık = 1/32 olur."
+  },
+  {
+    "id": "mat_19_3d_028",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Kolay",
+    "soru": "Bir rafta bulunan 5 matematik ve 4 kimya kitabından geri konulmamak şartıyla art arda 3 kitap alınıyor. Buna göre, alınan kitapların birincisinin matematik, ikincisinin kimya, üçüncüsünün de matematik kitabı olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 13/63",
+      "B) 4/21",
+      "C) 11/63",
+      "D) 10/63",
+      "E) 1/7"
+    ],
+    "cevap": "D) 10/63",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçta rafta toplam 5 + 4 = 9 kitap vardır. Birinci kitabın matematik olma olasılığı 5/9'dur.\n2) Kitap geri konulmadığı için 8 kitap kalır (4 matematik, 4 kimya). İkinci kitabın kimya olma olasılığı 4/8 = 1/2'dir.\n3) Üçüncü çekilişte 7 kitap kalır (4 matematik, 3 kimya). Üçüncü kitabın matematik olma olasılığı 4/7'dir.\n4) İstenen olasılık = (5/9) × (4/8) × (4/7) = 80/504 = 10/63 bulunur."
+  },
+  {
+    "id": "mat_19_3d_029",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "1200 sayısının pozitif tam bölenlerinden biri seçiliyor. Buna göre, seçilen sayının 5 ile tam bölünebilme olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/6",
+      "B) 1/3",
+      "C) 1/2",
+      "D) 2/3",
+      "E) 5/6"
+    ],
+    "cevap": "D) 2/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1200 sayısını asal çarpanlarına ayıralım: 1200 = 2⁴ · 3¹ · 5².\n2) Pozitif tam bölenlerinin toplam sayısı = (4 + 1) × (1 + 1) × (2 + 1) = 5 × 2 × 3 = 30'dur.\n3) 5 ile tam bölünebilen pozitif bölenlerde 5 asalının üssü 1 veya 2 olmalıdır (2 seçenek). Bu nedenle 5 ile tam bölünen pozitif bölen sayısı = (4 + 1) × (1 + 1) × 2 = 5 × 2 × 2 = 20'dir.\n4) İstenen olasılık = 20/30 = 2/3 olur."
+  },
+  {
+    "id": "mat_19_3d_030",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "10, 12, 13, 14 ve 16 sayılarından üçü seçiliyor. Buna göre, seçilen sayıların aritmetik ortalamasının, bu beş sayının ortalamasına eşit olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/10",
+      "B) 1/5",
+      "C) 3/10",
+      "D) 2/5",
+      "E) 1/2"
+    ],
+    "cevap": "B) 1/5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Beş sayının toplamı 10 + 12 + 13 + 14 + 16 = 65 olduğundan aritmetik ortalamaları 65 ÷ 5 = 13'tür.\n2) Seçilen 3 sayının ortalamasının 13 olması için bu 3 sayının toplamı 3 × 13 = 39 olmalıdır.\n3) 5 sayıdan 3'ü C(5, 3) = (5 × 4) ÷ 2 = 10 farklı şekilde seçilebilir.\n4) Toplamı 39 olan üçlü gruplar yalnızca {10, 13, 16} ve {12, 13, 14} olmak üzere 2 tanedir.\n5) İstenen olasılık = 2/10 = 1/5 olur."
+  },
+  {
+    "id": "mat_19_3d_031",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "KERİMAN kelimesinin harflerinden herhangi iki tanesi siliniyor ve kalan harflerin yerleri değiştirilerek 5 harfli kelimeler yazılıyor. Buna göre, bu kelimelerden rastgele seçilen bir tanesinin K ve N harflerini bulunduruyor olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10/21",
+      "B) 4/7",
+      "C) 2/3",
+      "D) 3/4",
+      "E) 16/21"
+    ],
+    "cevap": "A) 10/21",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) KERİMAN kelimesi 7 farklı harften oluşur. Herhangi 2 harfin silinmesiyle oluşacak 5 harfli farklı grupların sayısı C(7, 2) = 21'dir. Her grup 5! farklı şekilde sıralanacağından toplam 21 × 5! kelime yazılır.\n2) Kelimede K ve N harflerinin bulunması için silinen 2 harfin K ve N dışındaki 5 harften (E, R, İ, M, A) seçilmesi gerekir. Bu seçim C(5, 2) = 10 farklı şekilde yapılabilir; yine her grup 5! şekilde sıralanacağından istenen kelime sayısı 10 × 5! olur.\n3) İstenen olasılık = (10 × 5!) ÷ (21 × 5!) = 10/21 bulunur."
+  },
+  {
+    "id": "mat_19_3d_032",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "İki torbadan birinde 1 tane bozuk, 5 tane sağlam ampul diğerinde ise 3 tane bozuk, 5 tane sağlam ampul vardır. İki torbadan da birer ampul çekiliyor. Buna göre, çekilen her iki ampulün de hata durumunun aynı olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/12",
+      "B) 1/4",
+      "C) 5/12",
+      "D) 7/12",
+      "E) 3/4"
+    ],
+    "cevap": "D) 7/12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Birinci torbada toplam 1 + 5 = 6 ampul (1 bozuk, 5 sağlam), ikinci torbada toplam 3 + 5 = 8 ampul (3 bozuk, 5 sağlam) vardır.\n2) Her iki ampulün de hata durumunun aynı olması, ikisinin de bozuk ya da ikisinin de sağlam olması anlamına gelir.\n3) İkisinin de bozuk olma olasılığı = (1/6) × (3/8) = 3/48.\n4) İkisinin de sağlam olma olasılığı = (5/6) × (5/8) = 25/48.\n5) Toplam olasılık = 3/48 + 25/48 = 28/48 = 7/12 bulunur."
+  },
+  {
+    "id": "mat_19_3d_033",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Kolay",
+    "soru": "Bir torbada 6 mavi, 5 kırmızı bilye vardır. Torbadan, geri atılmaksızın 5 bilye çekiliyor.\nBuna göre, çekilen bilyelerin 4 tanesinin kırmızı, 1 tanesinin mavi olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5/77",
+      "B) 6/77",
+      "C) 1/11",
+      "D) 8/77",
+      "E) 2/11"
+    ],
+    "cevap": "A) 5/77",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Torbada toplam 6 + 5 = 11 bilye vardır. 11 bilyeden 5 bilye seçmenin tüm durum sayısı C(11, 5) = (11 × 10 × 9 × 8 × 7) ÷ (5 × 4 × 3 × 2 × 1) = 462'dir.\n2) İstenen durum 5 kırmızıdan 4, 6 maviden 1 bilye çekilmesidir: C(5, 4) × C(6, 1) = 5 × 6 = 30.\n3) İstenen olasılık 30 / 462 = 5/77 olarak bulunur."
+  },
+  {
+    "id": "mat_19_3d_034",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Kolay",
+    "soru": "Bir zarın 3 kez havaya atılma olayında üst yüze gelen sayıların sadece 2 veya 4 olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/9",
+      "B) 1/12",
+      "C) 1/27",
+      "D) 1/64",
+      "E) 1/81"
+    ],
+    "cevap": "C) 1/27",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir zar atıldığında üst yüze 2 veya 4 gelme olasılığı 2/6 = 1/3'tür.\n2) Üç atış birbirinden bağımsız olduğu için her atışta sadece 2 veya 4 gelme olasılığı (1/3) × (1/3) × (1/3) = (1/3)³ = 1/27 olur."
+  },
+  {
+    "id": "mat_19_3d_035",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Kolay",
+    "soru": "Ali'nin bir hedefi vurma olasılığı 1/4, Begüm'ün ise aynı hedefi vurma olasılığı 1/3'tür.\nBuna göre, ikisi birer atış yaptığında hedefin vurulma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/12",
+      "B) 1/6",
+      "C) 1/4",
+      "D) 1/3",
+      "E) 1/2"
+    ],
+    "cevap": "E) 1/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Hedefin vurulması, ikisinin de hedefi vuramaması durumunun tümleyenidir.\n2) Ali'nin vuramama olasılığı 1 - 1/4 = 3/4, Begüm'ün vuramama olasılığı 1 - 1/3 = 2/3'tür.\n3) İkisinin de vuramama olasılığı (3/4) × (2/3) = 1/2'dir.\n4) Dolayısıyla hedefin vurulma olasılığı 1 - 1/2 = 1/2 olur."
+  },
+  {
+    "id": "mat_19_3d_036",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "İçlerinde Ahmet, Bekir ve Ceylan'ın da bulunduğu 8 kişilik bir grup içerisinden rastgele seçilen 5 kişi yan yana sıralanıyor.\nBuna göre, Ahmet ve Ceylan'ın arasında sadece Bekir'in olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/56",
+      "B) 1/28",
+      "C) 1/14",
+      "D) 1/9",
+      "E) 1/8"
+    ],
+    "cevap": "A) 1/56",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tüm durum sayısı, 8 kişiden 5 kişinin seçilip yan yana sıralanmasıdır: P(8, 5) = 8 × 7 × 6 × 5 × 4 = 6720.\n2) İstenen durum için Ahmet, Bekir ve Ceylan kesinlikle seçilmeli, yanlarına kalan 5 kişiden 2 kişi C(5, 2) = 10 farklı şekilde seçilmelidir.\n3) Ahmet ile Ceylan'ın arasında sadece Bekir olması için (A-B-C) veya (C-B-A) şeklinde 2 farklı dizilim vardır. Bu üçlüyü 1 blok sayarsak diğer 2 kişiyle birlikte toplam 3! = 6 farklı şekilde sıralanırlar.\n4) İstenen durum sayısı 10 × 2 × 6 = 120 olur.\n5) Olasılık 120 / 6720 = 1/56 olarak bulunur."
+  },
+  {
+    "id": "mat_19_3d_037",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "Rakamları sıfırdan ve birbirinden farklı olan altı basamaklı bir doğal sayı seçiliyor.\nBuna göre, seçilen sayının basamaklarındaki rakamların sadece 2 tanesinin 3 ile tam bölünebilen sayı olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12/35",
+      "B) 15/28",
+      "C) 4/7",
+      "D) 3/4",
+      "E) 13/14"
+    ],
+    "cevap": "B) 15/28",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sıfırdan farklı 9 rakam vardır: {1, 2, 3, 4, 5, 6, 7, 8, 9}. Bunlardan 3'ü (3, 6, 9) 3 ile tam bölünür, 6'sı (1, 2, 4, 5, 7, 8) 3 ile tam bölünmez.\n2) Rakamları birbirinden farklı 6 basamaklı sayıların her basamak kombinasyonu kendi içinde 6! farklı şekilde sıralandığı için olasılık, seçilen 6 rakamlık kümeler üzerinden hesaplanabilir.\n3) Tüm durum sayısı: C(9, 6) = C(9, 3) = (9 × 8 × 7) ÷ (3 × 2 × 1) = 84.\n4) İstenen durum sayısı (3 ile bölünenlerden 2, bölünmeyenlerden 4 rakam seçimi): C(3, 2) × C(6, 4) = 3 × 15 = 45.\n5) İstenen olasılık 45 / 84 = 15/28 olarak bulunur."
+  },
+  {
+    "id": "mat_19_3d_038",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Kolay",
+    "soru": "İçlerinde 1000, 2500, 4000, 5000 ve 6500 adet bilye bulunan 5 farklı torbadan üçü rastgele seçiliyor.\nBuna göre, seçilen torbalardaki toplam bilye sayısının 10000 olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/10",
+      "B) 1/5",
+      "C) 3/10",
+      "D) 2/5",
+      "E) 1/2"
+    ],
+    "cevap": "B) 1/5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 5 torbadan 3 torba seçmenin tüm durum sayısı C(5, 3) = 10'dur.\n2) Toplamları 10000 olan 3'lü gruplar:\n   • 1000 + 2500 + 6500 = 10000\n   • 1000 + 4000 + 5000 = 10000\n   Başka üçlü kombinasyonun toplamı 10000 etmez, yani istenen durum sayısı 2'dir.\n3) İstenen olasılık 2 / 10 = 1/5 olarak bulunur."
+  },
+  {
+    "id": "mat_19_3d_039",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "Bir kapı üzerinde üç ayrı kilidi açıp kapatabilen üç anahtar bulunmaktadır. Her kilit üç kademe şeklinde kilitlenmekte ve anahtar 1 tur attığında bir kademe kilitlenmektedir. Birbirinden habersiz üç kişiden her biri, bir kilidi bir kademe kilitliyor.\nBuna göre, üçünün de aynı kilidi kilitlemiş olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/4",
+      "B) 1/6",
+      "C) 1/9",
+      "D) 1/12",
+      "E) 1/36"
+    ],
+    "cevap": "C) 1/9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her kilit 3 kademeye kadar kilitlenebildiği için, üç kişinin her biri 3 kilitten herhangi birini seçip kilitleyebilir.\n2) Tüm durum sayısı: 3 × 3 × 3 = 3³ = 27'dir.\n3) Üçünün de aynı kilidi kilitlemesi için seçebilecekleri 3 farklı kilit vardır (hepsi 1., hepsi 2. veya hepsi 3. kilidi kilitler). Yani istenen durum sayısı 3'tür.\n4) İstenen olasılık 3 / 27 = 1/9 olarak bulunur."
+  },
+  {
+    "id": "mat_19_3d_040",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "A = {1, 2, 3, 4, 5} ve B = {2, 100, 300, 500} olmak üzere, A kümesinden seçilen üç sayı birbiriyle çarpılıyor ve elde edilen sonuç ile B kümesinden seçilen iki sayı birbirleriyle toplanıyor.\nBuna göre, toplama işlemi sonucunda oluşan sayının çift olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/15",
+      "B) 1/12",
+      "C) 1/10",
+      "D) 8/9",
+      "E) 9/10"
+    ],
+    "cevap": "E) 9/10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) B kümesindeki tüm elemanlar çift olduğu için B'den seçilen iki sayının toplamı her zaman çifttir.\n2) Dolayısıyla toplam sonucunun çift olması, A kümesinden seçilen üç sayının çarpımının çift olmasına bağlıdır.\n3) A'dan 3 sayı seçmenin tüm yolları C(5, 3) = 10'dur. Çarpımın tek olması için sadece tek sayılar {1, 3, 5} seçilmelidir; bunun tek yolu C(3, 3) = 1'dir.\n4) Çarpımın çift olma olasılığı 1 - 1/10 = 9/10 olarak bulunur."
+  },
+  {
+    "id": "mat_19_3d_041",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Zor",
+    "soru": "Bir manavın tezgâhında bulunan ayvaların 3 tanesi çürük, 6 tanesi sağlamdır. Tezgâhın altında bulunan ayva kasalarındaki ayvaların ise 2 tanesi çürük, 4 tanesi sağlamdır.\nTezgâhtan rastgele alınan bir ayva; çürük ise çöpe atılıyor ve yerine ayva kasasından rastgele bir ayva konuluyor. Tezgâhtan çekilen ayva sağlam ise tezgâha geri konuluyor.\nBuna göre, bu tezgâhtan alınan iki ayvadan ikincisinin sağlam olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 17/27",
+      "B) 52/81",
+      "C) 2/3",
+      "D) 55/81",
+      "E) 56/81"
+    ],
+    "cevap": "E) 56/81",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk ayvanın sağlam olma olasılığı 6/9 = 2/3'tür. Geri konulduğu için ikinci ayvanın da sağlam olma olasılığı yine 6/9 = 2/3 olur. Bu durumun olasılığı: (2/3) × (2/3) = 4/9 = 36/81.\n2) İlk ayvanın çürük olma olasılığı 3/9 = 1/3'tür. Bu durumda tezgâhta 6 sağlam, 2 çürük kalır.\n   • Kasadan sağlam gelirse (olasılık 4/6 = 2/3): Tezgâhta 7 sağlam, 2 çürük olur. İkincinin sağlam gelme olasılığı 7/9 olur.\n   • Kasadan çürük gelirse (olasılık 2/6 = 1/3): Tezgâhta 6 sağlam, 3 çürük olur. İkincinin sağlam gelme olasılığı 6/9 olur.\n   Bu durumun olasılığı: (1/3) × [(2/3) × (7/9) + (1/3) × (6/9)] = (1/3) × (20/27) = 20/81.\n3) Toplam olasılık: 36/81 + 20/81 = 56/81 olarak bulunur."
+  },
+  {
+    "id": "mat_19_3d_042",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Üstlerinde 1, 2, 3, 4, 4, 4, 4 yazılı yedi kart bir torbaya atılıyor. Torbadan çekilen kart geri konulmamak şartıyla üç kart art arda çekiliyor ve üstlerindeki rakamlar kullanılarak çekiliş sırasına göre üç basamaklı sayılar yazılıyor.\nBuna göre, oluşturulan üç basamaklı sayının 9 ile tam bölünüyor olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2/7",
+      "B) 1/5",
+      "C) 9/35",
+      "D) 9/34",
+      "E) 2/5"
+    ],
+    "cevap": "A) 2/7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Oluşturulan üç basamaklı sayının 9 ile tam bölünmesi için seçilen üç kartın üzerindeki rakamların toplamı 9'un katı olmalıdır. Rakamlar {1, 2, 3, 4, 4, 4, 4} olduğundan toplam en az 1+2+3 = 6, en fazla 4+4+4 = 12 olabilir; yani toplam 9 olmalıdır.\n2) Çekiliş sırası rakamların toplamını değiştirmediğinden, 7 karttan 3 kart seçmenin tüm yolları C(7, 3) = 35'tir.\n3) Toplamı 9 olan kart üçlüleri:\n   • {1, 4, 4} durumu: 1 sayısı 1 şekilde, dört adet 4 arasından iki tane 4 ise C(4, 2) = 6 şekilde seçilir.\n   • {2, 3, 4} durumu: 2 ve 3 birer şekilde, dört adet 4 arasından bir tane 4 ise C(4, 1) = 4 şekilde seçilir.\n4) İstenen durum sayısı 6 + 4 = 10'dur.\n5) İstenen olasılık 10 / 35 = 2/7 olarak bulunur."
+  },
+  {
+    "id": "mat_19_3d_043",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Kolay",
+    "soru": "A = {0, 1, 2, 3} ve B = {-2, -1, 0} olmak üzere, A × B kartezyen çarpım kümesinden alınan herhangi bir (a, b) elemanı için a + b toplamının sıfır olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/4",
+      "B) 1/3",
+      "C) 5/12",
+      "D) 1/2",
+      "E) 2/3"
+    ],
+    "cevap": "A) 1/4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A × B kartezyen çarpım kümesinin eleman sayısı s(A) · s(B) = 4 × 3 = 12'dir. Yani tüm olası durumların sayısı 12'dir.\n2) Seçilen (a, b) elemanı için a + b = 0 olması, b = -a olması demektir.\n3) A kümesinin elemanlarına karşılık B kümesinde bulunan -a değerlerini kontrol edelim: (0, 0), (1, -1) ve (2, -2) ikilileri sağlanır; a = 3 için -3 değeri B kümesinde yoktur.\n4) İstenen durum sayısı 3 olduğu için olasılık 3/12 = 1/4 olur. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "mat_19_3d_044",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "Bir kare piramidin 5 köşesinden 3'ü kırmızıya, diğer 2'si beyaza rastgele boyanıyor. Buna göre, bu kare piramidin iki ucunun da beyaza boyalı olan bir ayrıtının bulunma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/10",
+      "B) 1/5",
+      "C) 3/10",
+      "D) 2/5",
+      "E) 4/5"
+    ],
+    "cevap": "E) 4/5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kare piramidin 4'ü tabanda, 1'i tepede olmak üzere toplam 5 köşesi vardır. Bu 5 köşeden 2 beyaz köşenin seçilebileceği tüm durumların sayısı C(5, 2) = (5 × 4) ÷ 2 = 10'dur.\n2) Kare piramidin 4 taban ayrıtı ve 4 yan ayrıtı olmak üzere toplam 8 ayrıtı vardır.\n3) Seçilen 2 beyaz köşenin bir ayrıt oluşturmaması için sadece kare tabanın karşılıklı köşeleri (köşegen uçları) olmaları gerekir; kare tabanda 2 köşegen olduğundan böyle 2 durum vardır.\n4) Dolayısıyla 10 - 2 = 8 durumda iki beyaz köşe bir ayrıtın uçlarını oluşturur.\n5) İstenen olasılık 8/10 = 4/5 olur. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "mat_19_3d_045",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Burcu'nun hesap makinesi \"3\" tuşuna her basıldığında bunu:\n• 1/6 olasılıkla 3\n• 1/3 olasılıkla 4\n• 1/2 olasılıkla 6\nolarak algılamaktadır.\nBurcu sadece \"3\" numaralı tuşu bozuk olan bu hesap makinesiyle 23 - (12/3) işlemini yapacaktır.\nBuna göre, Burcu'nun bu işlemin sonucunu 22 bulma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/3",
+      "B) 1/4",
+      "C) 1/9",
+      "D) 5/12",
+      "E) 7/24"
+    ],
+    "cevap": "B) 1/4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İşlemde \"3\" tuşuna iki kez basılır: ilki 23 sayısının birler basamağı, ikincisi 12/3 kesrinin paydası içindir.\n2) İkinci \"3\" tuşu 3, 4 veya 6 olarak algılanabileceğinden 12 bölü bu sayı işleminin sonucu sırasıyla 12/3 = 4, 12/4 = 3 veya 12/6 = 2 olabilir.\n3) İlk sayı 23, 24 veya 26 olarak algılanabilir. Farkın 22 çıkması için durumları inceleyelim:\n   - İlk sayı 23 olursa çıkarılan sayı 1 olmalıdır; ancak çıkarılan sayı en az 2 olabildiğinden bu durum imkansızdır.\n   - İlk sayı 24 olursa (olasılığı 1/3), çıkarılan sayının 2 olması yani ikinci tuşun 6 algılanması gerekir (olasılığı 1/2). Bu durumun olasılığı (1/3) × (1/2) = 1/6'dır.\n   - İlk sayı 26 olursa (olasılığı 1/2), çıkarılan sayının 4 olması yani ikinci tuşun 3 algılanması gerekir (olasılığı 1/6). Bu durumun olasılığı (1/2) × (1/6) = 1/12'dir.\n4) Toplam olasılık 1/6 + 1/12 = 3/12 = 1/4 olur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_19_3d_046",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Orta",
+    "soru": "A = {1, 2, 3} ve B = {3, 4, 5} olmak üzere A'dan B'ye tanımlı fonksiyonlardan biri seçiliyor.\nBuna göre, seçilen fonksiyonun örten olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/9",
+      "B) 2/9",
+      "C) 1/3",
+      "D) 4/9",
+      "E) 2/3"
+    ],
+    "cevap": "B) 2/9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) s(A) = 3 ve s(B) = 3 olduğundan A'dan B'ye tanımlı tüm fonksiyonların sayısı s(B)^s(A) = 3³ = 27'dir.\n2) A ve B kümelerinin eleman sayıları eşit olduğu için A'dan B'ye tanımlı bir fonksiyonun örten olması, aynı zamanda bire bir olmasıyla eşdeğerdir.\n3) Bire bir (ve örten) fonksiyonların sayısı 3! = 3 × 2 × 1 = 6'dır.\n4) İstenen olasılık = 6 / 27 = 2/9 olarak bulunur."
+  },
+  {
+    "id": "mat_19_3d_047",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "Kolay",
+    "soru": "Üzerlerinde 20, 22, 24 ve 26 sayıları yazan dört kart verilmiştir.\nBu kartları gören Yiğit,\n\"Kartların rastgele ikisini seçip üzerlerinde yazan sayıları toplayacak olsam, kendi yaşımı bulma olasılığım 1/3 olur.\"\niddiasında bulunuyor.\nBu iddia doğru olduğuna göre, Yiğit'in yaşı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 42",
+      "B) 44",
+      "C) 46",
+      "D) 48",
+      "E) 50"
+    ],
+    "cevap": "C) 46",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 4 karttan rastgele 2 kart seçmenin tüm durum sayısı C(4, 2) = (4 × 3) ÷ 2 = 6'dır.\n2) Seçilebilecek tüm ikililerin toplamları:\n   • 20 + 22 = 42\n   • 20 + 24 = 44\n   • 20 + 26 = 46\n   • 22 + 24 = 46\n   • 22 + 26 = 48\n   • 24 + 26 = 50\n3) İstenen olasılığın 1/3 = 2/6 olması için Yiğit'in yaşının bu 6 toplam arasında tam 2 kez gelmesi gerekir.\n4) 2 kez elde edilen tek toplam 46 olduğundan Yiğit'in yaşı 46'dır."
+  },
+  {
+    "id": "mat_19_3d_048",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "19. Olasılık",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Arda, Barış ve Cem'in oynadığı bir körebe oyununda ebe olan kişi diğerlerinden birini yakalamakta ve yakaladığı bu kişi yeni ebe olmaktadır. Sonra, oyun yeni ebe için benzer şekilde devam etmektedir. Bu üç kişinin diğerlerini yakalama olasılıkları ile ilgili bilgiler aşağıda verilmiştir:\n• Arda ebe ise %20 olasılıkla Barış'ı, %80 olasılıkla Cem'i yakalar.\n• Cem ebe ise %80 olasılıkla Arda'yı, %20 olasılıkla Barış'ı yakalar.\n• Barış ebe ise %60 olasılıkla Arda'yı, %40 olasılıkla Cem'i yakalar.\nBu oyunda ilk ebe Arda olduğuna göre 3. ebenin tekrar Arda olma olasılığı yüzde kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 70",
+      "B) 72",
+      "C) 76",
+      "D) 78",
+      "E) 80"
+    ],
+    "cevap": "C) 76",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk ebe Arda'dır. 3. ebenin tekrar Arda olması için 2. ebenin Barış ya da Cem olması gerekir.\n2) 1. Durum (Arda → Barış → Arda): Arda'nın Barış'ı yakalama olasılığı %20 = 0,20, Barış'ın Arda'yı yakalama olasılığı %60 = 0,60'tır. Bu durumun olasılığı = 0,20 × 0,60 = 0,12 (%12).\n3) 2. Durum (Arda → Cem → Arda): Arda'nın Cem'i yakalama olasılığı %80 = 0,80, Cem'in Arda'yı yakalama olasılığı %80 = 0,80'dir. Bu durumun olasılığı = 0,80 × 0,80 = 0,64 (%64).\n4) Toplam olasılık = %12 + %64 = %76 olarak bulunur."
+  }
+]

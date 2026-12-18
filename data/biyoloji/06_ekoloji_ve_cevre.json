@@ -1,0 +1,1668 @@
+[
+  {
+    "id": "bio_u6_dr_k01",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Belirli bir coğrafi alanda yaşayan aynı türe ait bireylerin oluşturduğu topluluğa ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "Popülasyon",
+      "Komünite",
+      "Ekosistem",
+      "Biyosfer",
+      "Biyom"
+    ],
+    "cevap": "Popülasyon",
+    "aciklama": "🧬 Ekolojik Basamaklar Sıralaması:\n• Popülasyon: Belirli alandaki AYNI TÜR topluluğudur (Örn: Karadeniz'deki hamsiler).\n• Komünite: Farklı popülasyonların bir araya gelmesidir (Örn: Ormandaki tüm canlılar).\n• Ekosistem: Komünite + Cansız çevre."
+  },
+  {
+    "id": "bio_u6_dr_k02",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Bir besin piramidinde üreticilerden son tüketicilere doğru (tabandan tavana) gidildikçe genellikle aşağıdakilerden hangisi AZALIR?",
+    "gorsel": null,
+    "siklar": [
+      "Aktarılan enerji miktarı ve toplam biyokütle",
+      "Biyolojik birikim (zehirli madde miktarı)",
+      "Trofik düzey sayısı",
+      "Genellikle bireylerin vücut büyüklüğü",
+      "Enerji kaybı yüzdesi"
+    ],
+    "cevap": "Aktarılan enerji miktarı ve toplam biyokütle",
+    "aciklama": "🧬 Besin Piramidinin Altın Kuralları:\nAşağıdan yukarıya çıkıldıkça enerjinin sadece yaklaşık %10'u bir üst basamağa aktarılabilir (%10 kuralı). Bu nedenle:\n• Aktarılan enerji AZALIR.\n• Toplam biyokütle AZALIR.\n• Birey sayısı genellikle AZALIR.\n• Biyolojik birikim (zehir) ise ARTAR!"
+  },
+  {
+    "id": "bio_u6_dr_k03",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Besin piramidinin her trofik düzeyinde (basamağında) yer alabilen ve organik atıkları inorganik maddelere dönüştüren canlı grubu hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Ayrıştırıcılar (Saprofitler)",
+      "Birincil tüketiciler (Otçullar)",
+      "Üreticiler (Bitkiler)",
+      "İkincil tüketiciler (Etçiller)",
+      "Üçüncül tüketiciler (Hepçiller)"
+    ],
+    "cevap": "Ayrıştırıcılar (Saprofitler)",
+    "aciklama": "🧬 Biyolog Notu:\nAyrıştırıcılar (bazı bakteri ve mantarlar) besin piramidinin her basamağındaki ölü organizmaları ve atıkları parçalar. Bu yüzden besin zincirinin ve piramidinin tüm basamaklarıyla doğrudan bağlantılı tek canlı grubudur."
+  },
+  {
+    "id": "bio_u6_dr_k04",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Bir canlının doğal olarak yaşayıp üreyebildiği yaşam alanına (canlının adresi) ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "Habitat",
+      "Ekolojik Niş",
+      "Biyom",
+      "Flora",
+      "Biyosfer"
+    ],
+    "cevap": "Habitat",
+    "aciklama": "💡 Kavram Ayrımı:\n• Habitat = Canlının doğadaki ADRESİDİR (Örn: Kutup ayısının habitatı kutuplardır).\n• Ekolojik Niş = Canlının ekosistemdeki İŞİ/MESLEĞİDİR (Örn: Fotosentez yapmak, otla beslenmek vb.)."
+  },
+  {
+    "id": "bio_u6_dr_k05",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Birlikte yaşayan iki canlı türünden her ikisinin de bu birliktelikten fayda sağladığı (+ / +) simbiyotik ilişki biçimi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Mutualizm",
+      "Kommensalizm",
+      "Parazitizm",
+      "Amensalizm",
+      "Rekabet"
+    ],
+    "cevap": "Mutualizm",
+    "aciklama": "🧬 Simbiyoz Şifreleri:\n• Mutualizm (+ / +): 'Mutlu - Mutlu'. İki canlı da kazanır (Örn: Liken birliğinde alg ve mantar).\n• Kommensalizm (+ / 0): Biri kazanır, diğeri etkilenmez.\n• Parazitizm (+ / -): Biri kazanır, diğeri zarar görür."
+  },
+  {
+    "id": "bio_u6_dr_k06",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi bir ekosistemi oluşturan ABİYOTİK (cansız) faktörlerden biridir?",
+    "gorsel": null,
+    "siklar": [
+      "Sıcaklık ve Işık",
+      "Üretici bitkiler",
+      "Ayrıştırıcı mantarlar",
+      "Otçul memeliler",
+      "Parazit bakteriler"
+    ],
+    "cevap": "Sıcaklık ve Işık",
+    "aciklama": "🧬 Abiyotik vs Biyotik:\n• Abiyotik (Cansız): Işık, sıcaklık, su, toprak ve mineraller, pH, iklim.\n• Biyotik (Canlı): Üreticiler, tüketiciler ve ayrıştırıcılar."
+  },
+  {
+    "id": "bio_u6_dr_k07",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Besin piramidinde biyolojik birikimin (DDT, ağır metaller, plastik ve zehirli maddelerin) EN FAZLA olduğu basamak hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "En üst trofik düzeyde yer alan son tüketici canlılar",
+      "Birinci trofik düzeydeki üreticiler",
+      "İkinci trofik düzeydeki otçullar",
+      "Toprakta yaşayan tohumlar",
+      "Tüm basamaklarda tamamen eşittir"
+    ],
+    "cevap": "En üst trofik düzeyde yer alan son tüketici canlılar",
+    "aciklama": "⭐ Biyolojik Birikim Kuralı:\nZehirli maddeler yağ dokuda çözünür ve canlı vücudundan kolay kolay atılamaz. Bir üst basamaktaki canlı binlerce alt basamak canlısını tükettiği için zehir en tepedeki canlıda (son tüketici / kartal, aslan, insan) en yüksek konsantrasyona ulaşır."
+  },
+  {
+    "id": "bio_u6_dr_k08",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Karasal bir besin zincirinde 'Ot -> Çekirge -> Kurbağa -> Yılan -> Kartal' sıralaması verilmiştir.\nBuna göre 'İkincil Tüketici' olan canlı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Kurbağa",
+      "Ot",
+      "Çekirge",
+      "Yılan",
+      "Kartal"
+    ],
+    "cevap": "Kurbağa",
+    "aciklama": "🧬 Basamak Analizi:\n• Ot: Üretici (1. trofik düzey)\n• Çekirge: Birincil tüketici / otçul (2. trofik düzey)\n• Kurbağa: İkincil tüketici / etçil (3. trofik düzey)\n• Yılan: Üçüncül tüketici (4. trofik düzey)\n• Kartal: Son tüketici (5. trofik düzey).\nİkincil tüketici kurbağadır."
+  },
+  {
+    "id": "bio_u6_dr_k09",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Azot döngüsünde atmosferdeki serbest azot gazını (N₂) bağlayarak baklagillerin kök yumrularında yaşayan mutualist bakteri cinsi hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Rhizobium",
+      "Nitrosomonas",
+      "Nitrobakter",
+      "Denitrifikasyon bakterisi",
+      "Çürüntül mantarlar"
+    ],
+    "cevap": "Rhizobium",
+    "aciklama": "🧬 Baklagil - Bakteri Dostluğu:\nFasulye, bezelye, yonca gibi baklagillerin köklerindeki nodüllerde yaşayan Rhizobium bakterileri havadaki serbest azotu doğrudan bağlayarak bitkiye verir, karşılığında bitkiden organik besin alır (mutualizm)."
+  },
+  {
+    "id": "bio_u6_dr_k10",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Göl ve gölet gibi tatlı su ekosistemlerine aşırı miktarda kanalizasyon ve tarımsal gübre karışması sonucu suyun yüzeyinin yeşil alglerle kaplanıp dipteki oksijenin tükenmesi olayına ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "Ötrofikasyon",
+      "Asit yağmuru",
+      "Erozyon",
+      "Sera etkisi",
+      "Biyomlaşma"
+    ],
+    "cevap": "Ötrofikasyon",
+    "aciklama": "🧬 Çevre Sorunu Tanımı:\nSuda aşırı azot ve fosfor birikimi sonucu algler kontrolsüz patlar (ötrofikasyon). Algler su yüzeyini tabaka gibi örter, güneş ışığı dibe inemez, dipteki bitkiler ölür, ayrıştırıcılar artarak tüm oksijeni tüketir ve toplu balık ölümleri gerçekleşir."
+  },
+  {
+    "id": "bio_u6_dr_k11",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Atmosferde karbondioksit (CO₂), metan (CH₄) ve su buharı gibi gazların güneşten gelen kızılötesi ışınları tutarak yeryüzünün ortalama sıcaklığını artırması sürecine ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "Sera Etkisi ve Küresel Isınma",
+      "Ozon tabakasının delinmesi",
+      "Asit yağmurları",
+      "Biyom erozyonu",
+      "Denitrifikasyon"
+    ],
+    "cevap": "Sera Etkisi ve Küresel Isınma",
+    "aciklama": "🧬 İklim Biyolojisi:\nFosil yakıtların aşırı kullanımı ve ormansızlaşma atmosferdeki CO₂ ve CH₄ oranını artırır. Bu gazlar adeta bir sera camı gibi dünyadan yansıyan ısıyı tutarak gezegenin ısınmasına yol açar; buna 'sera etkisi' denir."
+  },
+  {
+    "id": "bio_u6_dr_k12",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Bir insanın günlük yaşamında tükettiği enerji, yediği gıdalar ve kullandığı ulaşım araçları nedeniyle atmosfere doğrudan veya dolaylı olarak salınmasına neden olduğu toplam sera gazı (CO₂) miktarına ne denir?",
+    "gorsel": null,
+    "siklar": [
+      "Karbon Ayak İzi",
+      "Su Ayak İzi",
+      "Ekolojik Niş",
+      "Biyokütle",
+      "Trofik Düzey"
+    ],
+    "cevap": "Karbon Ayak İzi",
+    "aciklama": "🧬 Ayak İzi Kavramları:\n• Karbon Ayak İzi: Bireyin atmosfere salınmasına yol açtığı sera gazı (karbondioksit) eşdeğeridir.\n• Su Ayak İzi: Üretim ve tüketim süreçlerinde harcanan tatlı su miktarıdır.\n• Ekolojik Ayak İzi: Doğaya binen genel yükün biyolojik kapasite cinsinden ölçüsüdür."
+  },
+  {
+    "id": "bio_u6_dr_k13",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Köpekbalığının gövdesine tutunarak yaşayan ve köpekbalığının av artıklarından beslenen vantuzlu balık (Remora) ile köpekbalığı arasındaki (+ / 0) ilişki hangisine örnektir?",
+    "gorsel": null,
+    "siklar": [
+      "Kommensalizm",
+      "Mutualizm",
+      "Parazitizm",
+      "Amensalizm",
+      "Rekabet"
+    ],
+    "cevap": "Kommensalizm",
+    "aciklama": "🧬 Kommensalizm (+ / 0):\nRemora balığı köpekbalığının av artıklarını yiyerek fayda sağlar (+). Köpekbalığı ise bu durumdan ne fayda görür ne de zarar görür (0)."
+  },
+  {
+    "id": "bio_u6_dr_k14",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Bir ekosistemde yaşayan canlılar arasında besin piramidinin 1. trofik düzeyinde (en alt tabanında) KESİNLİKLE hangi canlılar bulunur?",
+    "gorsel": null,
+    "siklar": [
+      "Ototrof (Üretici) canlılar",
+      "Otçul hayvanlar",
+      "Etçil hayvanlar",
+      "Sadece parazitler",
+      "Sadece mantarlar"
+    ],
+    "cevap": "Ototrof (Üretici) canlılar",
+    "aciklama": "⭐ Trofik Düzey Tuzağı:\n• 1. Trofik düzey: ÜRETİCİLERDİR (Bitkiler, algler, siyanobakteriler).\n• 2. Trofik düzey: Birincil tüketicilerdir (Otçullar).\nBirinci trofik düzey dendiğinde doğrudan üreticiler anlaşılmalıdır."
+  },
+  {
+    "id": "bio_u6_palme_k01",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki canlı gruplarından hangisi ekosistemde organik atıkları inorganik maddelere ayrıştırarak madde döngülerinin kesintisiz sürmesini sağlar?",
+    "gorsel": null,
+    "siklar": [
+      "Saprofitler (Ayrıştırıcı bakteri ve mantarlar)",
+      "Fotoototroflar",
+      "Herbivor memeliler",
+      "Karnivor kuşlar",
+      "Omnivor kemirgenler"
+    ],
+    "cevap": "Saprofitler (Ayrıştırıcı bakteri ve mantarlar)",
+    "aciklama": "🧬 Ayrıştırıcıların Hayati Rolü:\nEğer saprofitler olmasaydı yeryüzü ölü bitki ve hayvan artıklarıyla dolardı ve toprakta inorganik madde tükenirdi. Organik artıkları parçalayıp mineralleri toprağa geri kazandıran temel güç saprofitlerdir."
+  },
+  {
+    "id": "bio_u6_palme_k02",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Bitkiler fotosentez sürecinde atmosferden hangi gazı tüketip yerine oksijen (O₂) gazı verirler?",
+    "gorsel": null,
+    "siklar": [
+      "Karbondioksit (CO₂)",
+      "Azot (N₂)",
+      "Kükürtdioksit (SO₂)",
+      "Metan (CH₄)",
+      "Ozon (O₃)"
+    ],
+    "cevap": "Karbondioksit (CO₂)",
+    "aciklama": "🧬 Karbon Döngüsü Temeli:\nÜretici canlılar atmosferdeki CO₂ gazını fotosentezle besin yapısına katarak bağlarlar ve ortama O₂ verirler. Bu sayede karbon döngüsünün en önemli ayağını oluştururlar."
+  },
+  {
+    "id": "bio_u6_palme_k03",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Bir ekosistemde ekolojik nişleri (beslenme şekilleri ve işlevleri) aynı olan iki canlı türü aynı habitatta bir araya geldiğinde aralarında hangisi kaçınılmaz olarak ortaya çıkar?",
+    "gorsel": null,
+    "siklar": [
+      "Besin ve yaşam alanı için Rekabet",
+      "Mutualizm",
+      "Kommensalizm",
+      "Amensalizm",
+      "Gen aktarımı"
+    ],
+    "cevap": "Besin ve yaşam alanı için Rekabet",
+    "aciklama": "🧬 Gause Rekabet İlkesi:\nİki türün ekolojik nişleri ne kadar benzerse aralarındaki rekabet o kadar şiddetli olur. Aynı besini aynı yerde tüketen canlılar birbirleriyle kaçınılmaz olarak rekabet ederler (- / -)."
+  },
+  {
+    "id": "bio_u6_palme_k04",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "İnsan bağırsağında yaşayan ve bize B ve K vitaminlerini sentezleyen yararlı bakteriler ile insan arasındaki ilişki hangisine örnektir?",
+    "gorsel": null,
+    "siklar": [
+      "Mutualizm (+ / +)",
+      "Parazitizm (+ / -)",
+      "Kommensalizm (+ / 0)",
+      "Av-Avcı ilişkisi",
+      "Amensalizm (0 / -)"
+    ],
+    "cevap": "Mutualizm (+ / +)",
+    "aciklama": "🧬 Karşılıklı Fayda:\nBakteriler bağırsağımızda sıcak, güvenli bir yuva ve besin bulur (+). Karşılığında bize kanın pıhtılaşması ve sinir sistemi için hayati olan B ve K vitaminlerini üretir (+). Bu ilişki klasik bir mutualizmdir."
+  },
+  {
+    "id": "bio_u6_palme_k05",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Fosil yakıtların (kömür, petrol vb.) kontrolsüzce yakılması sonucu havaya karışan kükürtdioksit (SO₂) ve azotdioksit (NO₂) gazlarının su buharı ile birleşerek yeryüzüne inmesi olayına ne denir?",
+    "gorsel": null,
+    "siklar": [
+      "Asit Yağmurları",
+      "Ötrofikasyon",
+      "Sera etkisi",
+      "Termal kirlilik",
+      "Erozyon"
+    ],
+    "cevap": "Asit Yağmurları",
+    "aciklama": "🧬 Asit Yağmuru Mekanizması:\nSanayi bacalarından ve araç egzozlarından çıkan SO₂ ve NO₂ gazları bulutlardaki su damlacıklarıyla reaksiyona girerek sülfürik asit (H₂SO₄) ve nitrik asit (HNO₃) oluşturur. Bu asitli yağışlar ormanları kurutur, tarihi eserleri aşındırır ve göl sularının pH'ını öldürücü seviyede düşürür."
+  },
+  {
+    "id": "bio_u6_palme_k06",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Bir ekosistemde belirli bir basamaktaki canlıların sahip olduğu toplam organik madde ağırlığına ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "Biyokütle (Biyomas)",
+      "Biyolojik birikim",
+      "Trofik düzey",
+      "Ekolojik tolerans",
+      "Biyosfer"
+    ],
+    "cevap": "Biyokütle (Biyomas)",
+    "aciklama": "🧬 Biyokütle Tanımı:\nBir trofik düzeydeki tüm canlıların toplam kuru ağırlığına 'biyokütle (biyomas)' denir. Karasal ekosistemlerde en büyük biyokütle daima tabandaki ÜRETİCİLERE aittir; yukarı çıkıldıkça biyokütle azalır."
+  },
+  {
+    "id": "bio_u6_palme_k07",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Ceviz ağacının yapraklarından salgılanan 'juglon' adlı kimyasal maddenin yağmur suyuyla toprağa inerek ceviz ağacının altında başka bitkilerin çimlenmesini engellemesi, ancak cevizin bu durumdan etkilenmemesi (0 / -) hangi ilişki türüdür?",
+    "gorsel": null,
+    "siklar": [
+      "Amensalizm",
+      "Kommensalizm",
+      "Mutualizm",
+      "Parazitizm",
+      "Av-Avcı"
+    ],
+    "cevap": "Amensalizm",
+    "aciklama": "🧬 Amensalizm (0 / -):\nBirliktelikteki canlılardan biri bu durumdan hiç etkilenmezken (0), diğer canlı zarar görür (-). Ceviz ağacı örneği amensalizmin en tipik ders kitabı örneğidir."
+  },
+  {
+    "id": "bio_u6_palme_k08",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Toprakta biriken nitrit ve nitrat tuzlarının atmosfere tekrar serbest azot gazı (N₂) olarak dönmesini sağlayan döngü basamağı hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Denitrifikasyon",
+      "Nitrifikasyon",
+      "Pütrifikasyon",
+      "Azot fiksasyonu",
+      "Kemosentez"
+    ],
+    "cevap": "Denitrifikasyon",
+    "aciklama": "⭐ Önemli İsim Ayrımı:\n• Nitrifikasyon: Amonyağı nitrata çevirir (Toprağın azotunu artırır).\n• Denitrifikasyon ('De-' eki azaltmak demektir): Nitratı serbest N₂ gazına çevirip havaya gönderir (Toprağın azotunu azaltır, atmosferinkini artırır)."
+  },
+  {
+    "id": "bio_u6_palme_k09",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Bir ekosistemde sadece bitkilerle (üreticilerle) beslenen otçul hayvanlar besin piramidinin KAÇINCI trofik düzeyinde bulunurlar?",
+    "gorsel": null,
+    "siklar": [
+      "2. Trofik Düzey",
+      "1. Trofik Düzey",
+      "3. Trofik Düzey",
+      "4. Trofik Düzey",
+      "5. Trofik Düzey"
+    ],
+    "cevap": "2. Trofik Düzey",
+    "aciklama": "🧬 Trofik Düzey Kuralı:\n• 1. Trofik düzey = Üreticiler\n• 2. Trofik düzey = Birincil tüketiciler (Otçullar)\n• 3. Trofik düzey = İkincil tüketiciler (Etçiller)\nOtçullar 1. tüketici olmalarına rağmen piramidin 2. trofik basamağındadırlar."
+  },
+  {
+    "id": "bio_u6_palme_k10",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Biyolojik çeşitliliğin (biyoçeşitlilik) korunması amacıyla nesli tükenmekte olan canlıların KENDİ DOĞAL YAŞAM ALANLARINDA (örneğin milli parklarda) korunması yöntemine ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "İn-situ koruma (Yerinde koruma)",
+      "Ex-situ koruma (Gurbette koruma)",
+      "Gen bankası",
+      "Botanik bahçesi",
+      "Hayvanat bahçesi"
+    ],
+    "cevap": "İn-situ koruma (Yerinde koruma)",
+    "aciklama": "🧬 Koruma Biyolojisi:\n• İn-situ: Canlının 'kendi doğal habitatında' korunmasıdır (Milli parklar, tabiat koruma alanları).\n• Ex-situ: Canlının habitatı dışına taşınarak yapay ortamda korunmasıdır (Hayvanat bahçeleri, tohum/gen bankaları, botanik bahçeleri)."
+  },
+  {
+    "id": "bio_u6_palme_k11",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki canlılardan hangisi hem üretici hem tüketici (miksotrof) olarak beslenen ökaryot tek hücreli bir organizmadır?",
+    "gorsel": null,
+    "siklar": [
+      "Öglena ve Böcekçil bitkiler",
+      "Paramesyum",
+      "Amip",
+      "Şapkalı mantar",
+      "Bakteriyofaj"
+    ],
+    "cevap": "Öglena ve Böcekçil bitkiler",
+    "aciklama": "🧬 Hem Ototrof Hem Heterotrof Canlılar:\n• Öglena: Işıkta kloroplastıyla fotosentez yapar (ototrof), karanlıkta dışarıdan hazır organik besin alır (heterotrof).\n• Böcekçil bitkiler: Fotosentez yaparlar (ototrof), azotça fakir topraklarda yaşadıkları için azotu yakaladıkları böcekleri sindirerek alırlar (heterotrof)."
+  },
+  {
+    "id": "bio_u6_palme_k12",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Güneşten gelen zararlı ultraviyole (UV) ışınlarını soğurarak yeryüzündeki canlıları cilt kanseri ve genetik mutasyonlardan koruyan atmosferik tabaka hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Ozon Tabakası (O₃)",
+      "Troposfer",
+      "Termosfer",
+      "Litosfer",
+      "Mezosfer"
+    ],
+    "cevap": "Ozon Tabakası (O₃)",
+    "aciklama": "🧬 Ozon Tabakası:\nStratosferde bulunan ozon gazı (O₃) tabakası güneşin yüksek enerjili UV ışınlarını filtre eder. Kloroflorokarbon (CFC) gazları ozonun incelmesine yol açar."
+  },
+  {
+    "id": "bio_u6_palme_k13",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Bitkisel parazitlerden olan 'ökse otu' ile ilgili;\nI. Kloroplastları bulunduğu için kendi fotosentezini kendisi yapar.\nII. Kök sistemi gelişmediği için konak bitkinin odun borularından (ksilem) sadece su ve mineral çeker.\nIII. Yarı parazit bir bitkidir.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Yarı Parazit vs Tam Parazit:\n• Ökse otu (Yarı parazit): Klorofili yeşildir, fotosentez yapar; konaktan sadece su ve mineral çalar (emeçlerini odun borusuna uzatır).\n• Canavar otu (Tam parazit): Klorofili yoktur, fotosentez yapamaz; konaktan hem su hem de organik besin çalar (emeçlerini hem odun hem soymuk borusuna uzatır)."
+  },
+  {
+    "id": "bio_u6_palme_k14",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Kolay",
+    "soru": "Bir ekosistemde ayrıştırıcı canlıların sayısının aniden azalması durumunda aşağıdakilerden hangisinin gerçekleşmesi BEKLENMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "Üretici bitki sayısının hızla artması",
+      "Çevrede biriken organik atık miktarının artması",
+      "Topraktaki inorganik mineral miktarının azalması",
+      "Madde döngülerinin yavaşlaması",
+      "Besin zincirindeki diğer canlıların olumsuz etkilenmesi"
+    ],
+    "cevap": "Üretici bitki sayısının hızla artması",
+    "aciklama": "🧬 Ekolojik Denge:\nAyrıştırıcılar azalırsa mineraller toprağa dönemez. Toprak mineralsiz kalınca üretici bitkiler beslenemez ve sayıları AZALIR (asla artmaz!). Dolayısıyla A seçeneği beklenemez."
+  },
+  {
+    "id": "bio_u6_dr_o01",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Bir kara ekosisteminde yer alan 'Bitki -> Çekirge -> Kurbağa -> Yılan -> Şahin' besin zincirinde ortama aşırı miktarda tarım ilacı (DDT) karıştığında bu canlıların dokularındaki DDT birikim miktarı çoktan aza doğru nasıl sıralanır?",
+    "gorsel": null,
+    "siklar": [
+      "Şahin > Yılan > Kurbağa > Çekirge > Bitki",
+      "Bitki > Çekirge > Kurbağa > Yılan > Şahin",
+      "Çekirge > Kurbağa > Yılan > Şahin > Bitki",
+      "Şahin > Bitki > Yılan > Kurbağa > Çekirge",
+      "Hepsinde biyolojik birikim miktarı eşittir"
+    ],
+    "cevap": "Şahin > Yılan > Kurbağa > Çekirge > Bitki",
+    "aciklama": "🧬 Biyolojik Birikim (Toksisite) Kuralı:\nZehirli kimyasallar trofik basamaklarda yukarı çıkıldıkça katlanarak birikir. En tepedeki yırtıcı olan Şahin en çok zehri toplar, üretici olan Bitki ise en az zehir yoğunluğuna sahiptir."
+  },
+  {
+    "id": "bio_u6_dr_o02",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Bir ekosistemde 'Kilit Taşı Tür' olarak tanımlanan bir canlı ile ilgili aşağıdakilerden hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Biyokütlesi çok büyük olmasa bile ekosistemin dengesi üzerindeki etkisi çok büyüktür; ortamdan çekilirse ekosistem dengesi bozulur.",
+      "Biyokütlesi ekosistemdeki tüm canlılardan her zaman daha fazladır.",
+      "Besin piramidinin sadece birinci trofik düzeyinde bulunur.",
+      "Sadece tek hücreli prokaryot organizmalardan oluşur.",
+      "Ortama sonradan giren yabancı istilacı bir türdür."
+    ],
+    "cevap": "Biyokütlesi çok büyük olmasa bile ekosistemin dengesi üzerindeki etkisi çok büyüktür; ortamdan çekilirse ekosistem dengesi bozulur.",
+    "aciklama": "⭐ Kilit Taşı Tür Şifresi:\nKilit taşı tür (örneğin su samuru veya deniz yıldızı), az sayıda olsa bile besin ağındaki kritik dengeleri tutar. Ortamdan çıkarıldığında avladığı otçul canlılar (örneğin deniz kestaneleri) aşırı çoğalarak üretici kelp ormanlarını tamamen yok eder ve ekosistem çöker."
+  },
+  {
+    "id": "bio_u6_dr_o03",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Azot döngüsünde görev alan 'Nitrifikasyon Bakterileri' (Nitrosomonas ve Nitrobacter) ile ilgili;\nI. Kemosentez yaparak inorganik maddelerden organik besin üretirler.\nII. İnorganik amonyağı önce nitrite, sonra nitrata oksitleyerek enerji elde ederler.\nIII. Topraktaki kullanılabilir azot tuzu miktarını artırırlar.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Nitrifikasyonun Özellikleri:\nNitrifikasyon bakterileri kemosentetik ototrofturlar (I doğru). Amonyak ve nitriti oksitlerler (II doğru). Bitkilerin kökleriyle alabileceği nitrat tuzlarını ürettikleri için toprağın verimini artırırlar (III doğru). Öncüllerin hepsi doğrudur."
+  },
+  {
+    "id": "bio_u6_dr_o04",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Bir besin piramidinde üreticilerin güneşten bağladığı toplam enerji 40.000 kJ olduğuna göre, %10 kuralına göre üçüncü trofik düzeyde yer alan ikincil tüketicilere aktarılan enerji miktarı kaç kJ'dir?",
+    "gorsel": null,
+    "siklar": [
+      "400 kJ",
+      "4.000 kJ",
+      "40 kJ",
+      "4 kJ",
+      "20.000 kJ"
+    ],
+    "cevap": "400 kJ",
+    "aciklama": "🧬 %10 Enerji Hesabı:\n• 1. Trofik Düzey (Üretici): 40.000 kJ\n• 2. Trofik Düzey (1. Tüketici - Otçul): 40.000 x 0.10 = 4.000 kJ\n• 3. Trofik Düzey (2. Tüketici - Etçil): 4.000 x 0.10 = 400 kJ.\nAktarılan enerji 400 kJ'dir."
+  },
+  {
+    "id": "bio_u6_dr_o05",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Liken birliğini oluşturan tek hücreli yeşil alg ile bir mantar türünün mutualist ilişkisi bozulup birbirinden ayrıldığında canlıların durumları ne olur?",
+    "gorsel": null,
+    "siklar": [
+      "Her iki canlı da bu zorunlu mutualizmden ayrıldığında yaşamını sürdürmekte çok zorlanır veya ölür.",
+      "Mantar hızla fotosentez yapmaya başlar.",
+      "Alg mantarsız kaldığında boyutu katlanarak büyür.",
+      "Canlılar hiçbir değişim yaşamadan bağımsız çoğalırlar.",
+      "Alg anında saprofit beslenmeye geçer."
+    ],
+    "cevap": "Her iki canlı da bu zorunlu mutualizmden ayrıldığında yaşamını sürdürmekte çok zorlanır veya ölür.",
+    "aciklama": "🧬 Zorunlu Mutualizm:\nLiken birliği 'sıkı (zorunlu) mutualizm'dir. Mantar su ve minerali tutar, alg besin üretir. Birbirlerinden ayrıldıklarında mantar açlıktan, alg ise susuzluk ve korumasızlıktan dolayı yaşayamaz."
+  },
+  {
+    "id": "bio_u6_dr_o06",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Doğal ortamında bulunmayan ve insan eliyle başka bir ekosisteme taşınarak doğal düşmanının olmaması nedeniyle hızla çoğalıp yerli türleri yok olma tehlikesiyle karşı karşıya bırakan türlere ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "İstilacı Tür",
+      "Endemik Tür",
+      "Kilit Taşı Tür",
+      "Gösterge (İndikatör) Tür",
+      "Baskın Tür"
+    ],
+    "cevap": "İstilacı Tür",
+    "aciklama": "🧬 Ekolojik Tür Tanımları:\n• İstilacı Tür: Yabancı bir ekosisteme girip kontrolsüz yayılan ve yerli türleri yok eden canlıdır (Örn: Akdeniz'e giren balon balığı veya su sümbülü).\n• Endemik Tür: Dünyada sadece belirli dar bir bölgede yaşayan türdür.\n• Gösterge Tür: Çevre kirliliğine aşırı duyarlı türdür."
+  },
+  {
+    "id": "bio_u6_dr_o07",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Bir komünitede iki komşu ekosistemin kesiştiği geçiş bölgelerine 'ekoton' denir. Ekoton bölgeleri ile ilgili hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Tür çeşitliliği fazladır, ancak her türe ait birey sayısı genellikle azdır.",
+      "Tür çeşitliliği sıfırdır.",
+      "Canlıların çevre şartlarına toleransı çok düşüktür.",
+      "Madde döngüleri tamamen durmuştur.",
+      "Sadece üretici bitkiler yaşayabilir."
+    ],
+    "cevap": "Tür çeşitliliği fazladır, ancak her türe ait birey sayısı genellikle azdır.",
+    "aciklama": "⭐ ÖSYM'nin Ekoton Kuralı:\nEkoton iki farklı ekosistemin (örneğin orman ile göl kıyısının) sınırıdır. Her iki ekosistemin de canlıları burada bulunduğu için TÜR ÇEŞİTLİLİĞİ FAZLADIR. Ancak dar bir alan olduğu için her türün BİREY SAYISI AZDIR. Ayrıca burada yaşayanların çevre toleransı (hoşgörüsü) yüksektir."
+  },
+  {
+    "id": "bio_u6_dr_o08",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Azot döngüsünde gerçekleşen;\nI. Protein atıklarının amonyağa (NH₃) dönüştürülmesi\nII. Amonyağın nitrata (NO₃⁻) dönüştürülmesi\nIII. Nitratın serbest azot gazına (N₂) dönüştürülmesi\nolaylarını gerçekleştiren canlı grupları aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "I: Saprofitler, II: Nitrifikasyon bakterileri, III: Denitrifikasyon bakterileri",
+      "I: Nitrifikasyon bakterileri, II: Saprofitler, III: Bitkiler",
+      "I: Denitrifikasyon bakterileri, II: Nitrifikasyon bakterileri, III: Saprofitler",
+      "I: Saprofitler, II: Bitkiler, III: Nitrifikasyon bakterileri",
+      "I: Baklagiller, II: Saprofitler, III: Denitrifikasyon bakterileri"
+    ],
+    "cevap": "I: Saprofitler, II: Nitrifikasyon bakterileri, III: Denitrifikasyon bakterileri",
+    "aciklama": "🧬 Azot Döngüsü Sıralaması:\n• I: Organik atık -> NH₃: Saprofitler (çürükçüller).\n• II: NH₃ -> Nitrit -> Nitrat: Nitrifikasyon bakterileri.\n• III: Nitrat -> N₂ gazı: Denitrifikasyon bakterileri."
+  },
+  {
+    "id": "bio_u6_dr_o09",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki beslenme ilişkilerinden hangisinde canlılardan biri fayda sağlarken diğeri zarar görür (+ / -)?",
+    "gorsel": null,
+    "siklar": [
+      "İnsan bağırsağındaki tenya (yassı solucan) ile insan ilişkisi",
+      "Mikoriza mantarı ile çam ağacı kökü",
+      "Liken birliğindeki mantar ve alg",
+      "Timsah ile onun dişlerini temizleyen kuş",
+      "Köpekbalığı ile vantuzlu remora balığı"
+    ],
+    "cevap": "İnsan bağırsağındaki tenya (yassı solucan) ile insan ilişkisi",
+    "aciklama": "🧬 Parazitizm (+ / -):\nTenya insan bağırsağında sindirilmiş hazır besinleri emerek yaşar ve fayda görür (+). İnsan ise besinsiz kalır, zayıflar ve hastalanır (-). Diğer seçenekler mutualizm (+/+) veya kommensalizmdir (+/0)."
+  },
+  {
+    "id": "bio_u6_dr_o10",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Bir su ekosisteminde termal kirlilik (sanayi tesislerinin soğutma sularını doğrudan göle veya nehre deşarj etmesi) meydana geldiğinde suda ne gibi bir değişim yaşanır?",
+    "gorsel": null,
+    "siklar": [
+      "Suyun sıcaklığı artar, gazların çözünürlüğü azaldığı için sudaki çözünmüş oksijen miktarı düşer ve canlılar boğulur.",
+      "Sudaki oksijen miktarı aşırı artar.",
+      "Suyun pH değeri anında sıfıra iner.",
+      "Göl tabanında fotosentez hızı 100 katına çıkar.",
+      "Sadece balıkların pulları dökülür, başka etkisi olmaz."
+    ],
+    "cevap": "Suyun sıcaklığı artar, gazların çözünürlüğü azaldığı için sudaki çözünmüş oksijen miktarı düşer ve canlılar boğulur.",
+    "aciklama": "🧬 Termal Kirlilik Mantığı:\nGazların sıvılardaki çözünürlüğü sıcaklık arttıkça AZALIR! Sıcak fabrika suları göle bırakıldığında su ısınır ve içindeki çözünmüş oksijen hızla uçar. Oksijensiz kalan balıklar ve su canlıları topluca ölür."
+  },
+  {
+    "id": "bio_u6_dr_o11",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Bitkilerin kökleri ile bazı toprak mantarları arasında kurulan ve bitkinin topraktan su ve fosfor alımını büyük oranda artıran mutualist yapıya ne denir?",
+    "gorsel": null,
+    "siklar": [
+      "Mikoriza",
+      "Nodül",
+      "Liken",
+      "Spor",
+      "Emeç"
+    ],
+    "cevap": "Mikoriza",
+    "aciklama": "🧬 Mikoriza Tanımı:\nBitki kökü ile mantar hiflerinin oluşturduğu ortaklıktır. Mantar kökün yüzey alanını yüzlerce kat genişleterek su ve mineral çeker; bitki ise mantara organik besin verir (Mutualizm)."
+  },
+  {
+    "id": "bio_u6_dr_o12",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Bir ekosistemde 'Ot -> Tavşan -> Tilki' zincirinde tilki popülasyonu bir salgın hastalık nedeniyle aniden yok olursa ekosistemde ne olması beklenir?",
+    "gorsel": null,
+    "siklar": [
+      "Tavşan popülasyonu hızla artar, aşırı otlanma sonucu ot miktarı hızla azalır.",
+      "Ot miktarı hızla artar.",
+      "Tavşanlar derhal et yemeye başlar.",
+      "Ayrıştırıcıların tamamı ölür.",
+      "Ekosistemde hiçbir değişim gözlenmez."
+    ],
+    "cevap": "Tavşan popülasyonu hızla artar, aşırı otlanma sonucu ot miktarı hızla azalır.",
+    "aciklama": "🧬 Besin Zinciri Dalgalanması:\nTilki (yırtıcı) ölünce tavşanlar üzerindeki av baskısı kalkar. Tavşan sayısı kontrolsüz artar. Çok fazla tavşan ortamdaki tüm otları yer ve ot miktarı hızla tükenir."
+  },
+  {
+    "id": "bio_u6_dr_o13",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Tam parazit bir bitki olan 'küsküt otu' ile yarı parazit bir bitki olan 'ökse otu' karşılaştırıldığında aşağıdakilerden hangisi YALNIZCA küsküt otuna aittir?",
+    "gorsel": null,
+    "siklar": [
+      "Klorofili ve kloroplastı olmadığı için hiç fotosentez yapamayıp konak bitkinin soymuk borularından (floem) organik besin çekmesi",
+      "Konağın odun borularından su ve mineral çekmesi",
+      "Tohumlu bir bitki olması",
+      "Çiçek açabilmesi",
+      "Hücrelerinde çeper bulundurması"
+    ],
+    "cevap": "Klorofili ve kloroplastı olmadığı için hiç fotosentez yapamayıp konak bitkinin soymuk borularından (floem) organik besin çekmesi",
+    "aciklama": "⭐ Ökse Otu vs Küsküt Otu:\n• Ökse otu (Yarı parazit): Kloroplastı vardır, fotosentez yapar; konaktan sadece su/mineral çeker.\n• Küsküt otu (Tam parazit): Kloroplastı YOKTUR, fotosentez yapamaz; emeçlerini hem ksileme hem floeme (soymuk borusu) uzatıp organik besinleri de çalar."
+  },
+  {
+    "id": "bio_u6_dr_o14",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Karbon döngüsünde fotosentez, kemosentez, hücresel solunum ve fosil yakıt yanması olaylarından hangileri atmosferdeki CO₂ miktarını AZALTICI yönde etki yapar?",
+    "gorsel": null,
+    "siklar": [
+      "Fotosentez ve Kemosentez",
+      "Hücresel solunum ve Yanma",
+      "Yalnızca Fotosentez",
+      "Yalnızca Fosil yakıt yanması",
+      "Kemosentez ve Solunum"
+    ],
+    "cevap": "Fotosentez ve Kemosentez",
+    "aciklama": "🧬 Karbonu Bağlayanlar:\nAtmosferdeki serbest CO₂ gazını alıp organik besine çevirerek atmosferden çeken olaylar üreticilerin yaptığı FOTOSENTEZ ve KEMOSENTEZDİR. Solunum ve yanma olayları ise atmosfere CO₂ vererek artırır."
+  },
+  {
+    "id": "bio_u6_palme_o01",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Gause'un yaptığı ünlü deneyde Paramecium aurelia ve Paramecium caudatum türleri aynı besi ortamına konulduğunda P. aurelia ortamdaki besinleri daha hızlı tüketerek çoğalmış, P. caudatum ise elenerek yok olmuştur.\nBu deney ekolojideki hangi temel prensibi kanıtlar?",
+    "gorsel": null,
+    "siklar": [
+      "Rekabette Elenme İlkesi (Aynı nişe sahip iki tür aynı habitatta sınırlı kaynaklar için rekabet ettiğinde zayıf olan elenir)",
+      "Mutualist birliktelik ilkesi",
+      "Kommensalizm ilkesi",
+      "Biyolojik birikim ilkesi",
+      "Endemizm ilkesi"
+    ],
+    "cevap": "Rekabette Elenme İlkesi (Aynı nişe sahip iki tür aynı habitatta sınırlı kaynaklar için rekabet ettiğinde zayıf olan elenir)",
+    "aciklama": "🧬 Gause Deneyi:\nAynı ekolojik nişe sahip iki tür aynı sınırlı kaynak için rekabete girdiğinde biri mutlaka üstün gelir, diğeri ise ya ortamı terk eder ya da elenerek yok olur. Buna 'Rekabette Elenme İlkesi' denir."
+  },
+  {
+    "id": "bio_u6_palme_o02",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Bir ekosistemde av olan tavşan popülasyonu ile avcı olan vaşak popülasyonu arasındaki ilişkiyi gösteren grafikle ilgili hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Av ve avcı sayıları periyodik dalgalanmalar gösterir; av sayısı arttıktan kısa bir süre sonra avcı sayısı da artar.",
+      "Avcı sayısı arttıkça av sayısı da sürekli ve sınırsız artar.",
+      "Av sayısı sıfıra inse bile avcı sayısı değişmez.",
+      "Av ve avcı grafiğinde tepe noktaları daima aynı gün ve saatte çakışır.",
+      "Avcı her zaman avdan sayıca daha fazladır."
+    ],
+    "cevap": "Av ve avcı sayıları periyodik dalgalanmalar gösterir; av sayısı arttıktan kısa bir süre sonra avcı sayısı da artar.",
+    "aciklama": "🧬 Av-Avcı Grafiği Mantığı:\nAv (tavşan) bollaşınca avcı (vaşak) iyi beslenir ve ürer (avcı artışı av artışını takip eder). Vaşak artınca tavşanları tüketir; tavşan azalınca vaşaklar aç kalıp azalır. Grafikler periyodik olarak birbirini takip eden dalgalar çizer."
+  },
+  {
+    "id": "bio_u6_palme_o03",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Bir tatlı su gölünde ötrofikasyon meydana geldiğinde gerçekleşen olayların ZAMAN SIRALAMASI aşağıdakilerden hangisidir?\nI. Su yüzeyinin algler (su yosunları) tarafından kaplanması\nII. Dipteki canlıların ışıksızlıktan ölmesi ve ayrıştırıcı bakteri sayısının patlaması\nIII. Göle aşırı fosfor ve azotlu atıkların karışması\nIV. Sudaki çözünmüş oksijenin tükenmesi ve toplu balık ölümleri",
+    "gorsel": null,
+    "siklar": [
+      "III - I - II - IV",
+      "I - II - III - IV",
+      "III - II - I - IV",
+      "IV - III - II - I",
+      "II - I - III - IV"
+    ],
+    "cevap": "III - I - II - IV",
+    "aciklama": "⭐ ÖSYM'nin Kronolojik Ötrofikasyon Sorusu:\n1) Göle aşırı azot ve fosfor karışır (III).\n2) Algler bunu tüketerek aşırı çoğalır ve yüzeyi kaplar (I).\n3) Güneş ışığı dibe inemez, dipteki bitkiler ölür ve ayrıştırıcılar patlar (II).\n4) Ayrıştırıcılar oksijeni bitirir ve toplu balık ölümleri başlar (IV)."
+  },
+  {
+    "id": "bio_u6_palme_o04",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Bir canlının çevre faktörlerindeki (örneğin sıcaklık veya tuzluluk) değişimlere dayanabilme derecesine 'ekolojik tolerans (hoşgörü)' denir.\nEkolojik toleransı çok geniş olan bir canlı türü için hangisi KESİNLİKLE DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Farklı çevre koşullarında ve geniş bir coğrafi alanda yayılış gösterebilir.",
+      "Sadece çok dar ve belirli bir sıcaklıkta yaşayabilir.",
+      "Besin zincirinin daima en üst basamağında yer alır.",
+      "Yalnızca birincil tüketici olabilir.",
+      "Nesli tükenmek üzeredir."
+    ],
+    "cevap": "Farklı çevre koşullarında ve geniş bir coğrafi alanda yayılış gösterebilir.",
+    "aciklama": "🧬 Tolerans Eğrisi:\nToleransı geniş olan canlılar (örneğin fareler, hamam böcekleri, çam ağaçları) sıcak, soğuk, kurak gibi çok farklı şartlara uyum sağlar ve yeryüzünde çok geniş alanlara yayılırlar."
+  },
+  {
+    "id": "bio_u6_palme_o05",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Bir insanın günlük gıda tüketimi, giydiği pamuklu tişört ve kullandığı kağıt ürünlerinin üretimi için harcanan doğrudan ve dolaylı tatlı su kaynaklarının toplamına ne denir?",
+    "gorsel": null,
+    "siklar": [
+      "Su Ayak İzi",
+      "Karbon Ayak İzi",
+      "Ekolojik Niş",
+      "Biyolojik Birikim",
+      "Biyokütle"
+    ],
+    "cevap": "Su Ayak İzi",
+    "aciklama": "🧬 Su Ayak İzi:\nBir bireyin veya toplumun tükettiği mal ve hizmetlerin üretilmesi için buharlaşan, kirletilen veya kullanılan toplam tatlı su hacmidir (yeşil, mavi ve gri su bileşenlerinden oluşur)."
+  },
+  {
+    "id": "bio_u6_palme_o06",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Bir ekosistemde hem bitkisel hem de hayvansal besinlerle beslenen 'omnivor (hepçil)' bir canlı besin piramidinde hangi trofik düzeylerde bulunabilir?",
+    "gorsel": null,
+    "siklar": [
+      "Hem 2. hem de 3. (veya daha üst) trofik düzeylerde yer alabilir.",
+      "Yalnızca 1. trofik düzeyde bulunur.",
+      "Sadece 2. trofik düzeyde yer alabilir.",
+      "Sadece saprofit basamağında bulunabilir.",
+      "Besin piramidinde hiç yer alamaz."
+    ],
+    "cevap": "Hem 2. hem de 3. (veya daha üst) trofik düzeylerde yer alabilir.",
+    "aciklama": "⭐ ÖSYM Tuzağı:\nİnsan, ayı veya karga gibi hepçil (omnivor) canlılar elma yediklerinde 1. tüketici (2. trofik düzey) olurlar; koyun eti yediklerinde ise 2. tüketici (3. trofik düzey) olurlar. Dolayısıyla besin ağında birden fazla trofik düzeyde yer alabilirler."
+  },
+  {
+    "id": "bio_u6_palme_o07",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Karasal bir ekosistemde bitkilerin terleme yoluyla atmosfere su buharı vermesi su döngüsünün hangi basamağına doğrudan katkı sağlar?",
+    "gorsel": null,
+    "siklar": [
+      "Buharlaşma ve terleme ile atmosferdeki nemin artması",
+      "Yeraltı sularının süzülmesi",
+      "Topraktan mineral kaybı",
+      "Ozon gazının parçalanması",
+      "Fosil yakıt oluşumu"
+    ],
+    "cevap": "Buharlaşma ve terleme ile atmosferdeki nemin artması",
+    "aciklama": "🧬 Su Döngüsünde Canlıların Rolü:\nSu döngüsünde suyun atmosfere geri dönüşü iki temel yolla olur: Cansız yüzeylerden buharlaşma ve canlılardan (özellikle bitkilerden stomalar aracılığıyla) terleme. Bu iki olay atmosferin nemini besler."
+  },
+  {
+    "id": "bio_u6_palme_o08",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Bir göl ekosisteminde yaşayan zooplanktonlar (birincil tüketiciler) mikroskobik fitoplanktonları (üreticileri) yiyerek beslenir. Balıklar ise zooplanktonları yer.\nGöle karışan zehirli bir ağır metalin (cıva) konsantrasyonu bu üç canlı grubunda incelendiğinde en yüksek ve en düşük cıva miktarları sırasıyla hangi canlılarda ölçülür?",
+    "gorsel": null,
+    "siklar": [
+      "En yüksek Balıkta, en düşük Fitoplanktonda",
+      "En yüksek Fitoplanktonda, en düşük Balıkta",
+      "En yüksek Zooplanktonda, en düşük Balıkta",
+      "Üçünde de tamamen eşit",
+      "En yüksek Zooplanktonda, en düşük Fitoplanktonda"
+    ],
+    "cevap": "En yüksek Balıkta, en düşük Fitoplanktonda",
+    "aciklama": "🧬 Su Ekosisteminde Biyolojik Birikim:\nZincir: Fitoplankton (Üretici) -> Zooplankton (1. Tüketici) -> Balık (2. Tüketici).\nBiyolojik birikim en alttan en üste doğru artar. Dolayısıyla cıva en az fitoplanktonda, en çok balıkta bulunur."
+  },
+  {
+    "id": "bio_u6_palme_o09",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Bir ekosistemde yaşayan canlıların çevre koşullarına karşı tolerans sınırları belirlenirken canlının en hızlı büyüdüğü ve en fazla sayıda bireyle temsil edildiği aralığa ne denir?",
+    "gorsel": null,
+    "siklar": [
+      "Optimum (En uygun) Değer Aralığı",
+      "Minimum sınır",
+      "Maksimum sınır",
+      "Ölüm sınırı",
+      "Ekolojik niş"
+    ],
+    "cevap": "Optimum (En uygun) Değer Aralığı",
+    "aciklama": "🧬 Tolerans Eğrisi Anatomisi:\nEğrinin çan eğrisi şeklinde tepe yaptığı ve canlının metabolizmasının en rahat çalıştığı, popülasyon yoğunluğunun en fazla olduğu bölge 'Optimum aralık'tır."
+  },
+  {
+    "id": "bio_u6_palme_o10",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki olaylardan hangisi atmosferdeki karbondioksit (CO₂) oranının dengelenmesinde ve küresel ısınmanın yavaşlatılmasında DOĞRUDAN OLUMLU katkı sağlar?",
+    "gorsel": null,
+    "siklar": [
+      "Geniş alanların ağaçlandırılarak orman varlığının artırılması",
+      "Termik santrallerde kömür yakımının artırılması",
+      "Batı dünyasında bireysel otomobil kullanımının teşvik edilmesi",
+      "Yağmur ormanlarının tarım arazisine dönüştürülmesi",
+      "Klima gazlarının atmosfere doğrudan salınması"
+    ],
+    "cevap": "Geniş alanların ağaçlandırılarak orman varlığının artırılması",
+    "aciklama": "🧬 Karbon Yutakları:\nAğaçlar ve yeşil bitkiler 'karbon yutaklarıdır'. Fotosentezle atmosferdeki devasa miktardaki karbondioksiti odun ve biyokütle olarak hapsederler. Ağaçlandırma sera etkisini azaltmanın en doğal yoludur."
+  },
+  {
+    "id": "bio_u6_palme_o11",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Bir ekosistemde komünite yapısı incelendiğinde 'baskın tür (dominant tür)' kavramı hangisini ifade eder?",
+    "gorsel": null,
+    "siklar": [
+      "Komünitede sayıca veya biyokütle olarak en fazla göze çarpan ve ortamı en çok etkileyen tür",
+      "Besin piramidinin en tepesindeki tek bir yırtıcı",
+      "Ekosistemde nesli tükenmekte olan en zayıf tür",
+      "Ortamdaki tüm parazitlerin toplamı",
+      "Sadece göçmen kuş türleri"
+    ],
+    "cevap": "Komünitede sayıca veya biyokütle olarak en fazla göze çarpan ve ortamı en çok etkileyen tür",
+    "aciklama": "🧬 Baskın Tür:\nKomünitede en yüksek biyokütleye veya sayısal yoğunluğa sahip olan ve komünitenin genel görünümünü belirleyen türdür (Örn: Kızılçam ormanında kızılçam baskın türdür)."
+  },
+  {
+    "id": "bio_u6_palme_o12",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Azot döngüsünde görev alan denitrifikasyon bakterilerinin faaliyeti sonucunda ekosistemde aşağıdakilerden hangisi gerçekleşir?",
+    "gorsel": null,
+    "siklar": [
+      "Topraktaki azot tuzları azalır, atmosferdeki serbest azot gazı oranı korunur.",
+      "Topraktaki amonyak miktarı katlanarak artar.",
+      "Atmosferdeki oksijen gazı tükenir.",
+      "Bitkilerin köklerine doğrudan nitrat pompalanır.",
+      "Toprağın pH değeri nötrlenir."
+    ],
+    "cevap": "Topraktaki azot tuzları azalır, atmosferdeki serbest azot gazı oranı korunur.",
+    "aciklama": "🧬 Denitrifikasyonun Sonucu:\nDenitrifikasyon topraktaki nitratı serbest N₂ gazına çevirip havaya salar. Bu olay toprağın azot verimini düşürürken atmosferin %78'lik azot dengesini sağlar."
+  },
+  {
+    "id": "bio_u6_palme_o13",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Bir ekosistemde ayrıştırıcıların hücre dışına sindirim enzimleri salgılayarak organik polimerleri monomerlerine parçalaması olayına ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "Pütrifikasyon (Çürüme / Kokuşma)",
+      "Nitrifikasyon",
+      "Fotosentez",
+      "Kemosentez",
+      "Denitrifikasyon"
+    ],
+    "cevap": "Pütrifikasyon (Çürüme / Kokuşma)",
+    "aciklama": "🧬 Pütrifikasyon:\nÖlü organizmaların protein ve nükleik asitlerinin saprofitler tarafından hücre dışı sindirimle parçalanarak amonyağa dönüştürülmesine pütrifikasyon (çürüme) denir."
+  },
+  {
+    "id": "bio_u6_palme_o14",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Orta",
+    "soru": "Biyoçeşitliliğin üç temel bileşeni olan 'Genetik Çeşitlilik, Tür Çeşitliliği ve Ekosistem Çeşitliliği' ile ilgili;\nI. Bir tür içerisindeki farklı alel ve gen zenginliği genetik çeşitliliktir.\nII. Bir alandaki farklı canlı türlerinin sayısı tür çeşitliliğidir.\nIII. Bir bölgedeki sulak alan, orman, çöl gibi farklı yaşam alanları ekosistem çeşitliliğidir.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız II"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Biyoçeşitliliğin Düzeyleri:\n1) Genetik çeşitlilik: Tür içi varyasyon (Örn: İnsanlardaki farklı saç/göz/kan grupları).\n2) Tür çeşitliliği: Alandaki farklı tür sayısı.\n3) Ekosistem çeşitliliği: Coğrafyadaki habitat zenginliğidir. Tümü doğrudur."
+  },
+  {
+    "id": "bio_u6_dr_z01",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Karasal ekosistemlerde biyokütle piramidi tabandan tavana doğru daralırken, bazı açık deniz ekosistemlerinde fitoplanktonların toplam anlık biyokütlesi kendileriyle beslenen zooplanktonların biyokütlesinden DAHA AZ olarak ölçülebilmektedir (Ters Biyokütle Piramidi).\nBu istisnai durumun temel biyolojik sebebi nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Fitoplanktonların üreme ve bölünme hızlarının (dönüşüm hızı - turnover rate) aşırı yüksek olması sayesinde anlık kütleleri az olsa bile çok hızlı yenilenerek devasa bir zooplankton kitlesini besleyebilmeleri",
+      "Zooplanktonların kemosentez yapabilmesi",
+      "Fitoplanktonların zehirli madde üretmesi",
+      "Açık denizlerde enerji akışının üreticilerden tüketicilere doğru olmaması",
+      "Zooplanktonların hiç besin tüketmeden yaşayabilmesi"
+    ],
+    "cevap": "Fitoplanktonların üreme ve bölünme hızlarının (dönüşüm hızı - turnover rate) aşırı yüksek olması sayesinde anlık kütleleri az olsa bile çok hızlı yenilenerek devasa bir zooplankton kitlesini besleyebilmeleri",
+    "aciklama": "🧬 Ekolojinin En İleri Sorusu:\nFitoplanktonlar tek hücreli mikroskobik canlılardır ve saatler içinde ikiye bölünürler. Anlık tarttığınızda kütleleri az görünür; ancak öyle hızlı ürerler ki kendilerinden daha uzun ömürlü ve ağır olan zooplanktonları rahatlıkla beslerler. Bu durum ters biyokütle piramidi oluşturur."
+  },
+  {
+    "id": "bio_u6_dr_z02",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Azot döngüsünde görev alan canlıların hücresel özellikleri incelendiğinde;\nI. Nitrifikasyonu gerçekleştiren tüm canlılar istisnasız PROKARYOT'tur.\nII. Organik atıkları amonyağa dönüştüren ayrıştırıcı canlılar ÖKARYOT veya PROKARYOT olabilir.\nIII. Denitrifikasyonu gerçekleştiren canlılar sadece çok hücreli hayvanlardır.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "⭐ ÖSYM'nin Hücresel Yapı Tuzağı:\n• I: Nitrifikasyon kemosentezdir ve kemosentez dünyada SADECE prokaryotlarda (bakteri ve arkeler) görülür, ökaryot kemosentetik canlı YOKTUR (I doğru).\n• II: Saprofitler bakteri (prokaryot) veya mantar (ökaryot) olabilir (II doğru).\n• III: Denitrifikasyonu yapanlar çok hücreli hayvanlar değil, toprak bakterileridir (III kesinlikle yanlıştır)."
+  },
+  {
+    "id": "bio_u6_dr_z03",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Bir ekosistemde madde ve enerji ilişkisi incelendiğinde aşağıdakilerden hangisi 'MADDE DÖNGÜSÜ' ile 'ENERJİ AKIŞI' arasındaki EN TEMEL FARKTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Maddeler ekosistemde sürekli ve döngüsel olarak kullanılırken, enerji akışı tek yönlüdür ve her basamakta çevreye ısı olarak kaybedilerek uzaya yayılır.",
+      "Enerji döngüsel olarak sonsuza kadar dolaşırken, maddeler sürekli kaybolur.",
+      "Maddeler sadece üreticiler tarafından kullanılır.",
+      "Enerji akışı ayrıştırıcılardan başlar.",
+      "Canlılar arasında enerji aktarımı %100 verimle gerçekleşir."
+    ],
+    "cevap": "Maddeler ekosistemde sürekli ve döngüsel olarak kullanılırken, enerji akışı tek yönlüdür ve her basamakta çevreye ısı olarak kaybedilerek uzaya yayılır.",
+    "aciklama": "🧬 Termodinamik Kuralı:\nMadde ekosistemde kapalı bir döngüde dolaşır (karbon, azot, su milyarlarca yıldır aynı atomlardır). Ancak ENERJİ AKIŞI TEK YÖNLÜDÜR: Güneşten gelir, besin zincirinde akar ve her basamakta termodinamik gereği ısı olarak saçılır; döngüsel değildir."
+  },
+  {
+    "id": "bio_u6_dr_z04",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Bir göl ekosisteminde aşırı gübre akışı sonrasında suyun derinliklerine doğru çözünmüş oksijen ve hidrojen sülfür (H₂S) gazlarının yoğunluğu ölçülmüştür.\nÖtrofikasyonun en şiddetli olduğu dip tabakada bu gazların miktarları nasıl değişir?",
+    "gorsel": null,
+    "siklar": [
+      "Oksijen (O₂) sıfıra yaklaşırken, kokuşma ürünü olan zehirli Hidrojen Sülfür (H₂S) maksimuma çıkar.",
+      "Hem O₂ hem H₂S maksimum seviyeye çıkar.",
+      "Oksijen tavan yaparken H₂S tamamen yok olur.",
+      "Her iki gaz da tamamen tükenir.",
+      "Derinlik arttıkça oksijen miktarı katlanarak artar."
+    ],
+    "cevap": "Oksijen (O₂) sıfıra yaklaşırken, kokuşma ürünü olan zehirli Hidrojen Sülfür (H₂S) maksimuma çıkar.",
+    "aciklama": "🧬 Göl Kimyası:\nÖtrofikasyonda dipteki organik atıklar aşırı birikir. Oksijenli solunum yapanlar oksijeni sıfırlar. Ortam anaerobik (oksijensiz) hale gelince kokuşma bakterileri devreye girer ve çürük yumurta kokulu H₂S gazı üreterek göl tabanını yaşanmaz kılar."
+  },
+  {
+    "id": "bio_u6_dr_z05",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Endoparazit (iç parazit) olan bağırsak solucanı (Tenya) ile ektoparazit (dış parazit) olan Kene karşılaştırıldığında;\nI. Tenyanın sindirim sistemi körelmiştir, monomer besinleri tüm vücut yüzeyiyle difüzyonla emer.\nII. Kenenin sindirim sistemi ve tutunma organları gelişmiştir.\nIII. Her iki canlı da konağından hazır organik madde alarak heterotrof beslenir.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız II"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 İç vs Dış Parazit:\n• Tenya sindirilmiş besinlerin aktığı bağırsakta yaşadığı için kendi sindirim kanalına ihtiyaç duymaz, sindirim enzimi üretmez ve sistemi körelmiştir (I doğru).\n• Kene dışarıda yaşar, kan emer ve bu kanı sindirmek için sindirim sistemi gelişmiştir (II doğru).\n• İkisi de konağa zarar veren heterotrof parazitlerdir (III doğru)."
+  },
+  {
+    "id": "bio_u6_dr_z06",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Daha önce hiçbir canlı bulunmayan çıplak bir volkanik kayalık alanda zamanla sırasıyla:\nLiken Evresi -> Yosun Evresi -> Ot Evresi -> Çalı Evresi -> Ağaç (Klimaks) Evresi\ngelişimi gözlenmiştir. Bu sürece ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "Birincil Süksesyon (Primer Süksesyon)",
+      "İkincil Süksesyon (Sekonder Süksesyon)",
+      "Ötrofikasyon",
+      "Biyomagnifikasyon",
+      "Adaptasyon"
+    ],
+    "cevap": "Birincil Süksesyon (Primer Süksesyon)",
+    "aciklama": "🧬 Süksesyon Çeşitleri:\n• Birincil (Primer) Süksesyon: Daha önce hiç toprak ve canlı olmayan çıplak kaya veya buzul alanlarında sıfırdan başlayan sıralı değişimdir (öncü tür likendir).\n• İkincil (Sekonder) Süksesyon: Yangın veya tarım sonrası toprağı bozulmamış alandaki yeniden yapılanmadır."
+  },
+  {
+    "id": "bio_u6_dr_z07",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Bir ülkenin 'Ekolojik Ayak İzi' o ülkenin sahip olduğu 'Biyolojik Kapasite'den (doğanın kendini yenileme gücünden) DAHA BÜYÜK ise bu ülke için aşağıdakilerden hangisi KESİNLİKLE söylenir?",
+    "gorsel": null,
+    "siklar": [
+      "Ekolojik açık (biyolojik borç) vermektedir ve doğal kaynaklarını tüketerek geleceğinden çalmaktadır.",
+      "Ekosistemi tamamen dengededir ve karbon salınımı sıfırdır.",
+      "Biyoçeşitliliği her yıl iki katına çıkmaktadır.",
+      "Üretici canlı sayısı tüketici sayısından çok fazladır.",
+      "Tüm enerji ihtiyacını yenilenebilir kaynaklardan karşılamaktadır."
+    ],
+    "cevap": "Ekolojik açık (biyolojik borç) vermektedir ve doğal kaynaklarını tüketerek geleceğinden çalmaktadır.",
+    "aciklama": "🧬 Ekolojik Ayak İzi Analizi:\nEğer ayak izi > biyolojik kapasite ise, doğanın 1 yılda ürettiği kaynaktan daha fazlası tüketilmektedir. Buna 'ekolojik açık' denir. Bu ülkeler ya dışarıdan kaynak ithal eder ya da kendi orman ve su kaynaklarını tüketerek çevre felaketine sürüklenir."
+  },
+  {
+    "id": "bio_u6_dr_z08",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Asit yağmurlarının toprak ekosistemine verdiği en büyük tahribatlardan biri aşağıdakilerden hangisinde DOĞRU açıklanmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Toprağın pH'ını düşürerek kalsiyum ve magnezyum gibi yararlı mineralleri bağlayıp uzaklaştırması, ayrıca toksik olan alüminyum iyonlarını çözerek bitki köklerini zehirlemesi",
+      "Topraktaki azot gazını patlatması",
+      "Toprağı aşırı bazik hale getirmesi",
+      "Toprak solucanlarının boyunu 10 katına çıkarması",
+      "Fotosentez hızını aşırı artırması"
+    ],
+    "cevap": "Toprağın pH'ını düşürerek kalsiyum ve magnezyum gibi yararlı mineralleri bağlayıp uzaklaştırması, ayrıca toksik olan alüminyum iyonlarını çözerek bitki köklerini zehirlemesi",
+    "aciklama": "🧬 Asit Yağmurunun Kimyasal Etkisi:\nToprak asitleşince Ca, Mg, K gibi mineraller çözünerek yeraltı sularına akar ve toprak çölleşir. Aynı zamanda normalde bağlı duran toksik alüminyum çözünür ve bitki köklerini yakarak ağaçların topluca kurumasına neden olur."
+  },
+  {
+    "id": "bio_u6_dr_z09",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Bir su ayak izi raporunda bir ürünün üretiminde kullanılan;\n- Mavi su: Yüzey ve yeraltı tatlı su kaynakları\n- Yeşil su: Toprakta depolanan yağmur suyu\n- Gri su: Üretim sırasındaki kirliliği gidermek için gereken tatlı su hacmi\nşeklinde tanımlanmıştır. Buna göre tekstil fabrikasında kimyasal boyama sonrası oluşan atık su yükü hangisine doğrudan dahil edilir?",
+    "gorsel": null,
+    "siklar": [
+      "Gri Su Ayak İzi",
+      "Mavi Su Ayak İzi",
+      "Yeşil Su Ayak İzi",
+      "Karbon Ayak İzi",
+      "Karasal Ayak İzi"
+    ],
+    "cevap": "Gri Su Ayak İzi",
+    "aciklama": "🧬 Su Ayak İzi Bileşenleri:\n• Mavi: Nehir, göl, kuyudan çekilen su.\n• Yeşil: Yağmur suyu.\n• Gri: Üretim sürecinde kirletilen suyun temiz su standartlarına seyreltilmesi için harcanması gereken sanal su miktarıdır."
+  },
+  {
+    "id": "bio_u6_dr_z10",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Petrol sızıntısı olan deniz kıyılarında petroldeki hidrokarbonları parçalayabilen genetiği güçlendirilmiş bakterilerin ortama verilerek kirliliğin biyolojik yöntemle temizlenmesi işlemine ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "Biyoremediasyon (Biyolojik İyileştirme)",
+      "Biyomagnifikasyon",
+      "Ötrofikasyon",
+      "Denitrifikasyon",
+      "Süksesyon"
+    ],
+    "cevap": "Biyoremediasyon (Biyolojik İyileştirme)",
+    "aciklama": "🧬 Biyoteknoloji & Çevre:\nÇevreye yayılmış zehirli atıkların, ağır metallerin veya petrol kirliliğinin canlı organizmalar (özellikle mikroorganizmalar ve bitkiler) kullanılarak zararsız maddelere dönüştürülmesine 'Biyoremediasyon' denir."
+  },
+  {
+    "id": "bio_u6_dr_z11",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Bir orman ekosisteminde klorofil pigmentine sahip yeşil algler güneş ışığının kırmızı dalga boyunu kullanırken, derin sulardaki kırmızı alglerin fikoeritrin pigmenti sayesinde yeşil ve mavi ışığı soğurarak derinliklerde yaşayabilmesi aşağıdakilerden hangisini kanıtlar?",
+    "gorsel": null,
+    "siklar": [
+      "Işığın dalga boyu ve geçirgenliğinin sucul üreticilerin dikey dağılımını doğrudan belirleyen abiyotik bir sınırlayıcı faktör olduğunu",
+      "Kırmızı alglerin kemosentez yaptığını",
+      "Suda enerji piramidinin ters olduğunu",
+      "Kırmızı alglerin parazit olduğunu",
+      "Mavi ışığın suda hiç ilerleyemediğini"
+    ],
+    "cevap": "Işığın dalga boyu ve geçirgenliğinin sucul üreticilerin dikey dağılımını doğrudan belirleyen abiyotik bir sınırlayıcı faktör olduğunu",
+    "aciklama": "🧬 Işık ve Derinlik:\nKırmızı ışık suda ilk birkaç metrede emilir. Mavi ve yeşil ışık ise en derine kadar iner. Bu yüzden yüzeyde yeşil algler, orta derinlikte kahverengi algler, en derinde ise mavi-yeşil ışığı emebilen kırmızı algler yaşar. Işık dikey zonlaşmanın baş faktörüdür."
+  },
+  {
+    "id": "bio_u6_palme_z01",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Bir popülasyonun büyüme eğrisinde çevre direncinin (besin kıtlığı, salgın hastalık, alan daralması vb.) maksimum seviyeye ulaştığı ve popülasyon büyüme hızının sıfırlandığı evre hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Denge Evresi (Taşıma Kapasitesine Ulaşılan Evre)",
+      "Pozitif artış evresi",
+      "Logaritmik artış evresi",
+      "Kurulma evresi",
+      "Negatif artış evresi"
+    ],
+    "cevap": "Denge Evresi (Taşıma Kapasitesine Ulaşılan Evre)",
+    "aciklama": "🧬 Lojistik Büyüme (S Tipi):\nPopülasyon büyüdükçe çevre direnci artar. Popülasyon o habitatın kaldırabileceği maksimum sınır olan 'Taşıma Kapasitesi'ne ulaştığında doğum ve ölüm eşitlenir, büyüme hızı sıfırlanır ve denge evresine geçilir."
+  },
+  {
+    "id": "bio_u6_palme_z02",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Azot döngüsündeki nitrifikasyon olayında gerçekleşen kimyasal tepkime şöyledir:\n1) NH₃ + O₂ -> NO₂⁻ + Enerji\n2) NO₂⁻ + O₂ -> NO₃⁻ + Enerji\nBu olayları gerçekleştiren Nitrosomonas ve Nitrobacter bakterileri ile ilgili hangisi KESİNLİKLE DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Açığa çıkan kimyasal enerjiyi CO₂ ve H₂O'dan glikoz sentezlemek için kullanırlar.",
+      "Tepkimeler sırasında klorofil pigmentlerini aktifleştirirler.",
+      "Oksijensiz solunum yaparlar.",
+      "Ökaryot hücre yapısındadırlar.",
+      "Heterotrof canlılardır."
+    ],
+    "cevap": "Açığa çıkan kimyasal enerjiyi CO₂ ve H₂O'dan glikoz sentezlemek için kullanırlar.",
+    "aciklama": "🧬 Kemosentezin Tanımı:\nNitrifikasyon bakterileri inorganik madde oksidasyonu ile kimyasal enerji elde ederler. Işık ve klorofil kullanmadan, bu kimyasal enerji ile ATP üretip CO₂'yi indirgeyerek kendi organik besinlerini sentezlerler (Kemosentetik ototrofi)."
+  },
+  {
+    "id": "bio_u6_palme_z03",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Böcekçil bir bitki (örneğin İbrik Otu) ile tam parazit bir bitki (örneğin Canavar Otu) karşılaştırıldığında;\nI. Böcekçil bitki kloroplast bulundurur ve fotosentez yapar.\nII. Tam parazit bitki konaktan hem organik besin hem su çeker.\nIII. Her iki bitki de azot ihtiyacını dış ortamdan hazır organik formda karşılayabilir.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız II"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 İlginç Bitkiler Kıyaslaması:\n• Böcekçil bitki: Kloroplastı vardır, fotosentez yapar; azotu ise yakaladığı böceğin proteinlerini sindirerek alır (I doğru).\n• Tam parazit: Kloroplastı yoktur; emeçleriyle konaktan su ve organik besin çalar (II doğru).\n• İkisi de azotu dışarıdan hazır organik formda alabilmektedir (III doğru)."
+  },
+  {
+    "id": "bio_u6_palme_z04",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Bir ekosistemde yer alan bir besin ağında canlılar arasındaki enerji aktarım verimi %10'dur. Eğer bu besin zincirine yeni bir tüketici basamağı daha eklenirse (zincir uzatılırsa) aşağıdakilerden hangisi gerçekleşir?",
+    "gorsel": null,
+    "siklar": [
+      "En üstteki son tüketiciye ulaşan enerji miktarı daha da azalır ve tepe basamaktaki canlıların biyolojik birikim riski daha da artar.",
+      "Üreticilerin fotosentez hızı anında sıfırlanır.",
+      "Besin zincirinde toplam enerji kaybı azalır.",
+      "Piramidin biyokütlesi tersine döner.",
+      "Tüm tüketiciler otçul hale gelir."
+    ],
+    "cevap": "En üstteki son tüketiciye ulaşan enerji miktarı daha da azalır ve tepe basamaktaki canlıların biyolojik birikim riski daha da artar.",
+    "aciklama": "🧬 Zincir Uzunluğu ve Enerji:\nHer basamakta enerjinin %90'ı kaybolduğu için zincir uzadıkça tepeye kalan enerji kırıntı düzeyine iner. Bu yüzden doğada besin zincirleri genellikle 4-5 basamaktan uzun olamaz. Aynı zamanda her basamak zehri katladığı için biyolojik birikim zirveye çıkar."
+  },
+  {
+    "id": "bio_u6_palme_z05",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Bir yangın felaketi sonrasında orman örtüsü tamamen yanmış ancak toprak tabakası ve tohum bankası sağlam kalmıştır. Birkaç yıl içinde bu alanda önce otlar, sonra çalılar ve sonunda tekrar meşe-çam ormanı gelişmiştir.\nBu sürecin adı nedir?",
+    "gorsel": null,
+    "siklar": [
+      "İkincil Süksesyon (Sekonder Süksesyon)",
+      "Birincil Süksesyon (Primer Süksesyon)",
+      "Ötrofikasyon",
+      "Biyoremediasyon",
+      "Amensalizm"
+    ],
+    "cevap": "İkincil Süksesyon (Sekonder Süksesyon)",
+    "aciklama": "🧬 İkincil Süksesyon Ayrımı:\nToprak tabakası yok olmamışsa (yangın, aşırı otlatma veya tarım terk edildikten sonra) gerçekleşen sıralı yenilenme İKİNCİL süksesyondur. Toprak sıfırdan oluşmak zorunda olmadığı için birincil süksesyondan çok daha hızlı tamamlanır."
+  },
+  {
+    "id": "bio_u6_palme_z06",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Karasal bir ekosistemde 'A -> B -> C -> D' şeklinde bir besin zinciri bulunmaktadır. Ayrıştırıcı canlılar bu canlıların tümüyle etkileşim halindedir.\nBuna göre biyokütlesi EN FAZLA olan canlı (X) ile dokularında zehir birikimi EN FAZLA olan canlı (Y) hangisinde doğru eşleştirilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "X: A (Üretici), Y: D (Son Tüketici)",
+      "X: D (Son Tüketici), Y: A (Üretici)",
+      "X: B (Otçul), Y: C (Etçil)",
+      "X: C (Etçil), Y: B (Otçul)",
+      "X: Ayrıştırıcı, Y: A (Üretici)"
+    ],
+    "cevap": "X: A (Üretici), Y: D (Son Tüketici)",
+    "aciklama": "🧬 Piramit Kuralı:\n• Biyokütlesi en büyük olan: Piramidin tabanındaki ÜRETİCİDİR (A).\n• Zehir birikimi en fazla olan: Piramidin tepesindeki SON TÜKETİCİDİR (D)."
+  },
+  {
+    "id": "bio_u6_palme_z07",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Bir ekosistemde iki farklı kuş türü aynı ağaç üzerinde yaşamakta fakat biri ağacın üst dallarındaki böceklerle, diğeri ağacın gövdesindeki kabuk böcekleriyle beslenmektedir.\nBu durum ekolojide hangi kavramla açıklanır?",
+    "gorsel": null,
+    "siklar": [
+      "Kaynak Paylaşımı (Niş farklılaşması ile rekabetin azaltılması)",
+      "Rekabette elenme",
+      "Parazitizm",
+      "Sera etkisi",
+      "Biyolojik birikim"
+    ],
+    "cevap": "Kaynak Paylaşımı (Niş farklılaşması ile rekabetin azaltılması)",
+    "aciklama": "🧬 Kaynak Paylaşımı (Resource Partitioning):\nİki benzer tür aynı habitatta yaşarken avlanma bölgelerini veya saatlerini değiştirerek ekolojik nişlerini farklılaştırırlar. Bu sayede şiddetli rekabetten kaçınarak birlikte yaşayabilirler."
+  },
+  {
+    "id": "bio_u6_palme_z08",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Atmosferdeki serbest azot gazının (N₂) doğrudan organik besin zincirine katılmasını sağlayan biyolojik fiksasyon olayını aşağıdaki organizmalardan hangisi TEK BAŞINA gerçekleştirebilir?",
+    "gorsel": null,
+    "siklar": [
+      "Siyanobakteriler ve Azotobacter",
+      "Mısır ve Buğday",
+      "Şapkalı mantarlar",
+      "Otçul memeliler",
+      "Yeşil algler"
+    ],
+    "cevap": "Siyanobakteriler ve Azotobacter",
+    "aciklama": "🧬 Biyolojik Azot Fiksasyonu:\nBitkiler ve hayvanlar N₂ gazını doğrudan ASLA bağlayamaz! Havadaki N₂ gazını doğrudan bağlayabilen enzimlere (nitrogenaz) yalnızca bazı prokaryotlar (Rhizobium, toprakta serbest yaşayan Azotobacter ve suda yaşayan Siyanobakteriler) sahiptir."
+  },
+  {
+    "id": "bio_u6_palme_z09",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Bir tatlı su balığının tuzlu suya konulduğunda osmoregülasyon yapamayarak ölmesi, bu balığın tuzluluk faktörü bakımından hangi özelliğe sahip olduğunu gösterir?",
+    "gorsel": null,
+    "siklar": [
+      "Tuzluluk değişimine karşı ekolojik toleransının (hoşgörüsünün) çok dar (stenohalin) olduğunu",
+      "Ekolojik toleransının aşırı geniş olduğunu",
+      "Saprofit beslendiğini",
+      "Kemosentez yapabildiğini",
+      "Biyokütlesinin çok büyük olduğunu"
+    ],
+    "cevap": "Tuzluluk değişimine karşı ekolojik toleransının (hoşgörüsünün) çok dar (stenohalin) olduğunu",
+    "aciklama": "🧬 Ekolojik Tolerans Terimleri:\n• Stenohalin (Dar toleranslı): Tuzluluk değişimlerine dayanamayan canlıdır (tatlı su balığı).\n• Euryhalin (Geniş toleranslı): Somon veya yılan balığı gibi hem tatlı hem tuzlu suda yaşayabilen canlıdır."
+  },
+  {
+    "id": "bio_u6_palme_z10",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Karbon döngüsünde yeryüzündeki kireç taşı (CaCO₃) kayalarının aşınması ve deniz tabanındaki tortullaşma süreçleri düşünüldüğünde, karbonun EN UZUN SÜRE DEPOLANDIĞI en büyük rezervuar aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Yerkabuğundaki kireç taşları ve okyanus çökeltileri",
+      "Atmosferdeki karbondioksit gazı",
+      "Kara hayvanlarının biyokütlesi",
+      "Topraktaki mantarlar",
+      "Nehir suları"
+    ],
+    "cevap": "Yerkabuğundaki kireç taşları ve okyanus çökeltileri",
+    "aciklama": "🧬 Karbon Jeolojisi:\nAtmosferdeki ve canlılardaki karbon toplam karbonun sadece küçük bir kısmıdır. Yeryüzündeki karbonun devasa çoğunluğu milyonlarca yıl boyunca litosferde (kireç taşları, fosil yakıtlar ve okyanus tabanı çökeltileri) hapsedilmiştir."
+  },
+  {
+    "id": "bio_u6_palme_z11",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "Zor",
+    "soru": "Bir ekosistemde kilit taşı türün ortamdan çıkarılması sonucunda besin ağında trofik basamaklar boyunca görülen zincirleme çöküş etkisine ekolojide ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "Trofik Kaskat (Trophic Cascade)",
+      "Ötrofikasyon",
+      "Sera etkisi",
+      "Pütrifikasyon",
+      "Biyoremediasyon"
+    ],
+    "cevap": "Trofik Kaskat (Trophic Cascade)",
+    "aciklama": "🧬 Trofik Kaskat (Şelale Etkisi):\nTepe yırtıcının (örneğin kurdun) ormandan çıkarılmasıyla geyiklerin aşırı çoğalması, orman fidanlarını tüketmesi, erozyonun artması ve nehir yataklarının değişmesine kadar uzanan zincirleme ekolojik etkiye 'trofik kaskat' denir."
+  },
+  {
+    "id": "bio_u6_dr_osym01",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Azot döngüsünü özetleyen aşağıdaki şemada numaralandırılmış basamaklar verilmiştir:\nI. Organik atıklar -> Amonyak (NH₃)\nII. Amonyak (NH₃) -> Nitrit (NO₂⁻)\nIII. Nitrit (NO₂⁻) -> Nitrat (NO₃⁻)\nIV. Nitrat (NO₃⁻) -> Atmosferik Azot Gazı (N₂)\nBuna göre kemosentez yaparak inorganik maddelerden organik besin sentezleyen canlılar hangi numaralı basamaklarda görev alır?",
+    "gorsel": null,
+    "siklar": [
+      "II ve III",
+      "Yalnız I",
+      "I ve II",
+      "III ve IV",
+      "I, II ve III"
+    ],
+    "cevap": "II ve III",
+    "aciklama": "⭐ ÖSYM'nin En Çok Sorduğu Azot Sorusu:\n• I. Basamak: Saprofitler (Ayrıştırıcılar - heterotrof).\n• II ve III. Basamaklar: NİTRİFİKASYON (Nitrosomonas ve Nitrobacter kemosentetik ototroflardır).\n• IV. Basamak: Denitrifikasyon (heterotrof anaerobik bakteriler).\nDolayısıyla kemosentez yapanlar II ve III'tür."
+  },
+  {
+    "id": "bio_u6_dr_osym02",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir su ekosisteminde yer alan 'Fitoplankton -> Zooplankton -> Küçük Balık -> Büyük Balık -> Balık Kartalı' besin zincirinde yer alan canlıların dokularındaki pestisit (tarım zehri) yoğunluğunu gösteren sütun grafiği incelenmektedir.\nBuna göre grafikte pestisit yoğunluğunun EN YÜKSEK olduğu canlı grubu hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Balık Kartalı (Son Tüketici)",
+      "Fitoplankton (Üretici)",
+      "Zooplankton (Birincil Tüketici)",
+      "Küçük Balık (İkincil Tüketici)",
+      "Büyük Balık (Üçüncül Tüketici)"
+    ],
+    "cevap": "Balık Kartalı (Son Tüketici)",
+    "aciklama": "⭐ Biyolojik Birikim Kuralı:\nZehirli kimyasallar trofik basamaklarda yukarı çıkıldıkça biyolojik birikime (biyomagnifikasyon) uğrar. En tepedeki yırtıcı olan Balık Kartalı en yüksek zehir konsantrasyonuna sahiptir."
+  },
+  {
+    "id": "bio_u6_dr_osym03",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdaki tabloda canlılar arasındaki bazı simbiyotik birliktelikler ve tarafların bu birliktelikten etkilenme durumları verilmiştir:\n- K ilişkisi: (+ / +)\n- L ilişkisi: (+ / 0)\n- M ilişkisi: (+ / -)\n- N ilişkisi: (0 / -)\nBuna göre K, L, M, N ilişkilerinin isimleri aşağıdakilerin hangisinde EKSİKSİZ ve DOĞRU verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "K: Mutualizm, L: Kommensalizm, M: Parazitizm, N: Amensalizm",
+      "K: Kommensalizm, L: Mutualizm, M: Parazitizm, N: Rekabet",
+      "K: Mutualizm, L: Parazitizm, M: Kommensalizm, N: Amensalizm",
+      "K: Amensalizm, L: Mutualizm, M: Parazitizm, N: Kommensalizm",
+      "K: Parazitizm, L: Kommensalizm, M: Mutualizm, N: Amensalizm"
+    ],
+    "cevap": "K: Mutualizm, L: Kommensalizm, M: Parazitizm, N: Amensalizm",
+    "aciklama": "🧬 Simbiyoz Tablosu:\n• (+ / +): Mutualizm (Kazan - Kazan)\n• (+ / 0): Kommensalizm (Biri kazanır, diğeri nötr)\n• (+ / -): Parazitizm (Biri kazanır, diğeri kaybeder)\n• (0 / -): Amensalizm (Biri nötr, diğeri kaybeder)."
+  },
+  {
+    "id": "bio_u6_dr_osym04",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir göl kenarında kurulan sanayi tesisi sonrasında göl ekosisteminde meydana gelen değişimleri araştıran bir çevre biyoloğu;\nI. Dip çamurundaki organik madde miktarının aşırı arttığını,\nII. Su yüzeyinin tek hücreli yeşil alglerle kaplandığını,\nIII. Göldeki alabalık ve sazan türlerinin topluca öldüğünü\nraporlamıştır. Bu biyoloğun incelediği çevre sorunu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Ötrofikasyon",
+      "Asit yağmurları",
+      "Sera etkisi",
+      "Ozon tabakası delinmesi",
+      "Erozyon"
+    ],
+    "cevap": "Ötrofikasyon",
+    "aciklama": "⭐ ÖSYM Vaka Analizi:\nAşırı azot ve fosfor karışımı -> alg patlaması -> dipte organik madde artışı ve oksijen çöküşü -> balık ölümleri. Bu klasik senaryo 'Ötrofikasyon'dur."
+  },
+  {
+    "id": "bio_u6_dr_osym05",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir ekosistemde 'Bitki -> Çekirge -> Fare -> Yılan -> Kartal' besin zinciri yer almaktadır. Yılan popülasyonuna uygulanan aşırı avcılık nedeniyle yılan sayısı aniden dibe vurmuştur.\nBuna göre ekosistemdeki diğer canlıların sayısındaki İLK DEĞİŞİMLER hangisinde doğru eşleştirilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "Fare sayısı ARTAR, Kartal sayısı AZALIR.",
+      "Fare sayısı AZALIR, Kartal sayısı ARTAR.",
+      "Çekirge sayısı ARTAR, Bitki sayısı ARTAR.",
+      "Kartal sayısı ARTAR, Fare sayısı DEĞİŞMEZ.",
+      "Tüm popülasyonlar aynı anda yok olur."
+    ],
+    "cevap": "Fare sayısı ARTAR, Kartal sayısı AZALIR.",
+    "aciklama": "🧬 Besin Zinciri Kaskatı:\nYılanlar farenin avcısıdır. Yılan azalınca fareler üzerindeki baskı kalkar ve FARE SAYISI ARTAR. Kartallar ise yılanla beslendiği için yılan azalınca aç kalır ve KARTAL SAYISI AZALIR."
+  },
+  {
+    "id": "bio_u6_dr_osym06",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir insanın bireysel 'Karbon Ayak İzi'ni küçültmek ve küresel ısınmaya olan olumsuz etkisini azaltmak için aşağıdakilerden hangisi ETKİLİ BİR ÖNLEM DEĞİLDİR?",
+    "gorsel": null,
+    "siklar": [
+      "Kişisel araçla seyahat oranını artırmak ve fosil yakıt tüketimini özendirmek",
+      "Toplu taşıma veya bisiklet kullanımını tercih etmek",
+      "Yerel ve mevsiminde üretilen gıdaları tüketmek",
+      "Evlerde ısı yalıtımı yaparak enerji israfını önlemek",
+      "Güneş ve rüzgar gibi yenilenebilir enerji kaynaklarına yönelmek"
+    ],
+    "cevap": "Kişisel araçla seyahat oranını artırmak ve fosil yakıt tüketimini özendirmek",
+    "aciklama": "🧬 Karbon Ayak İzi Azaltma:\nBireysel benzinli/dizel araç kullanımının artırılması atmosfere salınan CO₂ miktarını katlar ve karbon ayak izini büyütür (küçültmez!). Dolayısıyla A seçeneği tam tersi bir etkidir."
+  },
+  {
+    "id": "bio_u6_dr_osym07",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir besin piramidinde üreticilerden son tüketicilere doğru gidildikçe meydana gelen değişimlerle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Biyolojik birikim (zehir miktarı) yukarı çıkıldıkça azalır.",
+      "Aktarılan kullanılabilir enerji miktarı yukarı çıkıldıkça azalır.",
+      "Toplam biyokütle (biyomas) tabandan tavana doğru azalır.",
+      "Birey sayısı genellikle yukarı çıkıldıkça azalır.",
+      "Her trofik düzeyde enerjinin büyük kısmı çevreye ısı olarak kaybedilir."
+    ],
+    "cevap": "Biyolojik birikim (zehir miktarı) yukarı çıkıldıkça azalır.",
+    "aciklama": "⭐ ÖSYM'nin En Klasik Sorusu:\nBiyolojik birikim (zehir miktarı) yukarı çıkıldıkça AZALMAZ, tam tersine KATLANARAK ARTAR! Diğer tüm öncüller besin piramidinin temel özellikleridir."
+  },
+  {
+    "id": "bio_u6_dr_osym08",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir ekosistemde 'su samuru' popülasyonu aşırı avlanma sonucu tükendiğinde, su samurunun avladığı deniz kestanelerinin aşırı çoğalarak üretici su yosunu (kelp) ormanlarını tamamen yok ettiği, bunun sonucunda yüzlerce balık ve omurgasız türünün bölgeyi terk ettiği saptanmıştır.\nBuna göre su samuru bu ekosistemde hangi ekolojik role sahiptir?",
+    "gorsel": null,
+    "siklar": [
+      "Kilit Taşı Tür",
+      "İstilacı Tür",
+      "Saprofit Tür",
+      "Öncü Tür",
+      "Endemik Bitki"
+    ],
+    "cevap": "Kilit Taşı Tür",
+    "aciklama": "🧬 Su Samuru Örneği (Ders Kitabı Klasiği):\nSu samuru deniz kestanelerini kontrol altında tutarak kelp ormanlarını korur. Samur yok olunca kestane patlar, orman biter ve tüm ekosistem çöker. Biyokütlesine oranla etkisi devasa olan bu türe 'Kilit Taşı Tür' denir."
+  },
+  {
+    "id": "bio_u6_dr_osym09",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Karasal bir ekosistemde azot döngüsü sırasında topraktaki inorganik nitrat tuzlarının (NO₃⁻) doğrudan üretici bitkiler tarafından alınarak aşağıdaki organik moleküllerden hangisinin sentezinde kullanılması BEKLENMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "Trigliserit (Nötral Yağ)",
+      "Amino asit",
+      "Nükleotit (DNA / RNA yapı taşı)",
+      "Klorofil pigmenti",
+      "Azotlu organik baz (Adenin)"
+    ],
+    "cevap": "Trigliserit (Nötral Yağ)",
+    "aciklama": "🧬 Biyokimya & Ekoloji Bağlantısı:\nBitkiler azotu yapısında AZOT (N) atomu bulunan organik moleküllerin sentezinde kullanır:\n• Amino asit: C, H, O, N vardır.\n• Nükleotit ve Bazlar: C, H, O, N vardır.\n• Klorofil: C, H, O, N, Mg vardır.\n• Nötral yağ (Trigliserit): SADECE C, H ve O atomlarından oluşur, yapısında azot bulunmaz!"
+  },
+  {
+    "id": "bio_u6_dr_osym10",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir ekosistemde iki komşu komünite arasındaki geçiş kuşağı olan 'ekoton' bölgesi ile ilgili;\nI. Sınır komünitelerin her ikisine ait türleri barındırabildiği için tür çeşitliliği fazladır.\nII. Çevre koşulları değişken olduğu için burada yaşayan canlıların tolerans aralığı geniştir.\nIII. Her bir türe ait birey sayısı ormanın veya gölün iç kısımlarına göre genellikle daha azdır.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "⭐ ÖSYM'nin Ekoton Sorusu:\nEkoton geçiş bölgesidir. 1) Tür çeşitliliği fazladır. 2) Bireylerin çevre toleransı geniştir. 3) Dar alan olduğu için tür başına düşen birey sayısı azdır. Öncüllerin üçü de ekotonun karakteristik özellikleridir."
+  },
+  {
+    "id": "bio_u6_dr_osym11",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Küresel iklim değişikliğinin etkileri düşünüldüğünde aşağıdakilerden hangisi bu sürecin DOĞRUDAN SONUÇLARI arasında YER ALMAZ?",
+    "gorsel": null,
+    "siklar": [
+      "Güneşten gelen zararlı ultraviyole (UV) ışınlarının uzaya geri yansımasının tamamen engellenmesi",
+      "Kutup buzullarının erimesi ve okyanus su seviyelerinin yükselmesi",
+      "Aşırı kuraklık, orman yangınları ve sel gibi uç hava olaylarının sıklığının artması",
+      "Okyanus sularının ısınması ve mercan resiflerinin beyazlayarak ölmesi",
+      "Tarımsal üretim alanlarının daralması ve gıda güvenliğinin tehlikeye girmesi"
+    ],
+    "cevap": "Güneşten gelen zararlı ultraviyole (UV) ışınlarının uzaya geri yansımasının tamamen engellenmesi",
+    "aciklama": "🧬 İklim & Ozon Ayrımı:\nSera etkisi kızılötesi (ısı) ışınlarının tutulmasıyla ilgilidir, ultraviyole ışınlarının soğurulması ise ozon tabakası ile ilgilidir. UV ışınlarının yansımasıyla küresel ısınma doğrudan ilişkili değildir; diğer seçenekler küresel ısınmanın kanıtlanmış yıkıcı sonuçlarıdır."
+  },
+  {
+    "id": "bio_u6_palme_osym01",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Karasal bir besin zincirinde 'Buğday -> Tarla Faresi -> Tilki -> Aslan' canlıları yer almaktadır. Ayrıştırıcı bakteriler bu canlıların tamamıyla ilişkilidir.\nBu ekosistemde 1. Trofik Düzeyde yer alan canlı ile 3. Trofik Düzeyde yer alan canlı aşağıdakilerin hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "1. Trofik Düzey: Buğday, 3. Trofik Düzey: Tilki",
+      "1. Trofik Düzey: Tarla Faresi, 3. Trofik Düzey: Aslan",
+      "1. Trofik Düzey: Buğday, 3. Trofik Düzey: Tarla Faresi",
+      "1. Trofik Düzey: Ayrıştırıcı, 3. Trofik Düzey: Tilki",
+      "1. Trofik Düzey: Buğday, 3. Trofik Düzey: Aslan"
+    ],
+    "cevap": "1. Trofik Düzey: Buğday, 3. Trofik Düzey: Tilki",
+    "aciklama": "🧬 Trofik Düzey Sayımı:\n• 1. Trofik düzey: Buğday (Üretici)\n• 2. Trofik düzey: Tarla faresi (1. tüketici)\n• 3. Trofik düzey: Tilki (2. tüketici)\n• 4. Trofik düzey: Aslan (3. tüketici).\nCevap Buğday ve Tilki'dir."
+  },
+  {
+    "id": "bio_u6_palme_osym02",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir ekosistemde yaşayan avcı Vaşak ve avı olan Kar Tavşanı popülasyonlarının 50 yıllık birey sayısı değişim grafiği incelenmiştir.\nBu grafikle ilgili;\nI. Tavşan sayısının arttığı dönemleri kısa bir süre sonra vaşak sayısının artışı takip eder.\nII. Vaşak sayısının maksimuma ulaştığı dönemlerde aşırı avlanma nedeniyle tavşan sayısı hızla düşüşe geçer.\nIII. Vaşak popülasyonunun ortalama birey sayısı tavşan popülasyonundan daima daha fazladır.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "🧬 Av-Avcı Grafiği Analizi:\n• Avcı (vaşak) besin buldukça ürer, avını takip eder (I doğru).\n• Vaşak zirve yapınca tavşanları tüketir, tavşan çöker (II doğru).\n• Besin piramidi gereği avcı sayısı av sayısından daima DAHA AZDIR (asla daha fazla olamaz! III yanlıştır)."
+  },
+  {
+    "id": "bio_u6_palme_osym03",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir bitki örtüsünün yangınla tamamen yok olduğu bir Akdeniz kızılçam ormanında, topraktaki tohumların çimlenmesiyle zamanla makilerin ve çamların yeniden alana hakim olması sürecinde;\nI. Olay bir ikincil (sekonder) süksesyondur.\nII. Sürecin sonunda kararlı ve dengeli bir klimaks komüniteye ulaşılır.\nIII. Süreç boyunca ekosistemin toplam biyokütlesi sürekli azalır.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "🧬 Sekonder Süksesyon:\nToprak sağlam kaldığı için yangın sonrası yenilenme ikincil süksesyondur (I doğru). Kararlı ve dengeli son aşamaya 'klimaks' denir (II doğru). Süreç ilerledikçe otlardan ağaçlara geçildiği için biyokütle sürekli ARTAR (III yanlıştır)."
+  },
+  {
+    "id": "bio_u6_palme_osym04",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Biyolojik çeşitliliğin korunmasında uygulanan 'İn-situ Koruma' ile 'Ex-situ Koruma' yöntemleri karşılaştırıldığında aşağıdakilerden hangisi EX-SİTU korumaya örnektir?",
+    "gorsel": null,
+    "siklar": [
+      "Nesli tükenmekte olan bir orkide türünün tohumlarının steril tohum ve gen bankalarında dondurularak saklanması",
+      "Kuşcenneti Milli Parkı oluşturularak pelikanların doğal göllerinde korunması",
+      "Köprülü Kanyon Tabiat Parkı'nda endemik bitkilerin doğal habitatında tel örgülerle korunması",
+      "Bozkır ekosisteminin doğal otlatma alanlarında korunması",
+      "Deniz kaplumbağalarının yumurtlama kumsallarının doğal ortamında koruma altına alınması"
+    ],
+    "cevap": "Nesli tükenmekte olan bir orkide türünün tohumlarının steril tohum ve gen bankalarında dondurularak saklanması",
+    "aciklama": "🧬 İn-situ vs Ex-situ:\n• İn-situ: Kendi evinde / doğal alanında koruma (Milli parklar, kumsallar vb.).\n• Ex-situ: Yapay ortamda, habitatı dışında koruma (Gen/tohum bankaları, hayvanat bahçeleri, botanik parkları)."
+  },
+  {
+    "id": "bio_u6_palme_osym05",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir ekosistemde ayrıştırıcı organizmaların (saprofitler) tümünün bir antibiyotik salgınıyla yok olduğunu varsayarsak, ekosistemde en kısa sürede aşağıdakilerden hangisinin gerçekleşmesi KESİNLİKLE BEKLENİR?",
+    "gorsel": null,
+    "siklar": [
+      "Azot döngüsünün durması, toprakta inorganik mineral kıtlığı başlaması ve buna bağlı olarak üretici bitkilerin hızla ölmesi",
+      "Topraktaki nitrat tuzlarının sonsuza kadar artması",
+      "Atmosferdeki oksijen miktarının iki katına çıkması",
+      "Tüketicilerin fotosentez yapmaya başlaması",
+      "Besin piramidinin basamak sayısının artması"
+    ],
+    "cevap": "Azot döngüsünün durması, toprakta inorganik mineral kıtlığı başlaması ve buna bağlı olarak üretici bitkilerin hızla ölmesi",
+    "aciklama": "⭐ Ayrıştırıcıların Yok Oluşu Senaryosu:\nSaprofitler olmadan protein atıkları amonyağa çevrilemez. Amonyak olmayınca nitrifikasyon durur, nitrat tükenir. Mineral bulamayan bitkiler kurur ve tüm besin zinciri çöker."
+  },
+  {
+    "id": "bio_u6_palme_osym06",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir göl ekosisteminde aşırı sanayi kirliliği sonucu gölün pH değerinin 7.2'den 4.5'e (asidik) düştüğü ölçülmüştür.\nBu asitleşme göldeki canlıları nasıl etkiler?",
+    "gorsel": null,
+    "siklar": [
+      "Hücre zarındaki taşıyıcı proteinlerin ve enzimlerin yapısını bozarak canlıların biyokimyasal reaksiyonlarını durdurur ve kitlesel ölümlere yol açar.",
+      "Fotosentez hızını 10 katına çıkarır.",
+      "Balıkların solungaçlarını kalınlaştırarak onları güçlendirir.",
+      "Göldeki suyun buharlaşmasını tamamen engeller.",
+      "Ayrıştırıcıların sayısını sıfıra indirip gölü kristal berraklığına kavuşturur."
+    ],
+    "cevap": "Hücre zarındaki taşıyıcı proteinlerin ve enzimlerin yapısını bozarak canlıların biyokimyasal reaksiyonlarını durdurur ve kitlesel ölümlere yol açar.",
+    "aciklama": "🧬 pH ve Canlı Yaşamı:\nEnzimler ve hücre zarı proteinleri belirli bir dar pH aralığında çalışır. pH 4.5 gibi aşırı asidik değerlere indiğinde proteinlerin üçüncül yapısı denatüre olur, hücre zarı geçirgenliği çöker ve su canlıları ölür."
+  },
+  {
+    "id": "bio_u6_palme_osym07",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Yarı parazit bir bitki olan 'ökse otu' ile konak ağaç arasındaki ilişki incelendiğinde;\nI. Ökse otu emeçlerini konak bitkinin odun borularına (ksilem) uzatır.\nII. Konak bitki bu ilişkiden zarar görürken ökse otu fayda sağlar (+ / -).\nIII. Ökse otunun yaprakları klorofilsiz ve beyaz renklidir.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "🧬 Ökse Otu Gerçekleri:\n• Ökse otu yarı parazittir; yeşil yaprakları ve klorofili vardır, fotosentez yapar (III kesinlikle yanlıştır).\n• Kökü olmadığı için emeçlerini odun borularına (ksilem) uzatır ve su/mineral çalar (I doğru).\n• Konak ağaca zarar verirken kendisi fayda görür (+ / -) (II doğru)."
+  },
+  {
+    "id": "bio_u6_palme_osym08",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdaki canlı türlerinden hangisi ekosistemdeki besin piramidinde üreticilerden tüketicilere doğru gerçekleşen enerji akışının DOĞRUDAN BAŞLANGIÇ NOKTASIDIR?",
+    "gorsel": null,
+    "siklar": [
+      "Güneş enerjisini kimyasal bağ enerjisine çeviren fotoototrof üreticiler",
+      "Otçul böcekler",
+      "Toprak solucanları",
+      "Etçil yırtıcılar",
+      "Ayrıştırıcı bakteriler"
+    ],
+    "cevap": "Güneş enerjisini kimyasal bağ enerjisine çeviren fotoototrof üreticiler",
+    "aciklama": "🧬 Enerji Akışının Kaynağı:\nDünyadaki enerjinin ana kaynağı güneştir. Güneş ışığını tutup fotosentezle organik besinlerin kimyasal bağ enerjisine dönüştüren ve besin zincirine sokan ilk basamak FOTOOTOTROF ÜRETİCİLERDİR."
+  },
+  {
+    "id": "bio_u6_palme_osym09",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "6. Ekosistem Ekolojisi ve Çevre",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir coğrafi bölgede geniş yapraklı ormanların kesilerek yerine tek tip tarım ürünü (monokültür tarım) ekilmesi durumunda ekosistemde aşağıdakilerden hangisinin gerçekleşmesi KESİNLİKLE BEKLENİR?",
+    "gorsel": null,
+    "siklar": [
+      "Bölgedeki tür çeşitliliğinin ve genetik varyasyonun dramatik biçimde azalması, ekosistemin salgın hastalıklara karşı direncini kaybetmesi",
+      "Ekosistemdeki hayvan popülasyonlarının iki katına çıkması",
+      "Toprağın su tutma kapasitesinin maksimuma ulaşması",
+      "Tüm ayrıştırıcıların yok olması",
+      "Besin zincirlerinin uzaması"
+    ],
+    "cevap": "Bölgedeki tür çeşitliliğinin ve genetik varyasyonun dramatik biçimde azalması, ekosistemin salgın hastalıklara karşı direncini kaybetmesi",
+    "aciklama": "🧬 Monokültürün Zararı:\nDoğal orman yüzlerce farklı türü barındırır. Ormanı yok edip sadece tek bir ürün (örneğin mısır) ekilirse (monokültür), biyoçeşitlilik çöker. O ürüne zarar veren tek bir böcek veya mantar salgını tüm tarlayı anında yok edebilir; ekosistemin direnci sıfırlanır."
+  }
+]

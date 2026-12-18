@@ -1,0 +1,2365 @@
+[
+  {
+    "id": "kim_02_orb_001",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki bilim insanlarından hangisinin adıyla anılan bir atom modeli yoktur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Thomson",
+      "B) Dalton",
+      "C) Chadwick",
+      "D) Bohr",
+      "E) Rutherford"
+    ],
+    "cevap": "C) Chadwick",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Atom modellerinin tarihsel gelişiminde sırasıyla Dalton, Thomson, Rutherford ve Bohr kendi adlarıyla anılan atom modellerini ortaya koymuştur.\n2) James Chadwick ise 1932 yılında atom çekirdeğindeki yüksüz tanecik olan nötronu keşfetmiştir; ancak kendi adıyla anılan bir atom modeli yoktur.\n3) Bu nedenle doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_02_orb_002",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Atomlarla ilgili,\n• Atom parçalanamaz, içi dolu küredir.\n• Aynı cins elementlerin atomları birbirleriyle tamamen aynıdır.\n• Maddenin en küçük yapı taşı atomdur.\nyukarıdaki modeli öneren bilim insanı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Thomson",
+      "B) Dalton",
+      "C) Rutherford",
+      "D) Bohr",
+      "E) Millikan"
+    ],
+    "cevap": "B) Dalton",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk bilimsel atom modelini 1803 yılında John Dalton önermiştir.\n2) Dalton'a göre atomlar maddenin en küçük yapı taşıdır, içi dolu sert kürelerdir, bölünemezler ve aynı elementin tüm atomları kütle ve özellik bakımından tamamen özdeştir.\n3) Verilen öncüller Dalton atom modelini tanımladığı için doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_02_orb_003",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Thomson atom modeli ile ilgili, aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Üzümlü kek modeli olarak bilinir.",
+      "B) Nötr bir atomda (+) yüklerin sayısı (-) yüklerin sayısına eşittir.",
+      "C) Atomda, yüklü taneciklerin bulunduğunu ilk olarak söyleyen modeldir.",
+      "D) Atomun kütlesini proton ve nötronlar oluşturur.",
+      "E) Elektronların kütlesi ihmal edilecek kadar küçüktür."
+    ],
+    "cevap": "D) Atomun kütlesini proton ve nötronlar oluşturur.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Thomson atom modeli, pozitif yüklü bir küre içerisine negatif yüklü elektronların gömülü olduğu 'üzümlü kek' modeli olarak bilinir (A, B, C ve E şıkları doğrudur).\n2) Ancak Thomson atom modelinin ortaya atıldığı dönemde nötron henüz keşfedilmemişti (nötronu 1932'de Chadwick keşfetmiştir).\n3) Thomson atomun kütlesinin pozitif yüklerden oluştuğunu düşünmüştür; dolayısıyla 'proton ve nötronlar oluşturur' ifadesi Thomson modeli için yanlıştır."
+  },
+  {
+    "id": "kim_02_orb_004",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Rutherford, Thomson atom modelini desteklemek için altın levha deneyini yapmıştır. Ancak beklediği sonuçları alamamıştır.\nBu deney sonuçlarına göre,\nI. Atomdaki pozitif yükün tamamı çekirdek denilen küçük bir hacimde toplanmıştır.\nII. Elektronlar, çekirdek etrafında yörünge adı verilen katmanlarda bulunur.\nIII. Atomun büyük bir kısmı boşluktur.\nyargılarından hangilerine ulaşmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Rutherford, ince altın levhaya alfa tanecikleri gönderdiğinde taneciklerin büyük çoğunluğunun sapmadan geçtiğini görerek atomun büyük kısmının boşluk olduğu sonucuna ulaşmıştır (III doğru).\n2) Çok az sayıda taneciğin geri sekmesi ise pozitif yükün tamamının 'çekirdek' adı verilen çok küçük bir hacimde toplandığını göstermiştir (I doğru).\n3) Elektronların belirli enerji katmanlarında (yörüngelerde) bulunduğunu açıklayan bilim insanı Rutherford değil, Bohr'dur (II yanlış).\n4) Dolayısıyla doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_02_orb_005",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Bohr atom modeli ile ilgili,\nI. Elektronlar çekirdek etrafında dairesel yörüngelerde dolanır.\nII. Çekirdeğe yakın olan elektronun enerjisi daha düşüktür.\nIII. Elektronlar çekirdekten uzakta bulunan yörüngeleri tercih eder.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bohr atom modeline göre elektronlar çekirdek çevresinde belirli enerjili dairesel yörüngelerde (katmanlarda) hareket eder (I doğru).\n2) Çekirdeğe en yakın yörüngenin enerjisi en düşüktür ve çekirdekten uzaklaştıkça yörüngelerin enerjisi artar (II doğru).\n3) Temel haldeki bir atomda elektronlar en kararlı durum olan düşük enerjili, yani çekirdeğe en yakın yörüngeleri tercih eder (III yanlış).\n4) Bu nedenle doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_02_orb_006",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Dalton atom teorisine göre,\nI. Maddenin en küçük yapı taşı atomdur.\nII. Atomlar parçalanamaz.\nIII. Bir bileşiği oluşturan elementler belirli oranda birleşir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Dalton atom teorisi şu temel varsayımlara dayanır: Maddenin en küçük yapı taşı atomdur (I doğru) ve atomlar bölünemez/parçalanamaz (II doğru).\n2) Farklı element atomları belirli ve sabit tam sayılı oranlarda bir araya gelerek bileşikleri oluşturur (III doğru).\n3) Günümüzde atomun parçalanabildiği bilinse de soru 'Dalton atom teorisine göre' diye sorduğu için üç ifade de doğrudur."
+  },
+  {
+    "id": "kim_02_orb_007",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Günümüzde kabul görmüş son atom modeli olan elektron bulutu modeli ile ilgili,\nI. Kuantum modeli olarak da adlandırılır.\nII. Elektronların bulunma olasılığının yüksek olduğu bölgelere orbital denir.\nIII. Elektronlar çok küçük ve hızlı oldukları için yerleri tam olarak belirlenemez.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Modern atom teorisi, diğer adıyla elektron bulutu modeli veya kuantum modeli olarak bilinir (I doğru).\n2) Heisenberg belirsizlik ilkesine göre elektronlar çok küçük ve çok hızlı olduklarından aynı anda hem yerleri hem hızları kesin olarak saptanamaz (III doğru).\n3) Bu nedenle elektronların dairesel yörüngeler yerine bulunma olasılığının yüksek olduğu hacimsel bölgelerden söz edilir ve bu bölgelere 'orbital' (elektron bulutu) adı verilir (II doğru).\n4) Üç ifade de doğru olduğundan cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_02_orb_008",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Enerji alarak uyarılmış bir atomun elektronu temel hale dönerken farklı renklerde ışınlar yayar. Örneğin;\n• Sodyum (Na) sarı,\n• Bakır (Cu) yeşil,\n• Kalsiyum (Ca) kiremit rengi\nışınlar yayar.\nBu durum,\nI. Atomun kütlesinin çekirdekte toplanması\nII. Elektronların yalnızca belirli enerji seviyelerinde bulunabilmeleri\nIII. Protonların (+), elektronların ise (-) yüklü olması\nifadelerinden hangileri ile ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Uyarılmış bir atomdaki elektron temel hale dönerken iki enerji düzeyi arasındaki farka eşit enerjide bir foton (ışın) yayar.\n2) Her elementin enerji seviyeleri arasındaki fark kendine özgü olduğu için yayılan ışınların rengi de (spektrumu) elementten elemente değişir.\n3) Bu olay elektronların yalnızca belirli enerji seviyelerinde bulunabilmeleri ile ilgilidir (II doğru). Kütlenin çekirdekte toplanması (I) veya yük işaretleri (III) bu renk farkını açıklamaz."
+  },
+  {
+    "id": "kim_02_orb_009",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Temel haldeki bir atomun elektronlarının enerji soğurarak üst enerji seviyelerine çıkmasına ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Absorpsiyon",
+      "B) Emisyon",
+      "C) Spektrum",
+      "D) İyonlaşma",
+      "E) Kuantum"
+    ],
+    "cevap": "A) Absorpsiyon",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Temel haldeki bir atom dışarıdan ısı veya ışık şeklinde enerji aldığında (soğurduğunda), elektronlar daha yüksek enerjili üst katmanlara geçer.\n2) Maddenin enerjiyi emerek elektronlarını üst enerji seviyelerine çıkarması olayına 'absorpsiyon' (soğurma) denir.\n3) Tam tersi olan üst seviyeden alt seviyeye inerken enerji yayılması olayına ise emisyon (yayma) denir. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_02_orb_010",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Kimya kitabının üzerindeki bir karınca, periyodik tabloda 4. periyot boyunca 1. gruptan 18. gruba doğru düz bir şekilde yol almıştır.\n\nBu karınca aşağıdaki gruplardan hangisinin üzerinden geçmemiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Alkali metaller",
+      "B) Geçiş metalleri",
+      "C) Aktinitler",
+      "D) Halojenler",
+      "E) Soygazlar"
+    ],
+    "cevap": "C) Aktinitler",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Periyodik tabloda yatay sıralara periyot, dikey sütunlara grup denir (soldan sağa 1. gruptan 18. gruba kadar uzanır).\n2) 4. periyot; 1. grupta alkali metaller (K) ile başlar, 3–12. gruplar arasında geçiş metallerini (Sc–Zn) içerir, 17. grupta halojenler (Br) ve 18. grupta soygazlar (Kr) ile biter.\n3) Aktinitler ise 7. periyotta yer alan ve tablonun altında ayrı gösterilen iç geçiş elementleridir. Bu nedenle 4. periyot boyunca ilerleyen karınca aktinitlerin üzerinden geçmemiştir."
+  },
+  {
+    "id": "kim_02_orb_011",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "I. Thomson atom modeli\nII. Rutherford atom modeli\nIII. Bulut (Kuantum) atom modeli\nIV. Dalton atom modeli\nV. Bohr atom modeli\n\nTarihsel süreç içerisinde atom modellerinin ortaya atılma sıralaması nasıldır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II, III, IV, V",
+      "B) IV, I, II, V, III",
+      "C) II, I, III, V, IV",
+      "D) IV, I, V, III, II",
+      "E) IV, II, I, III, V"
+    ],
+    "cevap": "B) IV, I, II, V, III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk bilimsel atom modelini 1803'te John Dalton ortaya atmıştır (IV - içi dolu küre).\n2) Ardından 1897-1904 yıllarında J. J. Thomson elektronu keşfederek üzümlü kek modelini önermiştir (I).\n3) 1911'de Ernest Rutherford alfa saçılması deneyiyle çekirdekli atom modelini geliştirmiştir (II).\n4) 1913'te Niels Bohr elektronların belirli enerji katmanlarında (yörüngelerde) bulunduğunu açıklamıştır (V).\n5) En son günümüzde geçerli olan modern Bulut (Kuantum) atom modeli oluşturulmuştur (III).\nBu nedenle kronolojik sıralama IV, I, II, V, III şeklindedir."
+  },
+  {
+    "id": "kim_02_orb_012",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Thomson atom modelinde yer alan,\nI. Nötr bir atomda (+) yüklere eşit sayıda (–) yük bulunur.\nII. Atomun kütlesini pozitif yükler oluşturur.\nIII. Negatif yükler, pozitif yüklerin içerisinde homojen olarak dağılmıştır.\n\nifadelerinden hangileri bu modelin hatalı bölümleridir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. ifade doğrudur: Nötr bir atomda proton (+) sayısı elektron (–) sayısına eşittir; Thomson'ın bu öngörüsü günümüzde de geçerlidir.\n2) II. ifade hatalıdır: Thomson döneminde nötron henüz keşfedilmediği için atom kütlesinin yalnızca pozitif yüklerden oluştuğu düşünülmüştür; oysa çekirdekteki yüksüz nötronlar da kütleye önemli katkı sağlar.\n3) III. ifade hatalıdır: Negatif yüklü elektronlar pozitif yüklerin içine homojen dağılmaz, çekirdeğin dışındaki bölgelerde bulunur.\nBu yüzden modelin hatalı bölümleri II ve III'tür."
+  },
+  {
+    "id": "kim_02_orb_013",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Rutherford deneyinde ince altın levhaya gönderilen α ışınlarının çok küçük bir kısmı geri yansımıştır.\n\nBu durum aşağıdakilerden hangisi ile açıklanmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Elektronlara çarpan α tanecikleri geri yansır.",
+      "B) α ışınları elektronlar tarafından çekilir.",
+      "C) Atomda (+) yükler ile (–) yükler eşit sayıdadır.",
+      "D) Atomdaki (+) yükler küçük bir hacimde toplanmıştır.",
+      "E) Atomlar içi dolu kürelerdir."
+    ],
+    "cevap": "D) Atomdaki (+) yükler küçük bir hacimde toplanmıştır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Rutherford, pozitif (+) yüklü α taneciklerini ince altın levhaya gönderdiğinde büyük çoğunluğunun hiç sapmadan karşıya geçtiğini, çok az bir kısmının ise geri yansıdığını gözlemledi.\n2) Işınların çoğu boşluktan geçebildiğine göre atomun büyük kısmı boşluktur.\n3) Çok az sayıdaki α taneciğinin geri dönmesi ise kendisiyle aynı işarete sahip (+) yüklerin atomun merkezinde (çekirdekte) çok küçük ve yoğun bir hacimde toplandığını kanıtlamıştır."
+  },
+  {
+    "id": "kim_02_orb_014",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Dalton atom modeline göre,\nI. Atomlar içi dolu kürelerdir.\nII. Atomlar bölünemezler.\nIII. Bileşiği oluşturan elementler belirli oranlarda birleşir.\n\nyukarıda verilen bilgilerden hangilerinin günümüzde hatalı olduğu bilinmektedir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. ifade hatalıdır: Rutherford'un deneyiyle atomların içi dolu küreler olmadığı, büyük kısmının boşluktan oluştuğu anlaşılmıştır.\n2) II. ifade hatalıdır: Atomlar kimyasal tepkimelerle parçalanmasa da radyoaktif (nükleer) tepkimelerle bölünebilir.\n3) III. ifade doğrudur: Bileşiği oluşturan elementlerin kütlece belirli bir oranda birleşmesi (Sabit Oranlar Kanunu) günümüzde de geçerlidir.\nDolayısıyla hatalı olanlar I ve II'dir."
+  },
+  {
+    "id": "kim_02_orb_015",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Bohr atom modeli ile ilgili;\nI. Yalnızca ₁H, ₂He⁺, ₃Li²⁺ gibi tek elektronlu taneciklerin yapısını açıklayabilmiştir.\nII. Elektronlar çekirdekten belirli uzaklıklardaki yörüngelerde bulunur.\nIII. Elektronlar yüksek enerjili yörüngelerden düşük enerjili yörüngelere geçerken enerji yayar.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bohr atom modeli, yalnızca ₁H (1 elektron), ₂He⁺ (1 elektron) ve ₃Li²⁺ (1 elektron) gibi tek elektronlu taneciklerin spektrumlarını açıklayabilmiş, çok elektronlu atomlarda yetersiz kalmıştır (I doğru).\n2) Modele göre elektronlar çekirdek çevresinde yalnızca belirli enerjiye ve uzaklığa sahip yörüngelerde (katmanlarda) bulunur (II doğru).\n3) Uyarılmış bir elektron yüksek enerjili üst katmandan düşük enerjili alt katmana inerken aradaki enerji farkı kadar ışık/enerji yayar, buna emisyon (ışıma) denir (III doğru)."
+  },
+  {
+    "id": "kim_02_orb_016",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Rutherford atom modelinin, Thomson atom modeline göre üstün tarafı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Atomun yapısında (–) yüklerin bulunduğunu söylemesi",
+      "B) Atomdaki (+) ve (–) yüklerin eşit olduğunu söylemesi",
+      "C) (+) yüklerin atomun merkezinde, küçük bir hacimde toplandığını söylemesi",
+      "D) Elektronların çizgisel yörüngelerde bulunduğunu söylemesi",
+      "E) Nötronların varlığından bahsetmesi"
+    ],
+    "cevap": "C) (+) yüklerin atomun merkezinde, küçük bir hacimde toplandığını söylemesi",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A ve B seçeneklerindeki elektronun (–) varlığı ile (+) ve (–) yük eşitliği zaten daha önce Thomson tarafından da ifade edilmişti; bu yüzden Rutherford'un farkı değildir.\n2) Thomson atomu (+) yüklerin homojen dağıldığı bir küre sanırken Rutherford altın levha deneyiyle atomda çekirdek bulunduğunu, yani (+) yüklerin merkezde çok küçük bir hacimde toplandığını keşfetmiştir (C doğru).\n3) Belirli yörüngeler Bohr modeline, nötronun keşfi ise daha sonraki Chadwick çalışmalarına aittir (D ve E yanlış)."
+  },
+  {
+    "id": "kim_02_orb_017",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Bohr atom modeli ile ilgili,\nI. Hidrojen elementine ait atom spektrumunun incelenmesi ile ortaya çıkmıştır.\nII. Çok elektronlu sistemlerin çizgi spektrumlarını açıklamıştır.\nIII. Elektronlar K, L, M, N gibi harfler ile gösterilen katmanlarda bulunur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bohr atom modeli, tek elektronlu hidrojen atomunun çizgi spektrumunun incelenmesiyle geliştirilmiştir (I doğru).\n2) Bohr modeli yalnızca tek elektronlu tanecikleri (H, He⁺, Li²⁺ gibi) açıklayabilmiş, çok elektronlu atomların spektrumlarını açıklayamamıştır (II yanlış).\n3) Modele göre elektronlar çekirdek çevresinde K, L, M, N gibi harflerle veya n = 1, 2, 3, 4 sayılarıyla gösterilen enerji katmanlarında bulunur (III doğru).\n4) Doğru yanıt E seçeneğidir."
+  },
+  {
+    "id": "kim_02_orb_018",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Spektroskopi madde ile elektromanyetik ışımanın etkileşimini inceleyen bilim dalıdır. Beyaz ışığın prizmadan geçirildiğinde dalga boylarına göre kırılarak bileşenlerine ayrılması sonucu oluşan renkler arasında kesin bir sınır olmaması durumuna sürekli spektrum denir.\nSürekli spektrum hakkında;\nI. Bir dalga boyundan diğerine aralıksız bir geçiş vardır.\nII. Gökkuşağı sürekli spektrumdur.\nIII. Bohr atom modelinin ortaya çıkması sürekli spektrumların keşfi ile olmuştur.\nverilen ifadelerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sürekli spektrumda tüm dalga boyları kesintisiz yer alır, bu yüzden renkler arasında aralıksız bir geçiş vardır (I doğru).\n2) Güneş ışığının yağmur damlalarında kırılmasıyla oluşan gökkuşağı, renklerin kesintisiz sıralandığı bir sürekli spektrum örneğidir (II doğru).\n3) Bohr atom modeli sürekli spektrumlarla değil, hidrojen atomunun kesikli (çizgi) spektrumunun incelenmesiyle ortaya çıkmıştır (III yanlış).\n4) Doğru yanıt B seçeneğidir."
+  },
+  {
+    "id": "kim_02_orb_019",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Thomson atom modeli;\nI. Atomun, daha küçük yüklü parçacıklardan oluştuğunun anlaşılması\nII. Atomdaki pozitif yüklerin çok küçük bir hacimde toplanmış olması\nIII. Elektronların çekirdek etrafında belirli yörüngelerde bulunduğunun anlaşılması\nyukarıda verilen bilgilerden hangilerinin sonucunda geliştirilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Thomson, katot ışınları deneyleriyle atomda negatif yüklü elektronların varlığını kanıtlamış ve atomun daha küçük yüklü parçacıklardan oluştuğunu göstermiştir (I doğru).\n2) Pozitif yüklerin çok küçük bir hacimde (çekirdekte) toplandığı Rutherford atom modelinin sonucudur (II yanlış).\n3) Elektronların çekirdek etrafında belirli yörüngelerde bulunduğu ise Bohr atom modeliyle açıklanmıştır (III yanlış).\n4) Doğru yanıt A seçeneğidir."
+  },
+  {
+    "id": "kim_02_orb_020",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Bir elektronun yüksek enerji düzeyinden düşük enerji düzeyine geçerken ışıma yapmasına ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) İyonlaşma",
+      "B) Emisyon",
+      "C) Absorpsiyon",
+      "D) Adsorpsiyon",
+      "E) Orbital"
+    ],
+    "cevap": "B) Emisyon",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Uyarılmış bir elektron yüksek enerji düzeyinden düşük enerji düzeyine geri dönerken aradaki enerji farkını ışık (foton) olarak dışarı yayar.\n2) Atomun dışarıya ışıma yayması olayına emisyon (yayma) denir; enerji soğurarak üst katmana çıkması ise absorpsiyon (soğurma) olarak adlandırılır.\n3) Doğru yanıt B seçeneğidir."
+  },
+  {
+    "id": "kim_02_orb_021",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "I. Proton\nII. Nötron\nIII. Yörünge\nRutherford önerdiği atom modelinde atomla ilgili yukarıdaki kavramlardan hangilerinden bahsetmemiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Rutherford, atomun merkezinde pozitif yüklerin (protonların) toplandığı bir çekirdek bulunduğunu ortaya koymuştur; bu yüzden proton kavramı modelinde yer alır.\n2) Nötron henüz keşfedilmediği (1932'de Chadwick tarafından keşfedilmiştir) için Rutherford atom modelinde nötrondan söz edilmemiştir.\n3) Elektronların belirli dairesel yörüngelerde döndüğü fikri ise Bohr atom modeline aittir; Rutherford elektronların çekirdek etrafındaki boşlukta bulunduğunu söylemiş, yörünge kavramından bahsetmemiştir.\n4) Bahsedilmeyen kavramlar II ve III olduğundan doğru yanıt D seçeneğidir."
+  },
+  {
+    "id": "kim_02_orb_022",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Atomun keşfiyle ilgili bazı gelişmeler ve atom modelleri verilmiştir.\nI. Elektronun keşfi — a. Thomson\nII. Altın levha deneyi — b. Rutherford\nIII. Atom spektrumları — c. Bohr\nBuna göre, hangi atom modeli hangi gelişme sonucunda ortaya çıkmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I - a, II - b, III - c",
+      "B) I - b, II - c, III - a",
+      "C) I - a, II - c, III - b",
+      "D) I - b, II - a, III - c",
+      "E) I - c, II - b, III - a"
+    ],
+    "cevap": "A) I - a, II - b, III - c",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Elektronun keşfi Thomson tarafından katot ışınları tüpüyle yapılmış ve Thomson atom modeli geliştirilmiştir (I - a).\n2) Rutherford, altın levha deneyiyle atomda çekirdeğin varlığını kanıtlayarak Rutherford atom modelini oluşturmuştur (II - b).\n3) Bohr, atomların çizgi spektrumlarını inceleyerek yörüngeli Bohr atom modelini önermiştir (III - c).\n4) Doğru yanıt A seçeneğidir."
+  },
+  {
+    "id": "kim_02_orb_023",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Bohr atom modeline göre;\nI. K → L\nII. M → K\nIII. M → L\nyukarıdaki katmanlar arası elektron geçişlerinden hangileri sonucunda emisyon spektrumu gözlenir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bohr modelinde katmanlar çekirdekten dışa doğru K (1), L (2), M (3) şeklinde sıralanır ve çekirdekten uzaklaştıkça katman enerjisi artar.\n2) Emisyon (ışıma) spektrumu, elektronun yüksek enerjili dış katmandan düşük enerjili iç katmana düşmesiyle oluşur.\n3) K → L geçişi içten dışa olduğu için absorpsiyon; M → K ve M → L geçişleri ise dıştan içe olduğu için emisyon spektrumu oluşturur.\n4) Doğru yanıt E seçeneğidir."
+  },
+  {
+    "id": "kim_02_orb_024",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Atom spektrumları ile ilgili,\nI. Atomlar hangi dalga boyundaki ışını soğurursa o dalga boyunda emisyon yapar.\nII. Her bir elementin kendine özgü bir çizgi spektrumu vardır.\nIII. Elektronlar belirli enerji seviyelerinde bulunabildiği için atom spektrumları çizgiler halindedir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) II ve III",
+      "C) I ve III",
+      "D) I ve II",
+      "E) Yalnız III"
+    ],
+    "cevap": "A) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir elektronun iki enerji düzeyi arasındaki geçiş enerjisi sabit olduğundan, atom hangi dalga boyundaki ışını soğurursa (absorpsiyon) geri dönerken aynı dalga boyunda ışıma (emisyon) yapar (I doğru).\n2) Elementlerin enerji seviyeleri kendilerine özgü olduğu için çizgi spektrumları da parmak izi gibi ayırt edicidir (II doğru).\n3) Elektronlar yalnızca belirli enerji seviyelerinde bulunabildiği için spektrum sürekli değil, kesikli çizgiler halindedir (III doğru).\n4) Doğru yanıt A seçeneğidir."
+  },
+  {
+    "id": "kim_02_orb_025",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Nötr bir atomun proton sayısı,\nI. Elektron sayısı\nII. Kütle numarası\nIII. Atom numarası\nniceliklerinden hangilerine kesinlikle eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir atomun çekirdeğindeki proton sayısı, o elementin kimliğini belirler ve doğrudan atom numarasına eşittir (III kesinlikle doğrudur).\n2) Atom nötr olduğunda toplam artı yük (proton) toplam eksi yüke (elektron) eşit olur; bu nedenle proton sayısı elektron sayısına kesinlikle eşittir (I doğrudur).\n3) Kütle numarası = proton sayısı + nötron sayısıdır. Nötron sayısı genellikle sıfırdan büyük olduğu için kütle numarası proton sayısına kesinlikle eşit değildir (II yanlıştır).\nDoğru cevap D) I ve III'tür."
+  },
+  {
+    "id": "kim_02_orb_026",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Klor elementine ait ₁₇Cl atomunun nötron sayısı proton sayısından 1 fazladır.\nBuna göre,\nI. Nötron sayısı 18'dir.\nII. Kütle numarası 35'tir.\nIII. Atom numarası 18'dir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Element sembolünün sol alt köşesindeki sayı atom numarasını (proton sayısını) verir. Buna göre ₁₇Cl atomunun proton sayısı ve atom numarası 17'dir (III yanlıştır).\n2) Nötron sayısı proton sayısından 1 fazla olduğuna göre: Nötron sayısı = 17 + 1 = 18'dir (I doğrudur).\n3) Kütle numarası = proton sayısı + nötron sayısı = 17 + 18 = 35'tir (II doğrudur).\nDoğru cevap C) I ve II'dir."
+  },
+  {
+    "id": "kim_02_orb_027",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "X³⁺ iyonunda 21 elektron bulunmaktadır.\nX atomunun nötron sayısı 28 olduğuna göre, X'in kütle numarası kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 49",
+      "B) 50",
+      "C) 51",
+      "D) 52",
+      "E) 53"
+    ],
+    "cevap": "D) 52",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İyon yükü = proton sayısı - elektron sayısı formülü kullanılır.\n2) +3 = proton sayısı - 21 olduğundan proton sayısı = 21 + 3 = 24 bulunur (yani X atomu +3 yüklü iyon oluştururken 3 elektron vermiştir).\n3) Kütle numarası = proton sayısı + nötron sayısı = 24 + 28 = 52 olur.\nDoğru cevap D) 52'dir."
+  },
+  {
+    "id": "kim_02_orb_028",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen iyonlardan hangisinde ps < ns = es ilişkisi vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) ³⁰₁₅X²⁺",
+      "B) ³⁵₁₇Y⁺",
+      "C) ³⁴₁₆Z²⁻",
+      "D) ⁷¹₃₅T³⁺",
+      "E) ¹⁴₇Q³⁻"
+    ],
+    "cevap": "C) ³⁴₁₆Z²⁻",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İyonlarda ps (proton sayısı) sol altta, kütle numarası (ps + ns) sol üstte, iyon yükü (ps - es) sağ üstte yazılır.\n2) C şıkkındaki ³⁴₁₆Z²⁻ iyonunu inceleyelim:\n   • Proton sayısı (ps) = 16\n   • Nötron sayısı (ns) = 34 - 16 = 18\n   • Elektron sayısı (es): İyon yükü -2 olduğundan atom 2 elektron almıştır; es = 16 + 2 = 18\n3) Değerleri karşılaştırdığımızda 16 < 18 = 18, yani ps < ns = es ilişkisi sağlanır.\nDoğru cevap C) ³⁴₁₆Z²⁻'dir."
+  },
+  {
+    "id": "kim_02_orb_029",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "³³Xⁿ iyonunun 18 elektronu vardır. X elementinin nötron sayısı, atom numarasından 1 fazla olduğuna göre, n sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) +3",
+      "B) +2",
+      "C) +1",
+      "D) -1",
+      "E) -2"
+    ],
+    "cevap": "E) -2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Atom numarasına (proton sayısına) p diyelim. Nötron sayısı p + 1 olur.\n2) Kütle numarası = proton sayısı + nötron sayısı = p + (p + 1) = 33 olduğundan 2p + 1 = 33, yani 2p = 32 ve p = 16 bulunur.\n3) İyon yükü (n) = proton sayısı - elektron sayısı = 16 - 18 = -2'dir.\nDoğru cevap E) -2'dir."
+  },
+  {
+    "id": "kim_02_orb_030",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Nötr haldeki ³¹₁₅X atomu 3 elektron aldığında,\nI. -3 yüklü iyon oluşur.\nII. Tanecik hacmi küçülür.\nIII. Kütle numarası 3 artar.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Nötr bir atom eksi yüklü 3 elektron aldığında 3 elektron fazlası oluşur ve -3 yüklü iyon (anyon) haline gelir (I doğrudur).\n2) Elektron sayısı arttıkça proton başına düşen çekim azalır ve elektronlar birbirini daha fazla iter; bu nedenle tanecik hacmi küçülmez, aksine büyür (II yanlıştır).\n3) Kütle numarası proton ve nötron sayılarının toplamıdır; elektron alışverişi kütle numarasını değiştirmez (III yanlıştır).\nDoğru cevap A) Yalnız I'dir."
+  },
+  {
+    "id": "kim_02_orb_031",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "X³⁻ iyonu ile X⁵⁺ iyonlarının toplam elektron sayısı 28 olduğuna göre, X'in atom numarası kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 14",
+      "B) 15",
+      "C) 16",
+      "D) 17",
+      "E) 18"
+    ],
+    "cevap": "B) 15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) X elementinin atom numarasına (proton sayısına) Z diyelim.\n2) X³⁻ iyonu 3 elektron almış halidir: elektron sayısı = Z + 3.\n3) X⁵⁺ iyonu 5 elektron vermiş halidir: elektron sayısı = Z - 5.\n4) Toplam elektron sayısı: (Z + 3) + (Z - 5) = 28 → 2Z - 2 = 28 → 2Z = 30 → Z = 15 bulunur.\nDoğru cevap B) 15'tir."
+  },
+  {
+    "id": "kim_02_orb_032",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "• X²⁺ iyonu X atomuna dönüşüyor.\n• Y atomu Y²⁻ iyonuna dönüşüyor.\n• Z⁻ iyonu Z²⁺ iyonuna dönüşüyor.\nYukarıdaki dönüşümler sonucunda taneciklerin elektron sayıları nasıl değişir?",
+    "gorsel": null,
+    "siklar": [
+      "A) X²⁺: Azalır, Y: Artar, Z⁻: Azalır",
+      "B) X²⁺: Artar, Y: Azalır, Z⁻: Artar",
+      "C) X²⁺: Artar, Y: Artar, Z⁻: Azalır",
+      "D) X²⁺: Artar, Y: Artar, Z⁻: Artar",
+      "E) X²⁺: Azalır, Y: Azalır, Z⁻: Azalır"
+    ],
+    "cevap": "C) X²⁺: Artar, Y: Artar, Z⁻: Azalır",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İyon yükü azalıyorsa tanecik elektron almıştır (elektron sayısı artar); iyon yükü artıyorsa elektron vermiştir (elektron sayısı azalır).\n2) X²⁺ → X: Yük +2'den 0'a düşüyor, yani 2 elektron almıştır (Artar).\n3) Y → Y²⁻: Yük 0'dan -2'ye düşüyor, yani 2 elektron almıştır (Artar).\n4) Z⁻ → Z²⁺: Yük -1'den +2'ye çıkıyor, yani 3 elektron vermiştir (Azalır).\nDoğru cevap C) X²⁺: Artar, Y: Artar, Z⁻: Azalır'dır."
+  },
+  {
+    "id": "kim_02_orb_033",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "PO₄³⁻ iyonu ile ilgili,\nI. Anyon köküdür.\nII. Toplam proton sayısı 47'dir.\nIII. Toplam elektron sayısı 50'dir.\nyargılarından hangileri doğrudur? (₈O, ₁₅P)",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) II ve III",
+      "C) I ve III",
+      "D) I ve II",
+      "E) Yalnız II"
+    ],
+    "cevap": "A) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) PO₄³⁻ birden fazla atomdan oluşan eksi yüklü bir iyon olduğu için anyon köküdür (I doğrudur).\n2) Toplam proton sayısı = 1 × P protonu + 4 × O protonu = 15 + 4 × 8 = 15 + 32 = 47'dir (II doğrudur).\n3) İyon yükü -3 olduğu için yapı dışarıdan 3 elektron almıştır. Toplam elektron sayısı = 47 + 3 = 50'dir (III doğrudur).\nDoğru cevap A) I, II ve III'tür."
+  },
+  {
+    "id": "kim_02_orb_034",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "X taneciği ile ilgili,\n• ³⁵₁₇Cl atomu ile izotoptur.\n• 18 elektronu bulunur.\nbilgileri veriliyor.\nBuna göre X taneciği aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) ³⁵₁₇X⁻",
+      "B) ³⁷₁₇X⁻",
+      "C) ³⁵₁₇X⁺",
+      "D) ³⁷₁₇X⁺",
+      "E) ³⁵₁₈X⁻"
+    ],
+    "cevap": "B) ³⁷₁₇X⁻",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İzotop atomların proton sayıları aynı, nötron sayıları (dolayısıyla kütle numaraları) farklıdır. ³⁵₁₇Cl ile izotop olması için X'in proton sayısı 17 olmalı, ancak kütle numarası 35'ten farklı olmalıdır (bu durum B ve D şıklarında ³⁷₁₇X olarak sağlanır).\n2) X taneciğinin 18 elektronu olduğuna göre: İyon yükü = proton sayısı - elektron sayısı = 17 - 18 = -1 (X⁻) olmalıdır.\n3) İki koşulu birlikte sağlayan tanecik ³⁷₁₇X⁻'tir.\nDoğru cevap B) ³⁷₁₇X⁻'dir."
+  },
+  {
+    "id": "kim_02_orb_035",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "₁₁Na, ₁₇Cl ve ₁₉K elementleri ile ilgili,\nI. Na ve Cl aynı periyotta, Na ve K aynı grupta yer alır.\nII. Atom yarıçapı en büyük olan K'dır.\nIII. Atom hacmi en küçük olan Na'dır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Katman elektron dizilimlerini yazarak periyot ve grup numaralarını bulalım:\n   • ₁₁Na: 2 – 8 – 1 → 3. periyot 1A grubu\n   • ₁₇Cl: 2 – 8 – 7 → 3. periyot 7A grubu\n   • ₁₉K: 2 – 8 – 8 – 1 → 4. periyot 1A grubu\n2) I. öncül: Na ve Cl'nin katman sayısı (3) eşit olduğu için aynı periyotta, Na ve K'nin son katman elektron sayısı (1) eşit olduğu için aynı gruptadır. (Doğru)\n3) II. ve III. öncüller: Atom yarıçapı (hacmi) katman sayısı arttıkça büyür, aynı periyotta soldan sağa (proton sayısı arttıkça) küçülür. Bu nedenle en büyük yarıçap 4 katmanlı K'ya, en küçük yarıçap ise 3. periyotta en sağda bulunan Cl'ye aittir. Sıralama K > Na > Cl şeklindedir. Yani II doğru, III yanlıştır."
+  },
+  {
+    "id": "kim_02_orb_036",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "X: 2 – 8 – 6\nY: 2 – 8 – 7\nZ: 2 – 8 – 8 – 2\nKatman elektron dizilimleri verilen X, Y ve Z elementleri ile ilgili,\nI. Atom yarıçapı en küçük olan X'dir.\nII. Y halojendir.\nIII. 1. İyonlaşma enerjisi en büyük olan Z'dir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Elementlerin periyodik sistemdeki yerlerini belirleyelim:\n   • X (2 – 8 – 6): 3. periyot 6A grubu\n   • Y (2 – 8 – 7): 3. periyot 7A grubu\n   • Z (2 – 8 – 8 – 2): 4. periyot 2A grubu\n2) I. öncül: Atom yarıçapı aynı periyotta soldan sağa gidildikçe azalır. 3. periyottaki Y (7A), X'ten (6A) daha sağda olduğu için atom yarıçapı en küçük olan Y'dir. (Yanlış)\n3) II. öncül: 7A grubu elementlerine halojen denir. Y, 7A grubunda yer aldığı için halojendir. (Doğru)\n4) III. öncül: İyonlaşma enerjisi yukarıdan aşağı azalır, soldan sağa genellikle artar. 3. periyot 7A grubundaki Y'nin 1. iyonlaşma enerjisi hem X'ten hem de 4. periyot 2A'daki Z'den büyüktür. (Yanlış)"
+  },
+  {
+    "id": "kim_02_orb_037",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "X element atomunun iyonlaşması ile ilgili,\nX(g) + Q₁ → X⁺(g) + e⁻\nX⁺(g) + Q₂ → X²⁺(g) + e⁻\ndenklemleri verilmiştir.\nQ₁ ve Q₂ iyonlaşma enerjileri olduğuna göre,\nI. Q₁ birinci iyonlaşma enerjisi, Q₂ ikinci iyonlaşma enerjisidir.\nII. Q₂ > Q₁'dir.\nIII. X⁺ iyonundaki elektronlar çekirdek tarafından, X atomundaki elektronlara göre daha kuvvetli çekilmektedir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. öncül: Gaz halindeki nötr bir atomdan 1. elektronu koparmak için gereken enerji (Q₁) 1. iyonlaşma enerjisi, +1 yüklü gaz iyonundan bir elektron daha koparmak için gereken enerji (Q₂) 2. iyonlaşma enerjisidir. (Doğru)\n2) II. ve III. öncüller: Bir atom elektron verdikçe çekirdekteki proton sayısı değişmez ancak elektron sayısı azalır. Bu durumda kalan elektron başına düşen çekirdek çekim kuvveti artar (III doğru). Elektronlar daha sıkı tutulduğu için ikinci elektronu koparmak daha zordur; yani her zaman Q₂ > Q₁ olur (II doğru)."
+  },
+  {
+    "id": "kim_02_orb_038",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki atom veya iyonlardan hangisinin hacmi en küçüktür?",
+    "gorsel": null,
+    "siklar": [
+      "A) ₄Be",
+      "B) ₄Be²⁺",
+      "C) ₅B",
+      "D) ₅B³⁺",
+      "E) ₇N³⁻"
+    ],
+    "cevap": "D) ₅B³⁺",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her taneciğin elektron sayısını ve katman dizilimini bulalım:\n   • ₄Be (4 e⁻): 2 – 2 (2 katman)\n   • ₄Be²⁺ (2 e⁻): 2 (1 katman)\n   • ₅B (5 e⁻): 2 – 3 (2 katman)\n   • ₅B³⁺ (2 e⁻): 2 (1 katman)\n   • ₇N³⁻ (10 e⁻): 2 – 8 (2 katman)\n2) Katman sayısı daha az olan ₄Be²⁺ ve ₅B³⁺ iyonlarının hacmi, 2 katmanlı olan diğer taneciklerden küçüktür.\n3) Elektron sayıları eşit (izoelektronik, 2 e⁻) olan ₄Be²⁺ ve ₅B³⁺ iyonlarından proton sayısı daha büyük olanın çekirdeği elektronları daha kuvvetli çeker ve hacmi daha küçük olur. ₅B³⁺ iyonunun proton sayısı (5 > 4) daha büyük olduğundan hacmi en küçüktür."
+  },
+  {
+    "id": "kim_02_orb_039",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "₇N, ₈O ve ₁₅P elementleri ile ilgili,\nI. Birinci iyonlaşma enerjisi en yüksek olan azottur.\nII. Elektron ilgisi en yüksek olan fosfordur.\nIII. Atom çapı en büyük olan oksijendir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Elementlerin katman dizilimi ile yerlerini bulalım:\n   • ₇N: 2 – 5 → 2. periyot 5A grubu\n   • ₈O: 2 – 6 → 2. periyot 6A grubu\n   • ₁₅P: 2 – 8 – 5 → 3. periyot 5A grubu\n2) I. öncül: Aynı periyotta 5A grubu (N), küresel simetri kararlılığı nedeniyle 6A grubundan (O) daha yüksek 1. iyonlaşma enerjisine sahiptir (N > O). Aynı grupta yukarı doğru iyonlaşma enerjisi arttığı için N > P'dir. Dolayısıyla 1. iyonlaşma enerjisi en yüksek olan N'dir. (Doğru)\n3) II. öncül: Elektron ilgisi genellikle soldan sağa ve aşağıdan yukarı artar; ayrıca 5A grubundaki N ve P'nin elektron ilgileri oldukça düşüktür. Bu üç element arasında elektron ilgisi en yüksek olan 6A grubundaki oksijendir (O), fosfor değildir. (Yanlış)\n4) III. öncül: Atom çapı katman sayısı en fazla olan 3. periyottaki fosforda (P) en büyüktür; oksijenin çapı ise en küçüktür (P > N > O). (Yanlış)"
+  },
+  {
+    "id": "kim_02_orb_040",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Periyodik tablonun bir yatay sırasında soldan sağa doğru gidildikçe, aşağıdaki özelliklerden hangisi genellikle azalır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Değerlik elektron sayısı",
+      "B) Elektronegatiflik",
+      "C) Elektron ilgisi",
+      "D) Atom çapı",
+      "E) İyonlaşma enerjisi"
+    ],
+    "cevap": "D) Atom çapı",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Periyodik tabloda bir yatay sırada (aynı periyotta) soldan sağa gidildikçe katman sayısı değişmez, ancak atom numarası (çekirdekteki proton sayısı) artar.\n2) Proton sayısı arttığı için çekirdeğin katmanlardaki elektronlara uyguladığı çekim kuvveti artar ve elektron bulutu çekirdeğe daha çok yaklaşır. Bu yüzden atom çapı (yarıçapı) genellikle azalır.\n3) Değerlik elektron sayısı, elektronegatiflik, elektron ilgisi ve iyonlaşma enerjisi ise aynı periyotta soldan sağa gidildikçe genellikle artar."
+  },
+  {
+    "id": "kim_02_orb_041",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "X, Y ve Z element atomlarının katman elektron dağılımları;\nX: 2-8-2\nY: 2-8-6\nZ: 2-8-8-2\nşeklindedir.\nBuna göre X, Y ve Z elementleri ile ilgili;\nI. Atom çapı en büyük olan Z dir.\nII. X ve Y elementleri benzer kimyasal özellikler gösterir.\nIII. X ve Z elementlerinin yörünge sayıları eşittir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Katman sayısı periyot numarasını, son katmandaki elektron sayısı ise A grubu numarasını verir: X (3. periyot 2A), Y (3. periyot 6A), Z (4. periyot 2A).\n2) Katman (yörünge) sayısı arttıkça atom çapı büyür. Z'nin 4, X ve Y'nin 3 katmanı olduğundan atom çapı en büyük olan Z'dir (I doğru, III yanlıştır).\n3) Benzer kimyasal özellik aynı gruptaki elementler arasında görülür. X (2A) ve Y (6A) farklı gruplarda olduğu için benzer kimyasal özellik göstermez (II yanlıştır). Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_02_orb_042",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "X²⁻, Y¹⁺ ve Z¹⁻ iyonlarının elektron dizilimi, ₁₈Ar düzenindedir.\nBuna göre, nötr X, Y ve Z elementleri için;\nI. Atom çapları sıralaması Y > Z > X dir.\nII. Aynı periyotta yer alırlar.\nIII. Elektron ilgisi en fazla olan Z'dir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İyonların elektron sayısı 18'dir. Proton sayısı = İyon yükü + Elektron sayısı formülüyle nötr atomların yerlerini bulalım:\n   • X: -2 + 18 = 16 (2-8-6 → 3. periyot 6A)\n   • Y: +1 + 18 = 19 (2-8-8-1 → 4. periyot 1A)\n   • Z: -1 + 18 = 17 (2-8-7 → 3. periyot 7A)\n2) Y 4. periyotta, X ve Z 3. periyotta olduğu için aynı periyotta değildirler (II yanlış). Atom çapı 4. periyottaki Y'de en büyüktür; 3. periyotta soldan sağa çap küçüldüğü için X > Z olur, yani sıralama Y > X > Z şeklindedir (I yanlış).\n3) 3. periyot 7A grubundaki Z (klor), halojen olduğundan ve soldan sağa ametalik özellik arttığından elektron ilgisi en fazla olan elementtir (III doğru). Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_02_orb_043",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Periyodik sistemin 3. yatay sırasında yer alan X, Y ve Z elementleriyle ilgili aşağıdaki bilgiler veriliyor.\n• X in atom hacmi en büyüktür.\n• X ile Y aralarında bileşik oluşturmaz.\n• Y ile Z arasında, YZ iyonik bileşiği oluşur.\nBuna göre, X, Y ve Z atomlarının atom numaralarının büyükten küçüğe doğru sıralanışı aşağıda verilenlerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) X, Y, Z",
+      "B) X, Z, Y",
+      "C) Y, Z, X",
+      "D) Y, X, Z",
+      "E) Z, Y, X"
+    ],
+    "cevap": "E) Z, Y, X",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aynı periyotta (3. yatay sıra) soldan sağa doğru gidildikçe atom hacmi küçülür, atom numarası artar. X'in atom hacmi en büyük olduğuna göre X en soldadır, yani atom numarası en küçüktür (metal).\n2) Y ile Z arasında YZ iyonik bileşiği oluştuğuna göre bu iki elementten biri metal, diğeri ametaldir (soygaz olamazlar). X ile Y bileşik oluşturmadığına göre Y de metaldir (iki metal bileşik yapmaz).\n3) Bu durumda X ve Y soldaki metaller, Z ise sağdaki ametaldir. Soldan sağa atom numarası arttığından X < Y < Z, büyükten küçüğe ise Z > Y > X olur. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_02_orb_044",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "• X¹⁺ ve Yⁿ iyonları aynı soygaz elektron düzenindedir.\n• Yⁿ iyonunun çapı, X¹⁺ iyonunun çapından daha büyüktür.\nBuna göre;\nI. X atomunun çekirdek yükü, Y'ninkinden büyüktür.\nII. Yⁿ iyonu anyondur.\nIII. X ve Y elementlerinin elektron içeren katman sayıları aynıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aynı elektron sayısına sahip (izoelektronik) taneciklerde proton sayısı (çekirdek yükü) büyük olanın elektronlara uyguladığı çekim daha fazla olacağından çapı daha küçüktür.\n2) Yⁿ iyonunun çapı X¹⁺ iyonundan büyük olduğu için Y'nin çekirdek yükü X'inkinden küçüktür; yani X'in çekirdek yükü Y'ninkinden büyüktür (I doğru).\n3) X¹⁺ 1 elektron vererek soygaz düzenine geçtiğine göre proton sayısı o soygazdan 1 fazladır. Yⁿ aynı soygaz düzeninde olup X'ten daha az protona sahip bir iyon olduğundan proton sayısı soygazdan küçüktür; yani elektron almış bir anyondur (II doğru).\n4) X bir sonraki periyotta (1 fazla katmanlı), Y ise soygazla aynı periyotta yer alır. Katman sayıları farklıdır (III yanlış). Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_02_orb_045",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "X(g) + Q kkal ⟶ X²⁺(g) + 2e⁻\nNötr X atomuna dışarıdan enerji verilerek iyonlaştırılmıştır.\nBu olayla ilgili;\nI. X elementinin kimyasal özelliği değişmiştir.\nII. X elementine verilen enerji (Q kkal) 2. iyonlaşma enerjisidir.\nIII. X taneciğinin hacmi azalmıştır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kimyasal özellik proton ve elektron sayısına bağlıdır. Nötr X atomu 2 elektron kaybederek X²⁺ iyonuna dönüştüğü için kimyasal özelliği değişmiştir (I doğru).\n2) Nötr gaz haldeki atomdan tek seferde 2 elektron koparmak için verilen Q enerjisi, 1. ve 2. iyonlaşma enerjilerinin toplamına eşittir; tek başına 2. iyonlaşma enerjisi değildir (II yanlış).\n3) Atom elektron verdikçe kalan elektron başına düşen çekirdek çekim kuvveti artar ve tanecik hacmi küçülür (III doğru). Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_02_orb_046",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "I. Ametalik aktiflik\nII. İyonlaşma enerjisi\nIII. Atom hacmi\n\nYukarıda verilen niceliklerden hangileri 7A grubu elementleri için atom numarasının arttığı yönde azalır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aynı grupta atom numarasının arttığı yön, yukarıdan aşağıya doğru olan yöndür.\n2) 7A grubunda yukarıdan aşağıya inildikçe katman (yörünge) sayısı artar; bu nedenle atom hacmi (III) büyür.\n3) Atom hacmi büyüdükçe çekirdeğin dış katmandaki elektronlara uyguladığı çekim gücü azalır. Bu yüzden elektron koparmak kolaylaşır (iyonlaşma enerjisi azalır) ve atomun elektron alma eğilimi yani ametalik aktifliği azalır.\n4) Dolayısıyla I ve II azalır. Doğru cevap C'dir."
+  },
+  {
+    "id": "kim_02_orb_047",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Periyodik sistemin aynı yatay sırasında bulunan elementler için, aşağıdaki ifadelerden hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Çekirdek yükleri aynıdır.",
+      "B) Değerlik elektron sayıları aynıdır.",
+      "C) Kimyasal özellikleri benzerdir.",
+      "D) Yörünge sayıları aynıdır.",
+      "E) Atom çapının arttığı yönde, ametalik özellikleri de artar."
+    ],
+    "cevap": "D) Yörünge sayıları aynıdır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Periyodik sistemdeki yatay sıralara \"periyot\" denir ve periyot numarası atomun temel hâldeki yörünge (katman) sayısını verir. Bu nedenle aynı yatay sıradaki elementlerin yörünge sayıları aynıdır (D doğru).\n2) Soldan sağa gidildikçe atom numarası (çekirdek yükü) ve genellikle değerlik elektron sayısı artar (A ve B yanlış).\n3) Kimyasal özelliklerin benzer olması genellikle aynı düşey sütunda (grupta) bulunan elementler için geçerlidir (C yanlış).\n4) Aynı periyotta sağdan sola doğru atom çapı artarken metalik özellik artar, ametalik özellik ise azalır (E yanlış)."
+  },
+  {
+    "id": "kim_02_orb_048",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "X(g) + E₁ → X⁺(g) + e\nX⁺(g) + E₂ → X²⁺(g) + e\nX(g) + E₃ → X²⁺(g) + 2e\n\nYukarıda verilen denklemlere göre;\nI. E₁ enerjisi gaz halinde bulunan X atomundan 1 elektron koparmak için gerekli olan enerjidir.\nII. E₃ enerjisi X atomunun 2. iyonlaşma enerjisidir.\nIII. E₃ = E₁ + E₂ dir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Birinci denklemde nötr gaz hâlindeki X atomundan 1 elektron koparmak için verilen E₁ enerjisi, 1. iyonlaşma enerjisidir (I. yargı doğru).\n2) İkinci iyonlaşma enerjisi, +1 yüklü gaz hâlindeki iyondan (X⁺) 1 elektron koparmak için gereken enerjidir; yani E₂'dir. E₃ ise nötr X atomundan aynı anda 2 elektron koparmak için gereken toplam enerjidir (II. yargı yanlış).\n3) İlk iki denklem taraf tarafa toplanırsa X⁺(g) ara ürünü sadeleşir ve X(g) + E₁ + E₂ → X²⁺(g) + 2e denklemi elde edilir. Bu da üçüncü denklemle aynı olduğundan E₃ = E₁ + E₂ olur (III. yargı doğru)."
+  },
+  {
+    "id": "kim_02_orb_049",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Periyodik tabloda aynı grupta yer alan X, Y ve Z elementleri için;\n• Y'nin ametalik özelliği en fazladır.\n• X'in atom çapı Z'den daha büyüktür.\n\nBuna göre, X, Y ve Z atomlarının 1. iyonlaşma enerjileri arasındaki ilişki aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) X > Y > Z",
+      "B) X > Z > Y",
+      "C) Y > Z > X",
+      "D) Z > Y > X",
+      "E) Z > X > Y"
+    ],
+    "cevap": "C) Y > Z > X",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aynı grupta yukarıdan aşağıya doğru inildikçe atom çapı artar, ametalik özellik ve 1. iyonlaşma enerjisi ise azalır.\n2) Y'nin ametalik özelliği en fazla olduğuna göre Y, grupta en yukarıda yer alır.\n3) X'in atom çapı Z'den büyük olduğuna göre X, Z'nin daha aşağısındadır. Böylece grupta yukarıdan aşağıya sıralama Y - Z - X şeklindedir.\n4) İyonlaşma enerjisi grupta yukarı çıkıldıkça arttığı için sıralama Y > Z > X olur. Doğru cevap C'dir."
+  },
+  {
+    "id": "kim_02_orb_050",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Nötr bir atom 3 elektron kaybedince proton/elektron oranı 1,2 oluyor.\n\nBu atomun çekirdek yükü aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 14",
+      "C) 16",
+      "D) 18",
+      "E) 24"
+    ],
+    "cevap": "D) 18",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Nötr atomda proton sayısı elektron sayısına eşittir; bu sayıya p diyelim.\n2) Atom 3 elektron kaybettiğinde proton sayısı değişmez (p kalır), elektron sayısı ise (p - 3) olur.\n3) Sorudaki oranı kurarsak: p / (p - 3) = 1,2 olur. 1,2 sayısını 6/5 olarak yazıp içler dışlar çarpımı yapalım: 5p = 6(p - 3) → 5p = 6p - 18 → p = 18 bulunur.\n4) Bir atomun çekirdek yükü proton sayısına eşittir. Bu nedenle çekirdek yükü 18'dir. Doğru cevap D'dir."
+  },
+  {
+    "id": "kim_02_orb_051",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "P³⁻ iyonunda 18 elektron bulunduğuna göre, bir tane P₄ molekülünde toplam kaç tane elektron vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 15",
+      "B) 45",
+      "C) 60",
+      "D) 72",
+      "E) 84"
+    ],
+    "cevap": "C) 60",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P³⁻ iyonu, nötr fosfor (P) atomunun dışarıdan 3 elektron almasıyla oluşur. İyonun toplam 18 elektronu olduğuna göre nötr P atomunun elektron (ve proton) sayısı 18 - 3 = 15'tir.\n2) Bir tane P₄ molekülü 4 adet nötr P atomundan oluşur.\n3) Toplam elektron sayısı 4 × 15 = 60 olur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_02_orb_052",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "³⁵Cl atomunun,\nI. ³⁵Cl⁷⁺ iyonu\nII. ³⁷Cl atomu\nIII. ³⁵Cl⁻ iyonu\nyukarıdaki taneciklerden hangileri ile çekirdek çekim güçleri aynıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir atom veya iyonun çekirdek çekim gücü yalnızca çekirdeğindeki proton sayısına (atom numarasına) bağlıdır; elektron alınıp verilmesi veya nötron sayısının değişmesi çekirdeğin çekim gücünü değiştirmez.\n2) Verilen taneciklerin tamamı klor (Cl) elementine ait olduğu için hepsinin proton sayısı aynıdır (17).\n3) Dolayısıyla ³⁵Cl atomunun çekirdek çekim gücü I, II ve III numaralı taneciklerin tamamıyla aynıdır. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_02_orb_053",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Bir atomun yarıçapı, elektron aldığında artar, elektron verdiğinde ise azalır.\nBu genelleme ile ilgili,\nI. Elektron aldığında çekirdeğin çekim gücü azalır.\nII. (+) yüklü iyonda elektron başına düşen çekim kuvveti daha büyüktür.\nIII. Elektron koparılırken ilk olarak çekirdeğe en uzak elektron kopar.\naçıklamalarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. ifade yanlıştır: Atom elektron aldığında proton sayısı değişmediği için çekirdeğin toplam çekim gücü değişmez; yalnızca elektron başına düşen çekim kuvveti azalır.\n2) II. ifade doğrudur: (+) yüklü iyonda (katyonda) elektron sayısı proton sayısından az olduğu için elektron başına düşen çekim kuvveti nötr atoma göre daha büyüktür ve yarıçap küçülür.\n3) III. ifade doğrudur: Çekirdeğe en uzak olan değerlik elektronları çekirdek tarafından en zayıf şekilde çekildiğinden, elektron koparılırken ilk olarak bu elektronlar kopar ve yarıçap küçülür.\nDoğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_02_orb_054",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Silisyum (Si) elementi oda sıcaklığında katı halde bulunur. Yarı iletken özelliğe sahiptir. Elektrik iletkenliği metallerden az ametallerden fazladır. Bu nedenle bilgisayarlarda ve elektronik devrelerde kullanılmaktadır. Ametallerle kovalent bağlı bileşik oluşturabilir. Örneğin SiO₂ camın ana bileşenidir.\nBuna göre, Si elementiyle ilgili;\nI. Fiziksel özellikleri metallere benzer.\nII. Kimyasal özellikleri ametallere benzer.\nIII. Yarımetal sınıfında yer alır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen metinde Si elementinin oda sıcaklığında katı halde olduğu ve yarı iletken özellik gösterdiği belirtilmiştir; bu fiziksel özellikleri metallere benzer (I. yargı doğru).\n2) Ametallerle kovalent bağlı bileşik (SiO₂) oluşturabilmesi kimyasal özelliklerinin ametallere benzediğini gösterir (II. yargı doğru).\n3) Fiziksel özellikleri metallere, kimyasal özellikleri ametallere benzeyen ve yarı iletken olan silisyum (Si) yarımetal sınıfında yer alır (III. yargı doğru).\nDoğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_02_orb_055",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Atom numaraları ardışık olan X, Y ve Z element atomlarından Z soy gaz olduğuna göre elementlerin elektronegatifliklerinin büyükten küçüğe doğru sıralanışı aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Y, Z, X",
+      "B) Z, Y, X",
+      "C) Y, X, Z",
+      "D) Z, X, Y",
+      "E) X, Y, Z"
+    ],
+    "cevap": "C) Y, X, Z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Z bir soy gaz (8A grubu) ve X, Y, Z'nin atom numaraları ardışık olduğundan Z'nin atom numarası en büyüktür; çünkü 1. periyotta yalnızca H (1) ve He (2) bulunur ve 2'den önce iki element yer alamaz. Bu nedenle atom numaraları X < Y < Z şeklindedir.\n2) Atom numaraları ardışık olduğuna göre aynı periyotta X 6A grubunda, Y 7A grubunda (halojen), Z ise 8A grubunda (soy gaz) yer alır.\n3) Elektronegatiflik, bağ elektronlarını çekme gücüdür ve aynı periyotta soldan sağa doğru (6A → 7A) artar; bu yüzden Y > X olur. Soy gazlar (Z) kararlı yapıda olup bağ yapma eğilimi göstermediklerinden elektronegatiflikleri en küçüktür (sıfır kabul edilir).\n4) Büyükten küçüğe doğru sıralama Y, X, Z şeklinde olur."
+  },
+  {
+    "id": "kim_02_orb_056",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "I. ₃Li(g) + enerji ⟶ ₃Li⁺(g) + 1e⁻\nII. ₂₀Ca(k) + enerji ⟶ ₂₀Ca⁺(k) + 1e⁻\nIII. ₁₄Si(g) + enerji ⟶ ₁₄Si²⁺(g) + 2e⁻\nYukarıda verilen maddelerden elektron koparılması sonucu oluşan enerji değişimlerinden hangileri 1. iyonlaşma enerjisi tanımına uymaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1. iyonlaşma enerjisi, gaz hâldeki nötr bir atomdan 1 tane elektron koparmak için verilmesi gereken minimum enerjidir.\n2) I. tepkimede gaz (g) hâldeki nötr ₃Li atomundan 1 elektron koparıldığı için 1. iyonlaşma enerjisi tanımına uyar.\n3) II. tepkimede kalsiyum katı (k) hâlde verilmiştir. İyonlaşma enerjisi tanımı gereği atomun mutlaka gaz (g) hâlde olması gerekir; bu nedenle tanıma uymaz.\n4) III. tepkimede gaz hâldeki ₁₄Si atomundan tek seferde 2 elektron koparılmıştır. Bu enerji 1. ve 2. iyonlaşma enerjilerinin toplamıdır, tek başına 1. iyonlaşma enerjisi tanımına uymaz.\n5) Dolayısıyla II ve III numaralı değişimler 1. iyonlaşma enerjisi tanımına uymaz."
+  },
+  {
+    "id": "kim_02_orb_057",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "₂₀X²⁺ iyonu ile 20 nötronu bulunan Y⁻ iyonları birbirinin izotonu ve izoelektroniğidir.\nBuna göre;\nI. Y'nin nükleon sayısı 40'tır.\nII. X ve Y'nin kimyasal ve fiziksel özellikleri birbirinden farklıdır.\nIII. Nötr X ve Y elementlerinin elektron sayıları farklıdır.\nverilen ifadelerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) ₂₀X²⁺ iyonunun proton sayısı 20, yükü +2 olduğuna göre elektron sayısı 20 - 2 = 18'dir.\n2) Y⁻ iyonu, X²⁺ ile izoelektronik olduğuna göre Y⁻ iyonunun da elektron sayısı 18'dir. Yükü -1 olduğu için Y'nin proton sayısı 18 - 1 = 17 olarak bulunur.\n3) Y'nin 20 nötronu bulunduğundan nükleon sayısı (kütle numarası) = proton + nötron = 17 + 20 = 37'dir. Bu yüzden I. ifade (40'tır) yanlıştır.\n4) X (proton = 20) ve Y (proton = 17) farklı elementler olduğu için kimyasal ve fiziksel özellikleri birbirinden farklıdır; II. ifade doğrudur.\n5) Nötr atomlarda elektron sayısı proton sayısına eşittir. Nötr X'in 20, nötr Y'nin 17 elektronu vardır; yani elektron sayıları farklıdır, III. ifade doğrudur."
+  },
+  {
+    "id": "kim_02_ayd_001",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Atom modellerini tanımlayan bazı ifadeler;\n• Atom, içi dolu küredir.\n• Elektronlar çekirdekten belirli uzaklıklardaki dairesel yörüngelerde bulunabilirler.\n• Atomun tamamı \"+\" yükten oluşmuştur. Ancak, elektronlar bu \"+\" yükün içine rastgele dağılmıştır.\n• Bir elektronun yeri ve hızı aynı anda belirlenemez.\nşeklindedir.\n\nBuna göre, verilen ifadelerde hangi atom modeline ait bilgi bulunmamaktadır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Dalton",
+      "B) Thomson",
+      "C) Rutherford",
+      "D) Bohr",
+      "E) Modern Atom Teorisi"
+    ],
+    "cevap": "C) Rutherford",
+    "aciklama": "Verilen ifadeleri atom modelleriyle eşleştirelim: \"Atom, içi dolu küredir\" ifadesi Dalton'a; \"Elektronlar çekirdekten belirli uzaklıklardaki dairesel yörüngelerde bulunabilirler\" ifadesi Bohr'a; \"Atomun tamamı '+' yükten oluşmuştur ve elektronlar bunun içine rastgele dağılmıştır\" ifadesi Thomson'a; \"Bir elektronun yeri ve hızı aynı anda belirlenemez\" ifadesi ise Modern Atom Teorisi'ne (Heisenberg Belirsizlik İlkesi) aittir. Rutherford atom modeline (çekirdekli ve boşluklu yapı) ait bir ifade verilmemiştir."
+  },
+  {
+    "id": "kim_02_ayd_002",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Rutherford ve Thomson atom modellerine göre bulunan farklılıklar;\nI. Çekirdek yapısı\nII. Elektronların konumu\nIII. + yüklü yapıların varlığı\nözelliklerinden hangileri farklıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Thomson modelinde çekirdek kavramı yoktur; atom pozitif yüklü bir küre ve içine gömülü elektronlardan oluşur. Rutherford ise pozitif yüklerin merkezde \"çekirdek\" denilen çok küçük bir bölgede toplandığını, elektronların ise çekirdek etrafındaki geniş boşlukta bulunduğunu göstermiştir. Dolayısıyla çekirdek yapısı (I) ve elektronların konumu (II) iki model arasında farklıdır. Her iki modelde de pozitif yüklü yapıların varlığı (III) kabul edildiğinden bu özellik ortak noktadır."
+  },
+  {
+    "id": "kim_02_ayd_003",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Bohr Atom Modeline göre;\nI. Elektronlar, enerjilerine göre belirli enerji seviyelerinde hareket ederler.\nII. Bir elektrona enerji verildiğinde üst enerji seviyelerine geçebilir.\nIII. Elektronların tanecik özelliği gösterdiğini öne sürmüştür.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) II ve III",
+      "C) I ve III",
+      "D) I ve II",
+      "E) Yalnız II"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Bohr atom modeline göre elektronlar çekirdek etrafında belirli enerji seviyelerinde (yörüngelerde/katmanlarda) hareket eder (I doğru). Elektrona dışarıdan enerji verildiğinde elektron daha yüksek enerji seviyesine geçer, buna uyarılma denir (II doğru). Elektronların tanecik özelliğinin yanı sıra dalga özelliği de gösterdiği Modern Atom Teorisi'nde (de Broglie) ortaya konmuştur; Bohr modelinin öne sürdüğü bir yargı değildir (III yanlış)."
+  },
+  {
+    "id": "kim_02_ayd_004",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Thomson atom modeline göre;\nI. Elektronlar, sahip oldukları enerjilerine göre çekirdeğin etrafında bulunmaktadırlar.\nII. Pozitif yükler negatif yüklere eşittir.\nIII. Elektronların kütlesi atomun kütlesi yanında ihmal edilebilecek kadar küçüktür.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "Thomson atom modelinde çekirdek ve enerji düzeyleri bulunmaz; elektronlar pozitif yüklü küre içinde hareketsiz ve rastgele dağılmıştır (I yanlış). Atom elektriksel olarak nötr olduğu için pozitif yük sayısı negatif yük sayısına eşittir (II doğru). Ayrıca Thomson'a göre elektronların kütlesi çok küçük olduğundan atomun kütlesinin yanında ihmal edilir, kütleyi pozitif yükler oluşturur (III doğru)."
+  },
+  {
+    "id": "kim_02_ayd_005",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Nötronlarla ilgili olarak;\nI. Nötr taneciklerdir.\nII. Chadwick tarafından bulunmuşlardır.\nIII. Atomun çekirdek yükünü oluştururlar.\nverilen yargılardan hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) I ve III",
+      "C) I ve II",
+      "D) Yalnız II",
+      "E) Yalnız I"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Nötronlar atom çekirdeğinde bulunan yüksüz (nötr) temel taneciklerdir (I doğru) ve 1932 yılında James Chadwick tarafından keşfedilmişlerdir (II doğru). Atomun çekirdek yükünü pozitif yüklü protonlar oluşturur; nötronların elektrik yükü sıfır olduğu için çekirdek yüküne katkısı yoktur (III yanlış)."
+  },
+  {
+    "id": "kim_02_ayd_006",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Bazı atom modelleri ile ilgili;\nI. Aynı elementin bütün atomları özdeştir.\nII. İlk defa enerji yörüngelerinin belirtildiği atom modeli\nIII. İlk defa zıt yüklerin bahsedildiği atom modeli\nbilgileri verilmiştir.\n\nBuna göre, bu modelleri bulan bilim insanları aşağıdakilerden hangisinde doğru vermiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I. Dalton, II. Bohr, III. Thomson",
+      "B) I. Thomson, II. Dalton, III. Bohr",
+      "C) I. Dalton, II. Rutherford, III. Thomson",
+      "D) I. Thomson, II. Bohr, III. Rutherford",
+      "E) I. Rutherford, II. Bohr, III. Dalton"
+    ],
+    "cevap": "A) I. Dalton, II. Bohr, III. Thomson",
+    "aciklama": "\"Aynı elementin bütün atomları kütle ve diğer özellikler bakımından özdeştir\" görüşü Dalton atom modeline aittir. Elektronların belirli enerji yörüngelerinde bulunduğunu ilk defa Bohr ortaya koymuştur. Atomda pozitif (+) ve negatif (-) zıt yüklerin varlığından ilk defa bahseden ise Thomson'dır. Doğru eşleştirme A şıkkıdır."
+  },
+  {
+    "id": "kim_02_ayd_007",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Atom modelleri ile ilgili;\nI. Bohr atom modeline göre, elektronlar belirli enerji düzeylerinde bulunur.\nII. Rutherford, atom modeline göre, elektronlar katman adı verilen bulutsu yapıların içinde hareket etmektedir.\nIII. Thomson, atom modeline göre elektronlar çekirdek etrafında rastgele dolanır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Bohr atom modeline göre elektronlar çekirdek etrafında belirli enerji düzeylerinde (katmanlarda) bulunur (I doğru). Bulutsu yapılar (orbitaller) Modern Atom Teorisi'ne aittir, Rutherford modelinde yer almaz (II yanlış). Thomson atom modelinde çekirdek kavramı yoktur; elektronlar pozitif yüklü kürenin içine dağılmıştır (III yanlış)."
+  },
+  {
+    "id": "kim_02_ayd_008",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen taneciklerden hangisinin spektrumu Bohr atom modeline göre açıklanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) ₁H",
+      "B) ₂He",
+      "C) ₃Li",
+      "D) ₄Be",
+      "E) ₁₁Na⁺"
+    ],
+    "cevap": "A) ₁H",
+    "aciklama": "Bohr atom modeli yalnızca tek elektronlu taneciklerin (₁H, ₂He⁺, ₃Li²⁺ vb.) çizgi spektrumlarını başarılı bir şekilde açıklayabilir; çok elektronlu atomların spektrumlarını açıklayamamıştır. Verilen taneciklerin elektron sayıları sırasıyla ₁H: 1, ₂He: 2, ₃Li: 3, ₄Be: 4 ve ₁₁Na⁺: 10'dur. Bu nedenle yalnızca 1 elektrona sahip olan ₁H'nin spektrumu açıklanabilir."
+  },
+  {
+    "id": "kim_02_ayd_009",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Dalton atom modeline göre;\nI. Farklı elementlerin atomları birbirinden farklıdır.\nII. Çekirdeğin hacmi, atomun hacmine göre çok küçüktür.\nIII. Atomların yapısında çok büyük boşluklar bulunmaktadır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Dalton atom modeline göre bir elementin bütün atomları özdeşken farklı elementlerin atomları birbirinden farklıdır (I doğru). Çekirdek kavramı ve çekirdeğin hacminin çok küçük olduğu bilgisi Rutherford'a aittir (II yanlış). Dalton atomu içi dolu berk bir küre olarak kabul ettiği için atomda büyük boşluklar bulunduğunu öngörmemiştir (III yanlış)."
+  },
+  {
+    "id": "kim_02_ayd_010",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Rutherford deneyinde, yüksek enerjili alfa (⁴₂α⁺²) ışınlarını ince bir altın levhaya gönderdiğinde, büyük bir kısmının altın levhanın içinden sapmadan geçebildiğini görmüştür.\n\nBuna göre;\nI. Atomun büyük bir kısmı boşluktur.\nII. Atomun çekirdeği çok küçük bir hacim kaplamaktadır.\nIII. Elektronlar çekirdekten uzakta belirli enerji seviyelerinde bulunurlar.\nyukarıdaki sonuçlardan hangilerini çıkarmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Rutherford altın levha deneyinde alfa ışınlarının çok büyük bir kısmının sapmadan karşıya geçtiğini gözlemleyerek atomun büyük bir kısmının boşluktan oluştuğu sonucuna ulaşmıştır (I doğru). Işınların çok az bir kısmının sapmaya uğraması veya geri dönmesi ise pozitif yükün toplandığı çekirdeğin çok küçük bir hacim kapladığını gösterir (II doğru). Elektronların belirli enerji seviyelerinde bulunması fikri Rutherford'a değil Bohr'a aittir (III yanlış)."
+  },
+  {
+    "id": "kim_02_ayd_011",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Proton sayısı 37, nükleon sayısı 85 olan bir atomun +1 yüklü iyonunun elektron sayısı ve nötron sayısı sırası ile kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 37 - 48",
+      "B) 36 - 49",
+      "C) 37 - 85",
+      "D) 36 - 48",
+      "E) 38 - 48"
+    ],
+    "cevap": "D) 36 - 48",
+    "aciklama": "Bir atomda nükleon sayısı (kütle numarası), proton sayısı ile nötron sayısının toplamına eşittir. Proton sayısı 37 ve nükleon sayısı 85 olduğuna göre nötron sayısı = 85 - 37 = 48 olur. +1 yüklü katyon, nötr atomun 1 elektron vermiş hâlidir; bu nedenle elektron sayısı = 37 - 1 = 36'dır. Sırasıyla elektron ve nötron sayısı 36 - 48 olur."
+  },
+  {
+    "id": "kim_02_ayd_012",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "I⁻ iyonunda 54 tane elektron bulunmaktadır. Buna göre, I⁵⁺ ve I³⁺ iyonlarının elektron sayıları toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 108",
+      "B) 106",
+      "C) 102",
+      "D) 99",
+      "E) 98"
+    ],
+    "cevap": "E) 98",
+    "aciklama": "İyon yükü = Proton sayısı - Elektron sayısı formülünden I⁻ iyonunun proton sayısı: -1 = p - 54 → p = 53 bulunur. İyon oluşurken proton sayısı değişmez. I⁵⁺ iyonu 5 elektron verdiği için 53 - 5 = 48 elektrona, I³⁺ iyonu 3 elektron verdiği için 53 - 3 = 50 elektrona sahiptir. İkisinin elektron sayıları toplamı 48 + 50 = 98 olur."
+  },
+  {
+    "id": "kim_02_ayd_013",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "• He\n• Proton\n• Gama ışını\n• Nötron\n• Katyon\n• Elektron\n\nYukarıda verilenlerden kaç tanesi atom altı parçacıktır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "Atomu oluşturan temel atom altı parçacıklar proton, nötron ve elektrondur (3 tane). He bir atom, gama ışını elektromanyetik bir ışın (enerji), katyon ise artı yüklü bir iyondur; bunlar atom altı parçacık değildir."
+  },
+  {
+    "id": "kim_02_ayd_014",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Modern Atom Teorisine göre, bir temel enerji seviyesinde bulunabilecek en fazla elektron sayısı 2n² (n: Temel enerji seviyesi sayısı) formülü ile hesaplanır. Buna göre, bir atomun 1, 2, 3 ve 4. temel enerji seviyelerinde bulunabilecek en yüksek elektron sayıları aşağıdakilerin hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2, 8, 18, 32",
+      "B) 2, 8, 8, 32",
+      "C) 2, 8, 18, 8",
+      "D) 2, 8, 18, 18",
+      "E) 2, 8, 8, 8"
+    ],
+    "cevap": "A) 2, 8, 18, 32",
+    "aciklama": "2n² formülünde n yerine sırasıyla 1, 2, 3 ve 4 yazıldığında:\n• n = 1 için: 2 × 1² = 2\n• n = 2 için: 2 × 2² = 8\n• n = 3 için: 2 × 3² = 18\n• n = 4 için: 2 × 4² = 32\nen fazla elektron sayıları sırasıyla 2, 8, 18, 32 olarak bulunur."
+  },
+  {
+    "id": "kim_02_ayd_015",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Bir elementin son katmanındaki elektronlarına “değerlik elektronları” denir. Buna göre, aşağıdaki atomlardan hangisinin değerlik elektron sayısı 5 tir?",
+    "gorsel": null,
+    "siklar": [
+      "A) ₅B",
+      "B) ₆C",
+      "C) ₇N",
+      "D) ₈O",
+      "E) ₉F"
+    ],
+    "cevap": "C) ₇N",
+    "aciklama": "Nötr atomlarda proton sayısı elektron sayısına eşittir. Katman elektron dizilimleri yapıldığında 1. katman 2 elektron alır, kalanlar 2. katmana yazılır:\n• ₅B: 2) 3) → 3\n• ₆C: 2) 4) → 4\n• ₇N: 2) 5) → 5\n• ₈O: 2) 6) → 6\n• ₉F: 2) 7) → 7\nSon katmanında 5 elektron bulunduran atom ₇N'dir."
+  },
+  {
+    "id": "kim_02_ayd_016",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "₁₅P atomunun temel hal katman elektron dizilimi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2) 8) 7)",
+      "B) 2) 9) 5)",
+      "C) 2) 8) 5)",
+      "D) 2) 8) 15)",
+      "E) 2) 5) 8)"
+    ],
+    "cevap": "C) 2) 8) 5)",
+    "aciklama": "Nötr ₁₅P atomunun 15 elektronu vardır. Temel hâlde iç katmanlardan başlanarak 1. katmana 2, 2. katmana 8 elektron yerleştirilir; kalan 15 - (2 + 8) = 5 elektron ise 3. katmana yazılır. Dizilim 2) 8) 5) şeklindedir."
+  },
+  {
+    "id": "kim_02_ayd_017",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Aşağıda bazı atomların katman elektron dizilimleri verilmiştir. Buna göre, verilen dizilimlerden hangisi uyarılmış bir atoma aittir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2) 8) 3)",
+      "B) 2) 8) 3) 1)",
+      "C) 2) 8) 1)",
+      "D) 2) 1)",
+      "E) 2) 8) 8) 1)"
+    ],
+    "cevap": "B) 2) 8) 3) 1)",
+    "aciklama": "Temel hâldeki bir atomda elektronlar iç katmanlar tamamen dolmadan üst katmana geçmez (ilk 20 element için katmanlar sırasıyla 2, 8, 8, 2 şeklinde dolar). B seçeneğindeki 2) 8) 3) 1) diziliminde 3. katman 8'e tamamlanmadan 1 elektron 4. katmana yerleşmiştir; bu nedenle atom uyarılmış hâldedir."
+  },
+  {
+    "id": "kim_02_ayd_018",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Toplam tanecik sayısı 57 olan ³⁹X⁺ iyonunun katman elektron dizilimi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2) 8) 8) 2)",
+      "B) 8) 8) 1)",
+      "C) 2) 8) 9) 2)",
+      "D) 2) 8) 8)",
+      "E) 2) 8) 7)"
+    ],
+    "cevap": "D) 2) 8) 8)",
+    "aciklama": "Toplam tanecik sayısı = proton + nötron + elektron sayısıdır. Proton + nötron sayısı kütle numarasına eşittir ve ³⁹X⁺ iyonunda kütle numarası 39'dur. Buna göre 39 + elektron sayısı = 57 eşitliğinden iyonun elektron sayısı 57 - 39 = 18 bulunur. 18 elektronun katman dizilimi 2) 8) 8) şeklindedir."
+  },
+  {
+    "id": "kim_02_ayd_019",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Proton sayısı nötron sayısından 40 eksik olan Cıva (Hg) atomunun kütle numarası 200 dür. Buna göre, Hg atomunun çekirdek yükü kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 70",
+      "B) 80",
+      "C) 90",
+      "D) 100",
+      "E) 120"
+    ],
+    "cevap": "B) 80",
+    "aciklama": "Bir atomun çekirdek yükü, proton sayısına eşittir. Proton sayısı p, nötron sayısı n olursa p = n - 40 yani n = p + 40'tır. Kütle numarası (p + n) 200 olduğuna göre p + (p + 40) = 200 → 2p = 160 → p = 80 bulunur. Yani Hg atomunun çekirdek yükü 80'dir."
+  },
+  {
+    "id": "kim_02_ayd_020",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "+2 yüklü demir atomunun çekirdek yükü bilinmektedir. Buna göre, Fe atomu için;\nI. +3 yüklü iyonunun elektron sayısı\nII. Nötron sayısı\nIII. Nükleon sayısı\nniceliklerinden hangileri kesinlikle bulunabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Çekirdek yükü proton sayısına eşittir; dolayısıyla Fe atomunun proton sayısı bilinmektedir.\nI. Proton sayısı bilindiğinden +3 yüklü iyonunun elektron sayısı (proton sayısı - 3) kesinlikle bulunabilir.\nII ve III. Kütle numarası veya nötron sayısı hakkında bilgi verilmediği için nötron sayısı ve nükleon sayısı bulunamaz."
+  },
+  {
+    "id": "kim_02_ayd_021",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "I. X atomu X³⁺ iyonuna\nII. Y²⁺ iyonu Y⁻ iyonuna\nIII. Z atomu Z⁻ iyonuna\n\nBazı atom ve iyonların yüklerindeki değişim yukarıda verilmiştir. Buna göre, bu atom ve iyonların hangilerinde toplam tanecik sayısı artar?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "İyonlaşma sırasında proton ve nötron sayıları değişmez; yalnızca elektron sayısı değişir. Elektron alan taneciklerde toplam tanecik sayısı (p + n + e⁻) artar, elektron verenlerde azalır:\n• I. X → X³⁺: 3 elektron verilmiştir, toplam tanecik sayısı azalır.\n• II. Y²⁺ → Y⁻: Yük +2'den -1'e düştüğü için 3 elektron alınmıştır, toplam tanecik sayısı artar.\n• III. Z → Z⁻: 1 elektron alınmıştır, toplam tanecik sayısı artar."
+  },
+  {
+    "id": "kim_02_ayd_022",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "X ve Y taneciklerinin nötron sayıları farklıdır. Buna göre;\nI. Fiziksel özellikleri\nII. Kimyasal özellikleri\nIII. Çekirdek yükleri\nözellik ve niceliklerinden hangileri X ve Y için kesinlikle farklıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Fiziksel özellikler taneciklerin kütlelerine (proton, nötron ve elektron sayılarına) bağlıdır. X ve Y taneciklerinin nötron sayıları farklı olduğu için kütleleri ve dolayısıyla fiziksel özellikleri kesinlikle farklıdır. Ancak bu iki tanecik aynı elementin izotop atomları olabilir; bu durumda çekirdek yükleri (proton sayıları) ve elektron sayıları aynı olabileceği için kimyasal özellikleri ile çekirdek yükleri kesinlikle farklı değildir."
+  },
+  {
+    "id": "kim_02_ayd_023",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen iyonlardan hangisinin tanecikleri arasında n > e⁻ > p ilişkisi bulunur?",
+    "gorsel": null,
+    "siklar": [
+      "A) ¹⁶₈O²⁻",
+      "B) ³⁰₁₅P³⁻",
+      "C) ³⁹₁₉K⁺",
+      "D) ³²₁₆S²⁻",
+      "E) ⁸⁰₃₅Br⁻"
+    ],
+    "cevap": "E) ⁸⁰₃₅Br⁻",
+    "aciklama": "Bir atom veya iyonda proton sayısı (p) sol alt köşede, kütle numarası (p + n) sol üst köşede, iyon yükü ise sağ üst köşede yazılır. Nötron sayısı (n) = Kütle numarası - Proton sayısı ve Elektron sayısı (e⁻) = Proton sayısı - İyon yükü formülleriyle bulunur.\n\n• A) ¹⁶₈O²⁻ için: p = 8, n = 16 - 8 = 8, e⁻ = 8 - (-2) = 10 → e⁻ > n = p\n• B) ³⁰₁₅P³⁻ için: p = 15, n = 30 - 15 = 15, e⁻ = 15 - (-3) = 18 → e⁻ > n = p\n• C) ³⁹₁₉K⁺ için: p = 19, n = 39 - 19 = 20, e⁻ = 19 - (+1) = 18 → n > p > e⁻\n• D) ³²₁₆S²⁻ için: p = 16, n = 32 - 16 = 16, e⁻ = 16 - (-2) = 18 → e⁻ > n = p\n• E) ⁸⁰₃₅Br⁻ için: p = 35, n = 80 - 35 = 45, e⁻ = 35 - (-1) = 36 → n (45) > e⁻ (36) > p (35)\n\nDolayısıyla n > e⁻ > p ilişkisi E şıkkındaki ⁸⁰₃₅Br⁻ iyonunda bulunur."
+  },
+  {
+    "id": "kim_02_ayd_024",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Proton sayısı elektron sayısından büyük olan bir tanecik için;\nI. Katyondur.\nII. Anyondur.\nIII. Nötr hale dönüşürken elektron alır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Protonlar (+) yüklü, elektronlar (-) yüklüdür. Bir tanecikte proton sayısı elektron sayısından büyükse (p > e⁻), taneciğin net yükü pozitif olur. Pozitif yüklü iyonlara katyon denir (I doğru, II yanlış). Bu katyonun nötr hale (p = e⁻ durumuna) dönüşebilmesi için eksik olan elektronları dışarıdan alması gerekir (III doğru). Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "kim_02_ayd_025",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "X₂O₄²⁻ iyonunun bir tanesinde 46 elektron bulunmaktadır.\nBuna göre, X₂H₂ bileşiğinin bir taneciğinde kaç elektron bulunur? (₈O, ₁H)",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 12",
+      "C) 14",
+      "D) 16",
+      "E) 18"
+    ],
+    "cevap": "C) 14",
+    "aciklama": "Öncelikle X atomunun proton sayısını bulalım. X₂O₄²⁻ iyonu 2 tane X, 4 tane O atomu içerir ve -2 yüklü olduğu için nötr haline göre 2 elektron fazladır. Oksijenin proton sayısı 8 olduğundan:\nToplam e⁻ = 2·p(X) + 4·8 + 2 = 46\n2·p(X) + 34 = 46 → 2·p(X) = 12 → p(X) = 6 bulunur.\n\nX₂H₂ bileşiği nötr bir moleküldür (toplam proton = toplam elektron). Hidrojenin proton sayısı 1 olduğuna göre:\nToplam e⁻ = 2·6 + 2·1 = 12 + 2 = 14 elektron bulunur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_02_ayd_026",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Aynı elemente ait atomlar ile ilgili;\nI. Nötron sayıları eşittir.\nII. Kütle numaraları farklı ise izotop atomlardır.\nIII. Yükleri farklı ise hepsi iyondur.\nyargılarından hangileri her zaman doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Aynı elemente ait tüm atomların proton sayıları (atom numaraları) aynıdır.\n• I. Aynı elementin farklı nötron sayılarına sahip izotop atomları bulunabileceği için nötron sayıları her zaman eşit değildir (Yanlış).\n• II. Proton sayıları aynı, kütle numaraları (proton + nötron) farklı ise nötron sayıları da farklıdır. Proton sayısı aynı, nötron sayısı farklı atomlara izotop atomlar denir (Her zaman doğru).\n• III. Yükleri farklı olan iki atomdan biri nötr (yük = 0), diğeri iyon (örneğin +1 veya -1) olabilir; yani hepsinin iyon olması gerekmez (Yanlış).\nDoğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_02_ayd_027",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "¹⁰⁶₄₆Pd⁴⁺ iyonunun nötron sayısı (n) ile elektron sayısı (e⁻) arasındaki ilişki aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) n = e⁻",
+      "B) n = e⁻ + 18",
+      "C) n + 18 = e⁻",
+      "D) n + 9 = 2e⁻",
+      "E) n = 2e⁻ + 9"
+    ],
+    "cevap": "B) n = e⁻ + 18",
+    "aciklama": "¹⁰⁶₄₆Pd⁴⁺ iyonunda proton sayısı p = 46, kütle numarası 106 ve iyon yükü +4'tür.\n• Nötron sayısı (n) = Kütle numarası - Proton sayısı = 106 - 46 = 60\n• Elektron sayısı (e⁻) = Proton sayısı - İyon yükü = 46 - 4 = 42\n\nNötron ve elektron sayıları karşılaştırıldığında 60 = 42 + 18 olduğu görülür. Yani n = e⁻ + 18 ilişkisi vardır. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_02_ayd_028",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Temel hal elektron dizilimine sahip bir atomun 3. temel enerji seviyesinde en fazla kaç tane elektron bulunabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 8",
+      "C) 10",
+      "D) 12",
+      "E) 18"
+    ],
+    "cevap": "E) 18",
+    "aciklama": "Bir atomun n. temel enerji seviyesinde (katmanında) bulunabilecek en fazla elektron sayısı 2n² formülü ile hesaplanır.\n3. temel enerji seviyesi (n = 3) için:\nEn fazla elektron sayısı = 2 × 3² = 2 × 9 = 18'dir.\nDoğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_02_ayd_029",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Argon, atom numarası 18 olan bir soygazdır.\nBuna göre, Argon'un temel hal katman elektron dizilimi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2) 8) 2) 6)",
+      "B) 2) 6) 6) 4)",
+      "C) 2) 8) 8)",
+      "D) 2) 4) 4) 8)",
+      "E) 4) 6) 8)"
+    ],
+    "cevap": "C) 2) 8) 8)",
+    "aciklama": "Nötr Argon atomunun atom numarası (proton sayısı) 18 olduğu için temel halde 18 elektronu vardır. Katmanlara elektron yerleştirilirken içten dışa doğru sırasıyla 1. katmana en fazla 2, 2. katmana en fazla 8 elektron konur. Kalan 18 - (2 + 8) = 8 elektron ise 3. katmana yerleşir. Böylece dizilim 2) 8) 8) olur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_02_ayd_030",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "X atomunun temel hal katman elektron dizilimi bilinmektedir.\nBuna göre;\nI. Proton sayısı\nII. Kütle numarası\nIII. İzotoplarının çekirdek yükü\nniceliklerinden hangileri bulunabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve III",
+      "C) II ve III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve III",
+    "aciklama": "\"X atomu\" ifadesi taneciğin nötr olduğunu belirtir. Temel hal katman elektron dizilimi bilindiğinde toplam elektron sayısı, dolayısıyla nötr atomda buna eşit olan proton sayısı bulunur (I bulunabilir). Kütle numarası = Proton sayısı + Nötron sayısı olduğundan nötron sayısı bilinmeden kütle numarası bulunamaz (II bulunamaz). İzotop atomların proton sayıları (yani çekirdek yükleri) aynı olduğu için X'in izotoplarının çekirdek yükü de X'in proton sayısına eşittir ve bulunabilir (III bulunabilir). Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_02_ayd_031",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "X iyonu elektron alarak Y iyonuna dönüşmektedir.\nBuna göre;\nI. X katyondur.\nII. Y anyondur.\nIII. Y katyondur.\nyargılarından hangileri doğru olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) Yalnız II"
+    ],
+    "cevap": "A) I, II ve III",
+    "aciklama": "Elektron alan bir iyonun yükü azalır (daha negatif veya daha az pozitif olur). Örnek durumları inceleyelim:\n• X katyon olabilir: Örneğin X³⁺ + 1e⁻ → Y²⁺ dönüşümünde X de Y de katyondur (I ve III doğru olabilir).\n• Y anyon olabilir: Örneğin X⁺ + 2e⁻ → Y⁻ veya X⁻ + e⁻ → Y²⁻ dönüşümünde Y anyondur (II doğru olabilir).\nDolayısıyla her üç yargı da doğru olabilir. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_02_ayd_032",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Tek atomlu X, Y ve Z tanecikleri ile ilgili;\nI. X taneciğinin çapı, atomundan küçüktür.\nII. Sadece Y taneciğinin elektron sayısı proton sayısına eşittir.\nIII. Z taneciğinin elektron başına düşen çekim kuvveti atomununkinden küçüktür.\nbilgileri verilmektedir.\nBuna göre, X, Y ve Z taneciklerinin yükleri aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Anyon: Y, Katyon: X, Nötr: Y",
+      "B) Anyon: X, Katyon: Y, Nötr: Z",
+      "C) Anyon: Z, Katyon: Y, Nötr: X",
+      "D) Anyon: Z, Katyon: X, Nötr: Y",
+      "E) Anyon: Y, Katyon: X, Nötr: Z"
+    ],
+    "cevap": "D) Anyon: Z, Katyon: X, Nötr: Y",
+    "aciklama": "Atom elektron verdiğinde katyon oluşur ve elektron başına düşen çekim kuvveti arttığı için çapı küçülür; I. bilgiye göre X'in çapı atomundan küçük olduğundan X katyondur. Elektron sayısı proton sayısına eşit olan tanecik nötrdür; II. bilgiye göre Y nötrdür. Atom elektron aldığında anyon oluşur, elektron sayısı arttığı için elektron başına düşen çekim kuvveti azalır; III. bilgiye göre Z anyondur. Sonuç olarak Anyon: Z, Katyon: X, Nötr: Y olur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "kim_02_ayd_033",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Anyonlar ile ilgili,\nI. Elektron sayısı nötron sayısından fazladır.\nII. İyon yükü negatiftir.\nIII. Proton sayısı, nötron sayısına eşittir.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız II",
+    "aciklama": "Anyon, elektron almış ve elektron sayısı proton sayısından büyük (e⁻ > p) olan negatif (-) yüklü iyondur. Bu nedenle iyon yükü kesinlikle negatiftir (II kesinlikle doğru). Anyon tanımı elektron ile proton sayıları arasındaki ilişkiye dayanır; nötron sayısının elektron veya proton sayısına göre durumu element ve izotopuna göre değişebileceğinden I ve III kesin değildir. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_02_ayd_034",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "X atomunun kimyasal bir olay sonucunda elektron sayısının değiştiği bilinmektedir.\nBuna göre;\nI. Çekirdek yapısı değişir.\nII. Proton sayısı değişmez.\nIII. Nükleon sayısı değişir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Kimyasal olaylarda yalnızca atomların elektron dizilimi ve elektron sayıları değişir; atom çekirdeğindeki proton ve nötron sayıları değişmez. Bu nedenle çekirdek yapısı değişmez (I yanlış), proton sayısı değişmez (II doğru) ve proton + nötron toplamı olan nükleon sayısı da değişmez (III yanlış). Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_02_ayd_035",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Nötr atomlar için;\nI. Yüklü tanecik içermezler.\nII. Proton sayıları, nötron sayılarına eşittir.\nIII. Proton sayıları ile elektron sayıları arasındaki fark sıfırdır.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) Yalnız II",
+      "C) Yalnız I",
+      "D) II ve III",
+      "E) I ve III"
+    ],
+    "cevap": "A) Yalnız III",
+    "aciklama": "Nötr atomlarda (+) yüklü protonların sayısı (-) yüklü elektronların sayısına eşit olduğu için toplam yük sıfırdır.\n• I. Nötr atomlar (+) yüklü proton ve (-) yüklü elektron içerir, yani yüklü tanecik içerirler (Yanlış).\n• II. Proton sayısının nötron sayısına eşit olması zorunlu değildir; örneğin ²³₁₁Na atomunda 11 proton, 12 nötron vardır (Yanlış).\n• III. Proton sayısı elektron sayısına eşit olduğundan aralarındaki fark (p - e⁻) kesinlikle sıfırdır (Doğru).\nDoğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_02_ayd_036",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "İzobar oldukları bilinen iki atom için;\nI. Kimyasal özellikleri aynıdır.\nII. Proton sayıları aynıdır.\nIII. Çekirdekteki toplam tanecik sayıları aynıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız III",
+    "aciklama": "İzobar atomlar, kütle numaraları (proton + nötron sayıları) aynı, proton sayıları farklı olan atomlardır. Çekirdekteki toplam tanecik sayısı kütle numarasına eşit olduğu için III. yargı doğrudur. Proton sayıları farklı olduğundan farklı elementlere aittirler ve kimyasal özellikleri de farklıdır (I ve II yanlıştır)."
+  },
+  {
+    "id": "kim_02_ayd_037",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "³⁷₁₇Cl⁻ iyonu için;\nI. Toplam tanecik sayısı 55 tir.\nII. Nükleon sayısı 37 dir.\nIII. İzotopunun proton sayısı 17 den farklıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "³⁷₁₇Cl⁻ iyonunda proton sayısı 17, kütle numarası (nükleon sayısı) 37'dir. Nötron sayısı = 37 - 17 = 20 olur. İyon yükü -1 olduğu için elektron sayısı = 17 + 1 = 18'dir. Toplam tanecik sayısı = proton + nötron + elektron = 17 + 20 + 18 = 55'tir (I ve II doğrudur). İzotop atomların proton sayıları aynı, nötron sayıları farklıdır; dolayısıyla izotopunun proton sayısı da 17'dir (III yanlıştır)."
+  },
+  {
+    "id": "kim_02_ayd_038",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "X atomunun elektron dizilişini ₁₀Ne atomuna benzetebilmek için elektron alması, Y atomunun ise elektron vermesi gerektiği biliniyor.\nBuna göre, X ve Y atomları için;\nI. X atomunun katman sayısı Y atomundan daha azdır.\nII. Y atomunun çapı X ten büyüktür.\nIII. X atomunun proton sayısı Y atomundan daha küçüktür.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "₁₀Ne atomunun elektron dizilişi 2) 8) şeklindedir (2 katman, 10 elektron). X atomu elektron alarak 10 elektrona ulaştığına göre proton sayısı 10'dan küçüktür ve 2. periyotta (2 katmanlı) yer alır. Y atomu elektron vererek 10 elektrona ulaştığına göre proton sayısı 10'dan büyüktür ve 3. periyotta (3 katmanlı) yer alır. Bu nedenle X'in katman sayısı ve proton sayısı Y'den küçüktür (I ve III doğrudur). Katman sayısı fazla olan Y'nin atom çapı X'ten büyüktür (II doğrudur)."
+  },
+  {
+    "id": "kim_02_ayd_039",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "İzoelektronik oldukları bilinen X ve Y tanecikleri ile ilgili;\nI. Elektron dizilişleri aynıdır.\nII. En az bir tanesi iyon halindedir.\nIII. Nötron sayıları aynıdır.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) I ve III",
+      "C) II ve III",
+      "D) Yalnız I",
+      "E) Yalnız II"
+    ],
+    "cevap": "A) I ve II",
+    "aciklama": "İzoelektronik tanecikler, proton sayıları farklı olduğu hâlde elektron sayıları ve elektron dizilişleri aynı olan taneciklerdir (I kesinlikle doğrudur). Proton sayıları farklı ve elektron sayıları eşit olduğundan bu taneciklerin ikisi birden nötr olamaz; en az biri elektron almış veya vermiş yani iyon hâlindedir (II kesinlikle doğrudur). İzoelektronik taneciklerin nötron sayıları aynı olmak zorunda değildir (III kesin değildir)."
+  },
+  {
+    "id": "kim_02_ayd_040",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "¹⁷₉F⁻  ¹⁶₈O²⁻  ¹⁴₇N³⁻\nYukarıda verilen iyonlar ile ilgili;\nI. Çekirdek yükleri ile elektron sayılarının toplamı eşittir.\nII. Flor ve oksijen atomları izotondur.\nIII. Üç iyon da birbirlerinin izoelektroniğidir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "Taneciklerin proton (çekirdek yükü), nötron ve elektron sayılarını bulalım: ¹⁷₉F⁻ için p = 9, n = 8, e = 10; ¹⁶₈O²⁻ için p = 8, n = 8, e = 10; ¹⁴₇N³⁻ için p = 7, n = 7, e = 10. Çekirdek yükü + elektron sayısı toplamları sırasıyla 19, 18 ve 17 olup eşit değildir (I yanlıştır). F ve O atomlarının nötron sayıları eşit (8), proton sayıları farklı olduğundan izotondurlar (II doğrudur). Üç iyonun da elektron sayısı 10 (dizilişi 2) 8)) ve proton sayıları farklı olduğundan birbirlerinin izoelektroniğidir (III doğrudur)."
+  },
+  {
+    "id": "kim_02_ayd_041",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "³⁵₁₇Cl⁻ taneciği için;\nI. İzotopu ile atom numaraları aynıdır.\nII. İzoelektroniği ile elektron sayısı aynıdır.\nIII. İzobarı ile katman sayısı aynıdır.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "İzotop taneciklerin proton (atom) numaraları kesinlikle aynıdır (I doğrudur). İzoelektronik taneciklerin elektron sayıları ve elektron dizilişleri kesinlikle aynıdır (II doğrudur). İzobar taneciklerin kütle numaraları aynı, proton sayıları farklıdır; ayrıca elektron alıp vermiş iyonlar olabilecekleri için katman sayıları aynı olmak zorunda değildir (III kesin değildir)."
+  },
+  {
+    "id": "kim_02_ayd_042",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "I. İzotop: ¹₁H - ²₁D\nII. İzoelektronik: ₁₉K⁺ - ₁₈Ar\nIII. İzobar: ⁴₂He - ⁵₃Li\nYukarıda bazı kavramlarla atom çiftleri eşleştirilmiştir.\nBuna göre, yapılan eşleştirmelerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "I. ¹₁H ve ²₁D atomlarının proton sayıları aynı (1), kütle numaraları farklı olduğu için izotopturlar (doğru). II. ₁₉K⁺ (18 e⁻) ve ₁₈Ar (18 e⁻) farklı proton sayılarına, aynı elektron sayısına ve dizilişine sahip olduğu için izoelektroniktirler (doğru). III. ⁴₂He (kütle no: 4, nötron: 2) ve ⁵₃Li (kütle no: 5, nötron: 2) atomlarının kütle numaraları farklı olduğundan izobar değil, izotondurlar (yanlış)."
+  },
+  {
+    "id": "kim_02_ayd_043",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "• X atomu ile Y iyonunun izoelektronik oldukları bilinmektedir.\n• Y iyonunun elektron başına düşen çekim kuvveti nötr haline göre daha düşüktür.\nYukarıda verilen bilgilere göre;\nI. X atomunun çekirdek yükü, Y atomundan fazladır.\nII. Nötron sayıları eşitse izobar atomlardır.\nIII. Y iyonu anyondur.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Bir atom elektron aldığında elektron başına düşen çekim kuvveti azalır; bu nedenle Y iyonu elektron almıştır yani anyondur (III doğrudur). X nötr atomu ile Y anyonu izoelektronik olduğuna göre elektron sayıları eşittir. X nötr olduğu için proton sayısı elektron sayısına eşitken, Y anyon olduğu için proton sayısı elektron sayısından küçüktür. Dolayısıyla X'in çekirdek yükü (proton sayısı) Y'den büyüktür (I doğrudur). Proton sayıları farklı olduğundan nötron sayıları eşit olsa bile kütle numaraları eşit olamaz, yani izobar değil izoton olurlar (II yanlıştır)."
+  },
+  {
+    "id": "kim_02_ayd_044",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Fosforun allotropları kırmızı, beyaz ve siyah fosfordur.\nBuna göre, fosforun allotropları için;\nI. Fiziksel özellikleri aynıdır.\nII. Aynı element ile oluşturduğu bileşiğin kimyasal özelliği farklıdır.\nIII. Oksijen ile oluşturacakları bileşiklerin formülleri aynıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "Allotroplar, aynı elementin atomlarının uzayda farklı dizilmesiyle oluşan yapılardır. Bağ yapıları ve dizilişleri farklı olduğu için fiziksel özellikleri farklıdır (I yanlıştır). Ancak aynı element atomlarından oluştukları için başka bir elementle (örneğin oksijenle) tepkimeye girdiklerinde aynı formüle ve aynı kimyasal özelliğe sahip bileşikler oluştururlar (II yanlıştır, III doğrudur)."
+  },
+  {
+    "id": "kim_02_ayd_045",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Grafit ve elmas birbirinin allotropu olan iki maddedir.\nBuna göre, aynı koşullarda bulunan elmas ve grafit için;\nI. Yanma hızları\nII. Özkütleleri\nIII. Eşit miktarlarında bulunan proton sayısı\nniceliklerinden hangileri aynıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "Elmas ve grafit karbon elementinin allotroplarıdır. Allotropların kristal yapıları ve bağ düzenleri farklı olduğu için özkütle gibi fiziksel özellikleri ve tepkimeye girme (yanma) hızları farklıdır (I ve II yanlıştır). Her ikisi de aynı karbon atomlarından oluştuğu için eşit kütlelerinde (eşit mollerinde) aynı sayıda karbon atomu ve dolayısıyla aynı sayıda proton bulunur (III doğrudur)."
+  },
+  {
+    "id": "kim_02_ayd_046",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "I. Mendeleyev, periyodik cetvelde elementleri artan atom kütlelerine göre sıralamış ve ilk kez periyot kavramını kullanmıştır.\nII. Moseley, yaptığı X-ışınları deneyi ile, elementlerin atom numaralarını bulmuş, periyodik cetvelde elementlerin artan atom numaralarına göre sıralanmasını önermiştir.\nIII. Julius Lothar Meyer de Mendeleyev gibi elementleri artan atom kütlelerine göre sıraladığında bazı özelliklerin periyodik olarak tekrarlandığını söylemiştir.\n\nPeriyodik sistemin tarihçesi ile ilgili verilen bilgilerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Periyodik sistemin gelişiminde Dmitri Mendeleyev elementleri artan atom kütlelerine göre sıralamış ve ilk kez periyot (yatay sıra) kavramını kullanmıştır (I doğru). Henry Moseley, X-ışınları deneyiyle elementlerin atom numaralarını (proton sayılarını) belirlemiş ve modern periyodik sistemin artan atom numaralarına göre düzenlenmesini önermiştir (II doğru). Julius Lothar Meyer de Mendeleyev'den bağımsız olarak elementleri artan atom kütlelerine göre sıraladığında fiziksel özelliklerin periyodik olarak tekrarlandığını ortaya koymuştur (III doğru). Bu nedenle üç ifade de doğrudur."
+  },
+  {
+    "id": "kim_02_ayd_047",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "²ⁿ⁺¹ₙX²⁻ iyonunda proton, nötron ve elektron sayılarının toplamı 51 olduğuna göre, X atomunun periyodik tablodaki yeri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Periyot: 3, Grup: 4A",
+      "B) Periyot: 3, Grup: 6A",
+      "C) Periyot: 2, Grup: 4A",
+      "D) Periyot: 4, Grup: 6A",
+      "E) Periyot: 3, Grup: 8A"
+    ],
+    "cevap": "B) Periyot: 3, Grup: 6A",
+    "aciklama": "Kütle numarası (2n + 1) ve proton sayısı n olan X²⁻ iyonunda nötron sayısı = (2n + 1) - n = n + 1 olur. İyon yükü -2 olduğu için atom 2 elektron almıştır; dolayısıyla elektron sayısı = n + 2'dir. Proton, nötron ve elektron sayılarının toplamı: n + (n + 1) + (n + 2) = 3n + 3 = 51 ise 3n = 48 ve n = 16 bulunur. Proton sayısı 16 olan nötr X atomunun katman elektron dizilimi 2) 8) 6) şeklindedir. 3 katmanı olduğu için 3. periyotta, son katmanında 6 elektron bulunduğu için 6A grubunda yer alır."
+  },
+  {
+    "id": "kim_02_ayd_048",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Bir elementin periyodik tablodaki yeri aşağıdakilerden hangisi ile tek başına belirlenemez?",
+    "gorsel": null,
+    "siklar": [
+      "A) Çekirdek yükü",
+      "B) Nükleon sayısı ve nötron sayısı",
+      "C) Nötr atomun elektron sayısı",
+      "D) Nötron sayısı ve iyon yükü",
+      "E) İzotopunun proton sayısı"
+    ],
+    "cevap": "D) Nötron sayısı ve iyon yükü",
+    "aciklama": "Bir elementin periyodik tablodaki yerini bulabilmek için proton sayısını (atom numarasını) bilmek gerekir. Çekirdek yükü doğrudan proton sayısını verir (A). Nükleon sayısı (kütle numarası) ile nötron sayısının farkı proton sayısını verir (B). Nötr atomda elektron sayısı proton sayısına eşittir (C). İzotop atomların proton sayıları aynıdır, bu yüzden izotopunun proton sayısı da elementin yerini belirler (E). Ancak nötron sayısı ve iyon yükü bilinerek proton sayısına ulaşılamaz; çünkü elektron sayısı verilmemiştir (D)."
+  },
+  {
+    "id": "kim_02_ayd_049",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "X: 3. periyot alkali metal\nY: 3. periyot halojen\nZ: 2. periyot toprak metali\n\nPeriyodik cetvelde yerleri verilen elementlerin atom numaraları aşağıdakilerden hangisinde doğru karşılaştırılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) X > Y > Z",
+      "B) Y > X > Z",
+      "C) Z > Y > X",
+      "D) Z > X > Y",
+      "E) X > Z > Y"
+    ],
+    "cevap": "B) Y > X > Z",
+    "aciklama": "Özel grup adlarını hatırlayalım: Alkali metaller 1A grubu, toprak metalleri 3A grubu, halojenler ise 7A grubudur. Katman elektron dizilimi yazıldığında:\n- X (3. periyot 1A): 2) 8) 1) → atom numarası 11\n- Y (3. periyot 7A): 2) 8) 7) → atom numarası 17\n- Z (2. periyot 3A): 2) 3) → atom numarası 5\nBuna göre atom numaraları sıralaması Y > X > Z olur."
+  },
+  {
+    "id": "kim_02_ayd_050",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "X²⁻ ve Y²⁺ iyonlarının elektron sayıları eşittir.\n\nY elementi 4. periyot 2A grubunda olduğuna göre X elementinin atom numarası aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 24",
+      "B) 20",
+      "C) 16",
+      "D) 15",
+      "E) 12"
+    ],
+    "cevap": "C) 16",
+    "aciklama": "Y elementi 4. periyot 2A grubunda olduğundan katman elektron dizilimi 2) 8) 8) 2) şeklindedir ve atom numarası 20'dir. Y²⁺ iyonu 2 elektron verdiği için 20 - 2 = 18 elektrona sahiptir. X²⁻ ve Y²⁺ iyonlarının elektron sayıları eşit olduğundan X²⁻ iyonunun da 18 elektronu vardır. X atomu 2 elektron alarak 18 elektrona ulaştığına göre nötr X atomunun proton (atom) numarası 18 - 2 = 16'dır."
+  },
+  {
+    "id": "kim_02_ayd_051",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Periyodik tablodaki yeri bilinen baş grup elementinin;\nI. Değerlik elektron sayısı\nII. Çekirdek yükü\nIII. Nötron sayısı\nniceliklerinden hangileri bulunabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Periyodik tablodaki yeri bilinen bir baş grup (A grubu) elementinin periyot numarası katman sayısını, grup numarası ise değerlik elektron sayısını (helyum hariç; helyumun yeri bilindiğinde değerlik elektron sayısının 2 olduğu da bilinir) ve katman dizilimini doğrudan verir (I bulunur). Katman elektron diziliminden nötr atomun toplam elektron sayısı, yani çekirdek yükü (proton sayısı) hesaplanabilir (II bulunur). Ancak bir elementin nötron sayısı periyodik tablodaki yerinden bulunamaz, çünkü aynı elementin farklı nötron sayısına sahip izotopları vardır (III bulunamaz)."
+  },
+  {
+    "id": "kim_02_ayd_052",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "5. periyot 1A grubu elementi olan X ile 4. periyot 5A grubu elementi olan Y nin oluşturacağı kararlı bileşiğin formülü aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) X₃Y",
+      "B) XY₃",
+      "C) XY",
+      "D) XY₂",
+      "E) X₂Y₃"
+    ],
+    "cevap": "A) X₃Y",
+    "aciklama": "1A grubu elementi olan X bir alkali metaldir ve kararlı bileşiklerinde 1 elektron vererek +1 değerlik alır (X⁺). 5A grubu elementi olan Y ise bir ametaldir ve oktetini tamamlamak için 3 elektron alarak -3 değerlik alır (Y³⁻). İyon yükleri çaprazlandığında oluşacak kararlı iyonik bileşiğin formülü X₃Y olur."
+  },
+  {
+    "id": "kim_02_ayd_053",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "I. Xᵃ iyonunun çapı, nötr X atomundan büyüktür.\nII. Z atomu 2. periyot 7A grubu elementidir. Zᶜ iyonunun ise 10 elektronu vardır.\nIII. Y elementi 3. enerji düzeyinin 2. elementidir. Zᶜ iyonu ile Yᵇ iyonu izoelektroniktir.\n\nYukarıda verilen bilgilere göre Xᵃ, Yᵇ, Zᶜ iyonlarından hangileri anyondur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız Xᵃ",
+      "B) Yalnız Yᵇ",
+      "C) Xᵃ ve Zᶜ",
+      "D) Xᵃ ve Yᵇ",
+      "E) Yᵇ ve Zᶜ"
+    ],
+    "cevap": "C) Xᵃ ve Zᶜ",
+    "aciklama": "Anyonlar eksi (-) yüklü iyonlardır ve nötr atomun elektron almasıyla oluşurlar:\n- I. Bir atom elektron aldığında elektron başına düşen çekim kuvveti azaldığı için çapı büyür. Xᵃ iyonunun çapı nötr X atomundan büyük olduğundan Xᵃ anyondur.\n- II. Z, 2. periyot 7A grubunda olduğundan katman dizilimi 2) 7) şeklindedir ve proton sayısı 9'dur. Zᶜ iyonunun 10 elektronu varsa 1 elektron almıştır; yani c = -1 olup Zᶜ anyondur.\n- III. Y, 3. enerji düzeyinin (3. periyodun) 2. elementidir; yani 3. periyot 2A grubundadır (2) 8) 2), proton sayısı 12). Zᶜ ile izoelektronik olduğundan Yᵇ iyonunun da 10 elektronu vardır. 12 protonu ve 10 elektronu olan Yᵇ'nin yükü +2'dir; yani katyondur.\nDolayısıyla Xᵃ ve Zᶜ anyondur."
+  },
+  {
+    "id": "kim_02_ayd_054",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Periyodik sistemde 3. periyot 6A grubunda olan X elementinin -2 yüklü iyonu ile Y²⁺ iyonunun elektron sayıları eşittir.\n\nY atomunun nötron sayısı 19 olduğuna göre, nükleon sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 21",
+      "C) 35",
+      "D) 37",
+      "E) 39"
+    ],
+    "cevap": "E) 39",
+    "aciklama": "X elementi 3. periyot 6A grubunda yer aldığından katman elektron dizilimi 2) 8) 6) şeklindedir ve proton sayısı 16'dır. X²⁻ iyonunun elektron sayısı 16 + 2 = 18'dir. Y²⁺ iyonunun elektron sayısı da 18 olduğuna göre, Y atomunun proton sayısı 18 + 2 = 20'dir. Nükleon sayısı (kütle numarası) proton ve nötron sayılarının toplamına eşittir: 20 + 19 = 39."
+  },
+  {
+    "id": "kim_02_ayd_055",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Periyodik cetvelde 4. periyot 3A grubu elementi olan X in nötron sayısı 33 tür.\n\nBuna göre, X elementinin kütle numarası kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 31",
+      "B) 54",
+      "C) 64",
+      "D) 72",
+      "E) 76"
+    ],
+    "cevap": "C) 64",
+    "aciklama": "4. periyotta 2A grubundan sonra 10 tane B grubu (geçiş metali) elementi yer aldığı için 4. periyot 3A grubu elementinin katman elektron dizilimi 2) 8) 18) 3) şeklindedir. Buna göre X'in proton sayısı = 2 + 8 + 18 + 3 = 31 olur. Kütle numarası = proton sayısı + nötron sayısı = 31 + 33 = 64'tür."
+  },
+  {
+    "id": "kim_02_ayd_056",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "X elementinin periyodik cetveldeki yerini bulabilmek için;\nI. Kütle numarası\nII. Nötr atomunun elektron sayısı\nIII. Değerlik elektron sayısı\nniceliklerinden hangilerinin bilinmesi yeterlidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Bir elementin periyodik cetveldeki yeri proton sayısına (atom numarasına) göre belirlenir. Nötr bir atomun elektron sayısı doğrudan proton sayısına eşit olduğundan, II. öncül tek başına yeterlidir. Kütle numarası bilinse bile nötron sayısı bilinmeden proton sayısı bulunamaz (I yetersiz). Değerlik elektron sayısı ise yalnızca grup hakkında fikir verir, periyot numarasını vermez (III yetersiz)."
+  },
+  {
+    "id": "kim_02_ayd_057",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "₁₂X²⁺, Y³⁺ ve Z³⁻ iyonları izoelektroniktir.\n\nBuna göre; X, Y ve Z elementleri için;\nI. Değerlik elektron sayıları Z > Y > X tir.\nII. Atom yarıçapları X > Y > Z dir.\nIII. Z elementi kararlı bileşiklerinde sadece oktedini tamamlar.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "₁₂X²⁺ iyonunun elektron sayısı 12 - 2 = 10'dur. İzoelektronik oldukları için Y³⁺ ve Z³⁻ iyonlarının da 10 elektronu vardır:\n- X (proton = 12): 2) 8) 2) → 3. periyot 2A grubu (değerlik elektron sayısı = 2)\n- Y (proton = 10 + 3 = 13): 2) 8) 3) → 3. periyot 3A grubu (değerlik elektron sayısı = 3)\n- Z (proton = 10 - 3 = 7): 2) 5) → 2. periyot 5A grubu (değerlik elektron sayısı = 5)\nÖncülleri inceleyelim:\nI. Değerlik elektron sayıları Z (5) > Y (3) > X (2) şeklindedir (doğru).\nII. Atom yarıçapı katman sayısı büyük olanda daha büyüktür (3. periyot > 2. periyot). Aynı periyotta soldan sağa doğru atom yarıçapı azalır (2A > 3A). Dolayısıyla X > Y > Z'dir (doğru).\nIII. Z (proton = 7), 2. periyot 5A grubundaki ametaldir ve kararlı bileşiklerinde elektron alarak ya da ortaklaşarak son katmanını 8'e, yani sadece oktedine tamamlar; dublete tamamlayamaz (doğru)."
+  },
+  {
+    "id": "kim_02_ayd_058",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "₇X, ₁₃Y, ₁₅Z atomları ile ilgili olarak;\nI. X ve Z nin son katmanlarındaki elektron sayıları eşittir.\nII. Y ve Z benzer kimyasal özellik gösterirler.\nIII. X³⁻ ve Y³⁺ iyonlarının elektron dizilimleri aynı soygaz elektron düzenindedir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Nötr atomlarda atom numarası (sol alt köşedeki sayı) proton sayısına, o da elektron sayısına eşittir. Katman elektron dizilimleri sırasıyla şöyledir: ₇X: 2, 5 (son katmanında 5 elektron, 2. periyot 5A grubu); ₁₃Y: 2, 8, 3 (son katmanında 3 elektron, 3. periyot 3A grubu); ₁₅Z: 2, 8, 5 (son katmanında 5 elektron, 3. periyot 5A grubu). Buna göre I. öncül doğrudur çünkü X ve Z'nin son katmanlarında 5'er elektron vardır. II. öncül yanlıştır çünkü Y (3A grubu metali) ve Z (5A grubu ametali) farklı gruplardadır; benzer kimyasal özellik aynı gruptaki elementler (örneğin X ve Z) arasında görülür. III. öncülde X³⁻ iyonunun 7 + 3 = 10 elektronu (2, 8), Y³⁺ iyonunun da 13 - 3 = 10 elektronu (2, 8) vardır; dolayısıyla ikisi de 2. periyot soygazı olan neon (₁₀Ne) elektron düzenindedir. Doğru cevap I ve III'tür."
+  },
+  {
+    "id": "kim_02_ayd_059",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "2A grubu elementi olan magnezyumun PO₄³⁻ iyonuyla yaptığı bileşiğin formülü aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) MgPO₄",
+      "B) Mg₃(PO₄)₂",
+      "C) Mg(PO₄)₃",
+      "D) Mg(PO₄)₂",
+      "E) Mg₂(PO₄)₃"
+    ],
+    "cevap": "B) Mg₃(PO₄)₂",
+    "aciklama": "2A grubunda yer alan toprak alkali metaller (magnezyum gibi) kararlı bileşiklerinde 2 elektron vererek +2 yüklü katyon oluştururlar, yani magnezyum iyonu Mg²⁺ şeklindedir. Fosfat kök iyonu ise soruda PO₄³⁻ olarak verilmiştir (-3 yüklüdür). İyonik bileşiklerin formülü yazılırken iyon yüklerinin mutlak değerleri çaprazlanarak diğer iyonun sağ alt köşesine yazılır. Mg²⁺ iyonunun yükü olan 2, PO₄ grubunun altına (parantez kullanılarak), PO₄³⁻ iyonunun yükü olan 3 ise Mg'nin altına yazılır. Böylece bileşiğin formülü Mg₃(PO₄)₂ olur."
+  },
+  {
+    "id": "kim_02_ayd_060",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Periyodik cetvelin 4. yatay sırasındaki 13. elementi ile ilgili;\nI. Değerlik elektron sayısı 3 tür.\nII. Çekirdek yükü 31 dir.\nIII. 4. periyot 3A grubu elementidir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Periyodik sistemde yatay sıralar periyotları ifade eder, yani 4. yatay sıra 4. periyottur. İlk üç periyotta sırasıyla 2, 8 ve 8 olmak üzere toplam 2 + 8 + 8 = 18 element bulunur. 4. periyodun 13. elementinin atom numarası (çekirdek yükü) bu nedenle 18 + 13 = 31 olur (II. öncül doğrudur). 4. periyotta soldan sağa doğru 1A, 2A gruplarının ardından 10 adet B grubu (geçiş metali) yer alır; 13. sütun ise 3A grubuna denk gelir. Bu nedenle element 4. periyot 3A grubundadır (III. öncül doğrudur). A grubu elementlerinde grup numarası değerlik elektron sayısını verdiğinden değerlik elektron sayısı 3'tür (I. öncül doğrudur). Üç yargı da doğrudur."
+  },
+  {
+    "id": "kim_02_ayd_061",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "K, L, M atomlarının çekirdek yükleri sırasıyla ardışık sayılardır.\nL halojen olduğuna göre;\nI. M, soygazdır.\nII. K nın değerlik elektron sayısı 6 dır.\nIII. Üçü de aynı periyottadır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Atomların çekirdek yükü proton sayısına (atom numarasına) eşittir ve periyodik sistemde elementler artan atom numaralarına göre sıralanır. K, L, M'nin çekirdek yükleri ardışık sayılar olduğuna göre L'nin bir eksiği olan K hemen solunda, bir fazlası olan M ise hemen sağındadır. Halojenler 7A grubundadır ve ilk halojen olan flor (₉F) 2. periyotta yer alır. Tüm 7A grubu elementlerinin hemen solunda aynı periyotta 6A grubu, hemen sağında ise aynı periyotta 8A grubu (soygaz) bulunur. Dolayısıyla M bir soygazdır (I. öncül doğru), K ise 6A grubunda olduğu için değerlik elektron sayısı 6'dır (II. öncül doğru) ve üçü de aynı periyottadır (III. öncül doğru)."
+  },
+  {
+    "id": "kim_02_ayd_062",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Periyodik tablodaki bazı grupların özellikleri ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Alkali metallerin çekirdek yükleri arttıkça metalik bağ kuvvetleri azalır.",
+      "Aynı periyottaki toprak alkali metallerin erime noktası alkali metallerden yüksektir.",
+      "Soygazlar doğada tek atomlu ve gaz halinde bulunurlar.",
+      "Halojenlerin atom numaralarının arttığı yönde erime ve kaynama sıcaklıkları azalır.",
+      "Geçiş elementleri bileşiklerinde farklı pozitif değerlik alabilirler."
+    ],
+    "cevap": "Halojenlerin atom numaralarının arttığı yönde erime ve kaynama sıcaklıkları azalır.",
+    "aciklama": "7A grubundaki halojenler (F₂, Cl₂, Br₂, I₂) doğada iki atomlu moleküller halinde bulunur ve molekülleri arasında yalnızca London kuvvetleri etkindir. Grupta yukarıdan aşağıya doğru inildikçe atom numarası, toplam elektron sayısı ve molekül kütlesi artar. Bu artış London kuvvetlerini güçlendirdiği için erime ve kaynama sıcaklıkları azalmaz, aksine artar (F₂ ve Cl₂ gaz, Br₂ sıvı, I₂ katıdır). Diğer seçeneklerdeki tüm bilgiler doğrudur: 1A grubunda aşağı indikçe çap büyüdüğü için metalik bağ zayıflar; aynı periyottaki 2A metallerinin çapı 1A metallerinden küçük ve değerlik elektron sayısı daha fazla olduğu için erime noktaları yüksektir; soygazlar tek atomlu gazdır; geçiş metalleri bileşiklerinde farklı pozitif değerlik alabilir."
+  },
+  {
+    "id": "kim_02_ayd_063",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "• Periyodik tabloda değerlik elektron sayısı 2 olan X elementinin oksidinin sulu çözeltisi bazik özellik gösterir.\n• Y elementi ametal olup değerlik elektron sayısı kendisine en yakın soygazdan 3 eksiktir.\nBu verilere göre, baş grup elementi olan X ve Y nin oluşturduğu kararlı bileşiğin formülü aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "X₃Y₂",
+      "X₂Y₃",
+      "XY₂",
+      "XY",
+      "X₂Y"
+    ],
+    "cevap": "X₃Y₂",
+    "aciklama": "Baş grup (A grubu) elementi olan X'in değerlik elektron sayısı 2'dir. Soygaz olan He oksit oluşturmadığı ve X'in oksidinin sulu çözeltisi bazik özellik gösterdiği için X bir metaldir, yani 2A (toprak alkali metaller) grubundadır. 2A grubu metalleri kararlı bileşiklerinde 2 elektron vererek X²⁺ iyonu oluşturur. Y ise ametaldir ve değerlik elektron sayısı en yakın soygazdan (8) 3 eksiktir: 8 - 3 = 5, yani Y elementi 5A grubundadır. 5A grubu ametalleri metallerle iyonik bileşik oluştururken oktete ulaşmak için 3 elektron alır ve Y³⁻ iyonuna dönüşür. X²⁺ ve Y³⁻ iyonlarının yükleri çaprazlandığında kararlı iyonik bileşiğin formülü X₃Y₂ olur."
+  },
+  {
+    "id": "kim_02_ayd_064",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Periyodik cetvelde değerlik elektron sayısı 2 olan baş grup elementleri ile ilgili olarak;\nI. Temel enerji düzeyi sayıları\nII. Grup numaraları\nIII. Reaksiyona girme istekleri\nniceliklerinden hangileri farklı olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "Baş grup (A grubu) elementlerinden değerlik elektron sayısı 2 olanlar sadece 2A grubu metalleri (Be, Mg, Ca...) değildir; 8A grubundaki Helyum (₂He) elementinin de değerlik elektron sayısı 2'dir. Bu durum üç niceliğin de farklı olabilmesine yol açar:\nI. Farklı periyotlarda bulundukları için temel enerji düzeyi (katman) sayıları farklı olabilir.\nII. Grup numaraları 2A veya 8A olabileceğinden farklı olabilir.\nIII. 2A grubu metalleri aktif olup kolayca tepkimeye girerken, 8A grubundaki He soygaz olduğu için reaksiyona girme isteği yoktur; ayrıca 2A grubu içinde de aşağı inildikçe tepkimeye girme isteği artar.\nDolayısıyla üç nicelik de farklı olabilir."
+  },
+  {
+    "id": "kim_02_ayd_065",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Bir X elementinin bazı özellikleri şöyledir;\n• Elektron sayısı kendisine en yakın soygazdan 1 farklıdır.\n• Oda koşullarında moleküler halde bulunur.\n• Elektriği iletmez.\nBuna göre, X elementi ile ilgili;\nI. Periyodik tablonun 7A grubundadır.\nII. Periyodik tablonun 1A grubundadır.\nIII. Ametaldir.\nIV. Kararlı bileşiklerinde oktetini tamamlar.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "II ve III",
+      "III ve IV",
+      "I, III ve IV"
+    ],
+    "cevap": "Yalnız III",
+    "aciklama": "Elektron sayısı en yakın soygazdan 1 farklı olan elementler; 1A grubu alkali metalleri (soygazdan 1 fazla), 7A grubu halojenleri (soygazdan 1 eksik) veya 1A grubundaki Hidrojen (₁H, ₂He'dan 1 eksik) olabilir. X oda koşullarında moleküler halde bulunduğu ve elektriği iletmediği için metal olamaz (alkali metaller elenir). Geriye 7A halojenleri (F₂, Cl₂, Br₂, I₂) ile 1A grubundaki ametal olan Hidrojen (H₂) kalır. X hem 7A hem 1A (H) olabileceği için I ve II kesin değildir. Hidrojen kararlı bileşiklerinde dubletini (2 elektron) tamamladığı için IV de kesin değildir. Ancak hem hidrojen hem de halojenler ametal olduğundan III. yargı kesinlikle doğrudur."
+  },
+  {
+    "id": "kim_02_ayd_066",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "X²⁻ iyonunun kütle numarası 79, nötron sayısı 45 dir.\nBuna göre, X elementi için;\nI. 4. periyot 6A grubu elementidir.\nII. Elektron sayısı 36 dır.\nIII. Katı ve sıvı halde elektrik akımını iletir.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "II ve III",
+    "aciklama": "Kütle numarası = Proton sayısı + Nötron sayısı formülünden proton sayısı = 79 - 45 = 34 bulunur. X²⁻ iyonunun yükü -2 olduğu için iyonun elektron sayısı 36'dır; ancak soru \"X elementi\" (yani nötr X atomu) için sorduğundan nötr X'in elektron sayısı proton sayısına eşit olup 34'tür. Bu nedenle II. yargı yanlıştır. 34 protonlu X'in elektron dizilimi 2, 8, 18, 6 şeklindedir; 4 katmanı ve 6 değerlik elektronu olduğu için 4. periyot 6A grubu elementidir (I doğrudur). 6A grubu elementi olan X bir ametaldir ve ametaller katı ya da sıvı halde elektrik akımını iletmez (III yanlıştır)."
+  },
+  {
+    "id": "kim_02_ayd_067",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "X, Y ve Z atomları için;\n• Benzer kimyasal özellik gösterirler.\n• Serbest halde iki atomlu molekül halinde bulunurlar.\nbilgileri veriliyor.\nBuna göre;\nI. Atom numaraları X < Y < Z ise erime noktası en yüksek olan Z dir.\nII. Atom numarası en küçük olan Z ise atom hacmi de en küçük olan Z dir.\nIII. Metalik özellik gösterirler.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "Benzer kimyasal özellik göstermeleri aynı grupta yer aldıklarını, serbest halde iki atomlu (diatomik) molekül halinde bulunmaları ise ametal ve 7A grubu halojenleri (F₂, Cl₂, Br₂, I₂) olduklarını gösterir (metaller molekül oluşturmaz). Bu nedenle III. yargı yanlıştır. Aynı grupta yukarıdan aşağı inildikçe atom numarası ve katman sayısı artar; buna bağlı olarak atom hacmi ve moleküller arası London kuvvetleri de artar. Dolayısıyla atom numarası en büyük olan Z en alttadır ve erime noktası en yüksektir (I doğru). Atom numarası en küçük olan Z en üstte olacağından atom hacmi de en küçüktür (II doğru)."
+  },
+  {
+    "id": "kim_02_ayd_068",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Soygazlara ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Oda koşullarında tek atomlu ve gaz halinde bulunurlar.",
+      "İnert özellik gösterirler.",
+      "Metallerle iyonik bağlı bileşik oluştururlar.",
+      "Bileşik yapma istekleri yoktur.",
+      "Kararlıdırlar."
+    ],
+    "cevap": "Metallerle iyonik bağlı bileşik oluştururlar.",
+    "aciklama": "Soygazlar (8A grubu) değerlik katmanları tamamen dolu olduğu için çok kararlı elektron dizilimine sahiptirler. Bu yüzden elektron alma veya verme eğilimleri yoktur; metallerle elektron alışverişi yaparak iyonik bağlı bileşik oluşturamazlar. Oda koşullarında tek atomlu (monoatomik) ve gaz halinde bulunurlar, kimyasal tepkimelere karşı isteksiz (inert) yapıdadırlar."
+  },
+  {
+    "id": "kim_02_ayd_069",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "• X in değerlik elektron sayısı 5 tir.\n• Y ile T kararlı Y₃T₂ iyonik bileşiğini oluşturuyor.\nA grubu elementleri olan X, Y ve T ile ilgili;\nI. Y, toprak alkali metalidir.\nII. Y ile T aynı periyotta bulunur.\nIII. X ile T nin değerlik elektron sayıları aynıdır.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve III",
+    "aciklama": "İyonik bileşik formüllerinde önce katyon (pozitif yüklü metal), sonra anyon (negatif yüklü ametal) yazılır. Y₃T₂ bileşiği çaprazlama kuralının tersiyle çözüldüğünde Y²⁺ ve T³⁻ iyonlarından oluştuğu görülür. Baş grup (A grubu) elementi olan Y, bileşiğinde +2 yükseltgenme basamağına sahip olduğuna göre 2A grubu (toprak alkali) metalidir (I kesinlikle doğrudur). T ise -3 yüklü anyon oluşturduğuna göre 5A grubu ametalidir ve değerlik elektron sayısı 5'tir. X'in de değerlik elektron sayısı 5 verildiğinden X ile T'nin değerlik elektron sayıları aynıdır (III kesinlikle doğrudur). Y ile T farklı periyotlarda da bulunabileceği için II kesin değildir."
+  },
+  {
+    "id": "kim_02_ayd_070",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Atom numaraları soygazlardan 1 fazla olan elementler ile ilgili aşağıda verilen bilgilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "En aktif metallerdir.",
+      "Kuvvetli indirgendirler.",
+      "Doğada atomik olarak bulunurlar.",
+      "Atom numaraları arttıkça erime ve kaynama noktaları düşer.",
+      "Oksitlerinin sulu çözeltisi bazik özellik gösterir."
+    ],
+    "cevap": "Doğada atomik olarak bulunurlar.",
+    "aciklama": "Atom numarası bir soygazdan 1 fazla olan elementler 1A grubundaki alkali metallerdir (Li, Na, K, Rb, Cs, Fr; Hidrojen öncesinde soygaz olmadığı için bu tanıma girmez). Alkali metaller değerlik elektronunu çok kolay verdikleri için periyodik sistemin en aktif metalleri ve en kuvvetli indirgenleridir. Çok aktif oldukları için doğada asla serbest (atomik) halde bulunmazlar, daima bileşikleri halinde bulunurlar. Grupta aşağı inildikçe atom çapı büyüyüp metalik bağ zayıfladığı için erime-kaynama noktaları düşer ve metal oksitlerinin sulu çözeltileri bazik özellik gösterir."
+  },
+  {
+    "id": "kim_02_ayd_071",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "Periyodik cetvelde 3A grubu elementleri ile ilgili olarak aşağıdaki yargılardan hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Serbest halde atomiktirler.",
+      "Değerlik elektron sayıları 3 tür.",
+      "Hepsi metaldir.",
+      "Asitlerle tepkimelerinden H₂ gazı açığa çıkar.",
+      "Grubun 2. elementi amfoter özellik gösterir."
+    ],
+    "cevap": "Hepsi metaldir.",
+    "aciklama": "3A grubunun (toprak metalleri) değerlik elektron sayısı 3'tür ve grup üyeleri B (Bor), Al (Alüminyum), Ga, In, Tl şeklindedir. Grubun ilk elementi olan Bor (₅B) bir metal değil, yarı metaldir. Bu nedenle \"Hepsi metaldir\" yargısı yanlıştır. Grubun 2. elementi olan Alüminyum (₁₃Al) ise hem asitlerle hem kuvvetli bazlarla tepkimeye girip H₂ gazı açığa çıkaran amfoter bir metaldir."
+  },
+  {
+    "id": "kim_02_ayd_072",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Kolay",
+    "soru": "I. Aynı periyotta yer alan elementler benzer kimyasal özellik gösterirler.\nII. Aynı grupta bulunan elementlerin değerlik elektron sayıları aynıdır.\nIII. En büyük baş kuantum sayısı, bir elementin periyodik tabloda hangi yatay sırada olduğunu gösterir.\nPeriyot ve gruplarla ilgili yukarıdaki yargılardan hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız III",
+    "aciklama": "I. Aynı periyotta (yatay sırada) soldan sağa gidildikçe elementler metalden ametale ve soygaza doğru değiştiği için kimyasal özellikleri benzer değildir; benzer kimyasal özellik genellikle aynı gruptaki elementlerde görülür (Yanlış).\nII. Aynı grupta bulunan elementlerin değerlik elektron sayıları genellikle aynıdır ancak 8A grubundaki Helyum'un (₂He) değerlik elektron sayısı 2 iken diğer soygazlarınki 8'dir; bu yüzden kesin değildir (Yanlış).\nIII. En büyük baş kuantum sayısı (katman sayısı), elementin periyot numarasını yani periyodik tablodaki yatay sırasını verir (Kesinlikle doğrudur)."
+  },
+  {
+    "id": "kim_02_ayd_073",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "• Oksitli bileşiğinin sulu çözeltisi asidik özellik gösteriyor.\n• Periyodunun elektron alma isteği en büyük elementidir.\nYukarıda özellikleri verilen 3. periyot elementinin atom numarası aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 7",
+      "B) 15",
+      "C) 16",
+      "D) 17",
+      "E) 33"
+    ],
+    "cevap": "D) 17",
+    "aciklama": "3. periyot elementinin 3 elektron katmanı vardır. Oksidinin sulu çözeltisinin asidik özellik göstermesi bu elementin bir ametal olduğunu gösterir. Aynı periyotta soldan sağa gidildikçe (8A soygazları hariç) elektron alma isteği artar; bu nedenle periyodunun elektron alma isteği en büyük elementi 7A grubu (halojen) elementidir. 3. periyot 7A grubundaki elementin elektron dağılımı 2, 8, 7 şeklindedir ve atom numarası 2 + 8 + 7 = 17'dir."
+  },
+  {
+    "id": "kim_02_ayd_074",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "X, Y ve Z elementleri periyodik tabloda benzer kimyasal özellik göstermektedirler.\n• Elektron alma eğilimi en büyük olan Y dir.\n• Katman sayısı en fazla olan Z dir.\nBu elementlerin 1. iyonlaşma enerjilerine göre büyükten küçüğe sıralanışı nasıldır?",
+    "gorsel": null,
+    "siklar": [
+      "A) X > Y > Z",
+      "B) Z > X > Y",
+      "C) Y > X > Z",
+      "D) X > Z > Y",
+      "E) Y > Z > X"
+    ],
+    "cevap": "C) Y > X > Z",
+    "aciklama": "Benzer kimyasal özellik gösteren X, Y ve Z elementleri aynı grupta yer alır. Aynı grupta yukarıdan aşağıya doğru katman sayısı ve atom yarıçapı artarken elektron alma eğilimi ile 1. iyonlaşma enerjisi azalır. Elektron alma eğilimi en büyük olan Y en üstte, katman sayısı en fazla olan Z en alttadır (yukarıdan aşağıya: Y, X, Z). 1. iyonlaşma enerjisi aşağıdan yukarıya doğru arttığı için sıralama Y > X > Z olur."
+  },
+  {
+    "id": "kim_02_ayd_075",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "• Z elementi bir soygazdır.\n• Y²⁻ iyonunun elektron dizilimi ₁₈Ar atomunun elektron dizilimine benzer.\n• X atomunun değerlik elektron sayısı 5 tir.\nBuna göre, aynı periyotta bulunan X, Y ve Z baş grup elementlerinin grup numaraları arasındaki ilişki nasıldır?",
+    "gorsel": null,
+    "siklar": [
+      "A) X > Y > Z",
+      "B) Z > Y > X",
+      "C) Y > X > Z",
+      "D) Y > Z > X",
+      "E) Z > X > Y"
+    ],
+    "cevap": "B) Z > Y > X",
+    "aciklama": "X, Y ve Z aynı periyotta bulunan baş grup (A grubu) elementleridir. Y²⁻ iyonunun 18 elektronu olduğuna göre nötr Y atomunun atom numarası 18 - 2 = 16'dır. ₁₆Y atomunun elektron dağılımı 2, 8, 6 olduğundan Y, 3. periyot 6A grubundadır. Z bir soygaz olduğu için aynı periyotta 8A grubunda yer alır. X'in değerlik elektron sayısı 5 olduğundan X, 5A grubundadır. Grup numaraları Z (8A) > Y (6A) > X (5A) şeklinde sıralanır."
+  },
+  {
+    "id": "kim_02_ayd_076",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "I. ₇N ile ₁₅P\nII. ₂He ile ₁₈Ar\nIII. ₁H ile ₃Li\nYukarıda verilen atom çiftlerinden hangilerinin kimyasal özellikleri benzerdir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Aynı grupta bulunan ve aynı element sınıfına ait olan atomların kimyasal özellikleri benzerdir.\nI. ₇N (2, 5 → 5A) ve ₁₅P (2, 8, 5 → 5A) aynı grupta yer alan ametallerdir; kimyasal özellikleri benzerdir.\nII. ₂He (8A) ve ₁₈Ar (2, 8, 8 → 8A) soygazdır; kimyasal özellikleri benzerdir.\nIII. ₁H (ametal) ile ₃Li (alkali metal) ikisi de 1A grubunda olsa da biri ametal diğeri metal olduğu için kimyasal özellikleri benzer değildir."
+  },
+  {
+    "id": "kim_02_ayd_077",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Baş grup elementleri olan K, L ve M ile ilgili olarak aşağıdaki bilgiler veriliyor.\n• Aynı periyottadırlar.\n• K ve L nin oksitleri bazik, M nin oksiti asidik özellik göstermektedir.\nBuna göre; K, L ve M elementleri ile ilgili;\nI. 1. periyotta bulunabilirler.\nII. K ve L nin çekirdek yükü M den küçüktür.\nIII. K ve L aralarında iyonik bağlı bileşik oluştururlar.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Oksitleri bazik özellik gösteren K ve L metal, oksiti asidik özellik gösteren M ise ametaldir.\nI. 1. periyotta yalnızca hidrojen (ametal) ve helyum (soygaz) vardır, metal bulunmaz; bu nedenle 1. periyotta bulunamazlar (Yanlış).\nII. Aynı periyotta soldan sağa atom numarası (çekirdek yükü) artar. Metaller solda, ametaller sağda yer aldığı için K ve L'nin çekirdek yükü M'den küçüktür (Doğru).\nIII. K ve L'nin ikisi de metaldir; metaller kendi aralarında iyonik bağlı bileşik oluşturmaz, alaşım oluştururlar (Yanlış).\nYanlış olanlar I ve III'tür."
+  },
+  {
+    "id": "kim_02_ayd_078",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "₁₈Ar ile aynı periyotta bulunan K, L ve M elementleri için şu bilgiler veriliyor.\n• Ametalik özelliği en büyük olan K dır.\n• Değerlik elektron sayısı en küçük olan L dir.\nBuna göre, elementlerin atom numaralarının büyükten küçüğe doğru sıralanışı hangi seçenekte doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) L, M, K, Ar",
+      "B) K, Ar, M, L",
+      "C) K, M, L, Ar",
+      "D) Ar, K, M, L",
+      "E) Ar, K, L, M"
+    ],
+    "cevap": "D) Ar, K, M, L",
+    "aciklama": "₁₈Ar (2, 8, 8) 3. periyot 8A grubunda yer alan bir soygazdır ve aynı periyotta atom numarası en büyük olan elementtir. Aynı periyotta soldan sağa gidildikçe değerlik elektron sayısı ve (soygazlar hariç) ametalik özellik artar. Ametalik özelliği en büyük olan K, 7A grubunda (Ar'dan hemen önce) yer alır. Değerlik elektron sayısı en küçük olan L en soldadır, M ise ikisinin arasındadır. Atom numaralarının büyükten küçüğe sıralaması Ar, K, M, L olur."
+  },
+  {
+    "id": "kim_02_ayd_079",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "ₐX, ₐ₊₁Y, ₐ₊₂Z atomlarından X halojen olduğuna göre;\nI. X ve Z elementleri arasında ZX bileşiği oluşur.\nII. Değerlik elektron sayısı en fazla olan Y dir.\nIII. Her üçüde aynı periyotta bulunur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Atom numaraları ardışık (a, a+1, a+2) olan elementlerden X bir halojen (7A grubu) ise; bir sonraki element Y aynı periyodun sonundaki 8A grubu soygazı (en küçük halojen ₉F olduğundan Y helyum olamaz, değerlik elektron sayısı 8'dir), Z ise bir alt periyodun başındaki 1A grubu alkali metalidir.\nI. Z (+1) ve X (-1) iyonları arasında ZX iyonik bileşiği oluşur (Doğru).\nII. Değerlik elektron sayıları X = 7, Y = 8, Z = 1 olduğundan en fazla olan Y'dir (Doğru).\nIII. Z bir sonraki periyotta yer alır, üçü aynı periyotta değildir (Yanlış)."
+  },
+  {
+    "id": "kim_02_ayd_080",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "• ₂₁X³⁺ iyonuyla Y²⁻ iyonu izoelektroniktir.\n• Değerlik elektron sayısı 6 olan Z atomunun katman sayısı Y nin katman sayısından bir eksiktir.\nBuna göre, özellikleri verilen Z elementi ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Doğada Z₂ ve Z₃ olmak üzere iki allotropu vardır.",
+      "B) Ametaldir.",
+      "C) 2. periyot 6A grubunda yer alır.",
+      "D) İki elektron alarak aynı periyottaki soygaz elektron düzenine ulaşır.",
+      "E) Kararlı bileşiklerinde -2 veya +6 değerlik alır."
+    ],
+    "cevap": "E) Kararlı bileşiklerinde -2 veya +6 değerlik alır.",
+    "aciklama": "₂₁X³⁺ iyonunun elektron sayısı 21 - 3 = 18'dir. Y²⁻ iyonu bununla izoelektronik olduğu için 18 elektronludur; yani nötr Y atomunun atom numarası 18 - 2 = 16'dır (2, 8, 6 → 3 katmanlı). Z atomunun katman sayısı Y'den 1 eksik (2 katmanlı) ve değerlik elektron sayısı 6 olduğuna göre Z'nin elektron dağılımı 2, 6 şeklindedir. Yani Z, 2. periyot 6A grubundaki oksijen (₈O) elementidir. Oksijen ametaldir; doğada O₂ ve O₃ allotropları vardır ve 2 elektron alarak aynı periyottaki soy gaz (₁₀Ne) düzenine ulaşır. Ancak oksijen +6 değerlik alamaz (kararlı bileşiklerinde genellikle -2 alır)."
+  },
+  {
+    "id": "kim_02_ayd_081",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "+2 yüklü iyonunun elektron sayısı 18 olan X elementinin periyodik cetveldeki yeri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3. periyot, 6A grubu",
+      "B) 4. periyot, 2A grubu",
+      "C) 3. periyot, 2A grubu",
+      "D) 4. periyot, 6A grubu",
+      "E) 3. periyot, 8A grubu"
+    ],
+    "cevap": "B) 4. periyot, 2A grubu",
+    "aciklama": "X²⁺ iyonunun elektron sayısı 18 olduğuna göre nötr X atomunun proton (ve elektron) sayısı 18 + 2 = 20'dir. ₂₀X atomunun katman elektron dağılımı 2, 8, 8, 2 şeklindedir. 4 katmanlı olduğu için 4. periyotta, son katmanında 2 elektron bulunduğu için 2A grubunda yer alır."
+  },
+  {
+    "id": "kim_02_ayd_082",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Aynı periyottaki K, L ve M elementleri ile ilgili;\n• L, bulunduğu periyottaki en aktif ametaldir.\n• K, tepkimeye girme yatkınlığı yoktur.\nbilgileri veriliyor.\nBuna göre; K, L ve M elementleri atom numaralarına göre büyükten küçüğe nasıl sıralanır?",
+    "gorsel": null,
+    "siklar": [
+      "A) K, L, M",
+      "B) M, L, K",
+      "C) K, M, L",
+      "D) M, K, L",
+      "E) L, M, K"
+    ],
+    "cevap": "A) K, L, M",
+    "aciklama": "Aynı periyotta 3 element bulunduğundan bu periyot en az 2. periyottur. Tepkimeye girme yatkınlığı olmayan K elementi 8A grubunda (soygaz) yer alır ve periyodun en sağında olduğu için atom numarası en büyüktür. Bulunduğu periyottaki en aktif ametal olan L ise 7A grubunda (halojen) yer alır. M elementi de aynı periyotta 7A'dan daha solda bulunacağından atom numaralarının büyükten küçüğe sıralaması K, L, M şeklindedir."
+  }
+]

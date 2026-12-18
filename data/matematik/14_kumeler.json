@@ -1,0 +1,1039 @@
+[
+  {
+    "id": "mat_14_3d_001",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Kolay",
+    "soru": "A = {1, 3, 5, 7, 9, 1011} kümesi için aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1 ∈ A",
+      "B) 10 ∈ A",
+      "C) s(A) = 6",
+      "D) {1, 3} ⊂ A",
+      "E) {10, 11} ⊄ A"
+    ],
+    "cevap": "B) 10 ∈ A",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A kümesinin elemanları virgüllerle ayrılmıştır: 1, 3, 5, 7, 9 ve 1011. Yani 1011 tek bir elemandır, 10 ve 11 ayrı ayrı eleman değildir.\n2) Buna göre s(A) = 6, 1 ∈ A ve {1, 3} ⊂ A ifadeleri doğrudur.\n3) 10 ve 11 sayıları A kümesinin elemanı olmadığı için {10, 11} ⊄ A doğrudur, ancak 10 ∈ A ifadesi yanlıştır."
+  },
+  {
+    "id": "mat_14_3d_002",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Kolay",
+    "soru": "A = {x: |x| < 3, x ∈ ℤ} kümesinin alt küme sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 16",
+      "B) 32",
+      "C) 64",
+      "D) 128",
+      "E) 256"
+    ],
+    "cevap": "B) 32",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |x| < 3 eşitsizliği -3 < x < 3 anlamına gelir.\n2) x ∈ ℤ olduğu için A kümesinin elemanları A = {-2, -1, 0, 1, 2} şeklindedir.\n3) A kümesinin eleman sayısı s(A) = 5'tir.\n4) n elemanlı bir kümenin alt küme sayısı 2ⁿ olduğundan, alt küme sayısı 2⁵ = 32 olur."
+  },
+  {
+    "id": "mat_14_3d_003",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Kolay",
+    "soru": "C = {x: 12 < x ≤ 72, x = 6m ve m ∈ ℤ} kümesi veriliyor.\nBuna göre, s(C) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 13",
+      "B) 12",
+      "C) 11",
+      "D) 10",
+      "E) 9"
+    ],
+    "cevap": "D) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x = 6m ifadesini eşitsizlikte yerine yazalım: 12 < 6m ≤ 72.\n2) Her tarafı 6'ya bölelim: 2 < m ≤ 12.\n3) m ∈ ℤ olduğundan m değerleri {3, 4, 5, ..., 12} olur.\n4) Terim sayısı: (12 - 3) + 1 = 10'dur. Dolayısıyla s(C) = 10 bulunur."
+  },
+  {
+    "id": "mat_14_3d_004",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "B = {(x, y): x · y = 360, x ∈ ℕ ve y ∈ ℕ} kümesinin eleman sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 24",
+      "B) 18",
+      "C) 16",
+      "D) 15",
+      "E) 12"
+    ],
+    "cevap": "A) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x · y = 360 ve x, y ∈ ℕ olduğundan x ve y pozitif doğal sayılar ve 360'ın pozitif tam sayı bölenleri olmalıdır.\n2) Seçilen her pozitif x böleni için y = 360 ÷ x değeri tek bir doğal sayı olarak belirlenir. Yani eleman sayısı, 360'ın pozitif bölen sayısına eşittir.\n3) 360 sayısını asal çarpanlarına ayıralım: 360 = 2³ · 3² · 5¹.\n4) Pozitif bölen sayısı: (3 + 1) · (2 + 1) · (1 + 1) = 4 · 3 · 2 = 24 bulunur."
+  },
+  {
+    "id": "mat_14_3d_005",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Kolay",
+    "soru": "A = {1, 2, 3, a, b, c}\nB = {1, 3, a, b}\nC = {3, 1, a, 2, b, c}\nkümeleri için\nI. B ⊂ A\nII. A = C\nIII. C ⊃ A\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) B kümesindeki 1, 3, a, b elemanlarının tamamı A kümesinde bulunduğu için B ⊂ A ifadesi doğrudur (I doğru).\n2) A ve C kümeleri aynı elemanlardan {1, 2, 3, a, b, c} oluşmaktadır (kümede elemanların sırası önemli değildir). Bu yüzden A = C ifadesi doğrudur (II doğru).\n3) Her küme kendisinin alt kümesi olduğundan A = C iken A ⊂ C, yani C ⊃ A ifadesi de doğrudur (III doğru).\n4) Dolayısıyla I, II ve III ifadelerinin tamamı doğrudur."
+  },
+  {
+    "id": "mat_14_3d_006",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "A = {1, 2, a, {a}, {2}, {1, 2}} kümesi ile ilgili olarak\nI. alt küme sayısı 64'tür.\nII. içinde {a} ve {2} elemanlarının bulunduğu alt küme sayısı 8'dir.\nIII. içinde 1 ve 2 elemanının bulunmadığı alt küme sayısı 16'dır.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A kümesinin elemanları: 1, 2, a, {a}, {2}, {1, 2}. Toplam s(A) = 6 elemanlıdır.\n2) I. öncül: Alt küme sayısı 2⁶ = 64'tür (Doğru).\n3) II. öncül: {a} ve {2} elemanlarının kesin olarak bulunduğu alt kümeler, geriye kalan 6 - 2 = 4 elemanla oluşturulabilecek alt kümelerin sayısına eşittir: 2⁴ = 16 ≠ 8 (Yanlış).\n4) III. öncül: 1 ve 2 elemanlarının bulunmadığı alt kümeler, bu iki eleman çıkarıldıktan sonra kalan 4 elemanla oluşturulur: 2⁴ = 16 (Doğru).\n5) Sonuç olarak I ve III doğrudur."
+  },
+  {
+    "id": "mat_14_3d_007",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki kümelerden hangisi sonlu kümedir?",
+    "gorsel": null,
+    "siklar": [
+      "A) {x: 1 < x < 4, x ∈ ℝ}",
+      "B) {x: x < 7, x ∈ ℤ}",
+      "C) {x: x = 3n, n ∈ ℕ}",
+      "D) {x: x < 10, x ∈ ℕ}",
+      "E) {x: x² > 10, x ∈ ℝ}"
+    ],
+    "cevap": "D) {x: x < 10, x ∈ ℕ}",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A şıkkında 1 ile 4 arasında sonsuz tane reel sayı vardır (sonsuz küme).\n2) B şıkkında 7'den küçük sonsuz tane negatif ve pozitif tam sayı vardır (sonsuz küme).\n3) C şıkkında n ∈ ℕ için 3n = 0, 3, 6, 9, ... şeklinde sonsuz eleman oluşur (sonsuz küme).\n4) D şıkkında 10'dan küçük doğal sayılar {0, 1, 2, 3, 4, 5, 6, 7, 8, 9} olup 10 elemanlı bir sonlu kümedir.\n5) E şıkkında karesi 10'dan büyük sonsuz tane reel sayı vardır (sonsuz küme)."
+  },
+  {
+    "id": "mat_14_3d_008",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "Ardışık her iki terimi arasındaki farkı birbirine eşit olan sayı dizilerine aritmetik sayı dizisi denir.\nBuna göre, A = {1, 2, 3, 4, ..., 10, 11, 12} kümesinin elemanları kullanılarak elemanları bir aritmetik sayı dizisi oluşturabilen 5 elemanlı kaç küme oluşturulabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 27",
+      "B) 24",
+      "C) 21",
+      "D) 12",
+      "E) 10"
+    ],
+    "cevap": "D) 12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Küme oluşturduğumuz için elemanları küçükten büyüğe a₁ < a₂ < a₃ < a₄ < a₅ şeklinde sıralayalım. Ortak fark d ≥ 1 tam sayı olmalıdır.\n2) İlk terim a₁ ≥ 1 ve son terim a₅ = a₁ + 4d ≤ 12 olmalıdır. Buradan 4d ≤ 11 olduğundan d = 1 veya d = 2 olabilir.\n3) d = 1 için a₁ + 4 ≤ 12 ⇒ 1 ≤ a₁ ≤ 8 olur. Yani 8 farklı küme yazılır.\n4) d = 2 için a₁ + 8 ≤ 12 ⇒ 1 ≤ a₁ ≤ 4 olur. Yani 4 farklı küme yazılır.\n5) Toplamda 8 + 4 = 12 farklı 5 elemanlı küme oluşturulabilir."
+  },
+  {
+    "id": "mat_14_3d_009",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "A = {x: 10 ≤ x < 130, x ∈ ℤ} kümesinin elemanlarından kaç tanesi 4 ile tam bölünür ancak 3 ile tam bölünemez?",
+    "gorsel": null,
+    "siklar": [
+      "A) 19",
+      "B) 20",
+      "C) 21",
+      "D) 22",
+      "E) 23"
+    ],
+    "cevap": "B) 20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 10 ≤ x < 130 aralığında 4 ile tam bölünen sayılar 12'den başlar ve 128'de biter.\n2) 4 ile bölünen eleman sayısı: (128 - 12) ÷ 4 + 1 = 116 ÷ 4 + 1 = 29 + 1 = 30 tanedir.\n3) Hem 4 hem 3 ile bölünen (yani EKOK(4, 3) = 12 ile tam bölünen) sayılar 12'den başlar ve 120'de biter.\n4) 12 ile bölünen eleman sayısı: (120 - 12) ÷ 12 + 1 = 108 ÷ 12 + 1 = 9 + 1 = 10 tanedir.\n5) 4 ile bölünüp 3 ile bölünemeyen eleman sayısı: 30 - 10 = 20 bulunur."
+  },
+  {
+    "id": "mat_14_3d_010",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "A kümesi doğal sayılar kümesinin boş kümeden farklı bir alt kümesi olmak üzere bir a ∈ A alınıyor. Eğer a sayısının A kümesinde kendisi hariç tam böleni yoksa a'ya Aₐ sayısı denir.\nBuna göre, A = {3, 6, 13, 14, 15, 21, 24, 33, 45} kümesinde kaç tane Aₐ sayısı vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kümedeki her elemanın A içinde kendisi hariç tam böleni olup olmadığını inceleyelim:\n2) 3: A kümesinde kendisi hariç böleni yoktur (Aₐ sayısıdır).\n3) 6, 15, 21, 24, 33, 45: Tamamı 3 ile tam bölünür ve 3 ∈ A olduğu için Aₐ sayısı değildir.\n4) 13: Asal sayıdır, A içinde kendisinden küçük böleni (1) yoktur (Aₐ sayısıdır).\n5) 14: Pozitif bölenleri 1, 2, 7, 14'tür. 1, 2 ve 7 sayıları A kümesinde bulunmadığı için kendisi hariç tam böleni yoktur (Aₐ sayısıdır).\n6) Sonuç olarak 3, 13 ve 14 olmak üzere 3 tane Aₐ sayısı vardır."
+  },
+  {
+    "id": "mat_14_3d_011",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "Aₙ = {a₁, a₂, a₃, ..., aₙ}\nBₘ = {b₁, b₂, b₃, ..., bₘ}\nbirer küme olsun.\nAₙ ve Bₘ kümelerinin elemanlarını üreten bağıntılar\naₓ = 2x + 4\nbₓ = x + 2\nolduğuna göre, A₅ ∩ B₆ kümesinin eleman sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A₅ kümesinin elemanlarını aₓ = 2x + 4 bağıntısında x = 1, 2, 3, 4, 5 yazarak bulalım:\n   a₁ = 6, a₂ = 8, a₃ = 10, a₄ = 12, a₅ = 14 ⇒ A₅ = {6, 8, 10, 12, 14}.\n2) B₆ kümesinin elemanlarını bₓ = x + 2 bağıntısında x = 1, 2, 3, 4, 5, 6 yazarak bulalım:\n   b₁ = 3, b₂ = 4, b₃ = 5, b₄ = 6, b₅ = 7, b₆ = 8 ⇒ B₆ = {3, 4, 5, 6, 7, 8}.\n3) İki kümenin kesişimi: A₅ ∩ B₆ = {6, 8}.\n4) Kesişim kümesinin eleman sayısı 2'dir."
+  },
+  {
+    "id": "mat_14_3d_012",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Kolay",
+    "soru": "A = {4, 5, 6, 7, 8, 9}\nB = {x: x tek rakam}\nolduğuna göre, A ∩ B kümesinin alt küme sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 8",
+      "C) 16",
+      "D) 32",
+      "E) 64"
+    ],
+    "cevap": "B) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tek rakamlar kümesi B = {1, 3, 5, 7, 9} şeklindedir.\n2) A = {4, 5, 6, 7, 8, 9} ve B kümesinin kesişimi A ∩ B = {5, 7, 9} olur.\n3) Kesişim kümesinin eleman sayısı s(A ∩ B) = 3'tür.\n4) Bir kümenin alt küme sayısı 2ⁿ formülüyle hesaplandığından 2³ = 8 bulunur."
+  },
+  {
+    "id": "mat_14_3d_013",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Kolay",
+    "soru": "A = {1, a, 2, b, 3, c, 4, 5}\nB = {1, b, d, 3, 7}\nolduğuna göre, A - B kümesinin iki elemanlı alt küme sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 10",
+      "C) 15",
+      "D) 21",
+      "E) 28"
+    ],
+    "cevap": "B) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A - B kümesi, A'da bulunup B'de bulunmayan elemanlardan oluşur: A - B = {a, 2, c, 4, 5}.\n2) s(A - B) = 5'tir.\n3) 5 elemanlı bir kümenin 2 elemanlı alt küme sayısı C(5, 2) = (5 × 4) ÷ 2 = 10 bulunur."
+  },
+  {
+    "id": "mat_14_3d_014",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "A ve B boş kümeden farklı iki kümedir.\n• (s(A) - 2) / 3 = (s(B) + 1) / 2\n• A ve B kümelerinin alt küme sayılarının çarpımı 4¹³ tür.\nBuna göre, s(A) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 17",
+      "B) 15",
+      "C) 13",
+      "D) 11",
+      "E) 9"
+    ],
+    "cevap": "A) 17",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Alt küme sayılarının çarpımı 2^(s(A)) · 2^(s(B)) = 2^(s(A) + s(B)) = 4¹³ = 2²⁶ olduğundan s(A) + s(B) = 26 olur.\n2) Orantı sabitini k dersek (s(A) - 2) / 3 = (s(B) + 1) / 2 = k buradan s(A) = 3k + 2 ve s(B) = 2k - 1 elde edilir.\n3) Toplamda (3k + 2) + (2k - 1) = 26 ⇒ 5k + 1 = 26 ⇒ k = 5 bulunur.\n4) Buradan s(A) = 3 · 5 + 2 = 17 olur."
+  },
+  {
+    "id": "mat_14_3d_015",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Kolay",
+    "soru": "A = {x: -2 ≤ x < 4, x ∈ ℝ}\nB = {x: -1 ≤ x < 5, x ∈ ℝ}\nolduğuna göre, aşağıdakilerden hangisi A ∩ B kümesinin bir alt kümesidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (-2, 5]",
+      "B) [-1, 4]",
+      "C) (0, 3]",
+      "D) (-3, 3]",
+      "E) [0, 5]"
+    ],
+    "cevap": "C) (0, 3]",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Gerçek sayı aralıkları olarak A = [-2, 4) ve B = [-1, 5) şeklindedir.\n2) Kesişim kümesinde alt sınırların büyüğü, üst sınırların küçüğü alınır: A ∩ B = [-1, 4).\n3) Şıklar incelendiğinde (0, 3] aralığındaki tüm sayılar [-1, 4) aralığının içinde kaldığından (0, 3] ⊂ [-1, 4) sağlanır. Diğer şıklarda 4, 5 veya -2'den küçük değerler olduğu için alt küme değildirler."
+  },
+  {
+    "id": "mat_14_3d_016",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "Elemanları birer rakam olan bir A kümesinde\n△A = \"A kümesinde bulunan en büyük eleman\"\n▽A = \"A kümesinde bulunan çift elemanların sayısı\"\nolarak tanımlanıyor.\nBuna göre,\n△A = 7\n▽A = 4\neşitliklerini sağlayan kaç farklı A kümesi vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 6",
+      "C) 8",
+      "D) 12",
+      "E) 16"
+    ],
+    "cevap": "C) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A kümesinin elemanları rakamlardan ({0, 1, 2, 3, 4, 5, 6, 7, 8, 9}) oluşur.\n2) △A = 7 olduğu için 7 kümede kesinlikle bulunmalı, 8 ve 9 ise kümede bulunmamalıdır.\n3) 7'den küçük çift rakamlar {0, 2, 4, 6} olup toplam 4 tanedir. ▽A = 4 olduğundan bu 4 çift rakamın tamamı A kümesinde bulunmak zorundadır.\n4) Geriye kalan 7'den küçük tek rakamlar {1, 3, 5} kümenin içinde olabilir veya olmayabilir. Bu 3 elemanla 2³ = 8 farklı alt küme seçilebildiğinden 8 farklı A kümesi yazılabilir."
+  },
+  {
+    "id": "mat_14_3d_017",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Kolay",
+    "soru": "A = {1, 2, 3, 4, 5, a, b, c}\nB = {a, b, c, d, 4, 5, 6, 7}\nkümelerinin alt kümelerinin kaç tanesi eşit kümelerdir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 8",
+      "C) 16",
+      "D) 32",
+      "E) 64"
+    ],
+    "cevap": "D) 32",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Hem A'nın hem de B'nin alt kümesi olan eşit kümeler, A ∩ B kesişim kümesinin alt kümeleridir.\n2) İki kümenin ortak elemanları A ∩ B = {4, 5, a, b, c} olduğundan s(A ∩ B) = 5'tir.\n3) 5 elemanlı bu kesişim kümesinin alt küme sayısı 2⁵ = 32 olur."
+  },
+  {
+    "id": "mat_14_3d_018",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "A = {x: 1 < x < 100, x = 2n, n ∈ ℤ}\nB = {y: 1 < y < 50, y = 3m, m ∈ ℤ}\nolduğuna göre, B ⊂ A olabilmesi için B kümesinden en az kaç eleman silinmelidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 8",
+      "C) 10",
+      "D) 12",
+      "E) 16"
+    ],
+    "cevap": "B) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A kümesi 1 ile 100 arasındaki çift tam sayılardır: A = {2, 4, 6, ..., 98}.\n2) B kümesi 1 ile 50 arasındaki 3'ün katı tam sayılardır: B = {3, 6, 9, ..., 48}. Eleman sayısı 48 ÷ 3 = 16'dır.\n3) B ⊂ A olması için B'deki elemanların tamamının çift olması gerekir. B'deki çift sayılar 6'nın katlarıdır: {6, 12, 18, 24, 30, 36, 42, 48} (8 eleman).\n4) Tek olan elemanlar {3, 9, 15, 21, 27, 33, 39, 45} A kümesinde bulunmadığı için bu 8 elemanın B'den silinmesi gerekir."
+  },
+  {
+    "id": "mat_14_3d_019",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "A - B boş kümeden farklı olmak üzere,\n3 · s(A - B) = 2 · s(B - A)\ns(A ∪ B) = 24\nolduğuna göre B - A' kümesinin eleman sayısı en fazla kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 12",
+      "C) 15",
+      "D) 19",
+      "E) 24"
+    ],
+    "cevap": "D) 19",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 3 · s(A - B) = 2 · s(B - A) eşitliğinden s(A - B) = 2k ve s(B - A) = 3k diyebiliriz.\n2) A - B ≠ ∅ olduğundan k ≥ 1 tam sayı olmalıdır.\n3) s(A ∪ B) = s(A - B) + s(B - A) + s(A ∩ B) = 24 ⇒ 5k + s(A ∩ B) = 24 olur.\n4) B - A' kümesi B ∩ (A')' = B ∩ A = A ∩ B kümesine eşittir. s(A ∩ B) = 24 - 5k ifadesinin en büyük değeri için k = 1 seçilir ve 24 - 5 = 19 bulunur."
+  },
+  {
+    "id": "mat_14_3d_020",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "A = {3, 9, 27, 1/3}\nkümesinin bütün alt kümelerindeki elemanlar çarpılıyor.\nBuna göre, çarpımın sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3³⁶",
+      "B) 3³⁸",
+      "C) 3⁴⁰",
+      "D) 3⁴⁴",
+      "E) 3⁴⁶"
+    ],
+    "cevap": "C) 3⁴⁰",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 4 elemanlı bir A kümesinin her bir elemanı, toplam 2⁴ = 16 alt kümenin yarısında yani 2³ = 8 alt kümede bulunur.\n2) Bu nedenle tüm alt kümelerdeki elemanların çarpımı, A kümesinin elemanlarının çarpımının 8. kuvvetine eşittir.\n3) A'nın elemanlarının çarpımı: 3 · 9 · 27 · (1/3) = 3¹ · 3² · 3³ · 3⁻¹ = 3⁵ olur.\n4) Tüm alt kümelerdeki elemanların çarpımı (3⁵)⁸ = 3⁴⁰ bulunur."
+  },
+  {
+    "id": "mat_14_3d_021",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Kolay",
+    "soru": "A = {1, 2, 3, 4}\nA ∪ B = {1, 2, 3, 4, 5, 6}\nA - B = {1, 3}\n\nolduğuna göre, B kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) {5}",
+      "B) {5, 6}",
+      "C) {2, 4, 5, 6}",
+      "D) {2, 5, 6}",
+      "E) {1, 5, 6}"
+    ],
+    "cevap": "C) {2, 4, 5, 6}",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A - B = {1, 3} olduğundan, A kümesinin elemanlarından 1 ve 3, B kümesinde bulunmaz.\n2) A kümesinin diğer elemanları olan 2 ve 4 ise B kümesinde mutlaka bulunmalıdır.\n3) A ∪ B = {1, 2, 3, 4, 5, 6} olduğundan, A kümesinde olmayan 5 ve 6 elemanları da B kümesinden gelmelidir.\n4) Bu durumda B = {2, 4, 5, 6} bulunur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_14_3d_022",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Kolay",
+    "soru": "A ve B, E evrensel kümesinin alt kümeleridir.\n• s(E) = 24\n• s(A' ∪ B') = 11\n\nolduğuna göre, s(A ∩ B) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 10",
+      "C) 11",
+      "D) 12",
+      "E) 13"
+    ],
+    "cevap": "E) 13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) De Morgan kuralına göre A' ∪ B' = (A ∩ B)' olur.\n2) Dolayısıyla s((A ∩ B)') = 11'dir.\n3) Bir küme ile tümleyeninin eleman sayıları toplamı evrensel kümenin eleman sayısını verir: s(A ∩ B) + s((A ∩ B)') = s(E).\n4) Buradan s(A ∩ B) = 24 - 11 = 13 bulunur. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "mat_14_3d_023",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "N doğal sayılar kümesini göstermek üzere, tek sayılar kümesi A kümesinin evrensel kümesidir.\nA = {x: x > 7, x tek sayı}\n\nolduğuna göre, A' ∩ N kümesinin eleman sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5",
+      "E) 6"
+    ],
+    "cevap": "C) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A kümesinin evrensel kümesi tüm tek tam sayılar kümesidir: {..., -3, -1, 1, 3, 5, 7, 9, 11, ...}.\n2) A = {9, 11, 13, ...} olduğundan A'nın tümleyeni A' = {..., -3, -1, 1, 3, 5, 7} olur.\n3) Doğal sayılar kümesi N = {0, 1, 2, 3, ...} ile A' kümesinin kesişimi A' ∩ N = {1, 3, 5, 7} kümesidir.\n4) Bu kümenin eleman sayısı 4'tür. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_14_3d_024",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "Renkler ile oluşturulan bir küme sisteminde kümenin elemanları, kümeyi gösteren rengin harf sayısı ile tam bölünebilen iki basamaklı doğal sayılardır.\n\nBuna göre; mor, siyah ve kahverengi renkler ile sırasıyla oluşturulan A, B ve C kümeleri için,\n(A ∩ B) ∪ C\nkümesinin eleman sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 11",
+      "C) 12",
+      "D) 13",
+      "E) 14"
+    ],
+    "cevap": "C) 12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Harf sayıları: 'mor' 3 harfli (A), 'siyah' 5 harfli (B), 'kahverengi' 10 harfli (C) kelimelerdir.\n2) A ∩ B kümesi hem 3'e hem 5'e, yani 15'e tam bölünen iki basamaklı doğal sayılardır: A ∩ B = {15, 30, 45, 60, 75, 90} (6 eleman).\n3) C kümesi 10'a tam bölünen iki basamaklı doğal sayılardır: C = {10, 20, 30, 40, 50, 60, 70, 80, 90} (9 eleman).\n4) (A ∩ B) ∩ C = {30, 60, 90} (3 eleman) olduğundan s((A ∩ B) ∪ C) = 6 + 9 - 3 = 12 bulunur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_14_3d_025",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "İKİ, ÜÇ ve BEŞ kümelerinin elemanları 1'den 30'a kadar olan doğal sayılardan küme ismi ile tam bölünebilenlerdir. Örneğin; BEŞ kümesi beş ile tam bölünebilen doğal sayılardan oluşan {5, 10, 15, 20, 25, 30} kümesidir.\n\nBuna göre,\n[((ÜÇ) ∩ (İKİ)) ∪ ((BEŞ) ∩ (ÜÇ))] - [(BEŞ) ∩ (İKİ)]\nkümesinin eleman sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 5",
+      "C) 6",
+      "D) 7",
+      "E) 8"
+    ],
+    "cevap": "B) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1'den 30'a kadar hem 3'e hem 2'ye (yani 6'ya) tam bölünen sayılar: (ÜÇ) ∩ (İKİ) = {6, 12, 18, 24, 30}.\n2) Hem 5'e hem 3'e (yani 15'e) tam bölünen sayılar: (BEŞ) ∩ (ÜÇ) = {15, 30}.\n3) Bu iki kümenin birleşimi {6, 12, 15, 18, 24, 30} olur.\n4) Hem 5'e hem 2'ye (yani 10'a) tam bölünen sayılar: (BEŞ) ∩ (İKİ) = {10, 20, 30}.\n5) Birleşim kümesinden {10, 20, 30} elemanlarını çıkarırsak (sadece 30 ortak olduğundan çıkarılır) kalan küme {6, 12, 15, 18, 24} olur. Eleman sayısı 5'tir. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_14_3d_026",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "A ve B, E evrensel kümesinin alt kümeleridir.\n• A - B, B - A ve A ∩ B kümelerinin alt küme sayıları sırasıyla 8, 16 ve 32'dir.\n• A' ∩ B' kümesinin alt küme sayısı 64'tür.\n\nBuna göre, s(E) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 17",
+      "B) 18",
+      "C) 19",
+      "D) 20",
+      "E) 21"
+    ],
+    "cevap": "B) 18",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) n elemanlı bir kümenin alt küme sayısı 2ⁿ formülüyle bulunur.\n2) s(A - B): 2ⁿ = 8 ⇒ 3; s(B - A): 2ⁿ = 16 ⇒ 4; s(A ∩ B): 2ⁿ = 32 ⇒ 5.\n3) A' ∩ B' = (A ∪ B)' kümesinin alt küme sayısı 64 = 2⁶ olduğundan s((A ∪ B)') = 6'dır.\n4) Evrensel kümenin eleman sayısı bu dört ayrık bölgenin eleman sayıları toplamıdır: s(E) = 3 + 4 + 5 + 6 = 18. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_14_3d_027",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "Aₐⁿ = {x: (-1)ᵃ < n · x < a, x ∈ ℝ}\nolduğuna göre,\nA₁³ ∩ A₂⁴ ∩ A₃⁵\nkümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (1/4, 1/3)",
+      "B) (-1/3, 3/5)",
+      "C) (-1/5, 1/2)",
+      "D) (1/4, 1/2)",
+      "E) (-1/5, 1/3)"
+    ],
+    "cevap": "A) (1/4, 1/3)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A₁³ için a = 1 ve n = 3 alınır: (-1)¹ < 3x < 1 ⇒ -1 < 3x < 1 ⇒ -1/3 < x < 1/3, yani (-1/3, 1/3).\n2) A₂⁴ için a = 2 ve n = 4 alınır: (-1)² < 4x < 2 ⇒ 1 < 4x < 2 ⇒ 1/4 < x < 1/2, yani (1/4, 1/2).\n3) A₃⁵ için a = 3 ve n = 5 alınır: (-1)³ < 5x < 3 ⇒ -1 < 5x < 3 ⇒ -1/5 < x < 3/5, yani (-1/5, 3/5).\n4) Üç açık aralığın kesişiminde alt sınırların büyüğü (1/4) ve üst sınırların küçüğü (1/3) alınır. Kesişim kümesi (1/4, 1/3) bulunur. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "mat_14_3d_028",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "A ve B kümeleri\nA = {1, 2, 3, c, e, f}\nB = {1, 2, 3, 4, 5, a, b, c, d, 7}\nolmak üzere K kümesi ile ilgili aşağıdaki bilgiler veriliyor.\n• A ∩ B kümesi, K kümesinin alt kümesidir.\n• A ∪ B kümesi, K kümesini kapsar.\n• K kümesinin elemanlarının 1 tanesi harftir.\n\nBuna göre, kaç farklı K kümesi yazılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 8",
+      "B) 9",
+      "C) 10",
+      "D) 12",
+      "E) 16"
+    ],
+    "cevap": "A) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A ∩ B = {1, 2, 3, c} ve A ∪ B = {1, 2, 3, 4, 5, 7, a, b, c, d, e, f} bulunur.\n2) (A ∩ B) ⊆ K ⊆ (A ∪ B) olduğundan K kümesi {1, 2, 3, c} elemanlarını kesinlikle içermelidir.\n3) K kümesinde yalnızca 1 harf bulunacağı için ve c zaten K kümesinde yer aldığından, a, b, d, e, f harflerinin hiçbiri K kümesine eklenemez.\n4) Geriye K kümesine eklenip eklenmeyeceğine karar verilecek yalnızca 3 rakam kalır: {4, 5, 7}.\n5) Bu 3 elemanla 2³ = 8 farklı alt küme oluşturulabileceğinden 8 farklı K kümesi yazılabilir. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "mat_14_3d_029",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "A ve B, E evrensel kümesinin alt kümeleridir.\ns(A) = 2s(B ∩ A')\ns(A' ∩ B') - s(B \\ A) = 4\ns(E) = 20\n\nolduğuna göre, s(B' ∪ A) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 12",
+      "C) 14",
+      "D) 16",
+      "E) 18"
+    ],
+    "cevap": "D) 16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) B ∩ A' = B \\ A olduğundan s(B \\ A) = x dersek s(A) = 2x olur.\n2) A' ∩ B' = (A ∪ B)' olduğundan s((A ∪ B)') - x = 4 ⇒ s((A ∪ B)') = x + 4 bulunur.\n3) Evrensel küme A, B \\ A ve (A ∪ B)' ayrık bölgelerinin birleşimidir: s(E) = 2x + x + (x + 4) = 20 ⇒ 4x = 16 ⇒ x = 4.\n4) De Morgan kuralıyla (B' ∪ A)' = B ∩ A' = B \\ A olduğu görülür.\n5) Buradan s(B' ∪ A) = s(E) - s(B \\ A) = 20 - 4 = 16 bulunur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_14_3d_030",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Kolay",
+    "soru": "A ve B boş kümeden farklı kümelerdir.\n• s(A' - B') = 3\n• s(B' - A') = 4\n• s(A ∩ B) = 6\n\nolduğuna göre, A ∪ B kümesinin eleman sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 13",
+      "C) 14",
+      "D) 15",
+      "E) 16"
+    ],
+    "cevap": "B) 13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A' - B' = A' ∩ (B')' = A' ∩ B = B - A olduğundan s(B - A) = 3'tür.\n2) Benzer şekilde B' - A' = B' ∩ (A')' = B' ∩ A = A - B olduğundan s(A - B) = 4'tür.\n3) A ∪ B kümesinin eleman sayısı üç ayrık bölgenin toplamıdır: s(A ∪ B) = s(A - B) + s(A ∩ B) + s(B - A) = 4 + 6 + 3 = 13.\n4) Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_14_3d_031",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Zor",
+    "soru": "A = {1, 2, 3, 4, 5, 6, 7, 8}\nolmak üzere,\n• B ∪ C = A\n• B ∩ C = ∅\nolacak biçimde B ve C kümeleri seçiliyor.\n\nBuna göre, C kümesinin elemanlarının çarpımının, B kümesinin elemanlarının çarpımına oranının tam sayı değeri en az kaç olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 30",
+      "B) 35",
+      "C) 42",
+      "D) 70",
+      "E) 105"
+    ],
+    "cevap": "D) 70",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) B ve C kümeleri A kümesini ayrık iki parçaya ayırdığı için B'nin elemanları çarpımı P(B) ve C'nin elemanları çarpımı P(C) olmak üzere P(B) · P(C) = 8! olur.\n2) Oranın bir k tam sayısı olması için P(C) = k · P(B) yazılır. Bunu çarpıma yerleştirirsek k · [P(B)]² = 8! elde edilir.\n3) 8! = 1 · 2 · 3 · 4 · 5 · 6 · 7 · 8 = 2⁷ · 3² · 5¹ · 7¹ biçiminde asal çarpanlarına ayrılır.\n4) [P(B)]² bir tam kare olduğundan, k sayısı 8! içindeki tek kuvvetli tüm asal çarpanları (2, 5 ve 7) en az birer kez içermelidir: k ≥ 2 · 5 · 7 = 70.\n5) k = 70 için P(B) = 2³ · 3 = 24 olur ve B = {4, 6}, C = {1, 2, 3, 5, 7, 8} seçilerek bu değer sağlanır. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_14_3d_032",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Kolay",
+    "soru": "Bir sınıftaki öğrenciler atkı ya da eldivenden en az birini takmıştır.\n• Sınıf mevcudu 30,\n• Hem atkı hem eldiven takan öğrenci sayısı 5,\n• Yalnız eldiven takan öğrenci sayısı 10\nolduğuna göre, sınıfta yalnız atkı takan kaç öğrenci vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 12",
+      "C) 13",
+      "D) 15",
+      "E) 17"
+    ],
+    "cevap": "D) 15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Öğrencilerin tamamı atkı ya da eldivenden en az birini taktığı için iki ürünü de takmayan öğrenci yoktur.\n2) Sınıftaki toplam öğrenci sayısı = (Yalnız atkı takanlar) + (Hem atkı hem eldiven takanlar) + (Yalnız eldiven takanlar) şeklindedir.\n3) Verilen değerleri yerine yazalım: Yalnız atkı + 5 + 10 = 30.\n4) Buradan yalnız atkı takan öğrenci sayısı = 30 - 15 = 15 bulunur."
+  },
+  {
+    "id": "mat_14_3d_033",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Kolay",
+    "soru": "40 kişilik bir toplulukta Almanca bilenlerin sayısı 19, Fransızca bilenlerin sayısı 25'tir.\nHer iki dili de bilenlerin sayısı 10 olduğuna göre, iki dili de bilmeyen kaç kişi vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 6",
+      "C) 7",
+      "D) 8",
+      "E) 9"
+    ],
+    "cevap": "B) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Almanca bilenlerin kümesi A, Fransızca bilenlerin kümesi F olsun.\n2) En az bir dil bilenlerin sayısı: s(A ∪ F) = s(A) + s(F) - s(A ∩ F).\n3) Değerleri yerine yazalım: s(A ∪ F) = 19 + 25 - 10 = 34.\n4) Topluluk 40 kişi olduğundan, iki dili de bilmeyenlerin sayısı = 40 - 34 = 6 bulunur."
+  },
+  {
+    "id": "mat_14_3d_034",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Kolay",
+    "soru": "Bir toplulukta bulunan kişilerden İngilizce bilenlerin kümesi A, Fransızca bilenlerin kümesi B ve Türkçe bilenlerin kümesi C'dir.\nHerkesin Türkçe bildiği bir toplulukta İngilizce bilen herkes Fransızca bilmektedir.\nBuna göre,\nI. A ∩ B = A\nII. A ∩ B = B\nIII. B - C = ∅\nifadelerinden hangileri daima doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Topluluktaki herkes Türkçe bildiği için C evrensel kümedir; yani A ⊂ C ve B ⊂ C olur.\n2) İngilizce bilen herkes Fransızca bildiği için A ⊂ B olur.\n3) I. ifade: A ⊂ B olduğundan A ∩ B = A daima doğrudur.\n4) II. ifade: A ∩ B = B olması için B ⊂ A olması gerekir; ancak Fransızca bilip İngilizce bilmeyen kişiler olabileceğinden daima doğru değildir.\n5) III. ifade: B ⊂ C olduğundan B kümesinde olup C kümesinde olmayan eleman yoktur, yani B - C = ∅ daima doğrudur.\n6) Sonuç olarak I ve III daima doğrudur."
+  },
+  {
+    "id": "mat_14_3d_035",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "Matematik, kimya ve fizik derslerinden başarılı ve başarısız öğrencilerin bulunduğu bir sınıfta\n• Öğrencilerin tamamı matematikten başarılıdır.\n• Kimyadan başarılı olanlar, fizikten başarılı olamamıştır.\n• Yalnız bir dersten başarılı olan 15, fizikten başarılı olmayan 17 ve kimyadan başarılı olmayan 20 öğrenci vardır.\nBuna göre, yalnız iki dersten başarılı öğrenci sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 7",
+      "B) 8",
+      "C) 9",
+      "D) 10",
+      "E) 11"
+    ],
+    "cevap": "A) 7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Herkes matematikten başarılı olduğundan, kimya ve fizik derslerinden başarılı olanların kümesi matematik kümesinin alt kümesidir.\n2) Kimyadan başarılı olanlar fizikten başarılı olamadığı için kimya ve fizik kümelerinin kesişimi boş kümedir (K ∩ F = ∅). Yani üç dersten birden başarılı olan öğrenci yoktur.\n3) Bu durumda öğrenciler 3 ayrık gruba ayrılır:\n   - Sadece matematikten başarılı olanlar (yalnız 1 dersten başarılılar) = a\n   - Matematik ve kimyadan başarılı olanlar = b\n   - Matematik ve fizikten başarılı olanlar = c\n4) Yalnız bir dersten başarılı olan 15 kişi olduğuna göre a = 15'tir.\n5) Fizikten başarılı olmayanlar (a + b) = 17 ise 15 + b = 17 ⇒ b = 2 olur.\n6) Kimyadan başarılı olmayanlar (a + c) = 20 ise 15 + c = 20 ⇒ c = 5 olur.\n7) Yalnız iki dersten başarılı öğrenci sayısı = b + c = 2 + 5 = 7 bulunur."
+  },
+  {
+    "id": "mat_14_3d_036",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "Bir okuldaki öğrencilerin %35'i boks-tekvando, %40'ı judo-karate kurslarına katılmış %45'i ise bu kurslarının hiçbirine katılmamıştır.\nÖğrencilerin 40 tanesi hem boks-tekvando hem de judo-karate kurslarına katıldığına göre sadece boks-tekvando kursuna katılan kaç öğrenci vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 15",
+      "B) 20",
+      "C) 30",
+      "D) 40",
+      "E) 50"
+    ],
+    "cevap": "C) 30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kursların hiçbirine katılmayanlar %45 ise en az bir kursa katılanlar %100 - %45 = %55'tir.\n2) Boks-tekvando (%35) ve judo-karate (%40) yüzdelerinin toplamı %35 + %40 = %75'tir.\n3) İki kursa birden katılanların yüzdesi = %75 - %55 = %20 bulunur.\n4) Okulun %20'si 40 öğrenciye karşılık gelmektedir.\n5) Sadece boks-tekvando kursuna katılanların yüzdesi = %35 - %20 = %15'tir.\n6) Orantı kuralım: %20'si 40 kişi ise %1'i 2 kişidir. O hâlde %15'i = 15 · 2 = 30 öğrenci olur."
+  },
+  {
+    "id": "mat_14_3d_037",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "70 kişilik bir okulda İngilizce, Almanca ve Türkçe dillerini bilenler ve bilmeyenler bulunmaktadır.\nBu okul ile ilgili,\n• En az iki dil bilenlerin sayısı 40'tır.\n• En çok iki dil bilenlerin sayısı 36'dır.\n• Bu dillerin hiçbirini bilmeyenlerin sayısı en çok bir dil bilenlerin sayısının 1/3 katıdır.\nBuna göre, bu dillerin hiçbirini bilmeyenlerin sayısı iki dil bilenlerin sayısından kaç fazladır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 8",
+      "C) 14",
+      "D) 16",
+      "E) 24"
+    ],
+    "cevap": "A) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Okuldaki kişileri bildikleri dil sayısına göre gruplayalım: hiç bilmeyenler (x₀), 1 dil bilenler (x₁), 2 dil bilenler (x₂), 3 dil bilenler (x₃). Toplam x₀ + x₁ + x₂ + x₃ = 70'tir.\n2) En az iki dil bilenler: x₂ + x₃ = 40.\n3) Toplam 70 kişi olduğundan, en çok bir dil bilenler: x₀ + x₁ = 70 - 40 = 30 bulunur.\n4) Hiçbir dili bilmeyenlerin sayısı, en çok bir dil bilenlerin 1/3 katı olduğundan: x₀ = 30 · (1/3) = 10 olur.\n5) En çok iki dil bilenler: x₀ + x₁ + x₂ = 36. Burada x₀ + x₁ = 30 yerine yazılırsa 30 + x₂ = 36 ⇒ x₂ = 6 bulunur.\n6) Hiçbirini bilmeyenlerin sayısı (10), iki dil bilenlerin sayısından (6) 10 - 6 = 4 fazladır."
+  },
+  {
+    "id": "mat_14_3d_038",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "Bir müzik kursundaki öğrencilerden keman çalabilenlerin %40'ı gitar, gitar çalabilenlerin %30'u keman çalamamaktadır.\nBuna göre, keman veya gitar çalabilen kişi sayısı aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 27",
+      "B) 34",
+      "C) 38",
+      "D) 44",
+      "E) 52"
+    ],
+    "cevap": "D) 44",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Cümledeki ortak yükleme göre: Keman çalabilenlerin %40'ı gitar çalamamaktadır (yani %60'ı gitar çalabilmektedir). Gitar çalabilenlerin %30'u keman çalamamaktadır (yani %70'i keman çalabilmektedir).\n2) Keman çalabilenlerin sayısı K, gitar çalabilenlerin sayısı G olsun.\n3) Her iki enstrümanı da çalabilenlerin sayısı s(K ∩ G) = (60/100)·K = (3/5)·K ve aynı zamanda s(K ∩ G) = (70/100)·G = (7/10)·G olur.\n4) Hem 3'ün hem 7'nin katı olması için s(K ∩ G) = 21k seçelim (k pozitif tam sayı).\n5) Buradan (3/5)·K = 21k ⇒ K = 35k ve (7/10)·G = 21k ⇒ G = 30k bulunur. (Yüzdeler de tam sayı verir: 35k'nın %40'ı = 14k, 30k'nın %30'u = 9k).\n6) Keman veya gitar çalabilen kişi sayısı: s(K ∪ G) = K + G - s(K ∩ G) = 35k + 30k - 21k = 44k olur.\n7) k = 1 için s(K ∪ G) = 44 olabilir."
+  },
+  {
+    "id": "mat_14_3d_039",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir sınıf öğretmeni bahçeye A kümesini çizip içine birbirinin alt kümeleri olmayan B ve C kümelerini çiziyor. Önder, Asya ve Bülent isimli üç öğrenci çizilen kümelerin içerisindeki bir bölgede sabit olarak duruyor.\n• Önder'in bulunduğu bölge A kümesine ait ancak B kümesine ait değildir.\n• Asya'nın bulunduğu bölge ne B ne de C kümesine aittir.\n• Bülent'in bulunduğu bölge C kümesine aittir.\nBuna göre,\nI. Önder'in bulunduğu bölgeyi gösteren küme A ∩ C dir.\nII. Bülent'in bulunduğu bölgeyi gösteren küme (A' - B') ∩ C dir.\nIII. Asya'nın bulunduğu bölgeyi gösteren küme B' ∩ C' dir.\nifadelerinden hangileri daima doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Öğretmen B ve C kümelerini A kümesinin içine çizdiği için B ⊂ A ve C ⊂ A olup çizilen şeklin evrensel kümesi A kümesidir.\n2) I. ifade: Önder A kümesinde olup B kümesinde değildir (A - B). Ancak Önder, C kümesinin de dışında kalıp A - (B ∪ C) bölgesinde duruyor olabilir. Bu nedenle bulunduğu bölge daima A ∩ C değildir (Yanlış).\n3) II. ifade: C ⊂ A olduğundan C ile A' kümesinin kesişimi boş kümedir (A' ∩ C = ∅). Bu yüzden (A' - B') ∩ C = ∅ olur ve Bülent'in bulunduğu bölgeyi gösteremez (Yanlış).\n4) III. ifade: Asya ne B ne de C kümesine aittir; yani hem B' hem de C' kümesinin içindedir. Çizilen A evrensel kümesi içinde bu bölge B' ∩ C' ile gösterilir (Doğru).\n5) Dolayısıyla yalnızca III daima doğrudur."
+  },
+  {
+    "id": "mat_14_3d_040",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir matematik öğretmeni sınıftan geçecek ya da sınıfta kalacak öğrencileri soru ile belirlemek istemektedir. Sorduğu soruya doğru cevap verenler sınıfı geçecektir.\nSoru: \"237 sayısı asal mıdır?\"\n• Bu soruya tüm öğrenciler \"Evet\" ya da \"Hayır\" cevabını vermiştir. Kızların %80'i \"Evet\", erkeklerin %60'ı \"Hayır\" cevabını vermiştir.\n• Soruya verilen doğru cevapların sayısı, yanlış cevapların sayısına eşittir.\nBuna göre, bu sınıfta matematik dersinden geçen erkek öğrenci sayısı aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 15",
+      "C) 21",
+      "D) 24",
+      "E) 27"
+    ],
+    "cevap": "E) 27",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 237 sayısının rakamları toplamı 2 + 3 + 7 = 12 olduğundan 3 ile tam bölünür (237 = 3 · 79). Yani 237 asal değildir; sorunun DOĞRU cevabı \"Hayır\", YANLIŞ cevabı \"Evet\"tir.\n2) Kızların sayısına 5k, erkeklerin sayısına 5e diyelim (k, e pozitif tam sayılar).\n   - Kızların %80'i = 4k kişi \"Evet\" (yanlış), %20'si = 1k kişi \"Hayır\" (doğru) demiştir.\n   - Erkeklerin %60'ı = 3e kişi \"Hayır\" (doğru), %40'ı = 2e kişi \"Evet\" (yanlış) demiştir.\n3) Doğru cevapların sayısı yanlış cevapların sayısına eşit olduğuna göre:\n   1k + 3e = 4k + 2e ⇒ e = 3k bulunur.\n4) Matematik dersinden geçen erkek öğrenci sayısı doğru cevap veren erkeklerin sayısıdır: 3e = 3 · (3k) = 9k.\n5) Sınıfı geçen erkek öğrenci sayısı 9'un katı olmalıdır. Şıklar arasında 9'un katı olan tek sayı 27'dir (k = 3 için)."
+  },
+  {
+    "id": "mat_14_3d_041",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Zor",
+    "soru": "Matematik, Türkçe ve Fizik derslerinin en az birinden geçen 63 kişilik öğrenci grubuyla ilgili aşağıdaki bilgiler veriliyor:\n• Sadece matematik, sadece Türkçe ve sadece Fizik dersinden geçenlerin sayısı birbirine eşittir.\n• Derslerden herhangi ikisinden geçenlerin sayısı birbirine eşittir.\n• Her üç dersten geçenlerin sayısı 12'dir ve en az iki dersten geçenlerin sayısı 36'dan fazladır.\nBuna göre, matematik dersinden geçen öğrenci sayısı en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 38",
+      "B) 30",
+      "C) 29",
+      "D) 28",
+      "E) 26"
+    ],
+    "cevap": "A) 38",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sadece tek bir dersten geçenlerin her birinin sayısına x, sadece iki dersten geçenlerin (M-T, M-F, T-F) her birinin sayısına y diyelim.\n2) Her üç dersten geçenlerin sayısı 12 ve toplam öğrenci sayısı 63 olduğundan:\n   3x + 3y + 12 = 63 ⇒ 3(x + y) = 51 ⇒ x + y = 17 elde edilir.\n3) En az iki dersten geçenlerin sayısı 36'dan fazla olduğuna göre:\n   3y + 12 > 36 ⇒ 3y > 24 ⇒ y > 8 ⇒ y ≥ 9 olmalıdır.\n4) Matematik dersinden geçenlerin sayısı = x + 2y + 12 şeklindedir.\n5) x = 17 - y değerini yerine yazarsak: Matematik geçenler = (17 - y) + 2y + 12 = 29 + y olur.\n6) Bu değerin en az olması için y en küçük değerini almalıdır (y = 9). Bu durumda 29 + 9 = 38 bulunur."
+  },
+  {
+    "id": "mat_14_3d_042",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "Bir düğünde yemek olarak kavurma, pilav, salata ve hoşaf verilmektedir.\nDüğüne katılanların\n• %72'si hoşaf,\n• %79'u salata,\n• %86'sı pilav,\n• %90'ı kavurma\nyemiştir.\nBuna göre, düğüne katılanların en az yüzde kaçı tüm yemekleri yemiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 24",
+      "C) 27",
+      "D) 29",
+      "E) 30"
+    ],
+    "cevap": "C) 27",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tüm yemekleri yiyenlerin yüzdesini en az yapmak için yemeklerden en az birini yemeyenlerin yüzdesini en büyük yapmalıyız.\n2) Her bir yemeği yemeyenlerin yüzdesini bulalım:\n   - Hoşaf yemeyenler: %100 - %72 = %28\n   - Salata yemeyenler: %100 - %79 = %21\n   - Pilav yemeyenler: %100 - %86 = %14\n   - Kavurma yemeyenler: %100 - %90 = %10\n3) Bu gruplar birbirinden ayrık olduğunda (hiç kesişmediklerinde) en az bir yemeği yemeyenlerin yüzdesi en fazla olur:\n   %28 + %21 + %14 + %10 = %73.\n4) Buna göre tüm yemekleri yiyenlerin yüzdesi en az %100 - %73 = %27 bulunur."
+  },
+  {
+    "id": "mat_14_3d_043",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Kolay",
+    "soru": "(3ˣ - 4, 2y - 4) = (y, 42)\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki sıralı ikilinin eşitliğinde birinci bileşenler kendi arasında, ikinci bileşenler kendi arasında eşittir.\n2) İkinci bileşenlerden: 2y - 4 = 42 ⇒ 2y = 46 ⇒ y = 23 bulunur.\n3) Birinci bileşenlerden: 3ˣ - 4 = y olduğundan 3ˣ - 4 = 23 ⇒ 3ˣ = 27 = 3³ ⇒ x = 3 elde edilir."
+  },
+  {
+    "id": "mat_14_3d_044",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Kolay",
+    "soru": "A = {x: 1 < 2x - 1 ≤ 9, x ∈ ℕ}\nB = {1, 3, 5, 7}\nkümeleri veriliyor.\nBuna göre, aşağıdakilerden hangisi A × B'nin elemanı değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (2, 1)",
+      "B) (1, 3)",
+      "C) (4, 7)",
+      "D) (5, 5)",
+      "E) (4, 5)"
+    ],
+    "cevap": "B) (1, 3)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A kümesinin koşulunu çözelim: 1 < 2x - 1 ≤ 9 eşitsizliğinin her tarafına 1 eklersek 2 < 2x ≤ 10 olur. Her tarafı 2'ye bölersek 1 < x ≤ 5 elde edilir.\n2) x ∈ ℕ olduğundan A = {2, 3, 4, 5} olur.\n3) A × B kümesinin her elemanı (a, b) biçimindedir; burada a ∈ A ve b ∈ B olmalıdır.\n4) B şıkkındaki (1, 3) ikilisinde birinci bileşen olan 1, A kümesinin elemanı olmadığından (1, 3) ∉ A × B'dir."
+  },
+  {
+    "id": "mat_14_3d_045",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Kolay",
+    "soru": "• A = {1, 2, 3, 4, 5, 6}\n• s(A × B) = 30\nolduğuna göre, B kümesi aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) {a, b, c, d}",
+      "B) {1, 2, 3, 4, a}",
+      "C) {1, 3}",
+      "D) {1, 5, 7}",
+      "E) {2, a, 3, b, 4, c}"
+    ],
+    "cevap": "B) {1, 2, 3, 4, a}",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A kümesinin eleman sayısı s(A) = 6'dır.\n2) Kartezyen çarpımın eleman sayısı s(A × B) = s(A) × s(B) formülüyle hesaplanır.\n3) 6 × s(B) = 30 ⇒ s(B) = 5 olmalıdır.\n4) Şıklardan eleman sayısı 5 olan tek küme B şıkkındaki {1, 2, 3, 4, a} kümesidir."
+  },
+  {
+    "id": "mat_14_3d_046",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Kolay",
+    "soru": "A ve B ayrık kümelerdir.\ns(A) = 4\ns(B) = 3\nolduğuna göre, s((A ∪ B) × A) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 16",
+      "C) 21",
+      "D) 28",
+      "E) 35"
+    ],
+    "cevap": "D) 28",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A ve B ayrık kümeler olduğundan kesişimleri boştur: s(A ∩ B) = 0.\n2) Birleşim kümesinin eleman sayısı: s(A ∪ B) = s(A) + s(B) = 4 + 3 = 7.\n3) s((A ∪ B) × A) = s(A ∪ B) × s(A) = 7 × 4 = 28 bulunur."
+  },
+  {
+    "id": "mat_14_3d_047",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Kolay",
+    "soru": "A = {1, 3, 5, 7, 9}\nB = {2, 3, 4, 5, 6}\nolduğuna göre, s((A ∩ B) × (A - B)) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 6",
+      "C) 8",
+      "D) 10",
+      "E) 12"
+    ],
+    "cevap": "B) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A ∩ B kümesi her iki kümede ortak olan elemanlardan oluşur: A ∩ B = {3, 5} ⇒ s(A ∩ B) = 2.\n2) A - B kümesi A'da olup B'de olmayan elemanlardan oluşur: A - B = {1, 7, 9} ⇒ s(A - B) = 3.\n3) s((A ∩ B) × (A - B)) = s(A ∩ B) × s(A - B) = 2 × 3 = 6 olur."
+  },
+  {
+    "id": "mat_14_3d_048",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "A = {1, 2, 3, 4, 5, 6}\nB = {2, 3, 4, 5, 6}\nC = {1, 4, 5, 6, 7}\nolduğuna göre, s((A × B) ∩ (A × C)) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 12",
+      "C) 18",
+      "D) 20",
+      "E) 24"
+    ],
+    "cevap": "C) 18",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kartezyen çarpımın kesişim üzerine dağılma özelliği gereği (A × B) ∩ (A × C) = A × (B ∩ C) yazılabilir.\n2) B ∩ C = {4, 5, 6} olduğundan s(B ∩ C) = 3'tür.\n3) s(A) = 6 olduğundan s(A × (B ∩ C)) = 6 × 3 = 18 bulunur."
+  },
+  {
+    "id": "mat_14_3d_049",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "{(1, 2), (2, 3), (3, 4)}\nkümesinin, kartezyen çarpım kümesi olabilmesi için kümeye en az kaç tane sıralı ikili eklenmelidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3",
+      "B) 4",
+      "C) 6",
+      "D) 7",
+      "E) 9"
+    ],
+    "cevap": "C) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bu kümenin bir A × B kartezyen çarpımı olabilmesi için tüm birinci bileşenlerin A kümesinde, tüm ikinci bileşenlerin B kümesinde bulunması gerekir.\n2) En az eleman eklemek için A = {1, 2, 3} ve B = {2, 3, 4} seçilmelidir.\n3) A × B kümesinin eleman sayısı s(A) × s(B) = 3 × 3 = 9 olur.\n4) Kümede zaten 3 sıralı ikili bulunduğundan en az 9 - 3 = 6 tane sıralı ikili eklenmelidir."
+  },
+  {
+    "id": "mat_14_3d_050",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "ℕ doğal sayılar ℤ tam sayılar kümesini göstermek üzere,\nA = [-4, 5]\nB = (-3, 7)\nkümeleri veriliyor.\nBuna göre, (A ∩ B ∩ ℤ) × ((A ∪ B) ∩ ℕ) kartezyen çarpımının eleman sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 48",
+      "B) 52",
+      "C) 56",
+      "D) 63",
+      "E) 72"
+    ],
+    "cevap": "C) 56",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A ∩ B aralığı (-3, 5] olur. Bu aralıktaki tam sayılar: A ∩ B ∩ ℤ = {-2, -1, 0, 1, 2, 3, 4, 5} olup 8 elemanlıdır.\n2) A ∪ B aralığı [-4, 7) olur. Bu aralıktaki doğal sayılar (0 dahil): (A ∪ B) ∩ ℕ = {0, 1, 2, 3, 4, 5, 6} olup 7 elemanlıdır.\n3) Kartezyen çarpımın eleman sayısı 8 × 7 = 56 olur."
+  },
+  {
+    "id": "mat_14_3d_051",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "A = {1, 3, 5, 7}\nB = {2, 3, 4, 5, 6}\nkümeleri veriliyor.\nBuna göre, A × B'nin grafiğindeki noktaları açıkta bırakmayacak en küçük karenin alanı kaç br² dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 36",
+      "B) 30",
+      "C) 28",
+      "D) 25",
+      "E) 16"
+    ],
+    "cevap": "A) 36",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A × B grafiğindeki noktaların apsisleri (x) en az 1, en fazla 7 değerini alır; yatay aralık 7 - 1 = 6 birimdir.\n2) Ordinatları (y) en az 2, en fazla 6 değerini alır; düşey aralık 6 - 2 = 4 birimdir.\n3) Tüm noktaları içine alacak en küçük karenin bir kenar uzunluğu bu iki genişliğin büyüğü kadar, yani 6 birim olmalıdır.\n4) En küçük karenin alanı 6² = 36 br² bulunur."
+  },
+  {
+    "id": "mat_14_3d_052",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "A ve B kümeleri\nA = {x: 1 < x < 1000, x = 2n + 1 ve n ∈ ℤ}\nB = {y: 4 < y < 10, y ∈ ℕ}\nolduğuna göre, B × A'nın grafiği kaç farklı noktadan oluşur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2495",
+      "B) 2500",
+      "C) 2505",
+      "D) 2510",
+      "E) 2515"
+    ],
+    "cevap": "A) 2495",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A kümesi 1 ile 1000 arasındaki tek tam sayılardan oluşur: A = {3, 5, 7, ..., 999}.\n2) A kümesinin eleman sayısı: ((999 - 3) ÷ 2) + 1 = (996 ÷ 2) + 1 = 498 + 1 = 499.\n3) B kümesi 4 ile 10 arasındaki doğal sayılardır: B = {5, 6, 7, 8, 9} ⇒ s(B) = 5.\n4) B × A grafiğindeki nokta sayısı s(B × A) = 5 × 499 = 2495 olur."
+  },
+  {
+    "id": "mat_14_3d_053",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "A ve B kümeleriyle ilgili,\n• s(A) + s(B) = 7\n• s(A × A) + 21 = s(B × B)\nbilgileri veriliyor.\nBuna göre, s(A × B) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 8",
+      "C) 9",
+      "D) 10",
+      "E) 12"
+    ],
+    "cevap": "D) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) s(A) = a ve s(B) = b diyelim. Verilenlere göre a + b = 7 ve a² + 21 = b² olur.\n2) İkinci denklemi b² - a² = 21 biçiminde düzenleyip iki kare farkı uygularsak (b - a)(b + a) = 21 elde edilir.\n3) b + a = 7 olduğundan (b - a) × 7 = 21 ⇒ b - a = 3 bulunur.\n4) a + b = 7 ve b - a = 3 denklemleri taraf tarafa toplanırsa 2b = 10 ⇒ b = 5 ve buradan a = 2 olur.\n5) s(A × B) = a × b = 2 × 5 = 10 bulunur."
+  },
+  {
+    "id": "mat_14_3d_054",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Zor",
+    "soru": "A ve B kümeleri için A × B, A ve B kümelerinin kartezyen çarpımı olmak üzere,\n• B ⊄ A\n• s(A) = 12\n• s(B) = 9\nolduğuna göre, (A ∩ B) × (A ∪ B) kümesinin eleman sayısı en fazla kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 84",
+      "B) 96",
+      "C) 104",
+      "D) 108",
+      "E) 120"
+    ],
+    "cevap": "C) 104",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) s((A ∩ B) × (A ∪ B)) = s(A ∩ B) × s(A ∪ B) eşittir.\n2) s(A ∩ B) = k dersek s(A ∪ B) = s(A) + s(B) - k = 12 + 9 - k = 21 - k olur. Aradığımız çarpım k × (21 - k) ifadesidir.\n3) s(B) = 9 olduğundan k en çok 9 olabilirdi; ancak B ⊄ A verildiği için B'nin tüm elemanları A'da bulunamaz. Bu nedenle k ≤ 8 olmalıdır.\n4) Çarpımı en büyük yapmak için k değeri 21'in yarısına en yakın olan k = 8 seçilir.\n5) k = 8 için s(A ∪ B) = 21 - 8 = 13 olur ve eleman sayısı en fazla 8 × 13 = 104 bulunur."
+  },
+  {
+    "id": "mat_14_3d_055",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "İki kız ve üç erkekten oluşan bir arkadaş grubunda kızların isimleri AYLİN ve SUBEN, erkeklerden ikisinin ismi ise AKIN ve KENAN'dır.\nKızların isimlerindeki harflerden oluşan küme K, erkeklerin isimlerindeki harflerden oluşan küme ise L kümesi olarak belirleniyor.\nK ∩ L = {B, A, E, N, U} olduğuna göre, arkadaş grubundaki diğer erkek ismi aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) BARIŞ",
+      "B) BİLAL",
+      "C) BURAY",
+      "D) BULUT",
+      "E) BURAK"
+    ],
+    "cevap": "E) BURAK",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kızların isimlerindeki harflerden oluşan küme K = {A, Y, L, İ, N, S, U, B, E} olur.\n2) Erkeklerden AKIN ve KENAN'ın harfleri {A, K, I, N, E} olup bu kümenin K ile kesişimi {A, E, N} kümesidir.\n3) K ∩ L = {B, A, E, N, U} olması için diğer erkek isminde B ve U harfleri mutlaka bulunmalı, K'de bulunan Y, L, İ, S harflerinden ise hiçbiri bulunmamalıdır.\n4) Şıklardan BARIŞ ve BİLAL'de U harfi yoktur; BURAY'da Y harfi, BULUT'ta L harfi vardır. BURAK isminde ise B ve U harfleri vardır ve Y, L, İ, S harflerinden hiçbiri yoktur."
+  },
+  {
+    "id": "mat_14_3d_056",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "ℤ tam sayılar kümesi olmak üzere,\nA = {x²: -3 < x ≤ 2, x² ∈ ℤ}\nB = {3ˣ: -1 < x ≤ 2, x ∈ ℤ}\nolduğuna göre, aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) s(A) = 9",
+      "B) s(A ∩ B) = 2",
+      "C) s(B - A) = 1",
+      "D) s(A × B) = 27",
+      "E) s(B' ∩ A) = 6"
+    ],
+    "cevap": "E) s(B' ∩ A) = 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A kümesinde x'in tam sayı olması şartı yoktur, yalnızca x² ∈ ℤ koşulu vardır. -3 < x ≤ 2 aralığında 0 ≤ x² < 9 olduğundan A = {0, 1, 2, 3, 4, 5, 6, 7, 8} ve s(A) = 9 bulunur (A doğru).\n2) B kümesinde -1 < x ≤ 2 ve x ∈ ℤ olduğundan x ∈ {0, 1, 2} değerlerini alır. Buradan B = {3⁰, 3¹, 3²} = {1, 3, 9} ve s(B) = 3 bulunur.\n3) A ∩ B = {1, 3} olduğundan s(A ∩ B) = 2'dir (B doğru).\n4) B - A = {9} olduğundan s(B - A) = 1'dir (C doğru).\n5) s(A × B) = s(A) · s(B) = 9 · 3 = 27'dir (D doğru).\n6) B' ∩ A = A - B = {0, 2, 4, 5, 6, 7, 8} olduğundan s(B' ∩ A) = 7 olur; 6 değildir (E yanlış)."
+  },
+  {
+    "id": "mat_14_3d_057",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Harflerden oluşan ve eleman sayıları 9 olan A ve B kümelerinin elemanları kullanılarak\n• asker,\n• ressam,\n• akademisyen\nkelimelerinden ikisi A ∩ B kümesinin elemanlarıyla, diğeri ise A ∪ B kümesinin elemanlarıyla yazılabilmektedir.\nBuna göre, aşağıdakilerden hangisi A kümesindeki harflerle kesinlikle yazılamaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) şair",
+      "B) sanatçı",
+      "C) memur",
+      "D) hekim",
+      "E) sekreter"
+    ],
+    "cevap": "B) sanatçı",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kelimelerin harf kümeleri: asker için {a, s, k, e, r} (5 harf), ressam için {r, e, s, a, m} (5 harf), akademisyen için {a, k, d, e, m, i, s, y, n} (9 harf) şeklindedir.\n2) s(A) = s(B) = 9 olduğu için \"akademisyen\" kelimesi A ∩ B ile yazılsaydı A = B = {a, k, d, e, m, i, s, y, n} olurdu ve bu kümede r harfi bulunmayacağı için diğer iki kelime A ∩ B ile yazılamazdı.\n3) Bu nedenle A ∩ B ile yazılan kelimeler \"asker\" ve \"ressam\", A ∪ B ile yazılan kelime ise \"akademisyen\"dir. Dolayısıyla {a, e, k, m, r, s} ⊆ A ∩ B ⊆ A olur.\n4) A kümesi 9 elemanlı olduğundan ve bu 6 harfi zaten içerdiğinden A'ya en fazla 9 - 6 = 3 farklı harf daha eklenebilir.\n5) Seçeneklerin {a, e, k, m, r, s} dışındaki harf sayıları: şair → {ş, i} (2 harf), sanatçı → {n, t, ç, ı} (4 harf), memur → {u} (1 harf), hekim → {h, i} (2 harf), sekreter → {t} (1 harf). \"sanatçı\" 4 yeni harf gerektirdiğinden A kümesindeki harflerle kesinlikle yazılamaz."
+  },
+  {
+    "id": "mat_14_3d_058",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "B = {1, 2, 3, 4, 5, 6, 7, 8, a, b, c}\nkümesinin boş olmayan her A alt kümesi için\nT(A): \"A kümesinin rakam olan elemanlarının çarpımı\"\nolarak tanımlanıyor.\nBuna göre, T(A) = 42 koşulunu sağlayan kaç farklı A kümesi yazılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 16",
+      "B) 24",
+      "C) 32",
+      "D) 40",
+      "E) 48"
+    ],
+    "cevap": "C) 32",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 42 = 2 · 3 · 7 = 6 · 7 olduğundan, A kümesindeki rakamların çarpımının 42 olması için 7 mutlaka A'da bulunmalı; 4, 5 ve 8 ise A'da bulunmamalıdır.\n2) Geriye iki ayrık durum kalır:\n   - Durum 1: 6 ∈ A ve 2, 3 ∉ A. Bu durumda 1 rakamı ile {a, b, c} harfleri (4 eleman) A'ya alınıp alınmayacağına göre 2⁴ = 16 farklı küme oluşur.\n   - Durum 2: 2, 3 ∈ A ve 6 ∉ A. Aynı şekilde {1, a, b, c} elemanları için 2⁴ = 16 farklı küme oluşur.\n3) Toplamda 16 + 16 = 32 farklı A kümesi yazılabilir."
+  },
+  {
+    "id": "mat_14_3d_059",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "Ayla ve Berk'in her birinin 11 tane rakamdan oluşan telefon numaralarındaki bazı rakamlar aşağıdaki gibi verilmiştir.\nAyla → 0 5 5 ** *** 7 2 3\nBerk → 0 5 5 ** *** 9 4 1\nElemanları, Ayla'nın telefon numarasındaki rakamlardan oluşan küme A; Berk'in telefon numarasındaki rakamlardan oluşan küme B olmak üzere,\ns(A) = 9\ns(B) = 6\nA ∩ B = {0, 1, 4, 5, 6} olduğuna göre, A \\ B kümesindeki elemanların değerleri toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 18",
+      "B) 20",
+      "C) 21",
+      "D) 26",
+      "E) 27"
+    ],
+    "cevap": "B) 20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Berk'in numarasında görünen rakamlar {0, 1, 4, 5, 9} olup A ∩ B = {0, 1, 4, 5, 6} olduğundan 6 da B'dedir. s(B) = 6 olduğundan B = {0, 1, 4, 5, 6, 9} bulunur.\n2) Ayla'nın numarasında görünen rakamlar {0, 2, 3, 5, 7} ve A ∩ B = {0, 1, 4, 5, 6} birleşimi {0, 1, 2, 3, 4, 5, 6, 7} kümesini verir (8 eleman).\n3) s(A) = 9 olduğundan A kümesinde 8 veya 9 rakamlarından biri daha olmalıdır. 9 ∈ B olduğu için 9 ∈ A olsaydı 9 ∈ A ∩ B olurdu; bu da verilen kesişime aykırıdır. Dolayısıyla 9 ∉ A ve 8 ∈ A olur: A = {0, 1, 2, 3, 4, 5, 6, 7, 8}.\n4) A \\ B = {2, 3, 7, 8} kümesinin elemanları toplamı 2 + 3 + 7 + 8 = 20'dir."
+  },
+  {
+    "id": "mat_14_3d_060",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Orta",
+    "soru": "A ve B rakamlardan oluşan boştan farklı birer küme olmak üzere,\nA ∩ B = A ∩ {1, 2, 4, 6, 8}\neşitliği sağlanıyorsa A kümesine B kümesinin ortakesişim kümesi denir.\nA kümesi, B = {0, 1, 2, 3, 6} kümesinin ortakesişim kümesi olduğuna göre, kaç farklı A kümesi vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3",
+      "B) 7",
+      "C) 15",
+      "D) 31",
+      "E) 63"
+    ],
+    "cevap": "E) 63",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) C = {1, 2, 4, 6, 8} diyelim. A ∩ B = A ∩ C eşitliğinin sağlanması için B \\ C = {0, 3} elemanları ile C \\ B = {4, 8} elemanları A kümesinde bulunamaz; aksi halde bir taraftaki kesişimde yer alıp diğerinde yer almazlar.\n2) Rakamlar kümesinden 0, 3, 4, 8 çıkarıldığında geriye {1, 2, 5, 6, 7, 9} kalır. Bu 6 elemandan {1, 2, 6} hem B'de hem C'de, {5, 7, 9} ise ikisinde de bulunmadığından hepsi A kümesinde serbestçe bulunabilir.\n3) A kümesi boştan farklı olacağından bu 6 elemanlı kümenin boş olmayan alt küme sayısı 2⁶ - 1 = 64 - 1 = 63'tür."
+  },
+  {
+    "id": "mat_14_3d_061",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "14. Kümeler",
+    "seviye": "Zor",
+    "soru": "A ve B iki küme olmak üzere,\nA ∪ B = {1, 2, 3, 4, 5, 6, 7, 8, 9}. A \\ B kümesinin elemanlarından ikisinin toplamı 8'dir. A ∩ B kümesinin elemanlarından ikisinin farkı 8'dir. B \\ A kümesinin elemanlarından ikisinin çarpımı 8'dir.\nA kümesindeki elemanların toplamı B kümesindeki elemanların toplamına eşit olduğuna göre, A ∩ B kümesindeki elemanların toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 17",
+      "B) 18",
+      "C) 19",
+      "D) 21",
+      "E) 23"
+    ],
+    "cevap": "A) 17",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) {1, 2, ..., 9} kümesinde farkı 8 olan tek sayı çifti 9 ve 1'dir. Dolayısıyla {1, 9} ⊆ A ∩ B olur.\n2) 1 sayısı A ∩ B'de olduğundan B \\ A kümesinde çarpımı 8 olan iki eleman yalnızca 2 ve 4 olabilir: {2, 4} ⊆ B \\ A.\n3) {1, 2, 4, 9} dışındaki {3, 5, 6, 7, 8} sayılarından toplamı 8 olan tek çift 3 ve 5'tir: {3, 5} ⊆ A \\ B.\n4) Kalan {6, 7, 8} sayıları dağıtıldığında A ve B'nin eleman toplamlarının eşit olması için A \\ B ve B \\ A toplamları eşit olmalıdır. Şu ana kadar A \\ B toplamı 3 + 5 = 8, B \\ A toplamı 2 + 4 = 6'dır.\n5) Eşitlik için B \\ A'ya 8, A \\ B'ye 6 verilmelidir (8 + 6 = 14 ve 6 + 8 = 14). Kalan 7 ise A ∩ B'ye gider.\n6) Sonuç olarak A ∩ B = {1, 7, 9} ve toplamları 1 + 7 + 9 = 17 bulunur."
+  }
+]

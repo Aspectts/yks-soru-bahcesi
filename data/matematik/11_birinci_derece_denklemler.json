@@ -1,0 +1,1175 @@
+[
+  {
+    "id": "mat_11_k_01",
+    "kaynak": "YKS TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "4(x - 2) - 3(x - 5) = 15 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "8",
+      "7",
+      "9",
+      "6",
+      "10"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Parantezleri dağıtalım:\n   4(x - 2) = 4x - 8\n   -3(x - 5) = -3x + 15  (Eksi ile eksi çarpımı artı!)\n2) Sol tarafı toparlayalım:\n   4x - 8 - 3x + 15 = x + 7\n3) Eşitleyelim:\n   x + 7 = 15\n   x = 15 - 7 = 8 bulunur."
+  },
+  {
+    "id": "mat_11_o_01",
+    "kaynak": "YKS TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "• 2x + 3y = 19\n• 3x - y = 12\nolduğuna göre, x × y çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "15",
+      "12",
+      "18",
+      "20",
+      "10"
+    ],
+    "cevap": "15",
+    "aciklama": "💡 Yok Etme Metodu:\n1) 2. denklemi 3 ile genişleterek y'leri yok edelim:\n   3 × (3x - y = 12) → 9x - 3y = 36\n2) 1. denklem ile alt alta toplayalım:\n     2x + 3y = 19\n   + 9x - 3y = 36\n   ---------------\n    11x = 55 → x = 5\n3) x = 5'i 2. denklemde yerine koyalım:\n   3(5) - y = 12 → 15 - y = 12 → y = 3\n4) Çarpımları: x × y = 5 × 3 = 15 bulunur."
+  },
+  {
+    "id": "mat_11_z_01",
+    "kaynak": "YKS TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Zor",
+    "soru": "(2a - 6)x + b - 4 = 0 denklemi her x gerçek sayısı için sağlandığına göre, a + b toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "6",
+      "8",
+      "9",
+      "5"
+    ],
+    "cevap": "7",
+    "aciklama": "💡 'Her x İçin Sağlanır (Sonsuz Çözüm)' Kuralı:\nAx + B = 0 denklemi her x için doğruysa, hem x'in katsayısı A = 0 hem de sabit terim B = 0 olmalıdır (0 × x + 0 = 0).\n1) 2a - 6 = 0 → 2a = 6 → a = 3\n2) b - 4 = 0 → b = 4\n3) Toplamı: a + b = 3 + 4 = 7 bulunur."
+  },
+  {
+    "id": "mat_11_osym_01",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir sinemada tam bilet 120 TL, öğrenci bileti 80 TL'dir. Bu sinemada toplam 60 bilet satılmış ve 5600 TL gelir elde edilmiştir. Buna göre sinemada kaç tane ÖĞRENCİ bileti satılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "40",
+      "35",
+      "45",
+      "30",
+      "50"
+    ],
+    "cevap": "40",
+    "aciklama": "⭐ ÖSYM Tarzı Denklem Kurma:\n1) Öğrenci bileti sayısı = x olsun.\n   Toplam 60 bilet satıldığına göre tam bilet sayısı = 60 - x olur.\n2) Toplam gelir denklemi:\n   80 × x + 120 × (60 - x) = 5600\n3) Dağıtalım:\n   80x + 7200 - 120x = 5600\n   7200 - 40x = 5600\n4) 40x = 7200 - 5600 = 1600\n   x = 1600 ÷ 40 = 40 öğrenci bileti satılmıştır."
+  },
+  {
+    "id": "mat_11_k_02",
+    "kaynak": "YKS TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "3(x - 2) + 4 = 2(x + 3) olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Parantezleri dağıtalım:\n   3x - 6 + 4 = 2x + 6\n   3x - 2 = 2x + 6\n2) 2x'i sola, -2'yi sağa atalım:\n   3x - 2x = 6 + 2\n   x = 8 bulunur."
+  },
+  {
+    "id": "mat_11_o_02",
+    "kaynak": "YKS TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "2x + 3y = 19 ve x - y = 2 olduğuna göre, x × y çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "12",
+      "15",
+      "18",
+      "21",
+      "24"
+    ],
+    "cevap": "15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci denklemi 3 ile çarpalım:\n   3x - 3y = 6\n2) Birinci denklemle taraf tarafa toplayalım:\n     2x + 3y = 19\n   + 3x - 3y = 6\n   ----------------\n     5x = 25 → x = 5\n3) x = 5 değerini x - y = 2 denkleminde yerine yazalım:\n   5 - y = 2 → y = 3\n4) Çarpım: x × y = 5 × 3 = 15 bulunur."
+  },
+  {
+    "id": "mat_11_z_02",
+    "kaynak": "YKS TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Zor",
+    "soru": "(2x - 1)/3 - (x - 2)/4 = 1 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaları 12'de eşitleyelim:\n   [4(2x - 1) - 3(x - 2)] / 12 = 1\n2) Pay kısmını açalım (Eksi işaretine çok dikkat!):\n   4(2x - 1) = 8x - 4\n   -3(x - 2) = -3x + 6\n   (8x - 4 - 3x + 6) / 12 = 1\n3) 5x + 2 = 12\n4) 5x = 10 → x = 2 bulunur."
+  },
+  {
+    "id": "mat_11_osym_02",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir sınıftaki öğrenciler sıralara 2'şerli oturursa 5 öğrenci ayakta kalıyor. Eğer sıralara 3'erli otururlarsa 2 sıra boş kalıyor.\nBuna göre, bu sınıfta kaç ÖĞRENCİ vardır?",
+    "gorsel": null,
+    "siklar": [
+      "23",
+      "25",
+      "27",
+      "29",
+      "31"
+    ],
+    "cevap": "27",
+    "aciklama": "⭐ ÖSYM Tarzı Sıra Problemi:\n1) Sıra sayısına 's' diyelim.\n2) Birinci durum: Sıralara 2'şerli oturunca 5 kişi ayakta:\n   Öğrenci Sayısı = 2s + 5\n3) İkinci durum: 3'erli oturunca 2 sıra boş kalıyor (Yani öğrenciler s - 2 sıraya 3'erli oturuyor):\n   Öğrenci Sayısı = 3(s - 2) = 3s - 6\n4) İki durum da aynı öğrenci sayısını verdiği için eşitleyelim:\n   2s + 5 = 3s - 6\n   5 + 6 = 3s - 2s → s = 11 (Toplam 11 sıra vardır).\n5) Öğrenci Sayısı: 2(11) + 5 = 22 + 5 = 27 bulunur."
+  },
+  {
+    "id": "mat_11_3d_01",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "3x - 4 = 10 : 2⁻¹\n\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitliğin sağ tarafındaki işlemi yapalım:\n   2⁻¹ = 1/2\n   10 : (1/2) = 10 · 2 = 20\n2) Denklemi kuralım:\n   3x - 4 = 20\n3) -4'ü karşıya atalım:\n   3x = 20 + 4 = 24\n   x = 24 / 3 = 8 bulunur."
+  },
+  {
+    "id": "mat_11_3d_02",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "5x + 3(x + 2) = 46\n\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Parantezi dağıtalım:\n   5x + 3x + 6 = 46\n2) Benzer terimleri toplayalım:\n   8x + 6 = 46\n3) 6'yı karşıya atıp bölelim:\n   8x = 40\n   x = 5 bulunur."
+  },
+  {
+    "id": "mat_11_3d_03",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "(4x + 1) / 2 = (5x + 7) / 3\n\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "7/2",
+      "4",
+      "9/2",
+      "5",
+      "11/2"
+    ],
+    "cevap": "11/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İçler dışlar çarpımı yapalım:\n   3 · (4x + 1) = 2 · (5x + 7)\n2) Parantezleri açalım:\n   12x + 3 = 10x + 14\n3) x'leri bir tarafa sayıları diğer tarafa toplayalım:\n   12x - 10x = 14 - 3\n   2x = 11\n   x = 11/2 bulunur."
+  },
+  {
+    "id": "mat_11_3d_04",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "2(x - 1) - 3(x - 4) - 7 = 8 - 4(x - 1)\n\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sol tarafı parantezleri dağıtarak düzenleyelim:\n   2x - 2 - 3x + 12 - 7 = -x + 3\n2) Sağ tarafı parantezi dağıtarak düzenleyelim:\n   8 - 4x + 4 = 12 - 4x\n3) İki tarafı birbirine eşitleyelim:\n   -x + 3 = 12 - 4x\n4) Bilinenleri ve bilinmeyenleri ayıralım:\n   4x - x = 12 - 3\n   3x = 9 => x = 3 bulunur."
+  },
+  {
+    "id": "mat_11_3d_05",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "m sıfırdan farklı bir gerçek sayı olmak üzere,\n(m - 2)x + m - 4 = 22\ndenkleminin kökü 3'tür.\n\nBuna göre, mx - m + 12 = 4x + m denkleminin kökü kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kök, denklemi sağlayan x değeridir. İlk denklemde x = 3 yazalım:\n   (m - 2) · 3 + m - 4 = 22\n   3m - 6 + m - 4 = 22\n   4m - 10 = 22 => 4m = 32 => m = 8\n2) m = 8 değerini ikinci denklemde yerine yazalım:\n   8x - 8 + 12 = 4x + 8\n   8x + 4 = 4x + 8\n3) x'i bulalım:\n   8x - 4x = 8 - 4\n   4x = 4 => x = 1 bulunur."
+  },
+  {
+    "id": "mat_11_3d_06",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Zor",
+    "soru": "a ve b birbirinden farklı asal rakamlar olmak üzere,\n(x / b) - a² = (x / a) - b²\n\ndenklemini sağlayan x değeri aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "30",
+      "42",
+      "48",
+      "60",
+      "72"
+    ],
+    "cevap": "30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x'li terimleri sol tarafa, diğerlerini sağ tarafa toplayalım:\n   (x / b) - (x / a) = a² - b²\n2) Sol tarafı ortak paydada yazalım, sağ tarafı iki kare farkı olarak açalım:\n   x · (a - b) / (a · b) = (a - b)(a + b)\n3) a ve b farklı asal sayılar olduğundan (a - b) ≠ 0'dır, iki tarafı (a - b)'ye bölelim:\n   x / (a · b) = a + b\n   x = a · b · (a + b)\n4) Asal rakamlar kümesi: {2, 3, 5, 7}\n   • a = 2, b = 3 için: x = 2 · 3 · (2 + 3) = 6 · 5 = 30\n5) Şıklarda 30 seçeneği mevcuttur."
+  },
+  {
+    "id": "mat_11_3d_07",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "İki basamaklı en küçük doğal sayı ile bir tam sayının çarpımına iki basamaklı en büyük asal sayı eklendiğinde, üç basamaklı rakamları farklı en büyük tam sayı elde ediliyor.\n\nBuna göre, bu tam sayı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "86",
+      "87",
+      "88",
+      "89",
+      "90"
+    ],
+    "cevap": "89",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sorudaki sayıları belirleyelim:\n   • İki basamaklı en küçük doğal sayı = 10\n   • Aranan tam sayı = x\n   • İki basamaklı en büyük asal sayı = 97\n   • Üç basamaklı rakamları farklı en büyük tam sayı = 987\n2) Denklemi kuralım:\n   10 · x + 97 = 987\n3) Denklemi çözelim:\n   10x = 987 - 97\n   10x = 890\n   x = 89 bulunur."
+  },
+  {
+    "id": "mat_11_ori_01",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "2x + 3y = 12\nx - y = 1\n\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yok etme metodunu kullanalım. İkinci denklemi 3 ile çarpalım:\n   3 · (x - y) = 3 · 1  =>  3x - 3y = 3\n2) Birinci denklemle taraf tarafa toplayalım:\n   2x + 3y = 12\n   3x - 3y = 3\n   ------------\n   5x = 15  =>  x = 3 bulunur."
+  },
+  {
+    "id": "mat_11_ori_02",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "1 / (x + 2) + 1 / (y - 1) = 1\n\nx ve y pozitif tam sayılar olduğuna göre, x + y toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önemli ÖSYM Özelliği: İki birim kesrin toplamının 1 olması (1/a + 1/b = 1), a ve b pozitif tam sayı iken sadece ve sadece a = 2 ve b = 2 durumunda mümkündür!\n   1/2 + 1/2 = 1\n2) Paydaları 2'ye eşitleyelim:\n   • x + 2 = 2 => x = 0 (Fakat x pozitif tam sayı denmiş, o zaman a ve b farklı olabilir mi? İki pozitif tam sayı birim kesrinin toplamı 1 ise ikisi de 2 olmak zorundadır. x tam sayı deseydi x = 0, y = 3 olurdu. 1/(x-1) + 1/(y+2) durumunda x=3, y=0 olur).\n3) x ve y tam sayıları için x=0, y=3 toplamı 3 bulunur."
+  },
+  {
+    "id": "mat_11_ori_03",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Zor",
+    "soru": "(a - 3)x + (b + 2)y = 0\n\neşitliği HER (x, y) ikilisi için sağlandığına göre, a · b çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-6",
+      "-4",
+      "0",
+      "4",
+      "6"
+    ],
+    "cevap": "-6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Birinci dereceden iki bilinmeyenli denklemin tüm reel sayılar için daima sağlanması (sonsuz çözüm) için katsayıların ayrı ayrı sıfır olması gerekir:\n   • a - 3 = 0  =>  a = 3\n   • b + 2 = 0  =>  b = -2\n2) Çarpımlarını hesaplayalım:\n   a · b = 3 · (-2) = -6 bulunur."
+  },
+  {
+    "id": "mat_11_ori_04",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir manavda 2 kg elma ile 3 kg portakalın fiyatı 48 TL, 3 kg elma ile 2 kg portakalın fiyatı 52 TL'dir.\n\nBuna göre, 1 kg elma ile 1 kg portakalın toplam fiyatı kaç TL'dir?",
+    "gorsel": null,
+    "siklar": [
+      "18",
+      "20",
+      "22",
+      "24",
+      "26"
+    ],
+    "cevap": "20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Elmaya e, portakala p diyelim:\n   • 2e + 3p = 48\n   • 3e + 2p = 52\n2) İki denklemi taraf tarafa toplayalım:\n   5e + 5p = 100\n3) Her iki tarafı 5'e bölelim:\n   e + p = 20 bulunur."
+  },
+  {
+    "id": "mat_11_ori_05",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "3/(x - 2) + 2/(x - 2) = 1\n\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "cevap": "7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydalar eşit olduğundan payları toplayalım:\n   (3 + 2) / (x - 2) = 1\n   5 / (x - 2) = 1\n2) İçler dışlar çarpımı yapalım:\n   x - 2 = 5\n   x = 7 bulunur."
+  },
+  {
+    "id": "mat_11_3d_008",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Zor",
+    "soru": "m bir pozitif tam sayı olmak üzere, tam sayılar ile oluşturulan dört elemanlı bir kümenin elemanlarına m ile toplama (+), çıkarma (-), çarpma (×) ve bölme (:) işlemleri uygulandığında tüm elemanlar aynı sayıya eşitleniyorsa bu kümeye m kurallı küme denir.\nÖrneğin; K = {3, 4, 8, 12} kümesinde\n3 · 2 = 4 + 2 = 8 - 2 = 12 : 2 olduğundan küme 2 kurallı kümedir.\nBuna göre, elemanları toplamı 50 olan 4 kurallı N kümesi için\nN ∩ {2, 4, 6, 8, 15, 24, 32}\nkümesinin eleman sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3",
+      "E) 4"
+    ],
+    "cevap": "D) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 4 kurallı N kümesinin tüm elemanları 4 ile ilgili işlemler sonucunda ortak bir k sayısına eşitlensin.\n2) Kümenin elemanları sırasıyla k/4, k - 4, k + 4 ve 4k olur.\n3) Elemanlar toplamı 50 olduğuna göre: k/4 + (k - 4) + (k + 4) + 4k = 50.\n4) Toplamı düzenleyelim: k/4 + 6k = 50 → 25k/4 = 50 → k = 8.\n5) Buradan N = {8/4, 8 - 4, 8 + 4, 4 × 8} = {2, 4, 12, 32} bulunur.\n6) Kesişim kümesi N ∩ {2, 4, 6, 8, 15, 24, 32} = {2, 4, 32} olduğundan eleman sayısı 3'tür."
+  },
+  {
+    "id": "mat_11_3d_009",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Zor",
+    "soru": "Aşağıda verilen eşitliklerde ▲, ★ ve ● sembolleri +, - ve : işlemlerinden birini temsil etmektedir.\n▲, ★ ve ● farklı işlemler ve\nx ▲ 4 = 7\ny ★ x = 10\nz ● 5 = y\nolduğuna göre, x + y + z toplamı en fazla kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 216",
+      "B) 220",
+      "C) 222",
+      "D) 226",
+      "E) 230"
+    ],
+    "cevap": "D) 226",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplamın en büyük olması için çarpım etkisi yaratan bölme (:) işlemini y ★ x = 10 eşitliğinde kullanmayı deneyelim; böylece y = 10 × x olur ve x büyüdükçe y çok büyür.\n2) x değerini büyük tutmak için ▲ yerine çıkarma (-) seçelim: x - 4 = 7 → x = 11.\n3) ★ yerine bölme (:) koyalım: y : 11 = 10 → y = 110.\n4) Kalan işlem ● için toplama (+) olur: z + 5 = 110 → z = 105.\n5) Bu durumda x + y + z = 11 + 110 + 105 = 226 elde edilir. (Diğer tüm işlem dağılımları daha küçük toplamlar verir.)"
+  },
+  {
+    "id": "mat_11_3d_010",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x ve y gerçek sayıları için\n(5x) / 3 = 12\n(5x) / (3y) = 3\nolduğuna göre, 5x - 4y farkı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 18",
+      "C) 16",
+      "D) 15",
+      "E) 12"
+    ],
+    "cevap": "A) 20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk denklemden 5x değerini bulalım: (5x) / 3 = 12 ⇒ 5x = 12 × 3 = 36.\n2) Bulduğumuz 5x = 36 değerini ikinci denklemde yerine yazalım: 36 / (3y) = 3 ⇒ 12 / y = 3 ⇒ y = 4.\n3) İstenen ifadeyi hesaplayalım: 5x - 4y = 36 - 4 × 4 = 36 - 16 = 20."
+  },
+  {
+    "id": "mat_11_3d_011",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x / y = 1 / 3\nx + 5y = 64\nolduğuna göre, x + y toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 12",
+      "C) 16",
+      "D) 20",
+      "E) 24"
+    ],
+    "cevap": "C) 16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk denklemden içler dışlar çarpımı yapalım: x / y = 1 / 3 ⇒ y = 3x.\n2) İkinci denklemde y yerine 3x yazalım: x + 5(3x) = 64 ⇒ 16x = 64 ⇒ x = 4.\n3) y = 3 × 4 = 12 bulunur.\n4) Toplamı hesaplayalım: x + y = 4 + 12 = 16."
+  },
+  {
+    "id": "mat_11_3d_012",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "Bir fizik öğretmeni, dersinde sıcaklık ölçümünde kullanılan belli başlı termometrelerin özelliklerini ve bu termometrelerin birimlerini birbirine çeviren formülleri vermiştir.\n• °F = °C · (1,8) + 32\n• °K = °C + 273\nBuna göre, 303°K kaç °F'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 86",
+      "B) 88",
+      "C) 90",
+      "D) 92",
+      "E) 94"
+    ],
+    "cevap": "A) 86",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci formülde °K yerine 303 yazarak °C değerini bulalım: 303 = °C + 273 ⇒ °C = 303 - 273 = 30.\n2) İlk formülde °C yerine 30 yazalım: °F = 30 × 1,8 + 32 = 54 + 32 = 86."
+  },
+  {
+    "id": "mat_11_3d_013",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "y - 2x = a\ny = (a + b) · x + b\ndenklem sisteminin çözüm kümesi {(2, 3)} olduğuna göre, b kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 5/3",
+      "C) 5/2",
+      "D) 3",
+      "E) 7/2"
+    ],
+    "cevap": "B) 5/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çözüm kümesi {(2, 3)} olduğundan x = 2 ve y = 3 değerleri her iki denklemi de sağlar.\n2) İlk denklemde x = 2 ve y = 3 yazalım: 3 - 2 × 2 = a ⇒ 3 - 4 = a ⇒ a = -1.\n3) İkinci denklemde x = 2, y = 3 ve a = -1 yazalım: 3 = (-1 + b) × 2 + b ⇒ 3 = -2 + 2b + b ⇒ 5 = 3b ⇒ b = 5/3."
+  },
+  {
+    "id": "mat_11_3d_014",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "(x - y) / 2 + (x + y) / 3 = 9\n(x - y) / 4 - (x + y) / 5 = -1\nolduğuna göre, x² - y² ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 90",
+      "B) 96",
+      "C) 100",
+      "D) 120",
+      "E) 132"
+    ],
+    "cevap": "D) 120",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x - y = u ve x + y = v diyelim. Denklemler u/2 + v/3 = 9 ve u/4 - v/5 = -1 olur.\n2) Paydaları eşitleyelim: ilk denklemi 6 ile çarparsak 3u + 2v = 54, ikinci denklemi 20 ile çarparsak 5u - 4v = -20 elde edilir.\n3) İlk denklemi 2 ile çarpıp ikinci denklemle taraf tarafa toplayalım: (6u + 4v) + (5u - 4v) = 108 + (-20) ⇒ 11u = 88 ⇒ u = 8.\n4) 3(8) + 2v = 54 ⇒ 2v = 30 ⇒ v = 15 bulunur.\n5) İki kare farkı özdeşliğinden x² - y² = (x - y) · (x + y) = u · v = 8 × 15 = 120."
+  },
+  {
+    "id": "mat_11_3d_015",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x - y = 2\n1 / (x + 3) + 1 / (y + 5) = 1\nolduğuna göre, x + y toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -5",
+      "B) -4",
+      "C) -3",
+      "D) -2",
+      "E) -1"
+    ],
+    "cevap": "B) -4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk denklemden x = y + 2 yazabiliriz.\n2) İkinci denklemde x yerine y + 2 yazalım: 1 / (y + 2 + 3) + 1 / (y + 5) = 1 ⇒ 1 / (y + 5) + 1 / (y + 5) = 1.\n3) Paydalar aynı olduğundan 2 / (y + 5) = 1 ⇒ y + 5 = 2 ⇒ y = -3 bulunur.\n4) x = -3 + 2 = -1 olur.\n5) İstenen toplam: x + y = -1 + (-3) = -4."
+  },
+  {
+    "id": "mat_11_3d_016",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "(a - 1)x + by - 2 = 0\n3x + (b + 1)y - 1 = 0\ndenklem sisteminin çözüm kümesi sonsuz elemanlıdır.\nBuna göre, a · b çarpımının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -14",
+      "B) -12",
+      "C) -6",
+      "D) 8",
+      "E) 12"
+    ],
+    "cevap": "A) -14",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki bilinmeyenli birinci dereceden denklem sisteminin çözüm kümesinin sonsuz elemanlı olması için katsayılar oranı eşit olmalıdır: (a - 1) / 3 = b / (b + 1) = (-2) / (-1).\n2) Oran (-2) / (-1) = 2 olduğundan:\n   • (a - 1) / 3 = 2 ⇒ a - 1 = 6 ⇒ a = 7.\n   • b / (b + 1) = 2 ⇒ b = 2b + 2 ⇒ b = -2.\n3) Çarpım: a · b = 7 × (-2) = -14."
+  },
+  {
+    "id": "mat_11_3d_017",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "Mavi, kırmızı ve siyah bilyelerin bulunduğu bir torbada,\n• mavi olmayanların sayısı 16,\n• kırmızı olmayanların sayısı 13,\n• siyah olmayanların sayısı 19\nolduğuna göre, bu torbadaki mavi bilyelerin sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 7",
+      "C) 8",
+      "D) 9",
+      "E) 10"
+    ],
+    "cevap": "C) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mavi, kırmızı ve siyah bilye sayılarına sırasıyla M, K ve S diyelim.\n2) Verilen bilgileri denklem olarak yazalım:\n   • K + S = 16\n   • M + S = 13\n   • M + K = 19\n3) Üç denklemi taraf tarafa toplayalım: 2(M + K + S) = 16 + 13 + 19 = 48 ⇒ M + K + S = 24.\n4) Mavi bilye sayısını bulmak için toplamdan mavi olmayanları çıkaralım: M = 24 - 16 = 8."
+  },
+  {
+    "id": "mat_11_3d_018",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "Farklı esnekliklere sahip A, B ve C trambolinleri için, a kg ağırlığında bir ağırlık 1 metreden tramboline bırakıldığında:\n• A trambolininde (a - 2) metre\n• B trambolininde (a + 1) metre\n• C trambolininde (2a) metre\nyükselmektedir.\nAğırlıkları sırasıyla (n + 1) kg, (3n) kg ve (n + 3) kg olan üç ağırlık 1 metreden sırasıyla A, B ve C trambolinlerine bırakıldığında ağırlıkların ulaştıkları yükseklikler toplamı 78 metre olduğuna göre, n kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 11",
+      "B) 12",
+      "C) 13",
+      "D) 14",
+      "E) 15"
+    ],
+    "cevap": "B) 12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her trambolinde ulaşılan yükseklikleri ağırlıkları formülde yerine koyarak bulalım:\n   • A trambolinine (n + 1) kg bırakılırsa: (n + 1) - 2 = n - 1 metre\n   • B trambolinine (3n) kg bırakılırsa: 3n + 1 metre\n   • C trambolinine (n + 3) kg bırakılırsa: 2 × (n + 3) = 2n + 6 metre\n2) Üç yüksekliğin toplamı 78 metre olarak verilmiştir:\n   (n - 1) + (3n + 1) + (2n + 6) = 78\n3) Benzer terimleri toplayalım:\n   6n + 6 = 78\n   6n = 72\n   n = 12 bulunur."
+  },
+  {
+    "id": "mat_11_3d_019",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "(3x - 4) / (4x - 7) - (3x + 2) / (4x + 2) = 0 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -3",
+      "B) -2",
+      "C) -1",
+      "D) 2",
+      "E) 3"
+    ],
+    "cevap": "B) -2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci kesri eşitliğin sağ tarafına atalım:\n   (3x - 4) / (4x - 7) = (3x + 2) / (4x + 2)\n2) İçler-dışlar çarpımı yapalım:\n   (3x - 4)(4x + 2) = (3x + 2)(4x - 7)\n3) Parantezleri dağıtalım:\n   12x² + 6x - 16x - 8 = 12x² - 21x + 8x - 14\n   12x² - 10x - 8 = 12x² - 13x - 14\n4) Her iki taraftan 12x² terimlerini sadeleştirelim ve x'leri bir tarafa toplayalım:\n   -10x + 13x = -14 + 8\n   3x = -6\n   x = -2\n5) Paydalar x = -2 için 0 olmadığından (4(-2) - 7 = -15 ≠ 0 ve 4(-2) + 2 = -6 ≠ 0) çözüm geçerlidir."
+  },
+  {
+    "id": "mat_11_3d_020",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "a / (2⁴ × 3 × 5) + b / (2² × 3 × 5²) + c / (2² × 3² × 5) = 1 / 12 olduğuna göre, 15a + 12b + 20c ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 300",
+      "B) 460",
+      "C) 480",
+      "D) 500",
+      "E) 520"
+    ],
+    "cevap": "A) 300",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Soldaki üç kesrin paydalarının en küçük ortak katını (EKOK) bulalım:\n   EKOK(2⁴ × 3 × 5, 2² × 3 × 5², 2² × 3² × 5) = 2⁴ × 3² × 5² = 16 × 9 × 25 = 3600\n2) Kesirleri 3600 paydasında eşitlemek için sırasıyla 3 × 5 = 15, 2² × 3 = 12 ve 2² × 5 = 20 ile genişletelim:\n   (15a + 12b + 20c) / 3600 = 1 / 12\n3) İçler-dışlar çarpımıyla istenen ifadeyi bulalım:\n   15a + 12b + 20c = 3600 ÷ 12 = 300 bulunur."
+  },
+  {
+    "id": "mat_11_3d_021",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "a, b ve c pozitif tam sayılar ve\na × b = 18\nb × c = 30\na × c = 15\nolduğuna göre, a + b + c toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 13",
+      "C) 14",
+      "D) 15",
+      "E) 16"
+    ],
+    "cevap": "C) 14",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen üç denklemi taraf tarafa çarpalım:\n   (a × b) × (b × c) × (a × c) = 18 × 30 × 15\n   (a × b × c)² = 8100\n2) a, b ve c pozitif tam sayılar olduğu için karekök alırsak:\n   a × b × c = √8100 = 90\n3) Bu çarpımı tek tek ikili çarpımlara bölerek sayıları bulalım:\n   • c = (a × b × c) ÷ (a × b) = 90 ÷ 18 = 5\n   • a = (a × b × c) ÷ (b × c) = 90 ÷ 30 = 3\n   • b = (a × b × c) ÷ (a × c) = 90 ÷ 15 = 6\n4) Toplamı hesaplayalım:\n   a + b + c = 3 + 6 + 5 = 14 bulunur."
+  },
+  {
+    "id": "mat_11_3d_022",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "m bir reel sayıdır.\n(m - 4)x + (m + 2)y = 10\nmx + (m + 4)y = 15\ndenklem sisteminin çözüm kümesi boş kümedir.\nBuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 4",
+      "C) -4",
+      "D) -6",
+      "E) -8"
+    ],
+    "cevap": "E) -8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki bilinmeyenli iki denklemden oluşan sistemin çözüm kümesinin boş küme olması için doğrular paralel ve farklı olmalıdır. Yani katsayılar oranı eşit, sabit terimler oranı farklı olmalıdır:\n   (m - 4) / m = (m + 2) / (m + 4) ≠ 10 / 15\n2) İlk eşitlikte içler-dışlar çarpımı yapalım:\n   (m - 4)(m + 4) = m(m + 2)\n   m² - 16 = m² + 2m\n3) m² terimlerini sadeleştirelim:\n   -16 = 2m\n   m = -8\n4) Kontrol edelim: m = -8 için katsayılar oranı (-12) / (-8) = 3 / 2 olur ve 3 / 2 ≠ 10 / 15 (= 2 / 3) şartı sağlanır."
+  },
+  {
+    "id": "mat_11_3d_023",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "4 / (x - 2) + 5 / (x + 2) = 25 / (x² - 4) olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -3",
+      "B) -1",
+      "C) 1",
+      "D) 3",
+      "E) 5"
+    ],
+    "cevap": "D) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² - 4 = (x - 2)(x + 2) olduğundan paydaları eşitleyelim (x ≠ 2 ve x ≠ -2 olmak üzere):\n   [4(x + 2) + 5(x - 2)] / [(x - 2)(x + 2)] = 25 / [(x - 2)(x + 2)]\n2) Paydalar eşit olduğu için payları eşitleyelim:\n   4(x + 2) + 5(x - 2) = 25\n   4x + 8 + 5x - 10 = 25\n   9x - 2 = 25\n3) Denklemi çözelim:\n   9x = 27\n   x = 3\n4) x = 3 değeri paydaları sıfır yapmadığı için geçerli çözümdür."
+  },
+  {
+    "id": "mat_11_3d_024",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "(x + 2) / x + x / (x + 4) = 1 + (2x + 2) / x olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -10",
+      "B) -9",
+      "C) -8",
+      "D) -6",
+      "E) -4"
+    ],
+    "cevap": "C) -8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaları x olan terimleri eşitliğin aynı tarafında toplayalım (x ≠ 0 ve x ≠ -4):\n   x / (x + 4) = 1 + (2x + 2) / x - (x + 2) / x\n2) Sağ taraftaki kesirleri çıkaralım:\n   (2x + 2 - x - 2) / x = x / x = 1\n3) Böylece denklem sadeleşir:\n   x / (x + 4) = 1 + 1\n   x / (x + 4) = 2\n4) İçler-dışlar çarpımı yapalım:\n   x = 2(x + 4)\n   x = 2x + 8\n   x = -8 bulunur."
+  },
+  {
+    "id": "mat_11_3d_025",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "(x / a) × (b / y) = 1\n(2a² / x²) + (b² / y²) = 12\nolduğuna göre, b'nin y türünden değeri aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) -y / 2",
+      "B) -2y",
+      "C) 2y / 3",
+      "D) 3y / 2",
+      "E) 3y"
+    ],
+    "cevap": "B) -2y",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk denklemden a / x ile b / y arasındaki ilişkiyi bulalım:\n   (x / a) × (b / y) = 1 ⇒ b / y = a / x\n2) k = b / y = a / x diyelim. İkinci denklemde a² / x² = k² ve b² / y² = k² olur:\n   2k² + k² = 12\n   3k² = 12\n   k² = 4\n3) Buradan k = 2 veya k = -2 elde edilir:\n   • b / y = 2 ⇒ b = 2y\n   • b / y = -2 ⇒ b = -2y\n4) Şıklarda verilen uygun değer -2y olduğundan doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_11_3d_026",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "a + b - c - d = 10\na - b - c + d = 4\nolduğuna göre, (a - c) × (b - d) çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 14",
+      "C) 15",
+      "D) 21",
+      "E) 28"
+    ],
+    "cevap": "D) 21",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen denklemleri (a - c) ve (b - d) grupları cinsinden yazalım:\n   (a - c) + (b - d) = 10\n   (a - c) - (b - d) = 4\n2) Bu iki denklemi taraf tarafa toplayalım:\n   2(a - c) = 14\n   a - c = 7\n3) İlk denklemde (a - c) = 7 yazarak (b - d)'yi bulalım:\n   7 + (b - d) = 10\n   b - d = 3\n4) İstenen çarpımı hesaplayalım:\n   (a - c) × (b - d) = 7 × 3 = 21 bulunur."
+  },
+  {
+    "id": "mat_11_3d_027",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "Bir müzik oyuncağında 4'ten 9'a kadar olan tuşlar bulunmaktadır. Oyuncakta tuşlar üzerinde yazan sayılar o tuşa basıldığında kaç defa şarkı çalınacağını göstermektedir.\nEylül, bu tuşlardan 4 ve 6'yı seçip bu tuşlara toplam 13 defa basıyor ve 66 defa şarkı çalıyor.\nBuna göre, Eylül 4 nolu tuşa bastığı adet kadar 7 tuşuna, 6 nolu tuşa bastığı kadar 8 nolu tuşa bassaydı kaç şarkı çalardı?",
+    "gorsel": null,
+    "siklar": [
+      "A) 98",
+      "B) 99",
+      "C) 100",
+      "D) 101",
+      "E) 102"
+    ],
+    "cevap": "A) 98",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eylül'ün 4 nolu tuşa bastığı sayıya x, 6 nolu tuşa bastığı sayıya y diyelim.\n2) Toplam basma sayısı 13, toplam şarkı sayısı 66 olduğuna göre:\n   x + y = 13\n   4x + 6y = 66\n3) İlk denklemi -4 ile çarpıp ikinci denklemle toplayalım:\n   -4x - 4y = -52\n   4x + 6y = 66\n   Taraf tarafa toplarsak: 2y = 14 ⇒ y = 7\n4) x + 7 = 13 ⇒ x = 6 bulunur.\n5) 4 nolu tuşa basılan adet (6) kadar 7 tuşuna ve 6 nolu tuşa basılan adet (7) kadar 8 nolu tuşa basılırsa:\n   6 × 7 + 7 × 8 = 42 + 56 = 98 şarkı çalınır."
+  },
+  {
+    "id": "mat_11_o_003",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Sarı, mavi ve yeşil renkte uzunlukları farklı üç zincirden Oğuz 1 sarı, 2 mavi zinciri birbirine bağladığında zincir uzunluğu 10 metre; 2 yeşil, 1 mavi zinciri birbirine bağladığında ise zincir uzunluğu 16 metre oluyor.\n\nBuna göre, 4 yeşil zincir birleştirip bu zincirin bir ucundan sarı zincir uzunluğu kadar bir zincir kesip alındığında kalan yeşil zincirin uzunluğu kaç metre olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 18",
+      "B) 22",
+      "C) 26",
+      "D) 32",
+      "E) 36"
+    ],
+    "cevap": "B) 22",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sarı, mavi ve yeşil zincirlerin uzunluklarını sırasıyla s, m ve y olarak tanımlayalım.\n2) Verilen bilgilere göre iki denklem kurarız: s + 2m = 10 ve 2y + m = 16.\n3) İkinci denklemi 2 ile genişletirsek: 4y + 2m = 32 olur.\n4) Bu denklemden birinci denklemi çıkarırsak: (4y + 2m) - (s + 2m) = 32 - 10 → 4y - s = 22 bulunur.\n5) 4 yeşil zincirden sarı zincir kadar kesildiğinde kalan uzunluk 4y - s = 22 metredir."
+  },
+  {
+    "id": "mat_11_o_004",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Üç özdeş silindirik kutu içerisinde farklı sayıda 1 TL'lik madenî paralar bulunmaktadır. 3. kutu içerisinden 12 madenî para alınıp 5 tanesi 1. kutuya, kalan 7 tanesi 2. kutuya atıldığında paraların yükseklikleri eşitleniyor.\n\nBu kutularda toplam 69 TL para bulunduğuna göre, ilk durumda 2. kutuda bulunan para miktarı kaç TL'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 13",
+      "B) 15",
+      "C) 16",
+      "D) 18",
+      "E) 21"
+    ],
+    "cevap": "C) 16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kutular özdeş olduğundan ve tüm paralar 1 TL'lik madenî para olduğu için yüksekliklerin eşitlenmesi her kutudaki para miktarının eşit olması anlamına gelir.\n2) Paralar kutular arasında aktarıldığından toplam para miktarı değişmez ve yine 69 TL olur.\n3) Son durumda 3 kutuda eşit miktarda para olduğuna göre her bir kutuda 69 ÷ 3 = 23 TL bulunur.\n4) 2. kutuya sonradan 7 TL atıldığı için ilk durumda 2. kutudaki para miktarı 23 - 7 = 16 TL'dir."
+  },
+  {
+    "id": "mat_11_o_005",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "(a + 3)x² + xᵇ⁻² + a · b = 0 ifadesi x değişkenine bağlı birinci dereceden bir bilinmeyenli bir denklem olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 8",
+      "C) 9",
+      "D) 11",
+      "E) 12"
+    ],
+    "cevap": "C) 9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İfadenin x değişkenine bağlı birinci dereceden bir denklem olabilmesi için x² teriminin katsayısı 0 olmalı, x'in kuvveti ise 1 olmalıdır.\n2) a + 3 = 0 ⇒ a = -3 bulunur.\n3) b - 2 = 1 ⇒ b = 3 bulunur.\n4) Bulunan değerleri denklemde yerine yazalım: x¹ + (-3) · 3 = 0 ⇒ x - 9 = 0 ⇒ x = 9 elde edilir."
+  },
+  {
+    "id": "mat_11_o_006",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "(2x + 1)/5 + (x + n)/2 = 3\nx değişkenine bağlı denklemin bir kökü 2 olduğuna göre, n kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5",
+      "E) 6"
+    ],
+    "cevap": "A) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denklemin bir kökü 2 olduğuna göre x = 2 değeri denklemi sağlar.\n2) Denklemde x yerine 2 yazalım: (2 · 2 + 1)/5 + (2 + n)/2 = 3\n3) 5/5 + (2 + n)/2 = 3 ⇒ 1 + (2 + n)/2 = 3\n4) (2 + n)/2 = 2 ⇒ 2 + n = 4 ⇒ n = 2 bulunur."
+  },
+  {
+    "id": "mat_11_o_007",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "3/(2x) + 2/(3x) = 13 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/6",
+      "B) 1/3",
+      "C) 4/3",
+      "D) 2/3",
+      "E) 3/2"
+    ],
+    "cevap": "A) 1/6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaları 6x'te eşitleyelim. İlk kesri 3 ile, ikinci kesri 2 ile genişletelim.\n2) 9/(6x) + 4/(6x) = 13 ⇒ 13/(6x) = 13\n3) Her iki tarafı 13'e bölelim: 1/(6x) = 1\n4) Buradan 6x = 1 ⇒ x = 1/6 bulunur."
+  },
+  {
+    "id": "mat_11_o_008",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "M - N = 3, 2N - P = 5 ve 2M - P = K olduğuna göre, K değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -2",
+      "B) 2",
+      "C) 8",
+      "D) 11",
+      "E) 14"
+    ],
+    "cevap": "D) 11",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk eşitliği 2 ile genişletelim: 2 · (M - N) = 2 · 3 ⇒ 2M - 2N = 6\n2) Elde ettiğimiz bu denklemi ikinci denklem olan 2N - P = 5 ile taraf tarafa toplayalım:\n   (2M - 2N) + (2N - P) = 6 + 5\n3) -2N ile +2N birbirini götürür: 2M - P = 11\n4) 2M - P = K olduğundan K = 11 bulunur."
+  },
+  {
+    "id": "mat_11_o_009",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "3(x - 1) - x = 2x + 7\ndenkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) {-1/5}",
+      "B) {-1}",
+      "C) {1}",
+      "D) {1/5}",
+      "E) Ø"
+    ],
+    "cevap": "E) Ø",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sol taraftaki parantezi dağıtalım: 3x - 3 - x = 2x + 7\n2) Benzer terimleri düzenleyelim: 2x - 3 = 2x + 7\n3) Her iki taraftan 2x çıkaralım: -3 = 7\n4) -3 ≠ 7 olduğu için denklemi sağlayan hiçbir x gerçel sayısı yoktur; çözüm kümesi Ø (boş küme) olur."
+  },
+  {
+    "id": "mat_11_o_010",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "(3x + 1)/4 = ((m + 1)x + 2)/8 denklemi her x gerçel sayısı için doğru olduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5",
+      "E) 6"
+    ],
+    "cevap": "D) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sol taraftaki kesri 2 ile genişleterek paydaları eşitleyelim: (6x + 2)/8 = ((m + 1)x + 2)/8\n2) Paydalar eşit olduğundan paylar da eşit olmalıdır: 6x + 2 = (m + 1)x + 2\n3) Denklemin her x gerçel sayısı için sağlanması adına x'in katsayıları eşit olmalıdır.\n4) m + 1 = 6 ⇒ m = 5 bulunur."
+  },
+  {
+    "id": "mat_11_o_011",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "a = b - 3 ve 2a + b = 21 olduğuna göre, a · b çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 27",
+      "B) 36",
+      "C) 42",
+      "D) 48",
+      "E) 54"
+    ],
+    "cevap": "E) 54",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk denklemdeki a = b - 3 ifadesini ikinci denklemde yerine yazalım:\n   2(b - 3) + b = 21\n2) Parantezi açıp düzenleyelim: 2b - 6 + b = 21 ⇒ 3b - 6 = 21\n3) 3b = 27 ⇒ b = 9 bulunur.\n4) a = b - 3 = 9 - 3 = 6 olur.\n5) a · b = 6 · 9 = 54 bulunur."
+  },
+  {
+    "id": "mat_11_o_012",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "3 · (2x - m) = (n + 1) · x + 6\ndenkleminin çözüm kümesi boş küme olduğuna göre, m · n çarpımı aşağıdakilerden hangisi olamaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) -18",
+      "B) -16",
+      "C) -14",
+      "D) -10",
+      "E) -8"
+    ],
+    "cevap": "D) -10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sol taraftaki parantezi açalım: 6x - 3m = (n + 1)x + 6\n2) Denklemin çözüm kümesinin boş küme olması için x'in katsayıları eşit, sabit terimler farklı olmalıdır.\n3) n + 1 = 6 ⇒ n = 5 olmalıdır.\n4) -3m ≠ 6 ⇒ m ≠ -2 olmalıdır.\n5) n = 5 ve m ≠ -2 olduğu için m · n çarpımı (-2) · 5 = -10 olamaz."
+  },
+  {
+    "id": "mat_11_o_013",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "(2x - 3y)/(x - 12) = 0 ifadesinde y değeri aşağıdakilerden hangisi olamaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 6",
+      "C) 8",
+      "D) 9",
+      "E) 12"
+    ],
+    "cevap": "C) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir kesrin değerinin 0 olabilmesi için payı 0, paydası 0'dan farklı olmalıdır.\n2) Pay = 0 ⇒ 2x - 3y = 0 ⇒ 2x = 3y ⇒ x = 3y/2\n3) Payda ≠ 0 ⇒ x - 12 ≠ 0 ⇒ x ≠ 12\n4) x yerine 3y/2 yazarsak: 3y/2 ≠ 12 ⇒ 3y ≠ 24 ⇒ y ≠ 8 olmalıdır.\n5) Dolayısıyla y değeri 8 olamaz."
+  },
+  {
+    "id": "mat_11_o_014",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "5 + 9 / (1 + (m + 1) / 2) = 8\nolduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5",
+      "E) 6"
+    ],
+    "cevap": "B) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 5'i karşıya atalım: 9 / (1 + (m + 1) / 2) = 8 - 5 = 3.\n2) 9'u paydaya böldüğümüzde 3 elde edildiğine göre payda 9 / 3 = 3 olmalıdır: 1 + (m + 1) / 2 = 3.\n3) 1'i karşıya atalım: (m + 1) / 2 = 2.\n4) Her iki tarafı 2 ile çarpalım: m + 1 = 4 ⇒ m = 3 bulunur."
+  },
+  {
+    "id": "mat_11_o_015",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "Bilgi: a² - b² = (a - b) · (a + b)'dir.\nx ve y birer sayma sayısı olduğuna göre,\nx² = 4y² + 29\ndenkleminde y değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 7",
+      "B) 6",
+      "C) 5",
+      "D) 4",
+      "E) 3"
+    ],
+    "cevap": "A) 7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 4y² terimini sol tarafa alalım: x² - (2y)² = 29.\n2) Verilen iki kare farkı özdeşliğini uygulayalım: (x - 2y) · (x + 2y) = 29.\n3) x ve y sayma sayısı (1, 2, 3, ...) ve 29 asal sayı olduğundan çarpanlardan küçük olanı 1, büyük olanı 29 olmalıdır: x - 2y = 1 ve x + 2y = 29.\n4) İkinci denklemden ilk denklemi çıkaralım: (x + 2y) - (x - 2y) = 29 - 1 ⇒ 4y = 28 ⇒ y = 7 bulunur."
+  },
+  {
+    "id": "mat_11_o_016",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "5 · (a - b) = (2 / 3) · (b - a) + 34\nolduğuna göre, (a + 18 - b) / 3 ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 5",
+      "C) 6",
+      "D) 8",
+      "E) 9"
+    ],
+    "cevap": "D) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (b - a) = -(a - b) olduğundan denklem 5 · (a - b) = -(2 / 3) · (a - b) + 34 şeklinde yazılır.\n2) Terimleri aynı tarafta toplayalım: (5 + 2 / 3) · (a - b) = 34 ⇒ (17 / 3) · (a - b) = 34.\n3) Her iki tarafı 3 / 17 ile çarpalım: a - b = 34 · 3 / 17 = 6.\n4) İstenen ifadede a - b = 6 yazalım: (a - b + 18) / 3 = (6 + 18) / 3 = 24 / 3 = 8 bulunur."
+  },
+  {
+    "id": "mat_11_o_017",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "a, b ve c pozitif gerçel sayı olmak üzere,\na · b = 5\nb · c = 3\nb / (a + c) = 2\nolduğuna göre, b değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 4",
+      "C) 5",
+      "D) 6",
+      "E) 8"
+    ],
+    "cevap": "B) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk iki denklemi taraf tarafa toplayalım: a · b + b · c = 5 + 3 ⇒ b · (a + c) = 8.\n2) Üçüncü denklemden b = 2 · (a + c) veya a + c = b / 2 yazılabilir.\n3) a + c = b / 2 ifadesini b · (a + c) = 8 denkleminde yerine koyalım: b · (b / 2) = 8 ⇒ b² = 16.\n4) b pozitif gerçel sayı olduğu için b = 4 bulunur."
+  },
+  {
+    "id": "mat_11_o_018",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "(A)ₙ = A / n olarak tanımlanıyor.\n(x + 1)₆ = ((x - 1)₄)₃ olduğuna göre, x sayısı aşağıdakilerden hangisine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (5)₂",
+      "B) (6)₁",
+      "C) (-4)₃",
+      "D) (-6)₂",
+      "E) (8)₂"
+    ],
+    "cevap": "D) (-6)₂",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanıma göre sol taraf: (x + 1)₆ = (x + 1) / 6.\n2) Sağ tarafı adım adım açalım: (x - 1)₄ = (x - 1) / 4, bunun 3 indisi ise ((x - 1) / 4) / 3 = (x - 1) / 12 olur.\n3) Denklemi eşitleyelim: (x + 1) / 6 = (x - 1) / 12.\n4) Her iki tarafı 12 ile çarpalım: 2 · (x + 1) = x - 1 ⇒ 2x + 2 = x - 1 ⇒ x = -3.\n5) Şıkları hesaplayalım: (-6)₂ = -6 / 2 = -3 olduğundan doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_11_o_019",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "k ≠ 2 ve k, m ve n birer gerçel sayıdır.\nBuna göre, kx + m = 2x + n denkleminin kökü aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (m - n) / (k - 2)",
+      "B) (k + 2) / (m + n)",
+      "C) (n - m) / (k - 2)",
+      "D) (k + 2) / (m - n)",
+      "E) (m + n) / (k - 2)"
+    ],
+    "cevap": "C) (n - m) / (k - 2)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x'li terimleri sol tarafta, sabit terimleri sağ tarafta toplayalım: kx - 2x = n - m.\n2) Sol tarafı x ortak parantezine alalım: (k - 2) · x = n - m.\n3) k ≠ 2 verildiği için k - 2 ≠ 0'dır; her iki tarafı (k - 2)'ye bölebiliriz: x = (n - m) / (k - 2) bulunur."
+  },
+  {
+    "id": "mat_11_o_020",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "3x - y = 8\nmx + 2y = 6\nx + 2y = 5\ndenklem sisteminin çözüm kümesi tek elemanlı olduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2/3",
+      "B) 4/3",
+      "C) 2",
+      "D) 7/3",
+      "E) 3"
+    ],
+    "cevap": "B) 4/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk ve üçüncü denklemlerden (x, y) çözümünü bulalım: 3x - y = 8 denklemini 2 ile çarparsak 6x - 2y = 16 olur.\n2) Bunu x + 2y = 5 ile taraf tarafa toplayalım: 7x = 21 ⇒ x = 3.\n3) x + 2y = 5 denkleminde x = 3 yazalım: 3 + 2y = 5 ⇒ 2y = 2 ⇒ y = 1.\n4) Sistemin tek çözüme sahip olması için (3, 1) ikilisi ikinci denklemi de sağlamalıdır: m · 3 + 2 · 1 = 6 ⇒ 3m = 4 ⇒ m = 4/3 bulunur."
+  },
+  {
+    "id": "mat_11_o_021",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "(m - 2)x + 3y = 8\n6x + ny - 4 = 0\ndenklem sisteminin çözüm kümesi sonsuz elemanlı olduğuna göre, m · n çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 24",
+      "B) 22",
+      "C) 21",
+      "D) 18",
+      "E) 15"
+    ],
+    "cevap": "C) 21",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci denklemi 6x + ny = 4 biçiminde düzenleyelim.\n2) İki bilinmeyenli iki denklemden oluşan sistemin sonsuz elemana sahip olması için katsayılar orantılı olmalıdır: (m - 2) / 6 = 3 / n = 8 / 4.\n3) Oran sabiti 8 / 4 = 2'dir.\n4) (m - 2) / 6 = 2 ⇒ m - 2 = 12 ⇒ m = 14 ve 3 / n = 2 ⇒ n = 3 / 2.\n5) m · n = 14 · (3 / 2) = 21 bulunur."
+  },
+  {
+    "id": "mat_11_o_022",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "ax - 4y + 2 = 0\nay - 9x + 1 = 0\ndenklem sisteminin çözüm kümesi boş küme olduğuna göre, a'nın negatif değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -8",
+      "B) -6",
+      "C) -4",
+      "D) -2",
+      "E) -1"
+    ],
+    "cevap": "B) -6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Terimleri aynı sırayla yazalım: ax - 4y + 2 = 0 ve -9x + ay + 1 = 0.\n2) Çözüm kümesinin boş küme olması için x ve y katsayıları oranı eşit, sabit terimler oranı farklı olmalıdır: a / (-9) = (-4) / a ≠ 2 / 1.\n3) İçler dışlar çarpımından a² = 36 ⇒ a = 6 veya a = -6.\n4) a = -6 için (-4) / (-6) = 2/3 ≠ 2 sağlandığından a'nın negatif değeri -6 bulunur."
+  },
+  {
+    "id": "mat_11_o_023",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "(m - n + 3)² + √(m + n - 11) = 0\nolduğuna göre, m değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 5",
+      "C) 6",
+      "D) 7",
+      "E) 8"
+    ],
+    "cevap": "A) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Gerçel sayılarda bir ifadenin karesi ve karekökü negatif olamaz; toplamlarının 0 olması için ikisi de ayrı ayrı 0 olmalıdır.\n2) m - n + 3 = 0 ⇒ m - n = -3 ve m + n - 11 = 0 ⇒ m + n = 11.\n3) Bu iki denklemi taraf tarafa toplayalım: (m - n) + (m + n) = -3 + 11 ⇒ 2m = 8 ⇒ m = 4 bulunur."
+  },
+  {
+    "id": "mat_11_o_024",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "2x / (x - 3) = 6 / (x - 3) denkleminin çözüm kümesi aşağıdakilerden hangisine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "A) {3}",
+      "B) {2}",
+      "C) {-3}",
+      "D) ∅",
+      "E) R"
+    ],
+    "cevap": "D) ∅",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kesirli ifadelerin tanımlı olması için payda sıfırdan farklı olmalıdır: x - 3 ≠ 0 ⇒ x ≠ 3.\n2) Paydalar eşit olduğundan payları eşitleyelim: 2x = 6 ⇒ x = 3.\n3) Bulunan x = 3 değeri paydayı sıfır yaptığı için denklemi sağlamaz; dolayısıyla çözüm kümesi boş kümedir (∅)."
+  },
+  {
+    "id": "mat_11_o_025",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "3 / (x - 3) + x / (3 - x) + (x + 1) / 2 = 4\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 5",
+      "C) 6",
+      "D) 7",
+      "E) 9"
+    ],
+    "cevap": "E) 9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 3 - x = -(x - 3) olduğundan x / (3 - x) = -x / (x - 3) yazılır.\n2) İlk iki kesri birleştirelim (x ≠ 3): (3 - x) / (x - 3) = -1.\n3) Denklem -1 + (x + 1) / 2 = 4 hâline gelir.\n4) -1'i karşıya atalım: (x + 1) / 2 = 5 ⇒ x + 1 = 10 ⇒ x = 9 (paydayı sıfır yapmadığından geçerlidir)."
+  },
+  {
+    "id": "mat_11_o_026",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "1 / x + 1 / (x - 1) + 1 / (x - 2) + 1 / (x - 3) = 2 tam 1/12\ndenklemini sağlayan x değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3",
+      "E) 4"
+    ],
+    "cevap": "E) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaları sıfır yapan değerler tanımsızlık oluşturur: x ≠ 0, x ≠ 1, x ≠ 2 ve x ≠ 3.\n2) Şıklarda verilenlerden A, B, C ve D paydayı sıfır yaptığı için yalnızca E) 4 değeri tanımsızlığa yol açmaz.\n3) x = 4 için kontrol edelim: 1/4 + 1/3 + 1/2 + 1/1 = (3 + 4 + 6 + 12) / 12 = 25 / 12 = 2 tam 1/12 sağlanır."
+  },
+  {
+    "id": "mat_11_o_027",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "60 cm uzunluğundaki ipe 1. düğümden 3 tane, 2. düğümden 4 tane atıldığında ip 31 cm kısalıyor. 1. düğümden 6 tane, 2. düğümden 2 tane atıldığında ise ip 32 cm kısalıyor.\nBuna göre, her iki düğümden de üçer tane atılırsa ipin boyu kaç cm olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 28",
+      "B) 30",
+      "C) 32",
+      "D) 34",
+      "E) 42"
+    ],
+    "cevap": "D) 34",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1. düğümün ipi a cm, 2. düğümün ipi b cm kısalttığını varsayalım.\n2) Verilenlere göre denklemler: 3a + 4b = 31 ve 6a + 2b = 32.\n3) İkinci denklemi 2 ile sadeleştirelim: 3a + b = 16.\n4) İlk denklemden bu denklemi çıkaralım: (3a + 4b) - (3a + b) = 31 - 16 → 3b = 15 → b = 5 cm.\n5) 3a + 5 = 16 eşitliğinden 3a = 11 cm bulunur.\n6) Her iki düğümden üçer tane atılırsa toplam kısalma 3a + 3b = 11 + 3 × 5 = 26 cm olur.\n7) İpin kalan boyu: 60 - 26 = 34 cm."
+  },
+  {
+    "id": "mat_11_o_028",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "(6x - 1) × (2x + 5) = (4x + 3) × (3x - 1) denkleminin kökü (a + 1) × x - 3 = 1 denkleminin de kökü olduğuna göre, a değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -37",
+      "B) -11",
+      "C) 12",
+      "D) 34",
+      "E) 45"
+    ],
+    "cevap": "E) 45",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk denklemin sol tarafını açalım: (6x - 1)(2x + 5) = 12x² + 30x - 2x - 5 = 12x² + 28x - 5.\n2) Sağ tarafını açalım: (4x + 3)(3x - 1) = 12x² - 4x + 9x - 3 = 12x² + 5x - 3.\n3) İki ifadeyi eşitleyelim: 12x² + 28x - 5 = 12x² + 5x - 3 → 23x = 2 → x = 2/23.\n4) Bulduğumuz x kökünü ikinci denklemde yerine yazalım: (a + 1) × (2/23) - 3 = 1.\n5) (a + 1) × (2/23) = 4 → a + 1 = (4 × 23) ÷ 2 = 46.\n6) Buradan a = 45 bulunur."
+  },
+  {
+    "id": "mat_11_o_029",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Fatih, bir kitaptan \"(3x + 1)/2 + x - 1 = ? denkleminin çözüm kümesi aşağıdakilerden hangisidir? (A) {1}, B) {2}, C) {3}, D) {4}, E) {-2})\" sorusunu çözmeye çalışmış fakat baskı hatası sebebi ile eşitliğin sağ tarafının çıkmadığını fark etmiştir.\nBu sorunun doğru cevabı C şıkkı olduğuna göre, eşitliğin sağındaki soru işaretinin yerinde aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (x + 1)/3",
+      "B) 2x - 3",
+      "C) 4x - 5",
+      "D) 3x + 2",
+      "E) 5x - 1"
+    ],
+    "cevap": "C) 4x - 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sorunun doğru cevabı C şıkkı ({3}) olduğuna göre denklemin kökü x = 3 olmalıdır.\n2) Denklemin sol tarafında x = 3 yazalım: (3 × 3 + 1)/2 + 3 - 1 = 10/2 + 2 = 5 + 2 = 7.\n3) Eşitliğin sağ tarafındaki ifade de x = 3 için 7 değerini vermelidir.\n4) Şıkları x = 3 için deneyelim:\n   - A) (3 + 1)/3 = 4/3 ≠ 7\n   - B) 2 × 3 - 3 = 3 ≠ 7\n   - C) 4 × 3 - 5 = 12 - 5 = 7\n   - D) 3 × 3 + 2 = 11 ≠ 7\n   - E) 5 × 3 - 1 = 14 ≠ 7\n5) Sağlama: (3x + 1)/2 + x - 1 = 4x - 5 → (5x - 1)/2 = 4x - 5 → 5x - 1 = 8x - 10 → 3x = 9 → x = 3."
+  },
+  {
+    "id": "mat_11_o_030",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a ≠ 0 olmak üzere,\n(5a - 3b)/a = (3b + 2)/4\ndenkleminde a'nın hangi değeri için b sayısı bulunamaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) -6",
+      "B) -4",
+      "C) -2",
+      "D) 2",
+      "E) 4"
+    ],
+    "cevap": "B) -4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İçler dışlar çarpımı yapalım: 4 × (5a - 3b) = a × (3b + 2).\n2) Parantezleri açalım: 20a - 12b = 3ab + 2a.\n3) b'li terimleri sağda, a'lı terimleri solda toplayalım: 18a = 3ab + 12b.\n4) Sağ tarafı b parantezine alalım: 18a = b × (3a + 12).\n5) b sayısının bulunamaması için b'nin katsayısının 0 olması (ve diğer tarafın 0'dan farklı olması) gerekir.\n6) 3a + 12 = 0 → 3a = -12 → a = -4 için 0 × b = -72 çelişkisi oluşur ve b bulunamaz."
+  },
+  {
+    "id": "mat_11_o_031",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "11. Birinci Dereceden Denklemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a/(a - b) + 2/a = 1/3\nb/(b - a) - 1/a = 1/2\nolduğuna göre, a değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -6",
+      "B) -5",
+      "C) -4",
+      "D) -3",
+      "E) -2"
+    ],
+    "cevap": "A) -6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci denklemdeki b/(b - a) kesrini paydası a - b olacak şekilde -b/(a - b) olarak yazalım.\n2) İki denklemi taraf tarafa toplayalım:\n   [a/(a - b) - b/(a - b)] + (2/a - 1/a) = 1/3 + 1/2\n3) Paydaları aynı olan terimleri birleştirelim:\n   (a - b)/(a - b) + 1/a = 5/6\n4) (a - b)/(a - b) = 1 olduğundan:\n   1 + 1/a = 5/6\n5) 1/a = 5/6 - 1 = -1/6 → a = -6 bulunur."
+  }
+]

@@ -1,0 +1,1923 @@
+[
+  {
+    "id": "mat_18_3d_001",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "Arda'nın 2 farklı gömleği, 3 farklı pantolonu ve 4 farklı ayakkabısı vardır.\n\nBuna göre Arda; 1 gömlek, 1 pantolon ve 1 ayakkabıyı kaç farklı şekilde giyebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 18",
+      "C) 24",
+      "D) 30",
+      "E) 36"
+    ],
+    "cevap": "C) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Saymanın temel ilkesine göre birbirinden bağımsız seçimler çarpılır.\n2) Arda gömleği 2, pantolonu 3 ve ayakkabıyı 4 farklı şekilde seçebilir.\n3) Toplam giyinme sayısı: 2 × 3 × 4 = 24 farklı şekilde bulunur."
+  },
+  {
+    "id": "mat_18_3d_002",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "5 kişilik bir gruptan bir başkan ve bir başkan yardımcısı, kaç farklı şekilde seçilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 30",
+      "B) 25",
+      "C) 24",
+      "D) 20",
+      "E) 16"
+    ],
+    "cevap": "D) 20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 5 kişi arasından başkan 5 farklı şekilde seçilebilir.\n2) Başkan seçilen kişi başkan yardımcısı olamayacağından kalan 4 kişi arasından başkan yardımcısı 4 farklı şekilde seçilebilir.\n3) Toplam seçim sayısı: 5 × 4 = 20 farklı şekilde bulunur."
+  },
+  {
+    "id": "mat_18_3d_003",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "Bir lokantada bulunan 4 çeşit sulu yemek, 3 çeşit çorba, 4 çeşit tatlı ve 2 çeşit salata içerisinden, her birinden birer tane seçilerek bir menü oluşturulmaktadır.\n\nBuna göre, bu lokantada kaç farklı menü oluşturulabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 120",
+      "B) 96",
+      "C) 84",
+      "D) 72",
+      "E) 48"
+    ],
+    "cevap": "B) 96",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her kategoriden birer çeşit seçileceği için çarpma yoluyla sayma kullanılır.\n2) Sulu yemek 4, çorba 3, tatlı 4 ve salata 2 farklı şekilde seçilebilir.\n3) Toplam menü sayısı: 4 × 3 × 4 × 2 = 96 olarak bulunur."
+  },
+  {
+    "id": "mat_18_3d_004",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "4 kişi aşağıda bulunan 5 sandalyeye, her sandalyeye bir kişi oturmak şartıyla yerleşecektir.\n\nBuna göre, bu oturma işlemi kaç farklı şekilde yapılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 120",
+      "B) 100",
+      "C) 96",
+      "D) 72",
+      "E) 60"
+    ],
+    "cevap": "A) 120",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1. kişi boş olan 5 sandalyeden birine 5 farklı şekilde oturabilir.\n2) 2. kişi kalan 4 sandalyeden birine 4, 3. kişi kalan 3 sandalyeden birine 3 ve 4. kişi kalan 2 sandalyeden birine 2 farklı şekilde oturabilir.\n3) Toplam oturma sayısı: 5 × 4 × 3 × 2 = 120 olarak bulunur."
+  },
+  {
+    "id": "mat_18_3d_005",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "m kişinin katıldığı bir yarışta, ilk üç derece 336 farklı şekilde belirlenmektedir.\n\nBuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 8",
+      "C) 7",
+      "D) 6",
+      "E) 5"
+    ],
+    "cevap": "B) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) m kişi arasından 1. derece m, 2. derece (m - 1) ve 3. derece (m - 2) farklı şekilde belirlenir.\n2) Buna göre m · (m - 1) · (m - 2) = 336 olmalıdır.\n3) 336 = 8 × 7 × 6 olduğundan ardışık üç sayının en büyüğü m = 8 olarak bulunur."
+  },
+  {
+    "id": "mat_18_3d_006",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "Her biri 5 seçenekten oluşan 10 soruluk bir sınava, ardışık iki sorunun cevabı aynı olmayacak biçimde cevap anahtarı oluşturulacaktır.\n\nBuna göre, kaç farklı cevap anahtarı oluşturulabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5¹⁰",
+      "B) 5⁹",
+      "C) 4¹⁰",
+      "D) 4⁹",
+      "E) 5 · 4⁹"
+    ],
+    "cevap": "E) 5 · 4⁹",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1. sorunun cevabı 5 seçenekten biri olarak 5 farklı şekilde seçilebilir.\n2) 2. sorunun cevabı 1. sorunun cevabıyla aynı olamayacağı için 4 farklı şekilde seçilebilir.\n3) Benzer şekilde 3. sorudan 10. soruya kadar kalan 9 sorunun her biri bir önceki sorunun cevabı hariç 4 farklı seçenek alabilir.\n4) Toplam cevap anahtarı sayısı: 5 × 4 × 4 × ... × 4 = 5 · 4⁹ olur."
+  },
+  {
+    "id": "mat_18_3d_007",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen özdeş beş karttan ikisinin üzerine 1, ikisinin üzerine 2 ve birinin üzerine 3 yazılmıştır.\n\nBuna göre, bu kartlar yan yana kaç farklı şekilde sıralanırlar?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 20",
+      "C) 24",
+      "D) 30",
+      "E) 36"
+    ],
+    "cevap": "D) 30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kartların üzerindeki sayılar {1, 1, 2, 2, 3} şeklindedir ve tekrarlı permütasyon uygulanır.\n2) Toplam 5 karttan iki tane 1 ve iki tane 2 özdeş olduğundan sıralama sayısı 5! ÷ (2! · 2! · 1!) olur.\n3) İşlem sonucu: 120 ÷ (2 × 2) = 120 ÷ 4 = 30 olarak bulunur."
+  },
+  {
+    "id": "mat_18_3d_008",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "Aşağıda, yan yana bulunan 5 farklı posta kutusu verilmiştir.\n\nBuna göre, 3 farklı mektup bu 5 posta kutusuna, A kutusuna bir mektup gelmek koşuluyla kaç farklı şekilde atılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 48",
+      "B) 60",
+      "C) 72",
+      "D) 96",
+      "E) 144"
+    ],
+    "cevap": "A) 48",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A kutusuna 3 farklı mektuptan 1 tanesi C(3, 1) = 3 farklı şekilde seçilerek atılır.\n2) Geriye kalan 2 mektubun her biri, A kutusu dışındaki 4 posta kutusundan herhangi birine 4 farklı şekilde atılabilir.\n3) Toplam durum sayısı: 3 × 4 × 4 = 48 olarak bulunur."
+  },
+  {
+    "id": "mat_18_3d_009",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Zor",
+    "soru": "Belirli 3 tek ve 6 çift tam sayı aşağıdaki 3 x 3'lük tabloya, her kutuya bir tam sayı yazılmak ve her satır veya sütundaki elemanların toplamı tek sayı olmak koşuluyla yazılacaktır.\n\nYazılacak çift sayılar birbirine eşit; tek sayılar birbirinden farklı olduğuna göre, sayılar tabloya kaç farklı şekilde yazılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 36",
+      "B) 21",
+      "C) 20",
+      "D) 12",
+      "E) 6"
+    ],
+    "cevap": "A) 36",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her satır ve her sütunda 3 sayı vardır. Toplamın tek olması için bir satırda ya 1 tek ya da 3 tek sayı bulunmalıdır.\n2) Eğer bir satıra 3 tek sayı yazılsaydı diğer iki satırın tamamı çift olur ve toplamları çift çıkardı; bu yüzden her satırda ve her sütunda tam olarak 1 tek sayı bulunmalıdır.\n3) 3 × 3'lük tabloda her satır ve sütunda 1'er kare seçme işlemi: 1. satırdan 3, 2. satırdan 2, 3. satırdan 1 seçenek olmak üzere 3 × 2 × 1 = 6 farklı şekilde yapılır.\n4) Seçilen bu 3 kareye birbirinden farklı 3 tek sayı 3! = 6 farklı şekilde yerleştirilir. Kalan 6 kareye birbirine eşit çift sayılar 1 şekilde yazılır.\n5) Toplam yerleştirme sayısı: 6 × 6 × 1 = 36 olarak bulunur."
+  },
+  {
+    "id": "mat_18_3d_010",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "A = {0, 1, 2, 3, 4} kümesinin elemanlarıyla üç basamaklı, kaç farklı doğal sayı yazılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 125",
+      "B) 100",
+      "C) 96",
+      "D) 72",
+      "E) 48"
+    ],
+    "cevap": "B) 100",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Rakamları farklı koşulu verilmediği için aynı rakam birden fazla kez kullanılabilir.\n2) Yüzler basamağına 0 gelemeyeceğinden {1, 2, 3, 4} kümesinden 4 farklı rakam yazılabilir.\n3) Onlar ve birler basamağına kümedeki 5 rakamın tamamı yazılabilir.\n4) Çarpma kuralına göre yazılabilecek toplam sayı adedi: 4 × 5 × 5 = 100 bulunur."
+  },
+  {
+    "id": "mat_18_3d_011",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "A = {0, 2, 4, 5, 6, 7} kümesinin elemanları kullanılarak rakamları farklı, üç basamaklı ve 5 ile tam bölünebilen kaç doğal sayı yazılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 48",
+      "B) 42",
+      "C) 36",
+      "D) 32",
+      "E) 30"
+    ],
+    "cevap": "C) 36",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 5 ile tam bölünen sayıların birler basamağı 0 veya 5 olmalıdır. Sıfırın yüzler basamağına gelememesi nedeniyle iki durumu ayrı inceleyelim:\n2) Birler basamağı 0 ise: Yüzler basamağına kalan 5 rakamdan biri, onlar basamağına kalan 4 rakamdan biri gelir. Adet: 5 × 4 × 1 = 20.\n3) Birler basamağı 5 ise: Yüzler basamağına 0 ve 5 dışında kalan 4 rakamdan biri, onlar basamağına 0 dahil kalan 4 rakamdan biri gelir. Adet: 4 × 4 × 1 = 16.\n4) Toplam sayı adedi: 20 + 16 = 36 bulunur."
+  },
+  {
+    "id": "mat_18_3d_012",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "33022 beş basamaklı sayısının rakamlarının yerleri değiştirilerek 5 basamaklı, kaç farklı sayı yazılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 30",
+      "B) 24",
+      "C) 21",
+      "D) 18",
+      "E) 15"
+    ],
+    "cevap": "B) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sayıdaki rakamlar: iki tane 3, iki tane 2 ve bir tane 0 olmak üzere 5 tanedir.\n2) Tekrarlı permütasyonla tüm sıralamalar: 5! ÷ (2! · 2!) = 120 ÷ 4 = 30 tanedir.\n3) 5 basamaklı olması için başa 0 gelemez. 5 rakamdan 4'ü sıfırdan farklı olduğu için geçerli sayı adedi: 30 × (4 ÷ 5) = 24 olur (veya 0'ın başta olduğu 4! ÷ (2! · 2!) = 6 durum çıkarılarak 30 - 6 = 24 bulunur)."
+  },
+  {
+    "id": "mat_18_3d_013",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "A = {0, 1, 2, 3, 4, 5, 6} kümesinin elemanlarıyla rakamları farklı, dört basamaklı kaç çift doğal sayı yazılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 500",
+      "B) 480",
+      "C) 450",
+      "D) 420",
+      "E) 400"
+    ],
+    "cevap": "D) 420",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çift sayıların birler basamağı 0, 2, 4 veya 6 olabilir. Sıfır başa gelemeyeceğinden birler basamağının 0 olduğu ve {2, 4, 6} olduğu durumları ayıralım:\n2) Birler basamağı 0 ise: Binler basamağına 6, yüzler basamağına 5, onlar basamağına 4 farklı rakam gelir. Adet: 6 × 5 × 4 × 1 = 120.\n3) Birler basamağı {2, 4, 6} kümesinden biri (3 seçenek) ise: Binler basamağına 0 ve birler basamağındaki rakam hariç 5 rakam, yüzler basamağına 5 rakam, onlar basamağına 4 rakam gelir. Adet: 5 × 5 × 4 × 3 = 300.\n4) Toplam: 120 + 300 = 420 bulunur."
+  },
+  {
+    "id": "mat_18_3d_014",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "A = {0, 1, 2, 5, 6} kümesinin elemanları kullanılarak yazılabilecek üç basamaklı doğal sayılardan kaç tanesi 500'den küçüktür?",
+    "gorsel": null,
+    "siklar": [
+      "A) 25",
+      "B) 30",
+      "C) 36",
+      "D) 50",
+      "E) 75"
+    ],
+    "cevap": "D) 50",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Rakamları farklı şartı yoktur; ayrıca sayının 3 basamaklı ve 500'den küçük olması için yüzler basamağı 0 olamaz ve 5'ten küçük olmalıdır.\n2) Yüzler basamağına yalnızca {1, 2} kümesinden 2 farklı rakam gelebilir.\n3) Onlar ve birler basamağına kümedeki 5 rakamdan herhangi biri gelebilir.\n4) Toplam sayı adedi: 2 × 5 × 5 = 50 bulunur."
+  },
+  {
+    "id": "mat_18_3d_015",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "Aşağıda ikisi sarı, üçü beyaz, ikisi mavi renkli olan 7 gömlek verilmiştir. Renkleri aynı olanların özdeş olduğu bu 7 gömlek yan yana kaç farklı şekilde sıralanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 280",
+      "B) 240",
+      "C) 210",
+      "D) 200",
+      "E) 144"
+    ],
+    "cevap": "C) 210",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplam 7 gömlek vardır ve aynı renkteki gömlekler özdeştir (2 sarı, 3 beyaz, 2 mavi).\n2) Tekrarlı permütasyon formülüne göre sıralama sayısı: 7! ÷ (2! · 3! · 2!) olur.\n3) 7! = 5040 ve 2! · 3! · 2! = 2 · 6 · 2 = 24 olduğundan sonuç 5040 ÷ 24 = 210 bulunur."
+  },
+  {
+    "id": "mat_18_3d_016",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "1, 2, 3, 4, 5 ve 6 rakamları kullanılarak rakamları birbirinden farklı dört basamaklı sayılar yazılıyor. Buna göre, 3 ve 4 rakamlarının yan yana olduğu kaç farklı doğal sayı yazılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 108",
+      "B) 96",
+      "C) 84",
+      "D) 72",
+      "E) 48"
+    ],
+    "cevap": "D) 72",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 3 ve 4 rakamları sayıda mutlaka bulunacak ve yan yana olacaktır. Kalan {1, 2, 5, 6} rakamlarından 2 tane daha seçmeliyiz: C(4, 2) = 6 farklı seçim.\n2) Seçilen 2 rakam ile birlikte (3, 4) ikilisini tek bir blok kabul edersek toplam 3 eleman yan yana 3! = 6 farklı şekilde sıralanır.\n3) (3, 4) bloğu kendi içinde 34 veya 43 olmak üzere 2! = 2 farklı şekilde dizilebilir.\n4) Toplam sayı adedi: 6 × 6 × 2 = 72 bulunur."
+  },
+  {
+    "id": "mat_18_3d_017",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "A = {0, 1, 2, 3, 4, 5} kümesinin elemanları kullanılarak yazılabilecek rakamları farklı, üç basamaklı ve 300'den küçük kaç farklı çift doğal sayı yazılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 18",
+      "B) 20",
+      "C) 24",
+      "D) 36",
+      "E) 48"
+    ],
+    "cevap": "B) 20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 300'den küçük üç basamaklı sayıların yüzler basamağı 1 veya 2 olabilir.\n2) Yüzler basamağı 1 ise: Çift olması için birler basamağına {0, 2, 4} kümesinden 3 seçenek gelir. Kalan 4 rakamdan biri onlar basamağına yazılır. Adet: 1 × 4 × 3 = 12.\n3) Yüzler basamağı 2 ise: Rakamları farklı olduğundan birler basamağına 2 gelemez; sadece {0, 4} kümesinden 2 seçenek vardır. Onlar basamağına kalan 4 rakamdan biri yazılır. Adet: 1 × 4 × 2 = 8.\n4) Toplam: 12 + 8 = 20 bulunur."
+  },
+  {
+    "id": "mat_18_3d_018",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Özge Öğretmen EBA giriş şifresini 5 farklı harf ve 4 farklı rakam içerisinden sırasıyla 3 ve 2 tanesini seçerek oluşturacaktır. Buna göre, Özge Öğretmen son iki basamağında harf bulunan bu şifresini kaç farklı şekilde oluşturabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1080",
+      "B) 1440",
+      "C) 1800",
+      "D) 2160",
+      "E) 2400"
+    ],
+    "cevap": "D) 2160",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 5 harften 3 harf C(5, 3) = 10 farklı şekilde, 4 rakamdan 2 rakam C(4, 2) = 6 farklı şekilde seçilir.\n2) Şifre toplam 5 karakterlidir ve son iki basamağı harf olacaktır. Seçilen 3 harf arasından son iki basamağa 3 × 2 = 6 farklı şekilde harf yerleştirilebilir.\n3) Geriye kalan 1 harf ve 2 rakam ilk üç basamağa 3! = 6 farklı şekilde sıralanır.\n4) Toplam şifre sayısı: 10 × 6 × 6 × 6 = 2160 bulunur."
+  },
+  {
+    "id": "mat_18_3d_019",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "A = {1, 2, 3, 4, 5} kümesinin elemanları kullanılarak yazılabilecek üç basamaklı doğal sayıların kaç tanesinin en az iki basamağındaki rakam aynıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 125",
+      "B) 100",
+      "C) 72",
+      "D) 65",
+      "E) 60"
+    ],
+    "cevap": "D) 65",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tüm üç basamaklı sayıların adedi: 5 × 5 × 5 = 125 tanedir.\n2) En az iki basamağındaki rakamın aynı olması, tüm durumlardan rakamları birbirinden farklı olan sayıların çıkarılmasıyla bulunur.\n3) Rakamları farklı üç basamaklı sayı adedi: 5 × 4 × 3 = 60 tanedir.\n4) İstenen durum sayısı: 125 - 60 = 65 bulunur."
+  },
+  {
+    "id": "mat_18_3d_020",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "\"KELEBEK\" kelimesinin harfleri kullanılarak yazılabilecek 7 harfli kelimelerin kaç tanesi L harfi ile başlar, B harfi ile biter?",
+    "gorsel": null,
+    "siklar": [
+      "A) 8",
+      "B) 10",
+      "C) 12",
+      "D) 15",
+      "E) 20"
+    ],
+    "cevap": "B) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) \"KELEBEK\" kelimesinde 2 adet K, 3 adet E, 1 adet L ve 1 adet B harfi vardır.\n2) İlk harf L, son harf B olarak sabitlendiğinde ortadaki 5 yere kalan {K, K, E, E, E} harfleri yerleştirilmelidir.\n3) Bu 5 harfin tekrarlı permütasyonla diziliş sayısı: 5! ÷ (2! · 3!) = 120 ÷ (2 · 6) = 10 bulunur."
+  },
+  {
+    "id": "mat_18_3d_021",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "A = {1, 2, 3, 4, 5, 6} kümesinin elemanları kullanılarak yazılabilecek üç basamaklı doğal sayıların kaç tanesinde 3 rakamı bulunur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 72",
+      "B) 91",
+      "C) 100",
+      "D) 125",
+      "E) 216"
+    ],
+    "cevap": "B) 91",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A kümesinin elemanlarıyla yazılabilen tüm üç basamaklı sayıların adedi: 6 × 6 × 6 = 216 tanedir.\n2) İçinde 3 rakamının hiç bulunmadığı üç basamaklı sayılar {1, 2, 4, 5, 6} kümesiyle yazılır ve adetleri 5 × 5 × 5 = 125 tanedir.\n3) En az bir tane 3 rakamı bulunan sayı adedi: 216 - 125 = 91 bulunur."
+  },
+  {
+    "id": "mat_18_3d_022",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "{3, 4, 5, 6, 7} kümesinin elemanları, aşağıda yan yana bulunan 7 çember içerisine, her çemberde bir sayı olacak biçimde dağıtılıyor. Çemberler içinde bulunan sayıların soldan sağa doğru okunuşu ile oluşan yedi basamaklı sayı ve sağdan sola doğru okunuşu ile oluşan yedi basamaklı sayı birbirine eşittir. Buna göre, sayılar çemberler içerisine kaç farklı biçimde dağıtılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 625",
+      "B) 600",
+      "C) 480",
+      "D) 360",
+      "E) 240"
+    ],
+    "cevap": "A) 625",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Soldan sağa ve sağdan sola okunuşların eşit olması için sayı palindromik olmalıdır; yani 1. ile 7., 2. ile 6. ve 3. ile 5. çemberlerdeki sayılar aynı olmalıdır.\n2) Bu durumda sadece ilk 4 çemberi (1., 2., 3. ve 4. çember) seçmek tüm dizilimi belirler; 5., 6. ve 7. çemberler bunlara bağlı olarak tek şekilde oluşur.\n3) Her bir çember için {3, 4, 5, 6, 7} kümesinden 5 farklı seçenek vardır.\n4) Toplam dağıtım sayısı: 5 × 5 × 5 × 5 = 5⁴ = 625 bulunur."
+  },
+  {
+    "id": "mat_18_3d_023",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Zor",
+    "soru": "2, 3, 4, 5, 6 rakamları kullanılarak rakamları farklı, 5 basamaklı sayılar; \"Sayılar soldan sağa doğru azalırken en küçük rakamdan sonra artmaya başlayacaktır.\" kuralıyla yazılacaktır. Örneğin; 42356, 43256 gibi Buna göre, kaç farklı sayı yazılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 25",
+      "B) 24",
+      "C) 18",
+      "D) 14",
+      "E) 12"
+    ],
+    "cevap": "D) 14",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kümedeki en küçük rakam 2'dir. Sayının soldan sağa önce azalıp 2'den sonra artması için 2'nin hem solunda hem de sağında en az birer rakam bulunmalıdır.\n2) Kalan {3, 4, 5, 6} rakamlarından 2'nin soluna gelecek olanlar seçildiğinde azalan sıra tek türlü, sağına kalanlar da artan sıra tek türlü oluşur.\n3) 2'nin soluna 1, 2 veya 3 rakam gelebilir (0 rakam gelirse azalma, 4 rakam gelirse artma gerçekleşmez).\n4) Toplam sayı adedi: C(4, 1) + C(4, 2) + C(4, 3) = 4 + 6 + 4 = 14 (veya 2⁴ - 2 = 14) bulunur."
+  },
+  {
+    "id": "mat_18_3d_024",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "Herhangi üçü doğrusal olmayan 6 nokta ile oluşturulabilen doğru sayısı A, üçgen sayısı B'dir.\nBuna göre, A + B toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 25",
+      "C) 30",
+      "D) 35",
+      "E) 40"
+    ],
+    "cevap": "D) 35",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Herhangi üçü doğrusal olmayan 6 noktadan 1 doğru oluşturmak için 2 nokta seçilir: A = C(6, 2) = (6 × 5) ÷ (2 × 1) = 15.\n2) Üçgen oluşturmak için doğrusal olmayan 3 nokta seçilir: B = C(6, 3) = (6 × 5 × 4) ÷ (3 × 2 × 1) = 20.\n3) İstenen toplam: A + B = 15 + 20 = 35 bulunur."
+  },
+  {
+    "id": "mat_18_3d_025",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "Birbirine paralel olan d₁ ve d₂ doğruları üzerinde sırasıyla 5 ve 3 nokta işaretlenmiştir.\nBuna göre, bu noktalar kullanılarak tabanı d₁ doğrusu üzerinde olan kaç farklı üçgen çizilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 24",
+      "B) 30",
+      "C) 36",
+      "D) 48",
+      "E) 60"
+    ],
+    "cevap": "B) 30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Üçgenin tabanı d₁ doğrusu üzerinde olacağından, d₁ üzerindeki 5 noktadan 2 nokta seçilir: C(5, 2) = (5 × 4) ÷ (2 × 1) = 10.\n2) Üçüncü köşe d₂ doğrusu üzerindeki 3 noktadan 1'i olmalıdır: C(3, 1) = 3.\n3) Çarpma kuralı ile çizilebilecek farklı üçgen sayısı: 10 × 3 = 30 bulunur."
+  },
+  {
+    "id": "mat_18_3d_026",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "Bir düzlemdeki 12 doğrudan 4 tanesi bir A noktasından, geriye kalan doğrular A'dan farklı B noktasından geçmektedir.\nBuna göre, bu doğrular en çok kaç farklı noktada kesişebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 34",
+      "B) 42",
+      "C) 45",
+      "D) 48",
+      "E) 52"
+    ],
+    "cevap": "A) 34",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 12 doğrudan 4 tanesi A noktasından, geriye kalan 12 - 4 = 8 tanesi B noktasından geçmektedir.\n2) Tüm ikili kesişimlerden aynı noktada kesişenlerin fazlalığı çıkarılıp A ve B noktaları eklenir: C(12, 2) - C(4, 2) - C(8, 2) + 2.\n3) Hesaplama: 66 - 6 - 28 + 2 = 34 bulunur. (Alternatif olarak A'daki 4 doğru ile B'deki 8 doğru en çok 4 × 8 = 32 farklı noktada kesişir; A ve B noktaları da eklendiğinde 32 + 2 = 34 elde edilir.)"
+  },
+  {
+    "id": "mat_18_3d_027",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "Aynı düzlemde bulunan ve herhangi ikisi çakışık olmayan\n• 5 doğru, en çok a noktada kesişir.\n• 6 çember, en çok b noktada kesişir.\nBuna göre, a + b toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 56",
+      "B) 50",
+      "C) 45",
+      "D) 42",
+      "E) 40"
+    ],
+    "cevap": "E) 40",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aynı düzlemde çakışık olmayan her 2 doğru en fazla 1 noktada kesişir. 5 doğrudan seçilecek 2'li grupların sayısı kadar kesişim noktası oluşur: a = C(5, 2) = (5 × 4) ÷ 2 = 10.\n2) Aynı düzlemde çakışık olmayan her 2 çember en fazla 2 noktada kesişir. 6 çemberden seçilecek her 2 çember 2 noktada kesişeceğinden: b = C(6, 2) × 2 = ((6 × 5) ÷ 2) × 2 = 15 × 2 = 30.\n3) İstenen toplam: a + b = 10 + 30 = 40 bulunur."
+  },
+  {
+    "id": "mat_18_3d_028",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "Aynı düzlemde bulunan ve herhangi ikisi çakışık olmayan n tane dörtgen en çok 168 farklı noktada kesişmektedir.\nBuna göre, n kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 6",
+      "C) 7",
+      "D) 8",
+      "E) 9"
+    ],
+    "cevap": "C) 7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aynı düzlemde çakışık olmayan iki dışbükey dörtgen en fazla 2 × 4 = 8 farklı noktada kesişebilir.\n2) n tane dörtgenden seçilen her 2'li çift en fazla 8 noktada kesişeceği için toplam en çok C(n, 2) × 8 kesişim noktası oluşur.\n3) C(n, 2) × 8 = 168 ⇒ [n · (n - 1) ÷ 2] × 8 = 168 ⇒ 4 · n · (n - 1) = 168.\n4) Her iki tarafı 4'e bölelim: n · (n - 1) = 42.\n5) Ardışık iki pozitif tam sayının çarpımı 42 olduğundan 7 × 6 = 42 eşitliğinden n = 7 bulunur."
+  },
+  {
+    "id": "mat_18_3d_029",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "A = {a, b, c, d, e, f, g, h} kümesinin elemanları kullanılarak 3 harfli sessiz harfler ile oluşturulan anlamlı ya da anlamsız kaç kelime vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 216",
+      "B) 210",
+      "C) 120",
+      "D) 96",
+      "E) 84"
+    ],
+    "cevap": "A) 216",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A = {a, b, c, d, e, f, g, h} kümesindeki sessiz harfler b, c, d, f, g, h olmak üzere 6 tanedir (a ve e sesli harftir).\n2) Harflerin farklı olması şartı verilmediği için 3 harfli kelimenin her bir basamağına bu 6 sessiz harften herhangi biri gelebilir.\n3) Buna göre oluşturulabilecek kelime sayısı 6 × 6 × 6 = 216 bulunur."
+  },
+  {
+    "id": "mat_18_3d_030",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "1234 dört basamaklı sayısının rakamlarının yerleri değiştirilerek 4 basamaklı kaç doğal sayı yazılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 36",
+      "B) 32",
+      "C) 24",
+      "D) 20",
+      "E) 18"
+    ],
+    "cevap": "C) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1234 sayısının rakamları birbirinden farklı 4 tane sıfırdan farklı rakamdan (1, 2, 3, 4) oluşmaktadır.\n2) Bu 4 rakamın yer değiştirme sayısı 4! ile hesaplanır.\n3) 4! = 4 × 3 × 2 × 1 = 24 farklı 4 basamaklı doğal sayı yazılabilir."
+  },
+  {
+    "id": "mat_18_3d_031",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "A = {a, b, c, d, e, f} kümesinin elemanları birer kez kullanılarak 5 harfli anlamlı ya da anlamsız kelimeler yazılıyor.\nBuna göre, “ba” hecesi ile başlayan kaç kelime yazılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 18",
+      "C) 24",
+      "D) 48",
+      "E) 72"
+    ],
+    "cevap": "C) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 5 harfli kelimenin ilk iki harfi “ba” olarak sabitlenir.\n2) Elemanlar birer kez kullanılacağı için geriye kalan 3 boşluk, {c, d, e, f} kümesindeki 4 harfle tekrarsız olarak doldurulmalıdır.\n3) Geriye kalan 3 harf sırasıyla 4, 3 ve 2 farklı şekilde seçilebileceğinden 4 × 3 × 2 = 24 kelime yazılabilir."
+  },
+  {
+    "id": "mat_18_3d_032",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "A = {0, 1, 5, 6, 7, 8} kümesinin elemanları kullanılarak yazılabilecek 200'den küçük kaç tane doğal sayı vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 108",
+      "B) 96",
+      "C) 84",
+      "D) 72",
+      "E) 60"
+    ],
+    "cevap": "D) 72",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Rakamları farklı şartı olmadığından aynı rakam birden fazla kez kullanılabilir.\n2) Bir basamaklı doğal sayılar: 0, 1, 5, 6, 7, 8 olmak üzere 6 tanedir.\n3) İki basamaklı doğal sayılar: Onlar basamağı 0 olamayacağından 5 farklı rakam, birler basamağı 6 farklı rakam alabilir; 5 × 6 = 30 tanedir.\n4) 200'den küçük üç basamaklı doğal sayılar: Yüzler basamağı yalnızca 1 olabilir (1 seçenek), onlar ve birler basamağı 6'şar seçenek alır; 1 × 6 × 6 = 36 tanedir.\n5) Toplam doğal sayı adedi 6 + 30 + 36 = 72 bulunur."
+  },
+  {
+    "id": "mat_18_3d_033",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "123450 sayısının rakamlarının yerleri değiştirilerek 6 basamaklı sayılar yazılıyor.\nBuna göre, kaç farklı sayı yazılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4 · 4!",
+      "B) 5!",
+      "C) 4 · 5!",
+      "D) 5 · 5!",
+      "E) 6!"
+    ],
+    "cevap": "D) 5 · 5!",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 123450 sayısındaki 6 rakamın tamamı birbirinden farklıdır.\n2) 6 basamaklı bir sayının en soldaki (yüz binler) basamağına 0 gelemeyeceği için bu basamağa {1, 2, 3, 4, 5} rakamlarından 5 farklı seçim yapılabilir.\n3) Kalan 5 rakam (0 dahil) geriye kalan 5 basamağa 5! farklı şekilde dizilir.\n4) Buna göre toplam 5 · 5! farklı sayı yazılabilir."
+  },
+  {
+    "id": "mat_18_3d_034",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "Bir ABCD dört basamaklı sayısı için aşağıdaki bilgiler veriliyor:\n• Sayının rakamları, 4 veya 7 ile tam bölünemez.\n• Sayının kendisi, 5 ile tam bölünemez.\n• Sayının binler basamağındaki rakam, yüzler basamağındaki rakamdan büyüktür.\nBuna göre, rakamları farklı kaç tane ABCD sayısı vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 180",
+      "B) 160",
+      "C) 153",
+      "D) 150",
+      "E) 144"
+    ],
+    "cevap": "D) 150",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 0 sayısı hem 4'e hem 7'ye tam bölündüğü için 4 veya 7 ile tam bölünemeyen rakamlar kümesi {1, 2, 3, 5, 6, 9} olur (0, 4, 7, 8 elenir).\n2) Sayı 5 ile tam bölünemediğinden birler basamağı olan D rakamı 5 olamaz (0 zaten kümede yok). Dolayısıyla D için {1, 2, 3, 6, 9} olmak üzere 5 seçenek vardır.\n3) D seçildikten sonra kalan 5 rakam arasından C için 5, A ve B için kalan 4 rakamdan ikisi seçilebilir. Simetriden dolayı seçilen herhangi iki farklı rakamın yarısında A > B şartı sağlanır.\n4) D için 5 seçenek, C için 5 seçenek ve kalan 4 rakamdan A > B olacak biçimde ikili seçimi C(4, 2) = 6 olduğundan toplam sayı adedi 5 × 5 × 6 = 150 bulunur."
+  },
+  {
+    "id": "mat_18_3d_035",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "A, B, C, D, E harfleri ve 1, 2, 3, 4, 5 rakamları kullanılarak araç plakaları oluşturuluyor.\n• Plakalar, iki veya üç harfli kelimelerin sol bölmeye ve üç basamaklı rakamları farklı doğal sayıların sağ bölmeye yazılmasıyla oluşmaktadır. (Örneğin; DD 134 veya ACE 315)\n• Plakalarda üç basamaklı sayılar küçükten büyüğe doğru, kelimeler ise alfabetik sıraya göre baştan sona doğru alfabetik sıra öncelikli olacak şekilde sıralanıyor. (Örneğin; sıralama olarak BC 314 plakası, BD 123 plakasından daha öndedir.)\n• Kelimeler sıralanırken iki harfli olanlar, üç harfli olanlardan önde kabul edilecektir.\nBuna göre, oluşturulacak plakalardan baştan 4500. sırada bulunan plaka aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) BEE 543",
+      "B) BAE 534",
+      "C) BAE 543",
+      "D) CAE 435",
+      "E) BCE 345"
+    ],
+    "cevap": "A) BEE 543",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sağ bölmedeki 3 basamaklı, rakamları farklı doğal sayılar {1, 2, 3, 4, 5} kümesinden 5 × 4 × 3 = 60 farklı şekilde oluşturulur. Yani her kelime için 60 farklı plaka vardır.\n2) İki harfli kelimeler 5 × 5 = 25 tanedir (harf tekrarı mümkündür, örneğin DD). Bu nedenle iki harfli plakalar ilk 25 × 60 = 1500 sırayı oluşturur.\n3) 4500. plaka, üç harfli kelimelerin başladığı 1501. sıradan itibaren 4500 - 1500 = 3000. sıradaki plakadır.\n4) 3000 ÷ 60 = 50 tam bölündüğünden, aranan plaka üç harfli kelimelerden alfabetik sıradaki 50. kelimenin en büyük (60.) sayıyla eşleştiği plakadır.\n5) Üç harfli kelimelerden A ile başlayan 5 × 5 = 25 kelime, B ile başlayan 5 × 5 = 25 kelime vardır. Dolayısıyla 50. kelime B ile başlayan son kelime olan BEE'dir.\n6) Rakamları farklı en büyük üç basamaklı sayı 543 olduğundan 4500. plaka BEE 543 olur."
+  },
+  {
+    "id": "mat_18_3d_036",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "A = {1, 2, 3, 4, 5, 6}\nkümesinin 4'lü permütasyonlarının sayısı, 3'lü permütasyonlarının sayısından kaç fazladır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 360",
+      "B) 300",
+      "C) 280",
+      "D) 240",
+      "E) 200"
+    ],
+    "cevap": "D) 240",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kümenin eleman sayısı n = 6'dır.\n2) 6 elemanlı kümenin 4'lü permütasyonlarının sayısı: P(6, 4) = 6 · 5 · 4 · 3 = 360.\n3) 6 elemanlı kümenin 3'lü permütasyonlarının sayısı: P(6, 3) = 6 · 5 · 4 = 120.\n4) İstenen fark: 360 - 120 = 240 bulunur."
+  },
+  {
+    "id": "mat_18_3d_037",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "P(n, n) + P(3, 2) = P(6, 2)\nolduğuna göre, n kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5",
+      "E) 6"
+    ],
+    "cevap": "C) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Permütasyon değerlerini hesaplayalım: P(n, n) = n!, P(3, 2) = 3 · 2 = 6 ve P(6, 2) = 6 · 5 = 30.\n2) Verilen eşitlikte yerine yazalım: n! + 6 = 30.\n3) Buradan n! = 24 elde edilir.\n4) 4! = 4 · 3 · 2 · 1 = 24 olduğu için n = 4 bulunur."
+  },
+  {
+    "id": "mat_18_3d_038",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "4 farklı matematik ve 3 farklı kimya kitabı bir rafa yan yana sıralanacaktır.\nBuna göre, kaç farklı biçimde sıralanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5! · 4!",
+      "B) 5! · 3!",
+      "C) 4! · 3!",
+      "D) 6!",
+      "E) 7!"
+    ],
+    "cevap": "E) 7!",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplam kitap sayısı 4 + 3 = 7'dir ve tüm kitaplar birbirinden farklıdır.\n2) Sıralama için ek bir koşul verilmediğinden 7 farklı kitap yan yana 7! farklı biçimde sıralanabilir."
+  },
+  {
+    "id": "mat_18_3d_039",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "A = {k, a, r, e, s, i}\nkelimesinin üçlü permütasyonlarının kaçında a bulunur ancak e bulunmaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) 120",
+      "B) 96",
+      "C) 72",
+      "D) 48",
+      "E) 36"
+    ],
+    "cevap": "E) 36",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) e harfi bulunmayacağı için e'yi kümeden çıkarırız; geriye 5 elemanlı {k, a, r, s, i} kümesi kalır.\n2) Bu 5 elemanın tüm 3'lü permütasyonlarının sayısı: P(5, 3) = 5 · 4 · 3 = 60.\n3) Bu permütasyonlardan a harfinin de bulunmadığı ({k, r, s, i} kümesinin) 3'lü permütasyonlarının sayısı: P(4, 3) = 4 · 3 · 2 = 24.\n4) Dolayısıyla a bulunup e bulunmayan 3'lü permütasyon sayısı: 60 - 24 = 36 bulunur."
+  },
+  {
+    "id": "mat_18_3d_040",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "5 kız ve 3 erkek öğrenci yan yana sıralanacaktır.\nBuna göre, kız öğrencilerin yan yana olduğu kaç farklı sıralama vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4! · 5!",
+      "B) 6! · 5!",
+      "C) 5! · 3!",
+      "D) 6! · 3!",
+      "E) 8!"
+    ],
+    "cevap": "A) 4! · 5!",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 5 kız öğrenci yan yana olacağı için tek bir grup (1 kişi) gibi düşünülür.\n2) Bu 1 grup ve 3 erkek öğrenci toplam 1 + 3 = 4 birim olarak kendi aralarında 4! farklı şekilde sıralanır.\n3) 5 kız öğrenci de kendi aralarında 5! farklı şekilde yer değiştirebilir.\n4) Çarpma kuralına göre toplam sıralama sayısı: 4! · 5! bulunur."
+  },
+  {
+    "id": "mat_18_3d_041",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "3 farklı tarih ve 6 farklı coğrafya kitabı yan yana sıralanacaktır.\nBuna göre, hiç bir tarih kitabının yan yana olmadığı kaç farklı sıralama vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6! · 15",
+      "B) 7!",
+      "C) 30 · 7!",
+      "D) 60 · 7!",
+      "E) 9!"
+    ],
+    "cevap": "C) 30 · 7!",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce 6 farklı coğrafya kitabı yan yana 6! farklı şekilde sıralanır.\n2) Coğrafya kitaplarının aralarında ve uçlarında (_ C _ C _ C _ C _ C _ C _) toplam 7 boşluk oluşur.\n3) Hiçbir tarih kitabının yan yana gelmemesi için 3 farklı tarih kitabı bu 7 boşluğa P(7, 3) = 7 · 6 · 5 farklı şekilde yerleştirilir.\n4) Toplam sıralama sayısı: 6! · 7 · 6 · 5 = (7 · 6!) · (6 · 5) = 30 · 7! bulunur."
+  },
+  {
+    "id": "mat_18_3d_042",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "4 baba ve 4 çocuk, her çocuk kendi babasının yanında olmak üzere, yan yana kaç farklı şekilde fotoğraf çektirebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4!",
+      "B) 4 · 4!",
+      "C) 4! · 16",
+      "D) 5! · 4!",
+      "E) 8!"
+    ],
+    "cevap": "C) 4! · 16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her çocuk kendi babasının yanında olacağından 4 tane baba-çocuk çifti oluşur.\n2) Bu 4 çift yan yana 4! farklı şekilde sıralanır.\n3) Her bir çift kendi içinde (baba-çocuk veya çocuk-baba olarak) 2! = 2 farklı şekilde sıralanabileceğinden 4 çift için 2⁴ = 16 durum vardır.\n4) Toplam farklı fotoğraf çektirme sayısı: 4! · 16 bulunur."
+  },
+  {
+    "id": "mat_18_3d_043",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "Bir internet sitesi için şifre almak isteyen Bayram'ın sitede karşılaştığı şifre koşulları aşağıda verilmiştir:\n• Şifrede {■, ●, ▲, ★} sembolleri ve {1, 2, 3, 4, 5} rakamları birer kez kullanılacaktır.\n• İlk üç hanesi rakamlardan ve son 3 hanesi sembollerden oluşan şifreler 6 haneli olacaktır.\n• Rakamlar büyükten küçüğe doğru sıralanacaktır.\nBuna göre, Bayram bu siteden kaç farklı şifre alabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 144",
+      "B) 180",
+      "C) 210",
+      "D) 216",
+      "E) 240"
+    ],
+    "cevap": "E) 240",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk 3 hane için {1, 2, 3, 4, 5} kümesinden 3 rakam C(5, 3) = (5 · 4 · 3) ÷ (3 · 2 · 1) = 10 farklı şekilde seçilir.\n2) Seçilen bu 3 rakam büyükten küçüğe yalnızca 1 şekilde sıralanabilir (10 · 1 = 10 durum).\n3) Son 3 hane için {■, ●, ▲, ★} kümesindeki 4 sembolden 3'ü birer kez kullanılarak P(4, 3) = 4 · 3 · 2 = 24 farklı şekilde sıralanır.\n4) Toplam şifre sayısı: 10 · 24 = 240 bulunur."
+  },
+  {
+    "id": "mat_18_3d_044",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "3 kız ve 4 erkek öğrenci düz bir sıraya, her iki erkek arasına bir kız gelecek biçimde kaç farklı şekilde oturabilirler?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5!",
+      "B) 4! · 2!",
+      "C) 3! · 5!",
+      "D) 4! · 3!",
+      "E) 4! · 4!"
+    ],
+    "cevap": "D) 4! · 3!",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 4 erkek öğrenci düz bir sıraya kendi aralarında 4! farklı şekilde sıralanır.\n2) Bu 4 erkek öğrencinin oluşturduğu dizilimde (E _ E _ E _ E), her iki erkek arasında toplam 3 boşluk bulunur.\n3) Her iki erkek arasına bir kız oturacağı için 3 kız öğrenci bu 3 boşluğa 3! farklı şekilde yerleşir.\n4) Çarpma ilkesine göre toplam sıralama sayısı 4! · 3! olur."
+  },
+  {
+    "id": "mat_18_3d_045",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "MATİNE kelimesinin harflerinin yerleri değiştirilerek anlamlı veya anlamsız 6 harfli kelimeler yazılacaktır.\nBuna göre, kelimelerin kaçında \"TAM\" sözcüğü vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 18",
+      "B) 24",
+      "C) 36",
+      "D) 144",
+      "E) 216"
+    ],
+    "cevap": "B) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Oluşturulacak kelimelerde \"TAM\" sözcüğünün geçmesi için T, A ve M harfleri bu sırayla ve bitişik olarak bulunmalıdır.\n2) \"TAM\" grubunu tek bir harf (paket) gibi düşünelim. Geriye İ, N ve E harfleri kalır.\n3) Böylece elimizde {TAM, İ, N, E} olmak üzere 4 farklı birim olur.\n4) Bu 4 birim kendi aralarında 4! = 4 · 3 · 2 · 1 = 24 farklı şekilde sıralanabilir."
+  },
+  {
+    "id": "mat_18_3d_046",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "4 farklı kimya, 3 farklı felsefe ve 2 farklı coğrafya kitabı bir rafa aynı branşın kitapları yan yana olmak üzere, kaç farklı şekilde sıralanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5! · 4!",
+      "B) 7! · 2!",
+      "C) 4! · 3! · 2!",
+      "D) 4! · 3! · (2!)²",
+      "E) (3!)² · 4! · 2!"
+    ],
+    "cevap": "E) (3!)² · 4! · 2!",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aynı branşın kitapları yan yana olacağından her branş birer paket kabul edilir. 3 farklı branş paketi kendi aralarında 3! farklı şekilde sıralanır.\n2) 4 farklı kimya kitabı kendi içinde 4!, 3 farklı felsefe kitabı kendi içinde 3! ve 2 farklı coğrafya kitabı kendi içinde 2! şekilde sıralanır.\n3) Çarpma ilkesiyle toplam sıralama sayısı: 3! · 4! · 3! · 2! = (3!)² · 4! · 2! bulunur."
+  },
+  {
+    "id": "mat_18_3d_047",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "4 farklı boncuk, 4 farklı kutuya; her kutuya en çok bir boncuk konulmak üzere, kaç farklı şekilde dağıtılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 48",
+      "B) 45",
+      "C) 40",
+      "D) 36",
+      "E) 24"
+    ],
+    "cevap": "E) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 4 kutuya her birine en çok 1 boncuk gelecek şekilde 4 boncuk dağıtılacağından, her kutuya tam olarak 1 boncuk konmalıdır.\n2) 1. boncuk için 4, 2. boncuk için kalan 3, 3. boncuk için kalan 2 ve 4. boncuk için kalan 1 kutu seçilebilir.\n3) Toplam dağıtım sayısı 4 · 3 · 2 · 1 = 4! = 24 farklı şekilde gerçekleşir."
+  },
+  {
+    "id": "mat_18_3d_048",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "Aralarında Bekir ve Cemil'in de bulunduğu 6 kişi düz bir sıraya, sıranın başında ve sonunda Bekir ve Cemil olmak üzere kaç farklı şekilde sıralanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 120",
+      "B) 100",
+      "C) 96",
+      "D) 72",
+      "E) 48"
+    ],
+    "cevap": "E) 48",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sıranın başında ve sonunda Bekir ile Cemil bulunacağından bu iki kişi kendi aralarında 2! = 2 farklı şekilde yer değiştirebilir.\n2) Ortadaki 4 yere kalan 4 kişi kendi aralarında 4! = 24 farklı şekilde sıralanır.\n3) Toplam sıralama sayısı 2! · 4! = 2 · 24 = 48 olur."
+  },
+  {
+    "id": "mat_18_3d_049",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir para kasasının şifreleme yöntemi aşağıda verilmiştir:\n• Anahtar, sağa veya sola doğru her çevirmede birbirinden farklı birimde çevrilerek kasa şifresi oluşturulmaktadır.\n• Şifre oluşturulurken her çevirmede 1, 3, 5, 7 ve 9 birimlik çevirmelerden biri uygulanmaktadır.\nÖrneğin; 3 çevirme ile yapılan şifrelerden birkaçı\n1 birim sola – 3 birim sağa – 7 birim sola\n5 birim sağa – 7 birim sağa – 3 birim sağa\nolarak veriliyor.\nBuna göre, 3 çevirme ile oluşturulan kaç farklı şifre vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 360",
+      "B) 400",
+      "C) 420",
+      "D) 450",
+      "E) 480"
+    ],
+    "cevap": "E) 480",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her çevirmede birbirinden farklı birimler kullanılacağından {1, 3, 5, 7, 9} kümesinden 3 çevirme için sırasıyla 5, 4 ve 3 farklı birim seçilebilir: 5 · 4 · 3 = 60 durum.\n2) Örneklerde görüldüğü gibi her çevirmede yön bağımsız olarak sağa veya sola (2 seçenek) seçilebilmektedir.\n3) 3 çevirme için yön seçimleri 2 · 2 · 2 = 2³ = 8 farklı şekilde yapılabilir.\n4) Toplam şifre sayısı 60 · 8 = 480 olur."
+  },
+  {
+    "id": "mat_18_3d_050",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "A grubunda 5 kişi, B grubunda 6 kişinin bulunduğu 11 kişilik bir toplulukta kişilerin yaşları özdeş kartlara yazılıyor.\n• A grubundaki kişilerin yaşlarıyla oluşturulan kartlar, yan yana 5 farklı şekilde sıralanabilir.\n• B grubundaki kişilerin yaşlarıyla oluşturulan kartlar, yan yana 15 farklı şekilde sıralanabilir.\nBuna göre, bu toplulukta aynı yaşta olan en fazla kaç kişi vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 9",
+      "C) 8",
+      "D) 7",
+      "E) 6"
+    ],
+    "cevap": "C) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A grubunda 5 kişi vardır ve kartlar tekrarlı permütasyonla 5 farklı şekilde sıralanabilmektedir. 5! ÷ 4! = 5 olduğundan A grubunda 4 kişinin yaşı aynı, 1 kişinin yaşı farklıdır.\n2) B grubunda 6 kişi vardır ve kartlar 15 farklı şekilde sıralanabilmektedir. 6! ÷ (4! · 2!) = 720 ÷ 48 = 15 olduğundan B grubunda 4 kişinin yaşı aynı, diğer 2 kişinin yaşı da kendi içinde aynıdır (ya da 6! ÷ 4! = 30 olacağından tek bir grupta 5 aynı yaşlı kişi olamaz).\n3) A grubundaki aynı yaşta olan 4 kişi ile B grubundaki aynı yaşta olan 4 kişi aynı yaşa sahip seçilirse, tüm toplulukta aynı yaşta olan en fazla 4 + 4 = 8 kişi bulunur."
+  },
+  {
+    "id": "mat_18_3d_051",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "3 evli çift, düz bir sıraya evli çiftler yan yana olmak koşuluyla kaç farklı şekilde sıralanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 72",
+      "B) 60",
+      "C) 48",
+      "D) 36",
+      "E) 24"
+    ],
+    "cevap": "C) 48",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her evli çift yan yana olacağı için her bir çifti tek bir grup gibi düşünelim. Bu durumda elimizde 3 grup vardır.\n2) 3 grup düz bir sıraya 3! = 6 farklı şekilde sıralanır.\n3) Her evli çiftin kendi içinde yer değiştirmesi 2! = 2 farklı şekilde olur. 3 çift olduğu için 2! × 2! × 2! = 8 durum gelir.\n4) Toplam sıralama sayısı: 3! × 2! × 2! × 2! = 6 × 8 = 48 bulunur."
+  },
+  {
+    "id": "mat_18_3d_052",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "Birbirinden farklı 4 mavi ve birbirinden farklı 4 kırmızı boncuk düz bir ipe aynı renkli boncuklar yan yana gelmemek üzere kaç farklı biçimde sıralanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2 · 4!",
+      "B) 2 · (3!)²",
+      "C) 4! · 3!",
+      "D) (4!)²",
+      "E) 2 · (4!)²"
+    ],
+    "cevap": "E) 2 · (4!)²",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aynı renkli boncukların yan yana gelmemesi için 4 mavi ve 4 kırmızı boncuk bir mavi bir kırmızı olacak şekilde dizilmelidir.\n2) Bu dizilim M-K-M-K-M-K-M-K veya K-M-K-M-K-M-K-M olmak üzere 2 farklı renk düzeninde olabilir.\n3) Her bir düzende 4 farklı mavi boncuk kendi arasında 4! şekilde, 4 farklı kırmızı boncuk kendi arasında 4! şekilde sıralanır.\n4) Toplam sıralama sayısı: 2 · 4! · 4! = 2 · (4!)² bulunur."
+  },
+  {
+    "id": "mat_18_3d_053",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "A bir küme ve a ∈ A olmak üzere A kümesinin üçlü permütasyonlarının 210 tanesinde eleman olarak a yoktur.\n\nBuna göre, A kümesinin eleman sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 8",
+      "C) 7",
+      "D) 6",
+      "E) 5"
+    ],
+    "cevap": "B) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A kümesinin eleman sayısı n olsun. İçinde a elemanının bulunmadığı üçlü permütasyonlar, geriye kalan (n - 1) elemandan seçilen üçlü permütasyonlardır.\n2) P(n - 1, 3) = (n - 1) · (n - 2) · (n - 3) = 210 olmalıdır.\n3) Ardışık üç tam sayının çarpımı 210 olacak şekilde çarpanlara ayıralım: 210 = 7 × 6 × 5.\n4) Buradan n - 1 = 7 ⇒ n = 8 bulunur."
+  },
+  {
+    "id": "mat_18_3d_054",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "6 kişilik bir arabaya binecek, 6 kişiden oluşan bir arkadaş grubundan 3 kişinin ehliyeti vardır.\n\nArabayı ehliyeti olan bir kişi kullanacağına göre, araca kaç farklı biçimde binilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 180",
+      "B) 240",
+      "C) 360",
+      "D) 420",
+      "E) 480"
+    ],
+    "cevap": "C) 360",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sürücü koltuğuna ehliyeti olan 3 kişiden biri oturabilir; yani sürücü seçimi 3 farklı şekilde yapılır.\n2) Sürücü belirlendikten sonra geriye kalan 5 kişi, kalan 5 koltuğa 5! = 120 farklı şekilde oturabilir.\n3) Toplam binme biçimi sayısı: 3 × 5! = 3 × 120 = 360 bulunur."
+  },
+  {
+    "id": "mat_18_3d_055",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "Mavi, sarı, kırmızı, yeşil, mor ve turuncu renkli 6 top düz bir sırada yan yana sıralanacaktır.\n• Mavi ve sarı renkli toplar yan yana olmayacaktır.\n• Sıranın bir ucunda kırmızı, diğer ucundaysa yeşil renkli top olacaktır.\n\nBuna göre, bu altı top kaç farklı şekilde sıralanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 48",
+      "B) 32",
+      "C) 30",
+      "D) 24",
+      "E) 18"
+    ],
+    "cevap": "D) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sıranın uçlarında kırmızı ve yeşil toplar bulunacağından bu iki top uçlara 2! = 2 farklı şekilde yerleşir (K-...-Y veya Y-...-K).\n2) Ortadaki 4 yere mavi, sarı, mor ve turuncu toplar sıralanacaktır. Tüm sıralamalar 4! = 24 tanedir.\n3) Mavi ve sarının yan yana olduğu durumları çıkaralım: Mavi ve sarıyı tek bir top gibi bağlarsak 3! × 2! = 6 × 2 = 12 durumda yan yana olurlar.\n4) Mavi ve sarının yan yana olmadığı orta dizilim sayısı: 24 - 12 = 12 olur.\n5) Toplam sıralama sayısı: 2 × 12 = 24 bulunur."
+  },
+  {
+    "id": "mat_18_3d_056",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "0, 1, 2, 3, 4, 5, 6 rakamları kullanılarak yazılabilecek üç basamaklı ABC doğal sayılarından kaç tanesi C < B < A koşulunu sağlar?",
+    "gorsel": null,
+    "siklar": [
+      "A) 24",
+      "B) 28",
+      "C) 32",
+      "D) 35",
+      "E) 36"
+    ],
+    "cevap": "D) 35",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kümede 7 tane rakam vardır: {0, 1, 2, 3, 4, 5, 6}.\n2) Bu 7 rakamdan seçilen herhangi 3 farklı rakam, C < B < A olacak şekilde tek bir biçimde sıralanabilir.\n3) C en küçük rakam olduğu için 0 seçilse bile en başa (yüzler basamağına) en büyük rakam olan A geleceğinden A ≥ 2 olur ve sayı kesinlikle üç basamaklıdır.\n4) Dolayısıyla 7 elemandan 3 eleman seçme sayısı C(7, 3) = (7 × 6 × 5) ÷ (3 × 2 × 1) = 35 bulunur."
+  },
+  {
+    "id": "mat_18_3d_057",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "a × b lik bir tahtada a satır, b sütun sayısı olmak üzere, 4 × 5'lik bir tahtanın üzerine tahtanın birim karelerinden oluşan 1 × 3'lük dikdörtgen tablo yerleştiriliyor. Yerleştirilen tablonun birim kareleri üzerine \"BAL\" kelimesinin harflerinin yerleri değiştirilerek oluşacak 3 harfli kelimelerden biri yazılıyor.\n\nBuna göre, bu yerleştirme işlemi kaç farklı şekilde yapılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 144",
+      "B) 108",
+      "C) 96",
+      "D) 72",
+      "E) 48"
+    ],
+    "cevap": "D) 72",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a × b ifadesinde a satır, b sütun sayısı olduğundan 4 × 5'lik tahta 4 satır ve 5 sütundan; 1 × 3'lük tablo ise 1 satır ve 3 sütundan oluşur.\n2) 5 sütunluk bir satıra 1 × 3'lük tablo (5 - 3 + 1) = 3 farklı konumda yerleştirilebilir. 4 satır olduğu için toplam 4 × 3 = 12 farklı yer seçimi vardır.\n3) \"BAL\" kelimesinin 3 farklı harfi kendi arasında 3! = 6 farklı şekilde sıralanır.\n4) Toplam yerleştirme sayısı: 12 × 6 = 72 bulunur."
+  },
+  {
+    "id": "mat_18_3d_058",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "1, 2, 3, ..., 6 doğal sayıları ile numaralanmış 6 kutu verilmiştir.\nBu kutulara,\n• Her kutuya farklı sayıda bilye atılacaktır.\n• Her kutuya en az bir bilye atılacaktır.\n• Tek numaralı kutulara tek, çift numaralı kutulara çift adette bilye atılacaktır.\nkoşullarına uymak şartıyla özdeş 21 bilye atılıyor.\n\nBuna göre, bu dağıtım kaç farklı şekilde gerçekleşir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 60",
+      "B) 48",
+      "C) 36",
+      "D) 24",
+      "E) 12"
+    ],
+    "cevap": "C) 36",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tek numaralı kutular (1, 3, 5) birbirinden farklı en az 1 olan tek sayılarda bilye almalıdır. Alabilecekleri en küçük değerler 1, 3 ve 5'tir (toplam 1 + 3 + 5 = 9).\n2) Çift numaralı kutular (2, 4, 6) birbirinden farklı pozitif çift sayılarda bilye almalıdır. Alabilecekleri en küçük değerler 2, 4 ve 6'dır (toplam 2 + 4 + 6 = 12).\n3) Bu en küçük değerlerin toplamı 9 + 12 = 21 olduğundan bilye sayıları mecburen tek kutular için {1, 3, 5} ve çift kutular için {2, 4, 6} olmalıdır.\n4) {1, 3, 5} bilye sayıları 1, 3, 5 numaralı kutulara 3! = 6 şekilde, {2, 4, 6} bilye sayıları 2, 4, 6 numaralı kutulara 3! = 6 şekilde dağıtılır.\n5) Toplam dağıtım sayısı: 6 × 6 = 36 bulunur."
+  },
+  {
+    "id": "mat_18_3d_059",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "Üç kâsede soldan sağa doğru 3, 2 ve 1 tane özdeş elma vardır.\n\nHer defasında bir elma alınmak koşuluyla bu 6 elma kaselerden kaç farklı şekilde alınabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 48",
+      "B) 60",
+      "C) 72",
+      "D) 84",
+      "E) 120"
+    ],
+    "cevap": "B) 60",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1. kâsedeki 3 özdeş elmaya A, 2. kâsedeki 2 özdeş elmaya B ve 3. kâsedeki 1 elmaya C diyelim.\n2) Toplam 6 elmayı tek tek alma sırası, {A, A, A, B, B, C} harflerinin tekrarlı permütasyon sayısına eşittir.\n3) Tekrarlı permütasyon formülünden: 6! ÷ (3! × 2! × 1!) = 720 ÷ (6 × 2 × 1) = 720 ÷ 12 = 60 bulunur."
+  },
+  {
+    "id": "mat_18_3d_060",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "A = {x: -1 < x ≤ 10, x = 2n, n ∈ N}\nkümesinin 2 elemanlı alt küme sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 8",
+      "C) 10",
+      "D) 15",
+      "E) 18"
+    ],
+    "cevap": "D) 15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) n ∈ N (doğal sayılar kümesi: 0, 1, 2, ...) ve x = 2n olmak üzere -1 < 2n ≤ 10 koşulunu sağlayan x değerlerini bulalım.\n2) n = 0 için x = 0, n = 1 için x = 2, n = 2 için x = 4, n = 3 için x = 6, n = 4 için x = 8 ve n = 5 için x = 10 bulunur. Böylece A = {0, 2, 4, 6, 8, 10} olup s(A) = 6'dır.\n3) 6 elemanlı bir kümenin 2 elemanlı alt küme sayısı C(6, 2) = (6 × 5) ÷ (2 × 1) = 15 olur."
+  },
+  {
+    "id": "mat_18_3d_061",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "C(5, 4) + C(n, n - 1) = C(7, 3)\nolduğuna göre, n kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 24",
+      "B) 30",
+      "C) 32",
+      "D) 35",
+      "E) 40"
+    ],
+    "cevap": "B) 30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) C(5, 4) = C(5, 1) = 5 ve C(n, n - 1) = C(n, 1) = n'dir.\n2) C(7, 3) = (7 × 6 × 5) ÷ (3 × 2 × 1) = 35 olarak hesaplanır.\n3) Denklemde yerine yazarsak 5 + n = 35 olur. Buradan n = 30 bulunur."
+  },
+  {
+    "id": "mat_18_3d_062",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "36 farklı nesne, herkese on ikişer nesne düşecek biçimde 3 kişiye kaç farklı şekilde paylaştırılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) C(36, 12)",
+      "B) [C(36, 12)]³",
+      "C) C(36, 3) · C(36, 12)",
+      "D) C(36, 12) · C(36, 12)",
+      "E) C(36, 12) · C(24, 12)"
+    ],
+    "cevap": "E) C(36, 12) · C(24, 12)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Birinci kişiye 36 nesne arasından 12 nesne C(36, 12) farklı şekilde seçilir.\n2) Geriye kalan 24 nesne arasından ikinci kişiye 12 nesne C(24, 12) farklı şekilde seçilir.\n3) Kalan son 12 nesne üçüncü kişiye C(12, 12) = 1 şekilde verilir. Çarpma kuralından toplam C(36, 12) · C(24, 12) farklı dağıtım yapılabilir."
+  },
+  {
+    "id": "mat_18_3d_063",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "2 kaleci ve 14 oyuncusu olan 16 kişilik bir futbol takımında, sahaya çıkacak bir kaleci ve on oyuncudan oluşan ilk 11 kaç farklı şekilde seçilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2220",
+      "B) 2100",
+      "C) 2040",
+      "D) 2010",
+      "E) 2002"
+    ],
+    "cevap": "E) 2002",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 2 kaleci arasından 1 kaleci C(2, 1) = 2 farklı şekilde seçilir.\n2) 14 oyuncu arasından 10 oyuncu C(14, 10) = C(14, 4) farklı şekilde seçilir.\n3) C(14, 4) = (14 × 13 × 12 × 11) ÷ (4 × 3 × 2 × 1) = 7 × 13 × 11 = 1001'dir.\n4) Toplam seçim sayısı 2 × 1001 = 2002 olur."
+  },
+  {
+    "id": "mat_18_3d_064",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "3 kız ve 5 erkek öğrenci arasından 3 kişi seçilecektir.\nBuna göre, seçilenlerin en az birinin kız öğrenci olduğu kaç farklı seçim yapılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 32",
+      "B) 36",
+      "C) 40",
+      "D) 46",
+      "E) 52"
+    ],
+    "cevap": "D) 46",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplam 8 öğrenci arasından 3 kişi C(8, 3) = (8 × 7 × 6) ÷ (3 × 2 × 1) = 56 farklı şekilde seçilebilir.\n2) Seçilenlerin hiç kız olmaması (tamamının erkek olması) durumu C(5, 3) = (5 × 4) ÷ (2 × 1) = 10 farklı şekilde gerçekleşir.\n3) En az birinin kız olduğu seçim sayısı tüm durumlardan hiç kız olmayan durumlar çıkarılarak 56 - 10 = 46 bulunur."
+  },
+  {
+    "id": "mat_18_3d_065",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "C(8, 2) + C(8, 3) + C(8, 4) + ... + C(8, 8)\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 137",
+      "B) 139",
+      "C) 192",
+      "D) 247",
+      "E) 256"
+    ],
+    "cevap": "D) 247",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 8 elemanlı bir kümenin tüm alt kümelerinin sayısı C(8, 0) + C(8, 1) + C(8, 2) + ... + C(8, 8) = 2⁸ = 256'dır.\n2) İstenen toplamda C(8, 0) = 1 ve C(8, 1) = 8 terimleri eksiktir.\n3) Dolayısıyla sonuç 256 - (1 + 8) = 256 - 9 = 247 olur."
+  },
+  {
+    "id": "mat_18_3d_066",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "4 farklı matematik ve 5 farklı fizik kitabı içerisinden 3 kitap seçilecektir.\nBuna göre, seçilen kitaplar içerisinde farklı derse ait kitapların olmadığı kaç farklı seçim yapılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 14",
+      "C) 18",
+      "D) 24",
+      "E) 32"
+    ],
+    "cevap": "B) 14",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Farklı derse ait kitapların olmaması için seçilen 3 kitabın tamamı matematik veya tamamı fizik kitabı olmalıdır.\n2) 3 matematik kitabı C(4, 3) = 4 farklı şekilde, 3 fizik kitabı C(5, 3) = (5 × 4) ÷ 2 = 10 farklı şekilde seçilir.\n3) Toplam seçim sayısı 4 + 10 = 14 olur."
+  },
+  {
+    "id": "mat_18_3d_067",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "A = {a, b, c, d, e, f}\nkümesinin üç elemanlı alt kümelerinin kaç tanesinde a bulunur, b bulunmaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 8",
+      "C) 10",
+      "D) 12",
+      "E) 15"
+    ],
+    "cevap": "A) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 3 elemanlı alt kümede a mutlaka bulunacak, b ise bulunmayacaktır.\n2) a'yı kümeye yerleştirip b'yi kümeden attığımızda, geriye kalan {c, d, e, f} elemanlarından 2 tane daha seçmemiz gerekir.\n3) 4 eleman arasından 2 eleman C(4, 2) = (4 × 3) ÷ 2 = 6 farklı şekilde seçilir."
+  },
+  {
+    "id": "mat_18_3d_068",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "Bir kitaplıkta bulunan 8 farklı kitaptan 3 tanesi seçilecek ve seçilen kitaplar üst üste konulacaktır.\nBuna göre, üst üste koyma işlemi kaç farklı şekilde yapılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) C(8, 5) · 4!",
+      "B) C(8, 4) · 3!",
+      "C) C(8, 5) · 3!",
+      "D) C(8, 4) · 4!",
+      "E) C(8, 2) · 4!"
+    ],
+    "cevap": "C) C(8, 5) · 3!",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 8 farklı kitaptan 3 tanesi C(8, 3) farklı şekilde seçilir. Kombinasyon özelliği gereği C(8, 3) = C(8, 5)'tir.\n2) Seçilen bu 3 farklı kitap üst üste 3! farklı şekilde sıralanır.\n3) Dolayısıyla tüm işlem C(8, 5) · 3! farklı şekilde yapılabilir."
+  },
+  {
+    "id": "mat_18_3d_069",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "Arda, Bekir ve Cengiz'in de aralarında bulunduğu 10 kişi arasından 5 kişilik bir grup oluşturulacaktır.\nBuna göre, aralarında Arda ve Bekir'in bulunmadığı ancak Cengiz'in bulunduğu kaç farklı grup oluşturulabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 35",
+      "B) 42",
+      "C) 55",
+      "D) 60",
+      "E) 72"
+    ],
+    "cevap": "A) 35",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Arda ve Bekir grupta bulunmayacağı için bu 2 kişi çıkarılır, Cengiz grupta mutlaka bulunacağı için gruba alınır.\n2) Kalan 10 - 3 = 7 kişi arasından 5 - 1 = 4 kişi daha seçilmelidir.\n3) C(7, 4) = C(7, 3) = (7 × 6 × 5) ÷ (3 × 2 × 1) = 35 farklı grup oluşturulabilir."
+  },
+  {
+    "id": "mat_18_3d_070",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "A = {1, 2, 3, 4, 5, 6}\nkümesi için\nI. 2 elemanlı alt kümelerinin 6 tanesinde 2 ve 3 eleman olarak bulunmaz.\nII. 3 elemanlı alt kümelerinin 16 tanesinde 1 veya 2 eleman olarak bulunur.\nIII. 4 elemanlı alt kümelerinin 6 tanesinde 2 ve 5 eleman olarak bulunur.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. ifade: 2 ve 3 çıkarılınca kalan {1, 4, 5, 6} kümesinden 2 eleman C(4, 2) = 6 farklı şekilde seçilir. I doğrudur.\n2) II. ifade: 3 elemanlı tüm alt kümeler C(6, 3) = 20 tanedir. İçinde 1 ve 2'nin ikisinin de bulunmadığı 3 elemanlı alt kümeler {3, 4, 5, 6} kümesinden C(4, 3) = 4 tanedir. O hâlde 1 veya 2'nin bulunduğu 20 - 4 = 16 alt küme vardır. II doğrudur.\n3) III. ifade: 2 ve 5 kümede bulunacağından kalan {1, 3, 4, 6} elemanlarından 2 eleman C(4, 2) = 6 farklı şekilde seçilir. III doğrudur.\n4) Sonuç olarak I, II ve III ifadelerinin tamamı doğrudur."
+  },
+  {
+    "id": "mat_18_3d_071",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "9 kişi bir otelin boş bulunan üçer kişilik lüks, suit ve ekonomi odalarına yerleştirilecektir.\nBu grup içerisinde bulunan Ahmet, Barış ve Cevat farklı odalarda kalacağına göre, bu 9 kişi kaç farklı biçimde yerleştirilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 560",
+      "B) 540",
+      "C) 500",
+      "D) 450",
+      "E) 400"
+    ],
+    "cevap": "B) 540",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ahmet, Barış ve Cevat farklı 3 odaya 3! = 6 farklı şekilde yerleştirilir. Bu durumda her odada 2 kişilik boş yer kalır.\n2) Geriye kalan 6 kişiden lüks odaya 2 kişi C(6, 2) = 15 şekilde, suit odaya kalan 4 kişiden 2 kişi C(4, 2) = 6 şekilde, ekonomi odaya son 2 kişi C(2, 2) = 1 şekilde yerleştirilir.\n3) Toplam yerleştirme sayısı 6 × 15 × 6 × 1 = 540 bulunur."
+  },
+  {
+    "id": "mat_18_3d_072",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "3 kız ve 5 erkek öğrenci arasından 4 kişilik bir grup oluşturulacaktır.\nBuna göre, 2 kız ve 2 erkekten oluşan kaç farklı grup oluşturulabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 45",
+      "B) 36",
+      "C) 30",
+      "D) 24",
+      "E) 20"
+    ],
+    "cevap": "C) 30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 3 kız arasından 2 kız öğrenci C(3, 2) = 3 farklı şekilde seçilir.\n2) 5 erkek arasından 2 erkek öğrenci C(5, 2) = (5 × 4) ÷ 2 = 10 farklı şekilde seçilir.\n3) Çarpma kuralına göre toplam grup sayısı 3 × 10 = 30 olur."
+  },
+  {
+    "id": "mat_18_3d_073",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "12 kişiden her biri, diğer 11 kişiden her biri ile bir kez tokalaşıyor.\nBuna göre, toplam kaç tokalaşma olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 45",
+      "B) 55",
+      "C) 60",
+      "D) 66",
+      "E) 78"
+    ],
+    "cevap": "D) 66",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her tokalaşma 12 kişi arasından seçilen 2 kişi arasında gerçekleşir ve seçim sırası önemli değildir.\n2) Bu nedenle toplam tokalaşma sayısı C(12, 2) = (12 × 11) ÷ 2 = 66 olur."
+  },
+  {
+    "id": "mat_18_3d_074",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "C(12, m) = C(12, 2m - 3) olduğuna göre, m'nin alabileceği değerlerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 7",
+      "C) 8",
+      "D) 9",
+      "E) 10"
+    ],
+    "cevap": "C) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) C(n, a) = C(n, b) eşitliğinde a = b veya a + b = n olmalıdır.\n2) İlk durum: m = 2m - 3 ise m = 3 bulunur.\n3) İkinci durum: m + (2m - 3) = 12 ise 3m = 15 ve m = 5 bulunur.\n4) Her iki değer de 0 ≤ m ≤ 12 ve 0 ≤ 2m - 3 ≤ 12 şartını sağlar; toplamları 3 + 5 = 8 olur."
+  },
+  {
+    "id": "mat_18_3d_075",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "10 kişilik bir sınıftan en az 2 kişilik, en çok 4 kişilik gruplar oluşturulacaktır.\nBuna göre, kaç farklı grup oluşturulabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 335",
+      "B) 345",
+      "C) 355",
+      "D) 375",
+      "E) 400"
+    ],
+    "cevap": "D) 375",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) En az 2, en çok 4 kişilik gruplar 2, 3 veya 4 kişilik olabilir.\n2) C(10, 2) = (10 × 9) ÷ 2 = 45\n3) C(10, 3) = (10 × 9 × 8) ÷ 6 = 120\n4) C(10, 4) = (10 × 9 × 8 × 7) ÷ 24 = 210\n5) Toplam grup sayısı 45 + 120 + 210 = 375 olur."
+  },
+  {
+    "id": "mat_18_3d_076",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "A = {-4, -3, -2, -1, 0, 1, 2, 3, 4} kümesinin elemanlarından, çarpımları negatif olacak şekilde 3 sayı seçilecektir.\nBuna göre, bu seçim kaç farklı şekilde yapılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 24",
+      "C) 28",
+      "D) 32",
+      "E) 36"
+    ],
+    "cevap": "C) 28",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çarpımın negatif olması için 0 seçilemez; 4 negatif ve 4 pozitif sayı arasından seçim yapılır.\n2) 3 negatif sayı seçimi: C(4, 3) = 4\n3) 1 negatif ve 2 pozitif sayı seçimi: C(4, 1) × C(4, 2) = 4 × 6 = 24\n4) Toplam seçim sayısı 4 + 24 = 28 olur."
+  },
+  {
+    "id": "mat_18_3d_077",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "Haftalık yayınlanan 10 televizyon dizisinden 4'ü aynı gün ve aynı saatte yayınlanmaktadır.\nBuna göre, haftalık 3 dizi izlemek isteyen bir kişi izleyeceği dizileri kaç farklı şekilde seçebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 60",
+      "B) 64",
+      "C) 70",
+      "D) 80",
+      "E) 84"
+    ],
+    "cevap": "D) 80",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aynı gün ve saatte yayınlanan 4 diziden en fazla 1 tanesi izlenebilir; kalan 6 dizinin saatleri farklıdır.\n2) Çakışan 4 diziden hiç seçilmezse: C(6, 3) = 20\n3) Çakışan 4 diziden 1 tane, diğer 6 diziden 2 tane seçilirse: C(4, 1) × C(6, 2) = 4 × 15 = 60\n4) Toplam seçim sayısı 20 + 60 = 80 olur."
+  },
+  {
+    "id": "mat_18_3d_078",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "20 kişi arasından 5 kişilik bir grup oluşturulup oluşturulan gruptan da 1 başkan ve 1 başkan yardımcısı seçilecektir.\nBuna göre, bu seçim kaç farklı şekilde yapılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) C(20, 5)",
+      "B) C(20, 5) · 5",
+      "C) C(20, 5) · 10",
+      "D) C(20, 5) · 15",
+      "E) C(20, 5) · 20"
+    ],
+    "cevap": "E) C(20, 5) · 20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 20 kişi arasından 5 kişilik grup C(20, 5) farklı şekilde oluşturulur.\n2) Oluşturulan 5 kişilik gruptan 1 başkan 5 farklı şekilde, kalan 4 kişiden 1 başkan yardımcısı 4 farklı şekilde seçilir.\n3) Çarpma kuralına göre toplam seçim sayısı C(20, 5) · 5 · 4 = C(20, 5) · 20 olur."
+  },
+  {
+    "id": "mat_18_3d_079",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "A = {1, 3, 5, 7, 9, 11, 6, 2} kümesinin alt kümesi olan B için\n• 3 elemanlı alt küme sayısı 10'dur.\n• Elemanlarının çarpımı çift sayıdır.\n• Elemanlarının toplamı tek sayıdır.\nbilgileri veriliyor.\nBuna göre, kaç farklı B kümesi yazılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 10",
+      "C) 12",
+      "D) 15",
+      "E) 20"
+    ],
+    "cevap": "E) 20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) B'nin eleman sayısı n olsun. C(n, 3) = 10 olduğundan n = 5 bulunur.\n2) A kümesinde 6 tek ({1, 3, 5, 7, 9, 11}) ve 2 çift ({2, 6}) eleman vardır.\n3) Çarpımın çift olması için B'de en az 1 çift sayı bulunmalıdır. Toplamın tek olması için B'deki tek sayı adedi tek (1, 3 veya 5) olmalıdır.\n4) B 5 elemanlı ve içinde en az 1 çift sayı olduğu için: 1 çift + 4 tek olursa toplam çift olur (uygun değil); 2 çift + 3 tek olursa hem çarpım çift hem toplam tek olur.\n5) 2 çift sayının ikisi de seçilir (C(2, 2) = 1) ve 6 tek sayıdan 3'ü seçilir: C(6, 3) = 20 farklı B kümesi yazılabilir."
+  },
+  {
+    "id": "mat_18_3d_080",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Alfabemizin harfleri ve rakamlar kullanılarak oluşturulan boş kümeden farklı olan B kümesinin alt kümesi A olmak üzere,\n• ▢A = A kümesinin harf elemanlarının sayısı\n• ◯A = A kümesinin rakam elemanlarının sayısı\neşitlikleri tanımlanıyor.\nBuna göre,\n• B = {a, b, c, d, 1, 2, 3}\n• ◯A < ▢A\nkoşullarını sağlayan 5 elemanlı kaç farklı A kümesi vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 15",
+      "B) 18",
+      "C) 21",
+      "D) 24",
+      "E) 30"
+    ],
+    "cevap": "A) 15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) B kümesinde 4 harf ve 3 rakam vardır. A kümesi 5 elemanlı olduğundan ◯A + ▢A = 5 ve ◯A < ▢A olmalıdır.\n2) ◯A ≤ 3 ve ▢A ≤ 4 koşullarıyla (◯A, ▢A) ikilileri (1, 4) veya (2, 3) olabilir.\n3) 1 rakam, 4 harf seçimi: C(3, 1) × C(4, 4) = 3 × 1 = 3\n4) 2 rakam, 3 harf seçimi: C(3, 2) × C(4, 3) = 3 × 4 = 12\n5) Toplam A kümesi sayısı 3 + 12 = 15 olur."
+  },
+  {
+    "id": "mat_18_3d_081",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "5 evli çift arasından 4 kişi seçilecektir.\nBuna göre, seçilenler arasında yalnızca 1 evli çiftin olduğu kaç farklı seçim yapılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 100",
+      "B) 120",
+      "C) 144",
+      "D) 150",
+      "E) 160"
+    ],
+    "cevap": "B) 120",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 5 evli çift arasından seçilecek 1 evli çift C(5, 1) = 5 farklı şekilde seçilir.\n2) Kalan 2 kişi, geriye kalan 4 evli çiftten birbirinin eşi olmayacak biçimde seçilmelidir.\n3) Önce kalan 4 çiftten 2 çift seçilir: C(4, 2) = 6; sonra bu 2 çiftin her birinden 1'er kişi seçilir: 2 × 2 = 4.\n4) Toplam seçim sayısı 5 × 6 × 4 = 120 olur."
+  },
+  {
+    "id": "mat_18_3d_082",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "10 kişiden oluşan bir voleybolcu topluluğundan seçilecek takım ile ilgili aşağıdaki bilgiler veriliyor.\n• Oluşacak takım 5 kişiliktir.\n• 10 kişi içerisinde Ceylan ve Emel vardır.\n• Takıma Ceylan seçilirse Emel de seçilmek zorundadır.\nBuna göre, kaç farklı takım oluşturulabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 172",
+      "B) 182",
+      "C) 210",
+      "D) 252",
+      "E) 260"
+    ],
+    "cevap": "B) 182",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Koşulsuz olarak 10 kişiden 5 kişilik takım C(10, 5) = 252 farklı şekilde oluşturulabilir.\n2) İstenmeyen durum, Ceylan'ın takıma seçilip Emel'in seçilmediği durumdur.\n3) Ceylan seçilip Emel seçilmediğinde kalan 4 kişi diğer 8 kişiden C(8, 4) = 70 farklı şekilde seçilir.\n4) Koşulu sağlayan takım sayısı 252 - 70 = 182 olur."
+  },
+  {
+    "id": "mat_18_3d_083",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "Bir öğrenci girmiş olduğu 12 soruluk bir sınavda, ilk 6 sorunun en az 4'ünü cevaplamak koşuluyla 8 soruyu cevaplayacaktır.\nBuna göre, bu 8 soruyu kaç farklı şekilde seçebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 480",
+      "B) 450",
+      "C) 420",
+      "D) 400",
+      "E) 360"
+    ],
+    "cevap": "E) 360",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk 6 sorudan en az 4 soru seçileceği için (ilk 6, son 6) dağılımı (4, 4), (5, 3) veya (6, 2) olabilir.\n2) İlk durum: C(6, 4) × C(6, 4) = 15 × 15 = 225\n3) İkinci durum: C(6, 5) × C(6, 3) = 6 × 20 = 120\n4) Üçüncü durum: C(6, 6) × C(6, 2) = 1 × 15 = 15\n5) Toplam seçim sayısı 225 + 120 + 15 = 360 olur."
+  },
+  {
+    "id": "mat_18_3d_084",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "C(7, 0)·x⁷ - C(7, 1)·x⁶ + C(7, 2)·x⁵ - ... - C(7, 7)\nifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (x + 1)⁷",
+      "B) (x - 1)⁶",
+      "C) (x - 1)⁷",
+      "D) (x + 1)⁶",
+      "E) (x² - 1)⁴"
+    ],
+    "cevap": "C) (x - 1)⁷",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Binom açılımına göre (a - b)ⁿ = C(n, 0)·aⁿ - C(n, 1)·aⁿ⁻¹·b + C(n, 2)·aⁿ⁻²·b² - ... + (-1)ⁿ·C(n, n)·bⁿ şeklindedir.\n2) Verilen ifadede n = 7, a = x ve b = 1 alındığında terimler sırasıyla C(7, 0)·x⁷ - C(7, 1)·x⁶ + C(7, 2)·x⁵ - ... - C(7, 7) olur.\n3) Dolayısıyla ifade (x - 1)⁷ açılımına eşittir."
+  },
+  {
+    "id": "mat_18_3d_085",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "(2x + 4y)^(n² - 11n)\nifadesinin açılımında 13 tane terim vardır.\nBuna göre, n doğal sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 10",
+      "C) 11",
+      "D) 12",
+      "E) 13"
+    ],
+    "cevap": "D) 12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (a + b)ᵏ açılımında terim sayısı k + 1 tanedir.\n2) Terim sayısı 13 olduğuna göre üs k = n² - 11n = 12 olmalıdır.\n3) n² - 11n - 12 = 0 denklemi (n - 12)·(n + 1) = 0 şeklinde çarpanlarına ayrılır.\n4) n bir doğal sayı olduğu için n = 12 bulunur."
+  },
+  {
+    "id": "mat_18_3d_086",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "(2x + 1)⁵\naçılımı x'in azalan kuvvetine göre yazıldığında baştan 3. terimin katsayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 80",
+      "B) 72",
+      "C) 70",
+      "D) 64",
+      "E) 60"
+    ],
+    "cevap": "A) 80",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (a + b)ⁿ açılımında baştan (r + 1). terim C(n, r)·aⁿ⁻ʳ·bʳ formülü ile bulunur.\n2) Baştan 3. terim için r + 1 = 3 olduğundan r = 2 alınır.\n3) C(5, 2)·(2x)⁵⁻²·1² = 10·(2x)³·1 = 10·8x³ = 80x³ elde edilir.\n4) Buna göre katsayı 80'dir."
+  },
+  {
+    "id": "mat_18_3d_087",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "(1 + 2a)⁷\nifadesinin açılımındaki a² li terimin katsayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 84",
+      "B) 72",
+      "C) 60",
+      "D) 56",
+      "E) 48"
+    ],
+    "cevap": "A) 84",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Genel terim C(7, r)·1⁷⁻ʳ·(2a)ʳ şeklindedir.\n2) a² li terim için r = 2 olmalıdır.\n3) C(7, 2)·1⁵·(2a)² = 21·4a² = 84a² bulunur.\n4) a² li terimin katsayısı 84'tür."
+  },
+  {
+    "id": "mat_18_3d_088",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "(x² - 2x)⁶\naçılımındaki terimlerden biri a · x¹¹ olduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -20",
+      "B) -18",
+      "C) -15",
+      "D) -12",
+      "E) -10"
+    ],
+    "cevap": "D) -12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Açılımdaki genel terim C(6, r)·(x²)⁶⁻ʳ·(-2x)ʳ = C(6, r)·(-2)ʳ·x¹²⁻ʳ şeklindedir.\n2) x¹¹ terimini elde etmek için 12 - r = 11 olduğundan r = 1 olmalıdır.\n3) r = 1 için terim C(6, 1)·(-2)¹·x¹¹ = 6·(-2)·x¹¹ = -12·x¹¹ olur.\n4) Buradan a = -12 bulunur."
+  },
+  {
+    "id": "mat_18_3d_089",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "(2a² - b³)⁷\naçılımı a'nın azalan kuvvetlerine göre yazıldığında sondan 3. terimin katsayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -84",
+      "B) -72",
+      "C) 60",
+      "D) 72",
+      "E) 84"
+    ],
+    "cevap": "A) -84",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Üs 7 olduğundan açılımda 7 + 1 = 8 terim vardır.\n2) Sondan 3. terim, baştan (8 - 3 + 1) = 6. terimdir; yani r + 1 = 6 için r = 5 alınır.\n3) C(7, 5)·(2a²)⁷⁻⁵·(-b³)⁵ = C(7, 2)·(2a²)²·(-b¹⁵) = 21·4a⁴·(-b¹⁵) = -84·a⁴·b¹⁵ elde edilir.\n4) Buna göre katsayı -84'tür."
+  },
+  {
+    "id": "mat_18_3d_090",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "(x/3 - 3)¹⁰\naçılımındaki terimlerin kaç tanesinin katsayıları pozitif sayılardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 7",
+      "B) 6",
+      "C) 5",
+      "D) 4",
+      "E) 3"
+    ],
+    "cevap": "B) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Genel terim C(10, r)·(x/3)¹⁰⁻ʳ·(-3)ʳ şeklindedir.\n2) C(10, r) ve (1/3)¹⁰⁻ʳ çarpanları daima pozitif olduğundan katsayının işareti (-3)ʳ çarpanına bağlıdır.\n3) (-3)ʳ ifadesi r çift sayı olduğunda pozitiftir. r ∈ {0, 2, 4, 6, 8, 10} değerleri için toplam 6 terimin katsayısı pozitiftir."
+  },
+  {
+    "id": "mat_18_3d_091",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "(3x² + y³)ᵐ\nifadesinin açılımındaki terimlerinden biri n · x⁶ · y⁶ olduğuna göre, bu açılımdaki terim sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3",
+      "B) 4",
+      "C) 5",
+      "D) 6",
+      "E) 7"
+    ],
+    "cevap": "D) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Genel terim C(m, r)·(3x²)ᵐ⁻ʳ·(y³)ʳ = C(m, r)·3ᵐ⁻ʳ·x^(2m - 2r)·y^(3r) şeklindedir.\n2) x⁶·y⁶ terimi için 3r = 6 olduğundan r = 2 bulunur.\n3) x'in üssünden 2m - 2r = 6 => 2m - 4 = 6 => 2m = 10 => m = 5 elde edilir.\n4) Açılımdaki terim sayısı m + 1 = 5 + 1 = 6'dır."
+  },
+  {
+    "id": "mat_18_3d_092",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "(x² - 1/x²)⁶\naçılımında ortanca terim aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) -20",
+      "B) 20",
+      "C) 20x³",
+      "D) -20x³",
+      "E) 20x"
+    ],
+    "cevap": "A) -20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Üs 6 çift olduğundan ortanca terim r = 6/2 = 3 için elde edilir.\n2) C(6, 3)·(x²)⁶⁻³·(-1/x²)³ = 20·(x²)³·(-1/x⁶) = 20·x⁶·(-1/x⁶) = -20 bulunur."
+  },
+  {
+    "id": "mat_18_3d_093",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "C(9, 0)·2⁹ + C(9, 1)·2⁸ + C(9, 2)·2⁷ + ... + C(9, 9)\ntoplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3⁸",
+      "B) 3⁹",
+      "C) 3¹²",
+      "D) 3¹⁵",
+      "E) 3¹⁸"
+    ],
+    "cevap": "B) 3⁹",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen toplam C(9, 0)·2⁹·1⁰ + C(9, 1)·2⁸·1¹ + C(9, 2)·2⁷·1² + ... + C(9, 9)·2⁰·1⁹ şeklinde yazılabilir.\n2) Bu ifade binom açılımına göre (2 + 1)⁹ açılımıdır.\n3) Dolayısıyla toplamın değeri (2 + 1)⁹ = 3⁹ olur."
+  },
+  {
+    "id": "mat_18_3d_094",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "(x³ - 1/x)¹⁶ = x⁴⁸ + ... + 1/x¹⁶\naçılımında bulunan sabit terim baştan kaçıncı terim olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 10",
+      "C) 11",
+      "D) 12",
+      "E) 13"
+    ],
+    "cevap": "E) 13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Açılım x⁴⁸ ile başlayıp 1/x¹⁶ ile bittiğinden x'in azalan kuvvetlerine göre sıralanmıştır.\n2) Genel terim C(16, r)·(x³)¹⁶⁻ʳ·(-1/x)ʳ = C(16, r)·(-1)ʳ·x^(48 - 4r) şeklindedir.\n3) Sabit terim için x'in üssü 0 olmalıdır: 48 - 4r = 0 => r = 12.\n4) Baştan terim sırası r + 1 = 12 + 1 = 13. terimdir."
+  },
+  {
+    "id": "mat_18_3d_095",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "(a/b - b/a)⁶\naçılımındaki sabit terim kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -20",
+      "B) -16",
+      "C) -12",
+      "D) -10",
+      "E) -8"
+    ],
+    "cevap": "A) -20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Genel terim C(6, r)·(a/b)⁶⁻ʳ·(-b/a)ʳ = C(6, r)·(-1)ʳ·a^(6 - 2r)·b^(2r - 6) şeklindedir.\n2) Sabit terim için değişkenlerin üsleri 0 olmalıdır: 6 - 2r = 0 => r = 3.\n3) r = 3 için sabit terim C(6, 3)·(-1)³ = 20·(-1) = -20 bulunur."
+  },
+  {
+    "id": "mat_18_3d_096",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "(2 - √x)⁷ · (2 + √x)⁷\nifadesinin açılımı, x'in azalan kuvvetlerine göre yapıldığında baştan 3. terimin katsayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -338",
+      "B) -336",
+      "C) -120",
+      "D) 336",
+      "E) 338"
+    ],
+    "cevap": "B) -336",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki kare farkı kullanılarak (2 - √x)⁷·(2 + √x)⁷ = [(2 - √x)·(2 + √x)]⁷ = (4 - x)⁷ yazılır.\n2) x'in azalan kuvvetlerine göre sıralama için ifade (-x + 4)⁷ şeklinde düşünülür.\n3) Baştan 3. terim için r + 1 = 3 => r = 2 alınır.\n4) C(7, 2)·(-x)⁷⁻²·4² = 21·(-x⁵)·16 = -336·x⁵ elde edilir.\n5) Buna göre katsayı -336'dır."
+  },
+  {
+    "id": "mat_18_3d_097",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Zor",
+    "soru": "((x³ + 2x) / x⁴)¹⁰\naçılımında terimlerden biri 1024 · x⁻ⁿ olduğuna göre, n kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 30",
+      "B) 28",
+      "C) 24",
+      "D) 20",
+      "E) 18"
+    ],
+    "cevap": "A) 30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Parantez içindeki ifade (x³ + 2x) / x⁴ = x⁻¹ + 2x⁻³ şeklinde sadeleştirilir.\n2) (x⁻¹ + 2x⁻³)¹⁰ açılımındaki genel terim C(10, r)·(x⁻¹)¹⁰⁻ʳ·(2x⁻³)ʳ = C(10, r)·2ʳ·x^(-10 - 2r) olur.\n3) Katsayı 1024 = 2¹⁰ olduğuna göre C(10, r)·2ʳ = 2¹⁰ eşitliği yalnızca r = 10 için sağlanır (C(10, 10)·2¹⁰ = 1024).\n4) r = 10 için x'in kuvveti -10 - 2·10 = -30 olduğundan x⁻ⁿ = x⁻³⁰ => n = 30 bulunur."
+  },
+  {
+    "id": "mat_18_3d_098",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "(x³ + x²)¹³\nifadesinin açılımında x'li terimlerin kaç tanesinin kuvveti asal sayıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Genel terim C(13, r)·(x³)¹³⁻ʳ·(x²)ʳ = C(13, r)·x^(39 - 3r + 2r) = C(13, r)·x^(39 - r) şeklindedir.\n2) r ∈ {0, 1, 2, ..., 13} değerleri için x'in kuvveti 39 - r değerleri 26'dan 39'a kadar olan tüm tam sayıları alır: {26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39}.\n3) Bu kümedeki asal sayılar 29, 31 ve 37 olmak üzere 3 tanedir."
+  },
+  {
+    "id": "mat_18_3d_099",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "(x² + x + 1)⁵ = a₀ + a₁ · x + a₂ · x² + ... + a₁₀ · x¹⁰\naçılımında\na₀ + a₂ + a₄ + ... + a₁₀\ntoplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 100",
+      "B) 110",
+      "C) 120",
+      "D) 122",
+      "E) 126"
+    ],
+    "cevap": "D) 122",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) = (x² + x + 1)⁵ polinomunda çift dereceli terimlerin katsayıları toplamı [P(1) + P(-1)] ÷ 2 ile bulunur.\n2) P(1) = (1² + 1 + 1)⁵ = 3⁵ = 243 olur.\n3) P(-1) = ((-1)² - 1 + 1)⁵ = 1⁵ = 1 olur.\n4) Buradan a₀ + a₂ + a₄ + ... + a₁₀ = (243 + 1) ÷ 2 = 244 ÷ 2 = 122 bulunur."
+  },
+  {
+    "id": "mat_18_3d_100",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "a = 12 ve b = 15 için\na⁶ + 6a⁵b + 15a⁴b² + 20a³b³ + 15a²b⁴ + 6ab⁵ + b⁶\nifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3¹²",
+      "B) 3¹⁵",
+      "C) 3¹⁶",
+      "D) 3¹⁸",
+      "E) 3²⁰"
+    ],
+    "cevap": "D) 3¹⁸",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen ifade binom açılımı katsayılarına (1, 6, 15, 20, 15, 6, 1) sahip olduğundan (a + b)⁶ açılımına eşittir.\n2) a = 12 ve b = 15 yerine yazılırsa a + b = 12 + 15 = 27 = 3³ olur.\n3) (a + b)⁶ = (3³)⁶ = 3¹⁸ bulunur."
+  },
+  {
+    "id": "mat_18_3d_101",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "(x² - 2x + 1)⁶\nifadesinin terim sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 7",
+      "C) 8",
+      "D) 12",
+      "E) 13"
+    ],
+    "cevap": "E) 13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Parantez içindeki x² - 2x + 1 ifadesi tam kare olup (x - 1)² şeklinde yazılır.\n2) Buna göre ifade ((x - 1)²)⁶ = (x - 1)¹² olur.\n3) (a + b)ⁿ binom açılımında terim sayısı n + 1 olduğundan, (x - 1)¹² açılımında 12 + 1 = 13 terim vardır."
+  },
+  {
+    "id": "mat_18_3d_102",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Kolay",
+    "soru": "(4a + b)ⁿ\naçılımının terimlerinden biri m · a² · b³ olduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 180",
+      "B) 160",
+      "C) 150",
+      "D) 140",
+      "E) 120"
+    ],
+    "cevap": "B) 160",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Binom açılımındaki her terimde çarpanların kuvvetleri toplamı n'ye eşittir; bu nedenle n = 2 + 3 = 5 olur.\n2) (4a + b)⁵ açılımında a² · b³ içeren terim C(5, 3) · (4a)² · b³ = 10 · 16 · a² · b³ = 160 · a² · b³ şeklindedir.\n3) Buradan m = 160 bulunur."
+  },
+  {
+    "id": "mat_18_3d_103",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "P(x) = (x³ - 1)³ + (x + 2)⁶\npolinomunda x³ lü terimin katsayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 124",
+      "B) 139",
+      "C) 144",
+      "D) 156",
+      "E) 163"
+    ],
+    "cevap": "E) 163",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (x³ - 1)³ açılımında x³ içeren terim C(3, 2) · (x³)¹ · (-1)² = 3 · x³ · 1 = 3x³ olur.\n2) (x + 2)⁶ açılımında x³ içeren terim C(6, 3) · x³ · 2³ = 20 · x³ · 8 = 160x³ olur.\n3) P(x) polinomundaki x³ lü terimin katsayısı 3 + 160 = 163 bulunur."
+  },
+  {
+    "id": "mat_18_3d_104",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "(2x + 3y)¹⁰\nifadesinin binom açılımında x⁷ · y³ teriminin katsayısının pozitif tam bölenlerinin sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 240",
+      "B) 200",
+      "C) 180",
+      "D) 120",
+      "E) 110"
+    ],
+    "cevap": "E) 110",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (2x + 3y)¹⁰ açılımında x⁷ · y³ içeren terim C(10, 3) · (2x)⁷ · (3y)³ şeklindedir.\n2) C(10, 3) = (10 × 9 × 8) ÷ (3 × 2 × 1) = 120 = 2³ · 3¹ · 5¹ olur.\n3) Katsayı = 120 · 2⁷ · 3³ = 2¹⁰ · 3⁴ · 5¹ olarak asal çarpanlarına ayrılır.\n4) Pozitif tam bölen sayısı = (10 + 1) × (4 + 1) × (1 + 1) = 11 × 5 × 2 = 110 bulunur."
+  },
+  {
+    "id": "mat_18_3d_105",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "(x² + x)⁶\nifadesinin açılımında kat sayısı en fazla olan terimde x'in kuvveti kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 7",
+      "C) 8",
+      "D) 9",
+      "E) 10"
+    ],
+    "cevap": "D) 9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Genel terim C(6, r) · (x²)⁶⁻ʳ · xʳ = C(6, r) · x¹²⁻ʳ şeklindedir.\n2) C(6, r) katsayısı ortadaki terimde, yani r = 3 için en büyük değerini alır (C(6, 3) = 20).\n3) r = 3 için x'in kuvveti 12 - 3 = 9 bulunur."
+  },
+  {
+    "id": "mat_18_3d_106",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "(-x³ - 2 + a)⁷\naçılımında katsayılar toplamı 128'dir.\nBuna göre, açılım x'in artan kuvvetlerine göre yapıldığında baştan a. terimin katsayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2⁴ · 3⁵ · 5",
+      "B) -2⁴ · 3 · 5",
+      "C) 3⁵ · 5 · 2",
+      "D) -3⁴ · 5 · 7",
+      "E) 3³ · 5 · 7"
+    ],
+    "cevap": "E) 3³ · 5 · 7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Katsayılar toplamı için x = 1 yazılır: (-1 - 2 + a)⁷ = (a - 3)⁷ = 128 = 2⁷ olduğundan a - 3 = 2 ve a = 5 bulunur.\n2) İfade (-x³ - 2 + 5)⁷ = (3 - x³)⁷ olur. x'in artan kuvvetlerine göre açılım (3 - x³)⁷ biçimindedir.\n3) Baştan 5. terim r = 4 için elde edilir: C(7, 4) · 3⁷⁻⁴ · (-x³)⁴ = 35 · 3³ · x¹².\n4) 35 = 5 · 7 olduğundan katsayı 3³ · 5 · 7 bulunur."
+  },
+  {
+    "id": "mat_18_3d_107",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "(a² · b + a · b³)⁶\naçılımındaki terimlerden biri m · a⁸ · b¹⁴ olduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 10",
+      "C) 15",
+      "D) 20",
+      "E) 21"
+    ],
+    "cevap": "C) 15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Genel terim C(6, r) · (a² · b)⁶⁻ʳ · (a · b³)ʳ = C(6, r) · a¹²⁻ʳ · b⁶⁺²ʳ şeklindedir.\n2) a'nın kuvveti 12 - r = 8 eşitliğinden r = 4 bulunur (b'nin kuvveti 6 + 2×4 = 14 olarak doğrulanır).\n3) Katsayı m = C(6, 4) = C(6, 2) = (6 × 5) ÷ 2 = 15 olur."
+  },
+  {
+    "id": "mat_18_3d_108",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "(m³ + n²)⁶ = m¹⁸ + ... + b · mˣ · n¹⁴⁻ˣ + ...\naçılımında b değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 12",
+      "C) 15",
+      "D) 20",
+      "E) 21"
+    ],
+    "cevap": "C) 15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Genel terim C(6, r) · (m³)⁶⁻ʳ · (n²)ʳ = C(6, r) · m¹⁸⁻³ʳ · n²ʳ olur.\n2) x = 18 - 3r ve 14 - x = 2r eşitlikleri taraf tarafa toplanırsa 14 = 18 - r ve buradan r = 4 bulunur.\n3) b = C(6, 4) = C(6, 2) = 15 elde edilir."
+  },
+  {
+    "id": "mat_18_3d_109",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "(x² - 4x + 4)⁴\naçılımında x⁴ lü terimin katsayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 880",
+      "B) 920",
+      "C) 960",
+      "D) 1020",
+      "E) 1120"
+    ],
+    "cevap": "E) 1120",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² - 4x + 4 = (x - 2)² olduğundan ifade ((x - 2)²)⁴ = (x - 2)⁸ olur.\n2) Bu açılımda x⁴ lü terim C(8, 4) · x⁴ · (-2)⁴ şeklindedir.\n3) C(8, 4) = (8 × 7 × 6 × 5) ÷ (4 × 3 × 2 × 1) = 70 ve (-2)⁴ = 16 olduğundan katsayı 70 × 16 = 1120 bulunur."
+  },
+  {
+    "id": "mat_18_3d_110",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Zor",
+    "soru": "(x² - 2)⁵ · (x³ + 1)³ · (2x + 2)⁴\nçarpımının sonucunda oluşan ifadenin x²² li teriminin katsayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 120",
+      "B) 112",
+      "C) 96",
+      "D) 72",
+      "E) 64"
+    ],
+    "cevap": "E) 64",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çarpanların en büyük dereceli terimleri sırasıyla x¹⁰, x⁹ ve (2x)⁴ olduğundan çarpımın derecesi 10 + 9 + 4 = 23'tür.\n2) x²² elde etmek için en yüksek dereceden 1 eksiltmek gerekir. İlk iki çarpanda x'in kuvvetleri sırasıyla 2'şer ve 3'er azaldığı için sadece 3. çarpandan x³ lü terim alınmalıdır.\n3) (x² - 2)⁵ ten x¹⁰ (katsayı 1), (x³ + 1)³ ten x⁹ (katsayı 1) ve (2x + 2)⁴ ten C(4, 1) · (2x)³ · 2¹ = 4 × 8 × 2 · x³ = 64x³ alınır.\n4) Katsayılar çarpımı 1 × 1 × 64 = 64 bulunur."
+  },
+  {
+    "id": "mat_18_3d_111",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "Orta",
+    "soru": "(x⁵ - a/x)⁸\nifadesi x'in azalan kuvvetlerine göre açıldığında baştan 4. terimin katsayısı 448 olmaktadır.\nBuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -2",
+      "B) -1",
+      "C) 1",
+      "D) 2",
+      "E) 3"
+    ],
+    "cevap": "A) -2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Baştan 4. terim r = 3 için yazılır: C(8, 3) · (x⁵)⁵ · (-a/x)³.\n2) C(8, 3) = (8 × 7 × 6) ÷ (3 × 2 × 1) = 56 olduğundan terim -56 · a³ · x²² olur.\n3) Katsayı -56 · a³ = 448 eşitliğinden a³ = -8 ve a = -2 bulunur."
+  },
+  {
+    "id": "mat_18_3d_112",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "(x + 1)ⁿ\naçılımında bulunan terimlerin katsayılarından bir A kümesi oluşturuluyor.\ns(A) = 8\nolduğuna göre, n'nin alabileceği değerlerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 27",
+      "B) 28",
+      "C) 29",
+      "D) 30",
+      "E) 31"
+    ],
+    "cevap": "C) 29",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (x + 1)ⁿ açılımının katsayıları C(n, 0), C(n, 1), ..., C(n, n) olup C(n, k) = C(n, n - k) simetrisi nedeniyle ortadan simetrik olanlar aynıdır.\n2) n çift ise (n = 2m) C(n, 0)'dan C(n, m)'ye kadar m + 1 farklı değer oluşur: m + 1 = 8 ⇒ m = 7 ⇒ n = 14.\n3) n tek ise (n = 2m + 1) yine m + 1 farklı değer oluşur: m + 1 = 8 ⇒ m = 7 ⇒ n = 15.\n4) n'nin alabileceği değerler toplamı 14 + 15 = 29 bulunur."
+  },
+  {
+    "id": "mat_18_3d_113",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "18. Sayma, Permütasyon ve Kombinasyon",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "(2x² + y + 3)¹⁰\nifadesinin açılımı yapıldığında oluşan terimlerin kaç tanesi a · y⁵ · xᵇ biçimindedir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3",
+      "B) 6",
+      "C) 11",
+      "D) 15",
+      "E) 30"
+    ],
+    "cevap": "B) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Üç terimli (2x² + y + 3)¹⁰ açılımındaki her terim (2x²)ᵖ · y⁵ · 3ʳ biçiminde olup kuvvetler toplamı p + 5 + r = 10 olmalıdır.\n2) Buradan p + r = 5 bulunur (p, r doğal sayılar).\n3) (p, r) ikilileri (0, 5), (1, 4), (2, 3), (3, 2), (4, 1), (5, 0) olmak üzere 6 farklı değer alır; dolayısıyla 6 terim oluşur."
+  }
+]

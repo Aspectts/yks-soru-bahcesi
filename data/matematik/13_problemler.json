@@ -1,0 +1,2314 @@
+[
+  {
+    "id": "mat_13_3d_001",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Hızı saatte 2400 metre olan bir araç 0,6 km'lik bir yolu kaç dakikada alır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 12",
+      "C) 15",
+      "D) 16",
+      "E) 20"
+    ],
+    "cevap": "C) 15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Birimleri eşitleyelim: 0,6 km = 0,6 × 1000 = 600 metre.\n2) Aracın hızı saatte (60 dakikada) 2400 metredir.\n3) Süre = Yol ÷ Hız = 600 ÷ 2400 = 1/4 saat.\n4) 1/4 saat = 60 ÷ 4 = 15 dakika bulunur."
+  },
+  {
+    "id": "mat_13_3d_002",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Bir hareketli, A şehrinden B şehrine saatte 180 km hızla gidip saatte 80 km hızla geri dönüyor. Gidiş dönüş 26 saat sürdüğüne göre, dönüş kaç saat sürmüştür?",
+    "gorsel": null,
+    "siklar": [
+      "A) 8",
+      "B) 12",
+      "C) 14",
+      "D) 16",
+      "E) 18"
+    ],
+    "cevap": "E) 18",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Gidiş süresi t₁, dönüş süresi t₂ olsun. Toplam süre: t₁ + t₂ = 26 saat.\n2) Gidilen ve dönülen yol eşit olduğundan: 180 · t₁ = 80 · t₂.\n3) Her iki tarafı 20 ile sadeleştirirsek: 9 · t₁ = 4 · t₂ elde edilir.\n4) Buradan t₁ = 4k ve t₂ = 9k diyebiliriz. Toplam süre 4k + 9k = 13k = 26 olduğundan k = 2 olur.\n5) Dönüş süresi t₂ = 9 · 2 = 18 saat bulunur."
+  },
+  {
+    "id": "mat_13_3d_003",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Bir aracın 560 km yolu 80 km/saat hızla gitmesi planlanıyor. Aracın arızası nedeniyle 1 saat gecikmeyle yola çıkan araç 80 km/saat hızla 2 saat yol alıyor. Buna göre, aracın planlanan zamanda yolculuğu tamamlayabilmesi için geriye kalan yolu saatte kaç km hızla gitmesi gerekir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 150",
+      "B) 120",
+      "C) 110",
+      "D) 100",
+      "E) 90"
+    ],
+    "cevap": "D) 100",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Planlanan toplam yolculuk süresi: 560 ÷ 80 = 7 saattir.\n2) Araç 1 saat gecikmiş ve 80 km/saat hızla 2 saat yol almıştır; yani toplam 1 + 2 = 3 saat geçmiştir.\n3) Bu sürede alınan yol: 80 × 2 = 160 km'dir.\n4) Kalan yol: 560 - 160 = 400 km, kalan süre: 7 - 3 = 4 saattir.\n5) Planlanan zamanda varmak için gereken hız: 400 ÷ 4 = 100 km/saat bulunur."
+  },
+  {
+    "id": "mat_13_3d_004",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Atletlerin sabit hızlarla koşup tamamladığı 400 metrelik bir yarışta birinci gelen atlet, yarışı ikinciden 40 metre, üçüncüden 67 metre önde tamamlamıştır. Buna göre ikinci gelen atlet, koşuyu üçüncüden kaç metre önde bitirecektir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 30",
+      "B) 32",
+      "C) 35",
+      "D) 36",
+      "E) 40"
+    ],
+    "cevap": "A) 30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Birinci atlet 400 m koştuğunda, ikinci atlet 400 - 40 = 360 m, üçüncü atlet ise 400 - 67 = 333 m koşmuştur.\n2) Hızlar sabit olduğundan aynı sürede aldıkları yolların oranı sabittir: V₂ ÷ V₃ = 360 ÷ 333 = 40 ÷ 37.\n3) İkinci atlet 400 m'yi tamamladığında üçüncü atlet x metre koşmuş olsun.\n4) 40 ÷ 37 = 400 ÷ x orantısından x = 370 metre bulunur.\n5) İkinci atlet koşuyu üçüncüden 400 - 370 = 30 metre önde bitirir."
+  },
+  {
+    "id": "mat_13_3d_005",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "|AB| = 400 km ve |AC| = |BC| olmak üzere C noktasından aynı anda zıt yönde hareket eden araçların hızları saatte 40 km ve 60 km'dir. Bu iki araç A ile B arasında durmaksızın tur attıklarına göre, araçların ilk karşılaşmaları C'den kaç km uzakta olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 40",
+      "C) 60",
+      "D) 80",
+      "E) 100"
+    ],
+    "cevap": "D) 80",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |AB| = 400 km ve |AC| = |BC| olduğundan C orta noktadır; |AC| = |BC| = 200 km'dir.\n2) İki araç C'den zıt yönlerde yola çıkıp A ve B uçlarından geri dönerek ilk kez karşılaştıklarında, toplam aldıkları yol |AB| uzunluğunun 2 katı olan 2 × 400 = 800 km olur.\n3) Hızları toplamı 40 + 60 = 100 km/saat olduğundan ilk karşılaşma süresi: 800 ÷ 100 = 8 saattir.\n4) 8 saatte 40 km/saat hızla giden araç 40 × 8 = 320 km yol alır.\n5) Bu araç önce 200 km gidip uca (A'ya) ulaşır, ardından geriye doğru 320 - 200 = 120 km ilerler. Dolayısıyla C noktasına uzaklığı 200 - 120 = 80 km olur."
+  },
+  {
+    "id": "mat_13_3d_006",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Halil, hızı saatte 18 km olan bir tekne ile saatte 6 km hızla akan nehirde akıntıya karşı belli bir mesafeye kadar ilerleyip başladığı yere dönmüştür. Buna göre, Halil'in teknesinin gidiş ve dönüşteki ortalama hızı saatte kaç km'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 15",
+      "C) 16",
+      "D) 18",
+      "E) 21"
+    ],
+    "cevap": "C) 16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Akıntıya karşı giderken teknenin hızı: 18 - 6 = 12 km/saat.\n2) Akıntıyla aynı yönde dönerken teknenin hızı: 18 + 6 = 24 km/saat.\n3) Gidiş ve dönüş mesafeleri eşit olduğundan ortalama hız: (2 × V₁ × V₂) ÷ (V₁ + V₂) formülüyle bulunur.\n4) V_ort = (2 × 12 × 24) ÷ (12 + 24) = 576 ÷ 36 = 16 km/saat olur."
+  },
+  {
+    "id": "mat_13_3d_007",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Arif, Fatih ve Bilal evlerinden aynı anda yola çıkıp Kızılay'da bir kitabevi önünde buluşacaklardır.\n• Arif'in buluşma noktasına uzaklığı Fatih'in buluşma noktasına uzaklığının 3 katı, Bilal'in buluşma noktasına uzaklığının 4 katıdır.\n• Arif ve Bilal aynı anda buluşma noktasına varmıştır. Bu üç kişinin hızları toplamı 460 km/saattir.\n• Arif'in buluşma noktasına ulaşma süresi Fatih'in buluşma noktasına ulaşma süresinin iki katıdır.\nBuna göre, Arif'in hızı kaç km/saat'tir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 240",
+      "B) 210",
+      "C) 200",
+      "D) 180",
+      "E) 150"
+    ],
+    "cevap": "A) 240",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Uzaklıkları belirleyelim: Arif'in uzaklığı 12x olsun. Bu durumda Fatih'in uzaklığı 12x ÷ 3 = 4x, Bilal'in uzaklığı 12x ÷ 4 = 3x olur.\n2) Süreleri belirleyelim: Arif'in varış süresi Fatih'in varış süresinin 2 katı olduğundan Fatih'in süresi t, Arif'in süresi 2t olsun. Arif ve Bilal aynı anda vardığı için Bilal'in süresi de 2t olur.\n3) Hız = Yol ÷ Süre bağıntısından:\n   - V_Arif = 12x ÷ (2t) = 6 · (x/t)\n   - V_Fatih = 4x ÷ t = 4 · (x/t)\n   - V_Bilal = 3x ÷ (2t) = 1,5 · (x/t)\n4) Oranları tam sayı yapmak için 2 ile genişletirsek hızlar sırasıyla 12k, 8k ve 3k olur.\n5) Hızlar toplamı: 12k + 8k + 3k = 23k = 460 ⇒ k = 20.\n6) Arif'in hızı: 12 · 20 = 240 km/saat bulunur."
+  },
+  {
+    "id": "mat_13_3d_008",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "• Hızları dakikada 10'ar metre olan 5 kişi A noktasından B noktasına doğru 14.00'te birer dakika arayla yürümeye başlıyor.\n• Hızları dakikada 5'er metre olan 5 kişi ise B noktasından A noktasına doğru 14.00'te ikişer dakika arayla yürümeye başlıyor.\n• A'dan çıkan 1. kişi ile B'den çıkan 5. kişinin karşılaştığı nokta C'dir.\nA ve B noktaları arasındaki uzaklık 125 metre olduğuna göre, A ve C noktaları arasındaki uzaklık kaç metredir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 70",
+      "B) 80",
+      "C) 90",
+      "D) 100",
+      "E) 110"
+    ],
+    "cevap": "E) 110",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A'dan çıkan 1. kişi saat 14.00'te yürümeye başlar.\n2) B'den ikişer dakika arayla çıkan kişiler sırasıyla 14.00, 14.02, 14.04, 14.06 ve 14.08'de yola çıkar; yani B'den çıkan 5. kişi 14.08'de hareket eder.\n3) 14.00 ile 14.08 arasındaki 8 dakikada A'dan çıkan 1. kişi: 8 × 10 = 80 metre yol alır.\n4) Saat 14.08'de aralarındaki kalan mesafe: 125 - 80 = 45 metredir.\n5) Bu andan sonra birbirlerine doğru hızları toplamı 10 + 5 = 15 m/dk ile hareket ederek 45 ÷ 15 = 3 dakika sonra karşılaşırlar.\n6) A'dan çıkan 1. kişi toplam 8 + 3 = 11 dakika yürümüş olur. A ile C arası uzaklık: 11 × 10 = 110 metre bulunur."
+  },
+  {
+    "id": "mat_13_3d_009",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Bir otomobil 300 km'lik bir yolu saatte 60 km hızla gitmiştir.\n\nBu otomobil aynı yolu 1 saat geç gidebilmek için hızını kaç km azaltmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 8",
+      "C) 10",
+      "D) 15",
+      "E) 20"
+    ],
+    "cevap": "C) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk durumda otomobilin yolu gitme süresi: 300 ÷ 60 = 5 saattir.\n2) Aynı yolu 1 saat geç gidebilmek için yeni süre 5 + 1 = 6 saat olmalıdır.\n3) Yeni hızı bulalım: 300 ÷ 6 = 50 km/saat.\n4) Hızını 60 - 50 = 10 km azaltmalıdır."
+  },
+  {
+    "id": "mat_13_3d_010",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Saatteki hızı 40 km olan bir tren, 2800 metre uzunluğundaki bir tüneli 6 dakikada geçebildiğine göre, trenin boyu kaç metredir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1200",
+      "B) 800",
+      "C) 600",
+      "D) 400",
+      "E) 200"
+    ],
+    "cevap": "A) 1200",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Trenin hızını metre/dakika cinsine çevirelim: 40 km/saat = 40000 m / 60 dk.\n2) Trenin 6 dakikada aldığı toplam yol: (40000 ÷ 60) × 6 = 4000 metredir.\n3) Trenin tüneli tamamen geçebilmesi için aldığı yol, tünelin uzunluğu ile trenin boyunun toplamına eşittir.\n4) 2800 + Trenin boyu = 4000 ⇒ Trenin boyu = 4000 - 2800 = 1200 metre olur."
+  },
+  {
+    "id": "mat_13_3d_011",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir araç yolun 1/10'unu gittikten sonra hızını 8 kat artırarak yolun tamamını 4 saatte gitmiştir.\n\nBuna göre, araç yolun son 1/5'lik kısmını kaç saatte gitmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/9",
+      "B) 2/9",
+      "C) 1/3",
+      "D) 4/9",
+      "E) 2/3"
+    ],
+    "cevap": "D) 4/9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yolun tamamına 10x, başlangıçtaki hıza v diyelim.\n2) Yolun 1/10'u olan x kadarlık kısmı v hızıyla x/v saatte gider.\n3) Hızını 8 kat artırdığında yeni hızı v + 8v = 9v olur.\n4) Kalan 9x'lik yolu 9v hızıyla 9x ÷ (9v) = x/v saatte gider.\n5) Toplam süre x/v + x/v = 2x/v = 4 saat olduğundan x/v = 2 saat bulunur.\n6) Yolun son 1/5'lik kısmı 10x × (1/5) = 2x uzunluğundadır ve bu kısım 9v hızıyla gidilmiştir.\n7) Son kısmın süresi: 2x ÷ (9v) = (2/9) × (x/v) = (2/9) × 2 = 4/9 saat olur."
+  },
+  {
+    "id": "mat_13_3d_012",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "A kentinden B kentine gidecek olan hareketli ile ilgili aşağıdaki bilgiler veriliyor:\n• Saatte 80 km hızla hareket ederse 5 dakika geç varıyor.\n• Saatte 100 km hızla hareket ederse 20 dakika erken varıyor.\n\nBuna göre, B kentine gitmesi gereken süre kaç dakikadır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 150",
+      "B) 120",
+      "C) 60",
+      "D) 40",
+      "E) 30"
+    ],
+    "cevap": "B) 120",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) B kentine gitmesi gereken süre t dakika olsun.\n2) Aynı yolu iki farklı hızla aldığı için yol = hız × zaman eşitliği kurulur (dakikayı saate çevirmek için her iki tarafı 60'a böleriz, 60'lar sadeleşir):\n   80 × (t + 5) = 100 × (t - 20)\n3) Her iki tarafı 20 ile sadeleştirelim: 4 × (t + 5) = 5 × (t - 20)\n4) 4t + 20 = 5t - 100 ⇒ t = 120 dakika bulunur."
+  },
+  {
+    "id": "mat_13_3d_013",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir yarısı ince diğer yarısı kalın olan 30 metre uzunluğundaki bir ip her iki ucundan aynı anda yakılıyor.\n\nAteşin ilerleme hızı, ipin ince tarafından saniyede 3 metre kalın tarafından ise saniyede 2 metredir.\n\nBuna göre, ipin tamamının yanması kaç saniye sürer?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6,25",
+      "B) 6,5",
+      "C) 7",
+      "D) 7,2",
+      "E) 8"
+    ],
+    "cevap": "A) 6,25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İpin yarısı ince (15 m), diğer yarısı kalındır (15 m).\n2) İnce taraf saniyede 3 m yandığı için 15 ÷ 3 = 5 saniyede tamamen yanar ve ateş orta noktaya ulaşır.\n3) Aynı 5 saniyede kalın taraftan yanan ateş 5 × 2 = 10 metre ilerler.\n4) Kalın kısımda geriye 15 - 10 = 5 metre ip kalır.\n5) Bu kalan 5 metrelik kalın ip, artık her iki ucundan da saniyede 2 m hızla yanmaya başlar; toplam yanma hızı 2 + 2 = 4 m/sn olur.\n6) Kalan kısmın yanma süresi 5 ÷ 4 = 1,25 saniyedir.\n7) İpin tamamının yanması 5 + 1,25 = 6,25 saniye sürer."
+  },
+  {
+    "id": "mat_13_3d_014",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Deposu dolu olan bir araç yola çıkıyor ve deposundaki benzinin dörtte üçünü harcadığında bir benzin istasyonuna uğruyor. İstasyondan çeyrek depo benzin aldıktan sonra yoluna devam ediyor. Araç başlangıçtan itibaren 240 km yol aldığında depodaki benzin tamamen bitiyor.\n\nHareketi boyunca sabit benzin tüketimi yapan bu araç, ilk hareketinden benzin istasyonuna kadar kaç kilometre yol alır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 100",
+      "B) 120",
+      "C) 144",
+      "D) 160",
+      "E) 180"
+    ],
+    "cevap": "C) 144",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Deponun tamamına 4V diyelim.\n2) Araç istasyona gelene kadar benzinin 3/4'ünü, yani 3V kadarını harcamıştır (depoda V benzin kalmıştır).\n3) İstasyondan çeyrek depo (V) benzin aldığında depodaki benzin V + V = 2V olur ve bu benzini de tamamen harcar.\n4) Yol boyunca harcanan toplam benzin 3V + 2V = 5V'dir.\n5) 5V benzinle 240 km yol gidildiğine göre V benzinle 240 ÷ 5 = 48 km yol gidilir.\n6) İlk hareketinden istasyona kadar 3V benzin harcadığı için 3 × 48 = 144 km yol almıştır."
+  },
+  {
+    "id": "mat_13_3d_015",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Saatteki hızı V km olan bir aracın hareket etmesinden 2 saat sonra aynı yerden saatteki hızı a km olan bir başka araç bu araçla aynı yönde hareket ediyor.\n\nV > a olduğuna göre, hızı a km olan aracın hareketinden kaç saat sonra aralarındaki mesafe 6V olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4a/(V - a)",
+      "B) 4V/(V - a)",
+      "C) 4V/(V + a)",
+      "D) 6V/(V - a)",
+      "E) 6V/(V + a)"
+    ],
+    "cevap": "B) 4V/(V - a)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Hızı V km olan ilk araç, diğer araç hareket edene kadar 2 saatte 2V km yol alır.\n2) Hızı a km olan araç hareket ettikten t saat sonra aralarındaki mesafe 6V olsun.\n3) V > a olduğu için ilk araç önde olmaya devam eder ve t saatte aralarındaki mesafe (V - a) × t kadar daha açılır.\n4) Toplam mesafe: 2V + (V - a) · t = 6V\n5) (V - a) · t = 4V ⇒ t = 4V/(V - a) saat bulunur."
+  },
+  {
+    "id": "mat_13_3d_016",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Saatte 200 metre yol alan bir araç 150 dakikada kaç km yol alır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,2",
+      "B) 0,4",
+      "C) 0,5",
+      "D) 1",
+      "E) 1,5"
+    ],
+    "cevap": "C) 0,5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aracın hızı saatte 200 metredir. 150 dakika = 150 ÷ 60 = 2,5 saat yapar.\n2) Alınan yol = Hız × Zaman = 200 × 2,5 = 500 metredir.\n3) 500 metre = 500 ÷ 1000 = 0,5 km olur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_13_3d_017",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Saatteki hızı 60 km olan bir araç yolun 1/6'sını gittikten sonra 35 km daha giderse yolun 5/9'unu gitmiş oluyor.\n\nBuna göre, bu araç yolun tamamını kaç saatte gider?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 1,5",
+      "C) 2",
+      "D) 2,5",
+      "E) 3"
+    ],
+    "cevap": "B) 1,5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yolun tamamına 6 ve 9'un ortak katı olan 18x km diyelim.\n2) Yolun 1/6'sı = 18x · (1/6) = 3x km, yolun 5/9'u = 18x · (5/9) = 10x km olur.\n3) 3x + 35 = 10x ⇒ 7x = 35 ⇒ x = 5 bulunur.\n4) Yolun tamamı = 18 · 5 = 90 km'dir.\n5) Süre = Yol ÷ Hız = 90 ÷ 60 = 1,5 saat olur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_13_3d_018",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir araç yolun 1/3'ünü V km hızla, geriye kalan yolu saatte V/2 km hızla gidiyor.\n\nBuna göre, aracın yol boyunca ortalama hızı saatte kaç V km'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 1/3",
+      "C) 1/4",
+      "D) 3/5",
+      "E) 1"
+    ],
+    "cevap": "D) 3/5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yolun tamamına 3d km diyelim.\n2) İlk kısım olan d km yolu V hızıyla t₁ = d/V saatte gider.\n3) Geriye kalan 2d km yolu V/2 hızıyla t₂ = 2d ÷ (V/2) = 4d/V saatte gider.\n4) Toplam süre = d/V + 4d/V = 5d/V saattir.\n5) Ortalama hız = Toplam Yol ÷ Toplam Süre = 3d ÷ (5d/V) = (3/5)·V km/saat olur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_13_3d_019",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "A şehrinden B şehrine hareket eden araç ile ilgili aşağıdaki bilgiler veriliyor:\n• 60 km/saat hızla giden araç, B şehrine 80 km kala duruyor.\n• 80 km/saat hızla giderse aynı sürede B şehrini 120 km geçiyor.\n\nBuna göre, A ile B şehirleri arası kaç km'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 680",
+      "B) 700",
+      "C) 720",
+      "D) 750",
+      "E) 760"
+    ],
+    "cevap": "A) 680",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A ile B şehirleri arasına x km, hareket süresine t saat diyelim.\n2) 60·t = x - 80 ⇒ x = 60t + 80\n3) 80·t = x + 120 ⇒ x = 80t - 120\n4) 60t + 80 = 80t - 120 ⇒ 20t = 200 ⇒ t = 10 saat bulunur.\n5) x = 60·10 + 80 = 680 km olur. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "mat_13_3d_020",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Sabit güç ve hızla çevirdiği pedallarla ilerleyen bir bisikletli 10 metre ilerleyebilmek için 6 kez pedal çevirmektedir.\n\n2160 pedalı 30 dakikada çeviren bir bisikletlinin hızı saatte kaç km'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 7",
+      "C) 7,2",
+      "D) 8",
+      "E) 9,6"
+    ],
+    "cevap": "C) 7,2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 6 pedalda 10 metre gidiliyorsa, 2160 pedalda alınan yol = (2160 ÷ 6) × 10 = 360 × 10 = 3600 metredir.\n2) 3600 metre = 3,6 km'dir.\n3) 30 dakika = 0,5 saat olduğuna göre hız = 3,6 ÷ 0,5 = 7,2 km/saat bulunur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_13_3d_021",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Tarlaya tohum ekmek için kullanılan bir makineden 10 saniyede bir tohum düşmektedir.\n\nİlk tohumu A noktasında bırakıp doğrusal bir şekilde B noktasına giden bu makine,\n• dakikada V metre hız ile giderse 81\n• dakikada V + 8 metre hız ile giderse 71\ntohum düşürmektedir.\n\nMakine son tohumu B noktasına bıraktığına göre V kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 36",
+      "B) 48",
+      "C) 56",
+      "D) 64",
+      "E) 72"
+    ],
+    "cevap": "C) 56",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk tohum A noktasında, son tohum B noktasında bırakıldığı için n tohum arasında (n - 1) tane 10 saniyelik zaman aralığı vardır.\n2) V hızıyla giderken 81 tohum için 80 aralık geçer: t₁ = 80 × 10 = 800 saniye = 800/60 dakika.\n3) V + 8 hızıyla giderken 71 tohum için 70 aralık geçer: t₂ = 70 × 10 = 700 saniye = 700/60 dakika.\n4) Her iki durumda da alınan yol eşit olduğundan: V · (800/60) = (V + 8) · (700/60)\n5) 8V = 7(V + 8) ⇒ 8V = 7V + 56 ⇒ V = 56 bulunur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_13_3d_022",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "A kentinden B kentine hareket eden bir araç hızını 20 km artırırsa varış süresi %20 azalıyor.\n\nBuna göre, aracın ilk hızı saatte kaç km'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 60",
+      "B) 70",
+      "C) 80",
+      "D) 90",
+      "E) 100"
+    ],
+    "cevap": "C) 80",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aracın ilk hızı v km/saat, ilk varış süresi t saat olsun. Bu durumda A ile B arasındaki mesafe v · t olur.\n2) Hız 20 km artırıldığında yeni hız (v + 20) km/saat, varış süresi %20 azaldığı için yeni süre 80t ÷ 100 = 4t ÷ 5 saat olur.\n3) Alınan yol aynı olduğu için denklemi kuralım: v · t = (v + 20) · (4t ÷ 5)\n4) Her iki tarafı t ile sadeleştirip 5 ile çarpalım: 5v = 4(v + 20) ⇒ 5v = 4v + 80 ⇒ v = 80 km/saat bulunur."
+  },
+  {
+    "id": "mat_13_3d_023",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Kübra ve Elif isimli iki öğrenci 80 harfli bir metni defterlerine aynı anda sabit hızlarla 3'er kez yazmaya başlıyorlar.\n\nKübra dakikada 16 harf, Elif dakikada 10 harf yazdığına göre, Kübra yazma işlemini bitirdiğinde Elif'in yazması gereken kaç harf kalır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 60",
+      "B) 80",
+      "C) 90",
+      "D) 100",
+      "E) 120"
+    ],
+    "cevap": "C) 90",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her öğrencinin yazması gereken toplam harf sayısı = 80 × 3 = 240 harftir.\n2) Kübra dakikada 16 harf yazdığına göre yazma işlemini 240 ÷ 16 = 15 dakikada bitirir.\n3) Bu 15 dakikalık sürede Elif, dakikada 10 harf hızla 15 × 10 = 150 harf yazar.\n4) Elif'in yazması gereken kalan harf sayısı = 240 - 150 = 90 harftir."
+  },
+  {
+    "id": "mat_13_3d_024",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Hızı durgun suda 54 km/saat olan motorlu bir tekne, nehrin akışına ters yönde 40 dakika gittiği mesafeyi dönüşte motorunu çalıştırmayıp 50 dakikada almaktadır.\n\nBuna göre, akıntının hızı saatte kaç km'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 16",
+      "C) 18",
+      "D) 21",
+      "E) 24"
+    ],
+    "cevap": "E) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Akıntının hızı v km/saat olsun. Tekne akıntıya ters yönde (54 - v) km/saat hızla 40 dakika (40 ÷ 60 = 2 ÷ 3 saat) yol alır.\n2) Dönüşte motor çalıştırılmadığı için tekne sadece akıntının hızı olan v km/saat hızla 50 dakika (50 ÷ 60 = 5 ÷ 6 saat) yol alır.\n3) Gidilen ve dönülen mesafe eşit olduğundan: (54 - v) · (2 ÷ 3) = v · (5 ÷ 6)\n4) Denklemin her iki tarafını 6 ile çarpalım: 4 · (54 - v) = 5v ⇒ 216 - 4v = 5v ⇒ 9v = 216 ⇒ v = 24 km/saat bulunur."
+  },
+  {
+    "id": "mat_13_3d_025",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Hızları saatte 6 km, 20 km ve 30 km olan üç bisikletli dairesel bir parkur üzerinde aynı noktadan, aynı anda ve aynı yöne doğru harekete başlıyor.\n\nHızlı olan, ortanca hıza sahip olanı yakaladığında yavaş olanın başlangıç noktasına varması için 12 km'si kalmaktadır.\n\nBuna göre, pistin çevresi kaç km'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 15",
+      "B) 18",
+      "C) 20",
+      "D) 25",
+      "E) 30"
+    ],
+    "cevap": "E) 30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Pistin çevresi x km olsun. Aynı noktadan aynı yöne giden hızlı (30 km/saat) ve ortanca (20 km/saat) bisikletlilerin saatteki hız farkı 30 - 20 = 10 km/saat'tir.\n2) Hızlı olanın ortancayı yakalaması için aralarındaki farkın 1 pist çevresi kadar olması gerekir; geçen süre t = x ÷ 10 saattir.\n3) Bu t = x ÷ 10 saatlik sürede yavaş olan (6 km/saat) bisikletli 6 · (x ÷ 10) = 3x ÷ 5 km yol alır.\n4) Başlangıç noktasına varması için 12 km kaldığına göre: x - (3x ÷ 5) = 12 ⇒ 2x ÷ 5 = 12 ⇒ x = 30 km bulunur."
+  },
+  {
+    "id": "mat_13_3d_026",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Özge, 20 metre uzunluğundaki trenin bir tünele girişi ile tünelden çıkışı arasında geçen süreyi ölçüyor ve aşağıdaki sonuçları elde ediyor:\n• Tren şu andaki hâli ile tüneli a saniyede geçiyor.\n• Trene bir vagon daha eklendiğinde hızı %20 azalıyor ve tüneli 3a saniyede geçiyor.\n\nBuna göre, boyu eklenen vagon uzunluğunda ve hızı trenin ilk hızıyla aynı olan bir tren bir noktayı kaç a saniyede geçer?",
+    "gorsel": null,
+    "siklar": [
+      "A) 7/5",
+      "B) 3",
+      "C) 16/5",
+      "D) 18/5",
+      "E) 4"
+    ],
+    "cevap": "A) 7/5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tünelin uzunluğu T metre, trenin ilk hızı v m/sn, eklenen vagonun boyu x metre olsun.\n2) İlk durumda tren kendi boyu ve tünel boyu toplamı olan (20 + T) metreyi a saniyede geçer: 20 + T = v · a\n3) Vagon eklendiğinde toplam boy (20 + T + x) metre, hız ise %20 azalarak 4v ÷ 5 m/sn olur ve geçiş 3a saniye sürer: 20 + T + x = (4v ÷ 5) · 3a = (12 ÷ 5) · v · a\n4) İlk denklemden 20 + T = v · a yerine yazılırsa: v · a + x = (12 ÷ 5) · v · a ⇒ x = (7 ÷ 5) · v · a olur.\n5) Boyu x olan ve ilk hız v ile giden trenin bir noktayı geçme süresi t = x ÷ v = ((7 ÷ 5) · v · a) ÷ v = (7 ÷ 5) · a saniye olur. Yani cevap 7/5'tir."
+  },
+  {
+    "id": "mat_13_3d_027",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Dairesel bir pistin belli bir kısmında A, B ve C noktalarından aynı anda, aynı yönde koşuya başlayan atletlerin hızları sırasıyla dakikada 40 metre, 50 metre ve 10 metredir.\n• Her atlet kendi parkurunda koşmak şartıyla üç atlet bitiş noktasına 20 metre kala yan yana gelmiştir.\n• Üç atletin koşacağı parkur uzunluklarının toplamı 560 metredir.\n\nBuna göre, C noktasından çıkan atlet yarışı kaç dakikada bitirir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 6",
+      "C) 7",
+      "D) 8",
+      "E) 9"
+    ],
+    "cevap": "C) 7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Üç atletin koşacağı parkurların toplam uzunluğu 560 metredir. Her biri bitiş noktasına 20 metre kala yan yana geldiğinde, üçü birlikte toplam 560 - (3 × 20) = 500 metre koşmuş olur.\n2) Bu ana kadar geçen süre t dakika olsun. Hızları toplamı 40 + 50 + 10 = 100 m/dk olduğundan: 100 · t = 500 ⇒ t = 5 dakika bulunur.\n3) C noktasından çıkan atlet 5 dakikada 5 × 10 = 50 metre koşmuştur; bitişe 20 metre daha yolu olduğundan toplam parkuru 50 + 20 = 70 metredir.\n4) Hızı dakikada 10 metre olan bu atlet yarışı 70 ÷ 10 = 7 dakikada bitirir."
+  },
+  {
+    "id": "mat_13_3d_028",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Saatte V³ km hızla V² saatte gidilen bir yol, saatte V⁴ hızla kaç saatte gidilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) V/2",
+      "B) V",
+      "C) V²/2",
+      "D) V²",
+      "E) V³"
+    ],
+    "cevap": "B) V",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yol = Hız × Zaman formülünden gidilen yolun uzunluğu V³ × V² = V⁵ km olarak bulunur.\n2) Bu yolun saatte V⁴ km hızla kaç saatte gidileceğini bulmak için yolu yeni hıza böleriz: V⁵ ÷ V⁴ = V saat.\n3) Doğru cevap B) V şıkkıdır."
+  },
+  {
+    "id": "mat_13_3d_029",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "A noktasından saatteki hızı 10 km olan bir yaya, B noktasından da saatteki hızı 30 km olan bir bisikletli aynı anda birbirine doğru hareket ediyor. A ve B noktaları arasındaki uzaklık 80 km olduğuna göre, bisikletli kaç km yol gittiğinde yaya ile karşılaşır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 20",
+      "C) 40",
+      "D) 50",
+      "E) 60"
+    ],
+    "cevap": "E) 60",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki hareketli birbirine doğru hareket ettiğinde hızları toplanır: 10 + 30 = 40 km/sa.\n2) Karşılaşma süresi, aralarındaki mesafenin hızlar toplamına bölünmesiyle bulunur: 80 ÷ 40 = 2 saat.\n3) Bisikletlinin bu sürede aldığı yol: 30 × 2 = 60 km'dir.\n4) Doğru cevap E) 60 şıkkıdır."
+  },
+  {
+    "id": "mat_13_3d_030",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "A şehrinden hızları saatte 3V km ve 5V km olan iki araç aynı anda ve aynı yönde harekete başlıyorlar. Hızı fazla olan araç B şehrine diğerinden 6 saat önce vardığına göre, hızı az olan araç B şehrine kaç saatte varır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 15",
+      "B) 12",
+      "C) 10",
+      "D) 9",
+      "E) 8"
+    ],
+    "cevap": "A) 15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Hızı az olan (3V) aracın B şehrine varış süresi t saat olsun. Hızı fazla olan (5V) araç 6 saat önce vardığı için (t - 6) saatte varır.\n2) İki aracın aldığı yol aynı olduğundan: 3V · t = 5V · (t - 6) eşitliği yazılır.\n3) V'ler sadeleşirse 3t = 5t - 30 → 2t = 30 → t = 15 saat bulunur.\n4) Doğru cevap A) 15 şıkkıdır."
+  },
+  {
+    "id": "mat_13_3d_031",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Saatteki hızları 20 km ve 30 km olan iki aracın A ve B kentlerinden aynı anda, zıt yönde harekete başlamalarından 4 saat sonra aralarındaki mesafe 300 km olmaktadır. Buna göre, |AB| uzunluğu en az kaç km'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 80",
+      "B) 100",
+      "C) 120",
+      "D) 240",
+      "E) 500"
+    ],
+    "cevap": "B) 100",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Araçlar 4 saatte toplam (20 + 30) × 4 = 200 km yol alırlar.\n2) Zıt yönde hareket iki farklı durumda olabilir: birbirlerinden uzaklaşıyorlarsa aralarındaki son mesafe |AB| + 200 = 300 km olur, buradan |AB| = 100 km bulunur.\n3) Birbirlerine doğru yaklaşıyor olsalardı 200 km yol aldıklarında henüz karşılaşmamış olmaları gerekirdi (|AB| - 200 = 300 → |AB| = 500 km olurdu).\n4) En az değer istendiği için |AB| = 100 km'dir. Doğru cevap B) 100 şıkkıdır."
+  },
+  {
+    "id": "mat_13_3d_032",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir aracın A ve B kentleri arasındaki yolculuğuyla ilgili aşağıdaki bilgiler veriliyor:\n• A'dan B'ye V hızıyla harekete başlıyor.\n• Araç yolun 3/5'ine geldiğinde, A kentine 2V hızıyla dönüp hiç durmadan B'ye devam ediyor.\n• Aracın A kentinden B kentine varması 42 saat sürmüştür.\nBuna göre, araç B kentinden A kentine 2V hızıyla kaç saatte ulaşır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 24",
+      "B) 21",
+      "C) 20",
+      "D) 18",
+      "E) 15"
+    ],
+    "cevap": "E) 15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A ile B kentleri arasındaki toplam yol 5x olsun.\n2) Araç önce yolun 3/5'ini (3x) V hızıyla gider: t₁ = 3x / V.\n3) Sonra A kentine (3x) 2V hızıyla geri döner: t₂ = 3x / (2V).\n4) Ardından A'dan B'ye (5x) 2V hızıyla gider: t₃ = 5x / (2V).\n5) Toplam süre: 3x/V + 3x/(2V) + 5x/(2V) = 3x/V + 8x/(2V) = 7x/V = 42 saat → x/V = 6 bulunur.\n6) B'den A'ya 2V hızıyla gidiş süresi: 5x / (2V) = (5 × 6) ÷ 2 = 15 saattir.\n7) Doğru cevap E) 15 şıkkıdır."
+  },
+  {
+    "id": "mat_13_3d_033",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir köpeğin bir tavşanı kovalama olayında aşağıdaki bilgiler veriliyor:\n• Tavşan köpeğin adımlarına göre köpekten 150 adım öndedir.\n• Köpek 3 adım atıncaya kadar tavşan 5 adım atmaktadır.\n• Köpeğin 2 adımı tavşanın 5 adımına eşittir.\nBuna göre, köpek tavşanı yakalamak için kaç adım atmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 450",
+      "B) 400",
+      "C) 300",
+      "D) 250",
+      "E) 200"
+    ],
+    "cevap": "A) 450",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Köpeğin 2 adımı tavşanın 5 adımına eşit olduğundan, köpeğin 1 adımı 5k, tavşanın 1 adımı 2k uzunluğunda olsun.\n2) Aralarındaki başlangıç mesafesi köpeğin 150 adımı yani 150 × 5k = 750k'dır.\n3) Aynı birim sürede köpek 3 adım (3 × 5k = 15k), tavşan 5 adım (5 × 2k = 10k) ilerler. Yani her 3 köpek adımında aradaki fark 15k - 10k = 5k azalır.\n4) 750k farkın kapanması için bu döngü 750k ÷ 5k = 150 kez tekrarlanmalıdır.\n5) Köpeğin attığı toplam adım sayısı: 150 × 3 = 450 adımdır.\n6) Doğru cevap A) 450 şıkkıdır."
+  },
+  {
+    "id": "mat_13_3d_034",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir arkadaş grubu halı saha maçı için 13.00'te buluştukları kafeden halı sahaya doğru yola çıkıyor. Grup daha önce belirlenmiş yol boyunca sabit hızla yürürken Kâzım saat 13.30'te kramponlarını kafede unuttuğunu fark edip aynı yoldan ve sabit hızla kafeye geri koşuyor. Grup hızını değiştirmeden yoluna devam ederken Kâzım kafeden kramponlarını alıp hiç zaman kaybetmeden aynı hızla ve aynı yoldan gruba doğru koşuyor.\nKâzım grubu saat 15.00'ta halı sahaya varmadan yakaladığına göre, Kâzım dönüşünde kafeye saat kaçta ulaşmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 14.30",
+      "B) 14.18",
+      "C) 14.00",
+      "D) 13.30",
+      "E) 13.48"
+    ],
+    "cevap": "E) 13.48",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Grubun yürüme hızı V_g, Kâzım'ın koşma hızı V_k olsun. Saat 13.00'ten 13.30'a kadar (0,5 saat) birlikte V_g hızıyla 0,5 · V_g yol almışlardır.\n2) Saat 13.30'da Kâzım kafeye doğru geri koşmaya başlar ve kafeye t saatte ulaşsın. Bu durumda kafeye olan mesafe: 0,5 · V_g = V_k · t olur.\n3) Saat 13.30 ile 15.00 arasında toplam 1,5 saat vardır. Kâzım kafeye t saatte döndüğüne göre, kafeden gruba doğru (1,5 - t) saat boyunca koşmuştur.\n4) Saat 15.00'da grup 13.00'ten itibaren toplam 2 saat yürümüş ve kafeden 2 · V_g uzaklaşmıştır. Kâzım'ın kafeden itibaren aldığı yol da buna eşit olduğundan: V_k · (1,5 - t) = 2 · V_g yazılır.\n5) 0,5 · V_g = V_k · t olduğundan 2 · V_g = 4 · V_k · t olur. Yerine yazarsak: V_k · (1,5 - t) = 4 · V_k · t → 1,5 - t = 4t → 5t = 1,5 → t = 0,3 saat bulunur.\n6) 0,3 saat = 0,3 × 60 = 18 dakika olduğundan Kâzım kafeye 13.30 + 18 dakika = 13.48'de ulaşmıştır.\n7) Doğru cevap E) 13.48 şıkkıdır."
+  },
+  {
+    "id": "mat_13_3d_035",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Zor",
+    "soru": "Aralarında 100 km mesafe bulunan iki gemi birbirine doğru saatte yirmişer km hızlarla ilerliyor.\nGemilerin birinden gemiler ile aynı anda yola çıkan bir tekne saatte 80 km hızla diğer gemiye doğru gidiyor ve ulaşır ulaşmaz geri dönerek çıktığı gemiye doğru ilerliyor.\nBuna göre, tekne çıktığı gemiye ulaştığı anda gemiler arasındaki mesafe kaç km olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 24",
+      "C) 36",
+      "D) 40",
+      "E) 48"
+    ],
+    "cevap": "C) 36",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tekne ile karşı gemi birbirine doğru hareket ettiğinden hızlar toplamı 80 + 20 = 100 km/sa olur. Aralarındaki 100 km mesafeyi t₁ = 100 ÷ 100 = 1 saatte kapatırlar.\n2) Bu 1 saatte iki gemi de birbirine doğru 20'şer km ilerlediğinden aralarındaki mesafe 100 - (20 + 20) = 60 km'ye düşer. Tekne bu anda diğer geminin yanındadır, yani çıktığı gemiye uzaklığı 60 km'dir.\n3) Tekne geri dönüp çıktığı gemiye doğru 80 km/sa hızla hareket ederken, çıktığı gemi de 20 km/sa hızla tekneye doğru gelir. Buluşma süresi t₂ = 60 ÷ (80 + 20) = 0,6 saat olur.\n4) Toplam yolculuk süresi 1 + 0,6 = 1,6 saattir. Bu sürede iki gemi toplam (20 + 20) × 1,6 = 64 km birbirine yaklaşır.\n5) Son durumda gemiler arasındaki mesafe 100 - 64 = 36 km olur.\n6) Doğru cevap C) 36 şıkkıdır."
+  },
+  {
+    "id": "mat_13_3d_036",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Hangi sayının %15'inin 12 fazlası, aynı sayının 30 fazlasının %40'ının yarısına eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 90",
+      "B) 100",
+      "C) 120",
+      "D) 140",
+      "E) 150"
+    ],
+    "cevap": "C) 120",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aradığımız sayıya x diyelim. Sayının %15'inin 12 fazlası: (15x / 100) + 12 olur.\n2) Aynı sayının 30 fazlasının %40'ının yarısı: [(x + 30) · 40 / 100] ÷ 2 = (x + 30) · 20 / 100 olur.\n3) İki ifadeyi eşitleyelim: (15x / 100) + 12 = (20x + 600) / 100\n4) 12 = (20x + 600 - 15x) / 100 → 1200 = 5x + 600 → 5x = 600 → x = 120 bulunur."
+  },
+  {
+    "id": "mat_13_3d_037",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "%30 kârla 65 ₺'ye satılan bir pantolon, %20 zarar elde etmek için kaç ₺'ye satılmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 30",
+      "B) 35",
+      "C) 40",
+      "D) 42",
+      "E) 45"
+    ],
+    "cevap": "C) 40",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Pantolonun alış (maliyet) fiyatına 100k diyelim.\n2) %30 kârlı satış fiyatı: 100k + 30k = 130k olur. 130k = 65 → k = 0,5 bulunur.\n3) %20 zararlı satış fiyatı: 100k - 20k = 80k olur.\n4) k = 0,5 yerine yazılırsa: 80 · 0,5 = 40 ₺ bulunur."
+  },
+  {
+    "id": "mat_13_3d_038",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Bir mobilyanın alış fiyatı olan x ve satış fiyatı olan y arasında, y = x + 30 bağıntısı vardır. Buna göre, bu mobilya 150 ₺'ye satıldığında mobilyadan yüzde kaç kâr elde edilmektedir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 15",
+      "B) 20",
+      "C) 25",
+      "D) 30",
+      "E) 40"
+    ],
+    "cevap": "C) 25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Satış fiyatı y = 150 verilmiştir. Bağıntıda yerine yazalım: 150 = x + 30 → x = 120 ₺ (alış fiyatı).\n2) Elde edilen kâr: y - x = 150 - 120 = 30 ₺'dir.\n3) Kâr yüzdesi alış fiyatı üzerinden hesaplanır: (30 ÷ 120) × 100 = %25 bulunur."
+  },
+  {
+    "id": "mat_13_3d_039",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "• m liraya alınan bir ürün %40 kâr ile n liraya satılmaktadır.\n• n liraya alınan bir ürün %30 zarar ile b liraya satılmaktadır.\nBuna göre, m ile b arasındaki eşitlik aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 50b = 41m",
+      "B) 33m = 49b",
+      "C) 3m = 5b",
+      "D) 28b = 27m",
+      "E) 49m = 50b"
+    ],
+    "cevap": "E) 49m = 50b",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk ifadeye göre: n = m · (140 / 100) = 7m / 5 olur.\n2) İkinci ifadeye göre: b = n · (70 / 100) = 7n / 10 olur.\n3) n değerini b denkleminde yerine yazalım: b = (7 / 10) · (7m / 5) = 49m / 50.\n4) İçler dışlar çarpımı yapılırsa: 50b = 49m, yani 49m = 50b elde edilir."
+  },
+  {
+    "id": "mat_13_3d_040",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir memurun brüt ücretinden bu ücretin %40'ı, sonra kalan ücretin %20'si ve en sonunda kalan ücretin %25'i olmak üzere üç ayrı kesinti yapılmakta ve memurun net ücreti olan 4320 ₺ ortaya çıkmaktadır. Buna göre, memurun brüt ücreti kaç ₺'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12000",
+      "B) 10000",
+      "C) 9600",
+      "D) 9000",
+      "E) 8000"
+    ],
+    "cevap": "A) 12000",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Memurun brüt ücretine B diyelim.\n2) %40 kesintiden sonra kalan: B · (60 / 100).\n3) Kalanın %20'si kesilince kalan: B · (60 / 100) · (80 / 100).\n4) Son kalanın %25'i kesilince net ücret: B · (60 / 100) · (80 / 100) · (75 / 100) = B · (3 / 5) · (4 / 5) · (3 / 4) = 9B / 25 olur.\n5) 9B / 25 = 4320 → B = (4320 ÷ 9) × 25 = 480 × 25 = 12000 ₺ bulunur."
+  },
+  {
+    "id": "mat_13_3d_041",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Bir A pozitif tam sayısının %20'si, %8'i ve %12'si birer tam sayıdır. Buna göre, A en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 24",
+      "C) 25",
+      "D) 30",
+      "E) 40"
+    ],
+    "cevap": "C) 25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen yüzdeleri en sade kesir biçiminde yazalım:\n   • A · (20 / 100) = A / 5\n   • A · (8 / 100) = 2A / 25\n   • A · (12 / 100) = 3A / 25\n2) Bu üç ifadenin de tam sayı olması için A sayısı 5 ve 25'in ortak katı olmalıdır.\n3) EKOK(5, 25) = 25 olduğundan A pozitif tam sayısı en az 25 olur."
+  },
+  {
+    "id": "mat_13_3d_042",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Rümeysa, cebindeki harçlığın %20'sini cuma günü harcamıştır. Cumartesi ise cuma günü harcamadığı harçlığının %30'unu ve cuma günü harcadığı harçlığının %80'ini harcamıştır. Pazar günü, cumartesi harcadığı harçlığının %70'ini harcadığına göre, pazar günü harcadığı para tüm harçlığının yüzde kaçıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 12",
+      "C) 14",
+      "D) 21",
+      "E) 28"
+    ],
+    "cevap": "E) 28",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Rümeysa'nın tüm harçlığı 100x olsun.\n2) Cuma günü harcadığı: 100x · 20 / 100 = 20x. Harcamadığı: 100x - 20x = 80x.\n3) Cumartesi günü harcadığı: (80x · 30 / 100) + (20x · 80 / 100) = 24x + 16x = 40x.\n4) Pazar günü harcadığı: 40x · 70 / 100 = 28x.\n5) Pazar harcadığı 28x, tüm harçlık olan 100x'in %28'idir."
+  },
+  {
+    "id": "mat_13_3d_043",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "%m kârla m ₺'ye satılan bir ürünün kâr miktarı kaç ₺'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 100 / m²",
+      "B) m² / 100",
+      "C) (m² + 1) / (m² + 2)",
+      "D) (m² + 100) / m",
+      "E) m² / (m + 100)"
+    ],
+    "cevap": "E) m² / (m + 100)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ürünün alış fiyatına A diyelim.\n2) %m kârla satış fiyatı: A · (1 + m / 100) = A · (100 + m) / 100 = m olur.\n3) Buradan alış fiyatı A = 100m / (m + 100) bulunur.\n4) Kâr miktarı = A · (m / 100) = [100m / (m + 100)] · (m / 100) = m² / (m + 100) ₺ olur."
+  },
+  {
+    "id": "mat_13_3d_044",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir manav bozulmaya yüz tutmuş limonları halden %20 indirim ile satın alıyor. Dükkânına geldiğinde almış olduğu limonların 3/8'inin çürüdüğünü fark ediyor. Buna göre, gerçekte birim maliyet yüzde kaç artmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 16",
+      "C) 20",
+      "D) 24",
+      "E) 28"
+    ],
+    "cevap": "E) 28",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Normal birim fiyatı 10 ₺ olsun ve manav 8 adet limon alsın.\n2) %20 indirimle birim alış fiyatı 8 ₺'ye düşer; toplam ödenen para: 8 × 8 = 64 ₺ olur.\n3) Limonların 3/8'i (3 adet) çürüdüğü için geriye 8 - 3 = 5 adet sağlam limon kalır.\n4) Gerçek birim maliyet: 64 ÷ 5 = 12,8 ₺ olur.\n5) İndirimsiz normal birim maliyete (10 ₺) göre artış: (12,8 - 10) ÷ 10 = 2,8 ÷ 10 = %28'dir."
+  },
+  {
+    "id": "mat_13_3d_045",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir fabrikada üretilen ürünlerin maliyetinin %60'ını döviz ile yapılan ödeme, %40'ını işçi ücretleri oluşturmaktadır. İşçi maaşlarına %10 oranında zam yapıldığı bir dönemde dövizdeki artış sebebiyle maliyet %16 oranında artmıştır. Buna göre, dövizdeki artış oranı yüzde kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 12",
+      "C) 15",
+      "D) 20",
+      "E) 25"
+    ],
+    "cevap": "D) 20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçtaki toplam maliyet 100 birim olsun. Döviz ödemesi 60 birim, işçi ücretleri 40 birimdir.\n2) İşçi maaşlarına %10 zam yapılınca işçi maliyeti artışı: 40 × 10 / 100 = 4 birim olur.\n3) Toplam maliyet %16, yani 16 birim arttığına göre döviz kaynaklı artış: 16 - 4 = 12 birimdir.\n4) Döviz ödemesi 60 birimden 12 birim arttığı için dövizdeki artış oranı: (12 ÷ 60) × 100 = %20 olur."
+  },
+  {
+    "id": "mat_13_3d_046",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a satır ve b sütundan oluşan bir özel satranç tahtasının birim kareleri ile ilgili aşağıdaki bilgiler veriliyor:\n• Birim karelerin %1'i boyanmıştır.\n• Satırların %20'sinde, sütunların %60'ında boyanmış kare vardır.\n• Her satır ve sütunda en fazla bir birim kare boyanmıştır.\nBuna göre, boyalı satır sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 12",
+      "C) 15",
+      "D) 20",
+      "E) 24"
+    ],
+    "cevap": "B) 12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her satır ve sütunda en fazla bir boyalı kare olduğundan, boyalı kare sayısı k ise boyalı satır sayısı da k, boyalı sütun sayısı da k olur.\n2) Satırların %20'si boyalı ise: a · (20 / 100) = k → a = 5k.\n3) Sütunların %60'ı boyalı ise: b · (60 / 100) = k → b = 5k / 3.\n4) Toplam birim kare sayısı a · b'nin %1'i boyalı karelere eşittir: (a · b) / 100 = k.\n5) Yerine yazarsak: [5k · (5k / 3)] / 100 = k → 25k² / 300 = k → k / 12 = 1 → k = 12 bulunur."
+  },
+  {
+    "id": "mat_13_3d_047",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "y satış, x alış fiyatı olmak üzere Arda ve Burcu isimli iki mağaza sahibinin ürünlere uyguladığı satış stratejileri aşağıda verilmiştir:\n• Arda, ürünlerinin satış fiyatını 5y = 7x bağıntısına göre belirlemektedir.\n• Burcu, ürünlerinin satış fiyatını 4y = 5x bağıntısına göre belirlemektedir.\n• Arda, Burcu'nun mağazasından bir ürün alıp kendi mağazasında sattığında Burcu'ya göre 100 ₺ daha fazla kâr elde ediyor.\nBuna göre, Burcu bu ürünü kaç ₺'ye almıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 300",
+      "B) 360",
+      "C) 400",
+      "D) 450",
+      "E) 500"
+    ],
+    "cevap": "C) 400",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Burcu'nun ürünü alış fiyatına 20k diyelim. Burcu'nun satış fiyatı: 4y = 5 · (20k) → y = 25k olur.\n2) Burcu'nun bu üründen kârı: 25k - 20k = 5k'dır.\n3) Arda ürünü Burcu'nun mağazasından aldığı için Arda'nın alış fiyatı 25k olur. Arda'nın satış fiyatı: 5y = 7 · (25k) → y = 35k olur.\n4) Arda'nın kârı: 35k - 25k = 10k'dır.\n5) Arda'nın kârı Burcu'dan 100 ₺ fazla olduğundan: 10k - 5k = 100 → 5k = 100 → k = 20.\n6) Burcu'nun alış fiyatı: 20k = 20 × 20 = 400 ₺ bulunur."
+  },
+  {
+    "id": "mat_13_3d_048",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Her biri %25 kâr ile satılan A, B ve C ürünlerinden elde edilen kâr miktarlarının sırasıyla 3/4'ü, %20'si ve 1/3'ü birbirine eşittir. Buna göre, C ürününün satış fiyatı, B ürününün satış fiyatının yüzde kaçıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 80",
+      "B) 75",
+      "C) 60",
+      "D) 50",
+      "E) 40"
+    ],
+    "cevap": "C) 60",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her ürün aynı oranda (%25) kârla satıldığı için satış fiyatları, elde edilen kâr miktarları ile doğru orantılıdır (satış fiyatı = 5 × kâr).\n2) Kâr miktarları K_A, K_B, K_C olsun: (3 / 4) · K_A = (20 / 100) · K_B = (1 / 3) · K_C.\n3) Orantı sabiti k seçilirse: K_B / 5 = K_C / 3 = k → K_B = 5k ve K_C = 3k olur.\n4) Satış fiyatları kârlarla orantılı olduğundan: C'nin satış fiyatı / B'nin satış fiyatı = 3k / 5k = 3 / 5 = %60 bulunur."
+  },
+  {
+    "id": "mat_13_3d_049",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Binde 4'ü 9 olan sayı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1750",
+      "B) 1800",
+      "C) 2000",
+      "D) 2250",
+      "E) 2750"
+    ],
+    "cevap": "D) 2250",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aranan sayıya x diyelim.\n2) Sayının binde 4'ü x · (4 / 1000) = 9 denkleminden bulunur.\n3) 4x = 9000 olduğuna göre x = 9000 ÷ 4 = 2250 bulunur."
+  },
+  {
+    "id": "mat_13_3d_050",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Bir lastik çekilip uzatıldığında boyu %110 artıyor.\nBuna göre, çekilmiş hâldeki boyu 63 metre olan lastiğin çekilmeden önceki boyu kaç metredir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 22",
+      "B) 24",
+      "C) 27",
+      "D) 30",
+      "E) 33"
+    ],
+    "cevap": "D) 30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Lastiğin çekilmeden önceki boyu 100x metre olsun.\n2) Boyu %110 arttığında yeni boyu 100x + 110x = 210x metre olur.\n3) 210x = 63 ise x = 63 / 210 = 0,3 bulunur.\n4) İlk boy = 100 · 0,3 = 30 metredir."
+  },
+  {
+    "id": "mat_13_3d_051",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Bir fabrikada üretilen malların %40'ı defoludur. Defolu mallar %30 zararla, sağlam mallar %40 kârla satılmaktadır.\nBuna göre, bu satıştan elde edilen kâr oranı yüzde kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 14",
+      "C) 16",
+      "D) 18",
+      "E) 20"
+    ],
+    "cevap": "A) 12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplam 100 adet mal üretilsin ve her birinin maliyeti 10 ₺ olsun. Toplam maliyet 1000 ₺ olur.\n2) Defolu 40 mal %30 zararla 7 ₺'den satılır: 40 × 7 = 280 ₺.\n3) Sağlam 60 mal %40 kârla 14 ₺'den satılır: 60 × 14 = 840 ₺.\n4) Toplam satış geliri = 280 + 840 = 1120 ₺.\n5) Toplam kâr = 1120 - 1000 = 120 ₺ olduğuna göre kâr oranı = 120 / 1000 = %12'dir."
+  },
+  {
+    "id": "mat_13_3d_052",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Alış fiyatı : (3²³ - 3²¹) ₺\nSatış fiyatı : (3²³ + 3²¹) ₺\nYukarıda alış ve satış fiyatları verilen bir ürünün satışından elde edilen kâr oranı yüzde kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 15",
+      "C) 20",
+      "D) 25",
+      "E) 30"
+    ],
+    "cevap": "D) 25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Alış fiyatını 3²¹ parantezine alalım: 3²¹ · (3² - 1) = 8 · 3²¹ ₺.\n2) Satış fiyatını 3²¹ parantezine alalım: 3²¹ · (3² + 1) = 10 · 3²¹ ₺.\n3) Elde edilen kâr = 10 · 3²¹ - 8 · 3²¹ = 2 · 3²¹ ₺.\n4) Kâr oranı = (2 · 3²¹) / (8 · 3²¹) = 1 / 4 = %25 bulunur."
+  },
+  {
+    "id": "mat_13_3d_053",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir malın bir kısmı %40 kârla, kalan kısmı %30 zararla satılıyor.\nBu malın tamamının satışından %10 kâr elde edildiğine göre, %30 zararla satılan kısım %40 kârla satılan kısmın yüzde kaçıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 60",
+      "B) 70",
+      "C) 75",
+      "D) 80",
+      "E) 90"
+    ],
+    "cevap": "C) 75",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) %40 kârla satılan kısım x, %30 zararla satılan kısım y olsun.\n2) Toplam kâr-zarar dengesinden: x · (40 / 100) - y · (30 / 100) = (x + y) · (10 / 100).\n3) Her iki tarafı 100 ile çarpıp sadeleştirelim: 40x - 30y = 10x + 10y ⇒ 30x = 40y ⇒ 3x = 4y.\n4) Buradan y = (3 / 4)x = 0,75x elde edilir. Yani %30 zararla satılan kısım %40 kârla satılan kısmın %75'idir."
+  },
+  {
+    "id": "mat_13_3d_054",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Satış fiyatlarının birer tam sayı olduğu üç ürünün alış fiyatları; Ayakkabı 200 ₺, Pantolon 120 ₺, Ceket 90 ₺ şeklindedir.\nBu üç ürünün kâr oranları belirli bir sıra olmaksızın %20, %8 ve %25'tir.\nBuna göre, bu üç üründen birer tane satıldığında elde edilen kâr miktarları toplamı kaç ₺'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 60",
+      "B) 64",
+      "C) 68",
+      "D) 72",
+      "E) 76"
+    ],
+    "cevap": "B) 64",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Satış fiyatları tam sayı olduğundan kâr miktarları da tam sayı olmalıdır.\n2) %8 = 2 / 25 olduğundan alış fiyatlarından yalnızca 200, 25'e tam bölünür. Demek ki ayakkabı %8 kârla satılmıştır: Kâr = 200 × (8 / 100) = 16 ₺.\n3) Kalan %25 = 1 / 4 ve %20 = 1 / 5 oranlarından %25'in tam sayı kâr vermesi için alış fiyatının 4'e bölünmesi gerekir. 120 sayısı 4'e tam bölünürken 90 bölünmez.\n4) Bu durumda pantolon %25 kârla (120 × 1/4 = 30 ₺ kâr), ceket %20 kârla (90 × 1/5 = 18 ₺ kâr) satılmıştır.\n5) Toplam kâr = 16 + 30 + 18 = 64 ₺ bulunur."
+  },
+  {
+    "id": "mat_13_3d_055",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir tüccarın elindeki malların satışı ile ilgili aşağıdaki bilgiler veriliyor:\n• malların tanesini a ₺'den satarsa (5a - 10) ₺ zarar etmektedir.\n• malların tanesini 2a ₺'den satarsa (7a + 10) ₺ kâr elde etmektedir.\nBuna göre, tüccarın elinde kaç adet mal vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 7",
+      "C) 8",
+      "D) 10",
+      "E) 12"
+    ],
+    "cevap": "E) 12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tüccarın elinde x adet mal olsun ve toplam maliyeti M ₺ olsun.\n2) Tanesini a ₺'den sattığında: x · a = M - (5a - 10).\n3) Tanesini 2a ₺'den sattığında: x · 2a = M + (7a + 10).\n4) İkinci denklemden birinci denklemi taraf tarafa çıkarırsak: 2ax - ax = (7a + 10) + (5a - 10) ⇒ ax = 12a.\n5) Her iki tarafı a'ya böldüğümüzde x = 12 adet mal bulunur."
+  },
+  {
+    "id": "mat_13_3d_056",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Bir okuldaki öğrencilerin %45'i erkektir. Kız öğrencilerin %20'si, erkek öğrencilerin %a'sı sarışındır.\nTüm sınıfın %29'u sarışın olduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 20",
+      "C) 30",
+      "D) 40",
+      "E) 50"
+    ],
+    "cevap": "D) 40",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplam öğrenci sayısı 100 olsun. Bu durumda 45 erkek ve 55 kız öğrenci vardır.\n2) Sarışın kızların sayısı: 55 × (20 / 100) = 11.\n3) Sarışın erkeklerin sayısı: 45 × (a / 100).\n4) Tüm öğrencilerin %29'u sarışın olduğuna göre toplam sarışın sayısı 29'dur.\n5) 11 + 45 · (a / 100) = 29 ⇒ 45 · (a / 100) = 18 ⇒ a = (18 × 100) / 45 = 40 bulunur."
+  },
+  {
+    "id": "mat_13_3d_057",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Yaş kayısının kilosunu 2 ₺'ye alıp kayısıyı kuruttuktan sonra kayısının kilosunu 8 ₺'ye satan bir tüccarın kâr oranı %40'tır.\nBuna göre, yaş kayısı kurutulduktan sonra yüzde kaç fire vermektedir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 80",
+      "B) 65",
+      "C) 60",
+      "D) 55",
+      "E) 40"
+    ],
+    "cevap": "B) 65",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tüccar 100 kg yaş kayısı almış olsun. Toplam alış maliyeti 100 × 2 = 200 ₺ olur.\n2) %40 kâr elde etmesi için toplam satış geliri 200 × (140 / 100) = 280 ₺ olmalıdır.\n3) Kuru kayısının kilosunu 8 ₺'den sattığına göre elinde kalan kuru kayısı miktarı 280 ÷ 8 = 35 kg'dır.\n4) 100 kg yaş kayısı kuruyunca 35 kg kaldığına göre verilen fire 100 - 35 = 65 kg, yani %65'tir."
+  },
+  {
+    "id": "mat_13_3d_058",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Yıllık enflasyon oranının %20 olduğu bir ülkede, memura yıl sonunda %44 zam yapılıyor.\nBuna göre, memurun alım gücü yüzde kaç artmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 12",
+      "C) 15",
+      "D) 20",
+      "E) 25"
+    ],
+    "cevap": "D) 20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yıl başında memurun maaşı 100 ₺ ve bir ürünün fiyatı 100 ₺ olsun (başlangıçta 1 ürün alabiliyor).\n2) %20 enflasyon ile yıl sonunda ürünün fiyatı 120 ₺ olur.\n3) %44 zam ile memurun maaşı 144 ₺ olur.\n4) Yıl sonunda alabileceği ürün miktarı = 144 / 120 = 1,2 ürün olur.\n5) Alım gücü 1'den 1,2'ye çıktığı için artış oranı %20'dir."
+  },
+  {
+    "id": "mat_13_3d_059",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir torbadaki bilyelerin %99'u beyaz renklidir. Torbadaki beyaz bilyelerin bir kısmı atılıyor ve kalan bilyelerin %96'sı beyaz renkli oluyor.\nBuna göre, torbadaki bilyelerin yüzde kaçı atılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 40",
+      "C) 60",
+      "D) 75",
+      "E) 90"
+    ],
+    "cevap": "D) 75",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçta torbada 100 bilye olsun. Bunların 99'u beyaz, 1'i beyaz olmayan bilyedir.\n2) Yalnızca beyaz bilyelerden bir kısmı atıldığı için beyaz olmayan bilye sayısı 1 olarak kalır.\n3) Son durumda kalan bilyelerin %96'sı beyaz ise %4'ü beyaz olmayandır.\n4) %4'ü 1 bilyeye karşılık geliyorsa kalan toplam bilye sayısı 100 ÷ 4 = 25'tir.\n5) 100 bilyeden 25'i kaldığına göre 75 bilye, yani %75'i atılmıştır."
+  },
+  {
+    "id": "mat_13_3d_060",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Zor",
+    "soru": "500 hisseli bir şirketin hisseleri, her bir kişiye farklı sayıda hisse düşmek üzere 4 kişiye paylaştırılacaktır. Şirkette herhangi iki kişinin hisselerinin toplamı en az %33 olmak zorundadır.\nHisse sayıları birer tam sayı olduğuna göre, hissesi en az olan ortağın bu şirketteki hisselerinin sayısı en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 4",
+      "C) 3",
+      "D) 2",
+      "E) 1"
+    ],
+    "cevap": "E) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplam 500 hissenin %33'ü = 500 × (33 / 100) = 165 hisse eder.\n2) Ortakların hisseleri küçükten büyüğe a < b < c < d pozitif tam sayıları olsun ve a + b + c + d = 500.\n3) Herhangi iki kişinin hisseleri toplamı en az 165 olacağına göre en küçük ikili olan a + b ≥ 165 sağlanmalıdır.\n4) En küçük hisseyi en az a = 1 seçersek b ≥ 164 olmalıdır. Örneğin (a, b, c, d) = (1, 164, 165, 170) seçildiğinde toplam 500 olur, tüm sayılar farklıdır ve en küçük ikili 1 + 164 = 165 koşulunu sağlar.\n5) Dolayısıyla en az hissesi olan ortağın hisse sayısı en az 1 olabilir."
+  },
+  {
+    "id": "mat_13_3d_061",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Matematik öğretmenliği bölümünde öğrenci olan Özgür'ün bir dersten geçme notu;\n• Vize sınavından aldığı puanın %15'i,\n• Ders içi tutumdan aldığı puanın %30'u,\n• Final sınavından aldığı puanın %55'i\ntoplanarak hesaplanmaktadır.\nÖzgür'ün analiz dersinden aldığı puanlar ile ilgili,\n• Vize sınavından aldığı puan 50'dir.\n• Ders içi tutumdan aldığı puan ile final sınavından aldığı puanın toplamı 130'dur.\nbilgileri veriliyor.\nÖzgür, geçme notu 60 olan bu dersten geçebilmek için final sınavından en az kaç puan almalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 50",
+      "B) 54",
+      "C) 56",
+      "D) 60",
+      "E) 65"
+    ],
+    "cevap": "B) 54",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Özgür'ün final sınavından aldığı puana f diyelim. Ders içi tutum puanı 130 - f olur.\n2) Geçme notu en az 60 olmalı:\n   50 · (15 / 100) + (130 - f) · (30 / 100) + f · (55 / 100) ≥ 60\n3) 7,5 + 39 - 0,30f + 0,55f ≥ 60 ⇒ 46,5 + 0,25f ≥ 60.\n4) 0,25f ≥ 13,5 ⇒ f ≥ 13,5 × 4 = 54.\n5) Özgür final sınavından en az 54 puan almalıdır."
+  },
+  {
+    "id": "mat_13_3d_062",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Bir satıcı elindeki malın önce %20'sini, daha sonra kalan malın %10'unu satmıştır.\n\nBuna göre, başlangıçtaki malın yüzde kaçı satılmamıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 70",
+      "B) 72",
+      "C) 74",
+      "D) 76",
+      "E) 78"
+    ],
+    "cevap": "B) 72",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçtaki mal miktarına 100 birim diyelim.\n2) İlk satışta malın %20'si satıldığı için 100 × 20 ÷ 100 = 20 birim satılır ve geriye 100 - 20 = 80 birim mal kalır.\n3) İkinci satışta kalan malın %10'u satılır: 80 × 10 ÷ 100 = 8 birim daha satılır.\n4) Son durumda satılmayan mal miktarı 80 - 8 = 72 birim olur. Başlangıçtaki mal 100 birim olduğundan %72'si satılmamıştır."
+  },
+  {
+    "id": "mat_13_3d_063",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "%35 kârla satılan bir gömleğe satış fiyatı üzerinden 6 ₺ zam yapıldığında gömleğin yeni satış fiyatı 87 ₺ oluyor.\n\nBuna göre, gömleğin alış fiyatı kaç ₺'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 45",
+      "B) 50",
+      "C) 55",
+      "D) 60",
+      "E) 70"
+    ],
+    "cevap": "D) 60",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Zam yapılmadan önceki satış fiyatı: 87 - 6 = 81 ₺'dir.\n2) Gömleğin alış fiyatına x diyelim. %35 kârlı satış fiyatı x · 135 ÷ 100 olur.\n3) x · 135 ÷ 100 = 81 denkleminden x = (81 × 100) ÷ 135 = 60 ₺ bulunur."
+  },
+  {
+    "id": "mat_13_3d_064",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Bir satıcı bir malı %30 zararla 280 ₺'ye satmıştır.\n\nSatıcı aynı malı 500 ₺'ye satsaydı % kaç kâr elde ederdi?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 25",
+      "C) 30",
+      "D) 35",
+      "E) 40"
+    ],
+    "cevap": "B) 25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Malın alış fiyatına x diyelim. %30 zararla satış fiyatı x · 70 ÷ 100 = 280 olur.\n2) Buradan alış fiyatı x = (280 × 100) ÷ 70 = 400 ₺ bulunur.\n3) Mal 500 ₺'ye satıldığında elde edilen kâr 500 - 400 = 100 ₺'dir.\n4) Kâr yüzdesi: (100 ÷ 400) × 100 = %25 olur."
+  },
+  {
+    "id": "mat_13_3d_065",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "İsa, maaşının %80'ini harcadıktan sonra kalan maaşı,\n• Ev kirasının %80'ini veya\n• Mutfak masrafının %50'sini veya\n• Faturalarının %40'ını\nkarşılamaktadır.\n\nBuna göre, İsa herhangi bir ayda kira, mutfak masrafı ve faturaların tamamını ödeyebilmek için maaşının % kaçı kadar borç almalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 8",
+      "C) 10",
+      "D) 12",
+      "E) 15"
+    ],
+    "cevap": "E) 15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İsa'nın maaşı 100 birim olsun. %80'ini harcadıktan sonra kalan maaşı 20 birimdir.\n2) Kalan 20 birim ev kirasının %80'ine eşitse ev kirası = 20 × 100 ÷ 80 = 25 birimdir.\n3) Kalan 20 birim mutfak masrafının %50'sine eşitse mutfak masrafı = 20 × 100 ÷ 50 = 40 birimdir.\n4) Kalan 20 birim faturaların %40'ına eşitse faturalar = 20 × 100 ÷ 40 = 50 birimdir.\n5) Üç giderin toplamı 25 + 40 + 50 = 115 birimdir. Maaşı 100 birim olduğuna göre gereken borç 115 - 100 = 15 birim, yani maaşının %15'idir."
+  },
+  {
+    "id": "mat_13_3d_066",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Bir üçgenin bir kenar uzunluğu %60 artırılıp bu kenara ait yüksekliğin uzunluğu %40 azaltılıyor.\n\nBuna göre, bu üçgenin alanındaki değişim aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) %2 azalır.",
+      "B) %2 artar.",
+      "C) %4 azalır.",
+      "D) %4 artar.",
+      "E) %8 azalır."
+    ],
+    "cevap": "C) %4 azalır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçta üçgenin taban uzunluğu 10, yüksekliği 10 olsun. Başlangıç alanı = (10 × 10) ÷ 2 = 50 birim² olur.\n2) Taban uzunluğu %60 artırılırsa 10 + 6 = 16 olur.\n3) Yükseklik %40 azaltılırsa 10 - 4 = 6 olur.\n4) Yeni alan = (16 × 6) ÷ 2 = 48 birim² olur.\n5) Alan 50'den 48'e düşerek 2 birim azalmıştır. Yüzde değişim: (2 ÷ 50) × 100 = %4 azalır."
+  },
+  {
+    "id": "mat_13_3d_067",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir sınıfta bulunan öğrencilerin %60'ı erkektir ve sınıfın %40'ı kitap okumaktan hoşlanmaktadır. Sınıfa tamamı kitap okumaktan hoşlanan 20 kız öğrenci daha katılınca sınıftaki erkek öğrenci oranı %58 olmaktadır.\n\nBuna göre, son durumda sınıfta kitap okumaktan hoşlanan kaç öğrenci vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 300",
+      "B) 272",
+      "C) 260",
+      "D) 252",
+      "E) 240"
+    ],
+    "cevap": "D) 252",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçtaki sınıf mevcudu 100x olsun. Bu durumda erkek sayısı 60x, kitap okumaktan hoşlanan öğrenci sayısı 40x olur.\n2) Sınıfa 20 kız öğrenci katılınca toplam mevcut 100x + 20 olur, erkek sayısı 60x olarak kalır.\n3) Yeni erkek oranı %58 olduğuna göre: 60x ÷ (100x + 20) = 58 ÷ 100.\n4) İçler dışlar çarpımı yaparsak 6000x = 5800x + 1160 → 200x = 1160 → x = 5,8 bulunur.\n5) Başlangıçta kitap okumaktan hoşlananlar 40 × 5,8 = 232 kişidir. Katılan 20 kızın tamamı kitap okumaktan hoşlandığı için son durumda 232 + 20 = 252 öğrenci vardır."
+  },
+  {
+    "id": "mat_13_3d_068",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir satıcı elindeki ürünlerin %30'unu %70 kârla, %40'ını %30 zararla satmaktadır.\n\nBuna göre, satıcı kalan ürünleri % kaç kârla satmalı ki tüm satıştan %27 kâr elde edebilsin?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 25",
+      "C) 30",
+      "D) 48",
+      "E) 60"
+    ],
+    "cevap": "E) 60",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Satıcının elinde 100 adet ürün ve her birinin maliyeti 10 birim olsun (toplam maliyet 1000 birim).\n2) Ürünlerin %30'u (30 adet) %70 kârla satılırsa kâr = 30 × 7 = +210 birim olur.\n3) Ürünlerin %40'ı (40 adet) %30 zararla satılırsa zarar = 40 × 3 = -120 birim olur.\n4) Kalan %30'luk kısım (30 adet) %x kârla satılsın. Tüm satıştan %27 kâr elde edilmesi için toplam kâr +270 birim olmalıdır.\n5) 210 - 120 + (30 × 10 · x ÷ 100) = 270 → 90 + 3x = 270 → 3x = 180 → x = 60 bulunur."
+  },
+  {
+    "id": "mat_13_3d_069",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir mağaza fiyatlarında %40 indirim yapıyor. Daha sonra 500 ₺ üzeri alışveriş yapan müşterilerine toplam harcama üzerinden %20'lik bir indirim daha uyguluyor.\n\nBir gömleğin indirimsiz fiyatının 60 ₺ olduğu bu mağazadan ayrı ayrı günlerde 10 ve 5 tane gömlek alan bir kişinin toplam zararı kaç ₺'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 120",
+      "B) 108",
+      "C) 100",
+      "D) 96",
+      "E) 84"
+    ],
+    "cevap": "B) 108",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir gömleğin %40 indirimli fiyatı: 60 × 60 ÷ 100 = 36 ₺'dir.\n2) Ayrı günlerde 10 gömlek için 10 × 36 = 360 ₺, 5 gömlek için 5 × 36 = 180 ₺ ödenir. İki harcama da 500 ₺'nin altında kaldığından ek %20 indirim uygulanmaz ve toplam 360 + 180 = 540 ₺ ödenir.\n3) 15 gömlek tek seferde alınsaydı toplam tutar 540 ₺ (> 500 ₺) olacağından %20 ek indirim uygulanır ve ödenecek tutar 540 × 80 ÷ 100 = 432 ₺ olurdu.\n4) Müşterinin toplam zararı (fazladan ödediği tutar): 540 - 432 = 108 ₺'dir."
+  },
+  {
+    "id": "mat_13_3d_070",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Maliyet fiyatı a ₺ olan bir ürüne önce %25 zam, daha sonra zamlı fiyat üzerinden %a indirim yapıldığında ne kâr ne de zarar edilmektedir.\n\nBuna göre, bu ürün %30 kârla kaç ₺'ye satılır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 24",
+      "B) 26",
+      "C) 30",
+      "D) 36",
+      "E) 42"
+    ],
+    "cevap": "B) 26",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Maliyet fiyatı a ₺ olan ürüne %25 zam yapıldığında yeni fiyat a · 125 ÷ 100 = 5a ÷ 4 olur.\n2) Zamlı fiyat üzerinden %a indirim yapıldığında satış fiyatı (5a ÷ 4) · (100 - a) ÷ 100 olur.\n3) Ne kâr ne zarar edildiği için bu fiyat başlangıç maliyetine (a) eşittir: (5a ÷ 4) · (100 - a) ÷ 100 = a.\n4) Her iki tarafı a > 0 ile sadeleştirirsek 5 · (100 - a) = 400 → 100 - a = 80 → a = 20 ₺ bulunur.\n5) Maliyeti 20 ₺ olan ürün %30 kârla 20 × 130 ÷ 100 = 26 ₺'ye satılır."
+  },
+  {
+    "id": "mat_13_3d_071",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir tüccar 200 kg yaş kayısı satın almış ve kurutup paketler hâlinde satmıştır.\n• Kayısı kurutulunca birim maliyet %25 artmıştır.\n• Paketler eşit ağırlıklı ve ağırlıkları kilogram cinsinden birer tam sayıdır.\n\nBuna göre, tüccarın oluşturacağı paket kayısı adedinin alabileceği kaç farklı tam sayı değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 24",
+      "B) 18",
+      "C) 16",
+      "D) 15",
+      "E) 12"
+    ],
+    "cevap": "E) 12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yaş kayısının 1 kg maliyeti 100 birim olsun; 200 kg yaş kayısının toplam maliyeti 200 × 100 = 20000 birimdir.\n2) Kurutulunca birim maliyet %25 arttığı için kuru kayısının 1 kg maliyeti 125 birim olur. Elde edilen kuru kayısı miktarı x kg olsun.\n3) Toplam maliyet aynı olduğundan 125 · x = 20000 → x = 160 kg kuru kayısı elde edilir.\n4) Her bir paketin ağırlığı tam sayı olacağına göre paket sayısı 160'ın pozitif tam böleni olmalıdır.\n5) 160 = 2⁵ · 5¹ şeklinde asal çarpanlarına ayrılır. Pozitif tam bölen sayısı (5 + 1) · (1 + 1) = 6 × 2 = 12 farklı tam sayı değeri vardır."
+  },
+  {
+    "id": "mat_13_3d_072",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir ülkede bulunan şehirlere gönderilen para miktarları aşağıda verilmiştir:\n• Şehirlerin bir kısmına 24'er, bir kısmına 40'ar, kalan kısmına da 80'er milyon ₺ para gönderiliyor.\n• 24'er ve 40'ar milyon ₺ para gönderilen toplam şehir sayısı, tüm şehirlerin %80'idir.\n• 40'ar ve 80'er milyon ₺ para gönderilen toplam şehir sayısı, tüm şehirlerin %75'idir.\n\nBuna göre, tüm şehirlere gönderilen ortalama para miktarı kaç milyon ₺'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 32",
+      "B) 36",
+      "C) 40",
+      "D) 44",
+      "E) 48"
+    ],
+    "cevap": "D) 44",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ülkede toplam 100 şehir olduğunu varsayalım.\n2) 24 ve 40 milyon ₺ gönderilen şehirlerin toplamı 80 ise geriye kalan 80 milyon ₺ gönderilen şehir sayısı 100 - 80 = 20 olur.\n3) 40 ve 80 milyon ₺ gönderilen şehirlerin toplamı 75 ise geriye kalan 24 milyon ₺ gönderilen şehir sayısı 100 - 75 = 25 olur.\n4) 40 milyon ₺ gönderilen şehir sayısı ise 100 - (20 + 25) = 55 olur.\n5) Gönderilen toplam para: (25 × 24) + (55 × 40) + (20 × 80) = 600 + 2200 + 1600 = 4400 milyon ₺'dir. Şehir başına ortalama para miktarı 4400 ÷ 100 = 44 milyon ₺ olur."
+  },
+  {
+    "id": "mat_13_3d_073",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "A ve B kutuları içerisindeki toplar ile ilgili aşağıdaki bilgiler veriliyor.\n• Topların renkleri mavi ya da siyahtır ve kutularda en az birer mavi top vardır.\n• A kutusundaki mavi topların sayısı, siyah topların sayısından %20 daha azdır.\n• B kutusundaki mavi topların sayısı, siyah topların sayısından %30 daha fazladır.\n• A ve B kutularındaki toplam mavi top sayısı, toplam siyah top sayısından %10 daha fazladır.\n\nBuna göre B kutusundaki siyah top sayısı, A kutusundaki siyah top sayısının yüzde kaç fazlasıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 30",
+      "B) 40",
+      "C) 50",
+      "D) 60",
+      "E) 70"
+    ],
+    "cevap": "C) 50",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A kutusundaki siyah top sayısı 10a olsun; mavi top sayısı %20 daha az olduğu için 8a olur.\n2) B kutusundaki siyah top sayısı 10b olsun; mavi top sayısı %30 daha fazla olduğu için 13b olur.\n3) Toplam mavi top sayısı (8a + 13b), toplam siyah top sayısından (10a + 10b) %10 daha fazladır: 8a + 13b = (10a + 10b) · 110 ÷ 100 = 11a + 11b.\n4) Buradan 2b = 3a bulunur. a = 2k ve b = 3k seçersek A'daki siyah top sayısı 20k, B'deki siyah top sayısı 30k olur.\n5) 30k sayısı 20k sayısından 10k fazladır. Yüzde olarak (10k ÷ 20k) × 100 = %50 fazlasıdır."
+  },
+  {
+    "id": "mat_13_3d_074",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Maliyeti x ₺, satış fiyatı y ₺ olan bir ürünün satışından %20 kâr elde ediliyor.\n\ny = 3x – 1080\n\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 400",
+      "B) 450",
+      "C) 500",
+      "D) 600",
+      "E) 720"
+    ],
+    "cevap": "D) 600",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ürünün satışından %20 kâr elde edildiğine göre satış fiyatı, maliyet fiyatının %120'sidir: y = x + (20/100)·x = 1,2x.\n2) Soruda verilen y = 3x – 1080 eşitliğinde y yerine 1,2x yazalım: 1,2x = 3x – 1080.\n3) Bilinenleri bir tarafa, bilinmeyenleri diğer tarafa alalım: 1080 = 3x – 1,2x = 1,8x.\n4) Her iki tarafı 1,8'e bölelim: x = 1080 ÷ 1,8 = 600 bulunur."
+  },
+  {
+    "id": "mat_13_3d_075",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Bir baba; oğlunun harçlığına %20 zam, daha sonra zamlı harçlığına %50 zam ve en sonunda zamlı harçlığından %40 indirim yapıyor.\n\nBuna göre baba, son durumda oğlunun ilk durumdaki harçlığına yüzde kaç zam yapmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 8",
+      "B) 9",
+      "C) 10",
+      "D) 12",
+      "E) 15"
+    ],
+    "cevap": "A) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İşlemleri kolaylaştırmak için başlangıçtaki harçlığı 100 birim kabul edelim.\n2) İlk %20 zam sonrası harçlık: 100 + (100 × 20/100) = 120 birim olur.\n3) Zamlı harçlığa %50 zam yapılırsa: 120 + (120 × 50/100) = 120 + 60 = 180 birim olur.\n4) Son durumda %40 indirim yapılırsa harçlığın %60'ı kalır: 180 × (60/100) = 108 birim olur.\n5) Başlangıçtaki 100 birimlik harçlık 108 birime çıktığı için net %8 zam yapılmıştır."
+  },
+  {
+    "id": "mat_13_3d_076",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Maliyet fiyatı üzerinden %40 kârla satılan bir ürüne 200 ₺ indirim yapıldığında %10 zarar ediliyor.\n\nBuna göre, bu ürünün maliyet fiyatı kaç ₺'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 320",
+      "B) 360",
+      "C) 400",
+      "D) 450",
+      "E) 500"
+    ],
+    "cevap": "C) 400",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ürünün maliyet fiyatına 100x ₺ diyelim.\n2) %40 kârlı satış fiyatı: 100x + 40x = 140x ₺ olur.\n3) %10 zararlı satış fiyatı ise: 100x – 10x = 90x ₺ olur.\n4) Kârlı satış fiyatından 200 ₺ indirim yapıldığında zararlı satış fiyatına ulaşıldığı için: 140x – 200 = 90x.\n5) Buradan 50x = 200 ve x = 4 bulunur. Maliyet fiyatı 100x = 100 × 4 = 400 ₺'dir."
+  },
+  {
+    "id": "mat_13_3d_077",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir belediye, temizlik işçisi alımı için üç günlük başvuru süresi vermiştir.\n• 1. gün 1200 kişi başvurmuştur ve bunların %40'ı erkektir.\n• 2. gün 600 kişi başvurmuştur ve bunların %20'si kadındır.\n• 3. gün başvuranların %60'ı kadındır.\n\nÜç günlük başvuru süresince işe başvuran kadın ve erkek sayısı birbirine eşit olduğuna göre, 3. gün işe başvuran toplam kişi sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 300",
+      "B) 400",
+      "C) 600",
+      "D) 800",
+      "E) 1000"
+    ],
+    "cevap": "C) 600",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1. gün başvuran 1200 kişinin %40'ı erkek ise: 1200 × 40/100 = 480 erkek, kalan 1200 – 480 = 720 kişi kadındır.\n2) 2. gün başvuran 600 kişinin %20'si kadın ise: 600 × 20/100 = 120 kadın, kalan 600 – 120 = 480 kişi erkektir.\n3) İlk iki gün sonunda toplam kadın sayısı 720 + 120 = 840, toplam erkek sayısı 480 + 480 = 960 olur.\n4) 3. gün başvuran toplam kişi sayısına 10x diyelim. Bunların %60'ı yani 6x'i kadın, %40'ı yani 4x'i erkektir.\n5) Üç gün sonunda kadın ve erkek sayıları eşit olacağından: 840 + 6x = 960 + 4x → 2x = 120 → x = 60 bulunur.\n6) 3. gün başvuran toplam kişi sayısı 10x = 10 × 60 = 600'dür."
+  },
+  {
+    "id": "mat_13_3d_078",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir balodaki davetlilerin %60'ı kadındır. Balodan kadınların %20'si, erkeklerin bir kısmı ayrıldığında baloda 360 kişi kalmıştır.\nSon durumda balodaki kadın sayısı erkek sayısından 120 fazladır.\n\nBuna göre, başlangıçta baloda kaç kişi vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 900",
+      "B) 800",
+      "C) 600",
+      "D) 500",
+      "E) 400"
+    ],
+    "cevap": "D) 500",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Son durumda baloda kalan kadın sayısına K, erkek sayısına E diyelim. K + E = 360 ve K – E = 120'dir.\n2) Bu iki denklemi taraf tarafa toplarsak: 2K = 480 → K = 240 kadın kalmıştır (erkek sayısı ise 120'dir).\n3) Başlangıçtaki kadınların %20'si ayrıldığına göre kalan 240 kadın, başlangıçtaki kadınların %80'idir.\n4) Başlangıçtaki kadın sayısına W dersek: W × (80/100) = 240 → W = 300 olur.\n5) Başlangıçta tüm davetlilerin %60'ı kadın olduğundan toplam davetli sayısına T dersek: T × (60/100) = 300 → T = 500 kişi bulunur."
+  },
+  {
+    "id": "mat_13_3d_079",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Bir yatırımcı hesabındaki paranın bir kısmıyla dolar, kalan kısmıyla riyal alıyor. Yatırımcı bir süre sonra dolarları %20 kâr elde ederek 300 ₺'ye, riyalleri ise %20 zarar ederek 400 ₺'ye satıyor.\n\nBuna göre, başlangıçta yatırımcının hesabında bulunan para kaç ₺'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 500",
+      "B) 600",
+      "C) 700",
+      "D) 750",
+      "E) 800"
+    ],
+    "cevap": "D) 750",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Dolara yatırılan paraya D ₺ diyelim. %20 kârla satıldığında satış tutarı maliyetin %120'si olur: D × (120/100) = 300 → D = 300 ÷ 1,2 = 250 ₺.\n2) Riyale yatırılan paraya R ₺ diyelim. %20 zararla satıldığında satış tutarı maliyetin %80'i olur: R × (80/100) = 400 → R = 400 ÷ 0,8 = 500 ₺.\n3) Başlangıçta yatırımcının hesabındaki toplam para: D + R = 250 + 500 = 750 ₺'dir."
+  },
+  {
+    "id": "mat_13_3d_080",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Huriye ve Tuğba soru çözmekte ve çözdükleri soru başına puan kazanmaktadırlar.\nAynı sürede Tuğba'nın çözdüğü soru sayısı, Huriye'nin çözdüğü soru sayısından %30 fazladır.\nTuğba'nın soru başına kazandığı puan, Huriye'nin soru başına kazandığı puandan %10 eksiktir.\n\nBuna göre, aynı sürede Tuğba'nın kazandığı puan, Huriye'nin kazandığı puandan yüzde kaç fazladır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 12",
+      "C) 15",
+      "D) 17",
+      "E) 20"
+    ],
+    "cevap": "D) 17",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Oran sorulduğu için kolaylık sağlaması adına Huriye'nin 10 soru çözdüğünü ve soru başına 10 puan aldığını kabul edelim.\n2) Bu durumda Huriye'nin kazandığı toplam puan: 10 × 10 = 100 olur.\n3) Tuğba'nın çözdüğü soru sayısı %30 fazla olduğundan: 10 + (10 × 30/100) = 13 soru çözmüştür.\n4) Tuğba'nın soru başına aldığı puan %10 eksik olduğundan: 10 – (10 × 10/100) = 9 puan almaktadır.\n5) Tuğba'nın kazandığı toplam puan: 13 × 9 = 117 olur. Huriye'nin 100 puanına göre 117 – 100 = 17 yani %17 fazladır."
+  },
+  {
+    "id": "mat_13_3d_081",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir köylü dağda gezerken 22 kg madımak, 20 kg böğürtlen ve 40 kg kuşburnu toplamıştır.\n• Böğürtlen, kuşburnundan %20 daha pahalı; kuşburnu, madımaktan %25 daha pahalı olarak satılmıştır.\n• Topladığı ürünlerin tamamını belirlediği fiyattan satarak 2448 ₺ gelir elde etmiştir.\n\nBuna göre, kuşburnunun kg satış fiyatı kaç ₺'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 15",
+      "B) 20",
+      "C) 25",
+      "D) 30",
+      "E) 36"
+    ],
+    "cevap": "D) 30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kesirli sayılarla uğraşmamak için madımağın kilogram fiyatına 4x ₺ diyelim.\n2) Kuşburnu madımaktan %25 daha pahalı olduğundan kg fiyatı: 4x + (4x × 25/100) = 5x ₺ olur.\n3) Böğürtlen kuşburnundan %20 daha pahalı olduğundan kg fiyatı: 5x + (5x × 20/100) = 6x ₺ olur.\n4) Toplam geliri hesaplayalım: (22 × 4x) + (20 × 6x) + (40 × 5x) = 88x + 120x + 200x = 408x ₺.\n5) Toplam gelir 2448 ₺ olduğuna göre: 408x = 2448 → x = 6 bulunur.\n6) Kuşburnunun kilogram satış fiyatı 5x = 5 × 6 = 30 ₺'dir."
+  },
+  {
+    "id": "mat_13_3d_082",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Nişan töreninde ikram edilecek soğuk ve sıcak içecekler için bir organizasyon firması ile anlaşan Adnan, davetlilerin; %52'si ile %60'ı arasındaki bir kısmın soğuk, %67'si ile %72'si arasındaki bir kısmın sıcak içecek alacağını ve en fazla %4'ünün hiçbir içecek almayacağını tahmin ettiğini belirterek firmaya gerekli hazırlıkları yapmalarını söyler.\n\nAdnan'ın tahminine göre, hem soğuk bir içecek hem de sıcak bir içecek alacak olan davetlilerin sayısının toplam davetli sayısına oranı hangi iki yüzdelik değer arasındadır?",
+    "gorsel": null,
+    "siklar": [
+      "A) %15 – %24",
+      "B) %16 – %33",
+      "C) %19 – %36",
+      "D) %22 – %30",
+      "E) %24 – %29"
+    ],
+    "cevap": "C) %19 – %36",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplam davetli sayısını 100 kabul edelim. Soğuk içecek alanlar S (%52 ≤ S ≤ %60), sıcak içecek alanlar C (%67 ≤ C ≤ %72) ve hiçbir içecek almayanlar H (0 ≤ H ≤ 4) olsun.\n2) Küme formülüne göre en az bir içecek alanların oranı: S ∪ C = 100 – H olup 96 ≤ S ∪ C ≤ 100 aralığındadır.\n3) Her iki içeceği de alanların oranı: S ∩ C = S + C – (S ∪ C) bağıntısıyla bulunur.\n4) Kesişimin en küçük değeri için S ve C en küçük, (S ∪ C) en büyük seçilir: En az = 52 + 67 – 100 = 19 (%19).\n5) Kesişimin en büyük değeri için S ve C en büyük, (S ∪ C) en küçük seçilir: En çok = 60 + 72 – 96 = 132 – 96 = 36 (%36).\n6) Dolayısıyla oran %19 – %36 arasındadır."
+  },
+  {
+    "id": "mat_13_3d_083",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir boyacı %50'si beyaz, %40'ı kırmızı ve %10'u sarı renkli boyadan oluşan ellişer gramlık boya topları yapmaktadır.\nBu boyacının elinde 650 gram beyaz, 540 gram kırmızı ve 115 gram sarı renkli boya bulunmaktadır.\n\nBuna göre, boyacı en az kaç gram boya satın alırsa hiç boya artmadan boya topları yapabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 15",
+      "B) 30",
+      "C) 32",
+      "D) 35",
+      "E) 45"
+    ],
+    "cevap": "E) 45",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her bir 50 gramlık boya topu için gereken boya miktarlarını bulalım:\n   - Beyaz: 50 × 50/100 = 25 gram\n   - Kırmızı: 50 × 40/100 = 20 gram\n   - Sarı: 50 × 10/100 = 5 gram\n2) Boyacının elindeki boyaları hiç artırmadan kullanabilmesi için yapacağı top sayısı n olmak üzere elindeki her renkten boyadan az olmayan tam top miktarı oluşturmalıdır:\n   - Beyaz için: 25n ≥ 650 → n ≥ 26\n   - Kırmızı için: 20n ≥ 540 → n ≥ 27\n   - Sarı için: 5n ≥ 115 → n ≥ 23\n3) Üç eşitsizliği de sağlayan en küçük tam sayı n = 27 toptur.\n4) 27 top için gereken boya miktarları: 27 × 25 = 675 gram beyaz, 27 × 20 = 540 gram kırmızı, 27 × 5 = 135 gram sarı olur.\n5) Satın alınması gereken en az boya miktarı: (675 – 650) + (540 – 540) + (135 – 115) = 25 + 0 + 20 = 45 gramdır."
+  },
+  {
+    "id": "mat_13_3d_084",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Bir malın alış fiyatının 3 katı, satış fiyatının 5/2'sine eşittir.\nBuna göre, bu mal % kaç kârla satılmaktadır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 25",
+      "C) 30",
+      "D) 35",
+      "E) 40"
+    ],
+    "cevap": "A) 20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Malın alış fiyatına A, satış fiyatına S diyelim.\n2) Verilen eşitlik: 3 · A = (5/2) · S → 6A = 5S olur.\n3) A = 5k ve S = 6k seçebiliriz.\n4) Kâr miktarı = S - A = 6k - 5k = k olur.\n5) Kâr yüzdesi = (k ÷ 5k) × 100 = %20 bulunur."
+  },
+  {
+    "id": "mat_13_3d_085",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Bir manavda bulunan armutların kilogram fiyatının %14'ü, elmaların kilogram fiyatının %10'una eşittir.\nBuna göre, elmaların kilogram fiyatının %15'i armutların kilogram fiyatının yüzde kaçıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 21",
+      "C) 24",
+      "D) 28",
+      "E) 30"
+    ],
+    "cevap": "B) 21",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Armudun kilogram fiyatına A, elmanın kilogram fiyatına E diyelim.\n2) A × (14/100) = E × (10/100) → 14A = 10E → 7A = 5E olur.\n3) Buradan A = 5k ve E = 7k seçelim.\n4) Elmanın kilogram fiyatının %15'i = 7k × (15/100) = 105k/100 olur.\n5) Bu değerin armut fiyatına oranı = (105k/100) ÷ 5k = 21/100 = %21 bulunur."
+  },
+  {
+    "id": "mat_13_3d_086",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir banka zamanında ödenmeyen kredi kartı borçları için ödenmeyen borç kısmına aylık %25 gecikme faizi uygulamaktadır.\nHer ay sonunda kredi kartına olan borcunun %60'ını ödeyen müşteri ilk üç ayda sırasıyla 200 ₺, 500 ₺ ve 1000 ₺'lik harcama yapmıştır.\nBuna göre, müşteri üçüncü ayın sonunda bankaya kaç ₺ para öder?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1000",
+      "B) 950",
+      "C) 920",
+      "D) 840",
+      "E) 780"
+    ],
+    "cevap": "E) 780",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1. ay: Borç 200 ₺. Ay sonunda %60'ı (120 ₺) ödenir, 80 ₺ kalır. Kalan borca %25 faiz uygulanır: 80 + 80 × (25/100) = 100 ₺ 2. aya devreder.\n2) 2. ay: Yeni harcamayla borç 100 + 500 = 600 ₺ olur. Ay sonunda %60'ı (360 ₺) ödenir, 240 ₺ kalır. %25 faizle: 240 + 240 × (25/100) = 300 ₺ 3. aya devreder.\n3) 3. ay: Yeni harcamayla borç 300 + 1000 = 1300 ₺ olur.\n4) 3. ayın sonunda borcun %60'ı ödenir: 1300 × (60/100) = 780 ₺."
+  },
+  {
+    "id": "mat_13_3d_087",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Satış fiyatı üzerinden %10 indirimle satılan bir ürünün kârı %20 azalmıştır.\nBuna göre, indirimden önce bu üründen % kaç kâr elde edilmekteydi?",
+    "gorsel": null,
+    "siklar": [
+      "A) 60",
+      "B) 70",
+      "C) 80",
+      "D) 90",
+      "E) 100"
+    ],
+    "cevap": "E) 100",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ürünün alış fiyatına A, satış fiyatına S, ilk kârına K diyelim (K = S - A).\n2) Satış fiyatından %10 indirim yapıldığında fiyattaki azalma S/10 olur ve bu azalma doğrudan kârdan düşer.\n3) Kârdaki azalma K'nın %20'si olduğuna göre: S/10 = K × (20/100) = K/5 → S = 2K olur.\n4) K = S - A olduğundan K = 2K - A → A = K bulunur.\n5) Alış fiyatı kâra eşit olduğu için indirimden önceki kâr oranı = (K ÷ A) × 100 = %100'dür."
+  },
+  {
+    "id": "mat_13_3d_088",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Bir otomobil firması araçlarında %20 sene sonu indirimi uyguladığında bir ayda satılan araç sayısı %60 artmaktadır.\nBuna göre, firmanın kasasına giren bir aylık para miktarı yüzde kaç artmaktadır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 28",
+      "B) 26",
+      "C) 24",
+      "D) 22",
+      "E) 20"
+    ],
+    "cevap": "A) 28",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçta bir aracın fiyatı 10 ₺ ve bir ayda satılan araç sayısı 10 adet olsun. Kasaya giren para = 10 × 10 = 100 ₺ olur.\n2) %20 indirimle aracın yeni fiyatı = 10 - 10 × (20/100) = 8 ₺ olur.\n3) %60 artışla yeni satış adedi = 10 + 10 × (60/100) = 16 adet olur.\n4) Yeni durumda kasaya giren para = 8 × 16 = 128 ₺ olur.\n5) 100 ₺'den 128 ₺'ye çıktığı için artış oranı %28'dir."
+  },
+  {
+    "id": "mat_13_3d_089",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir sütçünün aldığı bir miktar süt taşıma esnasında %25 oranında dökülmüştür. Sütçü eksilen sütü tamamlamak için süte, kalan sütün %20'si kadar su ilave etmiş ve sütü aldığı fiyatın %50 fazlasına satmıştır.\nBuna göre, suya para ödemeyen sütçünün kârı yüzde kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 25",
+      "C) 30",
+      "D) 35",
+      "E) 40"
+    ],
+    "cevap": "D) 35",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sütçü başlangıçta litresi 10 ₺'den 100 litre süt almış olsun. Toplam maliyet = 100 × 10 = 1000 ₺.\n2) Sütün %25'i dökülünce kalan süt = 100 - 25 = 75 litre olur.\n3) Kalan sütün %20'si kadar su eklenir: 75 × (20/100) = 15 litre su ilave edilir. Satılacak karışım = 75 + 15 = 90 litre olur.\n4) Aldığı fiyatın %50 fazlası = 10 + 5 = 15 ₺/litre satış fiyatı belirlenir.\n5) Toplam satış geliri = 90 × 15 = 1350 ₺.\n6) Kâr = 1350 - 1000 = 350 ₺ olduğundan kâr oranı = (350 ÷ 1000) × 100 = %35 bulunur."
+  },
+  {
+    "id": "mat_13_3d_090",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir kuruyemişçi, satın aldığı bir torba kuruyemişi tanesi 10 kuruş olan poşetlere koyarak satmaktadır.\nKuruyemişin tamamı, eşit ağırlıkta 10 poşete konulup her bir poşet 5 ₺'den satılır ise tüm satıştan 29 ₺ kâr elde etmektedir.\nBuna göre, kuruyemişin tamamı eşit ağırlıkta 30 poşete konulup her bir poşet 4 ₺'den satılırsa tüm satıştan kaç ₺ kâr elde edilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 97",
+      "B) 99",
+      "C) 102",
+      "D) 103",
+      "E) 104"
+    ],
+    "cevap": "A) 97",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kuruyemişin alış maliyetine M diyelim. 1 poşet maliyeti 10 kuruş = 0,1 ₺'dir.\n2) İlk durumda 10 poşet kullanıldığı için poşet maliyeti = 10 × 0,1 = 1 ₺, toplam satış geliri = 10 × 5 = 50 ₺ olur.\n3) Kâr = Gelir - Maliyet → 29 = 50 - (M + 1) → M + 1 = 21 → M = 20 ₺ bulunur.\n4) İkinci durumda 30 poşet kullanıldığı için poşet maliyeti = 30 × 0,1 = 3 ₺, toplam maliyet = 20 + 3 = 23 ₺ olur.\n5) İkinci satış geliri = 30 × 4 = 120 ₺ olduğundan kâr = 120 - 23 = 97 ₺ bulunur."
+  },
+  {
+    "id": "mat_13_3d_091",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir manav bir miktar kavunu %20 kâr ile satıyor. Manav, kavunların tamamını sattıktan sonra terazinin, kavunların ağırlığını olduğundan %40 oranında fazla gösterdiğini fark ediyor.\nBuna göre, manavın gerçek kârı yüzde kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 72",
+      "B) 70",
+      "C) 68",
+      "D) 64",
+      "E) 60"
+    ],
+    "cevap": "C) 68",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Manav kilogramı 10 ₺'den 10 kg kavun almış olsun. Toplam maliyet = 10 × 10 = 100 ₺.\n2) %20 kârla kilogram satış fiyatı = 10 + 10 × (20/100) = 12 ₺ olur.\n3) Terazi ağırlığı %40 fazla gösterdiği için 10 kg kavunu 10 + 10 × (40/100) = 14 kg olarak tartar.\n4) Toplam satış geliri = 14 × 12 = 168 ₺ olur.\n5) 100 ₺ maliyetten 168 ₺ gelir elde edildiği için gerçek kâr = %68 bulunur."
+  },
+  {
+    "id": "mat_13_3d_092",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir kovada bulunan mandalların %20'si kırmızı, %25'i sarı, %10'u mavi, geriye kalan mandallar beyazdır.\n• Kırmızı ve mavi mandalların sayısının aritmetik ortalaması, sarı ve beyaz mandalların sayısının aritmetik ortalamasından 40 eksiktir.\n• Bu kovaya 30 kırmızı ve 20 beyaz mandal daha ekleniyor.\nBuna göre, son durumda kovada bulunan mandalların yüzde kaçı sarıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 15",
+      "C) 18",
+      "D) 20",
+      "E) 25"
+    ],
+    "cevap": "D) 20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçtaki toplam mandal sayısına 100x diyelim. Kırmızı = 20x, sarı = 25x, mavi = 10x ve beyaz = 100x - (20x + 25x + 10x) = 45x olur.\n2) Kırmızı ve mavi mandalların ortalaması = (20x + 10x) ÷ 2 = 15x.\n3) Sarı ve beyaz mandalların ortalaması = (25x + 45x) ÷ 2 = 35x.\n4) Verilen farka göre 35x - 15x = 40 → 20x = 40 → x = 2 bulunur.\n5) Başlangıçta toplam 200 mandal ve 50 sarı mandal vardır. Kovaya 30 kırmızı + 20 beyaz eklenince toplam mandal sayısı = 200 + 50 = 250 olur, sarı sayısı 50 olarak kalır.\n6) Son durumda sarı mandal yüzdesi = (50 ÷ 250) × 100 = %20 bulunur."
+  },
+  {
+    "id": "mat_13_3d_093",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Markete mum almak için giden bir adam A ve B marka iki kutu mumdan birini satın alacaktır.\n• A markalı kutuda 12 mum vardır ve mumların bir tanesinin ömrü 8 saattir.\n• B markalı kutuda 16 mum vardır ve mumların bir tanesinin ömrü 5 saattir.\nA markalı kutunun fiyatı 24 ₺, B markalı kutunun fiyatı 15 ₺ olduğuna göre, A markalı bir kutu mum alan bu adam B markasına göre % kaç zarar etmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 12",
+      "C) 15",
+      "D) 20",
+      "E) 25"
+    ],
+    "cevap": "E) 25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A markalı kutunun toplam yanma süresi = 12 × 8 = 96 saattir. Fiyatı 24 ₺'dir.\n2) B markalı kutunun toplam yanma süresi = 16 × 5 = 80 saattir. Fiyatı 15 ₺'dir.\n3) Aynı para olan 24 ₺ ile B markasından ne kadar yanma süresi alınabileceğini bulalım: 80 saat 15 ₺ ise, 24 ₺ ile (24 × 80) ÷ 15 = 128 saatlik mum alınabilirdi.\n4) Adam 24 ₺ verip B markası yerine A markası alarak 128 saat yerine 96 saatlik mum almış, yani 128 - 96 = 32 saatlik kayba uğramıştır.\n5) Zarar yüzdesi = (32 ÷ 128) × 100 = %25 bulunur. (Aynı şekilde 96 saatlik mum B markasından 18 ₺'ye alınabileceği için ödenen 24 ₺'nin 6 ₺'si yani %25'i zarardır.)"
+  },
+  {
+    "id": "mat_13_3d_094",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Aynı tür ürünün aynı fiyata satıldığı bir giyim mağazasında bulunan kazak, pantolon ve gömlekler ile ilgili aşağıdaki bilgiler veriliyor:\n• Bir gömleğin maliyet fiyatı bir kazağın maliyet fiyatının %80'idir.\n• Bir kazağın maliyet fiyatı bir pantolonun maliyet fiyatının %60 fazlasıdır.\n• Kazaklar %20 kâr ile, gömlekler %25 kâr ile satılmaktadır.\nBir kazak ile bir gömleğin satış fiyatlarının toplamı 704 ₺ olduğuna göre, pantolonun maliyet fiyatı kaç ₺'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 150",
+      "B) 180",
+      "C) 200",
+      "D) 250",
+      "E) 300"
+    ],
+    "cevap": "C) 200",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Pantolonun maliyet fiyatına 100x diyelim.\n2) Kazağın maliyeti pantolonun %60 fazlası olduğuna göre: 100x + 60x = 160x olur.\n3) Gömleğin maliyeti kazağın %80'i olduğuna göre: 160x × (80/100) = 128x olur.\n4) Kazağın %20 kârlı satış fiyatı = 160x × (120/100) = 192x.\n5) Gömleğin %25 kârlı satış fiyatı = 128x × (125/100) = 160x.\n6) İkisinin satış toplamı: 192x + 160x = 352x = 704 → x = 2 bulunur.\n7) Pantolonun maliyet fiyatı = 100x = 100 × 2 = 200 ₺'dir."
+  },
+  {
+    "id": "mat_13_3d_095",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "100 gram un ile 20 gram sudan homojen bir karışım elde ediliyor.\nBuna göre, karışımın 1 gramında kaç gram un bulunur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/8",
+      "B) 1/6",
+      "C) 1/3",
+      "D) 4/5",
+      "E) 5/6"
+    ],
+    "cevap": "E) 5/6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplam karışım miktarını bulalım: 100 g un + 20 g su = 120 g karışım.\n2) Karışımın 1 gramındaki un miktarı, un miktarının toplam karışım miktarına oranıdır.\n3) 100 / 120 = 5/6 gram un bulunur."
+  },
+  {
+    "id": "mat_13_3d_096",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "A kg su ve B kg un karıştırılıyor.\nBuna göre, karışımın ağırlıkça yüzde kaçı undur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 100/(A + B)",
+      "B) (A·B)/(A + B)",
+      "C) 100A/(A + B)",
+      "D) 100B/(A + B)",
+      "E) (A + B)/100"
+    ],
+    "cevap": "D) 100B/(A + B)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplam karışım ağırlığı A + B kg'dır.\n2) Karışımdaki un miktarı B kg olduğundan un oranı B/(A + B) olur.\n3) Yüzde olarak ifade etmek için 100 ile çarparız: 100B/(A + B)."
+  },
+  {
+    "id": "mat_13_3d_097",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Şeker oranı %40 olan 40 litre şekerli su ile su oranı %30 olan 10 litre şekerli su karıştırılıyor.\nBuna göre, oluşan karışımın su yüzdesi kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 38",
+      "B) 45",
+      "C) 50",
+      "D) 52",
+      "E) 54"
+    ],
+    "cevap": "E) 54",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk karışımda şeker oranı %40 ise su oranı %60'tır. 40 litrenin %60'ı = 40 × 60/100 = 24 litre sudur.\n2) İkinci karışımda su oranı %30'dur. 10 litrenin %30'u = 10 × 30/100 = 3 litre sudur.\n3) Toplam su miktarı: 24 + 3 = 27 litre, toplam karışım: 40 + 10 = 50 litredir.\n4) Son karışımın su yüzdesi: (27 / 50) × 100 = 54 bulunur."
+  },
+  {
+    "id": "mat_13_3d_098",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Tuz oranları %40 ve %60 olan tuzlu su karışımları, tuz oranlarıyla ters orantılı miktarda karıştırılıyor.\nBuna göre, oluşan karışımın tuz oranı yüzde kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 58",
+      "B) 56",
+      "C) 50",
+      "D) 48",
+      "E) 36"
+    ],
+    "cevap": "D) 48",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tuz oranları 40 ve 60 ile ters orantılı miktarlar alalım: 40·m₁ = 60·m₂ = 120k dersek m₁ = 3k, m₂ = 2k olur.\n2) Toplam tuz miktarı: 3k × (40/100) + 2k × (60/100) = 1,2k + 1,2k = 2,4k olur.\n3) Toplam karışım miktarı: 3k + 2k = 5k'dır.\n4) Yeni tuz oranı: (2,4k / 5k) × 100 = 48 olarak bulunur."
+  },
+  {
+    "id": "mat_13_3d_099",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "50 litre şekerli su karışımından 10 litre su buharlaştırıldığında şeker yüzdesi 13 artmaktadır.\nBuna göre, başlangıçta bu karışımda kaç litre şeker vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 34",
+      "B) 32",
+      "C) 30",
+      "D) 26",
+      "E) 24"
+    ],
+    "cevap": "D) 26",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçtaki şeker miktarı x litre olsun. Başlangıçtaki şeker yüzdesi: (x/50) × 100 = 2x olur.\n2) 10 litre su buharlaştırıldığında karışım 40 litreye düşer, şeker miktarı x olarak kalır. Yeni şeker yüzdesi: (x/40) × 100 = 2,5x olur.\n3) Yüzde 13 arttığına göre: 2,5x - 2x = 13 ⇒ 0,5x = 13 ⇒ x = 26 litre şeker vardır."
+  },
+  {
+    "id": "mat_13_3d_100",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Ağırlıkça %30'u şeker olan şekerli su karışımının %20'si dökülüyor. Daha sonra karışıma dökülen miktarda ağırlıkça %40'ı su olan bir karışım ekleniyor.\nBuna göre, son durumda karışımın su oranı yüzde kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 63",
+      "B) 64",
+      "C) 65",
+      "D) 66",
+      "E) 67"
+    ],
+    "cevap": "B) 64",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçtaki karışım 100 gram olsun. %20'si (20 gram) dökülünce 80 gram karışım kalır.\n2) Kalan 80 gramlık karışımın da %30'u şeker, %70'i sudur. Kalan su miktarı: 80 × 70/100 = 56 gramdır.\n3) Dökülen miktar kadar (20 gram) ve %40'ı su olan yeni karışım ekleniyor. Eklenen su: 20 × 40/100 = 8 gramdır.\n4) Son durumda 100 gramlık karışımda 56 + 8 = 64 gram su bulunur, yani su oranı %64'tür."
+  },
+  {
+    "id": "mat_13_3d_101",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "A kabındaki karışımın %36'sı, B kabındaki karışımın %24'ü şekerdir. A kabındaki karışımın 1/5'i ile B kabındaki karışımın 1/15'i karıştırılarak yeni bir karışım elde ediliyor.\nOluşan yeni karışımın %30'u şeker olduğuna göre, ilk durumda A kabında bulunan şeker miktarının, B kabında bulunan şeker miktarına oranı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3",
+      "B) 5/2",
+      "C) 2",
+      "D) 3/2",
+      "E) 1/2"
+    ],
+    "cevap": "E) 1/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk durumda A kabında 5a, B kabında 15b gram karışım olsun. A'dan a gram (%36 şeker), B'den b gram (%24 şeker) alınır.\n2) Yeni karışımın şeker yüzdesi 30, 36 ile 24'ün tam ortasındadır: (36a + 24b) / (a + b) = 30 ⇒ 6a = 6b ⇒ a = b.\n3) O hâlde başlangıçta A'da 5a, B'de 15a gram karışım vardır.\n4) A'daki şeker miktarı 5a × 36/100 = 1,8a; B'deki şeker miktarı 15a × 24/100 = 3,6a olur. Oran: 1,8a / 3,6a = 1/2 bulunur."
+  },
+  {
+    "id": "mat_13_3d_102",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Lehim, %40 kurşun ve %60 kalaydan oluşur.\nPirinç, %60 bakır ve %40 çinkodan oluşur.\nBronz, %70 bakır ve %30 kalaydan oluşur.\nBuna göre, %20'si lehim, %50'si pirinç ve %30'u bronz olan bir karışımın yüzde kaçı kalaydır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 17",
+      "B) 20",
+      "C) 21",
+      "D) 24",
+      "E) 30"
+    ],
+    "cevap": "C) 21",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplam karışım 100 gram olsun: 20 g lehim, 50 g pirinç ve 30 g bronz içerir.\n2) Her bileşendeki kalay miktarını hesaplayalım:\n   - Lehimden gelen kalay: 20 × 60/100 = 12 g\n   - Pirinçte kalay yoktur: 0 g\n   - Bronzdan gelen kalay: 30 × 30/100 = 9 g\n3) Toplam kalay: 12 + 0 + 9 = 21 g olduğundan karışımın %21'i kalaydır."
+  },
+  {
+    "id": "mat_13_3d_103",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Ağırlıkça %30'u tuz olan tuzlu su karışımının önce %30'u kullanılıyor, sonra da kalanın %20'si kullanılıp karışıma kalan miktarın %25'i kadar saf su ekleniyor.\nBuna göre, son durumda karışımın yüzde kaçı tuz olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 15",
+      "C) 18",
+      "D) 20",
+      "E) 24"
+    ],
+    "cevap": "E) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçtaki karışım 100 gram olsun. Önce %30'u kullanılınca 70 gram kalır.\n2) Kalan 70 gramın %20'si (14 gram) kullanılınca 70 - 14 = 56 gram kalır. Bu 56 gramın hâlâ %30'u tuzdur: 56 × 30/100 = 16,8 gram tuz.\n3) Kalan miktarın %25'i kadar (56 × 25/100 = 14 gram) saf su eklenir. Yeni toplam ağırlık 56 + 14 = 70 gram olur.\n4) Son tuz yüzdesi: (16,8 / 70) × 100 = 24 bulunur."
+  },
+  {
+    "id": "mat_13_3d_104",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "%60'ı alkol olan alkol su karışımına karışımın içindeki alkol miktarının 8 katı kadar su, içindeki su miktarının 3 katı kadar alkol ilave ediliyor.\nBuna göre, yeni karışımın alkol oranı yüzde kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 110/7",
+      "B) 120/7",
+      "C) 130/7",
+      "D) 150/7",
+      "E) 180/7"
+    ],
+    "cevap": "E) 180/7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçtaki karışım 100 gram olsun: 60 g alkol, 40 g su vardır.\n2) Alkol miktarının 8 katı kadar su eklenir: 8 × 60 = 480 g su.\n3) Su miktarının 3 katı kadar alkol eklenir: 3 × 40 = 120 g alkol.\n4) Son durumda toplam alkol = 60 + 120 = 180 g, toplam karışım = 100 + 480 + 120 = 700 g olur.\n5) Alkol oranı: (180 / 700) × 100 = 180/7 olarak bulunur."
+  },
+  {
+    "id": "mat_13_3d_105",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "%40'ı şeker olan bir şekerli su karışımı ile bu karışımla aynı miktarda olan başka bir şekerli su karışımı karıştırılıyor.\nSon durumda karışımda bulunan şeker ve su miktarları birbirine eşit olduğuna göre, sonradan ilave edilen karışımın şeker oranı yüzde kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 25",
+      "C) 40",
+      "D) 50",
+      "E) 60"
+    ],
+    "cevap": "E) 60",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Son durumda şeker ve su miktarları eşit olduğuna göre oluşan karışımın şeker oranı %50'dir.\n2) İki karışım eşit miktarda karıştırıldığından yeni şeker yüzdesi iki yüzdesinin aritmetik ortalamasıdır.\n3) Sonradan ilave edilen karışımın şeker oranı %x olsun: (40 + x) / 2 = 50 ⇒ 40 + x = 100 ⇒ x = 60 bulunur."
+  },
+  {
+    "id": "mat_13_3d_106",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "%20'si şeker olan 3x gramlık bir şekerli su karışımına x + 4 gram saf su ilave edilirse karışımdaki şeker oranı %12'ye düşmektedir.\nBuna göre, ilk durumdaki karışımın şeker oranını %36'ya çıkarmak için kaç gram saf şeker eklenmelidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk durumda 3x gram karışımdaki şeker miktarı: 3x × 20/100 = 0,6x gramdır.\n2) x + 4 gram saf su eklenince toplam kütle 4x + 4 olur ve şeker oranı %12'ye düşer: 0,6x / (4x + 4) = 12/100 ⇒ 60x = 48x + 48 ⇒ 12x = 48 ⇒ x = 4.\n3) İlk karışım 3·4 = 12 gramdır ve 12 × 20/100 = 2,4 gram şeker içerir.\n4) Şeker oranını %36'ya çıkarmak için y gram saf şeker eklensin: (2,4 + y) / (12 + y) = 36/100 = 9/25 ⇒ 60 + 25y = 108 + 9y ⇒ 16y = 48 ⇒ y = 3 gram eklenmelidir."
+  },
+  {
+    "id": "mat_13_3d_107",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Şeker oranı %a olan 60 gram şekerli su karışımının içerisine bir küp şeker atılıyor.\nx saniye ve y karışıma karışan şeker miktarı olmak üzere, küp şekerin karışıma karışan miktarı (gram) y = 2x + 4 bağıntısı ile veriliyor.\nKüp şekerin karışım içerisine atılmasından 8 saniye sonra karışımın şeker oranı %43 olduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 16",
+      "C) 20",
+      "D) 24",
+      "E) 30"
+    ],
+    "cevap": "D) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 8 saniye sonra (x = 8) karışıma karışan şeker miktarı: y = 2·8 + 4 = 20 gramdır.\n2) Başlangıçtaki şeker miktarı: 60 × a/100 = 0,6a gramdır.\n3) Son durumda toplam karışım 60 + 20 = 80 gram, toplam şeker 0,6a + 20 gram olur ve oran %43'tür.\n4) (0,6a + 20) / 80 = 43/100 ⇒ 0,6a + 20 = 80 × 0,43 = 34,4 ⇒ 0,6a = 14,4 ⇒ a = 24 bulunur."
+  },
+  {
+    "id": "mat_13_3d_108",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Ağırlıkça %36'sı şeker olan şekerli su karışımının 1/6'sı alındığında kalan karışımın Şeker / Su oranı kaç olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9/16",
+      "B) 1/2",
+      "C) 8/15",
+      "D) 2/3",
+      "E) 1/8"
+    ],
+    "cevap": "A) 9/16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Homojen bir karışımdan belli bir miktar (1/6'sı) alındığında kalan karışımın şeker ve su yüzdeleri değişmez.\n2) Kalan karışımın da %36'sı şeker, %100 - %36 = %64'ü sudur.\n3) Şeker / Su oranı = 36 / 64 = 9/16 bulunur."
+  },
+  {
+    "id": "mat_13_3d_109",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Ağırlıkça %20'si şeker olan 20 kg'lık şekerli su karışımına 4 kg şeker ilave edildiğinde yeni karışımın Su / Şeker oranı kaç olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/3",
+      "B) 1/2",
+      "C) 1",
+      "D) 2",
+      "E) 3"
+    ],
+    "cevap": "D) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçtaki şeker miktarı = 20 × (20/100) = 4 kg'dır.\n2) Başlangıçtaki su miktarı = 20 - 4 = 16 kg'dır.\n3) Karışıma 4 kg şeker ilave edildiğinde yeni şeker miktarı 4 + 4 = 8 kg olur, su miktarı 16 kg olarak kalır.\n4) Yeni karışımın Su / Şeker oranı = 16 / 8 = 2 bulunur."
+  },
+  {
+    "id": "mat_13_3d_110",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "%30'u tuz olan bir tuzlu su karışımının %20'si buharlaştırılıyor. Yeni karışımın tuz oranının %60 olması için karışıma ilk karışımın yüzde kaçı kadar saf tuz eklenmelidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 30",
+      "B) 35",
+      "C) 40",
+      "D) 45",
+      "E) 50"
+    ],
+    "cevap": "D) 45",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk karışım 100 gram olsun. Bu durumda 30 gram tuz ve 70 gram su vardır.\n2) Karışımın %20'si (20 gram su) buharlaştırıldığında karışım 80 grama düşer; tuz miktarı 30 gram olarak kalır.\n3) İlk karışımın %x'i kadar, yani x gram saf tuz eklendiğinde tuz miktarı (30 + x) gram, toplam karışım (80 + x) gram olur.\n4) (30 + x) / (80 + x) = 60/100 = 3/5 denkleminden 150 + 5x = 240 + 3x ⇒ 2x = 90 ⇒ x = 45 bulunur."
+  },
+  {
+    "id": "mat_13_3d_111",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "%60'ı tuz olan 80 gram tuzlu su karışımına sırasıyla\n• 28 gram saf su,\n• 12 gram saf tuz,\n• %20'si tuz olan 120 gram tuzlu su karışımı\neklenmektedir.\nBuna göre, oluşan yeni karışımın su oranı yüzde kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 25",
+      "B) 35",
+      "C) 45",
+      "D) 55",
+      "E) 65"
+    ],
+    "cevap": "E) 65",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçtaki 80 gram karışımın %40'ı su olduğundan su miktarı = 80 × (40/100) = 32 gramdır.\n2) Eklenen 28 gram saf sudur; 12 gram saf tuzda su yoktur.\n3) %20'si tuz olan 120 gram karışımın %80'i su olduğundan buradan gelen su = 120 × (80/100) = 96 gramdır.\n4) Toplam su = 32 + 28 + 96 = 156 gram; toplam karışım = 80 + 28 + 12 + 120 = 240 gramdır.\n5) Yeni karışımın su oranı = (156 / 240) × 100 = %65 bulunur."
+  },
+  {
+    "id": "mat_13_3d_112",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "%20'si tuz, %40'ı şeker ve %40'ı su olan bir karışıma 20 gram tuz, 30 gram su karıştırıldığında oluşan yeni karışımın tuz oranı %30 olmaktadır.\nBuna göre, karışımın başlangıçtaki ağırlığı kaç gramdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 30",
+      "B) 40",
+      "C) 50",
+      "D) 60",
+      "E) 70"
+    ],
+    "cevap": "C) 50",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Karışımın başlangıçtaki ağırlığı x gram olsun. Başlangıçtaki tuz miktarı 0,2x gramdır.\n2) Karışıma 20 gram tuz ve 30 gram su eklendiğinde tuz miktarı (0,2x + 20) gram, toplam ağırlık (x + 50) gram olur.\n3) Yeni tuz oranı %30 olduğundan: (0,2x + 20) / (x + 50) = 30/100 = 0,3.\n4) İçler dışlar çarpımından 0,2x + 20 = 0,3x + 15 ⇒ 0,1x = 5 ⇒ x = 50 gram bulunur."
+  },
+  {
+    "id": "mat_13_3d_113",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Kazım, süt ve kuru kahve ile oluşturduğu bir karışıma bu karışımın %60'ı kadar su ve kattığı su miktarının %40'ı kadar şeker katıyor.\nBuna göre, son durumdaki karışımın su oranı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 15/46",
+      "B) 1/3",
+      "C) 15/44",
+      "D) 15/43",
+      "E) 5/14"
+    ],
+    "cevap": "A) 15/46",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçtaki süt ve kuru kahve karışımı 100 gram olsun.\n2) Katılan su miktarı = 100 × (60/100) = 60 gramdır.\n3) Katılan şeker miktarı = 60 × (40/100) = 24 gramdır.\n4) Son durumdaki toplam karışım = 100 + 60 + 24 = 184 gramdır.\n5) Son durumdaki su oranı = 60 / 184 = 15/46 bulunur."
+  },
+  {
+    "id": "mat_13_3d_114",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Aşağıda tuzlu su karışımlarının ağırlıkça tuz oranları verilmiştir.\n%2, %4, %6, ..., %98, %100\nBu karışımlardan yirmişer gram alınarak yeni bir karışım elde ediliyor.\nBuna göre, oluşan yeni karışımın tuz oranı yüzde kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 40",
+      "B) 42",
+      "C) 47",
+      "D) 51",
+      "E) 52"
+    ],
+    "cevap": "D) 51",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tüm karışımlardan eşit ağırlıkta (20'şer gram) alındığı için yeni karışımın tuz yüzdesi, verilen yüzdelerin aritmetik ortalamasına eşittir.\n2) %2'den %100'e kadar olan çift sayıların oluşturduğu dizinin ortancası ve aritmetik ortalaması = (2 + 100) ÷ 2 = 51 olur.\n3) Dolayısıyla yeni karışımın tuz oranı %51 bulunur."
+  },
+  {
+    "id": "mat_13_3d_115",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bal oranı %20 olan x litre ballı süt ile ilgili aşağıdaki bilgiler veriliyor:\n• Karışımın üzerine belli bir miktar saf süt ekleniyor ve yeni karışımın bal oranı %10 oluyor.\n• Daha sonra karışıma bir miktar saf bal ekleniyor ve karışımın yeni bal oranı %55 oluyor.\nBuna göre, son durumdaki karışımın ağırlığı ilk durumdaki ağırlığının kaç katıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 5",
+      "C) 4",
+      "D) 3",
+      "E) 2"
+    ],
+    "cevap": "C) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk durumda x litre karışımda %20 bal yani 0,2x litre bal ve 0,8x litre süt vardır.\n2) Saf süt eklendiğinde bal miktarı 0,2x olarak kalır ve oranı %10'a düşer. Bu durumda yeni toplam miktar = 0,2x ÷ 0,10 = 2x litre olur (yani x litre süt eklenmiş, toplam süt 1,8x litre olmuştur).\n3) Sonra saf bal eklendiğinde süt miktarı 1,8x litre olarak sabit kalır. Bal oranı %55 olduğuna göre süt oranı %45'tir.\n4) Son karışımın miktarına M dersek: M × (45/100) = 1,8x ⇒ M = (1,8x × 100) ÷ 45 = 4x bulunur. Yani son ağırlık ilk ağırlığın 4 katıdır."
+  },
+  {
+    "id": "mat_13_3d_116",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "• %10'u şeker olan 40 litre şekerli su\n• %20'si şeker olan 40 litre şekerli su\n• %30'u şeker olan 40 litre şekerli su\nKarışımlarından istenilen miktarda alınarak bir karışım elde ediliyor.\nKarışımlardan alınan madde miktarları sıra gözetmeksizin 5 litre, 5 litre ve 10 litre olduğuna göre, oluşan karışımın şeker oranının alabileceği farklı değerlerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 70",
+      "B) 68",
+      "C) 65",
+      "D) 64",
+      "E) 60"
+    ],
+    "cevap": "E) 60",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplam karışım miktarı her durumda 5 + 5 + 10 = 20 litredir. 10 litrenin hangi karışımdan alındığına göre 3 farklı durum vardır:\n2) 10 L (%10'luktan), 5 L (%20'likten), 5 L (%30'luktan): Şeker oranı = (10×10 + 5×20 + 5×30) ÷ 20 = 350 ÷ 20 = %17,5.\n3) 10 L (%20'likten), 5 L (%10'luktan), 5 L (%30'luktan): Şeker oranı = (10×20 + 5×10 + 5×30) ÷ 20 = 400 ÷ 20 = %20.\n4) 10 L (%30'luktan), 5 L (%10'luktan), 5 L (%20'likten): Şeker oranı = (10×30 + 5×10 + 5×20) ÷ 20 = 450 ÷ 20 = %22,5.\n5) Alabileceği farklı değerlerin toplamı = 17,5 + 20 + 22,5 = 60 bulunur."
+  },
+  {
+    "id": "mat_13_3d_117",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Zor",
+    "soru": "Tuz oranı %36 olan tuzlu su karışımına aşağıdaki işlemler uygulanıp ağırlığı 300 gram olan bir karışım elde ediliyor.\n• Karışımdan bir miktar dökülüp yerine geriye kalan karışımın miktarı kadar tuz konuluyor.\n• Yeni karışımdan bir miktar daha dökülüp geriye kalan karışımın miktarı kadar su ekleniyor.\nBuna göre, son karışımın kaç gramı sudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 198",
+      "B) 196",
+      "C) 192",
+      "D) 190",
+      "E) 186"
+    ],
+    "cevap": "A) 198",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk işlemde geriye kalan m₁ gram karışımın su oranı %100 - %36 = %64'tür. Yerine m₁ gram saf tuz konulduğunda toplam kütle 2m₁ gram olur ve su miktarı değişmez; dolayısıyla 1. işlem sonunda su oranı 64 ÷ 2 = %32 olur.\n2) 2. işlemde döküldükten sonra geriye kalan m₂ gram karışımın üzerine m₂ gram su eklendiğinde son ağırlık 2m₂ = 300 gram olduğundan m₂ = 150 gramdır.\n3) Kalan 150 gram karışımdaki su miktarı = 150 × (32/100) = 48 gramdır.\n4) Üzerine 150 gram saf su eklendiğinden son karışımdaki toplam su miktarı = 48 + 150 = 198 gram bulunur."
+  },
+  {
+    "id": "mat_13_3d_118",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıda üç farklı tuz su karışımı içerisindeki madde miktarlarıyla ilgili bilgiler veriliyor:\n• 1., 2. ve 3. karışımlarda bulunan tuz miktarları 2, 3 ve 5 ile ters orantılıdır.\n• 1. ve 3. karışımlarda bulunan su miktarları birbirine eşittir.\n• 1. karışımın su oranı 3/8'dir.\n• Üç karışım birbiri ile karıştırıldığında oluşan karışımın su oranı %50'dir.\nBuna göre, ikinci karışımın su oranı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 13/23",
+      "B) 11/21",
+      "C) 4/7",
+      "D) 2/3",
+      "E) 1/2"
+    ],
+    "cevap": "A) 13/23",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 2, 3 ve 5'in ortak katı 30 olduğundan 1., 2. ve 3. karışımlardaki tuz miktarları sırasıyla 30k/2 = 15k, 30k/3 = 10k ve 30k/5 = 6k olsun.\n2) 1. karışımın su oranı 3/8 ise tuz oranı 5/8'dir; yani (Su₁)/(Tuz₁) = 3/5'tir. Tuz₁ = 15k olduğundan Su₁ = 9k olur.\n3) 1. ve 3. karışımların su miktarları eşit olduğundan Su₃ = 9k'dır.\n4) Üç karışım karıştırıldığında su oranı %50 (1/2) olduğundan Toplam Su = Toplam Tuz olmalıdır.\n5) Toplam Tuz = 15k + 10k + 6k = 31k. Toplam Su = 9k + Su₂ + 9k = 18k + Su₂ = 31k ⇒ Su₂ = 13k bulunur.\n6) İkinci karışımda 13k su ve 10k tuz olduğundan toplam ağırlık 23k, su oranı ise 13k / 23k = 13/23 olur."
+  },
+  {
+    "id": "mat_13_3d_119",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "a, b, c ve d birer rakam olmak üzere,\n[a | b | c | d] = d + c · a + b · a²\nbağıntısı tanımlanıyor.\n[3 | 1 | 2 | x] = 17\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen [a | b | c | d] = d + c · a + b · a² kuralını [3 | 1 | 2 | x] için uygulayalım: a = 3, b = 1, c = 2 ve d = x olur.\n2) Değerleri yerine yazalım: x + 2 · 3 + 1 · 3² = 17\n3) İşlemi düzenleyelim: x + 6 + 9 = 17 → x + 15 = 17\n4) Buradan x = 17 - 15 = 2 bulunur."
+  },
+  {
+    "id": "mat_13_3d_120",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Kutular içerisine 1'den 13'e kadar olan tek sayma sayıları yerleştirilmektedir:\n[1] [ ] [ ] [3] [ ] [ ] [ ] [ ] [5] ... [13]\n• İlk kutuya 1, son kutuya 13 yazılmıştır.\n• Kutulara yerleştirilen ardışık iki sayı arasında, küçük sayının 1 fazlası kadar boş kutu bırakılmıştır.\nSayılar soldan sağa doğru artmakta olduğuna göre, toplam kaç kutu vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 24",
+      "B) 42",
+      "C) 49",
+      "D) 64",
+      "E) 72"
+    ],
+    "cevap": "C) 49",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1'den 13'e kadar olan tek sayma sayıları: 1, 3, 5, 7, 9, 11, 13 olmak üzere toplam 7 tanedir. Yani içinde sayı yazılı olan 7 kutu vardır.\n2) Ardışık iki sayı arasındaki boş kutu sayıları küçük sayının 1 fazlasıdır:\n   • 1 ile 3 arasında: 1 + 1 = 2 boş kutu\n   • 3 ile 5 arasında: 3 + 1 = 4 boş kutu\n   • 5 ile 7 arasında: 5 + 1 = 6 boş kutu\n   • 7 ile 9 arasında: 7 + 1 = 8 boş kutu\n   • 9 ile 11 arasında: 9 + 1 = 10 boş kutu\n   • 11 ile 13 arasında: 11 + 1 = 12 boş kutu\n3) Toplam boş kutu sayısı: 2 + 4 + 6 + 8 + 10 + 12 = 42'dir.\n4) Tüm kutuların toplam sayısı: 7 + 42 = 49 olur."
+  },
+  {
+    "id": "mat_13_3d_121",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir lise öğrencisi doğru olduğunu düşündüğü bir bilgisayar programını aşağıda verildiği gibi yazıyor.\n1. Adım > x = 2 ve y = 2 değerlerini yaz\n2. Adım > y değerini değiştirme, x değeri yerine 1. adımdaki x ve y değerlerinin çarpımını yaz.\n3. Adım > x değerini değiştirme, y değeri yerine 2. adımdaki y değerinin 1 fazlasını yaz.\n4. Adım > x değeri 150'den küçük ise 1. adımdaki x ve y değerleri yerine 3. adımda elde edilen x ve y değerlerini yazıp 2. adıma dönerek sırasıyla 2., 3., 4. adımları uygula. x'in 150'den büyük olduğu ilk değeri ekrana yaz.\nBuna göre, programın yazması gereken sayının rakamları toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 5",
+      "C) 6",
+      "D) 7",
+      "E) 8"
+    ],
+    "cevap": "C) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçta 1. adımda x = 2 ve y = 2'dir.\n2) 1. tur: 2. adımda x = 2 · 2 = 4, 3. adımda y = 2 + 1 = 3 olur. x = 4 < 150 olduğu için başa dönülür.\n3) 2. tur: 2. adımda x = 4 · 3 = 12, 3. adımda y = 3 + 1 = 4 olur. x = 12 < 150 olduğu için başa dönülür.\n4) 3. tur: 2. adımda x = 12 · 4 = 48, 3. adımda y = 4 + 1 = 5 olur. x = 48 < 150 olduğu için başa dönülür.\n5) 4. tur: 2. adımda x = 48 · 5 = 240, 3. adımda y = 5 + 1 = 6 olur. x = 240 değeri 150'den büyük olduğundan ekrana 240 yazılır.\n6) 240 sayısının rakamları toplamı: 2 + 4 + 0 = 6'dır."
+  },
+  {
+    "id": "mat_13_3d_122",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "A, B, C, D, E, F ve G harfleri ile numaralanan araçlar bir otoparkın sarı, kırmızı ve mavi ile isimlendirilmiş üç bölmesine park edilmiştir.\n• A ve E araçları aynı bölmeye park edilmiştir.\n• Kırmızı bölmeye yalnız bir araç park edilmiştir.\n• B, D ve F araçları farklı bölmelere park edilmiştir.\n• G aracının park edildiği bölmeye toplam iki araç park edilmiştir.\n\nBuna göre, aşağıdakilerden hangisi daima doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) A ve C araçları aynı bölmeye park edilmiştir.",
+      "B) G aracı, mavi bölmeye park edilmiştir.",
+      "C) G aracı, sarı bölmeye park edilmiştir.",
+      "D) A ve E araçları sarı bölmeye park edilmiştir.",
+      "E) B ve G aynı bölmeye park edilmiştir."
+    ],
+    "cevap": "A) A ve C araçları aynı bölmeye park edilmiştir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplam 7 araç (A, B, C, D, E, F, G) sarı, kırmızı ve mavi olmak üzere 3 bölmeye park edilmiştir.\n2) B, D ve F araçları farklı bölmelere park edildiğinden, her üç bölmede de bu üç araçtan birer tane bulunur.\n3) Kırmızı bölmeye yalnız bir araç park edildiği için kırmızı bölmedeki tek araç B, D veya F'den biridir. Dolayısıyla A, C, E ve G araçları kırmızı bölmede olamaz; sarı veya mavi bölmelerde bulunurlar.\n4) G aracının park edildiği bölmede toplam 2 araç vardır. Bu bölmede B, D veya F'den biri zaten bulunduğu için G'nin yanına A, C veya E araçlarından hiçbiri gelemez.\n5) Bu durumda A, C ve E araçlarının tamamı kırmızı olmayan diğer bölmeye (sarı ve maviden G'nin bulunmadığına) park edilmiş olur.\n6) Sonuç olarak A ve C araçları her zaman aynı bölmeye park edilmiştir. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "mat_13_3d_123",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Üzerinde birbirinden farklı pozitif tam sayılar yazan taşlar, soldan sağa doğru artacak şekilde sıralanıyor.\nHer hamlede yan yana bulunan sadece iki taş değiştirilebiliyor.\nÖrneğin;\n[1] [3] [4] [7] şeklinde verilen kartların dizilişi birinci hamlede [3] [1] [4] [7], ikinci hamlede [3] [1] [7] [4] olur.\nBuna göre,\n[3] [4] [5] [6] [7]\nşeklinde verilen taşlarla en az kaç hamle yapılırsa başlangıçtaki dizilişin soldan sağa doğru okunuşu, son dizilişin sağdan sola doğru okunuşuna eşit olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 8",
+      "B) 9",
+      "C) 10",
+      "D) 11",
+      "E) 12"
+    ],
+    "cevap": "C) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçtaki diziliş soldan sağa doğru [3] [4] [5] [6] [7] şeklindedir.\n2) Son dizilişin sağdan sola doğru okunuşunun başlangıçtaki dizilişin soldan sağa doğru okunuşuna eşit olması için son diziliş soldan sağa doğru [7] [6] [5] [4] [3] olmalıdır.\n3) Her hamlede yalnızca yan yana bulunan iki taş yer değiştirebildiğinden, her taşın diğer tüm taşların ters tarafına geçmesi için gereken en az yer değiştirme sayısı hesaplanır.\n4) 7 sayısını en sola getirmek için 4 hamle, ardından 6 sayısını ikinci sıraya getirmek için 3 hamle, 5 sayısını üçüncü sıraya getirmek için 2 hamle ve 4 sayısını dördüncü sıraya getirmek için 1 hamle gerekir.\n5) Toplam en az hamle sayısı 4 + 3 + 2 + 1 = 10 olur."
+  },
+  {
+    "id": "mat_13_3d_124",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Alfabenin belli harflerini içeren bir kodlama oyununda bazı kelimeler 1, 2, 3, 4, 5, 6, 7, 8, 9 sayılarının bir, iki, üç, ... dokuz biçiminde yazı ile yazılışında kullanılan harflerle kodlanıyor.\nKelimelerdeki her harf iki basamaklı bir doğal sayı ile gösteriliyor. Bu sayılardan onlar basamağı harfin alındığı sayıyı, birler basamağı ise harfin bu rakamın yazıyla yazılışındaki sol baştan sırasını gösteriyor.\nBelirli bir harfin birden fazla kodunun olabileceği bu oyunda kelimeler de harfleri gösteren bu iki basamaklı sayıların yan yana gelmesiyle kodlanıyor.\nÖrneğin;\nK: \"İKİ\"nin ikinci harfi ................ 22\nA: \"ALTI\"nın birinci harfi .............. 61\nR: \"BİR\"in üçüncü harfi ................ 13\nKAR: 226113\nolur. Ancak K harfi 83 (\"SEKİZ\"in üçüncü harfi) olarak da kodlanabileceğinden KAR'ın kodu 836113'de olabilir.\nBuna göre, BORU kelimesinin kodunun rakamları toplamı en fazla kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 35",
+      "B) 36",
+      "C) 37",
+      "D) 38",
+      "E) 39"
+    ],
+    "cevap": "C) 37",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1'den 9'a kadar rakamların yazılışları: 1-BİR, 2-İKİ, 3-ÜÇ, 4-DÖRT, 5-BEŞ, 6-ALTI, 7-YEDİ, 8-SEKİZ, 9-DOKUZ.\n2) BORU kelimesinin kodunun rakamları toplamını en büyük yapmak için her harfe rakamları toplamı en büyük olan iki basamaklı kodu seçmeliyiz.\n3) B harfi için seçenekler: \"BİR\" (11 → toplam 2) ve \"BEŞ\" (51 → toplam 6). En büyük kod: 51.\n4) O harfi yalnızca \"DOKUZ\"un 2. harfi olarak vardır: 92 (toplam 9 + 2 = 11).\n5) R harfi için seçenekler: \"BİR\" (13 → toplam 4) ve \"DÖRT\" (43 → toplam 7). En büyük kod: 43.\n6) U harfi yalnızca \"DOKUZ\"un 4. harfi olarak vardır: 94 (toplam 9 + 4 = 13).\n7) BORU kelimesinin en büyük rakam toplamlı kodu 51924394 olup rakamları toplamı 6 + 11 + 7 + 13 = 37 olur."
+  },
+  {
+    "id": "mat_13_3d_125",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Asya, Faruk, Kemal, Mahmut, Nergis ve Yavuz adlı öğrencilerin beş seçenekli bir sorunun hangi seçeneğini işaretledikleriyle ilgili olarak aşağıdakiler bilinmektedir.\n• A seçeneğini iki, D seçeneğini üç kişi işaretlemiştir.\n• B ve E seçeneğini hiçbir öğrenci işaretlememiştir.\n• C seçeneğini yalnız Yavuz işaretlemiştir.\n• Faruk ve Kemal aynı seçeneği işaretlemişlerdir.\n• Asya ve Mahmut farklı seçenekleri işaretlemişlerdir.\nBuna göre,\nI. Asya\nII. Faruk\nIII. Mahmut\nöğrencilerden hangilerinin D seçeneğini işaretlediği kesin olarak bilinebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplam 6 öğrenci vardır. B ve E'yi işaretleyen 0 kişi, C'yi işaretleyen 1 kişi (Yavuz), A'yı işaretleyen 2 kişi ve D'yi işaretleyen 3 kişi vardır.\n2) Yavuz C'yi işaretlediğine göre geriye kalan 5 öğrenci (Asya, Faruk, Kemal, Mahmut, Nergis) A veya D seçeneklerini işaretlemiştir.\n3) Asya ve Mahmut farklı seçenekleri işaretlediği için biri A'yı, diğeri D'yi işaretlemiştir. Ancak hangisinin A, hangisinin D olduğunu kesin olarak bilemeyiz.\n4) A'yı işaretleyecek 2 kişiden biri Asya veya Mahmut olduğuna göre, kalan 3 kişiden (Faruk, Kemal, Nergis) yalnızca 1 kişi A'yı, 2 kişi ise D'yi işaretlemelidir.\n5) Faruk ve Kemal aynı seçeneği işaretlediğine ve A için yalnızca 1 kişilik yer kaldığına göre Faruk ve Kemal kesinlikle D seçeneğini işaretlemiştir (Nergis ise A seçeneğini işaretlemiştir).\n6) Dolayısıyla I, II ve III numaralı öğrencilerden yalnızca II (Faruk) kesin olarak D seçeneğini işaretlemiştir."
+  },
+  {
+    "id": "mat_13_3d_126",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Hızları farkı saatte 16 km olan iki motosikletli, aynı noktadan, aynı anda ve zıt yönde hareket ediyor.\n\nHareketlerinden 2 saat sonra aralarındaki uzaklık 128 km olduğuna göre, daha hızlı giden motosikletlinin hızı saatte kaç km'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 60",
+      "B) 52",
+      "C) 48",
+      "D) 40",
+      "E) 36"
+    ],
+    "cevap": "D) 40",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yavaş giden motosikletlinin hızına v km/saat dersek, daha hızlı giden motosikletlinin hızı (v + 16) km/saat olur.\n2) İki motosikletli aynı noktadan zıt yönde hareket ettiği için aralarındaki mesafe saatte (v + v + 16) = (2v + 16) km artar.\n3) 2 saat sonunda aralarındaki uzaklık 128 km olduğuna göre: 2 × (2v + 16) = 128 denklemini kurarız.\n4) Her iki tarafı 2'ye bölersek: 2v + 16 = 64 → 2v = 48 → v = 24 km/saat bulunur.\n5) Daha hızlı giden motosikletlinin hızı: 24 + 16 = 40 km/saat olur."
+  },
+  {
+    "id": "mat_13_3d_127",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Ağırlıkça %45'i şeker olan şekerli su karışımından a kg, %30'u şeker olan başka bir şekerli su karışımından ise b kg alınarak %35'i şeker olan yeni bir karışım elde ediliyor.\n\nBuna göre, a/b oranı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/3",
+      "B) 1/2",
+      "C) 1",
+      "D) 2",
+      "E) 3"
+    ],
+    "cevap": "B) 1/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Birinci karışımdan gelen şeker miktarı: a × (45/100)\n2) İkinci karışımdan gelen şeker miktarı: b × (30/100)\n3) Oluşan (a + b) kg'lık yeni karışımın %35'i şeker olduğuna göre toplam şeker miktarı: (a + b) × (35/100)\n4) Eşitliği kuralım: 45a + 30b = 35(a + b)\n5) Parantezi açıp sadeleştirelim: 45a + 30b = 35a + 35b → 10a = 5b → a/b = 5/10 = 1/2 bulunur."
+  },
+  {
+    "id": "mat_13_3d_128",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir öğretmen; Aslan, Burhan, Cüneyt ve Davut isimli dört öğrencisiyle birlikte sınıfta aşağıdaki gibi bir etkinlik yapmıştır:\n• Bu öğrenciler öğretmenin tahtaya yazdığı sorunun cevabını tahmin ediyor.\n• A, B, C ve D sırasıyla öğrencilerin tahmini olmak üzere her öğrenci kendi tahminini kâğıda yazıp öğretmene veriyor.\n• Öğretmen de tahtada yazılı olan aşağıdaki işlemlerin sonucunu hesaplıyor ve eşitliklerin sağ tarafına yazıyor.\n\nA - B =\nB · D =\nA - B - C =\n\nTahtada yazılanlara göre hangi öğrenciler tek başına A, B, C ve D sayılarının dördünü de bulmak için yeterli bilgiye sahiptir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Aslan, Burhan",
+      "B) Aslan, Cüneyt",
+      "C) Cüneyt, Davut",
+      "D) Aslan, Burhan, Davut",
+      "E) Davut, Burhan"
+    ],
+    "cevap": "D) Aslan, Burhan, Davut",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tahtadaki sonuçlara sırasıyla x = A - B, y = B · D ve z = A - B - C diyelim. Her öğrenci x, y ve z değerlerini görebilmektedir.\n2) İlk ve üçüncü eşitlikten C değeri doğrudan bulunabilir: C = (A - B) - (A - B - C) = x - z. Yani C sayısı tahtadaki bilgilerle herkes tarafından zaten bilinmektedir.\n3) Aslan kendi tahmini olan A'yı bildiği için A - B = x eşitliğinden B'yi, ardından B · D = y eşitliğinden D'yi bulabilir. C de bilindiği için dördünü de bulur.\n4) Burhan kendi tahmini olan B'yi bildiği için A - B = x eşitliğinden A'yı, B · D = y eşitliğinden D'yi bulabilir. Dördünü de bulur.\n5) Cüneyt yalnızca C'yi bilmektedir; ancak C zaten tahtadan bulunabildiği için A, B ve D sayılarını bulmaya yönelik ek bir bilgiye sahip değildir.\n6) Davut kendi tahmini olan D'yi bildiği için B · D = y eşitliğinden B'yi, ardından A - B = x eşitliğinden A'yı bulabilir. Dördünü de bulur.\n7) Dolayısıyla Aslan, Burhan ve Davut yeterli bilgiye sahiptir."
+  },
+  {
+    "id": "mat_13_3d_129",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Dairesel bir parkurda hep aynı yönde sabit hızla hareket eden bir araç; A noktasından harekete başladıktan\n• 23 dakika sonra B noktasından 4. kez,\n• 44 dakika sonra B noktasından 7. kez\ngeçiyor.\n\nBuna göre, bu araç A noktasından harekete başladıktan kaç saniye sonra B noktasından ilk kez geçmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 120",
+      "B) 90",
+      "C) 60",
+      "D) 50",
+      "E) 40"
+    ],
+    "cevap": "A) 120",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Araç B noktasından 4. geçişinden 7. geçişine kadar 7 - 4 = 3 tam tur atmıştır.\n2) Bu 3 tam turu 44 - 23 = 21 dakikada tamamladığına göre, 1 tam tur süresi 21 ÷ 3 = 7 dakikadır.\n3) Araç 23. dakikada B noktasından 4. kez geçmiştir. İlk geçişten 4. geçişe kadar 4 - 1 = 3 tam tur süresi (3 × 7 = 21 dakika) geçmiştir.\n4) Bu nedenle B noktasından ilk geçiş süresi: 23 - 21 = 2 dakikadır.\n5) 2 dakika = 2 × 60 = 120 saniye bulunur."
+  },
+  {
+    "id": "mat_13_3d_130",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "İki bölümden oluşan bir parkurda sabit hızlarla hareket eden üç araçla ilgili aşağıdaki bilgiler verilmiştir:\n• Birinci araç, birinci bölümü saatte 40 km hızla, 24 dakikada tamamlamıştır.\n• İkinci araç, tüm parkuru saatte 19 km hızla, 1 saatte tamamlamıştır.\n• Üçüncü araç, ikinci bölümü 10 dakikada tamamlamıştır.\n\nBuna göre, üçüncü aracın saatteki hızı kaç kilometredir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 12",
+      "C) 15",
+      "D) 18",
+      "E) 21"
+    ],
+    "cevap": "D) 18",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Birinci bölümün uzunluğunu bulalım: 24 dakika = 24/60 = 2/5 saat. Yol = Hız × Zaman = 40 × (2/5) = 16 km.\n2) Tüm parkurun uzunluğunu bulalım: İkinci araç saatte 19 km hızla 1 saatte tamamladığına göre tüm parkur 19 × 1 = 19 km'dir.\n3) İkinci bölümün uzunluğu: 19 - 16 = 3 km olur.\n4) Üçüncü araç bu 3 km'lik ikinci bölümü 10 dakikada (10/60 = 1/6 saat) tamamlamıştır.\n5) Üçüncü aracın hızı: 3 ÷ (1/6) = 3 × 6 = 18 km/saat bulunur."
+  },
+  {
+    "id": "mat_13_3d_131",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Kakao ve süt tozundan A ve B gibi iki homojen karışım yapılmıştır.\n• A'nın ağırlığı 20 gr ve süt tozu oranı %80'dir.\n• B'nin ağırlığı 30 gr ve süt tozu oranı %60'tır.\nBuna göre, A ve B karıştırıldığında elde edilen yeni karışımın süt tozu oranı % kaç olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 78",
+      "B) 76",
+      "C) 72",
+      "D) 70",
+      "E) 68"
+    ],
+    "cevap": "E) 68",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A karışımındaki süt tozu miktarını bulalım: 20 × (80 ÷ 100) = 16 gr.\n2) B karışımındaki süt tozu miktarını bulalım: 30 × (60 ÷ 100) = 18 gr.\n3) İki karışım birleştirildiğinde toplam süt tozu miktarı 16 + 18 = 34 gr, toplam karışım ağırlığı 20 + 30 = 50 gr olur.\n4) Yeni karışımın süt tozu oranı: (34 ÷ 50) × 100 = %68 bulunur."
+  },
+  {
+    "id": "mat_13_3d_132",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Eski bir uygarlığa ait takvimde\n1 ayda 40 gün,\n1 yılda 9 ay\nbulunmaktadır.\nBu uygarlıkta, gün - ay - yıl sırasında verilen\nAB - CD - ABCD\nbiçimindeki tarihlere simetrik gün ismi veriliyor.\nBuna göre, bu takvime göre 20.07.2007 tarihinden en az kaç gün sonra yine bir simetrik gün olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 320",
+      "B) 360",
+      "C) 400",
+      "D) 480",
+      "E) 720"
+    ],
+    "cevap": "C) 400",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Simetrik gün AB - CD - ABCD biçiminde olduğundan 2007 yılındaki tek simetrik gün 20.07.2007'dir.\n2) 2007'den sonraki en yakın yıl olan 2008 için AB = 20 ve CD = 08 olur. 1 ayda 40 gün ve 1 yılda 9 ay bulunduğu için 20.08.2008 geçerli bir tarihtir.\n3) 20.07.2007'den 20.07.2008'e kadar 1 yıl = 9 × 40 = 360 gün geçer.\n4) 20.07.2008'den 20.08.2008'e kadar 1 ay = 40 gün daha geçer.\n5) Toplam geçen süre en az 360 + 40 = 400 gün olur."
+  },
+  {
+    "id": "mat_13_3d_133",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Orta",
+    "soru": "Bir tahıl tüccarı 6, 7, 10, 18, 14 ve 48 ton kapasiteli altı deposunun beş tanesini buğday ve arpa ile doldurmuştur.\nDepolara koyduğu arpa miktarı, buğday miktarının 5 katıdır.\nBuna göre, boş kalan depo kaç tonluktur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 7",
+      "C) 10",
+      "D) 14",
+      "E) 18"
+    ],
+    "cevap": "B) 7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Doldurulan buğday miktarı x ton olursa arpa miktarı 5x ton olur; dolayısıyla dolu beş deponun toplam kapasitesi x + 5x = 6x yani 6'nın tam katı olmalıdır.\n2) Altı deponun toplam kapasitesi: 6 + 7 + 10 + 18 + 14 + 48 = 103 tondur.\n3) 103 sayısından hangi deponun kapasitesi çıkarıldığında sonuç 6'ya tam bölünür diye bakalım. 103 ÷ 6 işleminden kalan 1'dir, bu yüzden boş kalan deponun 6 ile bölümünden kalan 1 olmalıdır.\n4) Depo kapasiteleri içinde 6 ile bölümünden kalan 1 olan tek sayı 7'dir (103 - 7 = 96 = 6 × 16). Bu durumda buğday 16 ton (6 + 10), arpa 80 ton (18 + 14 + 48) olarak doldurulabilir. Boş kalan depo 7 tonluktur."
+  },
+  {
+    "id": "mat_13_3d_134",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "Kolay",
+    "soru": "Boyları sırasıyla 400 metre ve 600 metre olan iki tren aynı anda, aynı yöne doğru hareket etmektedir.\nUzun trenin saatteki hızı 212 km, kısa olan trenin hızı saatte 244 km'dir.\nİki tren arasında 7 km mesafe olduğuna göre hızlı olan, yavaş olanı kaç dakika sonra geçer?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 12",
+      "C) 15",
+      "D) 20",
+      "E) 30"
+    ],
+    "cevap": "C) 15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Hızlı trenin yavaş treni tamamen geçebilmesi için aralarındaki 7 km mesafeye ek olarak her iki trenin kendi boylarını da kapatması gerekir.\n2) Trenlerin boyları toplamı: 400 m + 600 m = 1000 m = 1 km'dir.\n3) Kapatılması gereken toplam mesafe: 7 + 1 = 8 km'dir.\n4) Aynı yönde hareket ettikleri için bağıl hız: 244 - 212 = 32 km/sa olur.\n5) Geçme süresi: 8 ÷ 32 = 1 ÷ 4 saat = 60 ÷ 4 = 15 dakika bulunur."
+  },
+  {
+    "id": "mat_13_3d_135",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "A, B, C, D ve E bilyelerinden dördünün ağırlığı aynıdır.\nBir eşit kollu terazinin\n• sol kefesine A ve B bilyeleri, sağ kefesine C ve D bilyeleri konulduğunda sol kefe daha ağır geliyor.\n• sol kefesine E ve D bilyeleri sağ kefesine A ve C bilyeleri konulduğunda ise sağ kefe daha ağır geliyor.\nBuna göre,\nI. A ve B bilyeleri eşit ağırlıktadır.\nII. B ve C bilyeleri eşit ağırlıktadır.\nIII. A bilyesi E bilyesinden daha ağırdır.\nifadelerinden hangileri her zaman doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen tartımlara göre A + B > C + D ve A + C > E + D eşitsizlikleri sağlanmaktadır.\n2) Dört bilyenin ağırlığı aynı (w) ve bir bilyenin ağırlığı farklı (x ≠ w) olduğundan hangi bilyenin farklı olabileceğini inceleyelim:\n   - B farklı olsaydı A = C = D = E = w olurdu; ikinci tartımda A + C = 2w = E + D olacağından eşitlik bozulmazdı, mümkün değil.\n   - E farklı olsaydı A = B = C = D = w olurdu; ilk tartımda A + B = C + D olurdu, mümkün değil.\n   - C farklı olsaydı ilk tartımdan 2w > w + x (x < w), ikinci tartımdan w + x > 2w (x > w) çıkardı; çelişki oluşur.\n   - A farklı olursa (x > w) B = C = D = E = w olur ve her iki eşitsizlik de sağlanır.\n   - D farklı olursa (x < w) A = B = C = E = w olur ve her iki eşitsizlik de sağlanır.\n3) Dolayısıyla ya A > B = C = D = E ya da A = B = C = E > D durumlarından biri geçerlidir.\n4) Öncülleri kontrol edelim:\n   - I: A > B = C = D = E durumunda A ≠ B olduğundan her zaman doğru değildir.\n   - II: Her iki durumda da B = C = w olduğu için her zaman doğrudur.\n   - III: A = B = C = E > D durumunda A = E olduğundan her zaman doğru değildir.\n5) Yalnız II her zaman doğrudur."
+  },
+  {
+    "id": "mat_13_3d_136",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "13. Problemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir mağazada tüm gömleklerde etiket fiyatı üzerinden %20 indirim yapılmıştır. Ayrıca mağazada satışları artırmak için iki gömlek alan müşterilere ucuz olanı için indirimli fiyat üzerinden %25 indirim daha uygulanmıştır.\nBu mağazadan fiyatları farklı iki gömlek alan bir müşteriye her bir gömlek için etiket fiyatları üzerinden eşit miktarda indirim yapılmıştır.\nBu müşteri mağazaya toplam 22 ₺ ödediğine göre, müşteriye yapılan toplam indirim kaç ₺'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 6",
+      "C) 7",
+      "D) 8",
+      "E) 10"
+    ],
+    "cevap": "D) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Pahalı gömleğin etiket fiyatına 100x, ucuz gömleğin etiket fiyatına 100y diyelim.\n2) Pahalı gömleğe sadece %20 indirim yapılmıştır: İndirim = 20x, ödenen tutar = 80x.\n3) Ucuz gömleğe önce %20 indirim yapılıp fiyatı 80y olur, ardından 80y üzerinden %25 indirim daha yapılırsa 80y × (25 ÷ 100) = 20y daha düşer. Böylece ucuz gömlekte toplam indirim = 20y + 20y = 40y, ödenen tutar = 60y olur.\n4) İki gömlekte yapılan indirim tutarları eşit olduğundan 20x = 40y ⇒ x = 2y bulunur.\n5) Toplam ödenen tutar 80x + 60y = 80(2y) + 60y = 220y = 22 ₺ verilmiştir. Buradan y = 0,1 ve x = 0,2 elde edilir.\n6) Toplam indirim miktarı = 20x + 40y = 40y + 40y = 80y = 80 × 0,1 = 8 ₺ bulunur."
+  }
+]

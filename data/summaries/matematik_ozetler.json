@@ -1,0 +1,335 @@
+[
+  {
+    "topic_id": 360,
+    "topic_name": "1. Temel Kavramlar & Sayı Kümeleri",
+    "title": "Temel Kavramlar — 3 Dakikada Hap Bilgiler 📐",
+    "icon": "🔢",
+    "sections": [
+      {
+        "heading": "1. Sayı Kümeleri",
+        "points": [
+          "<b>Rakam:</b> {0, 1, 2, 3, 4, 5, 6, 7, 8, 9} (Toplam 10 tane).",
+          "<b>Doğal Sayılar (ℕ):</b> {0, 1, 2, 3, ...}",
+          "<b>Sayma Sayıları (ℕ⁺):</b> {1, 2, 3, ...}",
+          "<b>Tam Sayılar (ℤ):</b> {..., -2, -1, 0, 1, 2, ...} (0 nötrdür; ne pozitif ne negatiftir).",
+          "<b>Rasyonel Sayılar (ℚ):</b> a/b biçiminde yazılabilen sayılar (b ≠ 0).",
+          "<b>İrrasyonel Sayılar (ℚ′):</b> √2, π, e gibi devretmeyen sonsuz sayılar.",
+          "<b>Reel (Gerçek) Sayılar (ℝ):</b> ℚ ∪ ℚ′."
+        ]
+      },
+      {
+        "heading": "2. Tek ve Çift Sayılar",
+        "points": [
+          "Tek ± Tek = Çift | Çift ± Çift = Çift | Tek ± Çift = Tek",
+          "Tek × Tek = Tek | Çift × Herhangi = Çift (Çarpım tek ise TÜM çarpanlar tektir!)",
+          "n ∈ ℤ⁺ olmak üzere; T<sup>n</sup> = T ve C<sup>n</sup> = C (Kuvvet sonucu etkilemez, tabanın tekliği/çiftliği belirler)."
+        ]
+      },
+      {
+        "heading": "3. Pozitif ve Negatif Sayılar",
+        "points": [
+          "Aynı işaretlilerin çarpımı pozitif (+), zıt işaretlilerin çarpımı negatiftir (-).",
+          "Çift kuvvet daima pozitiftir: x² > 0 (x ≠ 0). x² · y < 0 ise x² pozitif olduğundan kesinlikle y < 0'dır!"
+        ]
+      },
+      {
+        "heading": "4. Asal Sayılar ve Faktöriyel",
+        "points": [
+          "<b>Asal Sayılar:</b> 1'den ve kendisinden başka böleni olmayan 1'den büyük doğal sayılar: {2, 3, 5, 7, 11, 13, 17, 19, ...}",
+          "<b>2</b> en küçük ve tek ÇİFT asal sayıdır. 1 asal sayı DEĞİLDİR!",
+          "<b>Faktöriyel:</b> 0! = 1, 1! = 1, 2! = 2, 3! = 6, 4! = 24, 5! = 120 (5! ve sonrasının birler basamağı daima 0'dır!)."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Çarpımın Çiftliği:</b> İçinde tek bir tane bile çift sayı varsa çarpım ÇİFTTİR. Tek olması için HEPSİ tek olmalıdır!",
+      "💡 <b>İşaret Analizi:</b> Eşitsizliklerde çift kuvvetli terimi (x², x⁴) doğrudan sil, geriye kalanın işaretine bak!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı 1:</b> 'x ve y reel sayı' diyorsa değer veremezsin, aralık oluşturmalısın! 'Tam sayı' diyorsa en büyük / en küçük için değer seçersin.",
+      "⚠️ <b>ÖSYM Tuzağı 2:</b> 0 çift bir tam sayıdır! Pozitif ya da negatif değildir ama çifttir."
+    ],
+    "motivation_quote": "Temel kavramları sağlam tuttuk mu arkasından gelen tüm matematik soruları çorap söküğü gibi gelir sevgilim! 📐🌸"
+  },
+  {
+    "topic_id": 361,
+    "topic_name": "2. Sayı Basamakları",
+    "title": "Sayı Basamakları — 3 Dakikada Hap Bilgiler 📐",
+    "icon": "🔟",
+    "sections": [
+      {
+        "heading": "1. Basamak Çözümleme Formülü",
+        "points": [
+          "İki basamaklı AB = 10A + B",
+          "Üç basamaklı ABC = 100A + 10B + C",
+          "AB + BA = 11(A + B)",
+          "AB - BA = 9(A - B)",
+          "ABC - CBA = 99(A - C)"
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Pratik Çıkarma:</b> AB - BA daima 9'un katıdır, AB + BA daima 11'in katıdır!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> İki basamaklı AB sayısında A ≠ 0'dır! A'ya asla 0 veremezsin."
+    ],
+    "motivation_quote": "Basamak çözümleme soruları ÖSYM'nin her sene garanti 1 sorduğu konudur. Sen kesin yaparsın birtanem! 🌸"
+  },
+  {
+    "topic_id": 362,
+    "topic_name": "3. Bölme ve Bölünebilme",
+    "title": "Bölme ve Bölünebilme — 3 Dakikada Hap Bilgiler 📐",
+    "icon": "➗",
+    "sections": [
+      {
+        "heading": "1. Bölme Kuralı",
+        "points": [
+          "A = B · C + K",
+          "<b>Kalan Şartı:</b> 0 ≤ K < B (Kalan sıfırdan küçük olamaz ve bölenden küçük olmak zorundadır!)."
+        ]
+      },
+      {
+        "heading": "2. Pratik Bölünebilme Kuralları",
+        "points": [
+          "<b>2 ile:</b> Son basamak çift (0,2,4,6,8).",
+          "<b>3 ile:</b> Rakamları toplamı 3'ün katı.",
+          "<b>4 ile:</b> Son iki basamak 00 veya 4'ün katı.",
+          "<b>5 ile:</b> Son basamak 0 veya 5.",
+          "<b>8 ile:</b> Son üç basamak 8'in katı.",
+          "<b>9 ile:</b> Rakamları toplamı 9'un katı.",
+          "<b>10 ile:</b> Son basamak 0.",
+          "<b>11 ile:</b> Sağdan sola + - + - ... kuralı."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Aralarında Asal Parçalama:</b> 6 ile (2 ve 3), 12 ile (3 ve 4), 15 ile (3 ve 5), 36 ile (4 ve 9) kuralları uygulanır."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> Bir sayının 12 ile bölümünden kalan 7 ise, bu sayının 3 ile bölümünden kalan 7 ±od 3 = 1; 4 ile bölümünden kalan 7 ±od 4 = 3'tür!"
+    ],
+    "motivation_quote": "Bölünebilme kuralları çok eğlencelidir, şıkları elerken hızına inanamayacaksın sevgilim! 🌸"
+  },
+  {
+    "topic_id": 363,
+    "topic_name": "4. EBOB - EKOK",
+    "title": "EBOB - EKOK — 3 Dakikada Hap Bilgiler 📐",
+    "icon": "⚖️",
+    "sections": [
+      {
+        "heading": "1. Temel Kurallar",
+        "points": [
+          "İki pozitif tam sayı için: EBOB(a, b) · EKOK(a, b) = a · b",
+          "a ve b aralarında asal ise: EBOB(a, b) = 1 ve EKOK(a, b) = a · b",
+          "<b>Küçükten Büyüğe (Parçadan Bütüne):</b> EKOK kullanılır (Nöbet, zil, fayans kaplama).",
+          "<b>Büyükten Küçüğe (Bütünden Parçaya):</b> EBOB kullanılır (Çuval bölme, bidon boşaltma, ağaç dikme)."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>EBOB mu EKOK mu?</b> Parçaları birleştirip BÜYÜTÜYORSAK ➡️ EKOK. Büyük şeyi küçücük PARÇALARA ayırıyorsak ➡️ EBOB!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> Dikdörtgen tarlanın etrafına köşelere de dikilmek şartıyla ağaç dikme sorularında tarlanın çevresi EBOB'a bölünür!"
+    ],
+    "motivation_quote": "Problem tarzı EBOB-EKOK sorularında ipucumuz hazır. Sen harikasın! 🌸"
+  },
+  {
+    "topic_id": 364,
+    "topic_name": "5. Rasyonel Sayılar",
+    "title": "Rasyonel Sayılar — 3 Dakikada Hap Bilgiler 📐",
+    "icon": "🍕",
+    "sections": [
+      {
+        "heading": "1. Temel İşlemler",
+        "points": [
+          "<b>Toplama/Çıkarma:</b> Paydalar eşitlenir! a/b + c/d = (ad + bc)/bd",
+          "<b>Çarpma:</b> Pay ile pay, payda ile payda çarpılır: a/b · c/d = (ac)/(bd)",
+          "<b>Bölme:</b> Birinci aynen kalır, ikinci ters çevrilip çarpılır: a/b : c/d = a/b · d/c",
+          "<b>İşlem Önceliği:</b> 1) Parantez içi, 2) Üs alma, 3) Çarpma/Bölme, 4) Toplama/Çıkarma."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Bölme Hatırlatması:</b> 'Birinciyi tut, ikinciyi takla attır ve çarp!'"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> Ana kesir çizgisine dikkat et! Üstteki pay, alttaki paydadır. Eşittir hizasındaki çizgi ana çizgidir."
+    ],
+    "motivation_quote": "Rasyonel sayılar TYT'nin hediye netidir aşkım. Adım adım yapınca asla yanlış çıkmaz! 🌸"
+  },
+  {
+    "topic_id": 365,
+    "topic_name": "6. Basit Eşitsizlikler",
+    "title": "Basit Eşitsizlikler — 3 Dakikada Hap Bilgiler 📐",
+    "icon": "📈",
+    "sections": [
+      {
+        "heading": "1. Temel Kurallar",
+        "points": [
+          "Eşitsizliğin her iki tarafı pozitif bir sayıyla çarpılırsa/bölünürse yön DEĞİŞMEZ.",
+          "<b>Kritik Kural:</b> Negatif bir sayıyla çarpılırsa veya bölünürse <b>EŞİTSİZLİK YÖN DEĞİŞTİRİR!</b>",
+          "Taraf tarafa toplama yapılabilir; ancak <u>taraf tarafa çıkarma ve çarpma doğrudan yapılamaz!</u> (Çıkarmak için eksiyle çarpıp toplanır).",
+          "0 < x < 1 ise x² < x olur (Basit kesirlerin kuvveti büyüdükçe değeri küçülür!)."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Eksi İle Çarptın mı?</b> Yönü anında ters çevir: < ise > yap!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> a² < a görüyorsan bu sayı KESİNLİKLE 0 < a < 1 aralığında pozitif basit kesirdir!"
+    ],
+    "motivation_quote": "Eşitsizliklerde işaretlere dikkat edince başarı garantidir bitanem! 🌸"
+  },
+  {
+    "topic_id": 366,
+    "topic_name": "7. Mutlak Değer",
+    "title": "Mutlak Değer — 3 Dakikada Hap Bilgiler 📐",
+    "icon": "🎯",
+    "sections": [
+      {
+        "heading": "1. Tanım ve Geometrik Anlam",
+        "points": [
+          "Mutlak değer bir sayının sayı doğrusunda 0 noktasına olan <b>uzaklığıdır</b>. Uzaklık asla negatif olamaz!",
+          "|x| = x (eğer x ≥ 0 ise)",
+          "|x| = -x (eğer x < 0 ise, dışarı çıkarken pozitif olsun diye eksi ile çarpılır!)",
+          "|x| = a (a > 0) ⇒ x = a veya x = -a",
+          "|x| ≤ a ⇒ -a ≤ x ≤ a",
+          "|x| ≥ a ⇒ x ≥ a veya x ≤ -a"
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Dışarı Çıkarma Testi:</b> İçi pozitifse aynen çıkar, içi negatifse işaret değiştirerek (önüne eksi alarak) çıkar!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> |A| + |B| = 0 ise tek çare A = 0 ve B = 0 olmasıdır. Biri artı biri eksi olamaz!"
+    ],
+    "motivation_quote": "Mutlak değer korkulacak bir konu değil; sadece parantezin içine artı mı eksi mi diye bakacaksın sevgilim 🌸"
+  },
+  {
+    "topic_id": 367,
+    "topic_name": "8. Üslü Sayılar",
+    "title": "Üslü Sayılar — 3 Dakikada Hap Bilgiler 📐",
+    "icon": "⚡",
+    "sections": [
+      {
+        "heading": "1. Temel Özellikler",
+        "points": [
+          "a<sup>0</sup> = 1 (a ≠ 0)",
+          "a<sup>-n</sup> = 1/a<sup>n</sup> (Negatif üs sayıyı takla attırır, işaretini eksi yapmaz!)",
+          "<b>Çarpma:</b> Tabanlar aynıysa üsler toplanır: a<sup>x</sup> · a<sup>y</sup> = a<sup>x+y</sup>",
+          "<b>Bölme:</b> Tabanlar aynıysa üsler çıkarılır: a<sup>x</sup>/a<sup>y</sup> = a<sup>x-y</sup>",
+          "<b>Üssün Üssü:</b> Üsler çarpılır: (a<sup>x</sup>)<sup>y</sup> = a<sup>x·y</sup>",
+          "Üsler aynıysa tabanlar çarpılır: a<sup>x</sup> · b<sup>x</sup> = (a · b)<sup>x</sup>"
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Negatif Üs:</b> Sayıyı tepe taklak çevirir, işaretini değiştirmez! (2<sup>-1</sup> = 1/2)."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> (-2)⁴ = +16 iken -2⁴ = -16'dır! Parantez var mı yok mu dikkat et."
+    ],
+    "motivation_quote": "Üslü sayılar TYT matematiğin omurgasıdır. Bu kurallarla sorular sana vız gelir sevgilim! ⚡🌸"
+  },
+  {
+    "topic_id": 368,
+    "topic_name": "9. Köklü Sayılar",
+    "title": "Köklü Sayılar — 3 Dakikada Hap Bilgiler 📐",
+    "icon": "🌿",
+    "sections": [
+      {
+        "heading": "1. Temel Kurallar",
+        "points": [
+          "<sup>n</sup>√(a<sup>m</sup>) = a<sup>m/n</sup> (Kök aslında rasyonel üslü sayıdır).",
+          "Çift dereceli kökün içi asla negatif olamaz! √x için x ≥ 0.",
+          "√(a<sup>2</sup>) = |a| (Çift dereceli kökten mutlak değerli çıkar!).",
+          "∛(a<sup>3</sup>) = a (Tek dereceli kökten aynen çıkar, içi eksi olabilir).",
+          "√a · √b = √(a · b)",
+          "Paydada kök bırakılmaz, eşlenikle çarpılır: 1/√2 = √2/2."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Eşlenik Hatırlatması:</b> Paydada √a - √b varsa √a + √b ile genişlet!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> √(x<sup>2</sup>) dışarı x değil, |x| olarak çıkar!"
+    ],
+    "motivation_quote": "Köklü sayılar üslü sayıların ikiz kardeşidir. İkisini de cebine koydun mu matematik tamamdır! 🌸"
+  },
+  {
+    "topic_id": 369,
+    "topic_name": "10. Çarpanlara Ayırma",
+    "title": "Çarpanlara Ayırma — 3 Dakikada Hap Bilgiler 📐",
+    "icon": "🧩",
+    "sections": [
+      {
+        "heading": "1. En Önemli 3 Özdeşlik (ÖSYM Bunsuz Sormaz!)",
+        "points": [
+          "<b>1. İki Kare Farkı:</b> a² - b² = (a - b)(a + b)",
+          "<b>2. Tam Kare Açılımı:</b> (a + b)² = a² + 2ab + b²",
+          "<b>3. Tam Kare Çıkarma:</b> (a - b)² = a² - 2ab + b²",
+          "<b>Ortak Parantez:</b> ax + ay = a(x + y)"
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Tam Kare Formülü:</b> Birincinin karesi + Birinci ile ikincinin çarpımının 2 katı + İkincinin karesi!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> (a - b)² ile a² - b² tamamen farklıdır! İki kare farkında parantez yoktur."
+    ],
+    "motivation_quote": "Bu 3 özdeşliği ezberleyen her YKS öğrencisi netlerini en az 3 basamak yukarı taşır bitanem! 🧩🌸"
+  },
+  {
+    "topic_id": 370,
+    "topic_name": "11. Birinci Dereceden Denklemler",
+    "title": "Birinci Dereceden Denklemler — 3 Dakikada Hap Bilgiler 📐",
+    "icon": "⚖️",
+    "sections": [
+      {
+        "heading": "1. Denklem Çözme Adımları",
+        "points": [
+          "ax + b = 0 ⇒ x = -b/a",
+          "Bilinenler bir tarafa, bilinmeyenler diğer tarafa toplanır.",
+          "Eşitliğin diğer tarafına geçen terimin işareti DEĞİŞİR (+ ise -, - ise + olur).",
+          "Taraf tarafa yok etme yöntemiyle iki bilinmeyenli denklem sistemleri kolayca çözülür."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Karşıya Geçiş:</b> Köprüden geçen işaretini değiştirir!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> Sadeleştirme yaparken bilinmeyeni (x) bölersen kök kaybedebilirsin! x(x-2)=0 durumunda x=0'ı unutma."
+    ],
+    "motivation_quote": "Denklem çözmek teraziyi dengede tutmaktır sevgilim, adım adım çözünce sonuç hep doğrudur! 🌸"
+  },
+  {
+    "topic_id": 371,
+    "topic_name": "12. Oran - Orantı ve Problemler",
+    "title": "Oran - Orantı ve Problemler — 3 Dakikada Hap Bilgiler 📐",
+    "icon": "📊",
+    "sections": [
+      {
+        "heading": "1. Doğru ve Ters Orantı",
+        "points": [
+          "<b>Doğru Orantı (y/x = k):</b> Biri artarken diğeri de aynı oranda artar (İçler-dışlar çarpımı yapılır).",
+          "<b>Ters Orantı (y · x = k):</b> Biri artarken diğeri azalır (Örn: İşçi sayısı artarsa işin bitme süresi kısalır; karşılıklı çarpım yapılır).",
+          "<b>Aritmetik Ortalama:</b> AO = (Sayılar Toplamı) / (Sayı Adedi)"
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>İşçi/Zaman Tersliği:</b> İşçi sayısı iki katına çıkarsa süre yarıya iner!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> Orantı sabitini (k) kullan: a/2 = b/3 ⇒ a = 2k, b = 3k yazıp yerine koy."
+    ],
+    "motivation_quote": "İlk 12 konunun taçlandığı yer problemlerdir. Sen bu 12 konuyu bitirdiğin an TYT matematik hedefin cepte! 🌸"
+  }
+]

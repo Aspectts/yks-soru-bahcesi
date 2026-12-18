@@ -1,0 +1,2280 @@
+[
+  {
+    "id": "kim_07_orb_001",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Bir kimyasal tepkimede,\nI. Toplam atom sayısı\nII. Toplam molekül sayısı\nIII. Toplam kütle\nIV. Toplam elektron sayısı\nniceliklerinden hangileri her zaman korunur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I, III ve IV",
+      "D) II, III ve IV",
+      "E) I, II, III ve IV"
+    ],
+    "cevap": "C) I, III ve IV",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kimyasal tepkimelerde atomların türü ve sayısı değişmez; yalnızca atomlar arasındaki bağlar kopar ve yenileri oluşur. Bu yüzden toplam atom sayısı (I) ve atomları oluşturan toplam elektron sayısı (IV) her zaman korunur.\n2) Kütlenin Korunumu Kanunu'na göre tepkimeye giren maddelerin toplam kütlesi, oluşan ürünlerin toplam kütlesine daima eşittir; yani toplam kütle (III) her zaman korunur.\n3) Toplam molekül sayısı ise tepkimeye göre değişebilir (örneğin N₂ + 3H₂ → 2NH₃ tepkimesinde 4 molekülden 2 molekül oluşur). Bu nedenle II her zaman korunmaz.\n4) Dolayısıyla doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_07_orb_002",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "2SO₂(g) + O₂(g) → 2SO₃(g)\nTepkimesiyle ilgili,\nI. Sentez tepkimesidir.\nII. Yanma tepkimesidir.\nIII. Oluşan SO₃ bileşiği yanıcı değildir.\nyargılarından hangileri doğrudur? (₁₆S)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki farklı maddenin (SO₂ ve O₂) birleşerek tek bir bileşik (SO₃) oluşturması nedeniyle bu bir sentez (oluşum) tepkimesidir (I doğru).\n2) Bir maddenin oksijen gazı (O₂) ile verdiği tepkimeler yanma tepkimesi olarak adlandırılır (II doğru).\n3) Kükürt (₁₆S) 6A grubundadır ve alabileceği en yüksek yükseltgenme basamağı +6'dır. SO₃ bileşiğinde S atomu +6 değerlikte olduğundan daha fazla yükseltgenemez, yani yanıcı değildir (III doğru).\n4) Bu nedenle üç yargı da doğrudur ve cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_07_orb_003",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "MgCO₃(k) → MgO(k) + CO₂(g)\nTepkimesi ile ilgili;\nI. Analiz tepkimesidir.\nII. Açığa çıkan gaz asidiktir.\nIII. Homojen bir tepkimedir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tek bir bileşiğin (MgCO₃) daha basit maddelere (MgO ve CO₂) parçalanması bir analiz (ayrışma) tepkimesidir (I doğru).\n2) Açığa çıkan CO₂ gazı oksijence zengin bir ametal oksit olduğundan asidik oksittir (II doğru).\n3) Tepkimedeki maddeler katı (k) ve gaz (g) gibi farklı fiziksel hallerde bulunduğu için tepkime heterojendir, homojen değildir (III yanlış).\n4) Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_07_orb_004",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(s) + ısı\nSabit hacimli bir kapta gerçekleşen yukarıdaki tepkimede,\nI. Toplam molekül sayısı\nII. Moleküllerin türü\nIII. Gaz basıncı\nniceliklerinden hangileri kesinlikle korunmuştur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tepkime denklemindeki katsayılara bakıldığında girenlerde 1 mol CH₄ ve 2 mol O₂ olmak üzere toplam 3 mol molekül vardır. Ürünlerde ise 1 mol CO₂ ve 2 mol H₂O olmak üzere yine toplam 3 mol molekül oluşmuştur. Yani toplam molekül sayısı korunmuştur (I doğru).\n2) Kimyasal tepkimede giren moleküller (CH₄, O₂) yeni moleküllere (CO₂, H₂O) dönüştüğü için moleküllerin türü değişmiştir (II yanlış).\n3) Girenlerde 3 mol gaz varken ürünlerde yalnızca 1 mol gaz (CO₂) kalmıştır, H₂O sıvıdır; ayrıca tepkime ekzotermiktir. Gaz mol sayısı azaldığı için gaz basıncı kesinlikle korunmuştur denemez (III yanlış).\n4) Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_07_orb_005",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "İçerisinde Na₂SO₄ çözeltisi bulunan tüpe damla damla BaCl₂ çözeltisi eklendiğinde beyaz renkli BaSO₄ katısı çöküyor.\nBuna göre,\nI. Net iyonik eşitlik,\nBa²⁺(suda) + SO₄²⁻(suda) → BaSO₄(katı)\nşeklindedir.\nII. Na⁺ ve Cl⁻ iyonları seyirci iyonlardır.\nIII. Analiz tepkimesi gerçekleşmiştir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Na₂SO₄(suda) + BaCl₂(suda) → BaSO₄(katı) + 2NaCl(suda) tepkimesi bir çözünme-çökelme tepkimesidir. Çöken katıyı oluşturan iyonlar net iyon denklemini verir: Ba²⁺(suda) + SO₄²⁻(suda) → BaSO₄(katı) (I doğru).\n2) Çökmeye katılmayıp çözeltide serbest halde kalan Na⁺ ve Cl⁻ iyonları seyirci (gözlemci) iyonlardır (II doğru).\n3) Bu olay bir ayrışma (analiz) tepkimesi değil, iki sulu çözeltinin karışmasıyla oluşan çözünme-çökelme tepkimesidir (III yanlış).\n4) Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "kim_07_orb_006",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "2MnO₂ + 4KOH + O₂ → 2X + 2H₂O\nYukarıdaki denkleştirilmiş tepkime denkleminde gösterilen X taneciği aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) MnO₄",
+      "B) KMnO₄",
+      "C) K₂MnO₄",
+      "D) K₂O",
+      "E) K₂MnO₂"
+    ],
+    "cevap": "C) K₂MnO₄",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denkleştirilmiş tepkimede girenler ve ürünlerdeki her elementin atom sayısı eşit olmalıdır.\n2) Sol taraftaki atomları sayalım: 2 Mn, 4 K, 4 H ve (2×2 + 4×1 + 2) = 10 O atomu vardır.\n3) Sağ tarafta 2H₂O içinde 4 H ve 2 O atomu bulunur. Geriye kalan atomlar 2X yapısının içinde olmalıdır: 2 Mn, 4 K ve (10 - 2) = 8 O atomu.\n4) 2X = K₄Mn₂O₈ olduğuna göre her iki tarafı 2'ye böldüğümüzde X = K₂MnO₄ bulunur.\n5) Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_07_orb_007",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "HNO₃(suda) + NaOH(suda) → NaNO₃(suda) + H₂O(s)\nYukarıda verilen tepkime ile ilgili,\nI. Asit - baz tepkimesidir.\nII. Na⁺ ve NO₃⁻ seyirci iyonlardır.\nIII. Net iyon denklemi H⁺(suda) + OH⁻(suda) → H₂O(s) şeklindedir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) HNO₃ kuvvetli bir asit, NaOH ise kuvvetli bir bazdır. İkisinin tepkimesinden tuz (NaNO₃) ve su (H₂O) oluştuğu için bu bir asit-baz (nötralleşme) tepkimesidir (I doğru).\n2) Oluşan NaNO₃ tuzu suda iyonlaşmış halde kaldığı için Na⁺ ve NO₃⁻ iyonları tepkimede seyirci iyonlardır (II doğru).\n3) Asit-baz tepkimelerinde suyu oluşturan asitten gelen H⁺ ile bazdan gelen OH⁻ iyonlarıdır; bu nedenle net iyon denklemi H⁺(suda) + OH⁻(suda) → H₂O(s) şeklindedir (III doğru).\n4) Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_07_orb_008",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "I. Mg(k) + 1/2 O₂(g) → MgO(k)\nII. 2KOH(aq) + H₂SO₄(aq) → K₂SO₄(aq) + 2H₂O(s)\nIII. Pb(NO₃)₂(aq) + Na₂S(aq) → PbS(k) + 2NaNO₃(aq)\nYukarıdaki tepkimelerin sınıflandırılması aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yanma: I, Asit - Baz: II, Çözünme - Çökelme: III",
+      "B) Yanma: I, Asit - Baz: III, Çözünme - Çökelme: II",
+      "C) Yanma: II, Asit - Baz: I, Çözünme - Çökelme: III",
+      "D) Yanma: II, Asit - Baz: III, Çözünme - Çökelme: I",
+      "E) Yanma: III, Asit - Baz: I, Çözünme - Çökelme: II"
+    ],
+    "cevap": "A) Yanma: I, Asit - Baz: II, Çözünme - Çökelme: III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. tepkimede Mg katısı O₂ gazı ile tepkimeye girmiştir; O₂ ile gerçekleşen bu tepkime yanma tepkimesidir.\n2) II. tepkimede baz (KOH) ile asit (H₂SO₄) tepkimeye girerek tuz ve su oluşturmuştur; bu bir asit-baz tepkimesidir.\n3) III. tepkimede iki sulu çözelti (aq) karıştırıldığında suda çözünmeyen PbS katısı (k) oluşmuştur; bu bir çözünme-çökelme tepkimesidir.\n4) Buna göre Yanma: I, Asit - Baz: II, Çözünme - Çökelme: III olur ve doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_07_orb_009",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "2KClO₃(k) → 2KCl(k) + 3O₂(g)\nYukarıda denklemi verilen tepkime ile ilgili,\nI. Ayrışma tepkimesidir.\nII. Toplam katı kütlesi korunmuştur.\nIII. Maddenin fiziksel ve kimyasal özellikleri değişmiştir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) KClO₃ bileşiği KCl ve O₂ maddelerine parçalandığı için bu bir ayrışma (analiz) tepkimesidir (I doğru).\n2) Katı haldeki KClO₃'ün bir kısmı gaz halindeki O₂'ye dönüştüğü için toplam kütle korunmasına rağmen toplam katı kütlesi azalır, yani korunmaz (II yanlış).\n3) Kimyasal tepkimelerde yeni maddeler oluştuğundan maddenin hem kimyasal hem de fiziksel özellikleri değişir (III doğru).\n4) Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "kim_07_orb_010",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Rüstem'in fizik dersinden yazılı sınavı olduğu için kaygı duymaktadır. Bu nedenle midesi ağrımakta ve yanmaktadır. Rüstem mide ağrısını azaltmak için, içinde Magnezya sütü (Mg(OH)₂) bulunan anti-asit ilacı alır. Rüstem'in aldığı anti-asit, midesindeki asit (HCl) ile tepkime verir ve rahatlar.\n\nBu olayla ilgili;\nI. Asit–baz tepkimesidir.\nII. Mg(OH)₂ + 2HCl → MgCl₂ + 2H₂O tepkimesi gerçekleşmiştir.\nIII. Net iyon denklemi Mg²⁺ + 2Cl⁻ → MgCl₂ şeklindedir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mg(OH)₂ bir baz, HCl ise kuvvetli bir asittir. Asit ile bazın tepkimeye girerek tuz ve su oluşturması asit–baz (nötralleşme) tepkimesidir (I doğru).\n2) Denklem denkleştirildiğinde 1 mol Mg(OH)₂ ile 2 mol HCl tepkimeye girerek 1 mol MgCl₂ tuzu ve 2 mol H₂O oluşturur: Mg(OH)₂ + 2HCl → MgCl₂ + 2H₂O (II doğru).\n3) Asit–baz tepkimelerinde net iyon denklemi su oluşumunu gösteren H⁺(suda) + OH⁻(suda) → H₂O(s) (veya Mg(OH)₂ katısı için Mg(OH)₂(k) + 2H⁺(suda) → Mg²⁺(suda) + 2H₂O(s)) şeklindedir. Mg²⁺ ve Cl⁻ iyonları suda çözünmüş seyirci iyonlardır, katı MgCl₂ oluşturmazlar (III yanlış).\nDoğru cevap: B) I ve II"
+  },
+  {
+    "id": "kim_07_orb_011",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki tepkimelerden hangisinin karşısında türü yanlış verilmiştir? (Tepkime — Türü)",
+    "gorsel": null,
+    "siklar": [
+      "A) HNO₃ + NaOH → NaNO₃ + H₂O — Asit-baz",
+      "B) CH₄ + 2O₂ → CO₂ + 2H₂O — Yanma",
+      "C) CaCO₃ → CaO + CO₂ — Sentez",
+      "D) 2Fe + 3/2 O₂ → Fe₂O₃ — Yanma",
+      "E) AgNO₃ + NaCl → AgCl(k) + NaNO₃ — Çözünme-çökelme"
+    ],
+    "cevap": "C) CaCO₃ → CaO + CO₂ — Sentez",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A seçeneğinde HNO₃ (asit) ve NaOH (baz) tepkimeye girip tuz ve su oluşturduğu için asit–baz tepkimesidir.\n2) B ve D seçeneklerinde maddeler O₂ gazı ile tepkimeye girdiği için yanma tepkimesidir.\n3) E seçeneğinde iki sulu çözeltiden suda çözünmeyen AgCl(k) katısı oluştuğu için çözünme–çökelme tepkimesidir.\n4) C seçeneğinde tek bir bileşik (CaCO₃) ısı etkisiyle iki farklı maddeye (CaO ve CO₂) ayrışmıştır. Bir maddenin daha basit maddelere ayrışması sentez değil, analiz (ayrışma) tepkimesidir.\nDoğru cevap: C) CaCO₃ → CaO + CO₂ — Sentez"
+  },
+  {
+    "id": "kim_07_orb_012",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "CaCO₃(k) + ısı → CaO(k) + X(g)\n\nTepkimesi için;\nI. Analiz tepkimesidir.\nII. Açığa çıkan X gazı CO₂'dir.\nIII. Endotermiktir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tek bir bileşik olan CaCO₃(k), iki farklı maddeye ayrıştığı için tepkime bir analiz (ayrışma) tepkimesidir (I doğru).\n2) Atom sayısı ve türü korunur: Girenlerde 1 Ca, 1 C ve 3 O atomu vardır. Ürünlerdeki CaO içinde 1 Ca ve 1 O bulunduğundan, X gazı 1 C ve 2 O atomu içermelidir; yani X = CO₂'dir (II doğru).\n3) Tepkime denkleminde \"ısı\" girenler tarafında olduğu için olay dışarıdan ısı alarak gerçekleşen endotermik bir tepkimedir (III doğru).\nDoğru cevap: E) I, II ve III"
+  },
+  {
+    "id": "kim_07_orb_013",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki değişimlerden hangisi yanma tepkimesi değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Demirin paslanması",
+      "B) Fosfor elementinin P₄O₁₀ bileşiğine dönüşmesi",
+      "C) Hidrojen ve oksijen gazının suya dönüşmesi",
+      "D) Kömürün küle dönüşmesi",
+      "E) Travertenlerin oluşumu"
+    ],
+    "cevap": "E) Travertenlerin oluşumu",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir maddenin oksijen (O₂) ile tepkimeye girmesine yanma denir. Demirin paslanması (4Fe + 3O₂ → 2Fe₂O₃) yavaş yanmadır.\n2) Fosforun P₄O₁₀'a dönüşmesi (P₄ + 5O₂ → P₄O₁₀), hidrojenin O₂ ile su oluşturması (2H₂ + O₂ → 2H₂O) ve kömürün yanarak küle dönüşmesi O₂ ile gerçekleşen yanma tepkimeleridir.\n3) Travertenlerin oluşumu ise sudaki kalsiyum bikarbonatın çökelerek CaCO₃ katısı oluşturmasıdır (Ca(HCO₃)₂(suda) → CaCO₃(k) + H₂O(s) + CO₂(g)); O₂ ile gerçekleşen bir yanma tepkimesi değildir.\nDoğru cevap: E) Travertenlerin oluşumu"
+  },
+  {
+    "id": "kim_07_orb_014",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "1. NaCl(sıvı) → Na(k) + 1/2 Cl₂(g)\n2. NaCl(suda) → Na⁺(suda) + Cl⁻(suda)\n\nYukarıda verilen 1. ve 2. olaylarla ilgili,\nI. 2. olayda maddenin kimlik özelliği değişmiştir.\nII. 1. olayda toplam kütle korunur.\nIII. Her iki olayda kimyasal değişimdir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1. olayda sıvı NaCl bileşiği elektrolizle kendini oluşturan Na ve Cl₂ elementlerine ayrışmıştır; bu bir kimyasal değişimdir. Tüm kimyasal ve fiziksel olaylarda toplam kütle korunur (II doğru).\n2) 2. olay ise NaCl katısının suda iyonlarına ayrışarak çözünmesidir. Tuzun suda çözünmesi fiziksel bir değişimdir; fiziksel değişimlerde maddenin kimlik özelliği değişmez (I ve III yanlış).\nDoğru cevap: B) Yalnız II"
+  },
+  {
+    "id": "kim_07_orb_015",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki tepkimelerden hangisi asit-baz tepkimesi değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) HCl + NH₃ → NH₄Cl",
+      "B) CO₂ + CaO → CaCO₃",
+      "C) HCl + KOH → KCl + H₂O",
+      "D) CH₃COOH + NaOH → CH₃COONa + H₂O",
+      "E) Pb(NO₃)₂ + Na₂S → PbS + 2NaNO₃"
+    ],
+    "cevap": "E) Pb(NO₃)₂ + Na₂S → PbS + 2NaNO₃",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A'da asit (HCl) ile baz (NH₃) tepkimeye girerek NH₄Cl tuzunu oluşturur.\n2) B'de asidik oksit (CO₂) ile bazik oksit (CaO) tepkimeye girerek CaCO₃ tuzunu oluşturur; bu da bir asit–baz tepkimesidir.\n3) C ve D seçeneklerinde asit (HCl, CH₃COOH) ile baz (KOH, NaOH) tepkimeye girip tuz ve su oluşturur.\n4) E seçeneğinde ise iki tuzun (Pb(NO₃)₂ ve Na₂S) sulu çözeltileri karıştırılarak suda çözünmeyen PbS katısı elde edilmiştir; bu bir çözünme–çökelme tepkimesidir, asit–baz tepkimesi değildir.\nDoğru cevap: E) Pb(NO₃)₂ + Na₂S → PbS + 2NaNO₃"
+  },
+  {
+    "id": "kim_07_orb_016",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen kimyasal tepkimelerin hangisinde tepkime denklemi yanlış denkleştirilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) HF + KOH → KF + H₂O",
+      "B) 2NaIO₃ + BaCl₂ → Ba(IO₃)₂ + 2NaCl",
+      "C) N₂ + 3H₂ → 2NH₃",
+      "D) Mg₃N₂ + 3H₂O → 3Mg(OH)₂ + 2NH₃",
+      "E) Cu(NO₃)₂ + H₂S → CuS + 2HNO₃"
+    ],
+    "cevap": "D) Mg₃N₂ + 3H₂O → 3Mg(OH)₂ + 2NH₃",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denkleştirilmiş bir tepkimede girenlerdeki ve ürünlerdeki her atomun sayısı eşit olmalıdır.\n2) A, B, C ve E seçeneklerinde giren ve ürünlerdeki tüm atom sayıları eşittir.\n3) D seçeneğine bakalım: Girenlerde 3 Mg, 2 N, 6 H ve 3 O atomu vardır. Ürünlerde ise 3 Mg, 2 N, 6 O ve (6 + 6 =) 12 H atomu vardır. Hidrojen ve oksijen sayıları eşit değildir; doğru denklem Mg₃N₂ + 6H₂O → 3Mg(OH)₂ + 2NH₃ olmalıdır.\nDoğru cevap: D) Mg₃N₂ + 3H₂O → 3Mg(OH)₂ + 2NH₃"
+  },
+  {
+    "id": "kim_07_orb_017",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "X + H₂O → Y + 1/2 H₂\nY + CH₃COOH → CH₃COONa + H₂O\n\nYukarıda verilen tepkimelerde yer alan X aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Na",
+      "B) NaH",
+      "C) Na₂O",
+      "D) NaOH",
+      "E) NaCl"
+    ],
+    "cevap": "A) Na",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci tepkimeden Y'yi bulalım: Y + CH₃COOH → CH₃COONa + H₂O. Asit (CH₃COOH) ile tepkimeye girerek sodyum tuzu ve su oluşturduğuna göre ve atom denkliğinden (sağda 1 Na, 1 fazla O ve 1 fazla H var) Y = NaOH olmalıdır.\n2) Y = NaOH bilgisini birinci tepkimede yerine koyalım: X + H₂O → NaOH + 1/2 H₂.\n3) Sağ tarafta toplam 1 Na, 1 O ve 2 H atomu vardır. Sol taraftaki H₂O zaten 1 O ve 2 H atomu içerdiğinden X maddesi yalnızca 1 Na atomu içermelidir; yani X = Na'dır.\nDoğru cevap: A) Na"
+  },
+  {
+    "id": "kim_07_orb_018",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "2SO₂ + O₂ → 2SO₃\n\nTepkimesiyle ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sentez tepkimesidir.",
+      "B) Yanma tepkimesidir.",
+      "C) SO₂ gazı yanıcıdır.",
+      "D) Ekzotermik bir tepkimedir.",
+      "E) Analiz tepkimesidir."
+    ],
+    "cevap": "E) Analiz tepkimesidir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki farklı madde (SO₂ ve O₂) birleşerek tek bir bileşik (SO₃) oluşturduğu için bu tepkime bir sentez (oluşum) tepkimesidir (A doğru).\n2) O₂ gazı ile gerçekleştiği için yanma tepkimesidir ve tepkimeye giren SO₂ gazı yanıcı özellik gösterir (B ve C doğru).\n3) Azotun yanması dışındaki tüm yanma tepkimeleri ısı açığa çıkarır, yani ekzotermiktir (D doğru).\n4) Analiz tepkimesi bir bileşiğin daha basit maddelere ayrışmasıdır; bu tepkimede ise birleşme gerçekleştiği için analiz tepkimesi değildir (E yanlış).\nDoğru cevap: E) Analiz tepkimesidir."
+  },
+  {
+    "id": "kim_07_orb_019",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "N₂(g) + 3H₂(g) → 2NH₃(g)\nTepkimesine göre NK'da 5,6 L hacim kaplayan N₂ (Azot) gazının yeterince H₂ ile tam verimli tepkimesinden en fazla kaç gram NH₃ oluşur? (H: 1, N: 14 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 1,7",
+      "B) 8,5",
+      "C) 17",
+      "D) 21",
+      "E) 34"
+    ],
+    "cevap": "B) 8,5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Normal koşullarda (NK) 1 mol gaz 22,4 L hacim kaplar. Buradan N₂ gazının mol sayısını bulalım: n(N₂) = 5,6 / 22,4 = 0,25 mol.\n2) Tepkime denklemine göre 1 mol N₂ tepkimeye girdiğinde 2 mol NH₃ oluşur. O hâlde 0,25 mol N₂'den 2 × 0,25 = 0,5 mol NH₃ oluşur.\n3) NH₃'ün mol kütlesi: M(NH₃) = 14 + 3 × 1 = 17 g/mol.\n4) Oluşan NH₃ kütlesi: m = 0,5 mol × 17 g/mol = 8,5 gramdır."
+  },
+  {
+    "id": "kim_07_orb_020",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "CaCO₃(k) + ısı → CaO(k) + CO₂(g)\nTepkimesine göre normal koşullarda 5,6 litre hacim kaplayan CO₂ gazı açığa çıkması için, kaç gram CaCO₃ katısı parçalanmalıdır? (C: 12, O: 16, Ca: 40 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 25",
+      "B) 40",
+      "C) 50",
+      "D) 75",
+      "E) 80"
+    ],
+    "cevap": "A) 25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Normal koşullarda 1 mol gaz 22,4 L hacim kapladığına göre açığa çıkan CO₂'nin mol sayısı: n(CO₂) = 5,6 / 22,4 = 0,25 mol.\n2) Denkleme göre 1 mol CO₂ oluşması için 1 mol CaCO₃ parçalanmalıdır. Bu nedenle 0,25 mol CO₂ için 0,25 mol CaCO₃ gerekir.\n3) CaCO₃'ın mol kütlesi: 40 + 12 + 3 × 16 = 100 g/mol.\n4) Gerekli CaCO₃ kütlesi: m = 0,25 mol × 100 g/mol = 25 gramdır."
+  },
+  {
+    "id": "kim_07_orb_021",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "3,2 gram Cu₂S katısının,\nCu₂S(k) + O₂(g) → 2Cu(k) + SO₂(g)\ndenklemine göre yeterli miktarda O₂ gazı ile tam verimle tepkimesinden normal koşullarda kaç litre SO₂ gazı oluşur? (S: 32, Cu: 64 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 4,48",
+      "B) 2,24",
+      "C) 1,12",
+      "D) 0,448",
+      "E) 0,224"
+    ],
+    "cevap": "D) 0,448",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Cu₂S'nin mol kütlesini hesaplayalım: M(Cu₂S) = 2 × 64 + 32 = 160 g/mol.\n2) Tepkimeye giren Cu₂S'nin mol sayısı: n(Cu₂S) = 3,2 / 160 = 0,02 mol.\n3) Denklem katsayılarına göre 1 mol Cu₂S'ten 1 mol SO₂ gazı oluşur. Dolayısıyla n(SO₂) = 0,02 moldür.\n4) Normal koşullarda 0,02 mol SO₂ gazının hacmi: V = 0,02 × 22,4 = 0,448 L olur."
+  },
+  {
+    "id": "kim_07_orb_022",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Yeteri kadar hidrojen ve oksijen gazı kullanılarak,\nH₂(g) + 1/2 O₂(g) → H₂O(g)\ndenklemine göre 72 gram H₂O elde ediliyor.\nBuna göre, tepkimede harcanan hidrojen ve oksijen gazları toplam kaç moldür? (H: 1, O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 10",
+      "C) 8",
+      "D) 6",
+      "E) 4"
+    ],
+    "cevap": "D) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) H₂O'nun mol kütlesi: M(H₂O) = 2 × 1 + 16 = 18 g/mol.\n2) Oluşan H₂O'nun mol sayısı: n(H₂O) = 72 / 18 = 4 mol.\n3) Denkleme göre 1 mol H₂O oluşurken 1 mol H₂ ve 0,5 mol O₂ harcanır. Buna göre 4 mol H₂O oluşurken 4 mol H₂ ve 4 × 0,5 = 2 mol O₂ harcanır.\n4) Harcanan gazların toplam mol sayısı: 4 + 2 = 6 moldür."
+  },
+  {
+    "id": "kim_07_orb_023",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "10,6 gram Na₂CO₃ katısı ağzı açık bir kapta ısıtıldığında,\nNa₂CO₃(k) + ısı → Na₂O(k) + CO₂(g)\ntepkimesine göre parçalanmaktadır.\nTepkime tam verimle gerçekleştiğine göre kaptaki katı kütlesi kaç gram azalmıştır? (C: 12, O: 16, Na: 23 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 2,2",
+      "B) 4,4",
+      "C) 6,2",
+      "D) 8,8",
+      "E) 13,2"
+    ],
+    "cevap": "B) 4,4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Na₂CO₃'ın mol kütlesi: M(Na₂CO₃) = 2 × 23 + 12 + 3 × 16 = 106 g/mol.\n2) Tepkimeye giren Na₂CO₃'ın mol sayısı: n = 10,6 / 106 = 0,1 mol.\n3) Denkleme göre 0,1 mol Na₂CO₃ parçalandığında 0,1 mol CO₂ gazı oluşur ve ağzı açık kaptan uzaklaşır. Katı kütlesindeki azalma, çıkan CO₂ gazının kütlesine eşittir.\n4) M(CO₂) = 12 + 2 × 16 = 44 g/mol olduğundan azalan katı kütlesi: 0,1 × 44 = 4,4 gramdır."
+  },
+  {
+    "id": "kim_07_orb_024",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "CO(g) + 1/2 O₂(g) → CO₂(g)\nTepkimesine göre harcanan CO gazının kütlesi O₂ gazının kütlesinden 3 gram daha fazladır.\nBuna göre;\nI. NK'da 5,6 L CO tepkimeye girmiştir.\nII. 4 gram O₂ gazı harcanmıştır.\nIII. 0,4 mol CO₂ gazı oluşur.\nyargılarından hangileri doğrudur? (C: 12, O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) M(CO) = 12 + 16 = 28 g/mol ve M(O₂) = 32 g/mol'dür. Denkleme göre n mol CO ile 0,5n mol O₂ tepkimeye girer; yani harcanan CO kütlesi 28n gram, O₂ kütlesi ise 0,5n × 32 = 16n gramdır.\n2) Kütle farkı 3 gram verildiğine göre 28n - 16n = 3 → 12n = 3 → n = 0,25 mol bulunur.\n3) I. yargı: 0,25 mol CO gazı NK'da 0,25 × 22,4 = 5,6 L hacim kaplar (Doğru).\n4) II. yargı: Harcanan O₂ kütlesi 16 × 0,25 = 4 gramdır (Doğru).\n5) III. yargı: Oluşan CO₂ gazı 0,25 moldür, 0,4 mol değildir (Yanlış). Doğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_07_orb_025",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "2N₂O₅(g) → 4NO₂(g) + O₂(g)\nTepkimesine göre NK'da 11,2 L N₂O₅ gazının tam verimle parçalanması sonucunda en fazla kaç gram O₂ gazı oluşur? (O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 8",
+      "C) 16",
+      "D) 24",
+      "E) 32"
+    ],
+    "cevap": "B) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) NK'da 11,2 L N₂O₅ gazının mol sayısı: n(N₂O₅) = 11,2 / 22,4 = 0,5 mol.\n2) Denklem katsayılarına göre 2 mol N₂O₅ parçalandığında 1 mol O₂ oluşur. O hâlde 0,5 mol N₂O₅'ten 0,5 / 2 = 0,25 mol O₂ oluşur.\n3) M(O₂) = 2 × 16 = 32 g/mol olduğundan oluşan O₂ kütlesi: m = 0,25 × 32 = 8 gramdır."
+  },
+  {
+    "id": "kim_07_orb_026",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Propan (C₃H₈) gazının yanma tepkimesi aşağıda verilmiştir.\nC₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(s)\nYukarıdaki tepkime denklemine göre 22 g propan gazı tam olarak yandığında,\nI. 2,5 mol O₂ gazı kullanılır.\nII. NK'da 33,6 L CO₂ gazı oluşur.\nIII. 18 gram H₂O oluşur.\nyargılarından hangileri doğrudur? (H: 1, C: 12, O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Propanın mol kütlesi: M(C₃H₈) = 3 × 12 + 8 × 1 = 44 g/mol. Buradan n(C₃H₈) = 22 / 44 = 0,5 mol bulunur.\n2) I. yargı: 1 mol C₃H₈ için 5 mol O₂ gerektiğinden 0,5 mol için 0,5 × 5 = 2,5 mol O₂ kullanılır (Doğru).\n3) II. yargı: 0,5 × 3 = 1,5 mol CO₂ oluşur. NK'da hacmi 1,5 × 22,4 = 33,6 L olur (Doğru).\n4) III. yargı: 0,5 × 4 = 2 mol H₂O oluşur. M(H₂O) = 18 g/mol olduğundan kütlesi 2 × 18 = 36 gramdır, 18 gram değildir (Yanlış). Doğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_07_orb_027",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Ağzı açık bir kapta 50 gram CaCO₃ katısı ısıtılıyor.\nCaCO₃(k) + ısı → CaO(k) + CO₂(g)\ntepkimesine göre CaCO₃'ın tamamı parçalandığında,\nI. Tepkimeye giren CaCO₃ katısı 0,5 moldür.\nII. Kabın toplam kütlesi 22 gram azalır.\nIII. Toplam kütle korunur.\nyargılarından hangileri doğru olur? (C: 12, O: 16, Ca: 40 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) M(CaCO₃) = 40 + 12 + 3 × 16 = 100 g/mol. Tepkimeye giren CaCO₃'ın mol sayısı: 50 / 100 = 0,5 mol (I. yargı doğru).\n2) Denkleme göre 0,5 mol CaCO₃ parçalandığında 0,5 mol CO₂ gazı oluşur ve ağzı açık kaptan dışarı çıkar. M(CO₂) = 44 g/mol olduğu için kaptan çıkan gaz kütlesi 0,5 × 44 = 22 gramdır; dolayısıyla kabın kütlesi 22 gram azalır (II. yargı doğru).\n3) Kütlenin Korunumu Kanunu'na göre tüm kimyasal tepkimelerde (oluşan gaz dahil tüm ürünlerin toplamı ile girenlerin toplamı eşit olduğundan) toplam kütle daima korunur (III. yargı doğru)."
+  },
+  {
+    "id": "kim_07_orb_028",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Mg(k) + 2HCl(suda) → MgCl₂(suda) + H₂(g)\n0,8 mol Mg ve 0,8 mol HCl'nin tepkimesi sonucunda en fazla kaç gram H₂ gazı oluşur? (H: 1 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,2",
+      "B) 0,4",
+      "C) 0,8",
+      "D) 1,2",
+      "E) 1,6"
+    ],
+    "cevap": "C) 0,8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tepkime denklemine göre 1 mol Mg ile 2 mol HCl tepkimeye girer ve 1 mol H₂ gazı oluşur.\n2) Başlangıçta 0,8 mol Mg ve 0,8 mol HCl vardır. 0,8 mol Mg'nin tamamının harcanması için 1,6 mol HCl gerekir; ancak elimizde sadece 0,8 mol HCl olduğundan sınırlayıcı bileşen HCl'dir.\n3) 2 mol HCl'den 1 mol H₂ oluştuğuna göre, 0,8 mol HCl tamamen tükendiğinde 0,4 mol H₂ gazı oluşur (0,4 mol Mg artar).\n4) H₂'nin mol kütlesi 2 × 1 = 2 g/mol olduğundan, oluşan H₂ kütlesi = 0,4 mol × 2 g/mol = 0,8 gramdır."
+  },
+  {
+    "id": "kim_07_orb_029",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "3Fe(k) + 4H₂O(g) → Fe₃O₄(k) + 4H₂(g)\nDenklemine göre 0,3 mol Fe ve 0,5 mol H₂O tam verimle tepkimeye giriyor.\nBuna göre,\nI. 16,8 g Fe harcanır.\nII. 0,1 mol H₂O artar.\nIII. Oluşan H₂ gazı normal koşullarda 11,2 L hacim kaplar.\nyargılarından hangileri doğrudur? (H: 1, O: 16, Fe: 56 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) II ve III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Katsayılara göre 3 mol Fe ile 4 mol H₂O tepkimeye girer. Bu orana göre 0,3 mol Fe ile 0,4 mol H₂O tepkimeye girebilir.\n2) Elimizde 0,5 mol H₂O olduğu için Fe'nin tamamı (0,3 mol) harcanır, 0,5 - 0,4 = 0,1 mol H₂O artar. Harcanan Fe kütlesi = 0,3 × 56 = 16,8 g'dır. (I ve II doğrudur)\n3) 0,3 mol Fe harcandığında katsayı oranından 0,4 mol H₂ gazı oluşur. Normal koşullarda 1 mol gaz 22,4 L hacim kapladığından 0,4 × 22,4 = 8,96 L hacim kaplar; 11,2 L değildir. (III yanlıştır)"
+  },
+  {
+    "id": "kim_07_orb_030",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Eşit mollerde CH₄ ve O₂ gazları,\nCH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g)\ndenklemine göre tepkimeye giriyor.\nNŞA'da 11,2 litre CO₂ gazı oluştuğuna göre, tepkime sonunda kaç gram madde artar? (H: 1, C: 12, O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 8",
+      "C) 16",
+      "D) 24",
+      "E) 32"
+    ],
+    "cevap": "B) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) NŞA'da 1 mol gaz 22,4 L hacim kaplar. Oluşan CO₂ gazı = 11,2 / 22,4 = 0,5 mol'dür.\n2) Denklem katsayılarına göre 0,5 mol CO₂ oluşması için 0,5 mol CH₄ ve 1,0 mol O₂ harcanmalıdır.\n3) Başlangıçta eşit mollerde alındıklarına ve en az 1,0 mol O₂ gerektiğine göre, başlangıçta her ikisinden de 1,0 mol alınmıştır (O₂ tamamen tükenir).\n4) Tepkime sonunda artan madde = 1,0 - 0,5 = 0,5 mol CH₄'tür. CH₄'ün mol kütlesi 12 + 4 = 16 g/mol olduğundan artan kütle = 0,5 × 16 = 8 gramdır."
+  },
+  {
+    "id": "kim_07_orb_031",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Aşağıda bazı tepkime denklemleri verilmiştir.\nI. 2Mg(k) + O₂(g) → 2MgO(k)\nII. 4NO(g) + 3O₂(g) → 2N₂O₅(g)\nIII. SO₃(g) + H₂O(s) → H₂SO₄(suda)\nEşit mollerde reaktif kullanıldığında hangilerinde artan madde olmaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşit mollerde alınan maddelerin artansız tükenebilmesi için tepkime denklemindeki katsayılarının eşit olması gerekir.\n2) I. tepkimede Mg'nin katsayısı 2, O₂'nin katsayısı 1'dir (eşit değil, O₂ artar).\n3) II. tepkimede NO'nun katsayısı 4, O₂'nin katsayısı 3'tür (eşit değil, O₂ artar).\n4) III. tepkimede SO₃ ve H₂O'nun katsayıları 1'e 1 yani eşittir. Eşit mollerde alındıklarında ikisi de tamamen tükenir, artan madde olmaz."
+  },
+  {
+    "id": "kim_07_orb_032",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Bir miktar X₂ gazı, 3,2 gram Y₂ gazı ile X₂Y vermek üzere birleştiğinde 2,8 gram X₂ gazı artıyor.\nBuna göre başlangıçtaki X₂ gazı kaç gramdır? (X: 1, Y: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 3,0",
+      "B) 3,2",
+      "C) 3,6",
+      "D) 4,0",
+      "E) 5,6"
+    ],
+    "cevap": "B) 3,2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) X₂Y bileşiğindeki sabit kütle birleşme oranı m(X) / m(Y) = (2 × 1) / (1 × 16) = 2 / 16 = 1 / 8'dir.\n2) Yani her 8 gram Y ile 1 gram X birleşir. 3,2 gram Y₂ tamamen harcandığına göre tepkimeye giren X₂ kütlesi = 3,2 / 8 = 0,4 gramdır.\n3) Tepkime sonunda 2,8 gram X₂ arttığına göre, başlangıçtaki X₂ kütlesi = 0,4 + 2,8 = 3,2 gramdır."
+  },
+  {
+    "id": "kim_07_orb_033",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "X₂ ile Y₃ tepkimeye girdiğinde yalnız X₂Y oluşturmaktadır. Tepkimenin başlangıcında 0,3 mol X₂ ve 0,3 mol Y₃ alınmıştır.\nBu tepkimede X₂ ve Y₃'ten birinin tamamı tükendiğine göre,\nI. Tamamı tükenen X₂'dir.\nII. 0,3 mol X₂Y oluşmuştur.\nIII. 0,1 mol Y₃ artmıştır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tepkimenin denkleştirilmiş denklemi: 3X₂ + Y₃ → 3X₂Y şeklindedir.\n2) Katsayılara göre 3 mol X₂ ile 1 mol Y₃ tepkimeye girer. Başlangıçtaki 0,3 mol X₂ tamamen harcandığında bunun üçte biri kadar yani 0,1 mol Y₃ harcanır ve 0,3 mol X₂Y oluşur.\n3) Bu durumda tamamı tükenen madde X₂'dir (I doğru) ve 0,3 mol X₂Y oluşmuştur (II doğru).\n4) Artan Y₃ miktarı ise 0,3 - 0,1 = 0,2 mol'dür; 0,1 mol değildir (III yanlış)."
+  },
+  {
+    "id": "kim_07_orb_034",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g)\nYukarıda verilen tepkime denklemine göre 4,8 gram CH₄ gazı 12,8 gram O₂ gazı ile yakılıyor.\nBuna göre,\nI. 0,2 mol CH₄ gazı tepkimeye girer.\nII. 0,1 mol O₂ gazı artar.\nIII. 8,8 gram CO₂ gazı oluşur.\nyargılarından hangileri doğrudur? (H: 1, C: 12, O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıç mol sayılarını bulalım: M(CH₄) = 16 g/mol → n(CH₄) = 4,8 / 16 = 0,3 mol. M(O₂) = 32 g/mol → n(O₂) = 12,8 / 32 = 0,4 mol.\n2) Denklemde 1 mol CH₄ ile 2 mol O₂ harcanır. 0,4 mol O₂'nin tamamı harcanırken yarısı kadar yani 0,2 mol CH₄ tepkimeye girer (I doğru).\n3) Artan madde O₂ değil, 0,3 - 0,2 = 0,1 mol CH₄'tür (II yanlış).\n4) Harcanan 0,2 mol CH₄ ile 1:1 oranından 0,2 mol CO₂ oluşur. M(CO₂) = 44 g/mol olduğundan oluşan CO₂ = 0,2 × 44 = 8,8 gramdır (III doğru)."
+  },
+  {
+    "id": "kim_07_orb_035",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "2 mol N₂ gazı ile normal koşullarda 67,2 litre hacim kaplayan H₂ gazı,\nN₂(g) + 3H₂(g) → 2NH₃(g)\ndenklemine göre tam verimle tepkimeye girdiğinde hangi gazdan kaç gram artar? (H: 1, N: 14 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 28 gram N₂",
+      "B) 14 gram N₂",
+      "C) 7 gram N₂",
+      "D) 3 gram H₂",
+      "E) 1,5 gram H₂"
+    ],
+    "cevap": "A) 28 gram N₂",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Normal koşullarda 1 mol gaz 22,4 L hacim kapladığından, başlangıçtaki H₂ miktarı = 67,2 / 22,4 = 3 mol'dür.\n2) Denklem katsayılarına göre 1 mol N₂ ile 3 mol H₂ tepkimeye girer.\n3) Elimizde 2 mol N₂ ve 3 mol H₂ olduğundan, 3 mol H₂ tamamen tükenirken sadece 1 mol N₂ harcanır.\n4) Tepkime sonunda 2 - 1 = 1 mol N₂ artar. M(N₂) = 2 × 14 = 28 g/mol olduğu için artan kütle 28 gram N₂'dir."
+  },
+  {
+    "id": "kim_07_orb_036",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "0,8 mol Mg ve 0,6 mol O₂ gazı tepkimeye girerek MgO oluşturuyor.\nTepkime tamamlandıktan sonra artan madde olmaması için hangi maddeden kaç gram ilave edilmelidir? (O: 16, Mg: 24 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 9,6 gram Mg",
+      "B) 7,2 gram Mg",
+      "C) 4,8 gram Mg",
+      "D) 12,8 gram O₂",
+      "E) 6,4 gram O₂"
+    ],
+    "cevap": "A) 9,6 gram Mg",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tepkime denklemi: 2Mg(k) + O₂(g) → 2MgO(k) şeklindedir. Yani 2 mol Mg ile 1 mol O₂ birleşir.\n2) 0,8 mol Mg tamamen harcandığında yarısı kadar yani 0,4 mol O₂ harcanır. Bu durumda 0,6 - 0,4 = 0,2 mol O₂ artar.\n3) Artan 0,2 mol O₂'yi tamamen tüketmek için 2 katı mol sayısında yani 0,4 mol Mg ilave edilmelidir.\n4) İlave edilecek Mg kütlesi = 0,4 mol × 24 g/mol = 9,6 gram Mg'dir."
+  },
+  {
+    "id": "kim_07_orb_037",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "C₂H₄ ve O₂ gazlarından oluşan 0,6 mol karışım tepkimeye sokuluyor. Tepkime tamamlandığında 0,2 mol CO₂ oluşurken 5,6 gram madde artıyor.\nBuna göre C₂H₄ ve O₂ gazlarının başlangıç karışımındaki mol sayıları hangi seçenekte doğru verilmiştir? (H: 1, C: 12, O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) C₂H₄: 0,4 mol, O₂: 0,2 mol",
+      "B) C₂H₄: 0,2 mol, O₂: 0,4 mol",
+      "C) C₂H₄: 0,3 mol, O₂: 0,3 mol",
+      "D) C₂H₄: 0,5 mol, O₂: 0,1 mol",
+      "E) C₂H₄: 0,1 mol, O₂: 0,5 mol"
+    ],
+    "cevap": "C) C₂H₄: 0,3 mol, O₂: 0,3 mol",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yanma tepkimesi: C₂H₄ + 3O₂ → 2CO₂ + 2H₂O şeklindedir.\n2) 0,2 mol CO₂ oluştuğuna göre katsayı oranlarından 0,1 mol C₂H₄ ve 0,3 mol O₂ tepkimeye girmiştir (toplam 0,4 mol gaz harcanmıştır).\n3) Başlangıç karışımı 0,6 mol olduğundan artan gaz miktarı = 0,6 - 0,4 = 0,2 mol'dür.\n4) Artan gazın kütlesi 5,6 g ise mol kütlesi = 5,6 / 0,2 = 28 g/mol bulunur. M(C₂H₄) = 2×12 + 4×1 = 28 g/mol ve M(O₂) = 32 g/mol olduğundan artan madde 0,2 mol C₂H₄'tür.\n5) Başlangıçta C₂H₄ = 0,1 + 0,2 = 0,3 mol, O₂ = 0,3 mol vardır."
+  },
+  {
+    "id": "kim_07_orb_038",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Mg(k) + 1/2 O₂(g) → MgO(k)\nEşit kütlelerde alınan Mg ve O₂'den en fazla 8 gram MgO bileşiği oluşmaktadır.\nBuna göre,\nI. Başlangıç karışımında 4,8 gram Mg bulunur.\nII. 0,15 mol O₂ gazı tepkimeye girer.\nIII. 1,6 g Mg katısı artar.\nyargılarından hangileri doğrudur? (O: 16, Mg: 24 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) M(MgO) = 24 + 16 = 40 g/mol olduğundan oluşan 8 gram MgO = 8 / 40 = 0,2 mol'dür.\n2) Denkleme göre 0,2 mol MgO oluşması için 0,2 mol Mg (0,2 × 24 = 4,8 g) ve 0,1 mol O₂ (0,1 × 32 = 3,2 g) tepkimeye girer.\n3) Başlangıçta eşit kütlelerde alındıklarına göre harcanan kütlesi büyük olan Mg'den yola çıkarak ikisinden de 4,8'er gram alınmıştır (I doğru).\n4) Tepkimeye giren O₂ miktarı 0,1 mol'dür (II yanlış). Artan madde ise Mg değil, 4,8 - 3,2 = 1,6 gram O₂ gazıdır (III yanlış)."
+  },
+  {
+    "id": "kim_07_orb_039",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Eşit kütledeki CH₄ ve O₂ gazları,\nCH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g)\ndenklemine göre tepkimeye giriyor.\nTepkime tamamlandığında 4,8 gram artan madde olduğuna göre başlangıç karışımı kaç gramdır? (H: 1, C: 12, O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 1,6",
+      "B) 3,2",
+      "C) 6,4",
+      "D) 12,8",
+      "E) 25,6"
+    ],
+    "cevap": "D) 12,8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denklem katsayılarına göre 1 mol CH₄ (16 g) ile 2 mol O₂ (2 × 32 = 64 g) tepkimeye girer. Kütlece birleşme oranı CH₄ / O₂ = 16 / 64 = 1 / 4'tür.\n2) Başlangıçta eşit kütlelerde (örneğin ikisinden de 4k gram) alınırsa, 4k gram O₂ tamamen tükenirken k gram CH₄ harcanır ve 4k - k = 3k gram CH₄ artar.\n3) Artan kütle 3k = 4,8 gram ise k = 1,6 gram bulunur.\n4) Başlangıçta her gazdan 4k = 4 × 1,6 = 6,4 gram alındığından, başlangıç karışımının toplam kütlesi = 6,4 + 6,4 = 12,8 gramdır."
+  },
+  {
+    "id": "kim_07_orb_040",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilen özelliklerden hangisi kimyasal bir tepkimede korunmayabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Hacim",
+      "B) Kütle",
+      "C) Toplam yük",
+      "D) Atom cinsi ve sayısı",
+      "E) Atomların çekirdek yapısı"
+    ],
+    "cevap": "A) Hacim",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kimyasal tepkimelerde atomlar yoktan var olmaz veya yok olmaz; yalnızca atomlar arasındaki bağlar kopar ve yeni bağlar oluşur.\n2) Bu nedenle toplam kütle, toplam yük, atom cinsi ve sayısı ile atomların çekirdek yapısı (proton ve nötron sayıları) her zaman korunur.\n3) Ancak tepkimeye giren ve oluşan maddelerin mol sayısı veya fiziksel hali değişebileceğinden hacim korunmayabilir."
+  },
+  {
+    "id": "kim_07_orb_041",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Metan (CH₄) gazının, oksijen gazıyla verdiği tepkimeyle ilgili,\nI. Tepkimede ısı açığa çıkar.\nII. Yanma tepkimesidir.\nIII. Tepkimede CO₂ ve H₂O oluşur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir maddenin oksijen (O₂) gazı ile tepkimeye girmesi yanma tepkimesidir; bu nedenle II. yargı doğrudur.\n2) Metan (CH₄) gibi karbon ve hidrojenden oluşan hidrokarbonların yanma tepkimesi ekzotermiktir, yani dışarıya ısı verir (I. yargı doğru).\n3) Tepkime denklemi CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g) şeklindedir; dolayısıyla CO₂ ve H₂O oluşur (III. yargı doğru)."
+  },
+  {
+    "id": "kim_07_orb_042",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Aşağıdakilerden hangisi sentez tepkimesi değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) CaO(k) + CO₂(g) → CaCO₃(k)",
+      "B) N₂(g) + 3H₂(g) → 2NH₃(g)",
+      "C) N₂O(g) + O₂(g) → N₂O₃(g)",
+      "D) HCl(g) + NH₃(g) → NH₄Cl(k)",
+      "E) COCl₂(g) → CO(g) + Cl₂(g)"
+    ],
+    "cevap": "E) COCl₂(g) → CO(g) + Cl₂(g)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sentez (oluşum) tepkimelerinde iki ya da daha fazla küçük kimyasal tür birleşerek tek bir yeni bileşik oluşturur (A, B, C ve D şıkları bu tanıma uyar).\n2) E şıkkında ise tek bir bileşik olan COCl₂(g), kendisinden daha basit iki maddeye (CO ve Cl₂) ayrışmaktadır.\n3) Bir bileşiğin daha küçük türlere parçalanması sentez değil, analiz (ayrışma) tepkimesidir."
+  },
+  {
+    "id": "kim_07_orb_043",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Sabit sıcaklık ve basınçta gerçekleşen,\nP₄(k) + 5O₂(g) → 2P₂O₅(k)\ntepkimesinde;\nI. Toplam molekül sayısı\nII. Toplam elektron sayısı\nIII. Maddelerin fiziksel hali\nözelliklerinden hangileri korunmuştur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tepkime denkleminde girenlerde 1 + 5 = 6 mol tanecik varken ürünlerde 2 mol P₂O₅ bulunmaktadır; yani toplam molekül sayısı korunmamıştır (I yanlış).\n2) Kimyasal tepkimelerde atomların toplam proton, nötron ve elektron sayıları daima korunur (II doğru).\n3) Girenlerde gaz halinde O₂ bulunurken ürünlerde yalnızca katı (P₂O₅) olduğundan maddelerin fiziksel hali korunmamıştır (III yanlış)."
+  },
+  {
+    "id": "kim_07_orb_044",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "4Au + 8X + O₂ + 2H₂O → 4KAu(CN)₂ + 4KOH\nYukarıdaki denkleştirilmiş tepkimede yer alan X'in formülü aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) KCN",
+      "B) AuCN",
+      "C) K₂O",
+      "D) HCN",
+      "E) H₂O"
+    ],
+    "cevap": "A) KCN",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denkleştirilmiş tepkimede girenler ve ürünlerdeki her atomun toplam sayısı eşit olmalıdır.\n2) Ürünlerde toplam 4 Au, 8 K (4 + 4), 8 C (4 × 2), 8 N (4 × 2), 4 O ve 4 H atomu vardır.\n3) Girenlerde 8X dışında 4 Au, 4 O (O₂ ve 2H₂O'dan) ve 4 H bulunmaktadır. Eksik kalan 8 K, 8 C ve 8 N atomu 8X'ten gelmelidir.\n4) 8X = 8 K, 8 C, 8 N olduğuna göre X = KCN bulunur."
+  },
+  {
+    "id": "kim_07_orb_045",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Yanma olaylarının gerçekleşebilmesi için;\nI. Oksijen\nII. Yanıcı madde\nIII. Belirli bir tutuşma sıcaklığı\nyukarıda verilenlerden hangilerinin olması gerekir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir yanma olayının başlayıp devam edebilmesi için 'yanma üçgeni' adı verilen üç temel şartın aynı anda sağlanması gerekir.\n2) Bunlar: yanacak bir madde (yanıcı madde), yakıcı madde (oksijen gazı) ve tepkimenin başlaması için gereken belirli bir tutuşma sıcaklığıdır.\n3) Dolayısıyla I, II ve III numaralı koşulların tamamı gereklidir."
+  },
+  {
+    "id": "kim_07_orb_046",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Sabit basınçlı kapalı bir kapta bir miktar metan (CH₄) gazı yeteri kadar O₂ gazı ile,\nCH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g)\ndenklemine göre yakılıyor.\nTepkime sonunda;\nI. Toplam molekül sayısı\nII. Toplam atom sayısı\nIII. Toplam kütle\nyukarıda verilen niceliklerinin değişimi aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I: Değişmez, II: Değişmez, III: Değişmez",
+      "B) I: Değişmez, II: Azalır, III: Artar",
+      "C) I: Artar, II: Artar, III: Değişmez",
+      "D) I: Artar, II: Değişmez, III: Artar",
+      "E) I: Değişmez, II: Değişmez, III: Artar"
+    ],
+    "cevap": "A) I: Değişmez, II: Değişmez, III: Değişmez",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Girenlerde 1 mol CH₄ + 2 mol O₂ = 3 mol molekül, ürünlerde 1 mol CO₂ + 2 mol H₂O = 3 mol molekül vardır; toplam molekül sayısı değişmez.\n2) Kimyasal tepkimelerde atomların sayısı ve cinsi korunduğu için toplam atom sayısı değişmez.\n3) Kapalı bir kapta gerçekleşen tüm tepkimelerde Kütlenin Korunumu Kanunu gereği toplam kütle değişmez."
+  },
+  {
+    "id": "kim_07_orb_047",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "NaHCO₃ tuzu hamur pişirmede kabartma tozu olarak kullanılır. Fırında ısınan NaHCO₃ katısı,\n2NaHCO₃(k) —(ısı)→ Na₂CO₃(k) + H₂O(s) + CO₂(g)\ntepkimesine göre parçalanır.\nBu olayla ilgili,\nI. Analiz tepkimesi olarak adlandırılır.\nII. Homojen bir tepkimedir.\nIII. Açığa çıkan CO₂ gazı hamurun kabarmasını sağlar.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tek bir bileşik olan NaHCO₃ ısı etkisiyle daha küçük maddelere ayrıştığı için tepkime bir analiz (ayrışma) tepkimesidir (I doğru).\n2) Tepkimede katı (k), sıvı (s) ve gaz (g) gibi farklı fiziksel haller bir arada bulunduğu için tepkime homojen değil, heterojendir (II yanlış).\n3) Tepkime sonucu açığa çıkan CO₂ gazı hamur içinde kabarcıklar oluşturarak hamurun kabarmasını sağlar (III doğru)."
+  },
+  {
+    "id": "kim_07_orb_048",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Zn ve Cu metallerinden oluşan 40 gramlık alaşım derişik HCl çözeltisine atılıyor.\nZn(k) + 2HCl(suda) → ZnCl₂(suda) + H₂(g)\nTepkimesine göre NK'da 4,48 litre hacim kaplayan H₂ gazı açığa çıkıyor.\nBuna göre alaşımda kaç gram Cu metali vardır?\n(Cu: 64, Zn: 65 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 8",
+      "B) 16",
+      "C) 21",
+      "D) 27",
+      "E) 32"
+    ],
+    "cevap": "D) 27",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Cu yarı soy metal olduğu için HCl çözeltisiyle tepkimeye girmez; açığa çıkan H₂ gazının tamamı Zn metalinden gelir.\n2) Normal koşullarda (NK) 1 mol gaz 22,4 L hacim kaplar. Buna göre n(H₂) = 4,48 / 22,4 = 0,2 mol olur.\n3) Denkleme göre 1 mol Zn tepkimeye girdiğinde 1 mol H₂ oluştuğu için tepkimeye giren Zn de 0,2 moldür.\n4) Zn kütlesi = 0,2 × 65 = 13 gramdır.\n5) Alaşım toplam 40 gram olduğundan Cu kütlesi = 40 - 13 = 27 gramdır."
+  },
+  {
+    "id": "kim_07_orb_049",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "14'er gram Fe ve S elementlerinin tam verimle tepkimesinden en fazla kaç gram FeS elde edilir?\n(S: 32, Fe: 56 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 28",
+      "B) 24",
+      "C) 22",
+      "D) 20",
+      "E) 18"
+    ],
+    "cevap": "C) 22",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) FeS bileşiğinde elementlerin kütlece birleşme oranı: m(Fe) / m(S) = 56 / 32 = 7 / 4'tür. Yani her 7 g Fe ile 4 g S birleşerek 11 g FeS oluşturur.\n2) Başlangıçta 14 g Fe ve 14 g S alınmıştır. 14 g Fe (7'nin 2 katı) tamamen harcanırsa 4 × 2 = 8 g S gerekir.\n3) Elimizde 14 g S olduğu için 8 g S harcanır ve 6 g S artar (sınırlayıcı bileşen Fe'dir).\n4) Kütlenin korunumuna göre oluşan FeS = 14 + 8 = 22 gramdır."
+  },
+  {
+    "id": "kim_07_orb_050",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "N₂(g) + 3H₂(g) → 2NH₃(g)\nDenklemine göre 5,6 gram N₂(g) ve 3,2 gram H₂(g) tepkime vererek NH₃ gazına dönüşmektedir.\nTam verimle gerçekleşen tepkime sonucunda;\nI. Sınırlayıcı bileşen N₂ gazıdır.\nII. 6,8 gram NH₃ gazı oluşmuştur.\nIII. 2,0 gram H₂ gazı artmıştır.\nyargılarından hangileri doğrudur? (H: 1, N: 14 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mol sayılarını bulalım: M(N₂) = 28 g/mol → n(N₂) = 5,6 / 28 = 0,2 mol. M(H₂) = 2 g/mol → n(H₂) = 3,2 / 2 = 1,6 mol.\n2) Denkleme göre 1 mol N₂ için 3 mol H₂ gerekir. 0,2 mol N₂ için 0,6 mol H₂ harcanır; N₂ tamamen biter (I doğru).\n3) Artan H₂ = 1,6 - 0,6 = 1,0 mol → 1,0 × 2 = 2,0 gram H₂ artar (III doğru).\n4) 0,2 mol N₂'den katsayı oranına göre 2 × 0,2 = 0,4 mol NH₃ oluşur. M(NH₃) = 17 g/mol olduğundan m(NH₃) = 0,4 × 17 = 6,8 gramdır (II doğru)."
+  },
+  {
+    "id": "kim_07_orb_051",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Eşit kütlelerde alınan Fe metali ile O₂ gazının tam verimle gerçekleşen tepkimesinden en fazla 40 gram Fe₂O₃ bileşiği elde ediliyor.\nBuna göre hangi elementten kaç gram artmıştır?\n(O: 16, Fe: 56 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 14 gram Fe",
+      "B) 16 gram O₂",
+      "C) 16 gram Fe",
+      "D) 14 gram O₂",
+      "E) 12 gram O₂"
+    ],
+    "cevap": "B) 16 gram O₂",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Fe₂O₃ bileşiğinde kütlece birleşme oranı: m(Fe) / m(O) = (2 × 56) / (3 × 16) = 112 / 48 = 7 / 3'tür.\n2) Yani her 7 + 3 = 10 g Fe₂O₃ için 7 g Fe ve 3 g O₂ harcanır.\n3) 40 g Fe₂O₃ (10'un 4 katı) oluşması için 28 g Fe ve 12 g O₂ tepkimeye girer.\n4) Elementler eşit kütlede alındığına ve 28 g Fe harcandığına göre başlangıçta ikisinden de 28'er gram alınmıştır.\n5) Tepkime sonunda artan madde = 28 - 12 = 16 gram O₂ gazıdır."
+  },
+  {
+    "id": "kim_07_orb_052",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "MgO₂(k) + ısı → MgO(k) + 1/2 O₂(g)\n56 gram MgO₂ katısı yukarıdaki denkleme göre ısıtıldığında NK'da 6,72 L hacim kaplayan O₂ gazı oluşmaktadır.\nBuna göre tepkime % kaç verimle gerçekleşmiştir?\n(O: 16, Mg: 24 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 40",
+      "C) 50",
+      "D) 60",
+      "E) 80"
+    ],
+    "cevap": "D) 60",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) M(MgO₂) = 24 + 2 × 16 = 56 g/mol. Başlangıçtaki MgO₂ mol sayısı = 56 / 56 = 1 moldür.\n2) %100 verimle 1 mol MgO₂'den denkleme göre en fazla 0,5 mol O₂ gazı oluşabilirdi.\n3) Gerçekte oluşan O₂ = 6,72 / 22,4 = 0,3 moldür.\n4) Verim yüzdesi = (Gerçekleşen ürün / Teorik ürün) × 100 = (0,3 / 0,5) × 100 = %60 bulunur."
+  },
+  {
+    "id": "kim_07_orb_053",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "206 gram saf olmayan PCl₅ katısı;\nPCl₅(k) → PCl₃(g) + Cl₂(g)\ntepkimesine göre ayrışırken NK'da 2,24 L hacim kaplayan Cl₂ gazı oluşuyor.\nBuna göre PCl₅ katısının saflık yüzdesi nedir?\n(P: 31, Cl: 35 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 20",
+      "C) 30",
+      "D) 40",
+      "E) 60"
+    ],
+    "cevap": "A) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Oluşan Cl₂ gazının mol sayısı: n(Cl₂) = 2,24 / 22,4 = 0,1 moldür.\n2) Denkleme göre 1 mol PCl₅'ten 1 mol Cl₂ oluştuğu için tepkimeye giren saf PCl₅ miktarı 0,1 moldür.\n3) M(PCl₅) = 31 + 5 × 35 = 206 g/mol olduğuna göre saf PCl₅ kütlesi = 0,1 × 206 = 20,6 gramdır.\n4) Saflık yüzdesi = (Saf madde kütlesi / Toplam kütle) × 100 = (20,6 / 206) × 100 = %10'dur."
+  },
+  {
+    "id": "kim_07_orb_054",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "%30 saflıktaki Al cevherinden bir miktar alınarak yeteri kadar HCl çözeltisi ile;\nAl(k) + 3HCl(suda) → AlCl₃(suda) + 3/2 H₂(g)\ndenklemine göre tepkimeye sokuluyor.\nTepkime sonucunda 2,4 gram H₂ gazı oluştuğuna göre başlangıçta alınan Al cevheri kaç gramdır?\n(H: 1, Al: 27 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 21,6",
+      "B) 43,2",
+      "C) 52,8",
+      "D) 36",
+      "E) 72"
+    ],
+    "cevap": "E) 72",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Oluşan H₂ gazının molü: n(H₂) = 2,4 / 2 = 1,2 moldür.\n2) Denkleme göre 1 mol Al tepkimeye girdiğinde 1,5 mol H₂ oluşur. O hâlde harcanan saf Al = 1,2 / 1,5 = 0,8 moldür.\n3) Saf Al kütlesi = 0,8 × 27 = 21,6 gramdır.\n4) Cevherin %30'u saf Al olduğuna göre cevher kütlesi = (21,6 × 100) / 30 = 72 gramdır."
+  },
+  {
+    "id": "kim_07_orb_055",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Fotosentez ya da ışılbileşim, klorofil taşıyan canlılarda ışık enerjisi kullanılarak organik bileşiklerin üretilmesi olayıdır.\n6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂\nBir bitkinin 18 gram glikoz üretmesi için gereken CO₂ miktarı NK'da kaç L hacim kaplar?\n(H: 1, C: 12, O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 4,48",
+      "B) 11,20",
+      "C) 13,44",
+      "D) 16,80",
+      "E) 22,40"
+    ],
+    "cevap": "C) 13,44",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Glikozun (C₆H₁₂O₆) mol kütlesi = 6×12 + 12×1 + 6×16 = 180 g/mol'dür.\n2) Üretilen glikozun mol sayısı: n = 18 / 180 = 0,1 moldür.\n3) Denkleme göre 1 mol glikoz için 6 mol CO₂ harcanır. 0,1 mol glikoz için gereken CO₂ = 0,1 × 6 = 0,6 moldür.\n4) NK'da CO₂ hacmi = 0,6 × 22,4 = 13,44 L bulunur."
+  },
+  {
+    "id": "kim_07_orb_056",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "C₃H₄ ve C₃H₈ gazları karışımının 50 litresi aynı koşullarda 230 litre O₂ gazı kullanılarak yakılıyor.\nBuna göre karışımın molce yüzde kaçı C₃H₈ gazıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 30",
+      "C) 40",
+      "D) 60",
+      "E) 70"
+    ],
+    "cevap": "D) 60",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aynı koşullarda gazların hacim oranları mol oranlarına eşittir. Yanma denklemleri:\n   C₃H₄ + 4O₂ → 3CO₂ + 2H₂O\n   C₃H₈ + 5O₂ → 3CO₂ + 4H₂O\n2) Karışımda x L C₃H₄ ve y L C₃H₈ olsun. Toplam hacim: x + y = 50.\n3) Harcanan O₂ hacmi: 4x + 5y = 230.\n4) İlk denklemi 4 ile çarpıp çıkaralım: (4x + 5y) - (4x + 4y) = 230 - 200 → y = 30 L C₃H₈.\n5) Karışımın yüzde kaçı C₃H₈'dir: (30 / 50) × 100 = %60 bulunur."
+  },
+  {
+    "id": "kim_07_orb_057",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Epsom tuzu (MgSO₄·7H₂O) 250 °C'ye ısıtıldığında yapısındaki su molekülleri uzaklaşır ve soğutularak yoğunlaştırılırsa sıvı su elde edilebilir.\nBuna göre 6,3 L saf su elde etmek için kaç kg epsom tuzuna ihtiyaç vardır?\n(H₂O: 18, MgSO₄: 120 g/mol, d_su: 1 kg/L)",
+    "gorsel": null,
+    "siklar": [
+      "A) 3,3",
+      "B) 6,0",
+      "C) 6,3",
+      "D) 9,0",
+      "E) 12,3"
+    ],
+    "cevap": "E) 12,3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Suyun yoğunluğu 1 kg/L olduğu için 6,3 L su = 6,3 kg = 6300 gramdır.\n2) Elde edilecek suyun mol sayısı: n(H₂O) = 6300 / 18 = 350 moldür.\n3) 1 mol MgSO₄·7H₂O yapısında 7 mol H₂O içerdiğinden gereken epsom tuzu = 350 / 7 = 50 moldür.\n4) M(MgSO₄·7H₂O) = 120 + 7 × 18 = 246 g/mol. Toplam kütle = 50 × 246 = 12300 g = 12,3 kg bulunur."
+  },
+  {
+    "id": "kim_07_orb_058",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "2NaN₃ + ısı → 2Na + 3N₂(g)\nYukarıda hava yastığının kaza anında şişmesini sağlayan kimyasal tepkime verilmiştir.\nBuna göre 13 g sodyum azür (NaN₃) ayrıştığında açığa çıkan azot gazı normal şartlar altında kaç litre hacim kaplar? (N: 14, Na: 23 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 4,48",
+      "B) 6,72",
+      "C) 22,40",
+      "D) 44,80",
+      "E) 67,20"
+    ],
+    "cevap": "B) 6,72",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce NaN₃ bileşiğinin 1 molünün kütlesini (mol kütlesini) bulalım: 23 + (3 × 14) = 23 + 42 = 65 g/mol.\n2) Tepkimeye giren NaN₃'ün mol sayısını hesaplayalım: n = m / MA = 13 / 65 = 0,2 mol.\n3) Denkleme göre 2 mol NaN₃ ayrıştığında 3 mol N₂ gazı oluşmaktadır. Oran kurarsak 0,2 mol NaN₃'ten (0,2 × 3) / 2 = 0,3 mol N₂ gazı açığa çıkar.\n4) Normal şartlar altında (NŞA) 1 mol gaz 22,4 L hacim kapladığından, 0,3 mol N₂ gazı 0,3 × 22,4 = 6,72 litre hacim kaplar."
+  },
+  {
+    "id": "kim_07_orb_059",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "12,04×10²³ tane N₂ gazı ile normal koşullarda 67,2 litre hacim kaplayan H₂ gazı,\nN₂(g) + 3H₂(g) → 2NH₃(g)\ndenklemine göre tam verimle tepkimeye girerse, hangi gazdan kaç gram artar?\n(H: 1, N: 14 g/mol, Nₐ = 6,02×10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) 28 gram N₂",
+      "B) 14 gram N₂",
+      "C) 7 gram N₂",
+      "D) 3 gram H₂",
+      "E) 1,5 gram H₂"
+    ],
+    "cevap": "A) 28 gram N₂",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçtaki gazların mol sayılarını bulalım:\n   - n(N₂) = (12,04×10²³) / (6,02×10²³) = 2 mol N₂.\n   - n(H₂) = 67,2 / 22,4 = 3 mol H₂.\n2) Denkleme göre 1 mol N₂ ile 3 mol H₂ tepkimeye girer. Elimizde tam olarak 3 mol H₂ bulunduğu için H₂ tamamen tükenir (sınırlayıcı bileşen) ve sadece 1 mol N₂ harcanır.\n3) Artan N₂ mol sayısı: 2 - 1 = 1 mol N₂ olur.\n4) N₂ gazının mol kütlesi 2 × 14 = 28 g/mol olduğundan, 1 mol = 28 gram N₂ artar."
+  },
+  {
+    "id": "kim_07_orb_060",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Mg(k) + 1/2 O₂(g) → MgO(k)\nEşit kütlelerde alınan Mg ve O₂'den en fazla 60 gram MgO bileşiği oluşmaktadır.\nBuna göre,\nI. Başlangıç karışımında 36 g Mg bulunur.\nII. 2 mol O₂ gazı tepkimeye girer.\nIII. 12 g O₂ gazı artar.\nyargılarından hangileri doğrudur? (O : 16, Mg : 24 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Oluşan MgO'nun mol kütlesi 24 + 16 = 40 g/mol'dür. 60 g MgO = 60 / 40 = 1,5 mol MgO oluşmuştur.\n2) Denkleme göre 1,5 mol MgO oluşması için 1,5 mol Mg (1,5 × 24 = 36 g) ve 0,75 mol O₂ (0,75 × 32 = 24 g) tepkimeye girmelidir. Bu yüzden II. yargı (2 mol O₂) yanlıştır.\n3) Başlangıçta eşit kütlelerde alındıklarına ve tepkime tam verimle gerçekleşip en fazla 60 g MgO oluştuğuna göre, çok harcanan Mg bitmiştir. Dolayısıyla her ikisinden de başlangıçta 36'şar gram alınmıştır. I. yargı doğrudur.\n4) 36 g O₂'nin 24 g'ı tepkimeye girdiğinden 36 - 24 = 12 g O₂ gazı artar. III. yargı doğrudur."
+  },
+  {
+    "id": "kim_07_orb_061",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "400 gram saf olmayan CuO cevherinin yeterli miktardaki HCl çözeltisi ile\nCuO + 2HCl → CuCl₂ + H₂O\ntepkimesinden 1,5 mol CuCl₂ oluşmaktadır.\nBuna göre CuO cevheri % kaç saflıktadır?\n(O: 16, Cu: 64 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 15",
+      "B) 20",
+      "C) 25",
+      "D) 30",
+      "E) 40"
+    ],
+    "cevap": "D) 30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tepkime denkleminde 1 mol saf CuO'dan 1 mol CuCl₂ oluştuğu görülmektedir. 1,5 mol CuCl₂ oluştuğuna göre tepkimeye giren saf CuO miktarı 1,5 moldür.\n2) CuO'nun mol kütlesi = 64 + 16 = 80 g/mol'dür. 1,5 mol saf CuO'nun kütlesi = 1,5 × 80 = 120 gramdır.\n3) Cevherin toplam kütlesi 400 g olduğuna göre saflık yüzdesi = (120 / 400) × 100 = %30 bulunur."
+  },
+  {
+    "id": "kim_07_orb_062",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "24,5 gram KClO₃ katısı ısıtıldığında\n2KClO₃(k) → 2KCl(k) + 3O₂(g)\ntepkimesine göre tam verimle parçalanıyor.\nBuna göre,\nI. 0,2 mol KClO₃ tepkimeye girer.\nII. 0,1 mol KCl oluşur.\nIII. NK'da 4,48 L O₂ gazı oluşur.\nyargılarından hangileri doğrudur?\n(KClO₃ : 122,5 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) KClO₃'ın mol sayısını bulalım: n = 24,5 / 122,5 = 0,2 mol. Tepkime tam verimli olduğu için tamamı (0,2 mol) tepkimeye girer. I. yargı doğrudur.\n2) Denkleme göre 2 mol KClO₃'tan 2 mol KCl ve 3 mol O₂ oluşur. 0,2 mol KClO₃ parçalandığında 0,2 mol KCl oluşur (0,1 mol değil, II yanlıştır).\n3) Açığa çıkan O₂ gazı ise 0,3 moldür. Normal koşullarda (NK) hacmi 0,3 × 22,4 = 6,72 L olur (4,48 L değil, III yanlıştır)."
+  },
+  {
+    "id": "kim_07_orb_063",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Bir sulu çözeltide bulunan Ca(OH)₂ miktarını belirlemek için aşağıdaki deney düzeneği hazırlanıyor. İçinde HCl çözeltisi bulunan 1 numaralı tüpe bir miktar CaCO₃ katısı atılıyor. Açığa çıkan CO₂ gazı bağlantı borusu yardımıyla içinde miktarı belirlenecek Ca(OH)₂ çözeltisi bulunan 2. tüpe gönderiliyor. 2. tüpte bulunan Ca²⁺ iyonları CaCO₃ şeklinde çöküyor. Çöken katı süzülüp kurutularak tartılıyor.\nDeney sonunda 2. tüpte 0,5 gram CaCO₃ katısı çöktüğüne göre bu tüpte deney öncesinde bulunan Ca(OH)₂ kütlesi kaç gramdır? (H: 1, C: 12, O: 16, Ca: 40 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,26",
+      "B) 0,37",
+      "C) 0,52",
+      "D) 0,65",
+      "E) 0,78"
+    ],
+    "cevap": "B) 0,37",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 2. tüpte gerçekleşen tepkime: Ca(OH)₂(suda) + CO₂(g) → CaCO₃(k) + H₂O(s). Yani 1 mol Ca(OH)₂'den 1 mol CaCO₃ katısı çöker.\n2) CaCO₃'ın mol kütlesi = 40 + 12 + (3 × 16) = 100 g/mol'dür. Çöken 0,5 g CaCO₃ = 0,5 / 100 = 0,005 moldür.\n3) Dolayısıyla 2. tüpte başlangıçta 0,005 mol Ca(OH)₂ bulunur.\n4) Ca(OH)₂'nin mol kütlesi = 40 + 2 × (16 + 1) = 74 g/mol'dür. Kütlesi = 0,005 × 74 = 0,37 gram bulunur."
+  },
+  {
+    "id": "kim_07_orb_064",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "CH₄ ve C₂H₆ gazlarından oluşan 0,4 mol karışım yeteri kadar O₂ ile tamamen yandığında NK'da 13,44 L hacim kaplayan CO₂ gazı oluşmaktadır.\nBuna göre karışımdaki CH₄'ün molce %'si kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 25",
+      "B) 40",
+      "C) 50",
+      "D) 60",
+      "E) 75"
+    ],
+    "cevap": "C) 50",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Oluşan CO₂ gazının mol sayısını bulalım: n(CO₂) = 13,44 / 22,4 = 0,6 mol.\n2) Karışımda x mol CH₄ ve (0,4 - x) mol C₂H₆ olduğunu düşünelim. 1 mol CH₄ yandığında 1 mol CO₂, 1 mol C₂H₆ yandığında ise 2 mol CO₂ oluşur.\n3) Toplam CO₂ mol sayısını eşitleyelim: x + 2 × (0,4 - x) = 0,6 → x + 0,8 - 2x = 0,6 → x = 0,2 mol CH₄ bulunur.\n4) Toplam 0,4 mol karışımın 0,2 molü CH₄ olduğuna göre molce yüzdesi = (0,2 / 0,4) × 100 = %50'dir."
+  },
+  {
+    "id": "kim_07_orb_065",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "20,8 gram saf X metali aşırı miktarda HCl ile;\nX + 3HCl → XCl₃ + 3/2 H₂\ndenklemine göre tepkime veriyor.\nTepkime sonucunda 1,2 gram H₂ gazı açığa çıktığına göre, X metalinin mol kütlesi kaç gramdır? (H: 1 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 27",
+      "B) 39",
+      "C) 40",
+      "D) 52",
+      "E) 56"
+    ],
+    "cevap": "D) 52",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Açığa çıkan H₂ gazının mol kütlesi 2 × 1 = 2 g/mol'dür. Mol sayısı: n(H₂) = 1,2 / 2 = 0,6 mol.\n2) Tepkime denklemine göre 1 mol X metali 1,5 mol (3/2 mol) H₂ gazı açığa çıkarır. Oran kurarsak 0,6 mol H₂ oluşması için 0,6 / 1,5 = 0,4 mol X tepkimeye girmiştir.\n3) 0,4 mol X metali 20,8 gram olduğuna göre, X'in mol kütlesi = 20,8 / 0,4 = 52 g/mol bulunur."
+  },
+  {
+    "id": "kim_07_orb_066",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "2X(k) + 3/2 O₂(g) → X₂O₃(k)\n7 g X metali yeterince O₂ gazı ile tamamen oksitlendiğinde 10 g X₂O₃ bileşiği oluşmaktadır.\nBuna göre X metalinin atom kütlesi kaç g/mol'dür?\n(O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 24",
+      "B) 27",
+      "C) 40",
+      "D) 52",
+      "E) 56"
+    ],
+    "cevap": "E) 56",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kütlenin korunumu yasasına göre tepkimeye giren oksijen kütlesi: 10 g (X₂O₃) - 7 g (X) = 3 g oksijendir.\n2) Bileşikteki O atomlarının mol sayısı: n(O) = 3 / 16 mol'dür.\n3) X₂O₃ formülüne göre 3 mol O atomuna karşılık 2 mol X atomu vardır. O hâlde n(X) = (2/3) × (3/16) = 2/16 = 0,125 mol bulunur.\n4) 0,125 mol X metali 7 gram ise 1 mol X'in kütlesi (atom kütlesi) = 7 / 0,125 = 56 g/mol olur."
+  },
+  {
+    "id": "kim_07_orb_067",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "X ve Y element atomlarının katman elektron dizilişleri,\nX: 2-8-2\nY: 2-8-3\nşeklindedir.\nBu X ve Y element atomlarından 1'er mol alınarak yeterli miktarda HCl çözeltisiyle tepkimeye sokulmaktadır.\nBuna göre tepkimelerin sonucunda açığa çıkan hidrojen gazının toplam mol sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3,0",
+      "B) 2,5",
+      "C) 2,0",
+      "D) 1,5",
+      "E) 1,0"
+    ],
+    "cevap": "B) 2,5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Katman elektron dizilişine göre X son katmanında 2 elektron taşıyan 2A grubu (+2 değerlikli) bir metaldir, Y ise 3A grubu (+3 değerlikli) bir metaldir.\n2) Aktif metaller asitlerle (HCl) tepkimeye girdiğinde değerliklerinin yarısı kadar H₂ gazı açığa çıkarır:\n   - X + 2HCl → XCl₂ + H₂ (1 mol X'ten 1 mol H₂ oluşur).\n   - Y + 3HCl → YCl₃ + 3/2 H₂ (1 mol Y'den 1,5 mol H₂ oluşur).\n3) Açığa çıkan H₂ gazının toplam mol sayısı = 1 + 1,5 = 2,5 mol olur."
+  },
+  {
+    "id": "kim_07_ayd_001",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Al₄C₃ + 12H₂O → 4X + 3CH₄\nYukarıda verilen denkleştirilmiş tepkime denklemindeki X in formülü nasıldır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Al₂O₃",
+      "B) Al(OH)₃",
+      "C) AlH₃",
+      "D) Al₂CO₃",
+      "E) CO₂"
+    ],
+    "cevap": "B) Al(OH)₃",
+    "aciklama": "Kimyasal tepkimelerde atom türü ve sayısı korunur (girenlerdeki ve ürünlerdeki her elementin atom sayısı eşit olmalıdır).\nGirenler tarafındaki atom sayıları:\n- Al: 4\n- C: 3\n- H: 12 × 2 = 24\n- O: 12\n\nÜrünler tarafında 3CH₄ bileşiğinden gelen atomlar:\n- C: 3 (karbon eşitlendi)\n- H: 3 × 4 = 12\n\nGeriye kalan atomlar 4X içinde bulunmalıdır:\n- Al: 4 → 4X olduğu için 1 tane X'te 1 Al bulunur.\n- H: 24 - 12 = 12 → 1 tane X'te 12 / 4 = 3 H bulunur.\n- O: 12 → 1 tane X'te 12 / 4 = 3 O bulunur.\n\nBuna göre X formülü AlO₃H₃, yani Al(OH)₃ olur. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_002",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "CₓHᵧCOOH + zO₂ → 5CO₂ + 5H₂O\nDenkleştirilmiş tepkimesinde x, y ve z değerleri aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) x = 5, y = 10, z = 13",
+      "B) x = 4, y = 9, z = 7",
+      "C) x = 5, y = 9, z = 13/2",
+      "D) x = 4, y = 9, z = 13/2",
+      "E) x = 4, y = 8, z = 15"
+    ],
+    "cevap": "D) x = 4, y = 9, z = 13/2",
+    "aciklama": "Denkleştirilmiş bir tepkimede girenlerin ve ürünlerin her elementten atom sayıları birbirine eşittir.\n1. Karbon (C) atomu denkliği:\nSolda x + 1 tane C, sağda 5CO₂ içinde 5 tane C vardır.\nx + 1 = 5 → x = 4 olur.\n\n2. Hidrojen (H) atomu denkliği:\nSolda y + 1 tane H, sağda 5H₂O içinde 5 × 2 = 10 tane H vardır.\ny + 1 = 10 → y = 9 olur.\n\n3. Oksijen (O) atomu denkliği:\nSolda COOH grubundan 2 ve zO₂'den 2z olmak üzere toplam 2 + 2z tane O vardır.\nSağda 5CO₂'den 10 ve 5H₂O'dan 5 olmak üzere toplam 15 tane O vardır.\n2 + 2z = 15 → 2z = 13 → z = 13/2 olur.\n\nSonuç olarak x = 4, y = 9 ve z = 13/2 bulunur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_003",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "CaC₂ + 2H₂O → Ca(OH)₂ + X\nX + 5/2 O₂ → 2Y + H₂O\nYukarıda denkleştirilmiş olarak verilen kimyasal tepkime denklemlerindeki X ve Y ile gösterilen taneciklerin formülleri aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) X: C₂H₂, Y: CO₂",
+      "B) X: CH₄, Y: CO₂",
+      "C) X: C₂H₆, Y: CO",
+      "D) X: C₂H₂, Y: CH₄",
+      "E) X: C₂H₄, Y: CO"
+    ],
+    "cevap": "A) X: C₂H₂, Y: CO₂",
+    "aciklama": "Atom sayısının korunumu ilkesiyle önce ilk tepkimeden X'i, sonra ikinci tepkimeden Y'yi bulalım:\n\n1. tepkime: CaC₂ + 2H₂O → Ca(OH)₂ + X\n- Girenlerde: 1 Ca, 2 C, 4 H, 2 O\n- Ürünlerde Ca(OH)₂ içinde: 1 Ca, 2 O, 2 H\nEksik kalan 2 C ve 2 H atomu X'i oluşturur; yani X = C₂H₂ dir.\n\n2. tepkime: C₂H₂ + 5/2 O₂ → 2Y + H₂O\n- Girenlerde: 2 C, 2 H, 5 O\n- Ürünlerde H₂O içinde: 2 H, 1 O\nGeriye kalan 2 C ve 4 O atomu 2Y'ye eşittir. İkiye böldüğümüzde Y = CO₂ bulunur.\n\nBuna göre X = C₂H₂, Y = CO₂ olur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_004",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "I. H₂S + HNO₃ → S + NO + H₂O\nII. MnO₂ + HBr → MnBr₂ + Br₂ + H₂O\nIII. C₂H₅OH + O₂ → CO₂ + H₂O\nYukarıda verilen tepkimeler en küçük tamsayılarla denkleştirildiğinde H₂O ların katsayıları arasındaki ilişki aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I > II > III",
+      "B) II > III > I",
+      "C) III > I = II",
+      "D) III > II > I",
+      "E) I > III > II"
+    ],
+    "cevap": "E) I > III > II",
+    "aciklama": "Her üç tepkimeyi en küçük tam sayılarla denkleştirelim:\n\nI. tepkime: H₂S + HNO₃ → S + NO + H₂O\nS(-2)'den S(0)'a 2 elektron verir; N(+5)'ten N(+2)'ye 3 elektron alır. Elektron eşitliği için H₂S ve S katsayısı 3, HNO₃ ve NO katsayısı 2 alınır. Solda toplam 3×2 + 2 = 8 H olduğundan H₂O katsayısı 4 olur (O atomları da 2×3 = 6 ve 2 + 4 = 6 olarak eşitlenir):\n3H₂S + 2HNO₃ → 3S + 2NO + 4H₂O → H₂O katsayısı = 4\n\nII. tepkime: MnO₂ + HBr → MnBr₂ + Br₂ + H₂O\nMn sayısı 1'er tane eşittir. Solda 2 O olduğu için H₂O katsayısı 2 olmalıdır. Sağda 4 H olduğu için HBr katsayısı 4 olur. Sağdaki toplam Br (2 + 2 = 4) de eşitlenir:\nMnO₂ + 4HBr → MnBr₂ + Br₂ + 2H₂O → H₂O katsayısı = 2\n\nIII. tepkime: C₂H₅OH + O₂ → CO₂ + H₂O\n2 C için 2CO₂, toplam 6 H için 3H₂O yazılır. Sağda 4 + 3 = 7 O vardır; C₂H₅OH içinde 1 O olduğundan O₂ katsayısı 3 olur:\nC₂H₅OH + 3O₂ → 2CO₂ + 3H₂O → H₂O katsayısı = 3\n\nH₂O katsayıları I = 4, III = 3, II = 2 olduğuna göre sıralama I > III > II şeklindedir. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_005",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "3CCl₄ + xSbF₃ → yCCl₂F₂ + 2SbCl₃\ntepkimesi ile ilgili;\nI. 3x = 2y dir.\nII. Tepkimede atom sayısı korunmuştur.\nIII. Girenlerin mol sayıları toplamı ürünlerin mol sayıları toplamına eşittir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Önce tepkimeyi atom sayısının korunumuna göre denkleştirelim:\n3CCl₄ + xSbF₃ → yCCl₂F₂ + 2SbCl₃\n- C atomu: Solda 3 tane var, sağda y tane → y = 3\n- Sb atomu: Sağda 2 tane var, solda x tane → x = 2\nDenklem: 3CCl₄ + 2SbF₃ → 3CCl₂F₂ + 2SbCl₃ (Cl sayıları: 12 = 6 + 6; F sayıları: 6 = 6 olarak sağlanır).\n\nÖncülleri inceleyelim:\nI. 3x = 2y → 3×2 = 2×3 → 6 = 6 olduğundan doğrudur.\nII. Kimyasal tepkimelerde atom türü ve toplam atom sayısı her zaman korunur (solda 23 atom, sağda 23 atom vardır). Doğrudur.\nIII. Girenlerin katsayıları toplamı 3 + 2 = 5 mol, ürünlerin katsayıları toplamı 3 + 2 = 5 mol olduğundan mol sayıları toplamı eşittir. Doğrudur.\n\nBuna göre I, II ve III doğrudur. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_006",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "H₂CO₃ + 2KOH → X + 2H₂O\n6NaOH + 3Cl₂ → 5NaCl + Y + 3H₂O\n3Z + 2Al(OH)₃ → Al₂(SO₄)₃ + 6H₂O\n\nYukarıda denkleşmiş olarak verilen denklemlerde, X, Y ve Z ile gösterilen maddeler aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) X: K₂CO₃, Y: NaClO₃, Z: H₂SO₄",
+      "B) X: K₂CO₃, Y: Na₂O, Z: H₂SO₃",
+      "C) X: K₂O, Y: NaH, Z: H₂SO₄",
+      "D) X: CO₂, Y: NaClO, Z: Al₂S₃",
+      "E) X: KCO₃, Y: Na₂ClO₃, Z: H₂S"
+    ],
+    "cevap": "A) X: K₂CO₃, Y: NaClO₃, Z: H₂SO₄",
+    "aciklama": "Denkleşmiş kimyasal tepkimelerde okun sol tarafındaki (girenler) her elementin atom sayısı, sağ tarafındaki (ürünler) atom sayısına eşit olmalıdır (kütlenin ve atomların korunumu):\n1. denklemde: Solda 4 H, 1 C, 5 O ve 2 K atomu vardır. Sağdaki 2H₂O içinde 4 H ve 2 O bulunur. Kalan 2 K, 1 C ve 3 O atomu X maddesini oluşturur, yani X = K₂CO₃'tür.\n2. denklemde: Solda 6 Na, 6 O, 6 H ve 6 Cl atomu vardır. Sağdaki 5NaCl + 3H₂O içinde 5 Na, 5 Cl, 6 H ve 3 O bulunur. Kalan 1 Na, 1 Cl ve 3 O atomu Y = NaClO₃'ü verir.\n3. denklemde: Sağda 2 Al, 3 S, 18 O ve 12 H vardır. Soldaki 2Al(OH)₃ içinde 2 Al, 6 O ve 6 H bulunur. Geriye kalan 3 S, 12 O ve 6 H atomu 3Z'ye aittir; 3'e bölersek Z = H₂SO₄ olur.\nBu nedenle doğru seçenek A'dır."
+  },
+  {
+    "id": "kim_07_ayd_007",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "S₂O₃ˣ + 4Cl₂ + 5H₂O → 2HSO₄⁻ + yH⁺ + 8Cl⁻\n\nYukarıda denkleşmiş denklemi verilen tepkime ile ilgili;\nI. Denklemde; x = -2, y = 8 dir.\nII. Molekül sayısı korunmuştur.\nIII. Yükseltgenme - indirgenme tepkimesidir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Denkleşmiş bir iyonik tepkimede hem atom sayıları hem de toplam elektrik yükü korunur:\n- Atom denkliğinden H sayısı bulunur: Solda 5H₂O içinde 10 H atomu vardır. Sağda 2HSO₄⁻ içinde 2 H olduğuna göre yH⁺ kısmından 8 H gelmelidir, yani y = 8'dir.\n- Yük denkliğinden x bulunur: Sağ tarafın toplam yükü 2·(-1) + 8·(+1) + 8·(-1) = -2 + 8 - 8 = -2'dir. Sol tarafın yükü de x = -2 olmalıdır (I doğru).\n- İyonlar molekül değildir. Solda 4 Cl₂ + 5 H₂O = 9 molekül varken sağda hiç molekül yoktur; dolayısıyla molekül sayısı korunmamıştır (II yanlış).\n- Cl₂ (0 değerlikli) tepkimede Cl⁻ (-1 değerlikli) iyonuna indirgenirken, S₂O₃²⁻ içindeki S (+2) ise HSO₄⁻ içinde +6 değerliğe yükseltgenmiştir. Yani tepkime bir yükseltgenme-indirgenme (redoks) tepkimesidir (III doğru).\nDoğru cevap I ve III (D) seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_008",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "H₂S + SO₂ → S + H₂O\n\nTepkimesi için;\nI. En küçük tam sayılarla denkleştirildiğinde S nin katsayısı 3 olur.\nII. Tüketilen 2 molekül H₂S için 2 molekül H₂O oluşur.\nIII. Oluşan ürünlerin molekül sayıları, tüketilen reaktiflerin molekül sayılarına eşittir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Önce tepkimeyi en küçük tam sayılarla denkleştirelim:\n2H₂S + SO₂ → 3S + 2H₂O\nKontrol edersek: Solda ve sağda 4 H, 3 S ve 2 O atomu vardır.\n- Denkleştirilmiş tepkimede S'nin katsayısı 3'tür (I doğru).\n- Katsayılara göre 2 molekül H₂S harcandığında 2 molekül H₂O oluşur (II doğru).\n- Girenlerde 2 H₂S + 1 SO₂ = 3 molekül tepkimeye girerken, ürünlerde 3 S atomu (molekül değildir) ve 2 H₂O molekülü oluşur. Dolayısıyla oluşan ürünlerin molekül sayısı girenlerin molekül sayısına eşit değildir (III yanlış).\nDoğru cevap I ve II (C) seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_009",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "3PbS + 10NO₃⁻ + xH⁺ → 10Z + 3SO₄ʸ + 3Pb⁴⁺ + 8H₂O\n\nDenkleştirilmiş denklemi verilen tepkime ile ilgili;\nI. x = 16, y = -2 dir.\nII. Z ile gösterilen tanecik NO dur.\nIII. Reaksiyon asidik ortamda gerçekleşmiştir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Denkleşmiş tepkimede atom ve yük denkliğini kuralım:\n- H denkliği: Sağda 8H₂O içinde 16 H atomu olduğu için soldaki xH⁺ kısmında x = 16 olmalıdır.\n- N ve O denkliği: Solda 10NO₃⁻ içinde 10 N ve 30 O atomu vardır. Sağda 3SO₄ʸ (12 O) ve 8H₂O (8 O) toplam 20 O içerir. Kalan 10 N ve 10 O atomu 10Z içinde yer alır; yani Z = NO'dur (II doğru).\n- Yük denkliği: Soldaki toplam yük 10·(-1) + 16·(+1) = +6'dır. Sağdaki toplam yük de +6 olmalıdır: 3·y + 3·(+4) = +6 → 3y = -6 → y = -2 bulunur (I doğru).\n- Tepkimeye girenlerde H⁺ iyonunun bulunması tepkimenin asidik ortamda gerçekleştiğini gösterir (III doğru).\nDoğru cevap I, II ve III (E) seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_010",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Saf olduğu bilinen bir madde yakıldığında XO₂ ve Y₂O maddeleri oluşuyor.\n\nYakılan bu madde ile ilgili;\nI. Bileşiktir.\nII. Yapısında oksijen vardır.\nIII. Yapısındaki Y sayısı X sayısının iki katıdır.\n\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Yanma, bir maddenin oksijen (O₂) ile tepkimeye girmesidir. Saf bir madde yakıldığında XO₂ ve Y₂O gibi iki farklı elementin oksidi oluşuyorsa, yakılan maddenin yapısında hem X hem de Y elementleri bulunmalıdır. Birden fazla cins atom içeren saf maddeler bileşiktir (I kesinlikle doğru).\nÜrünlerdeki oksijen, tepkimeye giren O₂ gazından gelmiş olabileceği için yakılan maddenin yapısında oksijen olup olmadığı kesin değildir; örneğin CH₄ yakıldığında da CO₂ ve H₂O oluşur (II kesin değil).\nOluşan XO₂ ve Y₂O maddelerinin mol sayıları verilmediği için yakılan maddedeki Y sayısının X sayısının iki katı olduğu kesin olarak söylenemez; örneğin C₂H₆ yakıldığında H sayısı C sayısının 3 katıdır (III kesin değil).\nDoğru cevap Yalnız I (A) seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_011",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Asetik asit (CH₃COOH), demir (Fe) ve platinin (Pt) oksijen ile etkileşimleri;\nI. CH₃COOH + 2O₂ → 2CO₂ + 2H₂O (hızlı)\nII. Fe + 1/2 O₂ → FeO (yavaş)\nIII. Pt + O₂ → (tepkime olmaz)\n\nBuna göre, aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Asetik asit ve demirin oksijen ile tepkimeye girme istekleri aynıdır.",
+      "B) Farklı maddelerin oksijenle tepkimeleri farklıdır.",
+      "C) Platin, oksijene karşı asaldır.",
+      "D) I. ve II. tepkimelerde atom sayısı ve cinsi korunmuştur.",
+      "E) Her madde aynı koşullarda oksijenle tepkime vermez."
+    ],
+    "cevap": "A) Asetik asit ve demirin oksijen ile tepkimeye girme istekleri aynıdır.",
+    "aciklama": "Verilen bilgilere göre asetik asidin (CH₃COOH) oksijenle tepkimesi \"hızlı\", demirin (Fe) oksijenle tepkimesi ise \"yavaş\" gerçekleşmektedir; platin (Pt) ise oksijenle tepkime vermemektedir.\nBu durum, asetik asit ve demirin oksijenle tepkimeye girme isteklerinin (hızlarının) aynı olmadığını gösterir; dolayısıyla A seçeneği yanlıştır.\nFarklı maddeler oksijenle farklı hızlarda tepkime verir veya hiç tepkime vermez (B, C, E doğru). Kimyasal tepkimelerde atom sayısı ve cinsi her zaman korunur (D doğru)."
+  },
+  {
+    "id": "kim_07_ayd_012",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "I. NaClO₃(k) → NaCl(k) + 3/2 O₂(g)\nII. C(k) + O₂(g) → CO₂(g)\nIII. CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g)\n\nYukarıdaki tepkimelerden hangileri yanma tepkimesidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Bir tepkimenin yanma tepkimesi olabilmesi için girenler (sol) tarafında O₂ gazı yer almalıdır:\n- I. tepkimede O₂ girenlerde değil ürünlerdedir; bu bir ayrışma (analiz) tepkimesidir.\n- II. tepkimede C katısı O₂ ile tepkimeye girdiği için yanma tepkimesidir.\n- III. tepkimede CH₄ gazı O₂ ile tepkimeye girdiği için yanma tepkimesidir.\nDoğru cevap II ve III (D) seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_013",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Pt(k) + O₂(g) → tepkime olmaz\nCl₂O₇(g) + O₂ → tepkime olmaz\nCO(g) + 1/2 O₂(g) → CO₂(g)\nN₂O(g) + O₂(g) → N₂O₃(g)\n\nYukarıda verilen tepkime denklemlerine göre;\nI. Pt ve Cl₂O₇ maddeleri yanmaya karşı asaldır.\nII. CO ve N₂O gazları yanıcıdır.\nIII. Pt katısı havada oksitlenmez.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Verilen tepkime denklemlerine baktığımızda:\n- Pt ve Cl₂O₇ maddeleri O₂ ile tepkime vermemektedir. Oksijenle tepkimeye girmeyen maddelere yanmaya karşı asal madde denir (I doğru). Aynı şekilde Pt havadaki oksijenle oksitlenmez (III doğru).\n- CO ve N₂O gazları O₂ ile tepkimeye girerek CO₂ ve N₂O₃ oluşturduğundan yanıcı maddelerdir (II doğru).\nDoğru cevap I, II ve III (E) seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_014",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Bir maddenin yangın söndürücü olarak kullanılabilmesi için;\nI. Yoğunluğu, havanın yoğunluğundan küçük olmalı.\nII. Yanıcı olmamalı.\nIII. Havadan ağır olmalı.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Yangın söndürücü olarak kullanılacak bir maddenin yangını büyütmemesi için kesinlikle yanıcı olmaması gerekir (II doğru). Ayrıca yanan maddenin üzerini örterek havadaki oksijenle (O₂) temasını kesebilmesi için yoğunluğunun havadan büyük, yani havadan ağır olması gerekir (III doğru, I yanlış).\nDoğru cevap II ve III (D) seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_015",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Kolay",
+    "soru": "Yanma olayı için;\nI. Yanıcı madde olmalıdır.\nII. Yakıcı madde olmalıdır.\nIII. Tutuşma sıcaklığına ulaşılmalıdır.\n\nyargılarından hangilerinin gerçekleşmesi gerekir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Bir yanma olayının başlayabilmesi ve devam edebilmesi için üç temel şartın bir arada bulunması gerekir (yanma üçgeni):\n1. Yanıcı madde (kömür, odun, metan vb.),\n2. Yakıcı madde (oksijen gazı, O₂),\n3. Maddenin yanmaya başlayacağı tutuşma sıcaklığına ulaşılması.\nBu nedenle her üç koşulun da gerçekleşmesi gerekir; doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_016",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "I. C₆H₅OH(s) + su → C₆H₅⁺(suda) + OH⁻(suda)\nII. Na₂CO₃(k) + su → 2Na⁺(suda) + CO₃²⁻(suda)\nIII. CH₃COOH(s) + su → CH₃CO⁺(suda) + OH⁻(suda)\n\nYukarıdaki maddelerden hangilerinin suda çözünme tepkimeleri yanlış verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Asitlerin suda çözünmesiyle ortama H⁺ (veya H₃O⁺) iyonu, bazların suda çözünmesiyle OH⁻ iyonu verilir. I. öncüldeki C₆H₅OH (fenol) ve III. öncüldeki CH₃COOH (asetik asit) yapılarında -OH grubu bulundurmalarına rağmen baz değil zayıf asittirler. Bu nedenle suda çözündüklerinde OH⁻ iyonu vermezler; aksine H⁺ iyonu vererek sırasıyla C₆H₅O⁻ + H⁺ ve CH₃COO⁻ + H⁺ şeklinde iyonlaşırlar. II. öncüldeki Na₂CO₃ ise iyonik bir tuzdur ve suda 2Na⁺(suda) + CO₃²⁻(suda) şeklinde doğru iyonlaşmıştır. Dolayısıyla I ve III yanlış verilmiştir."
+  },
+  {
+    "id": "kim_07_ayd_017",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Aşağıdakilerden hangisi çözünme - çökelme tepkimesine örnektir?",
+    "gorsel": null,
+    "siklar": [
+      "A) KClO₃(k) → KCl(k) + 3/2 O₂(g)",
+      "B) NH₃(g) + HCl(g) → NH₄Cl(k)",
+      "C) AgNO₃(suda) + NaI(suda) → AgI(k) + NaNO₃(suda)",
+      "D) CH₄(g) + 2O₂(s) → CO₂(g) + 2H₂O(g)",
+      "E) CO(g) + 1/2 O₂(g) → CO₂(g)"
+    ],
+    "cevap": "C) AgNO₃(suda) + NaI(suda) → AgI(k) + NaNO₃(suda)",
+    "aciklama": "Çözünme - çökelme tepkimelerinde iki sulu çözelti (suda) karıştırılır ve çözeltideki iyonlar yer değiştirerek suda az çözünen katı bir madde (çökelek) oluşturur. C seçeneğinde AgNO₃(suda) ve NaI(suda) çözeltilerinin tepkimesi sonucunda suda çözünmeyen AgI(k) katısı çökmüştür. Diğer seçeneklerden A analiz (bozunma), B asit-baz, D ve E ise yanma tepkimeleridir."
+  },
+  {
+    "id": "kim_07_ayd_018",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Net iyon denklemi: Fe²⁺(suda) + 2OH⁻(suda) → Fe(OH)₂(k)\nSeyirci iyonlar: K⁺ ve Cl⁻\n\nYukarıda net iyon denklemi ve seyirci iyonları verilen tepkime denkleminin reaktifleri aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) FeCl₂ + KOH",
+      "B) Fe(OH)₂ + KCl",
+      "C) Fe(NO₃)₂ + KOH",
+      "D) FeCl₃ + KCl",
+      "E) FeO + KOH"
+    ],
+    "cevap": "A) FeCl₂ + KOH",
+    "aciklama": "Çözünme - çökelme tepkimelerinde net iyon denklemi çökeleği (katıyı) oluşturan iyonlar üzerinden yazılır; tepkimeye girmeden çözeltide kalan iyonlara ise seyirci (izleyici) iyon denir. Net iyon denkleminden çökeleği oluşturan iyonların Fe²⁺ ve OH⁻ olduğu görülür. Seyirci iyonlar da K⁺ ve Cl⁻ olduğuna göre, başlangıçtaki (reaktiflerdeki) maddeler Fe²⁺ ile Cl⁻ içeren FeCl₂ ve K⁺ ile OH⁻ içeren KOH çözeltileri olmalıdır: FeCl₂(suda) + 2KOH(suda) → Fe(OH)₂(k) + 2KCl(suda)."
+  },
+  {
+    "id": "kim_07_ayd_019",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "I. Mağaralarda sarkıt ve dikitlerin oluşumu\nII. Tuz ruhu ile çamaşır suyunun karışması\nIII. Demirin paslanması\n\nYukarıda verilen olaylardan hangileri çökelme tepkimesine örnek verilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Mağaralarda sarkıt ve dikitlerin oluşumu, yer altı sularında çözünmüş hâldeki kalsiyum bikarbonatın (Ca(HCO₃)₂) zamanla suda az çözünen katı kalsiyum karbonata (CaCO₃) dönüşerek birikmesiyle gerçekleşen bir çözünme - çökelme olayıdır. Tuz ruhu (HCl) ile çamaşır suyunun (NaClO) karışması zehirli klor gazı çıkaran bir yükseltgenme-indirgenme tepkimesi, demirin paslanması ise yavaş yanma (oksitlenme) tepkimesidir. Bu nedenle yalnız I doğrudur."
+  },
+  {
+    "id": "kim_07_ayd_020",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Na₂CO₃(suda) + CaCl₂(suda) → CaCO₃(k) + 2NaCl(suda)\n\nTepkime denklemi ile ilgili;\nI. Net iyon denklemi; Ca²⁺(suda) + CO₃²⁻(suda) → CaCO₃(k) şeklindedir.\nII. NaCl nin sudaki çözünürlüğü CaCO₃ ten daha fazladır.\nIII. Seyirci iyonlar Na⁺ ve Cl⁻ dir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Verilen çözünme - çökelme tepkimesinde katı olarak çöken madde CaCO₃(k) olduğundan net iyon denklemi bu katıyı oluşturan Ca²⁺(suda) + CO₃²⁻(suda) → CaCO₃(k) şeklindedir (I doğru). Tepkime sonunda CaCO₃ katı olarak çökerken NaCl suda çözünmüş hâlde kalmıştır; bu da NaCl'nin sudaki çözünürlüğünün CaCO₃'ten daha fazla olduğunu gösterir (II doğru). Çökelmeye katılmayıp sulu çözeltide serbest hâlde kalan Na⁺ ve Cl⁻ iyonları ise seyirci iyonlardır (III doğru)."
+  },
+  {
+    "id": "kim_07_ayd_021",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Aşağıdakilerden hangisi asit-baz tepkimesi değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) H₃PO₄ + 3KOH → K₃PO₄ + 3H₂O",
+      "B) NH₃ + HCl → NH₄Cl",
+      "C) Pb(NO₃)₂ + 2NaCl → PbCl₂ + 2NaNO₃",
+      "D) MgO + CO₂ → MgCO₃",
+      "E) 2HCl + Ca(OH)₂ → CaCl₂ + 2H₂O"
+    ],
+    "cevap": "C) Pb(NO₃)₂ + 2NaCl → PbCl₂ + 2NaNO₃",
+    "aciklama": "Asit-baz tepkimelerinde bir asit (veya asidik oksit) ile bir baz (veya bazik oksit) tepkimeye girer. C seçeneğinde ise Pb(NO₃)₂ ve NaCl tuzlarının sulu çözeltileri karıştırılarak suda az çözünen PbCl₂ katısının çöktüğü bir çözünme - çökelme tepkimesi gerçekleşmektedir; ortamda asit veya baz bulunmadığından bu tepkime asit-baz tepkimesi değildir. Diğer seçeneklerde sırasıyla H₃PO₄-KOH, NH₃-HCl, bazik oksit MgO-asidik oksit CO₂ ve HCl-Ca(OH)₂ asit-baz çiftleri tepkimeye girmiştir."
+  },
+  {
+    "id": "kim_07_ayd_022",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilen madde çiftlerinden hangisi ile hazırlanan sulu çözeltiler karıştırıldığında birbirleriyle nötralleşme tepkimesi vermez?",
+    "gorsel": null,
+    "siklar": [
+      "A) NH₃ ile Ca(OH)₂",
+      "B) CO₂ ile MgO",
+      "C) H₂SO₄ ile KOH",
+      "D) HBr ile NaOH",
+      "E) CH₃COOH ile LiOH"
+    ],
+    "cevap": "A) NH₃ ile Ca(OH)₂",
+    "aciklama": "Nötralleşme tepkimesinin gerçekleşebilmesi için sulu ortamda bir asit (veya asidik özellik gösteren oksit) ile bir bazın (veya bazik özellik gösteren oksidin) tepkimeye girmesi gerekir. A seçeneğindeki NH₃ zayıf bir baz, Ca(OH)₂ ise kuvvetli bir bazdır. İki bazın sulu çözeltisi karıştırıldığında aralarında nötralleşme tepkimesi gerçekleşmez. Diğer seçeneklerin tamamında (CO₂ asidik oksit - MgO bazik oksit dahil) bir asit ile bir baz eşleşmiştir."
+  },
+  {
+    "id": "kim_07_ayd_023",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Suda çözündüğünde H⁺ iyonu oluşturan bileşikler asit, OH⁻ oluşturan bileşikler baz olarak adlandırılır.\n\nBuna göre, aşağıdaki asit ve bazlardan hangisinin iyonlaşma denklemi yanlış verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) NH₃(g) + H₂O(s) → NH₄⁺(suda) + OH⁻(suda)",
+      "B) CH₃COOH(suda) → CH₃CO⁻(suda) + OH⁻(suda)",
+      "C) KOH(k) —(su)→ K⁺(suda) + OH⁻(suda)",
+      "D) HCl(s) + H₂O → H₃O⁺(suda) + Cl⁻(suda)",
+      "E) H₂SO₄(s) —(su)→ 2H⁺(suda) + SO₄²⁻(suda)"
+    ],
+    "cevap": "B) CH₃COOH(suda) → CH₃CO⁻(suda) + OH⁻(suda)",
+    "aciklama": "B seçeneğinde verilen CH₃COOH (asetik asit) bir baz değil, zayıf bir organik (karboksilik) asittir. Suda çözündüğünde OH⁻ iyonu vermez; aksine H⁺ iyonu vererek CH₃COOH(suda) ⇌ CH₃COO⁻(suda) + H⁺(suda) şeklinde iyonlaşır (ayrıca asetat iyonu CH₃CO⁻ değil CH₃COO⁻ olmalıdır). Diğer seçeneklerde NH₃ bazının suyla OH⁻ oluşturması, KOH bazının OH⁻ vermesi, HCl ve H₂SO₄ asitlerinin H⁺/H₃O⁺ oluşturması doğru verilmiştir."
+  },
+  {
+    "id": "kim_07_ayd_024",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "I. NH₃(g) + HCl(g) → NH₄Cl(k)\nII. Na₂O(k) + CO₂(g) → Na₂CO₃(k)\nIII. CH₃COOH(suda) + KOH(suda) → CH₃COOK + H₂O(suda)\n\nYukarıdaki tepkimelerin hangileri nötrleşme tepkimesidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "Asit ile bazın sulu çözeltilerinin tepkimeye girerek tuz ve su oluşturmasına nötrleşme (nötralleşme) tepkimesi denir. I. tepkime gaz fazında (susuz ortamda ve su oluşturmadan) gerçekleştiği için asit-baz tepkimesidir ancak nötrleşme değildir. II. tepkime katı-gaz fazında asidik ve bazik oksitler arasında susuz ortamda gerçekleştiği için yine nötrleşme sayılmaz. III. tepkimede ise CH₃COOH asidi ile KOH bazının sulu çözeltileri tepkimeye girip tuz ve H₂O oluşturduğu için nötrleşme tepkimesidir."
+  },
+  {
+    "id": "kim_07_ayd_025",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Li + H₂O → 1/2 H₂ + X\nSO₃ + H₂O → Y\nYukarıda verilen tepkimelere göre, X ve Y maddeleri ile ilgili;\nI. Aralarında nötrleşme tepkimesi olur.\nII. X bileşiğinin sulu çözeltisinin pH değeri 7 den büyüktür.\nIII. Y nin sulu çözeltisi kırmızı turnusolu maviye çevirir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Aktif metaller (Li gibi 1A grubu metalleri) su ile tepkimeye girdiğinde hidrojen gazı (H₂) ve metal hidroksit (baz) oluşturur: Li + H₂O → 1/2 H₂ + LiOH. Yani X maddesi kuvvetli bir baz olan lityum hidroksittir (LiOH). Ametal oksitlerden oksijence zengin olan SO₃ ise asidik oksittir ve su ile tepkimeye girerek asit oluşturur: SO₃ + H₂O → H₂SO₄. Yani Y maddesi sülfürik asittir (H₂SO₄). I. yargı: X baz, Y asit olduğu için aralarında tuz ve su oluşturan nötrleşme tepkimesi gerçekleşir (doğru). II. yargı: X baz olduğu için 25 °C'de sulu çözeltisinin pH değeri 7'den büyüktür (doğru). III. yargı: Y asit olduğu için mavi turnusol kağıdını kırmızıya çevirir; kırmızı turnusolu maviye çeviren maddeler bazlardır (yanlış). Doğru cevap I ve II (C) seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_026",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Ba(OH)₂ + H₃PO₄ →\ntepkimesinde ürünler yazılıp en küçük tamsayılarla denkleştirildiğinde;\nI. Asitin katsayısının bazın katsayısına oranı 3/2 dir.\nII. Asitin anyonu ile bazın katyonu birleşerek tuzu oluşturmuşlardır.\nIII. Oluşan suyun katsayısı 6 dır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Ba(OH)₂ bir baz (2 tane OH⁻ iyonu verir), H₃PO₄ ise bir asittir (3 tane H⁺ iyonu verir). Tepkimede bazın katyonu Ba²⁺ ile asitin anyonu PO₄³⁻ birleşerek tuzu (Ba₃(PO₄)₂), H⁺ ile OH⁻ iyonları ise birleşerek suyu (H₂O) oluşturur. Denkleştirilmiş tepkime: 3Ba(OH)₂ + 2H₃PO₄ → Ba₃(PO₄)₂ + 6H₂O şeklindedir. I. yargı: Asitin katsayısı 2, bazın katsayısı 3 olduğundan asit/baz oranı 2/3'tür, 3/2 değildir (yanlış). II. yargı: Tuz, asitin anyonu (PO₄³⁻) ile bazın katyonunun (Ba²⁺) birleşmesiyle oluşur (doğru). III. yargı: Denkleştirilmiş tepkimede oluşan suyun katsayısı 6'dır (doğru). Doğru cevap II ve III (D) seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_027",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Mg(OH)₂(suda) + CH₃COOH(suda) →\nTepkimesi sonucu oluşan tuz ile ilgili;\nI. Sulu çözeltisi elektrik akımını iletir.\nII. Formülü CH₃COOMg şeklindedir.\nIII. Asitin katyonu ve bazın anyonunun birleşmesiyle oluşmuştur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Mg(OH)₂ baz, CH₃COOH (asetik asit) ise asittir. Suda çözündüklerinde bazdan Mg²⁺ ve OH⁻ iyonları, asitten ise CH₃COO⁻ ve H⁺ iyonları gelir. Tuz, bazın katyonu (Mg²⁺) ile asitin anyonunun (CH₃COO⁻) birleşmesiyle oluşur. Yüklerin sıfırlanması için 1 tane Mg²⁺ iyonuna 2 tane CH₃COO⁻ iyonu gerekir; dolayısıyla oluşan tuzun formülü (CH₃COO)₂Mg olur. Denkleşmiş tepkime: Mg(OH)₂(suda) + 2CH₃COOH(suda) → (CH₃COO)₂Mg(suda) + 2H₂O(s). I. yargı: Tuzlar iyonik bileşiklerdir ve sulu çözeltilerinde serbest iyonlar bulunduğu için elektrik akımını iletirler (doğru). II. yargı: Tuzun formülü CH₃COOMg değil, (CH₃COO)₂Mg şeklindedir (yanlış). III. yargı: Tuz, asitin anyonu ile bazın katyonundan oluşur; asitin katyonu (H⁺) ile bazın anyonu (OH⁻) birleşerek suyu oluşturur (yanlış). Doğru cevap Yalnız I (A) seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_028",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilen bilgilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) CO₂ havadan ağır olduğundan yangın söndürmede kullanılır.",
+      "B) N₂ gazının yanması endotermik olduğundan yakıt olarak kullanılabilir.",
+      "C) CO₂ gazı oksijen gazı ile reaksiyon vermez.",
+      "D) Açık havada bekletilen Fe metalinin renginin koyulaşıp, ısı açığa çıkması yavaş yanmadır.",
+      "E) Bal arısının sokması sırasındaki salgısı asidik olduğundan verdiği acıyı dindirmek için yemek sodasının kullanılması uygundur."
+    ],
+    "cevap": "B) N₂ gazının yanması endotermik olduğundan yakıt olarak kullanılabilir.",
+    "aciklama": "Yakıt olarak kullanılabilen maddelerin yanma tepkimeleri ekzotermik olmalıdır; yani yandıklarında dışarıya ısı vermelidirler. Azot gazının (N₂) yanması ise endotermiktir (dışarıdan ısı alarak gerçekleşir), bu nedenle N₂ gazı yakıt olarak kullanılamaz (B şıkkı yanlıştır). Diğer seçenekler doğrudur: CO₂ yanmaz ve havadan yoğun olduğu için yangın söndürmede kullanılır (A ve C); demirin açık havada oksitlenmesi (paslanması) alevsiz gerçekleşen yavaş yanmadır (D); bal arısı salgısı asidik olduğu için bazik özellikteki yemek sodası (NaHCO₃) ile nötrleştirilebilir (E)."
+  },
+  {
+    "id": "kim_07_ayd_029",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "• X maddesi elektriği iyonları aracılığıyla iletiyor.\n• Y ve Z maddelerinin sulu çözeltileri karıştırıldığında tuz ve su oluşuyor.\nYukarıda verilen bilgilere göre;\nI. X maddesi apolar bir moleküldür.\nII. Y nin sulu çözeltisi elektrolittir.\nIII. Y ve Z nin sulu çözeltilerinin tepkimesi nötrleşme reaksiyonudur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "I. yargı: Elektriği iyonlar aracılığıyla ileten maddeler iyonik bileşikler veya suda iyonlarına ayrışan asit, baz ve tuzlardır. Apolar moleküller suda iyon oluşturmaz ve elektrik akımını iletmezler; bu nedenle X maddesi apolar bir molekül olamaz (yanlış). II. yargı: Y ve Z'nin sulu çözeltileri karıştırıldığında tuz ve su oluşuyorsa, bu maddelerden biri asit diğeri bazdır. Hem asitlerin hem de bazların sulu çözeltileri iyon içerdiği için elektrik akımını iletir, yani elektrolittir (doğru). III. yargı: Asit ve bazların sulu ortamda tepkimeye girerek tuz ve su oluşturmasına nötrleşme (nötralleşme) tepkimesi denir (doğru). Doğru cevap II ve III (E) seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_030",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "H₂SO₄(suda) + Ca(OH)₂(suda) → CaSO₄(suda) + 2H₂O(s)\nTepkimesinin net iyon denklemi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Ca²⁺(suda) + SO₄²⁻(suda) → CaSO₄(k)",
+      "B) H⁺(suda) + OH⁻(suda) → H₂O(s)",
+      "C) 2H⁺(suda) + SO₄²⁻(suda) → H₂SO₄(suda)",
+      "D) Ca⁺(suda) + 2OH²⁻(suda) → Ca(OH)₂(suda)",
+      "E) H⁻(suda) + OH⁺(suda) → H₂O(s)"
+    ],
+    "cevap": "B) H⁺(suda) + OH⁻(suda) → H₂O(s)",
+    "aciklama": "Asit-baz (nötrleşme) tepkimelerinde oluşan tuz suda çözünmüş halde (suda) kalıyorsa, tepkimede esas gerçekleşen olay asitten gelen H⁺ iyonları ile bazdan gelen OH⁻ iyonlarının birleşerek sıvı suyu (H₂O) oluşturmasıdır. Ca²⁺ ve SO₄²⁻ iyonları tepkime boyunca suda çözünmüş halde kaldığı için seyirci iyonlardır ve net iyon denkleminde yer almazlar. Dolayısıyla net iyon denklemi H⁺(suda) + OH⁻(suda) → H₂O(s) şeklindedir. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_031",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Zor",
+    "soru": "CaCO₃(k) → CaO(k) + CO₂(g)\ntepkimesi ile ilgili;\nI. Normal koşullarda 11,2 litre CO₂ gazı oluşurken 100 gram CaCO₃ katısı harcanır.\nII. 200 gram CaCO₃ katısından 56 gram CaO katısı oluşur.\nIII. Reaksiyon süresince katı kütlesi azalır.\nyargılarından hangileri yanlıştır? (C: 12, O: 16, Ca: 40)",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) I ve III",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) I ve II",
+    "aciklama": "Öncelikle bileşiklerin mol kütlelerini hesaplayalım: CaCO₃ = 40 + 12 + (3 × 16) = 100 g/mol, CaO = 40 + 16 = 56 g/mol. Tepkime denklemine göre 1 mol CaCO₃ katısı ayrıştığında 1 mol CaO katısı ve 1 mol CO₂ gazı oluşur.\n• I. yargı: Normal koşullarda 1 mol gaz 22,4 L hacim kaplar. 11,2 L CO₂ gazı 11,2 / 22,4 = 0,5 mol CO₂ demektir. 0,5 mol CO₂ oluşması için katsayı oranına göre 0,5 mol CaCO₃ harcanmalıdır. 0,5 × 100 = 50 gram CaCO₃ harcanır; 100 gram değildir. (Yanlış)\n• II. yargı: 200 gram CaCO₃, 200 / 100 = 2 mol CaCO₃ eder. Katsayılar 1:1 olduğu için 2 mol CaO oluşur. 2 × 56 = 112 gram CaO katısı oluşmalıdır; 56 gram değildir. (Yanlış)\n• III. yargı: Başlangıçta sadece katı (CaCO₃) varken tepkime sonucunda katının (CaO) yanında gaz (CO₂) da oluşur. Kütlenin bir kısmı gaz fazına geçtiği için katı kütlesi zamanla azalır. (Doğru)\nYanlış olanlar I ve II'dir. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_032",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Zor",
+    "soru": "Ca(k) + 2HCl(suda) → CaCl₂(suda) + H₂(g)\ntepkimesine göre, normal koşullarda 11,2 litre H₂ gazı elde edildiğine göre, başlangıçta toplam en az kaç mol madde alınmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,25",
+      "B) 0,5",
+      "C) 1,5",
+      "D) 2",
+      "E) 3"
+    ],
+    "cevap": "C) 1,5",
+    "aciklama": "Normal koşullarda 1 mol gaz 22,4 litre hacim kaplar. Elde edilen H₂ gazının mol sayısı:\nn(H₂) = 11,2 / 22,4 = 0,5 mol.\nDenklem katsayılarına göre 1 mol H₂ gazı elde etmek için 1 mol Ca ve 2 mol HCl harcanır. O hâlde 0,5 mol H₂ gazı elde etmek için tepkimeye girmesi gereken en az madde miktarları:\n• Harcanan Ca = 0,5 mol\n• Harcanan HCl = 2 × 0,5 = 1 mol\nBaşlangıçta alınan toplam en az madde miktarı = 0,5 + 1 = 1,5 moldür. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_033",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Zor",
+    "soru": "3Cl₂(g) + 8NH₃(g) → N₂(g) + 6NH₄Cl(k)\nSabit hacimli kapta tepkimesine göre, 56 gram N₂ gazı oluşuyor.\nBuna göre, aşağıdaki yargılardan hangisi yanlıştır? (Cl: 35, N: 14, H: 1)",
+    "gorsel": null,
+    "siklar": [
+      "A) Gaz kütlesi azalır.",
+      "B) Toplam kütle korunur.",
+      "C) 6 mol Cl₂ gazı harcanır.",
+      "D) Normal koşullarda 17,92 litre NH₃ gazı harcanır.",
+      "E) Toplam 14 mol madde oluşur."
+    ],
+    "cevap": "D) Normal koşullarda 17,92 litre NH₃ gazı harcanır.",
+    "aciklama": "Önce oluşan N₂ gazının mol sayısını bulalım: N₂'nin mol kütlesi 2 × 14 = 28 g/mol olduğundan, n(N₂) = 56 / 28 = 2 mol N₂ oluşmuştur.\nDenklem katsayılarına göre 1 mol N₂ oluşurken 3 mol Cl₂ ve 8 mol NH₃ harcanır; ayrıca 6 mol NH₄Cl katısı oluşur. 2 mol N₂ oluştuğunda tüm miktarlar 2 katına çıkar:\n• Harcanan Cl₂ = 2 × 3 = 6 mol (C doğru).\n• Harcanan NH₃ = 2 × 8 = 16 mol. Normal koşullarda 16 mol NH₃ gazı 16 × 22,4 = 358,4 litre hacim kaplar. 17,92 L ise yalnızca 0,8 mol gaza karşılık gelir (D yanlış).\n• Oluşan toplam madde = 2 mol N₂ + 12 mol NH₄Cl = 14 mol (E doğru).\n• Kimyasal tepkimelerde kapalı sabit hacimli kapta toplam kütle her zaman korunur (B doğru). Girenlerin tamamı gaz iken ürünlerde NH₄Cl katısı oluştuğu için gaz kütlesi azalır (A doğru).\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_034",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Zor",
+    "soru": "I. Na(k) + HCl(suda) → NaCl(suda) + 1/2 H₂(g)\nII. Al(k) + 3HCl(suda) → AlCl₃(suda) + 3/2 H₂(g)\nIII. Mg(k) + 2HCl(suda) → MgCl₂(suda) + H₂(g)\nYukarıdaki tepkimeler eşit mol sayıda HCl ile gerçekleştiriliyor.\nBuna göre, tepkimeye giren metallerin kütleleri arasındaki ilişki aşağıdakilerden hangisinde doğru verilmiştir? (Na: 23, Mg: 24, Al: 27)",
+    "gorsel": null,
+    "siklar": [
+      "A) I = II = III",
+      "B) I > III > II",
+      "C) I > II > III",
+      "D) II > I > III",
+      "E) II > III > I"
+    ],
+    "cevap": "B) I > III > II",
+    "aciklama": "Üç tepkimede de eşit mol sayıda HCl kullanıldığı için HCl katsayılarının (1, 3 ve 2) en küçük ortak katı olan 6 mol HCl alındığını varsayalım:\n• I. tepkimede 1 mol HCl ile 1 mol Na tepkimeye girer. 6 mol HCl ile 6 mol Na harcanır. Kütlesi = 6 × 23 = 138 gram.\n• II. tepkimede 3 mol HCl ile 1 mol Al tepkimeye girer. 6 mol HCl ile 6 / 3 = 2 mol Al harcanır. Kütlesi = 2 × 27 = 54 gram.\n• III. tepkimede 2 mol HCl ile 1 mol Mg tepkimeye girer. 6 mol HCl ile 6 / 2 = 3 mol Mg harcanır. Kütlesi = 3 × 24 = 72 gram.\nMetallerin kütlelerini sıraladığımızda 138 > 72 > 54 yani I > III > II elde edilir. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_035",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Zor",
+    "soru": "3Mg(OH)₂ + 2H₃PO₄ → Mg₃(PO₄)₂ + 6H₂O\ntepkimesine göre, 43,5 gram magnezyum hidroksitin yeteri kadar H₃PO₄ ile tepkimesinden kaç gram H₂O elde edilir? (Mg: 24, H: 1, O: 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) 108",
+      "B) 27",
+      "C) 54",
+      "D) 81",
+      "E) 9"
+    ],
+    "cevap": "B) 27",
+    "aciklama": "Öncelikle Mg(OH)₂ bileşiğinin mol kütlesini hesaplayalım:\nMg(OH)₂ = 24 + 2 × (16 + 1) = 58 g/mol.\n43,5 gram Mg(OH)₂'nin mol sayısı:\nn = 43,5 / 58 = 0,75 mol.\nTepkime denklemine göre 3 mol Mg(OH)₂ harcandığında 6 mol H₂O oluşur (yani 1'e 2 oranı vardır). Dolayısıyla 0,75 mol Mg(OH)₂'den oluşan suyun mol sayısı:\nn(H₂O) = 0,75 × 2 = 1,5 mol.\nH₂O'nun mol kütlesi (2 × 1) + 16 = 18 g/mol olduğundan elde edilen suyun kütlesi:\nm(H₂O) = 1,5 × 18 = 27 gramdır. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_036",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Zor",
+    "soru": "Serbest pistonlu kapta\nN₂(g) + 3H₂(g) → 2NH₃(g)\ntepkimesine göre 4 mol NH₃ gazı oluştuğunda aşağıdakilerden hangisi yanlış olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Molekül sayısı başlangıca göre azalır.",
+      "B) Toplam kütle değişmez.",
+      "C) Harcanan H₂ gazının oluşan NH₃ gazına mol oranı n(H₂)/n(NH₃) = 2/3 tür.",
+      "D) 6 mol H₂ gazı harcanır.",
+      "E) Normal koşullarda 44,8 litre N₂ gazı harcanır."
+    ],
+    "cevap": "C) Harcanan H₂ gazının oluşan NH₃ gazına mol oranı n(H₂)/n(NH₃) = 2/3 tür.",
+    "aciklama": "Tepkime denklemine göre 2 mol NH₃ oluşması için 1 mol N₂ ve 3 mol H₂ gazları tepkimeye girer. 4 mol NH₃ oluştuğunda katsayıların 2 katı alınır:\n• 2 mol N₂ gazı harcanır. Normal koşullarda 2 × 22,4 = 44,8 litre N₂ gazı eder (E doğru).\n• 6 mol H₂ gazı harcanır (D doğru).\n• Toplam 2 + 6 = 8 mol gaz molekülü harcanıp 4 mol gaz molekülü oluştuğu için molekül sayısı başlangıca göre azalır (A doğru).\n• Kimyasal tepkimelerde kütle korunduğu için toplam kütle değişmez (B doğru).\n• Harcanan H₂ gazının oluşan NH₃ gazına mol oranı n(H₂) / n(NH₃) = 6 / 4 = 3 / 2 dir; 2 / 3 değildir (C yanlış).\nDoğru cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_07_ayd_037",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Zor",
+    "soru": "Cu(k) + 2H₂SO₄(suda) → CuSO₄(k) + SO₂(g) + 2H₂O(s)\ntepkimesi ile ilgili;\nI. 32 gram Cu elementinin tepkimesinden 0,5 mol tuz oluşur.\nII. Toplam molekül sayısı artar.\nIII. 0,6 mol H₂SO₄ harcandığında normal koşullarda 67,2 L SO₂ gazı oluşur.\nyargılarından hangileri yanlıştır? (Cu: 64)",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) I ve II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "Tepkime: Cu(k) + 2H₂SO₄(suda) → CuSO₄(k) + SO₂(g) + 2H₂O(s).\nI. n(Cu) = 32 / 64 = 0,5 mol'dür. Katsayılar 1 : 1 olduğu için 0,5 mol CuSO₄ tuzu oluşur (Doğru).\nII. Girenlerde 2 molekül H₂SO₄ vardır; ürünlerde ise 1 molekül SO₂ ve 2 molekül H₂O olmak üzere toplam 3 molekül oluşur (Cu atomik, CuSO₄ iyonik yapılıdır). Toplam molekül sayısı artar (Doğru).\nIII. 2 mol H₂SO₄ harcandığında 1 mol SO₂ gazı oluşur. Buna göre 0,6 mol H₂SO₄ harcandığında 0,3 mol SO₂ oluşur. Normal koşullarda 1 mol gaz 22,4 L olduğundan 0,3 × 22,4 = 6,72 L SO₂ gazı oluşur, 67,2 L değil (Yanlış).\nYanlış olan yargı yalnız III'tür."
+  },
+  {
+    "id": "kim_07_ayd_038",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Zor",
+    "soru": "Fe(k) + O₂(g) → Fe₂O₃(k)\ntepkimesi en küçük tamsayılar ile denkleştirildiğinde aşağıdakilerden hangisi yanlış olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Fe katısının katsayısı 4 olur.",
+      "B) 3 mol O₂ gazı harcanırken 2 mol Fe₂O₃ katısı oluşur.",
+      "C) 0,2 mol Fe katısı kullanıldığında katı kütlesinde 32 gram artış olur.",
+      "D) Aynı koşullarda gaz hacmi azalır.",
+      "E) Toplam katı kütlesi artar."
+    ],
+    "cevap": "C) 0,2 mol Fe katısı kullanıldığında katı kütlesinde 32 gram artış olur.",
+    "aciklama": "Tepkime en küçük tam sayılarla denkleştirilirse: 4Fe(k) + 3O₂(g) → 2Fe₂O₃(k) olur.\nA) Fe katısının katsayısı 4 olur (Doğru).\nB) 3 mol O₂ gazı harcanırken 2 mol Fe₂O₃ katısı oluşur (Doğru).\nC) Katı kütlesindeki artış, katının yapısına katılan O₂ gazının kütlesi kadardır. 4 mol Fe ile 3 mol O₂ tepkimeye girdiğinden, 0,2 mol Fe ile (3/4) × 0,2 = 0,15 mol O₂ tepkimeye girer. M(O₂) = 32 g/mol olduğundan katı kütlesindeki artış 0,15 × 32 = 4,8 gram olur, 32 gram değil (Yanlış).\nD) O₂ gazı harcanıp gaz ürün oluşmadığı için aynı koşullarda gaz hacmi azalır (Doğru).\nE) Gaz halindeki oksijen katıya bağlandığı için toplam katı kütlesi artar (Doğru)."
+  },
+  {
+    "id": "kim_07_ayd_039",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Zor",
+    "soru": "NH₃(g) + O₂(g) → NO(g) + H₂O(s)\ntepkimesine göre, 2 mol NH₃ ün tamamen yakılmasından oluşan NO gazı normal koşullarda kaç litre hacim kaplar?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5,6",
+      "B) 44,8",
+      "C) 33,6",
+      "D) 22,4",
+      "E) 11,2"
+    ],
+    "cevap": "B) 44,8",
+    "aciklama": "Tepkime denkleştirilirse: 2NH₃(g) + 5/2 O₂(g) → 2NO(g) + 3H₂O(s) (veya 4NH₃ + 5O₂ → 4NO + 6H₂O).\nKatsayı oranına göre 2 mol NH₃ tamamen yakıldığında 2 mol NO gazı oluşur. Normal koşullarda 1 mol gaz 22,4 L hacim kapladığından 2 mol NO gazı 2 × 22,4 = 44,8 L hacim kaplar."
+  },
+  {
+    "id": "kim_07_ayd_040",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Zor",
+    "soru": "Oda koşullarında C₃HₐOH sıvısının 0,5 molü yeteri kadar oksijen gazı ile yakıldığında 2 mol H₂O oluştuğuna göre;\nI. Formüldeki a değeri 8 dir.\nII. Tepkime sonrası kaptaki gaz hacmi normal koşullarda 33,6 litredir.\nIII. Tepkimede harcanan reaktiflerin toplam mol sayısı 5 tir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) Yalnız III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız II",
+    "aciklama": "I. 0,5 mol C₃HₐOH yakıldığında 2 mol H₂O oluşuyorsa 1 mol alkolden 4 mol H₂O oluşur. 4 mol H₂O'da 4 × 2 = 8 mol H atomu vardır. Bileşikteki toplam H sayısı a + 1 = 8 olduğundan a = 7 olur, 8 değil (Yanlış).\nII. Yanma denklemi: C₃H₇OH(s) + 9/2 O₂(g) → 3CO₂(g) + 4H₂O(s). Yeteri kadar O₂ kullanıldığı için O₂ artmaz ve H₂O sıvı haldedir. 0,5 mol C₃H₇OH yakıldığında 0,5 × 3 = 1,5 mol CO₂ gazı oluşur. Normal koşullarda hacmi 1,5 × 22,4 = 33,6 L'dir (Doğru).\nIII. 0,5 mol C₃H₇OH ile 0,5 × 4,5 = 2,25 mol O₂ tepkimeye girer. Harcanan reaktiflerin toplam mol sayısı 0,5 + 2,25 = 2,75 mol'dür, 5 değil (Yanlış).\nDoğru olan yalnız II'dir."
+  },
+  {
+    "id": "kim_07_ayd_041",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Zor",
+    "soru": "C₅H₁₂(s) + 8O₂(g) → 5X(g) + 6H₂O(s)\ndenkleştirilmiş tepkimesi ile ilgili;\nI. X in formülü CO₂ dir.\nII. 0,1 mol C₅H₁₂ nin tepkimesinde normal koşullarda 11,2 litre gaz oluşur.\nIII. Eşit mollerde reaktifler alındığında sınırlayıcı bileşen O₂ gazı olur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) II ve III",
+      "C) I ve II",
+      "D) Yalnız I",
+      "E) Yalnız III"
+    ],
+    "cevap": "A) I, II ve III",
+    "aciklama": "I. Atom sayısı korunumuna göre girenlerde 5 C, 12 H ve 16 O vardır. Ürünlerde 6H₂O içinde 12 H ve 6 O bulunduğu için 5X = 5 C ve 10 O içermelidir; buradan X = CO₂ bulunur (Doğru).\nII. 1 mol C₅H₁₂ tepkimeye girdiğinde 5 mol CO₂(g) oluşur (H₂O sıvıdır). 0,1 mol C₅H₁₂'den 0,5 mol CO₂ gazı oluşur ve normal koşullarda 0,5 × 22,4 = 11,2 litre hacim kaplar (Doğru).\nIII. 1 mol C₅H₁₂ için 8 mol O₂ gerekir. Eşit mollerde alındığında (örneğin 8'er mol) O₂ tamamen tükenirken C₅H₁₂'den artar; bu nedenle sınırlayıcı bileşen O₂ gazıdır (Doğru)."
+  },
+  {
+    "id": "kim_07_ayd_042",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Zor",
+    "soru": "64 er gram CH₄ ve O₂ gazlarının tepkimesinden normal koşullarda en fazla kaç litre gaz oluşur? (C: 12, O: 16, H: 1)",
+    "gorsel": null,
+    "siklar": [
+      "A) 22,4",
+      "B) 44,8",
+      "C) 67,2",
+      "D) 33,6",
+      "E) 11,2"
+    ],
+    "cevap": "A) 22,4",
+    "aciklama": "M(CH₄) = 12 + 4×1 = 16 g/mol, M(O₂) = 2×16 = 32 g/mol.\nBaşlangıç mol sayıları: n(CH₄) = 64 / 16 = 4 mol, n(O₂) = 64 / 32 = 2 mol.\nYanma tepkimesi: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(s) (normal koşullarda H₂O gaz değildir).\nKatsayılara göre 2 mol O₂ harcanırken 1 mol CH₄ tepkimeye girer (3 mol CH₄ artar) ve 1 mol CO₂ gazı oluşur. Normal koşullarda 1 mol CO₂ gazı en fazla 22,4 litre hacim kaplar."
+  },
+  {
+    "id": "kim_07_ayd_043",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Zor",
+    "soru": "Eşit kütlelerde NO ve O₂ gazları tam verimle tepkimeye sokulduğunda en fazla 0,01 mol NO₂ gazı elde edildiğine göre, tepkimede hangi maddeden kaç gram artar? (N: 14, O: 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,16 gram NO",
+      "B) 0,3 gram NO",
+      "C) 0,46 gram NO",
+      "D) 0,14 gram O₂",
+      "E) 0,3 gram O₂"
+    ],
+    "cevap": "D) 0,14 gram O₂",
+    "aciklama": "Tepkime: NO(g) + 1/2 O₂(g) → NO₂(g).\nM(NO) = 14 + 16 = 30 g/mol, M(O₂) = 32 g/mol.\n0,01 mol NO₂ elde etmek için 0,01 mol NO (0,01 × 30 = 0,30 g) ve 0,005 mol O₂ (0,005 × 32 = 0,16 g) harcanır.\nEşit kütlelerde alındıklarında tam verimle 0,01 mol NO₂ oluşabilmesi için başlangıçta her iki maddeden de büyük olan değer kadar, yani 0,30'ar gram alınmış olmalıdır. 0,30 g NO tamamen tükenirken 0,30 - 0,16 = 0,14 gram O₂ artar."
+  },
+  {
+    "id": "kim_07_ayd_044",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Zor",
+    "soru": "SO₂(g) + 1/2 O₂(g) → SO₃(g)\ntepkimesine göre, 1'er mol SO₂ ve O₂ gazları tepkimeye sokuluyor.\nTepkime tam verimle gerçekleştiğine göre;\nI. O₂ gazının tamamı harcanır.\nII. Tepkime sonunda toplam gaz hacmi normal koşullarda 22,4 litredir.\nIII. Aynı şartlarda gaz hacminde % 25 azalma olur.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) I ve III",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Tepkime: SO₂(g) + 1/2 O₂(g) → SO₃(g).\nBaşlangıçta 1 mol SO₂ ve 1 mol O₂ vardır. 1 mol SO₂ tamamen harcanırken 0,5 mol O₂ harcanır, 0,5 mol O₂ artar ve 1 mol SO₃(g) oluşur.\nI. O₂ gazının tamamı harcanmaz, 0,5 molü artar (Yanlış).\nII. Tepkime sonunda toplam gaz mol sayısı 0,5 + 1 = 1,5 mol'dür. Normal koşullarda hacmi 1,5 × 22,4 = 33,6 L olur, 22,4 L değil (Yanlış).\nIII. Başlangıçta 2 mol gaz varken sonda 1,5 mol gaz kalmıştır. Gaz hacmi 0,5 / 2 = %25 azalmıştır (Doğru).\nYanlış olanlar I ve II'dir."
+  },
+  {
+    "id": "kim_07_ayd_045",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Zor",
+    "soru": "2N₂O₄(g) + O₂(g) → 2N₂O₅(g)\ndenklemine göre, 40 litre N₂O₄ gazı ile 10 litre O₂ gazının tam verimle tepkimesi sonucunda aynı koşullarda kaç litre gaz artar?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 10",
+      "C) 20",
+      "D) 25",
+      "E) 30"
+    ],
+    "cevap": "C) 20",
+    "aciklama": "Aynı koşullarda gazların hacimleri mol sayıları ile doğru orantılıdır.\nDenkleme göre 2 L N₂O₄ ile 1 L O₂ tepkimeye girer. 10 L O₂ gazının tamamı harcanırken 2 × 10 = 20 L N₂O₄ gazı harcanır.\nBaşlangıçta 40 L N₂O₄ bulunduğundan 40 - 20 = 20 litre N₂O₄ gazı artar."
+  },
+  {
+    "id": "kim_07_ayd_046",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Zor",
+    "soru": "C₃H₄(g) + 2H₂(g) → C₃H₈(g)\ndenklemine göre, 5 er litre C₃H₄ ve H₂ gazları tam verimle tepkimeye sokuluyor.\nBuna göre, tepkime sonunda başlangıç koşullarına dönüldüğünde gaz hacmi yüzde kaç azalmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 28",
+      "B) 75",
+      "C) 50",
+      "D) 82",
+      "E) 92"
+    ],
+    "cevap": "C) 50",
+    "aciklama": "Başlangıç toplam gaz hacmi = 5 + 5 = 10 litredir.\nTepkime denklemine göre 1 L C₃H₄ ile 2 L H₂ tepkimeye girerek 1 L C₃H₈ oluşturur. 5 L H₂ tamamen harcanırken 2,5 L C₃H₄ harcanır ve 2,5 L C₃H₈(g) oluşur.\nTepkime sonunda kapta artan 5 - 2,5 = 2,5 L C₃H₄ ve oluşan 2,5 L C₃H₈ olmak üzere toplam 5 L gaz kalır.\nGaz hacmi 10 litreden 5 litreye düştüğü için (5 / 10) × 100 = %50 azalmıştır."
+  },
+  {
+    "id": "kim_07_ayd_047",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "C₄H₈(g) + 6O₂(g) → 4CO₂(g) + 4H₂O(g)\ntepkimesi tam verimle gerçekleştiğine göre, aşağıda verilen ifadelerden hangisi yanlıştır? (C: 12, H: 1, O: 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) Eşit kütlede C₄H₈ ve O₂ alındığında, sınırlayıcı bileşen O₂ gazı olur.",
+      "B) Eşit mollerde C₄H₈ ve O₂ alınırsa, O₂ gazı artar.",
+      "C) 11,2 gram C₄H₈ tepkimeye girdiğinde 14,4 gram H₂O oluşur.",
+      "D) Normal koşullarda 44,8 litre CO₂ gazı oluşabilmesi için 28 gram C₄H₈ gazı harcanmalıdır.",
+      "E) Tepkime sonunda toplam molekül sayısı başlangıca göre artar."
+    ],
+    "cevap": "B) Eşit mollerde C₄H₈ ve O₂ alınırsa, O₂ gazı artar.",
+    "aciklama": "Tepkime denklemine göre 1 mol C₄H₈ ile 6 mol O₂ tepkimeye girer. Eşit mol sayısında (örneğin 6'şar mol) C₄H₈ ve O₂ alınırsa, 6 mol O₂ gazının tamamı harcanırken sadece 1 mol C₄H₈ harcanır ve 5 mol C₄H₈ artar. Dolayısıyla artan gaz O₂ değil C₄H₈ olur; B seçeneği yanlıştır. Diğer seçeneklerin doğruluğu: A) Mol kütleleri C₄H₈ = 56 g/mol ve O₂ = 32 g/mol olduğundan kütlece 56 g C₄H₈'e karşılık 6 × 32 = 192 g O₂ harcanır; eşit kütlede (örneğin 192'şer g) alındığında O₂ tamamen biter ve sınırlayıcı bileşen olur. C) 11,2 g C₄H₈ = 0,2 mol'dür; 4 katı olan 0,8 mol H₂O (0,8 × 18 = 14,4 g) oluşur. D) NK'da 44,8 L CO₂ = 2 mol'dür; bunun için 0,5 mol C₄H₈ (0,5 × 56 = 28 g) harcanmalıdır. E) Girenlerde 1 + 6 = 7 mol, ürünlerde 4 + 4 = 8 mol molekül olduğundan toplam molekül sayısı artar."
+  },
+  {
+    "id": "kim_07_ayd_048",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Sabit hacimli kapalı bir kapta bulunan eşit mollerdeki NH₃ ve Cl₂ gazları,\n2NH₃(g) + 3Cl₂(g) → N₂(g) + 6HCl(g)\ndenklemine göre tam verimle tepkimeye sokulduğunda tepkime sonrası kapta 16 mol gaz olduğu belirleniyor.\nBuna göre,\nI. Başlangıçtaki karışım 12 moldür.\nII. Cl₂ gazının molce % 25 i artar.\nIII. Kaptaki gaz özkütlesi değişmez.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) I ve III",
+      "C) II ve III",
+      "D) Yalnız I",
+      "E) Yalnız II"
+    ],
+    "cevap": "B) I ve III",
+    "aciklama": "Denkleme göre 2 mol NH₃ ile 3 mol Cl₂ tepkimeye girer. Başlangıçta eşit mol sayısında (3x mol NH₃ ve 3x mol Cl₂) alındığını düşünelim. Katsayısı büyük olan Cl₂ tamamen tükenir (sınırlayıcı bileşendir); 3x mol Cl₂ harcanırken 2x mol NH₃ harcanır ve x mol NH₃ artar. Ürün olarak x mol N₂ ve 6x mol HCl oluşur. Tepkime sonunda kaptaki toplam gaz miktarı x (artan NH₃) + x (N₂) + 6x (HCl) = 8x mol olur. 8x = 16 mol ise x = 2'dir. Buna göre: I. Başlangıç karışımı 3x + 3x = 6x = 12 moldür (Doğru). II. Cl₂ tamamen tükenir, artan madde NH₃ gazıdır (Yanlış). III. Kap kapalı ve sabit hacimli olduğu için toplam gaz kütlesi ve kabın hacmi değişmez; özkütle (d = m/V) sabit kalır (Doğru). Doğru cevap I ve III'tür."
+  },
+  {
+    "id": "kim_07_ayd_049",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Eşit kütlede, CO ve O₂ gazlarının kapalı bir kaptaki tam verimli tepkimesi sonucunda 22 gram CO₂ gazı oluşuyor.\nBuna göre,\nI. Başlangıçta karışım 28 gramdır.\nII. Tepkimenin sınırlayıcı bileşeni O₂ gazıdır.\nIII. Artan madde olmaması için ortama CO gazı ilave edilmelidir.\nyargılarından hangileri yanlıştır? (C: 12, O: 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Tepkime denklemi: CO + 1/2 O₂ → CO₂ şeklindedir. Mol kütleleri CO = 28 g/mol, O₂ = 32 g/mol, CO₂ = 44 g/mol'dür. Oluşan 22 g CO₂ gazı 22 / 44 = 0,5 moldür. Bunun için 0,5 mol CO (0,5 × 28 = 14 g) ve 0,25 mol O₂ (0,25 × 32 = 8 g) harcanır. Başlangıçta eşit kütlede alındıklarına ve tam verimli tepkimede maddelerden biri bittiğine göre, her iki gazdan da harcanan büyük kütle kadar yani 14'er gram alınmıştır. Bu durumda 14 g CO tamamen tükenir (sınırlayıcı bileşen CO'dur), 14 g O₂'nin 8 g'ı harcanır ve 6 g O₂ artar. Buna göre: I. Başlangıçtaki karışım 14 + 14 = 28 gramdır (Doğru). II. Sınırlayıcı bileşen O₂ değil CO gazıdır (Yanlış). III. Ortamda 6 g O₂ arttığı için artan madde kalmaması adına ortama CO gazı eklenmelidir (Doğru). Yanlış olan yargı yalnız II'dir."
+  },
+  {
+    "id": "kim_07_ayd_050",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "2 mol KClO₃ katısı % 20 verimle KCl katısı ve O₂ gazı vermek üzere ayrıştığında tepkime kabındaki gaz normal koşullarda kaç litredir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 13,44",
+      "B) 6,72",
+      "C) 67,2",
+      "D) 33,6",
+      "E) 22,4"
+    ],
+    "cevap": "A) 13,44",
+    "aciklama": "Ayrışma tepkimesi: KClO₃(k) → KCl(k) + 3/2 O₂(g) şeklindedir. Başlangıçtaki 2 mol KClO₃ katısının %20 verimle ayrışması, 2 × 20 / 100 = 0,4 mol KClO₃'ün tepkimeye girmesi demektir. Denklem katsayılarına göre 1 mol KClO₃'ten 1,5 mol O₂ gazı oluştuğundan, 0,4 mol KClO₃'ten 0,4 × 1,5 = 0,6 mol O₂ gazı oluşur. Normal koşullarda 1 mol gaz 22,4 litre hacim kapladığı için oluşan O₂ gazının hacmi 0,6 × 22,4 = 13,44 litredir."
+  },
+  {
+    "id": "kim_07_ayd_051",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "CaCO₃(k) → CaO(k) + CO₂(g)\ntepkimesine göre, kütlece %25 saflıktaki 300 gram CaCO₃ bileşiğinden en fazla kaç gram CaO elde edilir? (C: 12, O: 16, Ca: 40)",
+    "gorsel": null,
+    "siklar": [
+      "A) 14",
+      "B) 44",
+      "C) 42",
+      "D) 22",
+      "E) 24"
+    ],
+    "cevap": "C) 42",
+    "aciklama": "300 gramlık örneğin yalnızca %25'i saf CaCO₃'tür; safsızlıklar tepkimeye girmez. Saf CaCO₃ kütlesi = 300 × 25 / 100 = 75 gramdır. CaCO₃'ün mol kütlesi 40 + 12 + 3 × 16 = 100 g/mol olduğundan, tepkimeye girebilecek saf CaCO₃ miktarı 75 / 100 = 0,75 moldür. Denkleme göre 1 mol CaCO₃'ten en fazla 1 mol CaO oluştuğu için 0,75 mol CaO elde edilir. CaO'nun mol kütlesi 40 + 16 = 56 g/mol olduğundan kütlesi 0,75 × 56 = 42 gramdır."
+  },
+  {
+    "id": "kim_07_ayd_052",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "2NO₂(g) → N₂O₄(g)\ntepkimesine göre 2 mol NO₂ gazının molce %40 ı N₂O₄ gazına dönüştürülüyor.\nBuna göre, tepkime sonunda kapta toplam kaç mol gaz bulunur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1,2",
+      "B) 0,4",
+      "C) 3",
+      "D) 1,5",
+      "E) 1,6"
+    ],
+    "cevap": "E) 1,6",
+    "aciklama": "Başlangıçtaki 2 mol NO₂ gazının %40'ı tepkimeye girmektedir: 2 × 40 / 100 = 0,8 mol NO₂ harcanır ve 2 - 0,8 = 1,2 mol NO₂ artar. Tepkime denklemine göre 2 mol NO₂ harcandığında 1 mol N₂O₄ oluştuğundan, 0,8 mol NO₂ harcandığında 0,4 mol N₂O₄ gazı oluşur. Tepkime sonunda kapta 1,2 mol artan NO₂ ve 0,4 mol oluşan N₂O₄ olmak üzere toplam 1,2 + 0,4 = 1,6 mol gaz bulunur."
+  },
+  {
+    "id": "kim_07_ayd_053",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "%20 arılıktaki 500 gram Mg₃N₂ örneği ısıtıldığında,\nMg₃N₂(k) → 3Mg(k) + N₂(g)\ntepkimesine göre tamamen ayrışıyor.\nBu tepkimede oluşan N₂ gazının NK daki hacmi kaç litredir? (Mg: 24, N: 14)",
+    "gorsel": null,
+    "siklar": [
+      "A) 2,24",
+      "B) 3,36",
+      "C) 11,2",
+      "D) 22,4",
+      "E) 33,6"
+    ],
+    "cevap": "D) 22,4",
+    "aciklama": "Arılık (saflık) oranı %20 olduğundan, 500 gramlık örnekteki saf Mg₃N₂ kütlesi 500 × 20 / 100 = 100 gramdır. Mg₃N₂ bileşiğinin mol kütlesi 3 × 24 + 2 × 14 = 72 + 28 = 100 g/mol'dür. Dolayısıyla tepkimeye giren saf Mg₃N₂ miktarı 100 / 100 = 1 moldür. Denkleme göre 1 mol Mg₃N₂ ayrıştığında 1 mol N₂ gazı oluşur. Normal koşullarda (NK) 1 mol gaz 22,4 litre hacim kaplar."
+  },
+  {
+    "id": "kim_07_ayd_054",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "500 gram %40 saflıkta CaCO₃ örneğinden;\nCaCO₃(k) → CaO(k) + CO₂(g)\ntepkimesine göre %50 verimle kaç gram CaO bileşiği elde edilir? (C: 12, O: 16, Ca: 40)",
+    "gorsel": null,
+    "siklar": [
+      "A) 28",
+      "B) 56",
+      "C) 84",
+      "D) 112",
+      "E) 224"
+    ],
+    "cevap": "B) 56",
+    "aciklama": "Önce örnekteki saf CaCO₃ kütlesi bulunur: 500 × 40 / 100 = 200 gram. CaCO₃'ün mol kütlesi 40 + 12 + 3 × 16 = 100 g/mol olduğundan saf CaCO₃ miktarı 200 / 100 = 2 moldür. Tepkime %50 verimle gerçekleştiği için bu 2 molün yarısı (2 × 50 / 100 = 1 mol) tepkimeye girer. Denkleme göre 1 mol CaCO₃'ten 1 mol CaO elde edilir. CaO'nun mol kütlesi 40 + 16 = 56 g/mol olduğundan 56 gram CaO oluşur."
+  },
+  {
+    "id": "kim_07_ayd_055",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "SO₃(g) → SO₂(g) + 1/2 O₂(g)\ndenklemine göre, normal koşullarda 33,6 litre SO₂ gazı elde edebilmek için 3 mol SO₃ gazı yüzde kaç verimle ayrıştırılmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 100",
+      "B) 80",
+      "C) 75",
+      "D) 50",
+      "E) 20"
+    ],
+    "cevap": "D) 50",
+    "aciklama": "Normal koşullarda 33,6 litre SO₂ gazı 33,6 / 22,4 = 1,5 moldür. Denklem katsayılarına göre 1,5 mol SO₂ gazı elde edebilmek için 1,5 mol SO₃ gazının ayrışması gerekir. Başlangıçta 3 mol SO₃ gazı bulunduğu için yüzde verim = (Harcanan miktar / Başlangıç miktarı) × 100 = (1,5 / 3) × 100 = %50 olarak bulunur."
+  },
+  {
+    "id": "kim_07_ayd_056",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "COCl₂(g) → CO(g) + Cl₂(g)\ntepkimesine göre 2,5 mol COCl₂ gazının ayrışmasından oluşan gaz hacmi normal koşullarda 44,8 litredir.\n\nBuna göre, tepkimenin verimi yüzde kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 80",
+      "B) 60",
+      "C) 50",
+      "D) 40",
+      "E) 20"
+    ],
+    "cevap": "D) 40",
+    "aciklama": "Tepkime denklemine göre 1 mol COCl₂(g) ayrıştığında 1 mol CO(g) ve 1 mol Cl₂(g) olmak üzere toplam 2 mol gaz oluşur. Normal koşullarda 1 mol gaz 22,4 litre hacim kapladığından, oluşan 44,8 litre gaz 44,8 / 22,4 = 2 mol gaza karşılık gelir. 2 mol gaz oluşması için 1 mol COCl₂ gazının ayrışmış olması gerekir. Başlangıçta 2,5 mol COCl₂ alındığına göre tepkime verimi (1 / 2,5) × 100 = %40 olur. Cevap anahtarında da 7D olarak verilmiştir."
+  },
+  {
+    "id": "kim_07_ayd_057",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "2NH₃ + 5F₂ → N₂F₄ + 6HF\ndenklemine göre 34 gram NH₃ ve 6 mol F₂ gazı %50 verimle tepkimeye giriyor.\n\nBuna göre, tepkime sonundaki toplam mol sayısı kaçtır? (N: 14, H: 1)",
+    "gorsel": null,
+    "siklar": [
+      "A) 7",
+      "B) 8",
+      "C) 10",
+      "D) 14",
+      "E) 12"
+    ],
+    "cevap": "B) 8",
+    "aciklama": "NH₃ için mol kütlesi 14 + 3×1 = 17 g/mol olduğundan 34 gram NH₃, 34 / 17 = 2 mol eder. Denklem katsayılarına göre 2 mol NH₃ ile 5 mol F₂ tepkimeye girer. Elimizde 2 mol NH₃ ve 6 mol F₂ bulunduğundan sınırlayıcı bileşen NH₃ gazıdır. Tepkime %50 verimle gerçekleştiği için 2 mol NH₃'ün yarısı olan 1 molü tepkimeye girer; buna karşılık 2,5 mol F₂ harcanır, 0,5 mol N₂F₄ ve 3 mol HF oluşur. Tepkime sonunda kapta 2 - 1 = 1 mol NH₃ ve 6 - 2,5 = 3,5 mol F₂ artar. Toplam mol sayısı 1 + 3,5 + 0,5 + 3 = 8 mol olur. Cevap anahtarında da 8B olarak verilmiştir."
+  },
+  {
+    "id": "kim_07_ayd_058",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir miktar SO₃ gazı\nSO₃(g) → SO₂(g) + 1/2 O₂(g)\ndenklemine göre bozunuyor.\n\n%60 verimle gerçekleşen tepkimede oluşan O₂ gazının normal koşullarda hacmi 3,36 litre olduğuna göre başlangıçta alınan SO₃ gazı kaç gramdır? (S: 32, O: 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) 24",
+      "B) 48",
+      "C) 40",
+      "D) 16",
+      "E) 60"
+    ],
+    "cevap": "C) 40",
+    "aciklama": "Normal koşullarda 3,36 litre O₂ gazı 3,36 / 22,4 = 0,15 mol eder. Tepkime denklemine göre 0,5 mol O₂ oluşması için 1 mol SO₃ bozunmalıdır; dolayısıyla 0,15 mol O₂ oluşması için 0,3 mol SO₃ bozunmuştur. Tepkime %60 verimle gerçekleştiğine göre başlangıçta alınan SO₃ miktarı 0,3 / 0,60 = 0,5 moldür. SO₃'ün mol kütlesi 32 + 3×16 = 80 g/mol olduğundan başlangıç kütlesi 0,5 × 80 = 40 gramdır. Cevap anahtarında da 9C olarak verilmiştir."
+  },
+  {
+    "id": "kim_07_ayd_059",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Saf olmayan 250 gram CaCO₃ katısı CaO ve CO₂ vermek üzere ayrıştığında katı kütlesinde en fazla 44 gram azalma oluyor.\n\nBuna göre, CaCO₃ katısı yüzde kaç saflıktadır? (C: 12, O: 16, Ca: 40)",
+    "gorsel": null,
+    "siklar": [
+      "A) 80",
+      "B) 60",
+      "C) 50",
+      "D) 40",
+      "E) 20"
+    ],
+    "cevap": "D) 40",
+    "aciklama": "Ayrışma tepkimesi CaCO₃(k) → CaO(k) + CO₂(g) şeklindedir. Oluşan CO₂ gazı ortamdan uzaklaştığı için katı kütlesindeki 44 gramlık azalma, çıkan CO₂ gazının kütlesine eşittir. CO₂'nin mol kütlesi 12 + 2×16 = 44 g/mol olduğundan 1 mol CO₂ oluşmuştur. Denklem gereği 1 mol CO₂ elde edilmesi için 1 mol saf CaCO₃ ayrışmalıdır. CaCO₃'ün mol kütlesi 40 + 12 + 3×16 = 100 g/mol olduğundan 250 gramlık örneğin 100 gramı saf CaCO₃'tür. Saflık yüzdesi (100 / 250) × 100 = %40 olur. Cevap anahtarında da 10D olarak verilmiştir."
+  },
+  {
+    "id": "kim_07_ayd_060",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "8 mol NO ile 4 mol O₂ gazlarının tepkimesinden 2 mol NO₂ gazı elde ediliyor.\n\nBuna göre, tepkimenin verimi yüzde kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 25",
+      "B) 50",
+      "C) 75",
+      "D) 60",
+      "E) 40"
+    ],
+    "cevap": "A) 25",
+    "aciklama": "Tepkime denklemi NO + 1/2 O₂ → NO₂ (veya 2NO + O₂ → 2NO₂) şeklindedir. Başlangıçta 8 mol NO ve 4 mol O₂ alınmış olup bu miktarlar tepkime oranına tam uymaktadır; yani %100 verimle tepkime gerçekleşseydi 8 mol NO₂ gazı oluşurdu. Ancak 2 mol NO₂ gazı elde edildiği için tepkime verimi (2 / 8) × 100 = %25 olur. Cevap anahtarında da 11A olarak verilmiştir."
+  },
+  {
+    "id": "kim_07_ayd_061",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "SO₃(g) → SO₂(g) + 1/2 O₂(g)\ntepkimesi 4 mol SO₃ gazıyla başlatılıyor.\n\nTepkime %75 verimle gerçekleştiğine göre;\nI. Aynı şartlarda toplam gaz hacmi artar.\nII. Toplam kütle korunur.\nIII. Artan SO₃ gazının hacmi, oluşan SO₂ gazının 3 katıdır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) II ve III",
+      "C) I ve III",
+      "D) I, II ve III",
+      "E) Yalnız III"
+    ],
+    "cevap": "A) I ve II",
+    "aciklama": "4 mol SO₃ gazının %75'i yani 4 × 0,75 = 3 molü bozunur; 1 mol SO₃ artar. Denklem gereği 3 mol SO₂ ve 1,5 mol O₂ gazları oluşur. Son durumda toplam gaz miktarı 1 + 3 + 1,5 = 5,5 mol olur; başlangıçta 4 mol gaz olduğu için aynı şartlarda toplam gaz hacmi artar (I doğru). Tüm kimyasal tepkimelerde olduğu gibi toplam kütle korunur (II doğru). Artan SO₃ gazı 1 mol, oluşan SO₂ gazı 3 mol olduğundan artan SO₃'ün hacmi oluşan SO₂'nin 3 katı değil, 1/3'üdür (III yanlış). Doğru yargılar I ve II'dir. Cevap anahtarında da 12A olarak verilmiştir."
+  },
+  {
+    "id": "kim_07_ayd_062",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir miktar H₂ ve Cl₂ gazları karışımı tam verimle tepkimeye girdiğinde 14,4 gram HCl gazı oluşurken 2 gram H₂ gazı artıyor.\n\nBuna göre, ilk karışımdaki H₂ gazı kaç gramdır? (H = 1, Cl = 35)",
+    "gorsel": null,
+    "siklar": [
+      "A) 4,8",
+      "B) 3,6",
+      "C) 3,2",
+      "D) 2,4",
+      "E) 2,2"
+    ],
+    "cevap": "D) 2,4",
+    "aciklama": "Tepkime denklemi H₂ + Cl₂ → 2HCl şeklindedir. HCl'nin mol kütlesi 1 + 35 = 36 g/mol olduğundan oluşan 14,4 gram HCl, 14,4 / 36 = 0,4 moldür. Denklem katsayılarına göre 0,4 mol HCl oluşması için yarısı kadar yani 0,2 mol H₂ harcanmalıdır. H₂'nin mol kütlesi 2 g/mol olduğundan tepkimede 0,2 × 2 = 0,4 gram H₂ harcanmıştır. Tepkime sonunda 2 gram H₂ arttığına göre ilk karışımdaki H₂ gazı 0,4 + 2 = 2,4 gramdır."
+  },
+  {
+    "id": "kim_07_ayd_063",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "CH₄ ve C₃H₈ gazlarından oluşan 0,6 mollük karışım bir kıvılcımla artansız yakıldığında 2,4 mol oksijen gazı harcanıyor.\n\nBuna göre, başlangıç karışımında kaç gram CH₄ gazı vardır? (H: 1, C: 12)",
+    "gorsel": null,
+    "siklar": [
+      "A) 1,6",
+      "B) 3,2",
+      "C) 6,4",
+      "D) 12,8",
+      "E) 25,6"
+    ],
+    "cevap": "B) 3,2",
+    "aciklama": "Yanma denklemleri CH₄ + 2O₂ → CO₂ + 2H₂O ve C₃H₈ + 5O₂ → 3CO₂ + 4H₂O şeklindedir. Karışımda x mol CH₄ ve y mol C₃H₈ olduğunu varsayalım. Toplam mol sayısı x + y = 0,6 ve harcanan O₂ miktarı 2x + 5y = 2,4 olur. İlk denklemi 2 ile çarpıp ikinci denklemden çıkarırsak 3y = 1,2 bulunur; buradan y = 0,4 mol C₃H₈ ve x = 0,2 mol CH₄ elde edilir. CH₄'ün mol kütlesi 12 + 4×1 = 16 g/mol olduğundan başlangıç karışımında 0,2 × 16 = 3,2 gram CH₄ gazı vardır."
+  },
+  {
+    "id": "kim_07_ayd_064",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "2XOH + H₂YO₄ → X₂YO₄ + 2H₂O\ntepkimesine göre 22,4 gram XOH ile 19,6 gram H₂YO₄ tepkimesinden 34,8 gr X₂YO₄ oluşuyor.\n\nBuna göre, X ve Y elementlerinin atom kütleleri aşağıdakilerden hangisidir? (O: 16, H: 1)",
+    "gorsel": null,
+    "siklar": [
+      "A) X = 78, Y = 84",
+      "B) X = 112, Y = 174",
+      "C) X = 29, Y = 16",
+      "D) X = 39, Y = 32",
+      "E) X = 39, Y = 84"
+    ],
+    "cevap": "D) X = 39, Y = 32",
+    "aciklama": "Kütlenin korunumu yasasına göre oluşan H₂O kütlesi (22,4 + 19,6) - 34,8 = 7,2 gramdır. H₂O'nun mol kütlesi 18 g/mol olduğundan 7,2 / 18 = 0,4 mol H₂O oluşmuştur. Denklem katsayılarına göre 0,4 mol H₂O oluşması için 0,4 mol XOH ve 0,2 mol H₂YO₄ tepkimeye girer. 0,4 mol XOH = 22,4 gram ise 1 mol XOH = 56 gramdır; buradan X + 16 + 1 = 56 → X = 39 bulunur. 0,2 mol H₂YO₄ = 19,6 gram ise 1 mol H₂YO₄ = 98 gramdır; buradan 2×1 + Y + 4×16 = 98 → Y = 32 bulunur."
+  },
+  {
+    "id": "kim_07_ayd_065",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "CH₄ ve H₂ gazlarından oluşan bir karışımın tamamen yakılıyor. Her bir tepkimede kullanılan O₂ gazının mol sayıları eşittir.\n\nBuna göre, karışımın molce yüzde kaçı CH₄ gazıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 40",
+      "C) 60",
+      "D) 80",
+      "E) 100"
+    ],
+    "cevap": "A) 20",
+    "aciklama": "Yanma tepkimeleri CH₄ + 2O₂ → CO₂ + 2H₂O ve H₂ + 1/2 O₂ → H₂O şeklindedir. Her iki tepkimede kullanılan O₂ gazının mol sayıları eşit olduğundan kolaylık olması için her tepkimede 2 mol O₂ kullanıldığını kabul edelim. Birinci tepkimede 2 mol O₂ için 1 mol CH₄, ikinci tepkimede 2 mol O₂ için 4 mol H₂ harcanır. Toplam karışım 1 + 4 = 5 mol olur. Karışımın molce CH₄ yüzdesi (1 / 5) × 100 = %20'dir."
+  },
+  {
+    "id": "kim_07_ayd_066",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "CO ve C₂H₆ gazları karışımı artansız yakıldığında aynı koşullarda 1 mol CO₂ ve 0,9 mol H₂O oluşturmaktadır.\n\nBuna göre, başlangıçta karışım kaç moldür?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1,5",
+      "B) 1",
+      "C) 0,7",
+      "D) 0,6",
+      "E) 0,4"
+    ],
+    "cevap": "C) 0,7",
+    "aciklama": "Yanma denklemleri CO + 1/2 O₂ → CO₂ ve C₂H₆ + 7/2 O₂ → 2CO₂ + 3H₂O şeklindedir. Oluşan 0,9 mol H₂O yalnızca C₂H₆'nın yanmasından gelir; 1 mol C₂H₆ yandığında 3 mol H₂O oluştuğundan karışımda 0,9 / 3 = 0,3 mol C₂H₆ vardır. 0,3 mol C₂H₆ yandığında 0,3 × 2 = 0,6 mol CO₂ oluşur. Toplam 1 mol CO₂ oluştuğuna göre kalan 1 - 0,6 = 0,4 mol CO₂, CO gazının yanmasından oluşmuştur; yani karışımda 0,4 mol CO vardır. Başlangıçta karışım 0,3 + 0,4 = 0,7 moldür."
+  },
+  {
+    "id": "kim_07_ayd_067",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Cu + 2H₂XO₄ → CuXO₄ + XO₂ + 2H₂O\ndenklemine göre, bir miktar Cu ve yeterince H₂XO₄ ün tepkimesinden 6,4 gram XO₂ ile 3,6 gram H₂O oluşuyor.\n\nBuna göre,\nI. 0,1 mol Cu tepkimeye girmiştir.\nII. 12,8 gram Cu metali 0,5 mol H₂XO₄ tam verimle tepkimeye girdiğinde 9,8 gram H₂XO₄ artar.\nIII. X elementinin 1 molü 32 gramdır.\n\nyargılarından hangileri doğrudur? (Cu: 64, H: 1, O: 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "H₂O'nun mol kütlesi 18 g/mol olduğundan 3,6 gram H₂O, 3,6 / 18 = 0,2 moldür. Denklem katsayılarına göre 2 mol H₂O oluşurken 1 mol Cu harcanır ve 1 mol XO₂ oluşur; dolayısıyla 0,2 mol H₂O oluştuğunda 0,1 mol Cu tepkimeye girer (I doğru) ve 0,1 mol XO₂ oluşur. 0,1 mol XO₂ = 6,4 gram ise 1 mol XO₂ = 64 gramdır; buradan X + 2×16 = 64 → X = 32 g/mol bulunur (III doğru). II. öncül için 12,8 gram Cu, 12,8 / 64 = 0,2 moldür. 0,2 mol Cu ile tam verimle 0,4 mol H₂XO₄ tepkimeye girer ve 0,5 - 0,4 = 0,1 mol H₂XO₄ artar. H₂XO₄'ün mol kütlesi 2×1 + 32 + 4×16 = 98 g/mol olduğundan artan miktar 0,1 × 98 = 9,8 gramdır (II doğru). Böylece I, II ve III doğrudur."
+  }
+]

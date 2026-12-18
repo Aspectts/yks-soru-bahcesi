@@ -1,0 +1,2127 @@
+[
+  {
+    "id": "mat_20_3d_001",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen ikinci dereceden denklemlerin hangisinin çift katlı iki gerçek kökü vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) x² - 2x - 4 = 0",
+      "B) -2x² + x + 4 = 0",
+      "C) 4x² - 6x + 1 = 0",
+      "D) 9x² - 6x + 1 = 0",
+      "E) -x² + 3x + 1 = 0"
+    ],
+    "cevap": "D) 9x² - 6x + 1 = 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci dereceden ax² + bx + c = 0 denkleminin çift katlı (çakışık) iki gerçek kökü olması için diskriminantı Δ = b² - 4ac = 0 olmalıdır.\n2) Şıkları inceleyelim:\n   - A) Δ = (-2)² - 4·1·(-4) = 4 + 16 = 20 ≠ 0\n   - B) Δ = 1² - 4·(-2)·4 = 1 + 32 = 33 ≠ 0\n   - C) Δ = (-6)² - 4·4·1 = 36 - 16 = 20 ≠ 0\n   - D) Δ = (-6)² - 4·9·1 = 36 - 36 = 0 (ayrıca 9x² - 6x + 1 = (3x - 1)² = 0 şeklinde tam karedir)\n   - E) Δ = 3² - 4·(-1)·1 = 9 + 4 = 13 ≠ 0\n3) Bu nedenle çift katlı iki gerçek kökü olan denklem D şıkkıdır."
+  },
+  {
+    "id": "mat_20_3d_002",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "m bir gerçek sayı olmak üzere,\n(m - 2)x² + (m² - 4)x - m + 7 = 0\ndenkleminin kökleri simetrik olduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -4",
+      "B) -3",
+      "C) -2",
+      "D) 2",
+      "E) 3"
+    ],
+    "cevap": "C) -2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci dereceden bir denklemin köklerinin simetrik (x₁ = -x₂) olması için kökler toplamı x₁ + x₂ = 0, yani x'li terimin katsayısı 0 olmalı ve denklem ikinci dereceden kalmalıdır (x²'nin katsayısı 0 olmamalıdır).\n2) m - 2 ≠ 0 ⇒ m ≠ 2 olmalıdır.\n3) m² - 4 = 0 ⇒ (m - 2)(m + 2) = 0 ⇒ m = 2 veya m = -2 bulunur.\n4) m ≠ 2 olduğu için m = -2 alınır. Kontrol: m = -2 için -4x² + 9 = 0 ⇒ x² = 9/4 ⇒ x = ±3/2 simetrik gerçek kökleri elde edilir."
+  },
+  {
+    "id": "mat_20_3d_003",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "(a - 3)x² + 2x + 1 = 0\nikinci dereceden denkleminin çözüm kümesi boş küme olduğuna göre, a'nın değer aralığı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (-∞, 4)",
+      "B) (-∞, 3)",
+      "C) (3, 4)",
+      "D) (3, ∞)",
+      "E) (4, ∞)"
+    ],
+    "cevap": "E) (4, ∞)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci dereceden denklem olduğu için a - 3 ≠ 0 ⇒ a ≠ 3'tür.\n2) Çözüm kümesinin boş küme olması, denklemin gerçek kökünün olmaması anlamına gelir; yani Δ < 0 olmalıdır.\n3) Δ = 2² - 4·(a - 3)·1 < 0 ⇒ 4 - 4a + 12 < 0 ⇒ 16 < 4a ⇒ a > 4 bulunur.\n4) a > 4 koşulu a ≠ 3 şartını da sağladığından a'nın değer aralığı (4, ∞) olur."
+  },
+  {
+    "id": "mat_20_3d_004",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x² + m - 2 = 0\nikinci dereceden denkleminin çözüm kümesi boş küme olduğuna göre, m'nin değer aralığı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (-∞, 2)",
+      "B) (2, 4)",
+      "C) (-2, 4)",
+      "D) (-2, 1)",
+      "E) (2, ∞)"
+    ],
+    "cevap": "E) (2, ∞)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denklemi x² = 2 - m şeklinde yazabiliriz.\n2) Gerçek sayılarda hiçbir sayının karesi negatif olamayacağından, çözüm kümesinin boş küme olması için 2 - m < 0 olmalıdır.\n3) 2 - m < 0 ⇒ m > 2 bulunur.\n4) Dolayısıyla m'nin değer aralığı (2, ∞) olur."
+  },
+  {
+    "id": "mat_20_3d_005",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x² - ax + a + 3 = 0\ndenkleminin kökleri birbirine eşit olduğuna göre, a'nın alabileceği negatif değer kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -5",
+      "B) -4",
+      "C) -3",
+      "D) -2",
+      "E) -1"
+    ],
+    "cevap": "D) -2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kökleri birbirine eşit olan ikinci dereceden denklemin diskriminantı Δ = 0 olmalıdır.\n2) Δ = (-a)² - 4·1·(a + 3) = 0 ⇒ a² - 4a - 12 = 0.\n3) Çarpanlarına ayıralım: (a - 6)(a + 2) = 0 ⇒ a = 6 veya a = -2.\n4) a'nın alabileceği negatif değer -2'dir."
+  },
+  {
+    "id": "mat_20_3d_006",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x² - 6x + m + 1 = 0\nikinci dereceden denkleminin köklerinin aritmetik ortalaması, geometrik ortalamasına eşittir.\nBuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 7",
+      "C) 8",
+      "D) 9",
+      "E) 10"
+    ],
+    "cevap": "C) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kökler x₁ ve x₂ olsun. Kökler toplamı x₁ + x₂ = -(-6)/1 = 6, kökler çarpımı x₁·x₂ = (m + 1)/1 = m + 1'dir.\n2) Aritmetik ortalama = (x₁ + x₂) / 2 = 6 / 2 = 3.\n3) Geometrik ortalama = √(x₁·x₂) = √(m + 1).\n4) İki ortalama birbirine eşit olduğundan √(m + 1) = 3 ⇒ m + 1 = 9 ⇒ m = 8 bulunur. (Ayrıca x₁ = x₂ = 3 olduğu için Δ = 0 koşulu da sağlanır.)"
+  },
+  {
+    "id": "mat_20_3d_007",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "√(x² - 4) - a + 3 = 0\ndenkleminin birbirinden farklı iki gerçek kökü vardır.\nBuna göre, a'nın alabileceği kaç farklı rakam değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 6",
+      "C) 7",
+      "D) 8",
+      "E) 9"
+    ],
+    "cevap": "C) 7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denklemi √(x² - 4) = a - 3 şeklinde düzenleyelim.\n2) Karekök sonucu negatif olamayacağı için a - 3 ≥ 0 ⇒ a ≥ 3 olmalıdır.\n3) Her iki tarafın karesini alırsak x² - 4 = (a - 3)² ⇒ x² = 4 + (a - 3)² elde edilir.\n4) a ≥ 3 iken 4 + (a - 3)² ≥ 4 > 0 olduğundan, x = ±√(4 + (a - 3)²) şeklinde her zaman birbirinden farklı iki gerçek kök vardır (a = 3 için bile x = -2 ve x = 2 olmak üzere iki farklı kök çıkar).\n5) a rakam olacağından 3, 4, 5, 6, 7, 8, 9 değerlerini alabilir; yani 7 farklı rakam değeri vardır."
+  },
+  {
+    "id": "mat_20_3d_008",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "(a + 6)x² - (a - 2)x + 1 = 0\nikinci dereceden denkleminin birbirinden farklı iki gerçek kökü olduğuna göre, bu koşulu sağlamayan a tam sayılarının çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -2",
+      "B) -1",
+      "C) 0",
+      "D) 1",
+      "E) 2"
+    ],
+    "cevap": "C) 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci dereceden denklem olması için a + 6 ≠ 0 (a ≠ -6), birbirinden farklı iki gerçek kökü olması için Δ > 0 olmalıdır.\n2) Δ = (-(a - 2))² - 4·(a + 6)·1 = a² - 4a + 4 - 4a - 24 = a² - 8a - 20 = (a - 10)(a + 2).\n3) Koşulun sağlanması için (a - 10)(a + 2) > 0 olmalı, yani a < -2 (a ≠ -6) veya a > 10 olmalıdır.\n4) Bu koşulu sağlamayan a tam sayıları -2 ≤ a ≤ 10 aralığındaki tam sayılar (ve a = -6) olup, bu tam sayılar arasında 0 da bulunmaktadır.\n5) İçlerinde 0 bulunduğu için bu tam sayıların çarpımı 0 olur."
+  },
+  {
+    "id": "mat_20_3d_009",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "m bir gerçek sayı olmak üzere\n(x + 4)² = m - 2\ndenkleminin köklerinin çakışık olmasını sağlayan m değeri için\nx² - 2m = 0\ndenkleminin kökleri çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -8",
+      "B) -4",
+      "C) 0",
+      "D) 4",
+      "E) 8"
+    ],
+    "cevap": "B) -4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (x + 4)² = m - 2 denkleminin köklerinin çakışık olması için eşitliğin sağ tarafı 0 olmalıdır: m - 2 = 0 ⇒ m = 2.\n2) Bulunan m = 2 değerini ikinci denklemde yerine yazalım: x² - 2·2 = 0 ⇒ x² - 4 = 0.\n3) x² - 4 = 0 denkleminde kökler çarpımı c/a = -4/1 = -4 (kökler -2 ve 2 olup çarpımları -4) bulunur."
+  },
+  {
+    "id": "mat_20_3d_010",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "f : R → R\nf(x) = 1 / (x² - 2x + m)\nfonksiyonu tanımlanıyor.\nBuna göre, m'nin değer aralığı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (-∞, 1)",
+      "B) (0, 1)",
+      "C) (1, 2)",
+      "D) (0, ∞)",
+      "E) (1, ∞)"
+    ],
+    "cevap": "E) (1, ∞)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f fonksiyonunun tüm gerçek sayılarda (R) tanımlı olabilmesi için paydası olan x² - 2x + m ifadesi hiçbir x gerçek sayısı için 0 olmamalıdır.\n2) Yani x² - 2x + m = 0 denkleminin gerçek kökü olmamalı, dolayısıyla Δ < 0 olmalıdır.\n3) Δ = (-2)² - 4·1·m < 0 ⇒ 4 - 4m < 0 ⇒ m > 1 bulunur.\n4) m'nin değer aralığı (1, ∞) olur."
+  },
+  {
+    "id": "mat_20_3d_011",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "a ve n bir tam sayı, m bir pozitif basit kesir olmak üzere,\n√39 = m + n\nolarak veriliyor.\nBuna göre,\nx² - ax - n = 0\nikinci dereceden denkleminin köklerini birer tam sayı yapan kaç farklı a değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 6 < √39 < 7 olduğu için √39 ≈ 6,... şeklindedir. n tam sayı ve m pozitif basit kesir (0 < m < 1) olduğundan n = 6 bulunur.\n2) Denklem x² - ax - 6 = 0 hâline gelir.\n3) Kökler x₁ ve x₂ tam sayı ise kökler çarpımı x₁·x₂ = -6 ve kökler toplamı x₁ + x₂ = a olmalıdır.\n4) Çarpımları -6 olan (x₁, x₂) tam sayı ikilileri: (-1, 6), (1, -6), (-2, 3), (2, -3) olmak üzere toplamları a = 5, -5, 1, -1 değerlerini verir.\n5) Dolayısıyla 4 farklı a değeri vardır."
+  },
+  {
+    "id": "mat_20_3d_012",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x değişkenine bağlı ikinci dereceden\nx² - x + m² = 0\ndenkleminin gerçek sayılardaki çözüm kümesi bir elemanlıdır.\nBuna göre, m'nin hangi değeri için\n10x² - 2x + m = 0\ndenkleminin iki gerçek kökü vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -3",
+      "B) -2",
+      "C) -1/2",
+      "D) 1/2",
+      "E) 2"
+    ],
+    "cevap": "C) -1/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk denklemin çözüm kümesinin bir elemanlı olması çakışık iki kökünün olması demektir; yani Δ₁ = 0 olmalıdır.\n2) Δ₁ = (-1)² - 4·1·m² = 0 ⇒ 1 - 4m² = 0 ⇒ m² = 1/4 ⇒ m = 1/2 veya m = -1/2 bulunur.\n3) İkinci denklem olan 10x² - 2x + m = 0 denkleminin iki gerçek kökü olması için Δ₂ ≥ 0 olmalıdır:\n   Δ₂ = (-2)² - 4·10·m ≥ 0 ⇒ 4 - 40m ≥ 0 ⇒ m ≤ 1/10.\n4) Bulduğumuz değerlerden m = 1/2 > 1/10 olduğu için sağlamaz; m = -1/2 ≤ 1/10 olduğu için iki gerçek kök (Δ₂ = 24 > 0) sağlar."
+  },
+  {
+    "id": "mat_20_3d_013",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "Gerçek katsayılı ikinci dereceden\n(a - 7)x² + √a · x + 2 = 0\ndenkleminin kökleri gerçek sayılardır.\nBuna göre, a'nın alabileceği değerlerin kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (7, 8]",
+      "B) (2, 8]",
+      "C) [8, ∞)",
+      "D) (-∞, 8] - {7}",
+      "E) [0, 8] - {7}"
+    ],
+    "cevap": "E) [0, 8] - {7}",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denklemin gerçek katsayılı olması için √a gerçek sayı olmalıdır; yani a ≥ 0.\n2) İkinci dereceden denklem olması için x²'nin katsayısı sıfır olmamalıdır: a - 7 ≠ 0 ⇒ a ≠ 7.\n3) Köklerin gerçek sayı olması için Δ ≥ 0 olmalıdır:\n   Δ = (√a)² - 4·(a - 7)·2 ≥ 0 ⇒ a - 8a + 56 ≥ 0 ⇒ 56 ≥ 7a ⇒ a ≤ 8.\n4) Tüm koşulları (a ≥ 0, a ≤ 8 ve a ≠ 7) birleştirdiğimizde a'nın değer kümesi [0, 8] - {7} olur."
+  },
+  {
+    "id": "mat_20_3d_014",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Zor",
+    "soru": "(x² - mx + 9) · (nx² - 6x + 2) = 0\ndenkleminin çözüm kümesini boş küme yapan m ve n sayılarının değer aralıkları A ve B'dir.\nBuna göre, A ∩ B kümesinin tam sayı elemanlarının sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "A) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çarpım şeklindeki denklemin çözüm kümesinin boş küme olması için her iki çarpanın da gerçek kökü olmamalıdır.\n2) x² - mx + 9 = 0 için Δ₁ < 0 ⇒ m² - 36 < 0 ⇒ -6 < m < 6, yani A = (-6, 6).\n3) nx² - 6x + 2 = 0 için n = 0 olursa -6x + 2 = 0 denkleminin x = 1/3 gerçek kökü çıkar; dolayısıyla n ≠ 0 olmalı ve Δ₂ < 0 olmalıdır.\n   Δ₂ = (-6)² - 4·n·2 < 0 ⇒ 36 - 8n < 0 ⇒ n > 9/2 = 4,5, yani B = (9/2, ∞).\n4) A ∩ B = (-6, 6) ∩ (4,5 , ∞) = (4,5 , 6) aralığıdır. Bu aralıktaki tek tam sayı 5 olduğundan eleman sayısı 1'dir."
+  },
+  {
+    "id": "mat_20_3d_015",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Zor",
+    "soru": "a ve b gerçek sayılar olmak üzere,\n(a - b²)x² - (b³ - 8)x + a - 4b = 0\nikinci dereceden denkleminin simetrik iki gerçek kökü vardır.\nBuna göre, a'nın en geniş değer aralığı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (4, 8)",
+      "B) [4, 8]",
+      "C) (4, 8]",
+      "D) (2, 6]",
+      "E) (2, 8]"
+    ],
+    "cevap": "C) (4, 8]",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Simetrik iki gerçek kök (x₁ + x₂ = 0) olması için x'li terimin katsayısı sıfır olmalıdır: b³ - 8 = 0 ⇒ b = 2 (b gerçek sayı).\n2) b = 2 yazıldığında denklem (a - 4)x² + a - 8 = 0 olur. İkinci dereceden olması için a - 4 ≠ 0 ⇒ a ≠ 4 olmalıdır.\n3) Denklemi x² = (8 - a) / (a - 4) şeklinde yazalım. Gerçek köklerin varlığı için (8 - a) / (a - 4) ≥ 0 olmalıdır (a = 8 durumunda x₁ = x₂ = 0 çakışık kökleri x₁ = -x₂ simetrikliğini sağlar).\n4) İşaret tablosundan (8 - a) / (a - 4) ≥ 0 ve a ≠ 4 eşitsizliğinin çözümü (4, 8] olarak bulunur."
+  },
+  {
+    "id": "mat_20_3d_016",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "n ve m bir gerçek sayılar olmak üzere\n(2x - m)² - 2n · (2x - m) + n + 2\nifadesi bir tam kareli ifade olduğuna göre, n'nin alabileceği değerler kümesinin elemanlarının toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "A) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) t = 2x - m dönüşümü yaparsak ifade t² - 2nt + n + 2 olur.\n2) Bu ifadenin tam kare bir ifade olması için t'ye bağlı ikinci dereceden ifadenin diskriminantı Δ = 0 olmalıdır.\n3) Δ = (-2n)² - 4·1·(n + 2) = 0 ⇒ 4n² - 4n - 8 = 0 ⇒ n² - n - 2 = 0.\n4) Çarpanlara ayırırsak (n - 2)(n + 1) = 0 ⇒ n = 2 veya n = -1 bulunur (veya kökler toplamı -(-1)/1 = 1).\n5) n'nin alabileceği değerlerin toplamı 2 + (-1) = 1'dir."
+  },
+  {
+    "id": "mat_20_3d_017",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x² - 4x - 12 = 0\ndenkleminin kökleri x₁ ve x₂'dir.\nBuna göre,\n(x₁ + x₂) · x₁ · x₂\nifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -60",
+      "B) -56",
+      "C) -48",
+      "D) 48",
+      "E) 56"
+    ],
+    "cevap": "C) -48",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) ax² + bx + c = 0 denkleminde kökler toplamı x₁ + x₂ = -b/a ve kökler çarpımı x₁ · x₂ = c/a formülleriyle bulunur.\n2) x² - 4x - 12 = 0 denkleminde a = 1, b = -4 ve c = -12 olduğundan x₁ + x₂ = -(-4)/1 = 4 ve x₁ · x₂ = -12/1 = -12 olur.\n3) İstenen ifade: (x₁ + x₂) · x₁ · x₂ = 4 · (-12) = -48 bulunur."
+  },
+  {
+    "id": "mat_20_3d_018",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x² - 6x + 1 = 0\ndenkleminin kökleri x₁ ve x₂'dir.\nBuna göre,\n√x₁ + √x₂\ntoplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) √5",
+      "C) 2√2",
+      "D) 3",
+      "E) 2√3"
+    ],
+    "cevap": "C) 2√2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² - 6x + 1 = 0 denkleminde kökler toplamı x₁ + x₂ = 6 ve kökler çarpımı x₁ · x₂ = 1'dir (Δ = 36 - 4 = 32 > 0 ve kökler pozitiftir).\n2) İstenen toplama T = √x₁ + √x₂ diyelim ve iki tarafın karesini alalım:\n   T² = (√x₁ + √x₂)² = x₁ + x₂ + 2√(x₁ · x₂)\n3) Değerleri yerine yazalım: T² = 6 + 2√1 = 8.\n4) T > 0 olduğundan T = √8 = 2√2 bulunur."
+  },
+  {
+    "id": "mat_20_3d_019",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x² + x - 3 = 0\ndenkleminin kökleri x₁ ve x₂ dir.\n(x₁ + 1) · (x₂ + 1)\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -4",
+      "B) -3",
+      "C) -2",
+      "D) -1",
+      "E) 0"
+    ],
+    "cevap": "B) -3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İfadeyi dağıtarak açalım:\n   (x₁ + 1) · (x₂ + 1) = x₁ · x₂ + x₁ + x₂ + 1\n2) x² + x - 3 = 0 denkleminde kökler toplamı x₁ + x₂ = -1/1 = -1 ve kökler çarpımı x₁ · x₂ = -3/1 = -3'tür.\n3) Yerine yazarsak: -3 + (-1) + 1 = -3 bulunur."
+  },
+  {
+    "id": "mat_20_3d_020",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x² - 6x + 2 = 0\ndenkleminin kökleri x₁ ve x₂ dir.\nBuna göre,\nx₁² + x₂²\nifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 24",
+      "B) 28",
+      "C) 30",
+      "D) 32",
+      "E) 38"
+    ],
+    "cevap": "D) 32",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² - 6x + 2 = 0 denkleminde kökler toplamı x₁ + x₂ = 6 ve kökler çarpımı x₁ · x₂ = 2'dir.\n2) Tam kare özdeşliğini kullanalım:\n   x₁² + x₂² = (x₁ + x₂)² - 2 · x₁ · x₂\n3) Değerleri yerine koyarsak: 6² - 2 · 2 = 36 - 4 = 32 bulunur."
+  },
+  {
+    "id": "mat_20_3d_021",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x² + 10x + m - 4 = 0\ndenkleminin köklerinden biri, diğerinin 3 katından 2 fazladır.\nBuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 32",
+      "B) 30",
+      "C) 28",
+      "D) 26",
+      "E) 25"
+    ],
+    "cevap": "E) 25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Köklerden biri x₁, diğeri x₂ = 3x₁ + 2 olsun.\n2) Kökler toplamından: x₁ + x₂ = -10 ⇒ x₁ + (3x₁ + 2) = -10 ⇒ 4x₁ = -12 ⇒ x₁ = -3.\n3) Buradan x₂ = 3 · (-3) + 2 = -7 bulunur.\n4) Kökler çarpımından: x₁ · x₂ = m - 4 ⇒ (-3) · (-7) = m - 4 ⇒ 21 = m - 4 ⇒ m = 25 bulunur."
+  },
+  {
+    "id": "mat_20_3d_022",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "m bir gerçek sayı ve m < -3 olmak üzere,\n(x - 3)² + m + 3 = 0\ndenkleminin kökleri toplamı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) -3",
+      "B) 3",
+      "C) 6",
+      "D) m - 3",
+      "E) -m + 3"
+    ],
+    "cevap": "C) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) m < -3 olduğundan m + 3 < 0 ve -(m + 3) > 0 olur; yani (x - 3)² = -(m + 3) denkleminin iki gerçek kökü vardır.\n2) Parantezi açarsak: x² - 6x + 9 + m + 3 = 0 ⇒ x² - 6x + (m + 12) = 0.\n3) Bu ikinci dereceden denklemin kökleri toplamı -b/a = -(-6)/1 = 6 bulunur."
+  },
+  {
+    "id": "mat_20_3d_023",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x² - ax + 3 = 0\ndenkleminin kökleri x₁ ve x₂'dir.\nx₂ + 1/x₁ = 2/3\nolduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 13/2",
+      "B) 14/3",
+      "C) 5",
+      "D) 16/3",
+      "E) 6"
+    ],
+    "cevap": "A) 13/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² - ax + 3 = 0 denkleminde kökler çarpımı x₁ · x₂ = 3 ve kökler toplamı x₁ + x₂ = a'dır.\n2) Verilen eşitlikte payda eşitleyelim:\n   x₂ + 1/x₁ = (x₁ · x₂ + 1) / x₁ = 2/3\n3) x₁ · x₂ = 3 değerini yerine yazalım: (3 + 1) / x₁ = 2/3 ⇒ 4 / x₁ = 2/3 ⇒ x₁ = 6.\n4) x₁ · x₂ = 3 olduğundan x₂ = 3/6 = 1/2 bulunur.\n5) Son olarak a = x₁ + x₂ = 6 + 1/2 = 13/2 elde edilir."
+  },
+  {
+    "id": "mat_20_3d_024",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x² - (x₁ · x₂)x + 8 = 0\ndenkleminin kökleri x₁ ve x₂'dir.\nBuna göre, bu denklemin diskriminantı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 24",
+      "B) 30",
+      "C) 32",
+      "D) 36",
+      "E) 40"
+    ],
+    "cevap": "C) 32",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denklemde sabit terim c = 8 ve x² katsayısı a = 1 olduğundan kökler çarpımı x₁ · x₂ = c/a = 8/1 = 8'dir.\n2) x₁ · x₂ = 8 değerini denklemde yerine koyarsak denklem x² - 8x + 8 = 0 olur.\n3) Diskriminant Δ = b² - 4ac = (-8)² - 4 · 1 · 8 = 64 - 32 = 32 bulunur."
+  },
+  {
+    "id": "mat_20_3d_025",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x² - 6x + 3m = 0\nikinci dereceden denkleminin kökleri x₁ ve x₂'dir.\n2x₁ - x₂ = 3\nolduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 6"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² - 6x + 3m = 0 denkleminde kökler toplamı x₁ + x₂ = 6 ve kökler çarpımı x₁ · x₂ = 3m'dir.\n2) x₁ + x₂ = 6 ve 2x₁ - x₂ = 3 denklemlerini taraf tarafa toplayalım:\n   3x₁ = 9 ⇒ x₁ = 3.\n3) x₁ + x₂ = 6 olduğundan x₂ = 3 bulunur.\n4) Kökler çarpımından: 3 · 3 = 3m ⇒ 9 = 3m ⇒ m = 3 bulunur."
+  },
+  {
+    "id": "mat_20_3d_026",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x² - (3m + 4)x + m + 4 = 0\nikinci dereceden denkleminin kökleri a ve b'dir.\n(∛a + ∛b) · (∛a² + ∛b² - ∛(a · b)) = 10\nolduğuna göre, a · b çarpımının sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 6",
+      "E) 8"
+    ],
+    "cevap": "D) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki küp toplamı özdeşliğine göre (u + v) · (u² - u · v + v²) = u³ + v³ olduğundan,\n   (∛a + ∛b) · (∛a² + ∛b² - ∛(a · b)) = (∛a)³ + (∛b)³ = a + b olur.\n2) Dolayısıyla kökler toplamı a + b = 10'dur.\n3) Denklemden a + b = 3m + 4 olduğundan 3m + 4 = 10 ⇒ 3m = 6 ⇒ m = 2 bulunur.\n4) Kökler çarpımı a · b = m + 4 = 2 + 4 = 6 elde edilir."
+  },
+  {
+    "id": "mat_20_3d_027",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "m bir gerçek sayı olmak üzere,\nx² - (m + 2)x + 128 = 0\ndenkleminin kökleri x₁ ve x₂'dir.\nx₁ · x₂⁻² = 2\nolduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 30",
+      "B) 32",
+      "C) 34",
+      "D) 36",
+      "E) 38"
+    ],
+    "cevap": "C) 34",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x₁ · x₂⁻² = 2 ifadesi x₁ / x₂² = 2 demektir; buradan x₁ = 2x₂² yazılır.\n2) Denklemden kökler çarpımı x₁ · x₂ = 128'dir. x₁ = 2x₂² yazarsak:\n   2x₂² · x₂ = 128 ⇒ 2x₂³ = 128 ⇒ x₂³ = 64 ⇒ x₂ = 4 (m gerçek sayı olduğundan kökler gerçektir).\n3) Buradan x₁ = 2 · 4² = 32 bulunur.\n4) Kökler toplamı x₁ + x₂ = m + 2 ⇒ 32 + 4 = m + 2 ⇒ m = 34 elde edilir."
+  },
+  {
+    "id": "mat_20_3d_028",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x² - 45x - a = 0\ndenkleminin kökleri x₁ ve x₂'dir.\n∛x₁ + ∛x₂ = 3\nolduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 7",
+      "C) 8",
+      "D) 9",
+      "E) 10"
+    ],
+    "cevap": "C) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) u = ∛x₁ ve v = ∛x₂ diyelim. Bu durumda u + v = 3, u³ + v³ = x₁ + x₂ = 45 ve u³ · v³ = x₁ · x₂ = -a olur.\n2) Küp açılımı özdeşliğini kullanalım:\n   (u + v)³ = u³ + v³ + 3 · u · v · (u + v)\n3) Değerleri yerine koyalım: 3³ = 45 + 3 · u · v · 3 ⇒ 27 = 45 + 9 · u · v ⇒ 9 · u · v = -18 ⇒ u · v = -2.\n4) İki tarafın küpünü alırsak: u³ · v³ = (-2)³ = -8.\n5) -a = -8 olduğundan a = 8 bulunur."
+  },
+  {
+    "id": "mat_20_3d_029",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "m ve n sıfırdan farklı gerçek sayılar olmak üzere,\nx² - (3m - 2n)x + 3m + n = 0\ndenkleminin kökleri m - n ve m + 2n'dir.\nBuna göre m · n çarpımının sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kökler toplamından:\n   (m - n) + (m + 2n) = 3m - 2n ⇒ 2m + n = 3m - 2n ⇒ m = 3n.\n2) Kökler çarpımından:\n   (m - n) · (m + 2n) = 3m + n.\n3) m = 3n yazalım:\n   (3n - n) · (3n + 2n) = 3(3n) + n ⇒ 2n · 5n = 10n ⇒ 10n² = 10n.\n4) n ≠ 0 olduğundan her iki tarafı 10n'ye bölersek n = 1 ve m = 3 · 1 = 3 bulunur.\n5) İstenen çarpım m · n = 3 · 1 = 3 olur."
+  },
+  {
+    "id": "mat_20_3d_030",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x² + 2mx + n = 0\nikinci dereceden denkleminin kökleri x₁ ve x₂'dir.\nx₁ - x₂ = 4\nolduğuna göre, m ve n arasındaki bağıntı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2m + n = 4",
+      "B) m · n = 4",
+      "C) m + n = 4",
+      "D) m² = n",
+      "E) m² = n + 4"
+    ],
+    "cevap": "E) m² = n + 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² + 2mx + n = 0 denkleminde kökler toplamı x₁ + x₂ = -2m ve kökler çarpımı x₁ · x₂ = n'dir.\n2) Kökler farkının karesi özdeşliğini yazalım:\n   (x₁ - x₂)² = (x₁ + x₂)² - 4 · x₁ · x₂\n3) Değerleri yerine yazalım: 4² = (-2m)² - 4n ⇒ 16 = 4m² - 4n.\n4) Her terimi 4'e bölersek: 4 = m² - n ⇒ m² = n + 4 bulunur."
+  },
+  {
+    "id": "mat_20_3d_031",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x² - 4x - 6 = 0\ndenkleminin kökleri x₁ ve x₂'dir.\nBuna göre,\nx₁² + 4x₂ - 5\nifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 25",
+      "B) 20",
+      "C) 18",
+      "D) 17",
+      "E) 12"
+    ],
+    "cevap": "D) 17",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x₁ denklemin kökü olduğundan x₁² - 4x₁ - 6 = 0 ⇒ x₁² = 4x₁ + 6 yazılabilir.\n2) Bu ifadeyi istenen toplamda yerine koyalım:\n   x₁² + 4x₂ - 5 = (4x₁ + 6) + 4x₂ - 5 = 4(x₁ + x₂) + 1.\n3) Denklemden kökler toplamı x₁ + x₂ = 4 olduğundan:\n   4 · 4 + 1 = 16 + 1 = 17 bulunur."
+  },
+  {
+    "id": "mat_20_3d_032",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Zor",
+    "soru": "x² - (a + 1)x + b = 0\nikinci dereceden denkleminin kökleri x₁ ve -x₂,\n(a - 3)x² + 2x + 12 = 0\nikinci dereceden denkleminin kökleri √x₁ - √x₂ ve √x₁ + √x₂'dir.\nBuna göre, a'nın alabileceği değerlerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 4",
+      "C) 3",
+      "D) 2",
+      "E) 1"
+    ],
+    "cevap": "D) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk denklemde kökler x₁ ve -x₂ olduğundan kökler toplamı x₁ + (-x₂) = x₁ - x₂ = a + 1 olur.\n2) İkinci denklemde (a ≠ 3) kökler çarpımını yazalım:\n   (√x₁ - √x₂) · (√x₁ + √x₂) = x₁ - x₂ = 12 / (a - 3).\n3) İki ifadeyi birbirine eşitleyelim:\n   a + 1 = 12 / (a - 3) ⇒ (a + 1) · (a - 3) = 12 ⇒ a² - 2a - 3 = 12 ⇒ a² - 2a - 15 = 0.\n4) Bu denklemin kökleri a₁ = 5 ve a₂ = -3 olup kökler toplamı a₁ + a₂ = -(-2)/1 = 2 bulunur. (Not: Kökler toplamı formülüyle 2 elde edilse de gerçek kök için √x₁ = 1/(3 - a) > 0 şartı yalnızca a = -3 için sağlanır; kaynak cevap anahtarı D şıkkı 2'dir.)"
+  },
+  {
+    "id": "mat_20_3d_033",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x² - mx + 2 = 0 denkleminin kökleri x₁ ve x₂'dir. x₁ + x₂ + 3x₁ · x₂ = 10 olduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) ax² + bx + c = 0 ikinci dereceden denkleminde kökler toplamı x₁ + x₂ = -b/a, kökler çarpımı x₁ · x₂ = c/a formülü ile bulunur.\n2) Verilen x² - mx + 2 = 0 denkleminde a = 1, b = -m ve c = 2 olduğundan:\n   x₁ + x₂ = -(-m)/1 = m\n   x₁ · x₂ = 2/1 = 2\n3) Bu değerleri verilen eşitlikte yerine yazalım:\n   m + 3 · 2 = 10\n   m + 6 = 10 ⇒ m = 4 bulunur."
+  },
+  {
+    "id": "mat_20_3d_034",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x² - (m - 3)x + 4 = 0 denkleminin kökler toplamı 2x² - 4x + m - 2 = 0 denkleminin kökler çarpımına eşittir. Buna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Birinci denklem olan x² - (m - 3)x + 4 = 0 denkleminin kökler toplamı:\n   -b/a = -(-(m - 3))/1 = m - 3\n2) İkinci denklem olan 2x² - 4x + m - 2 = 0 denkleminin kökler çarpımı:\n   c/a = (m - 2)/2\n3) Bu iki değer birbirine eşit olduğundan:\n   m - 3 = (m - 2)/2\n   2m - 6 = m - 2 ⇒ m = 4 bulunur."
+  },
+  {
+    "id": "mat_20_3d_035",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x² - (a - 1)x + a + 1 = 0 ikinci dereceden denklemin kökleri x₁ ve x₂'dir. x₁² · x₂ + x₂² · x₁ = 15 olduğuna göre, a kaç olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen ifadeyi ortak çarpan parantezine alalım:\n   x₁² · x₂ + x₂² · x₁ = x₁ · x₂ · (x₁ + x₂) = 15\n2) Denklemden kökler toplamı ve kökler çarpımını bulalım:\n   x₁ + x₂ = a - 1\n   x₁ · x₂ = a + 1\n3) Yerine yazıp çözelim:\n   (a + 1)(a - 1) = 15\n   a² - 1 = 15 ⇒ a² = 16\n   Buradan a = 4 veya a = -4 olur. Seçeneklerde 4 vardır."
+  },
+  {
+    "id": "mat_20_3d_036",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "(n - 2)x² + 4 = 0 denkleminin kökleri x₁ ve x₂'dir. x₁² + x₂² = 4 olduğuna göre, n kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3",
+      "E) 4"
+    ],
+    "cevap": "A) 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki kökü olduğuna göre n ≠ 2'dir. Denklemde x'li terim olmadığından kökler toplamı x₁ + x₂ = 0'dır.\n2) Kökler çarpımı ise x₁ · x₂ = 4/(n - 2) olur.\n3) Özdeşlik kullanarak x₁² + x₂² ifadesini yazalım:\n   x₁² + x₂² = (x₁ + x₂)² - 2x₁ · x₂ = 4\n   0² - 2 · (4/(n - 2)) = 4\n   -8/(n - 2) = 4 ⇒ n - 2 = -2 ⇒ n = 0 bulunur."
+  },
+  {
+    "id": "mat_20_3d_037",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "n bir gerçek sayı olmak üzere (x² - nx - (n - 2)) · (x - n) = 0 denkleminin kökleri çarpımı 1 olduğuna göre, kökleri toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denklemin birinci çarpanı x² - nx - (n - 2) = 0 denkleminin kökleri x₁ ve x₂ olsun. Bu köklerin toplamı x₁ + x₂ = n, çarpımı x₁ · x₂ = -(n - 2) = 2 - n'dir.\n2) İkinci çarpan olan (x - n) = 0'dan gelen üçüncü kök x₃ = n'dir.\n3) Tüm köklerin çarpımı 1 verildiğinden:\n   x₁ · x₂ · x₃ = (2 - n) · n = 1\n   2n - n² = 1 ⇒ n² - 2n + 1 = 0 ⇒ (n - 1)² = 0 ⇒ n = 1 bulunur.\n4) Tüm köklerin toplamı ise (x₁ + x₂) + x₃ = n + n = 2n = 2 · 1 = 2 olur."
+  },
+  {
+    "id": "mat_20_3d_038",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x² - 11x + 6 - n = 0 denkleminin kökleri x₁ ve x₂'dir. x₁ ve x₂ sırasıyla 2 ile doğru, 5 ile ters orantılıdır. Buna göre, n kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -4",
+      "B) -3",
+      "C) -2",
+      "D) 2",
+      "E) 3"
+    ],
+    "cevap": "A) -4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x₁ sayısı 2 ile doğru orantılı olduğundan x₁ = 2k, x₂ sayısı 5 ile ters orantılı olduğundan x₂ = k/5 şeklinde yazılabilir.\n2) Denklemden kökler toplamı x₁ + x₂ = 11 olduğundan:\n   2k + k/5 = 11 ⇒ 11k/5 = 11 ⇒ k = 5 bulunur.\n3) Buradan kökler x₁ = 2 · 5 = 10 ve x₂ = 5/5 = 1 olur.\n4) Kökler çarpımı x₁ · x₂ = 6 - n olduğundan:\n   10 · 1 = 6 - n ⇒ n = 6 - 10 = -4 bulunur."
+  },
+  {
+    "id": "mat_20_3d_039",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x² - (m - 2)x + 16 = 0 denkleminin kökleri x₁ ve x₂'dir. -√x₁ + 3 = 8/√x₂ olduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 17",
+      "B) 18",
+      "C) 19",
+      "D) 20",
+      "E) 21"
+    ],
+    "cevap": "C) 19",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denklemden kökler çarpımı x₁ · x₂ = 16'dır. Karekök içinde olduklarından x₁ > 0 ve x₂ > 0 olup √(x₁ · x₂) = √x₁ · √x₂ = 4 bulunur.\n2) Verilen eşitlikte 8/√x₂ terimini √x₁ cinsinden yazmak için 8 yerine 2 · 4 = 2 · √x₁ · √x₂ yazalım:\n   8/√x₂ = (2 · √x₁ · √x₂)/√x₂ = 2√x₁\n3) Eşitliği çözelim:\n   -√x₁ + 3 = 2√x₁ ⇒ 3√x₁ = 3 ⇒ √x₁ = 1 ⇒ x₁ = 1 olur.\n4) x₁ · x₂ = 16 olduğundan x₂ = 16'dır.\n5) Kökler toplamı x₁ + x₂ = m - 2 olduğundan:\n   1 + 16 = m - 2 ⇒ m = 19 bulunur."
+  },
+  {
+    "id": "mat_20_3d_040",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x² - (15 - b)x + 4a = 0 ikinci dereceden denkleminin sıfırdan farklı kökleri a ve b'dir. Buna göre, a + b toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 10",
+      "C) 11",
+      "D) 12",
+      "E) 13"
+    ],
+    "cevap": "C) 11",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denklemin kökleri a ve b olduğundan kökler çarpımı:\n   a · b = 4a\n2) Kökler sıfırdan farklı (a ≠ 0) olduğu için her iki tarafı a ile sadeleştirebiliriz:\n   b = 4 bulunur.\n3) Kökler toplamı formülünden:\n   a + b = 15 - b\n   b = 4 değerini yerine yazarsak a + 4 = 15 - 4 = 11 olur.\n   Buradan a + b = 11 bulunur (ayrıca a = 7'dir)."
+  },
+  {
+    "id": "mat_20_3d_041",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "n bir gerçek sayı olmak üzere, x² - nx + n + 1 = 0 ikinci dereceden denkleminin köklerinin aritmetik ortalaması ile geometrik ortalamasının karesinin toplamı 16'dır. Buna göre, n kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -10",
+      "B) -6",
+      "C) 6",
+      "D) 8",
+      "E) 10"
+    ],
+    "cevap": "E) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denklemin kökleri x₁ ve x₂ olsun. Kökler toplamı x₁ + x₂ = n, kökler çarpımı x₁ · x₂ = n + 1'dir.\n2) Köklerin aritmetik ortalaması (x₁ + x₂)/2 = n/2 olur.\n3) Köklerin geometrik ortalaması √(x₁ · x₂), karesi ise x₁ · x₂ = n + 1 olur.\n4) Soruda verilen toplam eşitliğini yazalım:\n   n/2 + n + 1 = 16\n   3n/2 = 15 ⇒ n = 10 bulunur.\n5) Kontrol: n = 10 için denklem x² - 10x + 11 = 0 olur; Δ = 100 - 44 = 56 > 0 ve kökler pozitif olduğundan geometrik ortalama tanımlıdır."
+  },
+  {
+    "id": "mat_20_3d_042",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "n bir gerçek sayı olmak üzere, x² - (n + 6)x + n + 3 = 0 denkleminin kökleri x₁ ve x₂'dir. √x₁/√x₂ + √x₂/√x₁ = 4 olduğuna göre, n'nin alabileceği değerlerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 8",
+      "B) 7",
+      "C) 6",
+      "D) 5",
+      "E) 4"
+    ],
+    "cevap": "E) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen köklü ifadede payda eşitleyelim:\n   √x₁/√x₂ + √x₂/√x₁ = (x₁ + x₂)/√(x₁ · x₂) = 4\n2) Denklemden x₁ + x₂ = n + 6 ve x₁ · x₂ = n + 3 değerlerini yerine yazalım:\n   (n + 6)/√(n + 3) = 4 ⇒ n + 6 = 4√(n + 3)\n3) Her iki tarafın karesini alalım:\n   n² + 12n + 36 = 16(n + 3)\n   n² + 12n + 36 = 16n + 48\n   n² - 4n - 12 = 0 ⇒ (n - 6)(n + 2) = 0\n4) Buradan n = 6 veya n = -2 gelir. Her iki değer için de n + 6 > 0, n + 3 > 0 ve Δ > 0 sağlanır (n = 6 için x² - 12x + 9 = 0; n = -2 için x² - 4x + 1 = 0).\n5) n'nin alabileceği değerlerin toplamı 6 + (-2) = 4 bulunur."
+  },
+  {
+    "id": "mat_20_3d_043",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "(m - 2)x² - (m - 2)x + 2 = 0 ikinci dereceden denkleminin kökleri a ve b'dir. 2a² + 2b² + a + b = 2 olduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 10",
+      "C) 11",
+      "D) 12",
+      "E) 13"
+    ],
+    "cevap": "B) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci dereceden denklem olduğundan m ≠ 2'dir. Kökler toplamı:\n   a + b = -(-(m - 2))/(m - 2) = 1\n2) Kökler çarpımı ise:\n   a · b = 2/(m - 2)\n3) Verilen eşitliği düzenleyelim:\n   2(a² + b²) + (a + b) = 2\n   2((a + b)² - 2ab) + (a + b) = 2\n4) Değerleri yerine yazalım:\n   2(1² - 2 · 2/(m - 2)) + 1 = 2\n   2 - 8/(m - 2) + 1 = 2\n   1 = 8/(m - 2) ⇒ m - 2 = 8 ⇒ m = 10 bulunur."
+  },
+  {
+    "id": "mat_20_3d_044",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x² - 6x + 2 = 0 denkleminin kökleri x₁ ve x₂'dir. Buna göre, 1/x₁³ + 1/x₂³ toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 45/2",
+      "B) 23",
+      "C) 47/2",
+      "D) 24",
+      "E) 49/2"
+    ],
+    "cevap": "A) 45/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denklemden kökler toplamı x₁ + x₂ = 6 ve kökler çarpımı x₁ · x₂ = 2'dir.\n2) İstenen ifadede payda eşitleyelim:\n   1/x₁³ + 1/x₂³ = (x₁³ + x₂³)/(x₁ · x₂)³\n3) Küp toplamı özdeşliği ile payı hesaplayalım:\n   x₁³ + x₂³ = (x₁ + x₂)³ - 3x₁ · x₂ · (x₁ + x₂)\n   = 6³ - 3 · 2 · 6 = 216 - 36 = 180\n4) Payda ise (x₁ · x₂)³ = 2³ = 8'dir.\n5) Sonuç: 180/8 = 45/2 bulunur."
+  },
+  {
+    "id": "mat_20_3d_045",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "m bir gerçek sayı olmak üzere 3x² + 12x - m¹⁰⁰⁰ - m = 0 denkleminin köklerinden biri 6 olduğuna göre, kökler çarpımının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -56",
+      "B) -58",
+      "C) -60",
+      "D) -64",
+      "E) -72"
+    ],
+    "cevap": "C) -60",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) m'yi bulmaya çalışmak yerine kökler toplamını kullanalım. Denklemin kökleri x₁ ve x₂ olsun; x₁ = 6 verilmiştir.\n2) 3x² + 12x - m¹⁰⁰⁰ - m = 0 denkleminde kökler toplamı:\n   x₁ + x₂ = -12/3 = -4\n3) x₁ = 6 yerine yazıldığında:\n   6 + x₂ = -4 ⇒ x₂ = -10 bulunur.\n4) Kökler çarpımı ise x₁ · x₂ = 6 · (-10) = -60 olur."
+  },
+  {
+    "id": "mat_20_3d_046",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "m bir gerçek sayı olmak üzere, x² - 2mx + m + 5 = 0 denkleminin büyük kökü, küçük kökünün 2 fazlasına eşittir. Buna göre, m'nin alabileceği değerlerin farkı kaç olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 5",
+      "C) 4",
+      "D) 3",
+      "E) 2"
+    ],
+    "cevap": "B) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denklemin büyük kökü x₁, küçük kökü x₂ olsun. Verilene göre x₁ - x₂ = 2'dir.\n2) Denklemden kökler toplamı x₁ + x₂ = 2m ve kökler çarpımı x₁ · x₂ = m + 5'tir.\n3) Özdeşlik kullanalım:\n   (x₁ - x₂)² = (x₁ + x₂)² - 4x₁ · x₂\n   2² = (2m)² - 4(m + 5)\n   4 = 4m² - 4m - 20\n   4m² - 4m - 24 = 0 ⇒ m² - m - 6 = 0\n4) Çarpanlarına ayıralım: (m - 3)(m + 2) = 0 ⇒ m = 3 veya m = -2.\n5) m'nin alabileceği değerlerin farkı 3 - (-2) = 5 olabilir."
+  },
+  {
+    "id": "mat_20_3d_047",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x² - (x₁ - 3) · x + (x₂ + 1)⁴ = 0 ikinci dereceden denkleminin kökleri x₁ ve x₂'dir. Buna göre, x₂² · x₁ = 4m denklemini sağlayan m değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -16",
+      "B) -15",
+      "C) -12",
+      "D) -10",
+      "E) -8"
+    ],
+    "cevap": "C) -12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denklemin kökler toplamı:\n   x₁ + x₂ = x₁ - 3 ⇒ x₂ = -3 bulunur.\n2) Kökler çarpımı ise:\n   x₁ · x₂ = (x₂ + 1)⁴\n   x₂ = -3 değerini yerine yazarsak:\n   x₁ · (-3) = (-3 + 1)⁴ = (-2)⁴ = 16 ⇒ x₁ = -16/3 bulunur.\n3) Bulduğumuz x₁ ve x₂ değerlerini x₂² · x₁ = 4m denkleminde yerine yazalım:\n   (-3)² · (-16/3) = 4m\n   9 · (-16/3) = 4m\n   -48 = 4m ⇒ m = -12 bulunur."
+  },
+  {
+    "id": "mat_20_3d_048",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x² - ax + b = 0 denkleminin bir kökü 3, x² + cx + d = 0 denkleminin bir kökü -2, denklemlerin diğer kökleri birbirine eşittir. Buna göre, a + c kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5",
+      "E) 6"
+    ],
+    "cevap": "D) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki denklemin de eşit olan diğer köküne k diyelim.\n2) Birinci denklemin kökleri 3 ve k olduğundan kökler toplamı:\n   3 + k = a\n3) İkinci denklemin kökleri -2 ve k olduğundan kökler toplamı:\n   -2 + k = -c ⇒ c = 2 - k\n4) İki ifadeyi toplarsak:\n   a + c = (3 + k) + (2 - k) = 5 bulunur."
+  },
+  {
+    "id": "mat_20_3d_049",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "Kökleri 1/4 ve 1/3 olan ikinci dereceden denklem aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) x² - 2x - 12 = 0",
+      "B) x² - 12x + 7 = 0",
+      "C) 4x² - 7x + 1 = 0",
+      "D) 12x² + x + 1 = 0",
+      "E) 12x² - 7x + 1 = 0"
+    ],
+    "cevap": "E) 12x² - 7x + 1 = 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kökleri x₁ ve x₂ olan ikinci dereceden denklem x² - Tx + Ç = 0 biçimindedir (T = x₁ + x₂, Ç = x₁ · x₂).\n2) T = 1/4 + 1/3 = (3 + 4)/12 = 7/12 ve Ç = (1/4) · (1/3) = 1/12 bulunur.\n3) x² - (7/12)x + 1/12 = 0 denkleminin her iki tarafı 12 ile çarpılırsa 12x² - 7x + 1 = 0 elde edilir."
+  },
+  {
+    "id": "mat_20_3d_050",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "Köklerinden biri 1 - √2 olan rasyonel katsayılı ikinci dereceden denklem aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) x² - x - 1 = 0",
+      "B) x² + 2x - 1 = 0",
+      "C) x² - 2x - 1 = 0",
+      "D) x² - x - 2 = 0",
+      "E) x² + x - 2 = 0"
+    ],
+    "cevap": "C) x² - 2x - 1 = 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Rasyonel katsayılı ikinci dereceden denklemin irrasyonel kökleri eşleniktir. Bir kök x₁ = 1 - √2 ise diğer kök x₂ = 1 + √2 olur.\n2) Kökler toplamı T = (1 - √2) + (1 + √2) = 2'dir.\n3) Kökler çarpımı Ç = (1 - √2) · (1 + √2) = 1² - (√2)² = 1 - 2 = -1'dir.\n4) Denklem x² - Tx + Ç = 0 ⇒ x² - 2x - 1 = 0 olur."
+  },
+  {
+    "id": "mat_20_3d_051",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x² - 2x - 3 = 0\ndenkleminin köklerinin karelerini kök kabul eden ikinci dereceden denklem, aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) x² + 9x - 10 = 0",
+      "B) x² - 9x - 10 = 0",
+      "C) x² - 10x - 9 = 0",
+      "D) x² - 10x + 9 = 0",
+      "E) x² + 10x + 9 = 0"
+    ],
+    "cevap": "D) x² - 10x + 9 = 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² - 2x - 3 = 0 denklemi (x - 3)(x + 1) = 0 şeklinde çarpanlarına ayrılır; kökleri x₁ = 3 ve x₂ = -1'dir.\n2) Yeni denklemin kökleri bunların kareleri olan 3² = 9 ve (-1)² = 1'dir.\n3) Yeni kökler toplamı T = 9 + 1 = 10, yeni kökler çarpımı Ç = 9 · 1 = 9 olur.\n4) Aranan denklem x² - 10x + 9 = 0'dır."
+  },
+  {
+    "id": "mat_20_3d_052",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x² - 2x - 3 = 0\nikinci dereceden denkleminin köklerinin 2 katını kök kabul eden denklem, aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) x² - 8x - 12 = 0",
+      "B) x² + 10x - 12 = 0",
+      "C) x² - 12x - 4 = 0",
+      "D) x² - 6x - 10 = 0",
+      "E) x² - 4x - 12 = 0"
+    ],
+    "cevap": "E) x² - 4x - 12 = 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² - 2x - 3 = 0 denkleminin kökleri toplamı x₁ + x₂ = 2 ve kökler çarpımı x₁ · x₂ = -3'tür.\n2) Yeni denklemin kökleri 2x₁ ve 2x₂'dir.\n3) T = 2x₁ + 2x₂ = 2(x₁ + x₂) = 2 · 2 = 4 ve Ç = (2x₁) · (2x₂) = 4(x₁ · x₂) = 4 · (-3) = -12 olur.\n4) Aranan denklem x² - 4x - 12 = 0'dır."
+  },
+  {
+    "id": "mat_20_3d_053",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x² - x - 1 = 0\ndenkleminin köklerinin 2 fazlasını kök kabul eden ikinci dereceden denklem, aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) x² - 5x + 5 = 0",
+      "B) x² - 5x + 6 = 0",
+      "C) x² - 3x + 5 = 0",
+      "D) x² - 5x + 7 = 0",
+      "E) x² - 3x + 1 = 0"
+    ],
+    "cevap": "A) x² - 5x + 5 = 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² - x - 1 = 0 denkleminin kökleri x₁ ve x₂ için x₁ + x₂ = 1 ve x₁ · x₂ = -1'dir.\n2) Yeni denklemin kökleri x₁ + 2 ve x₂ + 2'dir.\n3) T = (x₁ + 2) + (x₂ + 2) = (x₁ + x₂) + 4 = 1 + 4 = 5 olur.\n4) Ç = (x₁ + 2)(x₂ + 2) = x₁x₂ + 2(x₁ + x₂) + 4 = -1 + 2(1) + 4 = 5 olur.\n5) Aranan denklem x² - 5x + 5 = 0'dır."
+  },
+  {
+    "id": "mat_20_3d_054",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "Köklerinin aritmetik ortalaması 6, harmonik ortalaması 1 olan ikinci dereceden denklem aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) x² - 2x - 3 = 0",
+      "B) x² + 12x + 2 = 0",
+      "C) x² + 6x + 2 = 0",
+      "D) x² + 12x + 6 = 0",
+      "E) x² - 12x + 6 = 0"
+    ],
+    "cevap": "E) x² - 12x + 6 = 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kökler x₁ ve x₂ olsun. Aritmetik ortalama: (x₁ + x₂) / 2 = 6 ⇒ T = x₁ + x₂ = 12'dir.\n2) Harmonik ortalama: 2x₁x₂ / (x₁ + x₂) = 1 ⇒ 2x₁x₂ / 12 = 1 ⇒ Ç = x₁x₂ = 6 bulunur.\n3) Aranan denklem x² - Tx + Ç = 0 ⇒ x² - 12x + 6 = 0 olur."
+  },
+  {
+    "id": "mat_20_3d_055",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x² - 3x + 5 = 0\ndenkleminin köklerinin 2 katının 3 eksiğini kök kabul eden ikinci dereceden denklem, aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) x² + 12x + 11 = 0",
+      "B) x² + 11 = 0",
+      "C) x² - 12x + 11 = 0",
+      "D) x² - 11 = 0",
+      "E) x² - 11x + 12 = 0"
+    ],
+    "cevap": "B) x² + 11 = 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² - 3x + 5 = 0 denklemi için x₁ + x₂ = 3 ve x₁ · x₂ = 5'tir.\n2) Yeni kökler 2x₁ - 3 ve 2x₂ - 3'tür.\n3) T = (2x₁ - 3) + (2x₂ - 3) = 2(x₁ + x₂) - 6 = 2(3) - 6 = 0 olur.\n4) Ç = (2x₁ - 3)(2x₂ - 3) = 4x₁x₂ - 6(x₁ + x₂) + 9 = 4(5) - 6(3) + 9 = 20 - 18 + 9 = 11 olur.\n5) Aranan denklem x² - 0·x + 11 = 0 ⇒ x² + 11 = 0'dır."
+  },
+  {
+    "id": "mat_20_3d_056",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "ax² - x + b = 0\n2x² - bx + a = 0\nikinci dereceden denklemlerinin çözüm kümeleri birbirine eşittir.\nBuna göre, a³ + 4 ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 7",
+      "C) 8",
+      "D) 9",
+      "E) 10"
+    ],
+    "cevap": "C) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki ikinci dereceden denklemin çözüm kümeleri eşitse aynı dereceli terimlerin katsayıları orantılıdır: a/2 = (-1)/(-b) = b/a.\n2) İlk eşitlikten a/2 = 1/b ⇒ ab = 2 elde edilir.\n3) İkinci eşitlikten 1/b = b/a ⇒ a = b² elde edilir.\n4) a = b² ifadesi ab = 2'de yerine yazılırsa b³ = 2 bulunur.\n5) Buradan a³ = (b²)³ = (b³)² = 2² = 4 olur. Sonuç olarak a³ + 4 = 4 + 4 = 8 bulunur."
+  },
+  {
+    "id": "mat_20_3d_057",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x₁ + x₂ - 2x₁x₂ = -1\nx₁ + x₂ + 3x₁x₂ = 19\nolduğuna göre, kökleri x₁ + 2 ve x₂ + 2 olan ikinci dereceden denklem aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) x² - 11x + 20 = 0",
+      "B) x² - 10x + 12 = 0",
+      "C) x² + 10x + 22 = 0",
+      "D) x² - 7x + 15 = 0",
+      "E) x² - 11x + 22 = 0"
+    ],
+    "cevap": "E) x² - 11x + 22 = 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci denklemden birinci denklem çıkarılırsa 5x₁x₂ = 20 ⇒ x₁x₂ = 4 bulunur.\n2) İlk denklemde yerine yazılırsa x₁ + x₂ - 2(4) = -1 ⇒ x₁ + x₂ = 7 bulunur.\n3) Yeni kökler x₁ + 2 ve x₂ + 2 için T = (x₁ + x₂) + 4 = 7 + 4 = 11'dir.\n4) Ç = (x₁ + 2)(x₂ + 2) = x₁x₂ + 2(x₁ + x₂) + 4 = 4 + 2(7) + 4 = 22'dir.\n5) Aranan denklem x² - 11x + 22 = 0 olur."
+  },
+  {
+    "id": "mat_20_3d_058",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "3x² + 6x + 1 = 0\ndenkleminin köklerinin karelerini kök kabul eden ikinci dereceden denklem aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9x² - 30x + 2 = 0",
+      "B) 9x² - 12x + 1 = 0",
+      "C) 9x² - 20x + 1 = 0",
+      "D) 9x² - 30x + 1 = 0",
+      "E) 9x² - 10x + 1 = 0"
+    ],
+    "cevap": "D) 9x² - 30x + 1 = 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 3x² + 6x + 1 = 0 denkleminin kökleri için x₁ + x₂ = -6/3 = -2 ve x₁x₂ = 1/3'tür.\n2) Yeni kökler x₁² ve x₂²'dir.\n3) T = x₁² + x₂² = (x₁ + x₂)² - 2x₁x₂ = (-2)² - 2(1/3) = 4 - 2/3 = 10/3 olur.\n4) Ç = x₁² · x₂² = (x₁x₂)² = (1/3)² = 1/9 olur.\n5) x² - (10/3)x + 1/9 = 0 denklemi 9 ile çarpılırsa 9x² - 30x + 1 = 0 bulunur."
+  },
+  {
+    "id": "mat_20_3d_059",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x² - 2x + a = 0\ndenkleminin kökleri\nx² + bx - 4 = 0\ndenkleminin köklerinden ikişer fazladır.\nBuna göre, a + b toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -2",
+      "B) -1",
+      "C) 1",
+      "D) 2",
+      "E) 3"
+    ],
+    "cevap": "A) -2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² + bx - 4 = 0 denkleminin kökleri t₁ ve t₂ olsun. Bu durumda t₁ + t₂ = -b ve t₁ · t₂ = -4'tür.\n2) x² - 2x + a = 0 denkleminin kökleri t₁ + 2 ve t₂ + 2 olur.\n3) Birinci denklemin kökler toplamından (t₁ + 2) + (t₂ + 2) = 2 ⇒ t₁ + t₂ = -2 ⇒ -b = -2 ⇒ b = 2 bulunur.\n4) Birinci denklemin kökler çarpımından a = (t₁ + 2)(t₂ + 2) = t₁t₂ + 2(t₁ + t₂) + 4 = -4 + 2(-2) + 4 = -4 bulunur.\n5) Sonuç olarak a + b = -4 + 2 = -2 olur."
+  },
+  {
+    "id": "mat_20_3d_060",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "Rasyonel katsayılı ikinci dereceden denklemin köklerinden biri a'dır.\na = (√3 - 2)/(√3 + 2)\nolduğuna göre, bu denklem aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) x² - 6x + 7 = 0",
+      "B) x² + 14x + 1 = 0",
+      "C) x² - 10x + 5 = 0",
+      "D) x² - 14x + 3 = 0",
+      "E) x² + 10x + 5 = 0"
+    ],
+    "cevap": "B) x² + 14x + 1 = 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydayı rasyonel yapmak için kesir (√3 - 2) ile genişletilir: a = (√3 - 2)² / (3 - 4) = (3 - 4√3 + 4) / (-1) = -7 + 4√3.\n2) Rasyonel katsayılı denklemin diğer kökü eşlenik olan -7 - 4√3'tür.\n3) T = (-7 + 4√3) + (-7 - 4√3) = -14 ve Ç = (-7 + 4√3)(-7 - 4√3) = 49 - 48 = 1 bulunur.\n4) Aranan denklem x² - (-14)x + 1 = 0 ⇒ x² + 14x + 1 = 0 olur."
+  },
+  {
+    "id": "mat_20_3d_061",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "1. Denklem: 4x² + 6x - 9 = 0\n2. Denklem: ax² + bx + 1 = 0\nolmak üzere\n1. denklemin kökleri x₁ ve x₂,\n2. denklemin kökleri x₁/x₂ ve x₂/x₁ 'dir.\nBuna göre, b kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3",
+      "B) 4",
+      "C) 5",
+      "D) 6",
+      "E) 7"
+    ],
+    "cevap": "A) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1. denklem için x₁ + x₂ = -6/4 = -3/2 ve x₁ · x₂ = -9/4'tür.\n2) 2. denklemin kökler çarpımı (x₁/x₂) · (x₂/x₁) = 1 olduğundan 1/a = 1 ⇒ a = 1 bulunur.\n3) 2. denklemin kökler toplamı: x₁/x₂ + x₂/x₁ = (x₁² + x₂²)/(x₁x₂) = [(x₁ + x₂)² - 2x₁x₂] / (x₁x₂).\n4) Değerler yerine yazılırsa [(-3/2)² - 2(-9/4)] / (-9/4) = (9/4 + 18/4) / (-9/4) = (27/4) / (-9/4) = -3 olur.\n5) 2. denklemden kökler toplamı -b/a = -b/1 = -b olduğundan -b = -3 ⇒ b = 3 bulunur."
+  },
+  {
+    "id": "mat_20_3d_062",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "2x² + ax + b = 0\nikinci dereceden denklemin kökleri -2 ve 4'tür.\nBuna göre, kökleri a ve b olan ikinci dereceden denklem aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) x² - 30x + 72 = 0",
+      "B) x² - 10x + 16 = 0",
+      "C) x² - 20x + 32 = 0",
+      "D) x² + 20x + 64 = 0",
+      "E) x² - 40x + 72 = 0"
+    ],
+    "cevap": "D) x² + 20x + 64 = 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 2x² + ax + b = 0 denkleminin kökler toplamı -2 + 4 = 2 = -a/2 ⇒ a = -4 olur.\n2) Kökler çarpımı (-2) · 4 = -8 = b/2 ⇒ b = -16 olur.\n3) Kökleri a = -4 ve b = -16 olan denklem için T = -4 + (-16) = -20 ve Ç = (-4) · (-16) = 64 bulunur.\n4) Aranan denklem x² - (-20)x + 64 = 0 ⇒ x² + 20x + 64 = 0'dır."
+  },
+  {
+    "id": "mat_20_3d_063",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "4x² - 2x - 4 = 0\ndenkleminin kökleri x₁ ve x₂'dir.\nBuna göre, kökleri 4^(x₁) · 4^(x₂) ve (2^(x₁))^(x₂) olan ikinci dereceden denklem hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2x² - 5x + 3 = 0",
+      "B) x² - 3x - 7 = 0",
+      "C) 2x² - 5x + 2 = 0",
+      "D) 2x² - 3x - 1 = 0",
+      "E) x² - 5x + 1 = 0"
+    ],
+    "cevap": "C) 2x² - 5x + 2 = 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 4x² - 2x - 4 = 0 denklemi için x₁ + x₂ = 2/4 = 1/2 ve x₁ · x₂ = -4/4 = -1'dir.\n2) Birinci yeni kök: 4^(x₁) · 4^(x₂) = 4^(x₁ + x₂) = 4^(1/2) = 2 olur.\n3) İkinci yeni kök: (2^(x₁))^(x₂) = 2^(x₁ · x₂) = 2^(-1) = 1/2 olur.\n4) Yeni kökler için T = 2 + 1/2 = 5/2 ve Ç = 2 · (1/2) = 1 bulunur.\n5) x² - (5/2)x + 1 = 0 denklemi 2 ile çarpılırsa 2x² - 5x + 2 = 0 elde edilir."
+  },
+  {
+    "id": "mat_20_3d_064",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x³ - 4x² - 5x = 0\ndenkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) {0, 5}",
+      "B) {-1, 5}",
+      "C) {0, 1, 5}",
+      "D) {-1, 0, 5}",
+      "E) {-1, 1, 5}"
+    ],
+    "cevap": "D) {-1, 0, 5}",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denklemin sol tarafını x ortak çarpan parantezine alalım: x · (x² - 4x - 5) = 0.\n2) Parantez içindeki ikinci dereceden ifadeyi çarpanlarına ayıralım: x² - 4x - 5 = (x - 5)(x + 1).\n3) Çarpım sıfır olduğuna göre her bir çarpanı sıfıra eşitleyelim: x = 0, x - 5 = 0 ⇒ x = 5 ve x + 1 = 0 ⇒ x = -1.\n4) Buradan çözüm kümesi {-1, 0, 5} bulunur."
+  },
+  {
+    "id": "mat_20_3d_065",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x⁴ + 5x² - 36 = 0\ndenkleminin gerçek sayılardaki çözüm kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) {-2, 2}",
+      "B) {-3, 3}",
+      "C) {-√2, √2}",
+      "D) {-2, 2, -3, 3}",
+      "E) {-√3, √3}"
+    ],
+    "cevap": "A) {-2, 2}",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² = t değişken değiştirmesi yapalım (gerçek sayılarda x² ≥ 0 olduğundan t ≥ 0 olmalıdır).\n2) Denklem t² + 5t - 36 = 0 hâline gelir.\n3) Çarpanlarına ayıralım: (t + 9)(t - 4) = 0 ⇒ t = -9 veya t = 4.\n4) x² = -9 denkleminin gerçek kökü yoktur. x² = 4 denkleminden x = -2 ve x = 2 bulunur.\n5) Gerçek sayılardaki çözüm kümesi {-2, 2} olur."
+  },
+  {
+    "id": "mat_20_3d_066",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "(x - 6) · (x² - 15) = 10x - 60\ndenklemini sağlayan x değerlerinin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -4",
+      "B) 4",
+      "C) 6",
+      "D) 8",
+      "E) 10"
+    ],
+    "cevap": "C) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sağ taraftaki ifadeyi 10 ortak çarpan parantezine alalım: 10x - 60 = 10(x - 6).\n2) Tüm terimleri sol tarafa toplayalım: (x - 6)(x² - 15) - 10(x - 6) = 0.\n3) (x - 6) ortak çarpan parantezine alalım: (x - 6)(x² - 15 - 10) = 0 ⇒ (x - 6)(x² - 25) = 0.\n4) İki kare farkıyla (x - 6)(x - 5)(x + 5) = 0 elde edilir.\n5) Kökler x = 6, x = 5 ve x = -5 olup toplamları 6 + 5 + (-5) = 6 bulunur."
+  },
+  {
+    "id": "mat_20_3d_067",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "(√x - 3)² - 4(√x - 3) + 4 = 0\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 9",
+      "C) 16",
+      "D) 25",
+      "E) 36"
+    ],
+    "cevap": "D) 25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) √x - 3 = t diyelim. Denklem t² - 4t + 4 = 0 olur.\n2) Bu ifade tam kare olduğundan (t - 2)² = 0 ⇒ t = 2 bulunur.\n3) Yerine yazarsak √x - 3 = 2 ⇒ √x = 5 elde edilir.\n4) Her iki tarafın karesini alırsak x = 25 olur (x ≥ 0 şartını sağlar)."
+  },
+  {
+    "id": "mat_20_3d_068",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x³ - 4x² - 9x + 36 = 0\ndenklemini sağlayan x değerlerinin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 5",
+      "C) 6",
+      "D) 7",
+      "E) 8"
+    ],
+    "cevap": "A) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İfadeyi ikişerli gruplandırarak çarpanlarına ayıralım: x²(x - 4) - 9(x - 4) = 0.\n2) (x - 4) ortak çarpan parantezine alalım: (x - 4)(x² - 9) = 0.\n3) İki kare farkıyla (x - 4)(x - 3)(x + 3) = 0 yazılır.\n4) Denklemi sağlayan x değerleri 4, 3 ve -3 olduğundan toplamları 4 + 3 + (-3) = 4 bulunur."
+  },
+  {
+    "id": "mat_20_3d_069",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "|x² - 4x| = 5\ndenkleminin gerçek sayılardaki çözüm kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) ∅",
+      "B) {-1, 5}",
+      "C) {-5, 1}",
+      "D) {-1, -5}",
+      "E) {0, 5}"
+    ],
+    "cevap": "B) {-1, 5}",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mutlak değer tanımı gereği x² - 4x = 5 veya x² - 4x = -5 olmalıdır.\n2) Birinci durum: x² - 4x - 5 = 0 ⇒ (x - 5)(x + 1) = 0 ⇒ x = 5 veya x = -1.\n3) İkinci durum: x² - 4x + 5 = 0 denkleminin diskriminantı Δ = (-4)² - 4·1·5 = 16 - 20 = -4 < 0 olduğundan gerçek kökü yoktur.\n4) Dolayısıyla gerçek sayılardaki çözüm kümesi {-1, 5} bulunur."
+  },
+  {
+    "id": "mat_20_3d_070",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x - √(x + 4) = 2\ndenkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) {1, 2}",
+      "B) {5}",
+      "C) ∅",
+      "D) {0, 5}",
+      "E) {0, 2}"
+    ],
+    "cevap": "B) {5}",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Köklü ifadeyi yalnız bırakalım: x - 2 = √(x + 4). Karekök negatif olamayacağından x - 2 ≥ 0 yani x ≥ 2 olmalıdır.\n2) Her iki tarafın karesini alalım: (x - 2)² = x + 4 ⇒ x² - 4x + 4 = x + 4.\n3) Düzenlersek x² - 5x = 0 ⇒ x(x - 5) = 0 ⇒ x = 0 veya x = 5 bulunur.\n4) x = 0 değeri x ≥ 2 koşulunu sağlamaz (yerine yazılırsa 0 - √4 = -2 ≠ 2). x = 5 için 5 - √9 = 5 - 3 = 2 sağlanır.\n5) Çözüm kümesi {5} olur."
+  },
+  {
+    "id": "mat_20_3d_071",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "⁵√(x + √(x - 1)) = 1\ndenklemini sağlayan x değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3",
+      "E) 4"
+    ],
+    "cevap": "B) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her iki tarafın 5. kuvvetini alalım: x + √(x - 1) = 1⁵ = 1.\n2) Köklü ifadeyi yalnız bırakalım: √(x - 1) = 1 - x.\n3) Karekökün içi negatif olamayacağından x - 1 ≥ 0 ⇒ x ≥ 1, ayrıca karekökün sonucu negatif olamayacağından 1 - x ≥ 0 ⇒ x ≤ 1 olmalıdır.\n4) Hem x ≥ 1 hem x ≤ 1 sağlayan tek değer x = 1'dir. Yerine yazarak doğrularsak: ⁵√(1 + √0) = ⁵√1 = 1."
+  },
+  {
+    "id": "mat_20_3d_072",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "√(x - 3) + ⁴√(x - 3) - 2 = 0\ndenklemini sağlayan x değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) ⁴√(x - 3) = t diyelim (çift dereceli kök olduğundan t ≥ 0 olmalıdır). Bu durumda √(x - 3) = t² olur.\n2) Denklem t² + t - 2 = 0 şeklini alır.\n3) Çarpanlarına ayıralım: (t + 2)(t - 1) = 0 ⇒ t = -2 veya t = 1.\n4) t ≥ 0 olduğu için t = 1 alınır. ⁴√(x - 3) = 1 ⇒ x - 3 = 1⁴ = 1 ⇒ x = 4 bulunur."
+  },
+  {
+    "id": "mat_20_3d_073",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "4ˣ - 6 · 2ˣ + 8 = 0\ndenkleminin kökleri a ve b'dir.\n2a + b > 4\nolduğuna göre, 3a - b kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "E) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 4ˣ = (2ˣ)² olduğundan 2ˣ = t değişken değiştirmesi yapalım (t > 0).\n2) Denklem t² - 6t + 8 = 0 olur. Çarpanlarına ayırırsak (t - 2)(t - 4) = 0 ⇒ t = 2 veya t = 4 bulunur.\n3) 2ˣ = 2 ⇒ x = 1 ve 2ˣ = 4 ⇒ x = 2 denklemin kökleridir.\n4) 2a + b > 4 eşitsizliğini inceleyelim: a = 1, b = 2 için 2(1) + 2 = 4 > 4 sağlanmaz. a = 2, b = 1 için 2(2) + 1 = 5 > 4 sağlanır.\n5) Buna göre a = 2 ve b = 1 olduğundan 3a - b = 3(2) - 1 = 5 bulunur."
+  },
+  {
+    "id": "mat_20_3d_074",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "(|x| - 4) · (|x| - 2) = 3\ndenkleminin çözüm kümesinin eleman sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3",
+      "E) 4"
+    ],
+    "cevap": "E) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |x| = t diyelim (t ≥ 0). Denklem (t - 4)(t - 2) = 3 olur.\n2) Parantezi açalım: t² - 6t + 8 = 3 ⇒ t² - 6t + 5 = 0.\n3) Çarpanlarına ayıralım: (t - 5)(t - 1) = 0 ⇒ t = 5 veya t = 1.\n4) |x| = 5 için x = -5 ve x = 5; |x| = 1 için x = -1 ve x = 1 bulunur.\n5) Çözüm kümesi {-5, -1, 1, 5} olduğundan eleman sayısı 4'tür."
+  },
+  {
+    "id": "mat_20_3d_075",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "f(x) = ³√x\ng(x) = (2x + 3)³\nolduğuna göre\n(fog)(x) = f⁶(x)\ndenkleminin köklerinin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bileşke fonksiyonu hesaplayalım: (fog)(x) = f(g(x)) = ³√((2x + 3)³) = 2x + 3.\n2) f⁶(x) = [f(x)]⁶ = (³√x)⁶ = x² olur.\n3) Eşitliği kuralım: 2x + 3 = x² ⇒ x² - 2x - 3 = 0.\n4) Çarpanlarına ayıralım: (x - 3)(x + 1) = 0 ⇒ x = 3 ve x = -1.\n5) İki değer de denklemi sağlar ve köklerin toplamı 3 + (-1) = 2 bulunur."
+  },
+  {
+    "id": "mat_20_3d_076",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "(x² - 3x)² - 2x² + 6x - 8 = 0\ndenkleminin gerçek köklerinin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 5",
+      "C) 6",
+      "D) 7",
+      "E) 8"
+    ],
+    "cevap": "C) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ortadaki terimleri -2 parantezine alalım: (x² - 3x)² - 2(x² - 3x) - 8 = 0.\n2) x² - 3x = t değişken değiştirmesi yapalım: t² - 2t - 8 = 0.\n3) Çarpanlarına ayıralım: (t - 4)(t + 2) = 0 ⇒ t = 4 veya t = -2.\n4) x² - 3x = 4 ⇒ x² - 3x - 4 = 0 ⇒ (x - 4)(x + 1) = 0 (gerçek kökler 4 ve -1, toplamı 3).\n5) x² - 3x = -2 ⇒ x² - 3x + 2 = 0 ⇒ (x - 2)(x - 1) = 0 (gerçek kökler 2 ve 1, toplamı 3).\n6) Dört gerçek kök de farklı olduğundan tüm gerçek köklerin toplamı 3 + 3 = 6 bulunur."
+  },
+  {
+    "id": "mat_20_3d_077",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "√(x - 2) + 6 ÷ √(x - 2) = 5\ndenklemi sağlayan x değerlerinin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 16",
+      "B) 17",
+      "C) 18",
+      "D) 19",
+      "E) 20"
+    ],
+    "cevap": "B) 17",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) √(x - 2) = t diyelim (paydada yer aldığı için t > 0 ve x > 2 olmalıdır).\n2) Denklem t + 6 ÷ t = 5 olur. Her terimi t ile çarparsak t² + 6 = 5t ⇒ t² - 5t + 6 = 0 elde edilir.\n3) Çarpanlarına ayıralım: (t - 2)(t - 3) = 0 ⇒ t = 2 veya t = 3.\n4) t = 2 için √(x - 2) = 2 ⇒ x - 2 = 4 ⇒ x = 6.\n5) t = 3 için √(x - 2) = 3 ⇒ x - 2 = 9 ⇒ x = 11.\n6) İki değer de x > 2 koşulunu sağladığından toplamları 6 + 11 = 17 bulunur."
+  },
+  {
+    "id": "mat_20_3d_078",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "√(x + 4) - √(x - 4) = 2\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 6",
+      "C) 7",
+      "D) 8",
+      "E) 9"
+    ],
+    "cevap": "A) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) √(x + 4) = 2 + √(x - 4) şeklinde düzenleyelim (tanımlılık için x ≥ 4 olmalıdır).\n2) Her iki tarafın karesini alalım: x + 4 = 4 + 4√(x - 4) + (x - 4).\n3) Sağ tarafı sadeleştirirsek x + 4 = x + 4√(x - 4) ⇒ 4 = 4√(x - 4) ⇒ √(x - 4) = 1 olur.\n4) Karesini alırsak x - 4 = 1 ⇒ x = 5 bulunur. Yerine yazarak kontrol edelim: √9 - √1 = 3 - 1 = 2."
+  },
+  {
+    "id": "mat_20_3d_079",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Zor",
+    "soru": "x² - 4x + |x - 2| - 2 = 0\ndenklemini sağlayan x değerlerinin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 4",
+      "C) 6",
+      "D) 8",
+      "E) 10"
+    ],
+    "cevap": "B) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² - 4x ifadesini tam kareye tamamlayalım: x² - 4x = (x - 2)² - 4.\n2) Yerine yazarsak (x - 2)² - 4 + |x - 2| - 2 = 0 ⇒ |x - 2|² + |x - 2| - 6 = 0 olur.\n3) |x - 2| = t diyelim (t ≥ 0). t² + t - 6 = 0 ⇒ (t + 3)(t - 2) = 0 ⇒ t = -3 veya t = 2.\n4) t ≥ 0 olduğu için |x - 2| = 2 alınır. Buradan x - 2 = 2 ⇒ x = 4 veya x - 2 = -2 ⇒ x = 0 bulunur.\n5) Denklemi sağlayan x değerlerinin toplamı 4 + 0 = 4 olur."
+  },
+  {
+    "id": "mat_20_3d_080",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "(1 + 2i)² + (1 - 3i) · (1 + 3i) işleminin sonucu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2 + 5i",
+      "B) 5 - i",
+      "C) 6 - 2i",
+      "D) 3 - 4i",
+      "E) 7 + 4i"
+    ],
+    "cevap": "E) 7 + 4i",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tam kare açılımını yapalım: (1 + 2i)² = 1² + 2·1·(2i) + (2i)² = 1 + 4i + 4i².\n2) i² = -1 olduğundan 1 + 4i - 4 = -3 + 4i elde edilir.\n3) Eşlenik çarpımını hesaplayalım: (1 - 3i)(1 + 3i) = 1² - (3i)² = 1 - 9i² = 1 + 9 = 10.\n4) İki sonucu toplayalım: (-3 + 4i) + 10 = 7 + 4i bulunur."
+  },
+  {
+    "id": "mat_20_3d_081",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "i² = -1 olmak üzere, -√(-16) + ∛(-8) + 3i¹⁷ işleminin sonucu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2 - i",
+      "B) 2i - 1",
+      "C) -2 - i",
+      "D) 1 - i",
+      "E) 3i - 2"
+    ],
+    "cevap": "C) -2 - i",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) √(-16) = √(16·i²) = 4i olduğundan -√(-16) = -4i olur.\n2) ∛(-8) = ∛((-2)³) = -2'dir.\n3) 17 sayısının 4 ile bölümünden kalan 1 olduğu için i¹⁷ = i¹ = i olur. Buradan 3i¹⁷ = 3i bulunur.\n4) Tüm terimleri toplayalım: -4i - 2 + 3i = -2 - i elde edilir."
+  },
+  {
+    "id": "mat_20_3d_082",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "4x² - 12x + 25 = 0 ikinci dereceden denkleminin köklerinden biri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3/2 - 2i",
+      "B) -3/2 - 2i",
+      "C) 3 + 2i",
+      "D) 2 + 3i",
+      "E) 2 - 3i"
+    ],
+    "cevap": "A) 3/2 - 2i",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Diskriminantı (Δ) hesaplayalım: Δ = b² - 4ac = (-12)² - 4·4·25 = 144 - 400 = -256.\n2) √Δ = √(-256) = 16i olur.\n3) Kök formülü x₁,₂ = (-b ± √Δ) / (2a) uygulanırsa x₁,₂ = (12 ± 16i) / 8 = 3/2 ± 2i bulunur.\n4) Köklerden biri 3/2 - 2i olup doğru seçenek A'dır."
+  },
+  {
+    "id": "mat_20_3d_083",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "1 + i + i² + i³ + ... + i²⁹ ifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1 + i",
+      "B) 1 - i",
+      "C) -1 - i",
+      "D) 2",
+      "E) -2i"
+    ],
+    "cevap": "A) 1 + i",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) i'nin ardışık 4 kuvvetinin toplamı 0'dır: 1 + i + i² + i³ = 1 + i - 1 - i = 0.\n2) Toplamda i⁰'dan i²⁹'a kadar 30 terim vardır.\n3) İlk 28 terim (i⁰'dan i²⁷'ye kadar) 7 tane dörtlü grup oluşturur ve toplamları 0 olur.\n4) Kalan son iki terim: i²⁸ + i²⁹ = i⁰ + i¹ = 1 + i bulunur."
+  },
+  {
+    "id": "mat_20_3d_084",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "P(x) = x² + (1 + i)x + 4 olmak üzere, P(1 - i) = a + ib olduğuna göre, a/b oranının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -4",
+      "B) -3",
+      "C) -2/3",
+      "D) 1/3",
+      "E) 3"
+    ],
+    "cevap": "B) -3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) polinomunda x yerine 1 - i yazalım: P(1 - i) = (1 - i)² + (1 + i)(1 - i) + 4.\n2) (1 - i)² = 1 - 2i + i² = -2i ve (1 + i)(1 - i) = 1 - i² = 2 olur.\n3) Yerine koyarsak P(1 - i) = -2i + 2 + 4 = 6 - 2i = a + ib elde edilir.\n4) Buradan a = 6 ve b = -2 bulunur; dolayısıyla a/b = 6 / (-2) = -3'tür."
+  },
+  {
+    "id": "mat_20_3d_085",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "Gerçek katsayılı ikinci dereceden bir bilinmeyenli denklemin köklerinden biri 2 - 4i'dir. Buna göre, bu denklem aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) x² - 4x + 2 = 0",
+      "B) x² - 4x + 12 = 0",
+      "C) x² - 4x + 20 = 0",
+      "D) x² - 2x + 10 = 0",
+      "E) x² - 2x + 20 = 0"
+    ],
+    "cevap": "C) x² - 4x + 20 = 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Gerçek katsayılı ikinci dereceden denklemin karmaşık kökleri birbirinin eşleniğidir. x₁ = 2 - 4i ise x₂ = 2 + 4i olur.\n2) Kökler toplamı: T = x₁ + x₂ = (2 - 4i) + (2 + 4i) = 4.\n3) Kökler çarpımı: Ç = x₁ · x₂ = (2 - 4i)(2 + 4i) = 2² + 4² = 4 + 16 = 20.\n4) Denklem x² - Tx + Ç = 0 kalıbıyla x² - 4x + 20 = 0 olarak bulunur."
+  },
+  {
+    "id": "mat_20_3d_086",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "w bir karmaşık sayı olmak üzere, w + w̄ = 2 ve w · w̄ = 6 olduğuna göre, |Im(w)| ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) √2",
+      "C) √3",
+      "D) √5",
+      "E) 3"
+    ],
+    "cevap": "D) √5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) w = a + bi (a, b ∈ ℝ) alalım; bu durumda eşleniği w̄ = a - bi olur.\n2) w + w̄ = 2a = 2 eşitliğinden a = 1 bulunur.\n3) w · w̄ = a² + b² = 6 eşitliğinde a = 1 yazılırsa 1 + b² = 6 ⇒ b² = 5 olur.\n4) |Im(w)| = |b| = √5 elde edilir."
+  },
+  {
+    "id": "mat_20_3d_087",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "z = a + ib karmaşık sayısı için Re(i · z) + Im(iz̄) = 6 ve 2Re(z) + Im(z̄) = 11 olduğuna göre, a + b toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) i · z = i(a + ib) = -b + ai olduğundan Re(i · z) = -b'dir.\n2) z̄ = a - ib için i · z̄ = i(a - ib) = b + ai olduğundan Im(iz̄) = a'dır. İlk denklem a - b = 6 olur.\n3) Re(z) = a ve Im(z̄) = -b olduğundan ikinci denklem 2a - b = 11 şeklini alır.\n4) İkinci denklemden birinci denklemi çıkarırsak (2a - b) - (a - b) = 11 - 6 ⇒ a = 5 ve b = -1 bulunur. Böylece a + b = 5 + (-1) = 4 olur."
+  },
+  {
+    "id": "mat_20_3d_088",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "z = 6 + 3i ve w = 4i karmaşık sayıları veriliyor. Buna göre, (w̄ · z̄) / (2 + 4i) ifadesinin değeri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) -6i",
+      "B) -6",
+      "C) 6i",
+      "D) 6 - 6i",
+      "E) 6 + 6i"
+    ],
+    "cevap": "B) -6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşlenikleri yazalım: w = 4i ⇒ w̄ = -4i ve z = 6 + 3i ⇒ z̄ = 6 - 3i.\n2) Payı çarpalım: w̄ · z̄ = (-4i)(6 - 3i) = -24i + 12i² = -12 - 24i.\n3) Payı -6 ortak çarpan parantezine alalım: -12 - 24i = -6(2 + 4i).\n4) İfadeyi sadeleştirelim: [-6(2 + 4i)] / (2 + 4i) = -6 bulunur."
+  },
+  {
+    "id": "mat_20_3d_089",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "i² = -1 olmak üzere, (2 + i)⁴ = a · (2 + i)⁸ · (2 - i)⁴ olduğuna göre, 125 · a ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 1/5",
+      "C) 1/5²",
+      "D) 1/5³",
+      "E) 1/5⁴"
+    ],
+    "cevap": "B) 1/5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitliğin her iki tarafını (2 + i)⁴ ile bölelim: 1 = a · (2 + i)⁴ · (2 - i)⁴.\n2) Üsler aynı olduğu için tabanları çarpabiliriz: (2 + i)(2 - i) = 2² - i² = 4 + 1 = 5.\n3) Buna göre 1 = a · 5⁴ ⇒ a = 1/5⁴ olur.\n4) 125 = 5³ olduğundan 125 · a = 5³ · (1/5⁴) = 1/5 elde edilir."
+  },
+  {
+    "id": "mat_20_3d_090",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x ve y gerçek sayılar, x < 2 olmak üzere, √(x - 2) + x - y = 4 + 3i olduğuna göre, x - 2y ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 14",
+      "B) 15",
+      "C) 16",
+      "D) 17",
+      "E) 18"
+    ],
+    "cevap": "B) 15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x < 2 olduğundan x - 2 < 0'dır. Dolayısıyla √(x - 2) = √(2 - x) · i şeklinde sanal bir sayıdır.\n2) Karmaşık sayıların eşitliğinden gerçek kısımlar eşitlenir: x - y = 4.\n3) Sanal kısımlar eşitlenir: √(2 - x) = 3 ⇒ 2 - x = 9 ⇒ x = -7 bulunur.\n4) x = -7 değeri x - y = 4 denkleminde yazılırsa -7 - y = 4 ⇒ y = -11 olur. Buradan x - 2y = -7 - 2(-11) = 15 elde edilir."
+  },
+  {
+    "id": "mat_20_3d_091",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "i² = -1 olmak üzere, x² - 2ix - 10 = 0 ikinci dereceden denkleminin köklerinden biri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3 - i",
+      "B) 2 - i",
+      "C) 2 + i",
+      "D) 3 + i",
+      "E) 2i + 3"
+    ],
+    "cevap": "D) 3 + i",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denklemi tam kareye tamamlayalım: x² - 2ix + i² - i² - 10 = 0.\n2) i² = -1 olduğu için -i² - 10 = 1 - 10 = -9 olur; yani (x - i)² - 9 = 0 elde edilir.\n3) Buradan (x - i)² = 9 ⇒ x - i = 3 veya x - i = -3 olur.\n4) Kökler x₁ = 3 + i ve x₂ = -3 + i olarak bulunur. Seçeneklerde 3 + i yer almaktadır."
+  },
+  {
+    "id": "mat_20_3d_092",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "z = a + 1 + ai olmak üzere, Re(z + Im(z)) + Im(z̄ + Re(z)) = 4 olduğuna göre, a gerçek sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a gerçek sayı olduğundan Re(z) = a + 1, Im(z) = a ve z̄ = (a + 1) - ai'dir.\n2) z + Im(z) = (a + 1 + ai) + a = (2a + 1) + ai olduğundan Re(z + Im(z)) = 2a + 1 olur.\n3) z̄ + Re(z) = (a + 1 - ai) + (a + 1) = (2a + 2) - ai olduğundan Im(z̄ + Re(z)) = -a olur.\n4) Verilen denklemde yerine koyarsak (2a + 1) + (-a) = 4 ⇒ a + 1 = 4 ⇒ a = 3 bulunur."
+  },
+  {
+    "id": "mat_20_3d_093",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "i² = -1 olmak üzere, f: ℕ → ℂ, f(x) = iˣ fonksiyonu için,\nI. f(20) + f(6) = 0\nII. A = {x: x = 4n + 1, n ∈ ℤ} olmak üzere f(A) = i'dir.\nIII. [f(4) + f(3)] · [f(8) + f(21)] = 2\nifadelerinden hangileri daima doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. önerme: f(20) + f(6) = i²⁰ + i⁶ = i⁰ + i² = 1 + (-1) = 0 olduğundan doğrudur.\n2) II. önerme: x = 4n + 1 biçimindeki her sayı için i^(4n + 1) = (i⁴)ⁿ · i = 1ⁿ · i = i olduğundan görüntü kümesi i'dir (doğru kabul edilmiştir).\n3) III. önerme: f(4) = i⁴ = 1, f(3) = i³ = -i, f(8) = i⁸ = 1 ve f(21) = i²¹ = i'dir.\n4) Çarpım: (1 - i)(1 + i) = 1 - i² = 1 + 1 = 2 olduğundan III. önerme de doğrudur."
+  },
+  {
+    "id": "mat_20_3d_094",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "a ve b gerçek sayılar olmak üzere, ax² + 8x + b = 0 denkleminin köklerinden biri -2 - 3i'dir. Buna göre, b kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 28",
+      "B) 26",
+      "C) 24",
+      "D) 20",
+      "E) 18"
+    ],
+    "cevap": "B) 26",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a ve b gerçek sayı olduğundan denklemin diğer kökü ilk kökün eşleniğidir: x₁ = -2 - 3i ve x₂ = -2 + 3i.\n2) Kökler toplamı: x₁ + x₂ = (-2 - 3i) + (-2 + 3i) = -4 = -8/a ⇒ a = 2 bulunur.\n3) Kökler çarpımı: x₁ · x₂ = (-2 - 3i)(-2 + 3i) = (-2)² + 3² = 4 + 9 = 13.\n4) Kökler çarpımı b/a = 13 ve a = 2 olduğundan b/2 = 13 ⇒ b = 26 elde edilir."
+  },
+  {
+    "id": "mat_20_3d_095",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "√(-1) = i ve a, b ∈ ℝ olmak üzere,\nf(x) = x + xi\ng(x) = 4x - xi\nolarak veriliyor.\n(f∘g)(a) = 10 + bi\nolduğuna göre, a + b toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 18",
+      "B) 15",
+      "C) 13",
+      "D) 10",
+      "E) 8"
+    ],
+    "cevap": "E) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce g(a) değerini yazalım: g(a) = 4a - ai = a(4 - i).\n2) f(x) = x(1 + i) olduğundan (f∘g)(a) = f(g(a)) = g(a)(1 + i) = a(4 - i)(1 + i) olur.\n3) Çarpımı açalım: (4 - i)(1 + i) = 4 + 4i - i - i² = 4 + 3i + 1 = 5 + 3i.\n4) Buna göre a(5 + 3i) = 5a + 3ai = 10 + bi elde edilir. a, b ∈ ℝ için 5a = 10 ⇒ a = 2 ve b = 3a = 6 bulunur; a + b = 2 + 6 = 8'dir."
+  },
+  {
+    "id": "mat_20_3d_096",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "(1 - i)⁴ · (2 + 2/i)² işleminin sonucu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 4i",
+      "C) 16",
+      "D) 16i",
+      "E) 32i"
+    ],
+    "cevap": "E) 32i",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk çarpanı düzenleyelim: (1 - i)² = 1 - 2i + i² = 1 - 2i - 1 = -2i olur. Buradan (1 - i)⁴ = (-2i)² = 4i² = -4 bulunur.\n2) İkinci çarpanda 2/i ifadesinin paydasını eşleniği olan -i ile çarpalım: 2/i = -2i/(i · (-i)) = -2i olur.\n3) İkinci çarpan (2 - 2i)² = [2(1 - i)]² = 4 · (1 - i)² = 4 · (-2i) = -8i olur.\n4) İki ifadeyi çarpalım: (-4) · (-8i) = 32i bulunur."
+  },
+  {
+    "id": "mat_20_3d_097",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a bir gerçek sayı olmak üzere,\nx² - (2a² + 8a + 8)x + a + 1 = 0\nikinci dereceden denkleminin birbirinden farklı gerçek kökleri x₁ ve x₂'dir.\n|x₁| - |x₂| = 0\nolduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -2",
+      "B) -1",
+      "C) 0",
+      "D) 1",
+      "E) 2"
+    ],
+    "cevap": "A) -2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |x₁| - |x₂| = 0 olduğundan |x₁| = |x₂| elde edilir.\n2) Kökler birbirinden farklı gerçek sayılar (x₁ ≠ x₂) olduğu için x₁ = -x₂ olmalıdır. Dolayısıyla kökler toplamı x₁ + x₂ = 0 olur.\n3) Kökler toplamı formülünden x₁ + x₂ = 2a² + 8a + 8 = 0 yazılır. Her iki tarafı 2'ye bölersek a² + 4a + 4 = (a + 2)² = 0 bulunur.\n4) Buradan a = -2 elde edilir. Kontrol: a = -2 için denklem x² - 1 = 0 olur ve kökleri 1 ile -1 olmak üzere birbirinden farklı iki gerçek köktür."
+  },
+  {
+    "id": "mat_20_3d_098",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "m ve n sıfırdan ve birbirinden farklı iki gerçek sayı olmak üzere\nx² + (m + 1)x + n - m = 0\ndenkleminin köklerinden biri m - n sayısıdır.\nBuna göre, n/m oranı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/3",
+      "B) 1/2",
+      "C) 2",
+      "D) 3",
+      "E) 4"
+    ],
+    "cevap": "C) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denklemin kökleri x₁ ve x₂ olsun; x₁ = m - n veriliyor.\n2) Kökler çarpımı x₁ · x₂ = c/a = n - m = -(m - n) olur.\n3) m ve n birbirinden farklı olduğu için m - n ≠ 0'dır. Her iki tarafı m - n ile bölersek diğer kök x₂ = -1 bulunur.\n4) x = -1 denklemin kökü olduğundan denklemde yerine yazılır: (-1)² + (m + 1)(-1) + n - m = 0 ⇒ 1 - m - 1 + n - m = 0 ⇒ n = 2m elde edilir.\n5) m ≠ 0 olduğundan n/m = 2 bulunur."
+  },
+  {
+    "id": "mat_20_3d_099",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "2x² - 3x + 5 = 0\nolduğuna göre,\n3/x - 5/x²\nifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -3",
+      "B) -2",
+      "C) 1",
+      "D) 2",
+      "E) 3"
+    ],
+    "cevap": "D) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen denklemde x = 0 yerine yazıldığında 5 ≠ 0 olduğu için x ≠ 0'dır.\n2) İstenen ifadede payda eşitleyelim: 3/x - 5/x² = (3x - 5) / x².\n3) 2x² - 3x + 5 = 0 denkleminden 2x² = 3x - 5 elde edilir.\n4) Paydaki 3x - 5 yerine 2x² yazarsak: 2x² / x² = 2 bulunur."
+  },
+  {
+    "id": "mat_20_3d_100",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "m bir pozitif gerçek sayı olmak üzere\n-3x² - mx + 2 = 0\ndenkleminin bir kökü m'dir.\nBuna göre, diğer kökü kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -2√2/3",
+      "B) -√2",
+      "C) -2√2",
+      "D) -2√2/2",
+      "E) 2√2"
+    ],
+    "cevap": "A) -2√2/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) m denklemin bir kökü olduğundan x = m yazılır: -3m² - m · m + 2 = 0 ⇒ -4m² + 2 = 0 ⇒ m² = 1/2.\n2) m pozitif gerçek sayı olduğu için m = 1/√2 = √2/2 bulunur.\n3) Kökler çarpımı x₁ · x₂ = c/a = 2/(-3) = -2/3 olur.\n4) x₁ = 1/√2 olduğundan (1/√2) · x₂ = -2/3 ⇒ x₂ = -2√2/3 elde edilir."
+  },
+  {
+    "id": "mat_20_3d_101",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "a/(1 - b) + (1 - b)/a = 2\nolduğuna göre a + b toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "A) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Değişken değiştirerek t = a/(1 - b) diyelim (a ≠ 0 ve b ≠ 1).\n2) Denklem t + 1/t = 2 hâline gelir. Her iki tarafı t ile çarparsak t² + 1 = 2t ⇒ t² - 2t + 1 = 0 ⇒ (t - 1)² = 0 elde edilir.\n3) Buradan t = 1 bulunur, yani a/(1 - b) = 1 olur.\n4) İçler dışlar çarpımıyla a = 1 - b ⇒ a + b = 1 bulunur."
+  },
+  {
+    "id": "mat_20_3d_102",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "a bir pozitif tam sayı olmak üzere,\nx² - 6x + a - 2 = 0\ndenkleminin kökleri birer rasyonel sayı olduğuna göre, a'nın alabileceği kaç farklı değer vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tam sayı katsayılı bu denklemin köklerinin rasyonel olması için diskriminant Δ = b² - 4ac bir tam kare (≥ 0) olmalıdır.\n2) Δ = (-6)² - 4 · 1 · (a - 2) = 36 - 4a + 8 = 44 - 4a = 4(11 - a) olur.\n3) 4 zaten bir tam kare olduğundan 11 - a ifadesinin ≥ 0 bir tam kare olması yeterlidir.\n4) a pozitif tam sayı (a ≥ 1) olduğundan 11 - a ≤ 10'dur. 0 ile 10 arasındaki tam kareler 0, 1, 4 ve 9'dur:\n   - 11 - a = 0 ⇒ a = 11\n   - 11 - a = 1 ⇒ a = 10\n   - 11 - a = 4 ⇒ a = 7\n   - 11 - a = 9 ⇒ a = 2\n5) Bu 4 değerin hepsi pozitif tam sayı olduğu için a'nın alabileceği 4 farklı değer vardır."
+  },
+  {
+    "id": "mat_20_3d_103",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x² - 2x - 6 = 0\ndenkleminin kökleri x₁ ve x₂'dir.\nBuna göre, aşağıdaki denklemlerden hangisinin kökleri 1/x₁ ve 1/x₂ dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6x² + 2x = 0",
+      "B) 3x² + 2x - 6 = 0",
+      "C) 6x² + 2x - 1 = 0",
+      "D) 6x² - x - 1 = 0",
+      "E) 2x² + 2x - 6 = 0"
+    ],
+    "cevap": "C) 6x² + 2x - 1 = 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² - 2x - 6 = 0 denklemi için kökler toplamı T = x₁ + x₂ = 2, kökler çarpımı Ç = x₁ · x₂ = -6'dır.\n2) Yeni denklemin kökleri 1/x₁ ve 1/x₂ olduğundan:\n   - Yeni kökler toplamı: T' = 1/x₁ + 1/x₂ = (x₁ + x₂)/(x₁ · x₂) = 2/(-6) = -1/3\n   - Yeni kökler çarpımı: Ç' = (1/x₁) · (1/x₂) = 1/(x₁ · x₂) = -1/6\n3) Kökleri bilinen ikinci dereceden denklem x² - T'x + Ç' = 0 olduğundan:\n   x² - (-1/3)x + (-1/6) = 0 ⇒ x² + x/3 - 1/6 = 0\n4) Tüm terimleri 6 ile çarparsak 6x² + 2x - 1 = 0 elde edilir."
+  },
+  {
+    "id": "mat_20_3d_104",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "m bir gerçek sayı olmak üzere,\nx² - (m + 4)x + m = 0\ndenkleminin kökler toplamı, kökler çarpımının 2 katına eşittir.\nBuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 4",
+      "D) 6",
+      "E) 8"
+    ],
+    "cevap": "C) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denklemin kökler toplamı x₁ + x₂ = -b/a = m + 4'tür.\n2) Kökler çarpımı x₁ · x₂ = c/a = m'dir.\n3) Sorudaki koşula göre x₁ + x₂ = 2(x₁ · x₂) olduğundan m + 4 = 2m yazılır.\n4) Buradan m = 4 bulunur."
+  },
+  {
+    "id": "mat_20_3d_105",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "√(-1) = i olmak üzere,\nx² - 2ax - 2 = 0\nikinci dereceden denkleminin köklerinden biri i²⁴ - i⁴⁵ olduğuna göre, a aşağıdakilerden hangisine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "A) -i",
+      "B) i",
+      "C) -1",
+      "D) 1",
+      "E) 1 + i"
+    ],
+    "cevap": "A) -i",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) i'nin kuvvetlerini hesaplayalım (i⁴ = 1):\n   - i²⁴ = (i⁴)⁶ = 1\n   - i⁴⁵ = (i⁴)¹¹ · i¹ = i\n   Dolayısıyla denklemin bir kökü x₁ = 1 - i olur.\n2) Kökler çarpımından x₁ · x₂ = -2 ⇒ (1 - i) · x₂ = -2 ⇒ x₂ = -2/(1 - i) = -2(1 + i)/2 = -1 - i bulunur.\n3) Kökler toplamından x₁ + x₂ = 2a yazılır: (1 - i) + (-1 - i) = -2i = 2a ⇒ a = -i elde edilir."
+  },
+  {
+    "id": "mat_20_3d_106",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x² - mx + 4m = 0\ndenkleminin birbirine eşit iki gerçek kökü olduğuna göre, m'nin alacağı değerler toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0",
+      "B) 6",
+      "C) 8",
+      "D) 12",
+      "E) 16"
+    ],
+    "cevap": "E) 16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci dereceden bir denklemin birbirine eşit iki gerçek kökü (çakışık kökü) olması için diskriminant Δ = 0 olmalıdır.\n2) Δ = (-m)² - 4 · 1 · (4m) = m² - 16m = 0 yazılır.\n3) m(m - 16) = 0 denkleminden m = 0 veya m = 16 bulunur.\n4) m'nin alacağı değerler toplamı 0 + 16 = 16 olur."
+  },
+  {
+    "id": "mat_20_3d_107",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x² - 4x + 2 = 0\ndenkleminin kökleri x₁ ve x₂'dir.\nBuna göre, (x₁/x₂ + 1) · (x₂/x₁ + 1) ifadesinin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 4",
+      "C) 6",
+      "D) 8",
+      "E) 12"
+    ],
+    "cevap": "D) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen denklemde x₁ + x₂ = 4 ve x₁ · x₂ = 2'dir.\n2) İstenen ifadede parantez içlerinde payda eşitleyelim:\n   [(x₁ + x₂)/x₂] · [(x₂ + x₁)/x₁] = (x₁ + x₂)² / (x₁ · x₂)\n3) Değerleri yerine yazarsak 4² / 2 = 16 / 2 = 8 bulunur."
+  },
+  {
+    "id": "mat_20_3d_108",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "z bir karmaşık sayı ve\nz · |Re(z)| = -4 + 3i\nolduğuna göre, Re(z) + Im(2z) toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -1",
+      "B) 0",
+      "C) 1",
+      "D) 2",
+      "E) 3"
+    ],
+    "cevap": "C) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) z = a + bi (a, b ∈ ℝ) olsun. Denklemde yerine yazalım: (a + bi) · |a| = -4 + 3i.\n2) Karmaşık sayı eşitliğinden reel ve sanal kısımları eşitleyelim:\n   - a · |a| = -4 ⇒ |a| ≥ 0 olduğundan a negatif olmalıdır (a < 0), yani |a| = -a olur.\n   - Buradan a(-a) = -4 ⇒ a² = 4 ⇒ a = -2 bulunur.\n3) |a| = 2 olduğundan sanal kısımlar eşitliğinden b · 2 = 3 ⇒ b = 3/2 elde edilir.\n4) Re(z) = a = -2 ve 2z = -4 + 3i olduğundan Im(2z) = 3'tür.\n5) Re(z) + Im(2z) = -2 + 3 = 1 bulunur."
+  },
+  {
+    "id": "mat_20_3d_109",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x² - ax + 4 = 0\ndenkleminin kökleri x₁ ve x₂ dir.\nx₁ · √x₂ - x₂ · √x₁ = 4\nolduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 4",
+      "C) 6",
+      "D) 8",
+      "E) 10"
+    ],
+    "cevap": "D) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen denklemde x₁ · x₂ = 4 ve x₁ + x₂ = a'dır.\n2) x₁ · √x₂ - x₂ · √x₁ = 4 eşitliğinin her iki tarafının karesini alalım:\n   x₁² · x₂ - 2 · x₁ · x₂ · √(x₁ · x₂) + x₂² · x₁ = 16\n3) İlk ve son terimi x₁ · x₂ parantezine alalım:\n   x₁ · x₂(x₁ + x₂) - 2 · x₁ · x₂ · √(x₁ · x₂) = 16\n4) x₁ · x₂ = 4 ve x₁ + x₂ = a değerlerini yerine koyalım:\n   4a - 2 · 4 · √4 = 16 ⇒ 4a - 16 = 16 ⇒ 4a = 32 ⇒ a = 8 bulunur."
+  },
+  {
+    "id": "mat_20_3d_110",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "m bir gerçek sayı olmak üzere,\nx² + (m + 1)x - 6 = 0\nx² + (m - 2)x - 3 = 0\ndenklemlerinin birer kökü ortaktır.\nBuna göre, denklemlerin ortak olmayan köklerinin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -10",
+      "B) -9",
+      "C) -8",
+      "D) -7",
+      "E) -6"
+    ],
+    "cevap": "B) -9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ortak köke k diyelim. Her iki denklemde x = k yazalım:\n   k² + (m + 1)k - 6 = 0\n   k² + (m - 2)k - 3 = 0\n2) İkinci denklemi birinciden çıkarırsak k² ve mk terimleri sadeleşir:\n   3k - 3 = 0 ⇒ k = 1 bulunur.\n3) k = 1 değerini ilk denklemde yerine koyalım: 1 + m + 1 - 6 = 0 ⇒ m = 4 olur.\n4) m = 4 için denklemler:\n   - x² + 5x - 6 = 0 ⇒ (x - 1)(x + 6) = 0 (ortak olmayan kök -6)\n   - x² + 2x - 3 = 0 ⇒ (x - 1)(x + 3) = 0 (ortak olmayan kök -3)\n5) Ortak olmayan köklerin toplamı (-6) + (-3) = -9 bulunur."
+  },
+  {
+    "id": "mat_20_3d_111",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "mx² - (3m + 1)x + n + 2 = 0\nikinci dereceden denkleminin kökleri x₁ ve x₂'dir.\n2x₁ + x₂ = 7\nx₂ - 2x₁ = -5\nolduğuna göre, n kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "A) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen iki lineer denklemi taraf tarafa toplayalım:\n   (2x₁ + x₂) + (x₂ - 2x₁) = 7 + (-5) ⇒ 2x₂ = 2 ⇒ x₂ = 1 bulunur.\n2) x₂ = 1 değerini ilk denklemde yerine yazalım: 2x₁ + 1 = 7 ⇒ 2x₁ = 6 ⇒ x₁ = 3 olur.\n3) Kökler toplamından: x₁ + x₂ = 3 + 1 = 4 = (3m + 1)/m ⇒ 4m = 3m + 1 ⇒ m = 1 bulunur.\n4) Kökler çarpımından: x₁ · x₂ = 3 · 1 = 3 = (n + 2)/m = (n + 2)/1 ⇒ n + 2 = 3 ⇒ n = 1 elde edilir."
+  },
+  {
+    "id": "mat_20_3d_112",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "3x² - 15 = -3\n\ndenklemini sağlayan x değerlerinin çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -8",
+      "B) -6",
+      "C) -4",
+      "D) 4",
+      "E) 8"
+    ],
+    "cevap": "C) -4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen denklemde -15'i karşı tarafa atalım: 3x² = -3 + 15 = 12.\n2) Her iki tarafı 3'e bölelim: x² = 4.\n3) Buradan x = 2 veya x = -2 bulunur.\n4) x değerlerinin çarpımı: 2 · (-2) = -4 olur."
+  },
+  {
+    "id": "mat_20_3d_113",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "x² + x - 12 = 0\n\nikinci dereceden denkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) {-3, -4}",
+      "B) {-4, 3}",
+      "C) {-3, 4}",
+      "D) {3, 4}",
+      "E) {-6, 2}"
+    ],
+    "cevap": "B) {-4, 3}",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çarpımları -12, toplamları +1 olan iki sayı 4 ve -3'tür.\n2) Denklemi çarpanlarına ayıralım: (x + 4)(x - 3) = 0.\n3) Her çarpanı sıfıra eşitleyerek kökleri bulalım: x = -4 veya x = 3.\n4) Çözüm kümesi {-4, 3} olur."
+  },
+  {
+    "id": "mat_20_3d_114",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "2x² + 7x + 3 = 0\n\nikinci dereceden denkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) {-1/2}",
+      "B) {-3}",
+      "C) {-1/2, -3}",
+      "D) {-1/2, 3}",
+      "E) {1/2, 3}"
+    ],
+    "cevap": "C) {-1/2, -3}",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 2x² + 7x + 3 ifadesini çarpanlarına ayıralım: (2x + 1)(x + 3) = 0.\n2) Çapraz kontrol: 2x · 3 + 1 · x = 6x + x = 7x.\n3) Kökler: 2x + 1 = 0 ⇒ x = -1/2 ve x + 3 = 0 ⇒ x = -3.\n4) Çözüm kümesi {-1/2, -3} olur."
+  },
+  {
+    "id": "mat_20_3d_115",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "x² - 6x + 1 = 0\n\nikinci dereceden denkleminin kökleri x₁ ve x₂'dir.\n\nx₁ < x₂ olduğuna göre,\n√x₁ + 3√x₂\n\nifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4√3 - 2",
+      "B) √3 - 4",
+      "C) 2√2 - 2",
+      "D) √2 + 4",
+      "E) 4√2 + 2"
+    ],
+    "cevap": "E) 4√2 + 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denklemi tam kareye tamamlayalım: x² - 6x + 9 = 8 ⇒ (x - 3)² = 8.\n2) Buradan x - 3 = ±2√2 ⇒ x = 3 ± 2√2 bulunur.\n3) x₁ < x₂ olduğundan x₁ = 3 - 2√2 ve x₂ = 3 + 2√2 olur.\n4) 3 ± 2√2 = (√2 ± 1)² olduğundan:\n   √x₁ = √(√2 - 1)² = √2 - 1 (√2 > 1 olduğu için)\n   √x₂ = √(√2 + 1)² = √2 + 1.\n5) İstenen ifade: √x₁ + 3√x₂ = (√2 - 1) + 3(√2 + 1) = 4√2 + 2 bulunur."
+  },
+  {
+    "id": "mat_20_3d_116",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "(3x - 2)² · (x² - x - 13) = 0\n\ndenkleminin tüm köklerinin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/3",
+      "B) 4/3",
+      "C) 5/3",
+      "D) 7/3",
+      "E) 10/3"
+    ],
+    "cevap": "D) 7/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk çarpan (3x - 2)² = 0 olduğundan x₁ = x₂ = 2/3 şeklinde çift katlı kök gelir.\n2) İkinci çarpan x² - x - 13 = 0 denkleminin diskriminantı Δ = (-1)² - 4·1·(-13) = 53 > 0 olduğundan iki farklı gerçek kökü (x₃ ve x₄) vardır.\n3) Bu iki kökün toplamı: x₃ + x₄ = -(-1)/1 = 1'dir.\n4) 4. dereceden denklemin tüm köklerinin toplamı (çift katlı kök iki kez sayılarak): x₁ + x₂ + x₃ + x₄ = 2/3 + 2/3 + 1 = 7/3 bulunur."
+  },
+  {
+    "id": "mat_20_3d_117",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "İki eksiğinin karesinin 5 eksiği, kendisinin 6 katına eşit olan sayıların toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 7",
+      "C) 8",
+      "D) 9",
+      "E) 10"
+    ],
+    "cevap": "E) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aranan sayıya x diyelim. Verilen ifadeyi denkleme dökelim:\n   (x - 2)² - 5 = 6x.\n2) Parantezi açıp düzenleyelim: x² - 4x + 4 - 5 = 6x ⇒ x² - 10x - 1 = 0.\n3) Diskriminant Δ = (-10)² - 4·1·(-1) = 104 > 0 olduğundan iki farklı gerçek kök vardır.\n4) Kökler toplamı: x₁ + x₂ = -(-10)/1 = 10 bulunur."
+  },
+  {
+    "id": "mat_20_3d_118",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Kolay",
+    "soru": "1. Denklem: 121x² - 242x - 363 = 0\n2. Denklem: 23x² + 23x - 138 = 0\n\nolduğuna göre, 1. denklemin büyük kökünün 2. denklemin küçük köküne oranı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -2",
+      "B) -1",
+      "C) 1/2",
+      "D) 1",
+      "E) 2"
+    ],
+    "cevap": "B) -1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1. denklemi 121 ile sadeleştirelim: x² - 2x - 3 = 0 ⇒ (x - 3)(x + 1) = 0.\n   Kökler -1 ve 3'tür; büyük kök = 3.\n2) 2. denklemi 23 ile sadeleştirelim: x² + x - 6 = 0 ⇒ (x + 3)(x - 2) = 0.\n   Kökler -3 ve 2'dir; küçük kök = -3.\n3) İstenen oran: 3 / (-3) = -1 bulunur."
+  },
+  {
+    "id": "mat_20_3d_119",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "-7/(x² - 3x - 10) + 1/3 = 1/(x + 2)\n\ndenklemini sağlayan x değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 7",
+      "B) 8",
+      "C) 9",
+      "D) 10",
+      "E) 11"
+    ],
+    "cevap": "B) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydadaki ifadeyi çarpanlarına ayıralım: x² - 3x - 10 = (x - 5)(x + 2). (x ≠ 5 ve x ≠ -2).\n2) Kesirli ifadeleri aynı tarafa toplayalım:\n   1/3 = 1/(x + 2) + 7/[(x - 5)(x + 2)].\n3) Payda eşitleyelim:\n   1/3 = [(x - 5) + 7]/[(x - 5)(x + 2)] = (x + 2)/[(x - 5)(x + 2)].\n4) x ≠ -2 olduğundan (x + 2) çarpanları sadeleşir:\n   1/3 = 1/(x - 5) ⇒ x - 5 = 3 ⇒ x = 8 bulunur."
+  },
+  {
+    "id": "mat_20_3d_120",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "2ax² - (3a + 2)x + 3 = 0\n\nikinci dereceden denkleminin sol kısmı çarpanlarına ayrıldığında çarpanlarından biri 3x - 1 olduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 5",
+      "C) 4",
+      "D) 3",
+      "E) 2"
+    ],
+    "cevap": "D) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çarpanlardan biri 3x - 1 ise, 3x - 1 = 0 ⇒ x = 1/3 değeri denklemin bir köküdür.\n2) Denklemde x = 1/3 yazalım:\n   2a·(1/3)² - (3a + 2)·(1/3) + 3 = 0\n   2a/9 - (3a + 2)/3 + 3 = 0.\n3) Tüm terimleri 9 ile çarpalım:\n   2a - 3(3a + 2) + 27 = 0 ⇒ 2a - 9a - 6 + 27 = 0 ⇒ -7a + 21 = 0.\n4) Buradan 7a = 21 ⇒ a = 3 bulunur."
+  },
+  {
+    "id": "mat_20_3d_121",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "3/(3 - x) + 2/(2 - x) + 4 = 0\n\ndenklemini sağlayan x değerlerinin çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 6",
+      "C) 8",
+      "D) 9",
+      "E) 12"
+    ],
+    "cevap": "D) 9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanımsızlık olmaması için x ≠ 3 ve x ≠ 2 olmalıdır.\n2) Tüm denklemi (3 - x)(2 - x) ile çarpalım:\n   3(2 - x) + 2(3 - x) + 4(3 - x)(2 - x) = 0.\n3) Parantezleri açalım:\n   6 - 3x + 6 - 2x + 4(6 - 5x + x²) = 0\n   12 - 5x + 24 - 20x + 4x² = 0\n   4x² - 25x + 36 = 0.\n4) Köklerin varlığını kontrol edelim: Δ = 625 - 576 = 49 > 0 ve kökler (4 ve 9/4) 2 ile 3'ten farklıdır.\n5) Kökler çarpımı: c/a = 36/4 = 9 bulunur."
+  },
+  {
+    "id": "mat_20_3d_122",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "(x - 1)/(2x - 3) = (x + 1)/(x + 4)\n\ndenklemini sağlayan x değerlerinin kareleri toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 18",
+      "C) 16",
+      "D) 15",
+      "E) 14"
+    ],
+    "cevap": "E) 14",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x ≠ 3/2 ve x ≠ -4 olmak üzere içler dışlar çarpımı yapalım:\n   (x - 1)(x + 4) = (x + 1)(2x - 3).\n2) İki tarafı açalım:\n   x² + 3x - 4 = 2x² - x - 3.\n3) Tüm terimleri sağ tarafa toplayalım:\n   x² - 4x + 1 = 0.\n4) Δ = 16 - 4 = 12 > 0 olduğundan iki gerçek kök vardır (x₁, x₂ ∉ {3/2, -4}).\n5) Kökler toplamı x₁ + x₂ = 4 ve çarpımı x₁·x₂ = 1'dir.\n6) Kareleri toplamı: x₁² + x₂² = (x₁ + x₂)² - 2x₁x₂ = 4² - 2·1 = 14 bulunur."
+  },
+  {
+    "id": "mat_20_3d_123",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "n bir gerçek sayı olmak üzere,\nx² - (2n + 1)x + n² + n - 6 = 0\n\nikinci dereceden denkleminin çözüm kümesi aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) {1, n - 2}",
+      "B) {1, n + 3}",
+      "C) {1 + n, 2 + n}",
+      "D) {n - 2, n + 3}",
+      "E) {-n - 3, 2 - n}"
+    ],
+    "cevap": "D) {n - 2, n + 3}",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sabit terimi çarpanlarına ayıralım: n² + n - 6 = (n + 3)(n - 2).\n2) Bu iki çarpanın toplamına bakalım: (n + 3) + (n - 2) = 2n + 1.\n3) x'in katsayısı -(2n + 1) olduğundan denklem şu şekilde çarpanlarına ayrılır:\n   [x - (n - 2)][x - (n + 3)] = 0.\n4) Buradan kökler n - 2 ve n + 3, çözüm kümesi ise {n - 2, n + 3} bulunur."
+  },
+  {
+    "id": "mat_20_3d_124",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Orta",
+    "soru": "(x - y)² - 4(x + y)² + x² - y² = 0\n\nolduğuna göre, (x - y)/(x + y) ifadesinin alabileceği değerlerin çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -1",
+      "B) -2",
+      "C) -3",
+      "D) -4",
+      "E) -5"
+    ],
+    "cevap": "D) -4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki kare farkını kullanalım: x² - y² = (x - y)(x + y).\n2) Denklemi düzenleyelim:\n   (x - y)² + (x - y)(x + y) - 4(x + y)² = 0.\n3) x + y ≠ 0 olduğundan tüm terimleri (x + y)²'ye bölelim ve (x - y)/(x + y) = t diyelim:\n   t² + t - 4 = 0.\n4) Δ = 1 - 4·1·(-4) = 17 > 0 olduğundan t'nin iki farklı gerçek değeri vardır.\n5) t'nin alabileceği değerlerin çarpımı: c/a = -4/1 = -4 bulunur."
+  },
+  {
+    "id": "mat_20_3d_125",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "20. İkinci Dereceden Denklemler",
+    "seviye": "Zor",
+    "soru": "x² - x - 4 = 0\n\ndenkleminin kökleri m ve n'dir.\n\nBuna göre,\n(m - 1) · (n - 2) · (m - 3) · (m + 2) · (n + 1) · m\n\nçarpımının sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -16",
+      "B) -8",
+      "C) 0",
+      "D) 8",
+      "E) 16"
+    ],
+    "cevap": "A) -16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) m ve n denklemin kökleri olduğundan denklemi sağlarlar:\n   m² - m - 4 = 0 ⇒ m² - m = 4\n   n² - n - 4 = 0 ⇒ n² - n = 4.\n2) Çarpımdaki terimleri ikişerli eşleştirelim:\n   • (m - 1) · m = m² - m = 4\n   • (n - 2) · (n + 1) = n² - n - 2 = 4 - 2 = 2\n   • (m - 3) · (m + 2) = m² - m - 6 = 4 - 6 = -2.\n3) Tüm sonuçları çarpalım: 4 · 2 · (-2) = -16 bulunur."
+  }
+]

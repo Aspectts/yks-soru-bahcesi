@@ -1,0 +1,109 @@
+/* YKS Soru Bahçesi Özel Stiller */
+
+:root {
+  --primary: #722F37;
+  --bg-main: #121212;
+  --card-bg: #1E1E1E;
+  --text-main: #E0E0E0;
+  --border-color: #333333;
+}
+
+html, body {
+  overflow-x: hidden;
+  overscroll-behavior-y: contain;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Mobil dokunma ve taşma optimizasyonu */
+button, a, select, input, label {
+  touch-action: manipulation;
+}
+
+input, select, textarea {
+  font-size: 16px;
+}
+
+#quizQuestionText, #quizOptions, #quizExplanationText {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Animasyonlar */
+.fade-in {
+  animation: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.pop-in {
+  animation: popIn 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+@keyframes popIn {
+  0% { transform: scale(0.92); opacity: 0; }
+  60% { transform: scale(1.03); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.pulse-glow {
+  animation: pulseGlow 2s infinite ease-in-out;
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.9; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.02); filter: drop-shadow(0 0 10px rgba(244, 63, 94, 0.4)); }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(150, 150, 150, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(150, 150, 150, 0.5);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Görsel Stilleri (Tema Uyumlu) */
+.question-img-dark {
+  filter: contrast(1.15) brightness(1.05) invert(1) hue-rotate(180deg);
+  mix-blend-mode: screen;
+}
+
+.question-img-light {
+  filter: contrast(1.05);
+  mix-blend-mode: multiply;
+}
+
+/* Confetti Canvas */
+#confettiCanvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 9999;
+}

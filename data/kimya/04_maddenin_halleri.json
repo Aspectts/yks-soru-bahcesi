@@ -1,0 +1,2076 @@
+[
+  {
+    "id": "kim_04_orb_001",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Maddenin üç fiziksel hali ile ilgili bilgiler verilmiştir.\nX: Maddenin en düzensiz halidir.\nY: Akışkan değildir.\nZ: Belirli bir hacmi vardır, ancak şekli yoktur.\nBuna göre X, Y ve Z fiziksel halleri aşağıdakilerden hangisinde doğru sınıflandırılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) X: Katı, Y: Sıvı, Z: Gaz",
+      "B) X: Katı, Y: Gaz, Z: Sıvı",
+      "C) X: Gaz, Y: Sıvı, Z: Katı",
+      "D) X: Gaz, Y: Katı, Z: Sıvı",
+      "E) X: Sıvı, Y: Katı, Z: Gaz"
+    ],
+    "cevap": "D) X: Gaz, Y: Katı, Z: Sıvı",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Maddenin üç temel fiziksel hali (katı, sıvı, gaz) arasında tanecikleri birbirinden en uzak ve en düzensiz olan hal gaz halidir. Bu nedenle X = Gaz'dır.\n2) Katılar yalnızca titreşim hareketi yapar ve yer değiştiremedikleri için akışkan değildir. Bu nedenle Y = Katı'dır.\n3) Sıvıların belirli bir hacmi vardır ancak konuldukları kabın şeklini aldıkları için belirli şekilleri yoktur. Bu nedenle Z = Sıvı'dır.\n4) Sırasıyla Gaz, Katı, Sıvı olduğundan doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_04_orb_002",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen özelliklerden hangisi katılara ait değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Maddenin en düzenli halidir.",
+      "B) Maddenin en yüksek enerjili halidir.",
+      "C) Belirli bir hacmi ve şekli vardır.",
+      "D) Tanecikleri titreşim hareketi yapar.",
+      "E) Akışkan değildir."
+    ],
+    "cevap": "B) Maddenin en yüksek enerjili halidir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Katıdan sıvıya, sıvıdan gaza ve gazdan plazmaya geçerken madde dışarıdan ısı (enerji) alır; yani maddenin enerjisi artar.\n2) Buna göre katı hali maddenin en düşük enerjili ve tanecikleri birbirine en yakın, en düzenli halidir.\n3) Belirli hacmi ve şekli vardır, tanecikleri sadece titreşim hareketi yapar ve akışkan değildir.\n4) \"En yüksek enerjili hali\" ifadesi katılara değil, gaz veya plazma haline aittir. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "kim_04_orb_003",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "0 °C'de kap içerisinde bulunan bir miktar buz oda sıcaklığında bir süre bekletildiğinde tamamen eriyor.\nBu olay ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Erime sırasında buz dışarıdan ısı alır.",
+      "B) Fiziksel bir değişim gerçekleşir.",
+      "C) Hacmi artar.",
+      "D) Düzensizlik artar.",
+      "E) Molekül yapısı korunur."
+    ],
+    "cevap": "C) Hacmi artar.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Buzun erimesi katıdan sıvıya geçiş (hal değişimi) olduğu için endotermiktir (dışarıdan ısı alır) ve fiziksel bir değişimdir.\n2) Fiziksel değişimlerde H₂O moleküllerinin yapısı bozulmaz, yalnızca katıdan sıvıya geçildiği için tanecikler arası düzensizlik artar.\n3) Su diğer birçok maddeden farklı olarak donarken hacmi artar, erirken hacmi azalır (buzun yoğunluğu sıvı sudan küçüktür).\n4) Bu yüzden erime sırasında hacmi artmaz, aksine azalır. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_04_orb_004",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Sıvılaştırılmış petrol gazı (LPG) ile ilgili,\nI. Doğal gazın sıvılaştırılması ile elde edilir.\nII. Propan ve bütandan oluşan bir karışımdır.\nIII. Yanıcı bir gazdır.\nifadelerinden hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. ifade yanlıştır: LPG ham petrolün rafinerilerde damıtılması (veya petrol yataklarından ayrıştırılması) sonucu elde edilir. Doğal gazın sıvılaştırılmasıyla elde edilen yakıt ise LNG'dir.\n2) II. ifade doğrudur: LPG yaklaşık %30 propan (C₃H₈) ve %70 bütan (C₄H₁₀) gazlarından oluşan bir karışımdır.\n3) III. ifade doğrudur: Araçlarda ve evlerde yakıt olarak kullanıldığı için yanıcı bir gazdır.\n4) Yanlış olan ifade yalnız I olduğu için doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "kim_04_orb_005",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Maddenin plazma haliyle ilgili,\nI. Nötr atomlar, iyonlar ve elektronların karışımıdır.\nII. Güneş, şimşek örnek olarak verilebilir.\nIII. Elektrik akımını iletmez.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Plazma (iyonize gaz); nötr atomlar, pozitif iyonlar ve serbest elektronların bir arada bulunduğu yüksek enerjili haldir (I doğru).\n2) Güneş, yıldızlar, şimşek, yıldırım ve mum alevi maddenin plazma haline örnektir (II doğru).\n3) İçerisinde serbest halde hareket eden elektronlar ve iyonlar bulunduğu için plazma hali elektrik akımını çok iyi iletir (III yanlış).\n4) Bu nedenle doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_04_orb_006",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Hava sıkıştırılarak soğutulduğunda sıvılaşır.\nSıvılaşan havanın ayrımsal damıtılması ile,\nI. Oksijen  II. Azot  III. Argon  IV. Doğal gaz\ngazlarından hangileri elde edilemez?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız IV",
+      "B) I ve II",
+      "C) II ve IV",
+      "D) I, III ve IV",
+      "E) II, III ve IV"
+    ],
+    "cevap": "A) Yalnız IV",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kuru havanın hacimce yaklaşık %78'i azot (N₂), %21'i oksijen (O₂) ve yaklaşık %0,9'u argon (Ar) gazından oluşur.\n2) Hava yüksek basınç altında soğutulup sıvılaştırıldıktan sonra kaynama noktası farkından yararlanılarak ayrımsal damıtma ile azot, oksijen ve argon bileşenlerine ayrılabilir.\n3) Doğal gaz ise yer altındaki fosil yataklarından çıkarılan, büyük kısmı metan (CH₄) olan bir gaz karışımıdır; havanın yapısında bulunmadığı için havadan elde edilemez.\n4) Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "kim_04_orb_007",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Petrol yataklarının üstünde biriken ve büyük bir kısmı metan (CH₄) olan doğal gaz (NG) kullanılacağı bölgeye taşınması sırasında sıvılaştırılarak LNG'ye dönüştürülür.\nBuna göre, doğal gaz ile ilgili;\nI. Düşük sıcaklıklara soğutularak sıvılaştırılması sağlanır.\nII. Hacmi küçüldüğü için taşınması kolaylaşır.\nIII. Sıvılaşma sonucu yanıcı özelliği kaybolur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Doğal gaz çok düşük sıcaklıklara (yaklaşık -162 °C) soğutularak sıvılaştırılır ve LNG (Sıvılaştırılmış Doğal Gaz) elde edilir (I doğru).\n2) Gaz halden sıvı hale geçildiğinde tanecikler birbirine çok yaklaştığı için hacim yüzlerce kat küçülür; bu sayede depolanması ve taşınması kolaylaşır (II doğru).\n3) Sıvılaştırma fiziksel bir hal değişimidir, maddenin kimyasal yapısı değişmez; bu nedenle yanıcı özelliği kaybolmaz (III yanlış).\n4) Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_04_orb_008",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "İtici gazlar ile ilgili,\nI. Sıkıştırılarak sıvılaştırılmış gazlardır.\nII. Sıvı halden gaz hale geçerken bir basınç oluştururlar.\nIII. İtici gaz olarak kullanılmış olan kloroflorokarbonlar (CFC) ozon tabakasına zarar verdikleri için yasaklanmıştır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İtici gazlar deodorant, sprey ve böcek ilacı kutularında yüksek basınç altında sıkıştırılarak sıvılaştırılmış halde bulunur (I doğru).\n2) Sprey valfine basıldığında basınç düşer, sıvı haldeki itici gaz hızla gaz hale geçerek genleşir ve oluşturduğu basınçla kutudaki sıvıyı dışarı püskürtür (II doğru).\n3) Eskiden itici gaz ve soğutucu akışkan olarak kullanılan kloroflorokarbonlar (CFC) atmosferdeki ozon tabakasını incelttiği için kullanımları yasaklanmıştır (III doğru).\n4) Üç ifade de doğru olduğundan cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_04_orb_009",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Bir gaz karışımı olan havanın sıvılaştırılabilmesi için,\nI. Düşük basınç\nII. Yüksek basınç\nIII. Düşük sıcaklık\nIV. Yüksek sıcaklık\nyukarıda verilen şartlardan hangileri sağlanmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve IV",
+      "B) II ve III",
+      "C) I ve III",
+      "D) II ve IV",
+      "E) Yalnız IV"
+    ],
+    "cevap": "B) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Gaz tanecikleri birbirinden çok uzakta ve hızlı hareket halindedir. Gazı sıvılaştırmak için tanecikleri birbirine yaklaştırmak ve hareket enerjilerini azaltmak gerekir.\n2) Yüksek basınç uygulanması gaz taneciklerini birbirine yaklaştırır (II doğru, I yanlış).\n3) Düşük sıcaklık ise taneciklerin kinetik enerjisini azaltarak yoğunlaşmayı kolaylaştırır (III doğru, IV yanlış).\n4) Dolayısıyla yüksek basınç ve düşük sıcaklık (II ve III) gereklidir. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "kim_04_orb_010",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Katı halde bulunan bir maddenin sıvılaşmadan gaz hale geçmesine ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Erime",
+      "B) Donma",
+      "C) Süblimleşme",
+      "D) Kırağılaşma",
+      "E) Yoğunlaşma"
+    ],
+    "cevap": "C) Süblimleşme",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Hal değişimlerini hatırlayalım: Katıdan sıvıya geçiş erime, sıvıdan katıya geçiş donma, gazdan sıvıya geçiş yoğunlaşmadır.\n2) Bir maddenin katı halden ara sıvı hale uğramadan doğrudan gaz hale geçmesine süblimleşme denir (örneğin naftalin ve kuru buz).\n3) Bunun tersi olan gazdan doğrudan katıya geçiş ise kırağılaşmadır.\n4) Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_04_orb_011",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Sıvılaştırılmış petrol gazı (LPG) ve sıvılaştırılmış doğal gaz (LNG) ile ilgili aşağıda verilen özelliklerden hangisi ortak değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Renksiz ve kokusuzdur.",
+      "B) Yakıt olarak kullanılır.",
+      "C) Sıkıştırıldığında hacmi küçülür.",
+      "D) Deniz yolundan tankerler ile taşınır.",
+      "E) Bileşiminde büyük oranda metan gazı vardır."
+    ],
+    "cevap": "E) Bileşiminde büyük oranda metan gazı vardır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Hem LPG hem de LNG doğal halinde renksiz ve kokusuzdur (güvenlik için sonradan kokulandırılırlar), yakıt olarak kullanılırlar, sıkıştırılıp sıvılaştırıldıklarında hacimleri küçülür ve deniz yolundan özel tankerlerle taşınabilirler.\n2) Ancak kimyasal bileşimleri farklıdır: LNG'nin bileşiminde büyük oranda metan (CH₄) gazı bulunurken, LPG büyük oranda propan (C₃H₈) ve bütan (C₄H₁₀) gazlarından oluşur.\n3) Bu nedenle E seçeneğindeki özellik ortak değildir. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_04_orb_012",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "I. Bulundukları kabın hacmini ve şeklini alırlar.\nII. Yüksek basınç altında sıkıştırılabilirler.\nIII. Boşlukta yayılırlar.\nYukarıdaki özelliklerden hangileri gazların genel özelliklerindendir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Gaz tanecikleri arasındaki boşluklar çok fazladır ve tanecikler serbestçe hareket eder.\n2) Bu nedenle gazların belirli şekil ve hacimleri yoktur; bulundukları kabın hacmini ve şeklini tamamen doldururlar (I doğru).\n3) Tanecikler arası boşluk çok olduğu için yüksek basınç uygulanarak sıkıştırılabilirler (II doğru).\n4) Gaz tanecikleri hızlı ve rastgele hareket ederek boşlukta ve diğer gazlar içinde her yöne yayılırlar (III doğru).\n5) Üç ifade de gazların genel özelliklerindendir; doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_013",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Gaz haldeki bir maddenin sıvılaşması ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yoğuşma olarak adlandırılır.",
+      "B) Maddenin hacmi artar.",
+      "C) Tanecikler arası çekim kuvvetleri artar.",
+      "D) Kütlesi korunur.",
+      "E) Molekül yapısı bozulmaz."
+    ],
+    "cevap": "B) Maddenin hacmi artar.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Gaz halden sıvı hale geçiş olayına yoğuşma (yoğunlaşma) denir (A doğru).\n2) Sıvılaşma sırasında tanecikler birbirine yaklaşır; bu yüzden tanecikler arası çekim kuvveti artar (C doğru) ve maddenin hacmi küçülür (B yanlış).\n3) Hal değişimi fiziksel bir olaydır; madde miktarı değişmediği için kütle korunur ve molekül yapısı bozulmaz (D ve E doğru).\n4) Yanlış olan ifade B şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_014",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Maddenin sıvı hâlden gaza, gaz hâlden sıvıya geçiş özelliğinden yararlanılarak günümüzdeki soğutucular yapılmıştır. Ortamdan ısı alarak buharlaşan ve ortam sıcaklığını düşüren maddelere soğutucu akışkanlar denir.\n\nSoğutucu akışkanlar,\nI. Mutfak tüplerinde\nII. Soğutma sistemlerinde\nIII. Otomobillerde hidrolik akışkan olarak\nalanlarından hangilerinde kullanılırlar?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Soğutucu akışkanlar, buzdolabı ve klima gibi soğutma sistemlerinde ortamdan ısı alarak soğutma sağlamak için kullanılır (II doğru).\n2) Mutfak tüplerinde yakıt olarak kullanılan LPG (sıvılaştırılmış petrol gazı), soğutma amacıyla kullanılmaz (I yanlış).\n3) Otomobillerdeki hidrolik sistemlerde ise sıkıştırılamayan sıvı yağlar kullanılır; soğutucu akışkanlar kullanılmaz (III yanlış).\n4) Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_015",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "I. Erime\nII. Süblimleşme\nIII. Donma\nIV. Buharlaşma\nV. Yoğuşma\nYukarıda verilen hal değişim olaylarının ısı alış-verişine göre sınıflandırılması nasıldır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Isı alan olaylar: I, II, IV | Isı veren olaylar: III, V",
+      "B) Isı alan olaylar: III, V | Isı veren olaylar: I, II, IV",
+      "C) Isı alan olaylar: I, III, IV | Isı veren olaylar: II, V",
+      "D) Isı alan olaylar: II, V | Isı veren olaylar: I, III, IV",
+      "E) Isı alan olaylar: I, II, III | Isı veren olaylar: IV, V"
+    ],
+    "cevap": "A) Isı alan olaylar: I, II, IV | Isı veren olaylar: III, V",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Katı → Sıvı → Gaz yönündeki geçişler daha düzensiz hale gidiş olduğu için ısı alarak (endotermik) gerçekleşir.\n2) Buna göre Erime (katı → sıvı), Süblimleşme (katı → gaz) ve Buharlaşma (sıvı → gaz) ısı alan olaylardır: I, II, IV.\n3) Tersi yöndeki Donma (sıvı → katı) ve Yoğuşma (gaz → sıvı) ise dışarıya ısı vererek (ekzotermik) gerçekleşir: III, V.\n4) Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_016",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Bir X maddesinin erime sıcaklığı 12°C ve kaynama sıcaklığı 56°C'dir.\nBuna göre X maddesi ile ilgili;\nI. 25°C'de akışkandır.\nII. 60°C'de gaz halde bulunur.\nIII. 0°C'den 20°C'ye ısıtılırsa katı halden gaz hale geçer.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Madde erime noktası (12°C) altında katı, 12°C ile 56°C arasında sıvı, kaynama noktası (56°C) üzerinde ise gaz haldedir.\n2) 25°C, 12°C ile 56°C arasında olduğundan X maddesi sıvı haldedir; sıvılar akışkandır (I doğru).\n3) 60°C > 56°C olduğu için madde gaz haldedir (II doğru).\n4) 0°C'de katı olan madde 20°C'ye ısıtıldığında sadece 12°C'deki erime noktasını geçer, yani katı halden sıvı hale geçer (III yanlış).\n5) Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_017",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen olaylardan hangisi gerçekleşirken dışarıya ısı veren fiziksel bir dönüşüm olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Odunun yanması",
+      "B) Buzun erimesi",
+      "C) Deniz sularının buharlaşması",
+      "D) İyotun süblimleşmesi",
+      "E) Kırağı oluşması"
+    ],
+    "cevap": "E) Kırağı oluşması",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Odunun yanması ısı verir ancak kimyasal bir değişimdir (A elenir).\n2) Buzun erimesi (katı → sıvı), deniz sularının buharlaşması (sıvı → gaz) ve iyotun süblimleşmesi (katı → gaz) fizikseldir fakat ısı alarak gerçekleşir (B, C, D elenir).\n3) Kırağı oluşması, havadaki su buharının (gaz) doğrudan buz kristallerine (katı) dönüşmesidir; bu olay hem fizikseldir hem de dışarıya ısı verir.\n4) Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_018",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Maddenin en düzenli hali ile ilgili;\nI. Gaz halidir.\nII. Akışkandır.\nIII. Sıkıştırılamaz.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Maddenin tanecikleri arasındaki boşluğun en az, çekim kuvvetinin en büyük olduğu en düzenli hali katı haldir (I yanlış).\n2) Katı haldeki tanecikler yalnızca titreşim hareketi yapar; öteleme hareketi yapamadıkları için akışkan değildirler (II yanlış).\n3) Tanecikler arasında neredeyse hiç boşluk bulunmadığından katılar sıkıştırılamaz (III doğru).\n4) Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_019",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Sıvılaştırılmış petrol gazı ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) LPG sembolü ile gösterilir.",
+      "B) Büyük oranda metan (CH₄) gazından oluşur.",
+      "C) Ham petrolden elde edilir.",
+      "D) Propan ve bütan gazlarının 3–4 atm basınç altında sıvılaştırılması ile elde edilir.",
+      "E) Kömüre göre daha çevreci bir yakıttır."
+    ],
+    "cevap": "B) Büyük oranda metan (CH₄) gazından oluşur.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sıvılaştırılmış petrol gazı İngilizce adının baş harfleriyle LPG olarak gösterilir ve ham petrolden elde edilir (A ve C doğru).\n2) LPG, propan ve bütan gazlarının yaklaşık 3–4 atm basınç altında sıvılaştırılmasıyla elde edilir ve kömür gibi katı yakıtlara göre daha çevrecidir (D ve E doğru).\n3) Büyük oranda metan (CH₄) gazından oluşan yakıt LPG değil, LNG'dir (sıvılaştırılmış doğal gaz) (B yanlış).\n4) Yanlış olan ifade B şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_020",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "1 atm dış basınç altında dengede bulunan su - buz karışımı için;\nI. Sıcaklığı 0 °C'dir.\nII. Homojen görünümlüdür.\nIII. Suyun ve buzun molekül formülleri aynıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Saf suyun 1 atm dış basınç altındaki normal donma ve erime noktası 0 °C'dir. Su ve buz birlikte dengede olduğuna göre sıcaklık tam 0 °C'dir (I doğru).\n2) Su sıvı, buz ise katı haldedir. Farklı fiziksel haller bir arada bulunduğu için karışım tek tip görünmez, heterojen görünümlüdür (II yanlış).\n3) Erime ve donma fiziksel olaylardır; maddenin kimyasal yapısı değişmez. Hem suyun hem de buzun molekül formülü H₂O'dur (III doğru).\nBu nedenle doğru cevap C) I ve III şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_021",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Gerçek gazlar düşük sıcaklıklarda sıkıştırıldığında ideallikten sapar ve sıvılaşabilir.\nBuna göre,\nI. Petrol gazından LPG eldesi\nII. Çakmak gazlarının sıkıştırılarak çakmaklara doldurulması\nIII. Buzdolabında soğutucu akışkanların kullanılması\nişlemlerinden hangileri gerçek gazların ideallikten sapmalarının bir sonucudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İdeal gazlarda tanecikler arası çekim kuvveti yok sayıldığı için ideal gazlar hiçbir koşulda sıvılaşmaz. Gerçek gazlar ise tanecikleri arasındaki çekim kuvvetleri nedeniyle düşük sıcaklık ve yüksek basınçta ideallikten saparak sıvılaşabilir.\n2) LPG (sıvılaştırılmış petrol gazı), petrol gazlarının basınç altında sıvılaştırılmasıyla elde edilir (I doğru).\n3) Çakmakların içindeki bütan/propan gazı sıkıştırılarak sıvı halde doldurulur (II doğru).\n4) Buzdolaplarındaki soğutucu akışkanlar da basınçla sıvılaşıp genleşerek buharlaşan gerçek gazlardır (III doğru).\nBu nedenle üç işlem de gerçek gazların ideallikten sapmasının sonucudur. Doğru cevap E) I, II ve III şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_022",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Saf bir sıvı gaz hale geçtiğinde,\nI. Taneciklerin potansiyel enerjisi artar.\nII. Tanecikler daha düzenli bir hale geçer.\nIII. Fiziksel bir olay gerçekleşir.\nyukarıdaki ifadelerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sıvıdan gaza geçiş (buharlaşma) dışarıdan ısı alan (endotermik) bir hal değişimidir. Alınan ısı tanecikler arasındaki çekimi yenmek için kullanıldığından tanecikler birbirinden uzaklaşır ve potansiyel enerji artar (I doğru).\n2) Gaz halinde tanecikler sıvıya göre çok daha serbest ve dağınıktır; yani düzenlilik azalır, düzensizlik artar (II yanlış).\n3) Hal değişimlerinde maddenin molekül yapısı değişmediği için olay fizikseldir (III doğru).\nBu nedenle doğru cevap D) I ve III şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_023",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "0 °C'de bulunan eşit kütledeki su ve buz için;\nI. Suyun potansiyel enerjisi, buzdan büyüktür.\nII. Suyun hacmi, buzun hacminden küçüktür.\nIII. Suyun özkütlesi, buzun özkütlesinden büyüktür.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 0 °C'deki buz eriyerek yine 0 °C'deki suya dönüşürken dışarıdan ısı alır. Sıcaklık değişmediği için bu ısı taneciklerin potansiyel enerjisini artırır; dolayısıyla suyun potansiyel enerjisi buzdan büyüktür (I doğru).\n2) Su donarken istisnai olarak hacmi artar. Bu yüzden aynı kütlede buzun hacmi sudan büyük, yani suyun hacmi buzun hacminden küçüktür (II doğru).\n3) Özkütle = kütle / hacim olduğundan, eşit kütlede hacmi küçük olan sıvı suyun özkütlesi buzdan büyüktür; bu sayede buz suyun üzerinde yüzer (III doğru).\nBu nedenle doğru cevap E) I, II ve III şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_024",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "X, Y ve Z bir maddenin katı, sıvı ve gaz halidir. X, Y ve Z halleri ile ilgili,\n• X ısı alarak Y'ye dönüşüyor.\n• Z'nin molar hacmi en büyüktür.\nbilgileri veriliyor.\nBuna göre maddenin katı, sıvı ve gaz halleri aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Katı: X, Sıvı: Y, Gaz: Z",
+      "B) Katı: X, Sıvı: Z, Gaz: Y",
+      "C) Katı: Y, Sıvı: X, Gaz: Z",
+      "D) Katı: Y, Sıvı: Z, Gaz: X",
+      "E) Katı: Z, Sıvı: X, Gaz: Y"
+    ],
+    "cevap": "A) Katı: X, Sıvı: Y, Gaz: Z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Maddenin aynı mol sayısında (molar) en fazla yer kaplayan, yani molar hacmi en büyük olan hali gaz halidir. Bu nedenle Z kesinlikle Gaz'dır.\n2) Geriye kalan X ve Y halleri katı ve sıvıdır. Katı hal ısı alarak (eriyerek) sıvı hale geçer. X ısı alarak Y'ye dönüştüğüne göre X = Katı, Y = Sıvı olmalıdır.\n3) Sıralama Katı: X, Sıvı: Y, Gaz: Z şeklindedir. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_025",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Soğutucu akışkan olarak kullanılacak gazlarla ilgili;\nI. Kaynama noktası yüksek olmalıdır.\nII. Kritik sıcaklığı düşük olmalıdır.\nIII. Uygun basınçta sıvılaşabilmelidir.\nverilen bilgilerden hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Soğutucu akışkanlar, buharlaşırken ortamdan ısı alarak soğutma sağlar. Kolayca buharlaşabilmeleri için kaynama noktalarının düşük olması gerekir; yüksek olması yanlıştır (I yanlış).\n2) Bir gazın oda koşullarında veya çalışma sıcaklığında basınç uygulanarak sıvılaştırılabilmesi için kritik sıcaklığının yüksek olması gerekir (II yanlış).\n3) Soğutma çevriminde gazın tekrar sıvı hale döndürülebilmesi için uygun basınçta sıvılaşabilmesi şarttır (III doğru).\nSoru yanlış olanları sorduğu için doğru cevap C) I ve II şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_026",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Soğutucu akışkanlarla ilgili,\nI. Buzdolabı, derin dondurucu ve klima gibi soğutucularda kullanılır.\nII. Kullandıkları sistemde kapalı devrede dolaşırlar.\nIII. Yoğunlaşırken ortamdan ısı alarak sıcaklığı düşürürler.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Soğutucu akışkanlar buzdolabı, derin dondurucu ve klima gibi soğutma sistemlerinde kullanılır (I doğru).\n2) Bu cihazların içinde dışarıya kaçmadan kapalı bir boru devresinde sürekli sıvılaşıp buharlaşarak dolaşırlar (II doğru).\n3) Ortamdan ısı alarak soğutmayı yoğunlaşırken değil, buharlaşırken yaparlar; yoğunlaşma (yoğuşma) dışarıya ısı veren (ekzotermik) bir olaydır (III yanlış).\nBu nedenle doğru cevap D) I ve II şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_027",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "I. Gazlar yüksek basınç, düşük sıcaklıkta sıvılaştırılabilirler.\nII. LPG propan–bütan gaz karışımıdır.\nIII. LNG yüksek oranda metan gazı içermektedir.\nYukarıda verilen bilgilerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Gerçek gaz tanecikleri düşük sıcaklıkta yavaşlar ve yüksek basınçta birbirine yaklaşarak sıvılaşabilir (I doğru).\n2) LPG (Sıvılaştırılmış Petrol Gazı) başlıca propan (C₃H₈) ve bütan (C₄H₁₀) gazlarının karışımıdır (II doğru).\n3) LNG (Sıvılaştırılmış Doğal Gaz) doğalgazın soğutulup sıvılaştırılmış halidir ve büyük oranda (%90'ın üzerinde) metan (CH₄) gazı içerir (III doğru).\nBu nedenle doğru cevap E) I, II ve III şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_028",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Amorf yapıdaki katılarla ilgili,\nI. Belirli bir kristal yapıya sahip değillerdir.\nII. Belirli erime sıcaklıkları vardır.\nIII. Tanecikler düzenli istiflenmiştir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Katılar tanecik düzenine göre kristal katılar ve amorf (şekilsiz) katılar olmak üzere ikiye ayrılır.\n2) Amorf katılarda (cam, plastik, tereyağı gibi) tanecikler gelişigüzel ve düzensiz istiflenmiştir; bu nedenle belirli bir kristal yapıya sahip değillerdir (I doğru, III yanlış).\n3) Amorf katıların sabit bir erime noktaları yoktur; ısıtıldıklarında belirli bir sıcaklık aralığında yumuşayarak (camsı geçiş sıcaklığı) akışkan hale geçerler (II yanlış).\n4) Bu durumda yalnız I doğrudur."
+  },
+  {
+    "id": "kim_04_orb_029",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Katılar ile ilgili,\nI. Kristal katılar, düzenli bir kristal yapıya sahiptir.\nII. Kristal örgüyü temsil eden en küçük parçaya birim hücre denir.\nIII. Amorf katılar ısıtıldığında geniş bir sıcaklık aralığında yumuşayarak akışkan hale gelir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) I ve II",
+      "C) II ve III",
+      "D) Yalnız III",
+      "E) Yalnız II"
+    ],
+    "cevap": "A) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kristal katılarda tanecikler belirli bir geometrik düzene göre istiflenmiştir; yani düzenli kristal yapıya sahiptirler (I doğru).\n2) Kristal yapının tüm özelliklerini taşıyan ve tekrarlanarak bütünü oluşturan en küçük yapı birimine birim hücre denir (II doğru).\n3) Amorf katıların belirli ve keskin bir erime noktası yoktur; ısıtıldıklarında geniş bir sıcaklık aralığında yavaş yavaş yumuşayıp akışkanlık kazanırlar (III doğru).\n4) Tüm ifadeler doğru olduğundan cevap I, II ve III'tür."
+  },
+  {
+    "id": "kim_04_orb_030",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki katı örneklerinden hangisinin türü yanlış verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Buz - Moleküler katı",
+      "B) CO₂ - Ağ örgülü kovalent katı",
+      "C) I₂ - Moleküler katı",
+      "D) PVC - Amorf katı",
+      "E) Cr - Metalik katı"
+    ],
+    "cevap": "B) CO₂ - Ağ örgülü kovalent katı",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Buz (H₂O) ve iyot (I₂), molekülleri arasında zayıf etkileşimler bulunan moleküler katılardır (A ve C doğru).\n2) PVC (polivinil klorür) bir plastik türüdür ve tanecikleri düzensiz dizildiği için amorf katıdır (D doğru).\n3) Krom (Cr) bir metal olduğundan metalik katı sınıfındadır (E doğru).\n4) Kuru buz olarak bilinen katı CO₂ ise kovalent bağlı moleküllerden oluşur ve molekülleri arasında London kuvvetleri bulunur; bu nedenle ağ örgülü kovalent katı değil, moleküler katıdır (B yanlış)."
+  },
+  {
+    "id": "kim_04_orb_031",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Bir katı ile ilgili,\n- Yüksek bir erime noktasına sahiptir.\n- Katı halde elektrik akımını iletir.\nbilgileri veriliyor.\nBuna göre, bu katı aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sofra tuzu",
+      "B) Toz şeker",
+      "C) Elmas",
+      "D) Bakır tel",
+      "E) İyot"
+    ],
+    "cevap": "D) Bakır tel",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Katı halde elektrik akımını ileten katılar serbest değerlik elektronları sayesinde metalik katılardır (grafit hariç).\n2) Seçenekleri inceleyelim: Sofra tuzu (NaCl) iyonik katıdır, katı halde elektriği iletmez. Toz şeker ve iyot (I₂) moleküler katıdır, erime noktaları düşüktür ve elektriği iletmezler. Elmas ağ örgülü kovalent katıdır, erime noktası çok yüksektir ancak elektriği iletmez.\n3) Bakır tel ise metalik katıdır; hem erime noktası yüksektir hem de katı halde elektriği iyi iletir."
+  },
+  {
+    "id": "kim_04_orb_032",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilenlerden hangisi moleküler kristal yapıda bir katıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) SiO₂",
+      "B) AlN",
+      "C) B₄C",
+      "D) C₁₁H₂₂O₁₁",
+      "E) MgSO₄"
+    ],
+    "cevap": "D) C₁₁H₂₂O₁₁",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Moleküler katılar, ametal atomlarının kovalent bağlarla oluşturduğu bağımsız moleküllerin zayıf etkileşimlerle bir arada tutulmasıyla oluşur.\n2) SiO₂ (kuvars), AlN (alüminyum nitrür) ve B₄C (bor karbür) atomların üç boyutlu kovalent bağ ağıyla bağlandığı ağ örgülü kovalent katılardır.\n3) MgSO₄ ise Mg²⁺ ve SO₄²⁻ iyonlarından oluşan iyonik bir katıdır.\n4) C₁₁H₂₂O₁₁ yalnızca ametallerden (C, H, O) oluşan moleküler yapılı bir bileşiktir ve moleküler kristal katı örneğidir."
+  },
+  {
+    "id": "kim_04_orb_033",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Bir katı ile ilgili;\n- Erime noktası yüksektir.\n- Katı halde elektriği iletmez.\n- Erimiş halde elektriği iletir.\nbilgileri veriliyor.\nBuna göre, bu katı aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) İyot",
+      "B) Toz şeker",
+      "C) Elmas",
+      "D) Sofra tuzu",
+      "E) Kurşun metali"
+    ],
+    "cevap": "D) Sofra tuzu",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Katı halde iyonları sabit olduğu için elektriği iletmeyen, ancak eritildiğinde (sıvı halde) iyonları serbest hareket edebildiği için elektriği ileten ve yüksek erime noktasına sahip katılar iyonik katılardır.\n2) İyot ve toz şeker moleküler katıdır; erime noktaları düşüktür ve erimiş halde elektriği iletmezler.\n3) Elmas kovalent katıdır; elektriği iletmez.\n4) Kurşun metali metalik katıdır; katı halde de elektriği iletir.\n5) Sofra tuzu (NaCl) iyonik kristal yapılıdır ve verilen tüm özelliklere uyar."
+  },
+  {
+    "id": "kim_04_orb_034",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "I. Demir\nII. Sofra tuzu\nIII. Elmas\nYukarıda verilen maddelerden hangileri kristal yapılı katıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kristal katılar dört sınıfa ayrılır: İyonik, moleküler, kovalent (ağ örgülü) ve metalik katılar.\n2) Demir (Fe) bir metaldir ve metalik kristal katıdır (I doğru).\n3) Sofra tuzu (NaCl) zıt yüklü iyonlardan oluşan iyonik kristal katıdır (II doğru).\n4) Elmas (C) karbon atomlarının kovalent bağlarla bağlandığı ağ örgülü kovalent kristal katıdır (III doğru).\n5) Üç madde de düzenli kristal yapıya sahip olduğu için cevap I, II ve III'tür."
+  },
+  {
+    "id": "kim_04_orb_035",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Oda koşullarında CaCO₃ ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kireç taşı olarak adlandırılır.",
+      "B) İyonik kristal yapıda bir katıdır.",
+      "C) Erime noktası yüksektir.",
+      "D) Tel ve levha haline getirilebilir.",
+      "E) Üç tür elementten oluşur."
+    ],
+    "cevap": "D) Tel ve levha haline getirilebilir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) CaCO₃ (kalsiyum karbonat), yaygın adıyla kireç taşıdır ve Ca²⁺ katyonu ile CO₃²⁻ anyonundan oluşan iyonik kristal yapılı bir katıdır (A ve B doğru).\n2) İyonik bağlar güçlü etkileşimler olduğu için iyonik katıların erime noktası yüksektir (C doğru).\n3) Formülünde kalsiyum (Ca), karbon (C) ve oksijen (O) olmak üzere üç farklı tür element bulunur (E doğru).\n4) İyonik katılar sert ve kırılgandır; üzerine kuvvet uygulandığında aynı yüklü iyonlar yan yana gelip birbirini iterek kırılırlar, yani metaller gibi tel ve levha haline getirilemezler (D yanlış)."
+  },
+  {
+    "id": "kim_04_orb_036",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Sıvılara ait,\nI. Belirli hacimleri vardır.\nII. Tanecikleri birbirleri üzerinde kayarak hareket edebilir.\nIII. Akışkandırlar.\nözelliklerinden hangileri katılarla ortaktır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Katılar ve sıvılar sıkıştırılamaz (ihmal edilebilir düzeydedir) ve her ikisinin de belirli bir hacmi vardır; bu nedenle I. öncül ortaktır.\n2) Sıvı tanecikleri titreşim hareketinin yanında öteleme (birbirleri üzerinden kayma) hareketi de yapabilir, bu yüzden akışkandırlar. Katı tanecikleri ise yalnızca bulundukları yerde titreşim hareketi yapar ve akışkan değildir.\n3) Bu nedenle II. ve III. özellikler katılarla ortak değildir. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_037",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Aşağıdakilerden hangisi sıvıların kaynama noktasına etki eden faktörlerden biri değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sıvının cinsi",
+      "B) Sıvı üzerindeki basınç",
+      "C) Sıvının saflığı",
+      "D) Sıvının kütlesi",
+      "E) Sıvı molekülleri arası çekim kuvveti"
+    ],
+    "cevap": "D) Sıvının kütlesi",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kaynama noktası, sıvının buhar basıncının dış basınca eşit olduğu sıcaklıktır ve ayırt edici bir özelliktir.\n2) Sıvının cinsi (moleküller arası çekim kuvveti), sıvı üzerindeki dış basınç ve sıvı içinde çözünen yabancı maddeler (saflık) kaynama noktasını değiştirir.\n3) Sıvının kütlesi (miktarı) madde miktarına bağlıdır; örneğin 100 g saf su da 1 kg saf su da 1 atm basınçta 100 °C'ta kaynar, sadece kaynama süresi değişir. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_038",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Saf bir sıvının kaynama noktası,\nI. Dış basınç\nII. Isıtıcı şiddeti\nIII. Kütle\nniceliklerinden hangilerinin artmasıyla artar?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kaynama, sıvının buhar basıncı dış basınca eşitlendiğinde gerçekleşir. Dış basınç artarsa sıvının buhar basıncının bu değere ulaşması için daha yüksek sıcaklığa çıkılması gerekir; yani kaynama noktası artar.\n2) Isıtıcı şiddetinin veya sıvı kütlesinin artması yalnızca kaynamaya başlama süresini etkiler, saf sıvının kaynama sıcaklığını değiştirmez.\n3) Bu nedenle kaynama noktasını artıran yalnız I. öncüldür. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_039",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Sabit basınç altında kaynayan saf bir sıvıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sıcaklığı sabittir.",
+      "B) Sıvının buhar basıncı dış basınca eşittir.",
+      "C) Yalnızca sıvının yüzeyinde gerçekleşir.",
+      "D) Sıvının kinetik enerjisi sabittir.",
+      "E) Moleküller arası zayıf etkileşimler kopar."
+    ],
+    "cevap": "C) Yalnızca sıvının yüzeyinde gerçekleşir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sabit basınç altında saf bir sıvı kaynarken hâl değişimi süresince sıcaklığı sabit kalır (A doğru). Sıcaklık sabit olduğu için ortalama kinetik enerji de sabittir (D doğru).\n2) Kaynama anında sıvının buhar basıncı dış basınca eşittir (B doğru) ve sıvı taneciklerini bir arada tutan moleküller arası zayıf etkileşimler koparak gaz fazına geçilir (E doğru).\n3) Yalnızca sıvı yüzeyinde gerçekleşen olay buharlaşmadır; kaynama ise sıvının her yerinde gerçekleşir. Bu yüzden C şıkkı yanlıştır."
+  },
+  {
+    "id": "kim_04_orb_040",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Sıvılara ait,\nI. Viskozite\nII. Buhar basıncı\nIII. Kaynama noktası\nyukarıda verilen özelliklerden hangileri moleküller arası etkileşimler ile ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Viskozite (akmaya karşı direnç): Moleküller arası çekim kuvveti arttıkça taneciklerin birbiri üzerinden kayması zorlaşır, bu yüzden viskozite artar (I doğru).\n2) Buhar basıncı: Moleküller arası çekim kuvveti arttıkça sıvı taneciklerinin buhar fazına geçmesi zorlaşır, bu yüzden aynı sıcaklıkta buhar basıncı azalır (II doğru).\n3) Kaynama noktası: Moleküller arası çekim kuvveti arttıkça sıvıyı kaynatmak için gereken enerji artar, yani kaynama noktası yükselir (III doğru).\n4) Dolayısıyla üç özellik de moleküller arası etkileşimlerle doğrudan ilgilidir. Doğru cevap E'dir."
+  },
+  {
+    "id": "kim_04_orb_041",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Bir cam balona sabit sıcaklıkta bir miktar saf su koyularak ağzı mantar tıpa ile kapatılıyor. Zamanla balonda bulunan sıvı seviyesinin azaldığı gözleniyor.\n\nYapılan bu deneyle ilgili,\nI. Zamanla bir miktar sıvı buharlaşmıştır.\nII. Sabit sıcaklıkta bir süre beklenirse sıvı seviyesinin sabit kaldığı gözlenir.\nIII. Deneyde, aynı şartlar altında aynı miktarda tuzlu su ile yapılırsa sıvı seviyesi daha fazla azalır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kapalı kapta sıvı seviyesinin azalması, su moleküllerinin bir kısmının buhar fazına geçtiğini (buharlaştığını) gösterir (I doğru).\n2) Ağzı kapalı olan sistemde bir süre sonra buharlaşma hızı yoğuşma hızına eşitlenir ve sıvı-buhar dengesi kurulur; bu aşamadan sonra sıvı seviyesi artık değişmez, sabit kalır (II doğru).\n3) Suya tuz gibi uçucu olmayan bir katı eklendiğinde moleküller arası etkileşim artar ve buhar basıncı düşer. Bu nedenle aynı şartlarda tuzlu sudan daha az buhar oluşur ve sıvı seviyesi saf suya göre daha az azalır (III yanlış).\n4) Doğru cevap D'dir."
+  },
+  {
+    "id": "kim_04_orb_042",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Viskozite ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Bir akışkanın akmaya karşı gösterdiği dirençtir.",
+      "B) Mol kütlesi ve molekül şekli viskoziteyi etkiler.",
+      "C) Viskozite ile akıcılık doğru orantılıdır.",
+      "D) Balın viskozitesi, sütün viskozitesinden büyüktür.",
+      "E) Viskozite ile moleküller arası çekim kuvvetlerinin büyüklüğü doğru orantılıdır."
+    ],
+    "cevap": "C) Viskozite ile akıcılık doğru orantılıdır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Viskozite, bir sıvının akmaya karşı gösterdiği dirençtir; bu direnç arttıkça sıvı daha yavaş akar, yani akıcılığı azalır.\n2) Bu nedenle viskozite ile akıcılık doğru orantılı değil, ters orantılıdır (C yanlış).\n3) Diğer seçeneklerde belirtildiği gibi moleküller arası çekim kuvveti, mol kütlesi ve molekül şekli viskoziteyi etkiler; çekim kuvveti büyüdükçe viskozite artar ve bal sütten daha yoğun dirençli olduğu için viskozitesi daha büyüktür. Doğru cevap C'dir."
+  },
+  {
+    "id": "kim_04_orb_043",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Sıvıların buhar basıncı ile ilgili, aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sıcaklık arttıkça buhar basıncı artar.",
+      "B) Sıvının yüzey alanı büyüdüğünde buhar basıncı artar.",
+      "C) Sıvının miktarına bağlı değildir.",
+      "D) Saf bir sıvıda uçucu olmayan bir katı çözünürse buhar basıncı düşer.",
+      "E) Moleküller arası çekim kuvveti küçük olan sıvıların buhar basıncı fazladır."
+    ],
+    "cevap": "B) Sıvının yüzey alanı büyüdüğünde buhar basıncı artar.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir sıvının denge buhar basıncı yalnızca üç temel etkene bağlıdır: sıvının cinsi (moleküller arası çekim kuvveti), sıcaklığı ve saflığı (içinde çözünmüş madde olup olmaması).\n2) Sıvının yüzey alanının artması birim zamanda buharlaşan tanecik sayısını (buharlaşma hızını) artırır ancak denge anındaki buhar basıncını değiştirmez (B yanlış).\n3) Sıcaklık artışı (A), sıvı miktarından bağımsızlık (C), uçucu olmayan katı çözünmesiyle buhar basıncının düşmesi (D) ve çekim kuvveti küçük sıvıların kolay buharlaşıp yüksek buhar basıncı oluşturması (E) doğrudur. Doğru cevap B'dir."
+  },
+  {
+    "id": "kim_04_orb_044",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Bir sıvının akmaya karşı gösterdiği dirence viskozite denir.\n\nAşağıdaki maddelerden hangisinin oda sıcaklığında viskozitesi en yüksektir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Su",
+      "B) Zeytinyağı",
+      "C) Kolonya",
+      "D) Süzme bal",
+      "E) Süt"
+    ],
+    "cevap": "D) Süzme bal",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Viskozite, sıvı taneciklerinin birbirine tutunması nedeniyle sıvının akmaya karşı gösterdiği dirençtir; akışkanlık azaldıkça viskozite artar.\n2) Aynı sıcaklıkta (oda sıcaklığı) su, kolonya ve süt oldukça hızlı akar, yani viskoziteleri düşüktür.\n3) Zeytinyağı suya göre daha yavaş aksa da, süzme bal tanecikleri arasındaki çok güçlü çekim kuvvetleri nedeniyle en yavaş akan (akmaya karşı en çok direnç gösteren) sıvıdır.\n4) Bu nedenle oda sıcaklığında viskozitesi en yüksek olan madde süzme baldır."
+  },
+  {
+    "id": "kim_04_orb_045",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "İki özdeş kabın birine 200 mL, diğerine 300 mL su koyarak madde miktarının kaynama süresine etkisini araştırmak isteyen bir öğrencinin yapması gereken deney aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) İçerisinde fazla su olan kabın ısıtıcısını daha fazla açarak kaynama sürelerini kaydetme",
+      "B) Kapları özdeş ısıtıcılarla ısıtarak kaynama sürelerini kaydetme",
+      "C) Kapları özdeş ısıtıcılarla ısıtarak kaynama sıcaklıklarını belirleme",
+      "D) Kaplardaki su miktarını önce eşitleyip sonra ısıtıcılardan birini daha fazla açarak kaynama süresini kaydetme",
+      "E) 200 mL su içeren kaba bir miktar tuz ilave ederek kaynama sıcaklıklarını belirleme"
+    ],
+    "cevap": "B) Kapları özdeş ısıtıcılarla ısıtarak kaynama sürelerini kaydetme",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kontrollü bir deneyde yalnızca araştırılmak istenen değişken (bağımsız değişken) farklı tutulur, diğer tüm koşullar sabitlenir.\n2) Öğrenci madde miktarının kaynama süresine etkisini araştırmak istediği için kaplardaki su miktarları (200 mL ve 300 mL) farklı kalmalı, ısıtıcı gücü ve ortam şartları ise aynı olmalıdır.\n3) Ölçülmesi gereken sonuç (bağımlı değişken) ise kaynama süresidir.\n4) Bu yüzden kapları özdeş ısıtıcılarla ısıtarak kaynama sürelerini kaydetmesi gerekir."
+  },
+  {
+    "id": "kim_04_orb_046",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Sıcaklığı arttırılan bir sıvının;\nI. Kütlesi\nII. Viskozitesi\nIII. Buhar basıncı\nniceliklerinden hangileri artar?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sıvının sıcaklığı arttırıldığında taneciklerin ortalama kinetik enerjisi ve hareketliliği artar.\n2) Kütlesi (I) sıcaklık artışıyla artmaz (kapalı kapta sabit kalır, açık kapta buharlaşmayla azalabilir).\n3) Tanecikler arası çekim etkisi zayıflayıp akışkanlık arttığı için viskozite (II) azalır.\n4) Birim zamanda buharlaşan molekül sayısı arttığı için sıvının denge buhar basıncı (III) artar.\n5) Sonuç olarak yalnızca III artar."
+  },
+  {
+    "id": "kim_04_orb_047",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Ağzı açık kapta bulunan bir miktar X sıvısının sıcaklığı arttırılarak 50 °C'ye getiriliyor.\nBuna göre,\nI. Buhar basıncı\nII. Buharlaşma hızı\nIII. Sıvı moleküllerinin sayısı\nIV. Kaynama sıcaklığı\nniceliklerinden hangilerinde artma olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız IV",
+      "B) I ve II",
+      "C) III ve IV",
+      "D) I, II ve IV",
+      "E) I, III ve IV"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sıvının sıcaklığı arttıkça buharlaşabilen molekül oranı yükselir; dolayısıyla buhar basıncı (I) ve buharlaşma hızı (II) artar.\n2) Kap ağzı açık olduğu için buharlaşan moleküller ortamdan uzaklaşır; bu nedenle kaptaki sıvı moleküllerinin sayısı (III) zamanla azalır.\n3) Kaynama sıcaklığı (IV) sıvının cinsine, saflığına ve dış basınca bağlıdır; sıvıyı ısıtmak kaynama noktasını değiştirmez.\n4) Dolayısıyla artan nicelikler I ve II'dir."
+  },
+  {
+    "id": "kim_04_orb_048",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Bağıl nem ve hissedilen sıcaklık ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yaz aylarında bağıl nem daha fazladır.",
+      "B) Bağıl nem en fazla % 100 olur ve doygunluğa ulaşır.",
+      "C) Doygunluğu aşan havadaki nem yoğunlaşarak yağmura dönüşür.",
+      "D) Bağıl nem arttıkça hissedilen sıcaklık azalır.",
+      "E) Hissedilen sıcaklık rüzgar ve bağıl neme bağlıdır."
+    ],
+    "cevap": "D) Bağıl nem arttıkça hissedilen sıcaklık azalır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bağıl nem, havadaki su buharı miktarının o sıcaklıkta havanın taşıyabileceği en fazla su buharı miktarına oranıdır ve en fazla % 100 değerini alabilir; bu sınır aşılınca su buharı yoğunlaşarak yağışa dönüşür.\n2) Hissedilen sıcaklık; gerçek sıcaklığın yanında rüzgar ve bağıl nem gibi etkenlere bağlıdır.\n3) Havadaki bağıl nem arttığında vücuttan terin buharlaşması zorlaşır ve vücut yeterince serinleyemez; bu nedenle hissedilen sıcaklık azalmaz, aksine artar.\n4) Dolayısıyla D seçeneğindeki ifade yanlıştır."
+  },
+  {
+    "id": "kim_04_orb_049",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilenlerden hangisi maddenin sıvı halinin özellikleri arasında yer almaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Akışkandır.",
+      "B) Belirli bir şekli yoktur.",
+      "C) Belirli bir hacmi vardır.",
+      "D) Tanecikleri titreşim ve öteleme hareketi yapar.",
+      "E) Tanecikleri belirli bir düzene göre istiflenmiştir."
+    ],
+    "cevap": "E) Tanecikleri belirli bir düzene göre istiflenmiştir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sıvılar akışkandır, belirli bir hacimleri vardır ancak konuldukları kabın şeklini aldıkları için belirli bir şekilleri yoktur.\n2) Sıvı tanecikleri birbiri üzerinden kayabildiği için titreşim ve öteleme (ve dönme) hareketi yapar.\n3) Taneciklerin belirli bir geometrik düzene göre istiflenmesi kristal katılara özgü bir özelliktir; sıvı tanecikleri düzensiz dizilmiştir.\n4) Bu nedenle E seçeneği sıvıların özelliği değildir."
+  },
+  {
+    "id": "kim_04_orb_050",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Buharlaşma endotermik bir olaydır.\nBuna göre;\nI. Denizden çıkan bir insanın üşümesi\nII. Elimize kolonya döktüğümüzde serinlik hissi vermesi\nIII. Kesilmiş karpuzun soğuması\nolaylarından hangileri bu durumla ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) I ve II",
+      "C) Yalnız II",
+      "D) II ve III",
+      "E) I ve III"
+    ],
+    "cevap": "A) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Buharlaşma endotermik (ısı alan) bir olaydır; buharlaşan sıvı gereken ısıyı temas ettiği ortamdan alır ve ortamı soğutur.\n2) Denizden çıkan insanın vücudundaki su (I) ve elimize dökülen kolonya (II) buharlaşırken vücuttan ısı alır; bu da üşüme ve serinlik hissi oluşturur.\n3) Kesilmiş karpuzun yüzeyindeki su buharlaşırken ısıyı karpuzdan çektiği için karpuz soğur (III).\n4) Üç olay da buharlaşmanın endotermik olmasıyla ilgilidir."
+  },
+  {
+    "id": "kim_04_orb_051",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Yüzey alanları sırası ile 2s, 3s ve s olan I, II ve III numaralı kaplardaki aynı tür saf sıvıların aynı sıcaklıkta birim zamandaki buharlaşma hızlarının karşılaştırılması aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) II > I > III",
+      "B) III > I > II",
+      "C) I = II = III",
+      "D) I > II > III",
+      "E) III > II > I"
+    ],
+    "cevap": "A) II > I > III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Buharlaşma yalnızca sıvının açık yüzeyinde gerçekleşen bir olaydır.\n2) Aynı tür ve aynı sıcaklıktaki saf sıvılarda sıvının yüzey alanı arttıkça birim zamanda buharlaşan molekül sayısı, yani buharlaşma hızı artar.\n3) Kapların yüzey alanları II (3s) > I (2s) > III (s) şeklindedir.\n4) Dolayısıyla birim zamandaki buharlaşma hızları da II > I > III olarak sıralanır."
+  },
+  {
+    "id": "kim_04_orb_052",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Tüp gazı olarak da bilinen LPG ile ilgili,\nI. Hacimce propan yüzdesi fazladır.\nII. Kaynağı fosil yakıtlar olan yakıt türlerinden birisidir.\nIII. Renksiz ve kokusuzdur.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) LPG (Sıvılaştırılmış Petrol Gazı), yaklaşık %70 bütan ve %30 propan gazlarından oluşan bir karışımdır. Bütan oranı propandan fazla olduğu için I. ifade yanlıştır.\n2) Ham petrolün damıtılması ve doğal gaz kaynaklarından elde edildiği için fosil yakıt kökenlidir; II. ifade doğrudur.\n3) LPG doğal hâlinde renksiz ve kokusuz bir gazdır (sızıntıların fark edilebilmesi için kullanım öncesinde içine koku verici madde eklenir); III. ifade doğrudur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_053",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Cam hakkında aşağıdaki bilgilerden hangisi bu maddenin amorf katı olduğunu gösterir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yapısında büyük oranda SiO₂ bulunması.",
+      "B) Elektrik akımını iletmemesi.",
+      "C) Şeffaf yapıda olması.",
+      "D) Isıtıldığında erimeden yumuşaması.",
+      "E) Sert ve sıkıştırılamaz olması."
+    ],
+    "cevap": "D) Isıtıldığında erimeden yumuşaması.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Katılar tanecik düzenine göre kristal katılar (düzenli) ve amorf katılar (düzensiz) olmak üzere ikiye ayrılır.\n2) Kristal katıların belirli ve sabit bir erime noktası varken, amorf katılarda tanecikler rastgele dizildiği için sabit bir erime noktası yoktur.\n3) Amorf katılar ısıtıldıklarında camsı geçiş sıcaklığı adı verilen bir sıcaklık aralığında erimeden yumuşayıp akışkanlık kazanırlar.\n4) Yapısında SiO₂ bulunması, yalıtkanlık, şeffaflık veya sertlik kristal katılarda (örneğin kuvars kristalinde) da görülebileceği için amorf olmayı kanıtlamaz. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_054",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "İyonik kristallerle ilgili,\nI. Eritildiklerinde iyonların hareketi sonucunda elektrik akımını iletirler.\nII. Aynı kristal türlerine sahip olmalarına rağmen farklı renklerde olabilirler.\nIII. Artı ve eksi yüklü iyonların bir araya gelmesi ile oluşurlar.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İyonik kristaller, artı (+) yüklü katyonlar ile eksi (-) yüklü anyonların elektrostatik çekim kuvvetiyle düzenli bir kristal örgüde bir araya gelmesiyle oluşur; bu nedenle III. ifade doğrudur.\n2) Katı hâldeyken iyonlar serbest hareket edemediği için elektriği iletmezler; ancak eritildiklerinde iyonlar serbestleşip hareket ettiği için elektrik akımını iletirler (I. ifade doğru).\n3) İyonik kristaller yapılarındaki metal ve ametal iyonlarının türüne göre farklı renklerde bulunabilirler (II. ifade doğru). Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_055",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Hava ve soğutucu akışkanlar ile ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Ortamdan ısı alarak buharlaşan ve ortam sıcaklığını düşüren maddelere soğutucu akışkanlar denir.",
+      "B) Soğutucu akışkanlar buzdolabı ve klimalarda kullanılır.",
+      "C) Soğutucu akışkanlar oda koşullarında sıvı haldedir.",
+      "D) Havanın büyük bir bölümünü azot gazı oluşturur.",
+      "E) Havadan azot ve oksijen gazı eldesi ayrımsal damıtma yöntemi ile gerçekleştirilir."
+    ],
+    "cevap": "C) Soğutucu akışkanlar oda koşullarında sıvı haldedir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Soğutucu akışkanlar, buharlaşırken ortamdan ısı çekerek sıcaklığı düşüren ve buzdolabı ile klimalarda kullanılan maddelerdir (A ve B doğru).\n2) İyi bir soğutucu akışkanın basınçla sıvılaşabilmesi, üzerindeki basınç kaldırıldığında ise kolayca buharlaşabilmesi için kaynama noktasının düşük olması, yani oda koşullarında (25 °C, 1 atm) buhar/gaz hâlinde bulunması gerekir; bu yüzden C şıkkı yanlıştır.\n3) Havanın yaklaşık %78'i azot (N₂), %21'i oksijen (O₂) gazıdır ve sıvılaştırılmış havadan kaynama noktası farkıyla ayrımsal damıtma yöntemiyle elde edilirler (D ve E doğru). Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_056",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Maddenin plazma hâlinin tanecikli yapısıyla ilgili,\nI. Manyetik alandan etkilenir.\nII. Yüksek enerjili taneciklerden oluşur.\nIII. Isı ve elektriği iyi iletir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) II ve III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Plazma, gaza çok yüksek enerji verilerek atomların elektron kopması sonucu oluşan ve nötr atomlar, pozitif iyonlar ile serbest elektronları bir arada bulunduran maddenin dördüncü hâlidir.\n2) Yüksek enerji verilerek oluştuğu için tanecikleri çok yüksek enerjilidir (II. ifade doğru).\n3) İçerdiği serbest elektronlar ve iyonlar sayesinde elektrik ve manyetik alandan etkilenir (I. ifade doğru), ayrıca ısı ve elektriği çok iyi iletir (III. ifade doğru). Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_057",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Sıvı halde bulunan saf bir madde, donma noktasının altına kadar soğutuluyor.\nBuna göre bu madde için;\nI. Molekülleri arası uzaklık azalır.\nII. Potansiyel enerji artar.\nIII. Daha düzenli bir yapıya geçer.\nniceliklerinden hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sıvı bir madde donma noktasının altına soğutulduğunda sıvıdan katı hâle geçer (donar).\n2) Donma olayı genellikle hacmi küçültüp molekülleri yaklaştırsa da su (H₂O), bizmut ve antimon gibi maddeler donarken hacimleri artar ve molekülleri arası uzaklık artar; bu yüzden I. ifade kesin değildir.\n3) Soğuma ve donma olayları ısı veren (ekzotermik) süreçlerdir; madde dışarıya ısı verdikçe potansiyel enerjisi azalır (II. ifade yanlıştır).\n4) Tüm maddelerde katı hâl sıvı hâlden daha düzenli bir yapıya sahiptir; bu nedenle III. ifade kesinlikle doğrudur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_058",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Gazların özellikleri ile ilgili olarak, aşağıda verilen bilgilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Katı ve sıvı fazlara göre yoğunlukları çok düşüktür.",
+      "B) Bulundukları kabın her noktasına eşit basınç uygularlar.",
+      "C) Kolaylıkla sıkıştırılabilirler.",
+      "D) Sürekli ve gelişigüzel hareket ederler.",
+      "E) Sıcaklıkları aynı olan gazlardan molekül kütlesi küçük olanın ortalama kinetik enerjisi daha büyüktür."
+    ],
+    "cevap": "E) Sıcaklıkları aynı olan gazlardan molekül kütlesi küçük olanın ortalama kinetik enerjisi daha büyüktür.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Gazların tanecikleri arasındaki boşluk çok fazla olduğu için katı ve sıvılara göre yoğunlukları çok düşüktür ve kolaylıkla sıkıştırılabilirler (A ve C doğru).\n2) Gaz tanecikleri sürekli ve gelişigüzel hareket eder; kap çeperlerine çarparak bulundukları kabın her noktasına eşit basınç uygularlar (B ve D doğru).\n3) Gazların ortalama kinetik enerjisi yalnızca mutlak sıcaklığa bağlıdır. Sıcaklıkları aynı olan farklı gazların molekül kütleleri farklı olsa bile ortalama kinetik enerjileri eşittir; molekül kütlesi küçük olanın yalnızca ortalama hızı daha büyüktür.\n4) Bu nedenle E şıkkı yanlıştır."
+  },
+  {
+    "id": "kim_04_orb_059",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Kristal yapılı katılar tanecikleri bir arada tutan çekim kuvvetlerine göre sınıflandırılır.\n\nAşağıdaki kristal katılardan hangisinin tanecikler arasındaki etkin çekim kuvveti yanlış verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) NaCl - İyon-Dipol",
+      "B) CO₂ - London kuvvetleri",
+      "C) H₂O - Hidrojen bağı",
+      "D) Fe - Metalik bağ",
+      "E) SiC - Kovalent bağ"
+    ],
+    "cevap": "A) NaCl - İyon-Dipol",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kristal katılar taneciklerini bir arada tutan etkin kuvvetlere göre iyonik, moleküler, metalik ve kovalent katılar olarak sınıflandırılır.\n2) CO₂ apolar bir molekül olduğundan moleküler kristalinde etkin kuvvet London kuvvetleridir (B doğru). H₂O (buz) moleküllerinde ise etkin kuvvet hidrojen bağıdır (C doğru).\n3) Fe metalik bir katı olup atomları metalik bağ ile bir arada tutulur (D doğru). SiC ise ağ örgülü kovalent bir katıdır ve atomları arasında kovalent bağ vardır (E doğru).\n4) NaCl iyonik bir katıdır; Na⁺ ve Cl⁻ iyonlarını kristal örgüde bir arada tutan etkin kuvvet iyon-dipol değil, iyonik bağdır (iyon-dipol etkileşimi örneğin NaCl suda çözündüğünde iyonlar ile su molekülleri arasında oluşur). Bu nedenle A şıkkı yanlıştır."
+  },
+  {
+    "id": "kim_04_orb_060",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Modern çakmaklarda yakıt olarak bütan kullanılır. Bütan sıvı olarak depolanır. Son derece yanıcı bir gaz olan bütan, en ufak kıvılcımla yanabilen bir maddedir.\n\nÇakmağın üzerindeki çarkı aşağı doğru ittiğimizde çark, kıvılcım üretmek için çakmak taşına sürtünür. Eşzamanlı olarak çalışan ve bütanı serbest bırakan valf açılır. Sıvı halde bulunan bütan, kapağın açılması ile buharlaşır ve kıvılcımla karşılaşır. Bu karşılaşma gazın valf kapağının üzerinde bir alev oluşmasına neden olur.\n\nBu bilgilere göre aşağıdakilerden hangisine ulaşılamaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Çakmak yanarken maddenin plazma hali görülür.",
+      "B) Bütan düşük basınçta gaz hale geçer.",
+      "C) Bütan gazı çakmak içerisinde sıcaklığı düşürülerek sıvılaştırılmıştır.",
+      "D) Bütanın sıvı hali gaz halinden daha düzenlidir.",
+      "E) Çakmak içerisindeki bütan bulunduğu kabın şeklini alır."
+    ],
+    "cevap": "C) Bütan gazı çakmak içerisinde sıcaklığı düşürülerek sıvılaştırılmıştır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çakmaklarda yakıt olarak kullanılan bütan (C₄H₁₀), oda sıcaklığında ve normal atmosfer basıncında gaz halindedir; ancak basınç uygulanarak kolayca sıvılaştırılabilir.\n2) Metinde sıvı bütanın valf kapağı açıldığında buharlaştığı anlatılmaktadır. Çakmak içinde yüksek basınçla sıvı halde tutulan bütan, kapak açılıp basınç düşünce gaz hale geçer (B doğrudur).\n3) Çakmak oda sıcaklığında dururken de içindeki bütan sıvı kaldığına göre bütan sıcaklığı düşürülerek değil, basınç uygulanarak sıvılaştırılmıştır. Bu nedenle C seçeneğindeki yargıya ulaşılamaz.\n4) Oluşan alev maddenin plazma haline örnektir (A doğrudur). İçeride sıvı halde bulunduğu için kabın şeklini alır (E doğrudur) ve maddenin sıvı hali gaz halinden daha düzenlidir (D doğrudur).\n\nDoğru Cevap: C"
+  },
+  {
+    "id": "kim_04_ayd_001",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Azot gazı ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kuru havanın basınçla sıvılaştırılıp ayrımsal damıtılmasıyla elde edilir.",
+      "B) Sıvısı maddelerin dondurulması ve saklanmasında kullanılır.",
+      "C) Atmosferin hacimce büyük kısmını oluşturur.",
+      "D) Yanması endotermiktir.",
+      "E) Suda çözünürlüğü yüksektir."
+    ],
+    "cevap": "E) Suda çözünürlüğü yüksektir.",
+    "aciklama": "Azot gazı (N₂) apolar bir moleküldür ve polar olan su (H₂O) molekülleri ile güçlü etkileşim kuramadığı için sudaki çözünürlüğü çok düşüktür; bu nedenle E şıkkı yanlıştır. Atmosferin hacimce yaklaşık %78'ini oluşturur (C doğru), kuru havanın basınçla sıvılaştırılıp ayrımsal damıtılmasıyla elde edilir (A doğru), sıvı azot çok düşük sıcaklıklarda (-196 °C) bulunduğu için dondurma ve saklamada kullanılır (B doğru) ve azotun yanması istisnai olarak ısı alan (endotermik) bir tepkimedir (D doğru)."
+  },
+  {
+    "id": "kim_04_ayd_002",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "LNG ile ilgili;\nI. Doğal gazın sıvılaştırılması ile elde edilir.\nII. Büyük oranda metan gazı içerir.\nIII. Yangın söndürücü olarak kullanılır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "LNG (Sıvılaştırılmış Doğal Gaz), doğal gazın soğutulup sıkıştırılarak sıvılaştırılması ile elde edilir (I doğru). Doğal gazın temel bileşeni büyük oranda metan (CH₄) gazıdır (II doğru). LNG yanıcı bir yakıttır, bu yüzden yangın söndürücü olarak kullanılmaz (III yanlış). Doğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_04_ayd_003",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Maddeler doğada üç farklı fiziksel halde bulunabilirler.\nBir maddenin her üç hali için de;\nI. Kimyasal bileşimi\nII. Tanecikler arası çekim kuvvetleri\nIII. Akışkanlıkları\nözelliklerinden hangileri aynıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Bir maddenin katı, sıvı ve gaz halleri arasındaki geçişler fiziksel değişimdir; bu nedenle maddenin kimyasal bileşimi her üç halde de aynı kalır (I doğru). Katıdan sıvıya ve gaza geçildikçe tanecikler arası çekim kuvvetleri azalır (II farklıdır). Sıvı ve gazlar akışkandır ancak katılar akışkan değildir (III farklıdır). Doğru cevap Yalnız I'dir."
+  },
+  {
+    "id": "kim_04_ayd_004",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Su döngüsü ile ilgili;\nI. Suyun sürekli hal değiştirerek yer değiştirmesine denir.\nII. Havadaki su buharı sadece bulutlarda bulunur.\nIII. Suyun sadece buharlaşması ve yoğuşması ile oluşur.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Su döngüsü, suyun sürekli hal değiştirerek yeryüzü ve atmosfer arasında yer değiştirmesidir (I doğru). Havadaki su buharı (nem) sadece bulutlarda değil, atmosferin her katmanında bulunur (II yanlış). Ayrıca su döngüsünde buharlaşma ve yoğuşmanın yanında kar ve dolu oluşumunda donma, buzulların erimesi gibi diğer hal değişimleri de yer alır (III yanlış). Yanlış olan yargılar II ve III'tür."
+  },
+  {
+    "id": "kim_04_ayd_005",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Deodorant ve böcek ilaçları gibi aerosollerin içine doldurulan itici gazlarla ilgili;\nI. Renksiz gazlardır.\nII. Aerosolde bulunan etkin maddenin püskürtülebilmesi için kullanılırlar.\nIII. Aerosolün içinde bulunan basıncın dış basınçtan daha düşük olması ile gazı dışarı çıkarırlar.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Aerosollerde kullanılan itici gazlar renksizdir (I doğru) ve kutu içindeki etkin maddenin dışarı püskürtülmesini sağlarlar (II doğru). Püskürtme işleminin gerçekleşebilmesi için aerosol kutusunun içindeki basıncın dış basınçtan daha yüksek olması gerekir; düşük olması durumunda madde dışarı çıkamaz (III yanlış). Doğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_04_ayd_006",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Donarken hacmi artan bileşik için;\nI. Yaşamın kaynağıdır.\nII. Katısı sıvısında yüzer.\nIII. Gaz hale geçip tekrar yoğunlaşınca safsızlıklarından ayrılır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Donarken hacmi artan bileşik sudur (H₂O). Su tüm canlılar için yaşamın kaynağıdır (I doğru). Donduğunda hacmi arttığı için yoğunluğu azalır; bu nedenle katı hali olan buz, sıvı suyunun üzerinde yüzer (II doğru). Su buharlaşıp gaz hale geçtiğinde içinde çözünmüş katı safsızlıklar geride kalır ve tekrar yoğuştuğunda safsızlıklarından ayrılmış olur (III doğru). Doğru cevap I, II ve III'tür."
+  },
+  {
+    "id": "kim_04_ayd_007",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Türkiye'nin doğal gaz ihtiyacının küçük bir miktarı Nijerya gibi Afrika ülkelerinden LNG (Sıvılaştırılmış Doğal Gaz) şeklinde karşılanır.\nBuna göre;\nI. Gazlar sıkıştırıldıklarında sıvılaşabilirler.\nII. LNG içinde su buharı bulunabilir.\nIII. LNG, saf bir maddedir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Gazlar yüksek basınç altında sıkıştırılıp soğutulduklarında sıvılaşabilirler (I doğru). LNG büyük oranda metan içermekle birlikte etan, propan gibi diğer gazları ve eser miktarda su buharı gibi bileşenleri içerebilen bir karışımdır (II doğru). Birden fazla bileşenden oluştuğu için saf bir madde değil, bir karışımdır (III yanlış). Doğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_04_ayd_008",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Su döngüsü için;\nI. Buharlaşma sadece ilkbahar ve yaz aylarında gerçekleşir.\nII. Oluşan yağışlar ırmak ve gölleri besler.\nIII. Doğal yaşam su döngüsünden etkilenmez.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Buharlaşma sadece belirli mevsimlerde değil, her sıcaklıkta gerçekleşir (I yanlış). Su döngüsü sonucunda oluşan yağmur ve kar gibi yağışlar ırmakları, gölleri ve yer altı sularını besler (II doğru). Tüm canlıların yaşamı suya bağlı olduğu için doğal yaşam su döngüsünden doğrudan etkilenir (III yanlış). Doğru cevap Yalnız II'dir."
+  },
+  {
+    "id": "kim_04_ayd_009",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Soğutucu akışkanlarla ilgili;\nI. Buharlaşırken ortama ısı verirler.\nII. Buzdolaplarında kullanılırlar.\nIII. Tamamı yanıcıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Buharlaşma ısı alan (endotermik) bir olaydır; bu nedenle soğutucu akışkanlar buharlaşırken ortama ısı vermez, aksine ortamdan ısı alarak ortamı soğuturlar (I yanlış). Buzdolapları ve klimalarda kullanılırlar (II doğru). Güvenlik nedeniyle yanıcı ve zehirli olmayan maddeler tercih edildiği için tamamı yanıcı değildir (III yanlış). Doğru cevap Yalnız II'dir."
+  },
+  {
+    "id": "kim_04_ayd_010",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "İtici gazlarla ilgili;\nI. Basınç ile sıkıştırılmış gazlardır.\nII. Sıvısı ile dengede olan gazlardır.\nIII. Deodorantlarda bulunan hoş kokulu gazlardır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "İtici gazlar, basınç uygulanarak sıkıştırılmış (I doğru) ve kapalı kap içinde sıvısı ile dengede bulunan gazlardır (II doğru). Deodorantlardaki hoş kokuyu itici gazlar değil, ürünün içindeki esans ve parfüm bileşenleri verir; itici gazlar kokusuzdur (III yanlış). Doğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_04_ayd_011",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Gaz halindeki bir maddeye ısı verilmeye devam edilirse, elektronlar atom veya moleküllerden kopmaya başlar. Moleküller atomlarına ayrılır.\nBu şekilde oluşan atom, iyon, molekül ve elektron karışımına plazma hali denir.\nBuna göre;\nI. Güneş\nII. Lav\nIII. Alev\ndurumlarından hangileri plazma haline örnektir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Plazma hali; atom, iyon, molekül ve serbest elektronların yüksek sıcaklıkta bir arada bulunduğu maddenin dördüncü halidir. Güneş ve alev yüksek sıcaklıktaki iyonlaşmış yapıları nedeniyle plazma haline örnektir. Lav ise TYT müfredatındaki bazı kaynaklarda ve bu sorunun cevap anahtarında çok yüksek sıcaklık taşıyan akışkan-iyonlaşmış yapısı nedeniyle plazma hali örnekleri arasında kabul edilmektedir. Cevap anahtarına göre doğru cevap I, II ve III'tür."
+  },
+  {
+    "id": "kim_04_ayd_012",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Su için;\nI. Her sıcaklıkta buharlaşır.\nII. Su buharlaşınca içinde çözünen tuzlar da buharlaşır.\nIII. Doğadaki en iyi çözücüdür.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "Su sıvı halde olduğu her sıcaklıkta yüzeyden buharlaşır (I doğru). Su buharlaşırken içinde çözünmüş olan tuzlar uçucu olmadığı için buharlaşmaz, kapta kalır (II yanlış). Polar moleküler yapısı sayesinde birçok maddeyi çözebilen su, doğadaki en iyi çözücüdür (III doğru). Doğru cevap I ve III'tür."
+  },
+  {
+    "id": "kim_04_ayd_013",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Maddenin gaz hali için;\nI. Tanecikleri arasında çok büyük boşluklar bulunur.\nII. Düzensizliği çok yüksektir.\nIII. Bulunduğu kabın şeklini alır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Gaz halinde tanecikler arası çekim kuvvetleri çok zayıf olduğu için tanecikler arasında çok büyük boşluklar bulunur (I doğru). Tanecikler hızlı ve rastgele hareket ettiğinden düzensizliği en yüksek fiziksel haldir (II doğru). Gazların belirli bir şekli ve hacmi yoktur, bulundukları kabın şeklini ve hacmini alırlar (III doğru). Doğru cevap I, II ve III'tür."
+  },
+  {
+    "id": "kim_04_ayd_014",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Amorf katılarla ilgili;\nI. Camsı geçiş sıcaklığına sahiptirler.\nII. Belirli erime noktaları yoktur.\nIII. Görünüş olarak katılara, özellik olarak sıvılara benzerler.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) Yalnız II"
+    ],
+    "cevap": "A) I, II ve III",
+    "aciklama": "Amorf katılarda tanecikler rastgele ve düzensiz istiflenmiştir. Bu nedenle belirli ve sabit bir erime noktaları yoktur (II. yargı doğru); ısıtıldıklarında belirli bir sıcaklık aralığında yumuşamaya başlarlar ve bu sıcaklığa camsı geçiş sıcaklığı denir (I. yargı doğru). Yapılarındaki düzensizlik nedeniyle görünüş olarak katılara benzemelerine karşın özellikleri bakımından çok yüksek viskoziteli sıvılara benzerler (III. yargı doğru). Doğru cevap I, II ve III'tür."
+  },
+  {
+    "id": "kim_04_ayd_015",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Katılarla ilgili;\nI. Kristal yapıdadırlar.\nII. Maddenin en düşük enerjili halidir.\nIII. Tanecikleri düzenli sıralanmıştır.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Katılar, kristal ve amorf katılar olmak üzere ikiye ayrılır. Amorf katılarda tanecikler düzensiz dizilmiştir; bu nedenle tüm katılar kristal yapıda değildir ve tüm katıların tanecikleri düzenli sıralanmamıştır (I ve III kesin değildir). Ancak katı hal, taneciklerin birbirine en yakın olduğu ve hareket enerjisinin en az olduğu hal olduğundan maddenin en düşük enerjili halidir (II kesinlikle doğrudur). Doğru cevap Yalnız II'dir."
+  },
+  {
+    "id": "kim_04_ayd_016",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki maddelerden hangisi amorf katılara örnek olarak verilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Lastik",
+      "B) Grafit",
+      "C) Kuru buz",
+      "D) Çelik",
+      "E) Tahta"
+    ],
+    "cevap": "A) Lastik",
+    "aciklama": "Amorf katılar, tanecikleri düzensiz istiflenmiş ve belirli erime noktası olmayan katılardır. Cam, plastik, lastik, mum ve tereyağı yaygın amorf katı örnekleridir. Grafit kovalent kristal, kuru buz (katı CO₂) moleküler kristaldir; çelik ise metalik özellik gösteren bir alaşımdır. Bu nedenle örnek olarak verilebilecek madde lastiktir."
+  },
+  {
+    "id": "kim_04_ayd_017",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Kovalent katılarla ilgili;\nI. Elektriği iletirler.\nII. Çok serttirler.\nIII. Ağ örgülü kovalent bağ içerirler.\nhangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "Kovalent katılarda atomlar üç boyutlu veya tabakalı ağ örgülü kovalent bağlarla birbirine bağlanır; bu durum tüm kovalent katılar için kesinlikle doğrudur (III. yargı kesin). Ancak elmas çok sert olup elektriği iletmezken, grafit yumuşaktır ve elektriği iletir; dolayısıyla I ve II. yargılar tüm kovalent katılar için kesin değildir. Doğru cevap Yalnız III'tür."
+  },
+  {
+    "id": "kim_04_ayd_018",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Metalik katılar, en basit kristal yapısına sahiptirler.\nMetalik katılarla ilgili;\nI. Serbest elektronları olduğu için elektriği iyi iletirler.\nII. Genellikle serttirler.\nIII. Erime noktaları genellikle yüksektir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Metalik katılarda metal katyonları serbest hareket edebilen değerlik elektronlarının oluşturduğu elektron denizi içindedir. Serbest elektronlar sayesinde ısıyı ve elektriği iyi iletirler (I. yargı doğru). Metalik bağın güçlü olması nedeniyle genellikle serttirler (II. yargı doğru) ve erime noktaları genellikle yüksektir (III. yargı doğru). Doğru cevap I, II ve III'tür."
+  },
+  {
+    "id": "kim_04_ayd_019",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "X katısının bazı özellikleri;\n• Tanecikleri arasında hidrojen bağı vardır.\n• Erime sıcaklığı düşüktür.\n• Moleküler kristaldir.\nşeklindedir.\nBuna göre, X katısı aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I₂",
+      "B) P₄",
+      "C) Fe",
+      "D) H₂O",
+      "E) SiC"
+    ],
+    "cevap": "D) H₂O",
+    "aciklama": "Moleküler kristallerde tanecikler arasında zayıf etkileşimler (hidrojen bağı, dipol-dipol veya London kuvvetleri) bulunur ve bu yüzden erime sıcaklıkları düşüktür. Verilen maddelerden I₂ ve P₄ apolar molekül oldukları için aralarında yalnızca London kuvvetleri vardır; Fe metalik katı, SiC ise kovalent katıdır. H₂O (buz) moleküler kristaldir ve H atomunun O atomuna bağlı olması nedeniyle molekülleri arasında hidrojen bağı bulunur. Doğru cevap H₂O'dur."
+  },
+  {
+    "id": "kim_04_ayd_020",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "İyonik kristaller ile ilgili;\nI. Tanecikleri arasındaki etkin çekim kuvveti Van der Waals bağlarıdır.\nII. Erime ve kaynama noktaları oldukça yüksektir.\nIII. En küçük yapı birimlerine hücre denir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "İyonik kristallerde anyon ve katyonları bir arada tutan etkin kuvvet, zayıf Van der Waals bağları değil güçlü elektrostatik çekim kuvveti (iyonik bağ) olduğu için I. yargı yanlıştır. Güçlü iyonik bağlar nedeniyle erime ve kaynama noktaları oldukça yüksektir (II. yargı doğru). İyonik kristallerin tekrar eden en küçük yapı birimlerine birim hücre (hücre) denir (III. yargı doğru). Doğru cevap II ve III'tür."
+  },
+  {
+    "id": "kim_04_ayd_021",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "NaBr katısı için;\nI. Anyon ve katyonlardan oluşur.\nII. Metal katyonlarının serbest elektronlar tarafından çekilmesi ile oluşur.\nIII. Tanecikleri rastgele ve düzensiz istiflenmiştir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "NaBr (sodyum bromür), metal (Na) ve ametal (Br) atomlarından oluşan iyonik bir katıdır; bu nedenle Na⁺ katyonu ve Br⁻ anyonundan oluşur (I. yargı doğru). II. yargı metalik katıların tanımıdır, iyonik katılar için yanlıştır. NaBr kristal bir katı olduğundan tanecikleri rastgele değil, düzenli bir kristal örgü içinde istiflenmiştir (III. yargı yanlış). Doğru cevap Yalnız I'dir."
+  },
+  {
+    "id": "kim_04_ayd_022",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Bazı katı türleri ile ilgili;\nI. Isıtıldığında yumuşayarak akıcılık kazanır.\nII. Bir arada tutan kuvvet elektrostatik çekim kuvvetidir.\nIII. Elektron bulutunun içindeki katyonlardan oluşur.\nbilgileri veriliyor.\nBuna göre, bu katı türleri aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I: Amorf, II: İyonik, III: Metalik",
+      "B) I: Kovalent, II: İyonik, III: Metalik",
+      "C) I: Amorf, II: Kovalent, III: İyonik",
+      "D) I: Metalik, II: Kovalent, III: İyonik",
+      "E) I: Kovalent, II: Amorf, III: Kovalent"
+    ],
+    "cevap": "A) I: Amorf, II: İyonik, III: Metalik",
+    "aciklama": "Isıtıldığında sabit bir sıcaklıkta erimeyip yumuşayarak akıcılık kazanan katılar amorf katılardır (I: Amorf). Zıt yüklü iyonları bir arada tutan kuvvetin elektrostatik çekim kuvveti olduğu katılar iyonik katılardır (II: İyonik). Serbest elektron bulutu içindeki metal katyonlarından oluşan katılar ise metalik katılardır (III: Metalik). Doğru sıralama A şıkkındadır."
+  },
+  {
+    "id": "kim_04_ayd_023",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki maddelerden hangisinin katısı moleküler kristal yapıya sahip değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) CO₂",
+      "B) H₂O",
+      "C) SO₃",
+      "D) C₆H₁₂O₆",
+      "E) SiO₂"
+    ],
+    "cevap": "E) SiO₂",
+    "aciklama": "CO₂, H₂O, SO₃ ve C₆H₁₂O₆ (glikoz) kovalent bağlı moleküllerden oluşur ve katı hallerinde molekülleri zayıf etkileşimlerle bir arada tutulduğu için moleküler kristaldirler. SiO₂ (kuvars/silisyum dioksit) ise atomların üç boyutlu ağ örgülü kovalent bağlarla bağlandığı bir kovalent katıdır; moleküler kristal değildir. Doğru cevap SiO₂'dir."
+  },
+  {
+    "id": "kim_04_ayd_024",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Aşağıda bazı katı madde örnekleri ve türleri verilmiştir.\nBuna göre, yapılan eşleştirmelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Bakır - Metalik",
+      "B) Grafit - Kovalent",
+      "C) Naftalin - Moleküler",
+      "D) Tereyağı - Amorf",
+      "E) Parafin (Mum) - Kovalent"
+    ],
+    "cevap": "E) Parafin (Mum) - Kovalent",
+    "aciklama": "Bakır bir metal olduğu için metalik katıdır. Grafit ağ örgülü kovalent bağ içerdiği için kovalent katıdır. Naftalin molekülleri zayıf London kuvvetleriyle tutulduğu için moleküler katıdır. Tereyağı belirli erime noktası olmayan amorf bir katıdır. Ancak parafin (mum), ağ örgülü kovalent bağ içeren bir kovalent katı değildir; amorf katı olarak sınıflandırılır. Bu nedenle Parafin (Mum) - Kovalent eşleştirmesi yanlıştır."
+  },
+  {
+    "id": "kim_04_ayd_025",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Değerlik elektron sayısı aynı olan metallerde atom çapı arttıkça erime noktası azalır.\nBu bilgiye dayanarak aşağıdaki metallerden hangisinin erime noktası en küçüktür?",
+    "gorsel": null,
+    "siklar": [
+      "A) ₃Li",
+      "B) ₁₁Na",
+      "C) ₁₉K",
+      "D) ₃₇Rb",
+      "E) ₅₅Cs"
+    ],
+    "cevap": "E) ₅₅Cs",
+    "aciklama": "Verilen elementlerin tamamı 1A grubu (alkali metal) elementleridir ve değerlik elektron sayıları 1'dir. Aynı grupta yukarıdan aşağıya doğru atom numarası ve katman sayısı arttıkça atom çapı büyür (Li < Na < K < Rb < Cs). Soruda verilen bilgiye göre atom çapı arttıkça metalik bağ zayıflayıp erime noktası azaldığından, atom çapı en büyük olan ₅₅Cs metalinin erime noktası en küçüktür."
+  },
+  {
+    "id": "kim_04_ayd_026",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Katılarla ilgili;\nI. Amorf katılar, ısıtıldıklarında sabit sıcaklıkta erirler.\nII. Kâğıt, cam, mum, plastik, tereyağı gibi maddeler amorf katılara örnek olarak verilebilir.\nIII. Kristal katılar, düzenli tekrar eden birimlerden oluşurlar.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Amorf katıların belirli ve sabit bir erime noktası yoktur; ısıtıldıklarında camsı geçiş sıcaklığı aralığında yumuşarlar (I. yargı yanlış). Kâğıt, cam, mum, plastik ve tereyağı amorf katı örnekleridir (II. yargı doğru). Kristal katılarda ise tanecikler belirli bir geometrik düzende, düzenli tekrar eden birimler halinde istiflenir (III. yargı doğru). Doğru cevap II ve III'tür."
+  },
+  {
+    "id": "kim_04_ayd_027",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Katılar ile ilgili verilen aşağıdaki bilgilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sıvı haldeki maddeler yeterince soğutulduklarında katı maddeler elde edilir.",
+      "B) Amorf maddeler görünüş olarak katıya, özellik olarak sıvılara benzerler.",
+      "C) Kristal katılar belli sıcaklık aralığında gitgide yumuşayarak akıcılık kazanır.",
+      "D) Kristaller, tanecikler arasındaki çekim kuvvetlerine göre iyonik, moleküler, kovalent ve metalik kristaller olarak gruplandırılabilir.",
+      "E) Cam, plastik, lastik amorf katılara örnek verilebilir."
+    ],
+    "cevap": "C) Kristal katılar belli sıcaklık aralığında gitgide yumuşayarak akıcılık kazanır.",
+    "aciklama": "Katılar, taneciklerinin dizilişine göre kristal katılar ve amorf katılar olarak ikiye ayrılır. Kristal katılar düzenli bir yapıya ve belirli, sabit bir erime noktasına sahiptir. Amorf katılar (cam, plastik, lastik vb.) ise tanecikleri düzensiz istiflendiğinden belirli bir erime noktasına sahip değildir; ısıtıldıklarında belli bir sıcaklık aralığında gitgide yumuşayarak akıcılık kazanırlar. Dolayısıyla C seçeneğindeki özellik kristal katılara değil, amorf katılara aittir ve yanlıştır."
+  },
+  {
+    "id": "kim_04_ayd_028",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Amorf katılar ile ilgili;\n\nI. Tanecikleri düzensiz ve gelişigüzel istiflenmiştir.\nII. Belli sıcaklık aralığında gitgide yumuşayarak akıcılık kazanır.\nIII. Belirli bir geometrik şekilleri vardır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Amorf katılarda tanecikler gelişigüzel ve düzensiz bir şekilde istiflenir (I doğru). Düzenli bir kristal örgüleri olmadığı için belirli bir erime noktaları yoktur; ısıtıldıklarında belli bir sıcaklık aralığında yavaş yavaş yumuşayarak akıcılık kazanırlar (II doğru). Taneciklerin düzensiz dizilimi nedeniyle kesilmedikçe veya eritilmedikçe belirli bir geometrik şekilleri yoktur (III yanlış). Bu nedenle doğru yargılar I ve II'dir."
+  },
+  {
+    "id": "kim_04_ayd_029",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi kristal katılara örnek değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Buz",
+      "B) Tuz",
+      "C) Cam",
+      "D) Elmas",
+      "E) Şeker"
+    ],
+    "cevap": "C) Cam",
+    "aciklama": "Kristal katılar tanecikleri düzenli geometrik bir yapı oluşturacak şekilde dizilmiş katılardır. Buz (moleküler kristal), tuz (iyonik kristal), elmas (kovalent kristal) ve şeker (moleküler kristal) birer kristal katı örneğidir. Cam ise tanecikleri düzensiz istiflenen ve belirli bir erime noktası bulunmayan bir amorf katıdır."
+  },
+  {
+    "id": "kim_04_ayd_030",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Katı türü — Örnek:\nI. Moleküler — CO₂, elmas\nII. Metalik — Fe, NaCl\nIII. Kovalent — SiO₂, grafit\n\nYukarıda verilen katı türlerinden hangileri için belirtilen örneklerin tümü doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "I. Moleküler katılar nötr moleküllerden oluşur; CO₂ (kuru buz) moleküler kristaldir, ancak elmas karbon atomlarının üç boyutlu kovalent ağ oluşturduğu bir kovalent kristaldir (yanlış).\nII. Metalik katılar metal atomlarından oluşur; Fe (demir) metalik kristaldir, fakat NaCl zıt yüklü iyonlardan oluşan iyonik bir kristaldir (yanlış).\nIII. Kovalent kristallerde atomlar kovalent bağlarla ağ yapısında bir arada tutulur; SiO₂ (kuartz) ve grafit kovalent kristallere doğru örneklerdir (doğru).\nDolayısıyla verilen örneklerin tümü yalnızca III için doğrudur."
+  },
+  {
+    "id": "kim_04_ayd_031",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "I. Tanecikleri birarada tutan kuvvetler Van der Waals kuvvetleri, dipol - dipol etkileşimleri ve hidrojen bağlarıdır.\nII. Erime ve kaynama noktaları genellikle düşüktür.\nIII. Elektriği iletirler.\nIV. Birim taneciği moleküldür.\nV. Bu kristallere örnek olarak H₂O (buz), CO₂ (kuru buz), şeker verilebilir.\n\nMoleküler kristaller ile ilgili verilen bilgilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I",
+      "B) II",
+      "C) III",
+      "D) IV",
+      "E) V"
+    ],
+    "cevap": "C) III",
+    "aciklama": "Moleküler kristallerde yapı birimi moleküllerdir (IV doğru) ve molekülleri bir arada tutan kuvvetler Van der Waals kuvvetleri, dipol-dipol etkileşimleri ve hidrojen bağlarıdır (I doğru). Bu etkileşimler zayıf olduğu için erime ve kaynama noktaları genellikle düşüktür (II doğru). H₂O (buz), CO₂ (kuru buz) ve şeker moleküler kristallere örnektir (V doğru). Ancak yapılarında serbest hareket edebilen iyon veya elektron bulunmadığından elektrik akımını iletmezler; bu yüzden III. bilgi yanlıştır."
+  },
+  {
+    "id": "kim_04_ayd_032",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi iyonik kristaller için yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) İyonlar, elektrostatik çekim kuvveti ile birarada bulunur.",
+      "B) Sert ve kırılgandır.",
+      "C) İyonik katılar eritildiklerinde ve suda çözündüklerinde iyonlar serbest hale geçeceğinden elektriği iletirler.",
+      "D) Erime noktaları yüksektir.",
+      "E) İyonik kristallere örnek olarak SiO₂, CH₃Cl ve NaCl verilebilir."
+    ],
+    "cevap": "E) İyonik kristallere örnek olarak SiO₂, CH₃Cl ve NaCl verilebilir.",
+    "aciklama": "İyonik kristallerde katyonlar ve anyonlar güçlü elektrostatik çekim kuvvetiyle bir arada bulunur (A doğru). Güçlü çekimler nedeniyle erime noktaları yüksektir (D doğru), sert fakat darbe aldıklarında aynı yüklü iyonların itmesiyle kırılgan yapıdadırlar (B doğru). Katı halde iyonlar hareket edemediğinden elektriği iletmezken, eritildiklerinde veya suda çözündüklerinde serbest kalan iyonlar sayesinde elektriği iletirler (C doğru). E seçeneğinde verilen NaCl iyonik kristaldir; ancak SiO₂ kovalent kristal, CH₃Cl ise moleküler kristal olduğundan E yanlıştır."
+  },
+  {
+    "id": "kim_04_ayd_033",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Ni(k), Buz, Şeker, Al(k), I₂(k)\n\nVerilen taneciklerden kaç tanesi metalik kristaldir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "Metalik kristaller, metal atomlarının metalik bağ ile bir arada tutulmasıyla oluşur. Verilen maddelerden Ni(k) (nikel) ve Al(k) (alüminyum) metal olduğu için metalik kristaldir (2 tanesi). Buz (H₂O), şeker (C₁₂H₂₂O₁₁) ve I₂(k) ise kovalent bağlı moleküllerden oluştuğu için moleküler kristal sınıfına girer."
+  },
+  {
+    "id": "kim_04_ayd_034",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "Katı madde — Kristalin bağ türü:\nI. CaSO₄ — a. Kovalent\nII. Çelik — b. Metalik\nIII. Grafit — c. İyonik\n\nYukarıda katı madde ve içerdikleri bağ türlerinin eşleştirmeleri verilmiştir. Aşağıdakilerden hangisinde yapılan eşleştirme doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I. a, II. b, III. c",
+      "B) I. c, II. b, III. a",
+      "C) I. c, II. a, III. b",
+      "D) I. a, II. c, III. b",
+      "E) I. b, II. a, III. c"
+    ],
+    "cevap": "B) I. c, II. b, III. a",
+    "aciklama": "Katıların içerdiği bağ türlerini belirleyelim:\nI. CaSO₄, Ca²⁺ katyonu ve SO₄²⁻ anyonundan oluşan iyonik bir bileşiktir; bu nedenle iyonik bağ içerir (I. c).\nII. Çelik, metal atomlarından oluşan bir alaşımdır; atomları bir arada tutan etkileşim metalik bağdır (II. b).\nIII. Grafit, karbon atomlarının kovalent bağlarla ağ yapısında bağlandığı kovalent bir kristaldir (III. a).\nDoğru eşleştirme I. c, II. b, III. a şeklindedir."
+  },
+  {
+    "id": "kim_04_ayd_035",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "I. MgO\nII. C₁₂H₂₂O₁₁\nIII. SiC\n\nYukarıda verilen katı örneklerinden hangileri iyonik kristallere örnek olarak verilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "İyonik kristaller zıt yüklü iyonların (genellikle metal katyonu ve ametal/kök anyonu) elektrostatik çekimiyle oluşur.\nI. MgO, Mg²⁺ ve O²⁻ iyonlarından oluştuğu için iyonik kristaldir.\nII. C₁₂H₂₂O₁₁ (şeker), ametallerin kovalent bağla oluşturduğu bir moleküldür; katı hali moleküler kristaldir.\nIII. SiC (silisyum karbür), atomların üç boyutlu kovalent ağ yapısında bağlandığı kovalent kristaldir.\nBu nedenle yalnızca I iyonik kristallere örnektir."
+  },
+  {
+    "id": "kim_04_ayd_036",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Kolay",
+    "soru": "• ......I...... kesilmedikçe ve eritilmedikçe belirli şekilleri yoktur.\n• Katıların en düzenli ve kararlı hali ......II......\n• ......III...... dipol - dipol etkileşimlerinin etkin olduğu katı SO₂ örnek olarak verilebilir.\n\nYukarıdaki ifadelerde yer alan I, II ve III numaralı boşluklara getirilmesi gereken katı tür adları aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I: Amorf katı, II: Metalik kristal, III: Moleküler kristal",
+      "B) I: Amorf katı, II: Moleküler kristal, III: İyonik kristal",
+      "C) I: Kristal katı, II: Metalik katı, III: Kovalent katı",
+      "D) I: Moleküler kristal, II: Kristal katı, III: Moleküler katı",
+      "E) I: Metalik katı, II: İyonik katı, III: Amorf katı"
+    ],
+    "cevap": "A) I: Amorf katı, II: Metalik kristal, III: Moleküler kristal",
+    "aciklama": "Verilen cümlelerdeki boşlukları sırayla inceleyelim:\nI. Kesilmedikçe ve eritilmedikçe belirli şekilleri olmayan katılar, tanecikleri düzensiz dizilen amorf katılardır.\nII. Metalik kristallerde metal katyonları serbest elektron denizi içinde son derece düzenli ve sıkı istiflendiğinden katıların en düzenli ve kararlı hallerindendir.\nIII. SO₂ polar bir molekül olduğu için katı halinde molekülleri arasında dipol-dipol etkileşimleri etkindir; dolayısıyla SO₂ moleküler kristaldir.\nTüm boşlukları doğru tamamlayan seçenek A'dır."
+  },
+  {
+    "id": "kim_04_ayd_037",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Saf bir sıvının buharlaşma hızı;\nI. Havadaki nem oranı\nII. Sıvı üzerindeki dış basınç\nIII. Sıvının yüzey alanı\nniceliklerinden hangilerine bağlıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Buharlaşma, sıvının yalnızca yüzeyinde gerçekleşen bir hal değişimidir. Bir sıvının buharlaşma hızı; sıvının cinsine, sıcaklığına, sıvının yüzey alanına, rüzgar hızına, havadaki nem oranına ve sıvı üzerindeki dış basınca bağlıdır:\nI. Havadaki nem oranı arttıkça hava buhara doymaya yaklaşır ve buharlaşma hızı azalır (bağlıdır).\nII. Sıvı üzerindeki dış basınç arttıkça buhar taneciklerinin sıvı yüzeyinden ayrılması zorlaşır ve buharlaşma hızı azalır (bağlıdır).\nIII. Buharlaşma yüzeyden gerçekleştiği için sıvının yüzey alanı arttıkça birim zamanda buharlaşan tanecik sayısı, yani buharlaşma hızı artar (bağlıdır).\nBu nedenle buharlaşma hızı verilen niceliklerin üçüne de bağlıdır."
+  },
+  {
+    "id": "kim_04_ayd_038",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "• X, Y ve Z sıvılarından en uçucu olanı Z dir.\n• Aynı sıcaklıkta Y sıvısının moleküller arası çekim kuvveti X ten büyüktür.\n\nYukarıda verilen bilgilere göre;\nI. Normal kaynama noktaları arasında Y > X > Z ilişkisi vardır.\nII. Y üzerine etki eden basınç azaltılırsa X in normal kaynama sıcaklığında Y de kaynatılabilir.\nIII. Aynı sıcaklıkta buhar basıncı en büyük olan Y dir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Sıvılarda moleküller arası çekim kuvveti arttıkça uçuculuk ve aynı sıcaklıktaki buhar basıncı azalır, normal kaynama noktası ise artar.\n• En uçucu olan sıvı Z olduğuna göre, Z'nin moleküller arası çekim kuvveti en küçüktür.\n• Aynı sıcaklıkta Y'nin moleküller arası çekim kuvveti X'ten büyük olduğuna göre, çekim kuvveti sıralaması Y > X > Z şeklindedir.\nBuna göre:\nI. Moleküller arası çekim kuvveti büyük olanın kaynama noktası da yüksek olacağından normal kaynama noktaları Y > X > Z şeklinde sıralanır. (Doğru)\nII. Sıvının üzerindeki dış basınç azaltılırsa kaynama noktası düşer. Bu sayede normal kaynama noktası daha yüksek olan Y sıvısının üzerindeki basınç azaltılarak, Y sıvısı X'in normal kaynama sıcaklığında kaynatılabilir. (Doğru)\nIII. Aynı sıcaklıkta moleküller arası çekim kuvveti en büyük olan Y'nin buhar basıncı en küçüktür; buhar basıncı en büyük olan en uçucu sıvı olan Z'dir. (Yanlış)"
+  },
+  {
+    "id": "kim_04_ayd_039",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Oda koşullarında bulunan alkol ve saf su için;\nI. Avuç içine damlatılan birkaç damla alkol, aynı miktar suya göre daha fazla soğuma hissi verir.\nII. Normal kaynama sıcaklığındaki alkolün buhar basıncının değeri, normal kaynama sıcaklığındaki saf suyun buhar basıncından büyüktür.\nIII. Alkol molekülleri arasındaki çekim kuvvetleri saf suyunkinden daha azdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Oda koşullarında alkol, saf suya göre daha uçucudur (aynı dış basınçta kaynama noktası sudan daha düşüktür).\nI. Buharlaşma ısı alan (endotermik) bir olaydır. Alkol sudan daha uçucu olduğu için daha hızlı buharlaşır; bu sırada avuç içinden daha hızlı ısı çektiği için suya göre daha fazla soğuma hissi verir. (Doğru)\nII. Bir sıvı kaynarken buhar basıncı bulunduğu ortamın dış basıncına eşittir. \"Normal kaynama sıcaklığı\", 1 atm (76 cmHg) dış basınç altındaki kaynama sıcaklığıdır. Dolayısıyla normal kaynama sıcaklıklarında alkolün de saf suyun da buhar basıncı 1 atm'ye eşittir; biri diğerinden büyük değildir. (Yanlış)\nIII. Alkolün sudan daha uçucu olması, alkol molekülleri arasındaki çekim kuvvetlerinin saf su molekülleri arasındaki çekim kuvvetlerinden daha zayıf (az) olduğunu gösterir. (Doğru)"
+  },
+  {
+    "id": "kim_04_ayd_040",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Gazların özellikleri ile ilgili;\nI. Düşük sıcaklık ve yüksek basınçta sıvılaşabilirler.\nII. Sıcaklık etkisiyle genleşebilirler.\nIII. Gazların yoğunluğu katı ve sıvılara göre daha yüksektir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "Gazlar, tanecikleri arasındaki boşluklar çok fazla olduğundan sıkıştırılabilir; düşük sıcaklık ve yüksek basınç altında tanecikler birbirine yaklaşarak sıvılaşabilir (I doğru). Sıcaklık artırıldığında gaz taneciklerinin hareketliliği ve hacmi arttığı için gazlar genleşir (II doğru). Ancak gazların tanecikleri arası boşluk katı ve sıvılara göre çok büyük olduğu için yoğunlukları katı ve sıvılardan çok daha düşüktür (III yanlış). Bu nedenle doğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_04_ayd_041",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "• Gaz tanecikleri çok hızlı hareket ettiği için, gaz hali, maddenin en düzensiz halidir.\n• Gaz molekülleri öteleme, dönme ve titreşim hareketlerini yapabilirler.\n• Bulundukları kap içinde hem birbirleriyle hem de kabın çeperleriyle çarpışarak basınç uygularlar. Bu basınç kabın her noktasında farklılık gösterir.\n• Gazların belirli şekilleri ve hacimleri yoktur. Gazların hacimleri bulundukları kabın hacmine eşittir.\n\nYukarıdaki cümlelerden doğru olan (D), yanlış olan (Y) ile değerlendirildiğinde aşağıdaki sıralamalardan hangisi elde edilir?",
+    "gorsel": null,
+    "siklar": [
+      "D, D, Y, D",
+      "D, D, D, D",
+      "D, Y, Y, D",
+      "D, D, D, Y",
+      "Y, D, Y, D"
+    ],
+    "cevap": "D, D, Y, D",
+    "aciklama": "1. ifade doğrudur (D): Gaz tanecikleri serbestçe ve çok hızlı hareket ettiğinden maddenin en düzensiz halidir. 2. ifade doğrudur (D): Gaz molekülleri öteleme, dönme ve titreşim hareketlerinin tamamını yapabilir. 3. ifade yanlıştır (Y): Gazlar bulundukları kabın iç yüzeyinin her noktasına aynı basıncı uygular, basınç her noktada eşittir. 4. ifade doğrudur (D): Gazların belirli bir şekli ve hacmi yoktur, bulundukları kabın şeklini ve hacmini alırlar. Sıralama D, D, Y, D olur."
+  },
+  {
+    "id": "kim_04_ayd_042",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Helyum gazı ya da sıcak hava ile doldurulmuş elastik balonların havada yükselmesi gazların;\nI. Yoğunluk\nII. Sıkıştırılabilirlik\nIII. Dönme hareketi yapması\nözelliklerinden hangileri ile açıklanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "cevap": "Yalnız I",
+    "aciklama": "Helyum gazı ve sıcak hava, çevrelerindeki soğuk havaya göre daha düşük yoğunluğa sahiptir. Yoğunluğu küçük olan gaz, yoğunluğu büyük olan havanın uyguladığı kaldırma kuvveti sayesinde yukarı doğru yükselir. Sıkıştırılabilirlik veya dönme hareketi yapma özellikleri balonun havada yükselmesini açıklamaz. Bu nedenle doğru cevap Yalnız I'dir."
+  },
+  {
+    "id": "kim_04_ayd_043",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Atmosferin yeryüzüne uyguladığı basınca atmosfer basıncı denir.\n\nAtmosfer basıncı ile ilgili;\nI. Manometre ile ölçülür.\nII. Her yerde aynı değildir. Yükseklere çıkıldıkça atmosfer basıncı düşer.\nIII. Atmosfer basıncı, deniz seviyesinde 1 atmosferdir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "II ve III",
+    "aciklama": "Atmosfer basıncı (açık hava basıncı) barometre ile ölçülür; manometre ise kapalı kaplardaki gaz basıncını ölçmek için kullanılır (I yanlış). Deniz seviyesinden yükseklere çıkıldıkça atmosferdeki gaz yoğunluğu ve üzerindeki hava tabakası azaldığı için atmosfer basıncı düşer (II doğru). Deniz seviyesinde (0 °C'ta) atmosfer basıncı 1 atm (760 mm-Hg) olarak kabul edilir (III doğru). Doğru cevap II ve III'tür."
+  },
+  {
+    "id": "kim_04_ayd_044",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Gazların kapladığı hacim ile ilgili;\nI. Bulunduğu kabın hacmine eşittir.\nII. Sıcaklık ve basınçtan etkilenir.\nIII. Bütün gazların 1 molü her zaman 22,4 litre hacim kaplar.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "Gazlar bulundukları kabı tamamen doldurdukları için hacimleri kabın hacmine eşittir (I doğru). Gazların kapladığı hacim sıcaklık ve basınç değişimlerinden doğrudan etkilenir (II doğru). Bütün gazların 1 molünün 22,4 litre hacim kaplaması \"her zaman\" geçerli değildir; yalnızca normal koşullarda (0 °C sıcaklık ve 1 atm basınç altında) geçerlidir (III yanlış). Doğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_04_ayd_045",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "• Kelvin cinsinden sıcaklığa ............ denir.\n• Sıcaklık arttıkça gaz taneciklerinin ortalama kinetik enerjisi ............ .\n• Aynı sıcaklık ve basınçta tüm gazların 1'er mollerinde ............ tane atom ya da molekül bulunur.\n\nYukarıdaki boşluklara gelmesi gereken ifadeler aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "celcius / artar / 6,02·10²³",
+      "ortalama sıcaklık / değişmez / 1",
+      "mutlak sıcaklık / azalır / 6,02·10²³",
+      "mutlak sıcaklık / değişmez / 22,4",
+      "mutlak sıcaklık / artar / 6,02·10²³"
+    ],
+    "cevap": "mutlak sıcaklık / artar / 6,02·10²³",
+    "aciklama": "Gaz hesaplamalarında kullanılan Kelvin cinsinden sıcaklığa \"mutlak sıcaklık\" adı verilir. Sıcaklık arttıkça gaz taneciklerinin hareket hızı ve buna bağlı olarak ortalama kinetik enerjisi \"artar\". Aynı sıcaklık ve basınçta tüm gazların 1'er mollerinde Avogadro sayısı kadar, yani 6,02·10²³ tane atom ya da molekül bulunur. Bu nedenle doğru sıralama mutlak sıcaklık / artar / 6,02·10²³ şeklindedir."
+  },
+  {
+    "id": "kim_04_ayd_046",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Aşağıdakilerden hangisi gaz basıncı birimlerinden biri değildir?",
+    "gorsel": null,
+    "siklar": [
+      "atm",
+      "cm-Hg",
+      "mm-Hg",
+      "Kelvin",
+      "bar"
+    ],
+    "cevap": "Kelvin",
+    "aciklama": "Gaz basıncını ifade etmek için atmosfer (atm), santimetre cıva (cm-Hg), milimetre cıva (mm-Hg) ve bar gibi birimler kullanılır. Kelvin (K) ise bir basınç birimi değil, mutlak sıcaklık birimidir. Bu nedenle doğru cevap Kelvin'dir."
+  },
+  {
+    "id": "kim_04_ayd_047",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Rüzgar, gazların sıcaklıkla değişimini öğrenirken, bulduğu 100 °C değerini Kelvin cinsine çevirmek istiyor.\n\nBuna göre Rüzgar, aşağıdaki sonuçlardan hangisine ulaşır?",
+    "gorsel": null,
+    "siklar": [
+      "373",
+      "273",
+      "173",
+      "-173",
+      "-100"
+    ],
+    "cevap": "373",
+    "aciklama": "Santigrat (°C) cinsinden verilen bir sıcaklığı Kelvin (K) cinsine çevirmek için sıcaklığa 273 eklenir: T(K) = t(°C) + 273. Buna göre 100 °C değeri 100 + 273 = 373 K olarak bulunur."
+  },
+  {
+    "id": "kim_04_ayd_048",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Aşağıda gazlar ile ilgili verilen ifadelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "1 atm gaz basıncı 760 mm-Hg ye eşittir.",
+      "Bütün gazların 1 molü oda koşullarında (1 atm basınç, 25 °C ta) 24,5 litre hacim kaplar.",
+      "Aynı sıcaklıkta tüm gazların ortalama kinetik enerjileri aynıdır.",
+      "Gazların eşit hacimlerinde eşit sayıda tanecik bulunur.",
+      "Gaz basıncı birim hacimdeki tanecik sayısından bağımsızdır."
+    ],
+    "cevap": "Gaz basıncı birim hacimdeki tanecik sayısından bağımsızdır.",
+    "aciklama": "Gaz basıncı, taneciklerin birim zamanda birim yüzeye yaptığı çarpma sayısıyla oluşur; bu nedenle birim hacimdeki tanecik sayısı arttıkça gaz basıncı da artar. Yani gaz basıncı birim hacimdeki tanecik sayısından bağımsız değildir, onunla doğru orantılıdır. Diğer şıklardaki bilgiler (1 atm = 760 mm-Hg, oda koşullarında 1 mol gazın 24,5 L olması, aynı sıcaklıkta ortalama kinetik enerjilerin eşitliği ve aynı koşullarda eşit hacimde eşit sayıda tanecik bulunması) doğrudur."
+  },
+  {
+    "id": "kim_04_ayd_049",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "• Yükseklik arttıkça birim hacimdeki tanecik sayısı ve hava basıncı azalır.\n• Kapalı kaplardaki gaz basıncı manometre ile ölçülebilir.\n• Normal koşullarda 22,4 litre hacim kaplayan 1 mol gazda 6,02·10²³ tane tanecik bulunur.\n• Soğuk ortamda gazların hızı ve ortalama kinetik enerjileri azalır.\n• Gazlar birbirleriyle her oranda karışarak heterojen karışım oluştururlar.\n\nGazlar ile ilgili verilen ifadelerden kaç tanesi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "4",
+    "aciklama": "1. ifade doğru: Yükseklik arttıkça birim hacimdeki hava molekülü sayısı ve hava basıncı azalır. 2. ifade doğru: Kapalı kaplardaki gaz basıncı manometre ile ölçülür. 3. ifade doğru: Normal koşullarda (0 °C, 1 atm) 1 mol gaz 22,4 L hacim kaplar ve Avogadro sayısı olan 6,02·10²³ tane tanecik içerir. 4. ifade doğru: Sıcaklık düştükçe gazların ortalama kinetik enerjisi ve hızı azalır. 5. ifade yanlıştır: Gazlar birbirleriyle her oranda karışarak her zaman homojen karışım (çözelti) oluştururlar, heterojen karışım oluşturmazlar. Bu nedenle 4 ifade doğrudur."
+  },
+  {
+    "id": "kim_04_ayd_050",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Kloroflorokarbon (CFC) gazları atmosferde bulunan ozon (O₃) tabakasına zarar vererek incelmesine neden olurlar.\n\nBunun sonucunda;\nI. Sera etkisi ortaya çıkar.\nII. Cilt ve deri kanseri vakaları artar.\nIII. Güneşten gelen zararlı ışınlar süzülemezler.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "II ve III",
+    "aciklama": "Atmosferin üst katmanlarında bulunan ozon (O₃) tabakası, Güneş'ten gelen zararlı morötesi (UV) ışınları süzen doğal bir kalkandır. Kloroflorokarbon (CFC) gazları ozon tabakasını incelttiğinde bu zararlı ışınlar yeterince süzülemez (III doğru) ve yeryüzüne daha fazla ulaşarak cilt ve deri kanseri vakalarının artmasına neden olur (II doğru). Sera etkisi ise ozon tabakasının incelmesinden değil, atmosferde CO₂ ve CH₄ gibi sera gazlarının birikmesinden kaynaklanır (I yanlış). Bu nedenle doğru cevap \"II ve III\"tür."
+  },
+  {
+    "id": "kim_04_ayd_051",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Günümüzde Dünya'nın en büyük sorunlarından biri de hava kirliliğidir.\n\nBuna göre, hava kirliliğinin önlenmesinde;\nI. Binalarda ısı izolasyonu yapılmalı\nII. Tasarruflu ampul kullanılmalı\nIII. Ağaçlandırma çalışmaları artırılmalı\n\nyukarıdaki önlemlerden hangileri alınmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "Hava kirliliğinin en büyük kaynağı fosil yakıtların yakılmasıdır. Binalarda ısı izolasyonu yapılması ısınma için yakılan yakıt miktarını azaltır (I doğru). Tasarruflu ampul kullanılması elektrik ihtiyacını ve dolayısıyla termik santrallerde yakılan fosil yakıt tüketimini düşürür (II doğru). Ağaçlandırma çalışmaları ise atmosferdeki fazla CO₂ gazını fotosentez yoluyla tutarak havayı temizler (III doğru). Dolayısıyla üç önlem de alınmalıdır."
+  },
+  {
+    "id": "kim_04_ayd_052",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Zehirli gazlar, toz, su buharı, vb. atmosferde oranlarının artması sonucu hava kirliliği meydana gelir.\n\nBuna göre, hava kirliliği sonucunda;\nI. Tabiatın doğal dengesinin bozulması\nII. Depremler\nIII. Asit yağmurları\n\nyukarıdakilerden hangileri meydana gelir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve III",
+    "aciklama": "Hava kirliliği, atmosferdeki zararlı gazların ve partiküllerin artmasıyla oluşur ve ekosistemin doğal dengesini bozar (I doğru). Ayrıca havaya karışan SO₂ ve NO₂ gibi asidik oksitler su buharı ile tepkimeye girerek asit yağmurlarını oluşturur (III doğru). Depremler ise yer kabuğundaki tektonik hareketler sonucu meydana gelen jeolojik olaylardır; hava kirliliğiyle bir ilgisi yoktur (II yanlış). Doğru cevap \"I ve III\"tür."
+  },
+  {
+    "id": "kim_04_ayd_053",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Atmosferdeki bazı gazların oranlarının artması sonucu \"sera etkisi\" oluşur.\n\nBuna göre, bu gazlar;\nI. CO₂\nII. CH₄\nIII. Xe\n\nyukarıdakilerden hangileridir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "Sera etkisi, Güneş'ten gelip yeryüzünden yansıyan ısı ışınlarının atmosferdeki bazı gazlar tarafından tutulmasıyla oluşur. Karbondioksit (CO₂) ve metan (CH₄) başlıca sera gazlarıdır ve oranlarının artması küresel ısınmaya yol açar (I ve II doğru). Ksenon (Xe) ise kimyasal tepkimelere girmeyen bir soygaz olup sera gazı değildir (III yanlış). Doğru cevap \"I ve II\"dir."
+  },
+  {
+    "id": "kim_04_ayd_054",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Aşağıda verilen gazlardan hangisi atmosferde kirliliğe neden olmaz?",
+    "gorsel": null,
+    "siklar": [
+      "SO₂",
+      "SO₃",
+      "CO",
+      "CO₂",
+      "Xe"
+    ],
+    "cevap": "Xe",
+    "aciklama": "SO₂ ve SO₃ gazları su buharıyla birleşerek asit yağmurlarına yol açar; CO zehirli bir gazdır ve hava kirliliğine neden olur; CO₂ gazının atmosferde aşırı artması ise sera etkisi oluşturarak küresel ısınmaya yol açar. Xe (ksenon) ise havada eser miktarda bulunan, tepkimeye girmeyen (inert) bir soygazdır ve hava kirliliğine neden olmaz. Doğru cevap Xe'dir."
+  },
+  {
+    "id": "kim_04_ayd_055",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Atmosferle ilgili olarak;\nI. Dünya dönerken sabit durarak rüzgarların oluşmasını sağlar.\nII. İklimlerin oluşmasını sağlar.\nIII. Bileşimindeki azot gazının canlı yaşamına hiçbir etkisi bulunmaz.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "aciklama": "Atmosfer Dünya ile birlikte döner, sabit durmaz; rüzgarlar atmosferdeki basınç ve sıcaklık farklarından oluşur (I yanlış). Atmosfer, yeryüzünde hava olaylarının ve iklimlerin oluşmasını sağlar (II doğru). Havadaki azot gazı (N₂), azot döngüsü sayesinde canlıların temel yapı taşları olan protein ve nükleik asitlerin üretimi için hayati öneme sahiptir (III yanlış). Bu nedenle doğru cevap \"Yalnız II\"dir."
+  },
+  {
+    "id": "kim_04_ayd_056",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Bağıl nem oranının %60 olduğu bir ortamda suyun ölçülen kısmi buhar basıncı 18 mmHg dir.\n\nBuna göre, aynı sıcaklıkta suyun denge buhar basıncı kaç mmHg dir?",
+    "gorsel": null,
+    "siklar": [
+      "10,8",
+      "20",
+      "22,8",
+      "28",
+      "30"
+    ],
+    "cevap": "30",
+    "aciklama": "Bağıl nem, havadaki su buharının kısmi basıncının, aynı sıcaklıktaki suyun denge buhar basıncına oranının yüzde olarak ifadesidir:\nBağıl Nem (%) = (Kısmi Buhar Basıncı / Denge Buhar Basıncı) × 100\n\nVerilenleri yerine koyarsak:\n60 = (18 / Denge Buhar Basıncı) × 100\nDenge Buhar Basıncı = (18 × 100) / 60 = 30 mmHg bulunur. Doğru cevap 30'dur."
+  },
+  {
+    "id": "kim_04_ayd_057",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Hava, bir çok farklı gazın farklı oranlarda bir araya gelmesi ile oluşmuş bir karışımdır.\n\nBuna göre, hava için;\nI. Ayrımsal damıtma ile bileşenlerine ayrılabilir.\nII. Soygazların elde edilebileceği tek kaynaktır.\nIII. Yapısındaki CO₂ ve CH₄ küresel ısınmaya neden olmaktadır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "Hava, homojen bir gaz karışımıdır; soğutulup yüksek basınçla sıvılaştırıldıktan sonra bileşenlerinin kaynama noktası farkından yararlanılarak ayrımsal damıtma ile ayrılabilir (I doğru). TYT Kimya müfredatında hava, soygazların elde edilebildiği temel kaynak olarak kabul edilir (II doğru). Ayrıca havadaki CO₂ ve CH₄ gazları sera etkisi oluşturarak küresel ısınmaya neden olur (III doğru). Dolayısıyla doğru cevap \"I, II ve III\"tür."
+  },
+  {
+    "id": "kim_04_ayd_058",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Bazı gazların atmosferde bulunma oranının çok az değişmesi bile çevre için ciddi kirlilik göstergesidir.\n\nBuna göre, aşağıdaki gazlardan hangisi hava kirliliğine neden olmaz?",
+    "gorsel": null,
+    "siklar": [
+      "SO₃",
+      "NO₂",
+      "N₂",
+      "SO₂",
+      "CH₄"
+    ],
+    "cevap": "N₂",
+    "aciklama": "Atmosferin yaklaşık %78'ini oluşturan azot gazı (N₂) havanın doğal ve temel bileşenidir, hava kirliliğine neden olmaz. Buna karşılık SO₃, NO₂ ve SO₂ asit yağmurlarına yol açan kirletici gazlardır; CH₄ ise küresel ısınmayı artıran güçlü bir sera gazıdır. Doğru cevap N₂'dir."
+  },
+  {
+    "id": "kim_04_ayd_059",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Hava kirliliğinin önlenebilmesi için;\nI. Toplu taşıma sistemlerinin geliştirilmesi\nII. Rüzgar ve güneş enerjisinden daha çok yararlanma\nIII. Zararlı gaz üreten fabrikaların yurtdışına taşınması\n\nönlemlerinden hangileri alınmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "Toplu taşıma sistemlerinin geliştirilmesi trafikteki bireysel araç sayısını ve egzoz emisyonunu azaltır (I doğru). Rüzgar ve güneş gibi yenilenebilir temiz enerji kaynaklarının kullanımı fosil yakıt kaynaklı kirliliği önler (II doğru). Zararlı gaz üreten fabrikaları yurtdışına taşımak ise kirliliği ortadan kaldırmaz, yalnızca yerini değiştirir; atmosfer ortak olduğu için küresel hava kirliliğini önlemez (III yanlış). Doğru cevap \"I ve II\"dir."
+  },
+  {
+    "id": "kim_04_ayd_060",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Aşağıdakilerden hangisi hava kirliliği kaynakları arasında gösterilemez?",
+    "gorsel": null,
+    "siklar": [
+      "Çöplüklerden sızan gazlar",
+      "Volkanik patlamalar",
+      "Rüzgar santralleri",
+      "Deodorantlar",
+      "Ekzoz gazları"
+    ],
+    "cevap": "Rüzgar santralleri",
+    "aciklama": "Çöplüklerden sızan metan gibi gazlar, volkanik patlamalarda açığa çıkan kükürtlü gazlar ve küller, deodorantlardaki itici gazlar ve taşıtlardan çıkan egzoz gazları hava kirliliği kaynaklarıdır. Rüzgar santralleri ise fosil yakıt yakmadan, temiz ve yenilenebilir şekilde elektrik ürettiği için hava kirliliği kaynağı değildir. Doğru cevap \"Rüzgar santralleri\"dir."
+  },
+  {
+    "id": "kim_04_ayd_061",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Hızlı kentleşme ve sanayileşme sonucu;\nI. Orman ve tarım arazileri azalır.\nII. Hava kirliliği artar.\nIII. Ozon tüketen gazların miktarı artar.\n\nolaylarından hangileri gerçekleşir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "Hızlı kentleşme ve plansız sanayileşme yerleşim ve fabrika alanı açmak için orman ve tarım arazilerinin azalmasına yol açar (I doğru). Artan enerji tüketimi, trafik ve sanayi bacaları hava kirliliğini artırır (II doğru). Endüstriyel faaliyetlerde ve soğutma sistemlerinde kullanılan ozon tabakasını incelten gazların salımı da artar (III doğru). Bu nedenle üç olay da gerçekleşir."
+  },
+  {
+    "id": "kim_04_ayd_062",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Zor",
+    "soru": "Mersin'de 30°C sıcaklıkta havadaki su buharının kısmi basıncının 60 mmHg olduğu ölçülüyor.\n\nBağıl nem oranının %40 olduğu bilindiğine göre aynı ortamda yağmurun yağabilmesi için suyun buhar basıncının kaç mmHg olması gerekir?",
+    "gorsel": null,
+    "siklar": [
+      "80",
+      "90",
+      "120",
+      "150",
+      "180"
+    ],
+    "cevap": "150",
+    "aciklama": "Bir ortamda yağmurun yağabilmesi (su buharının yoğuşmaya başlaması) için havanın neme doyması, yani bağıl nemin %100'e ulaşması gerekir. Bu durumda su buharının kısmi basıncı, o sıcaklıktaki denge buhar basıncına eşit olmalıdır.\n\nÖnce verilenlerden 30°C'deki denge buhar basıncını bulalım:\nBağıl Nem (%) = (Kısmi Buhar Basıncı / Denge Buhar Basıncı) × 100\n40 = (60 / Denge Buhar Basıncı) × 100\nDenge Buhar Basıncı = (60 × 100) / 40 = 150 mmHg\n\nDolayısıyla aynı ortamda yağmurun yağabilmesi için suyun buhar basıncının 150 mmHg olması gerekir. Doğru cevap 150'dir."
+  }
+]

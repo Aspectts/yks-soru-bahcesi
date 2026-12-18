@@ -1,0 +1,291 @@
+[
+  {
+    "id": "mat_17_3d_001",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "17. Veri - İstatistik",
+    "seviye": "Kolay",
+    "soru": "1, 1, 4, 7, 3, 3, 5, 2, 3\n\nYukarıda verilen veri dizisinin mod ve medyan değerlerinin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 7",
+      "B) 6",
+      "C) 5",
+      "D) 4",
+      "E) 3"
+    ],
+    "cevap": "B) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Öncelikle veri dizisini küçükten büyüğe doğru sıralayalım: 1, 1, 2, 3, 3, 3, 4, 5, 7.\n2) Mod (tepe değer), dizide en çok tekrar eden sayıdır. 3 sayısı 3 kez tekrar ettiği için mod = 3'tür.\n3) Medyan (ortanca), sıralı dizinin tam ortasındaki terimdir. 9 terimli bu dizide 5. terim ortancadır ve değeri 3'tür (medyan = 3).\n4) Mod ve medyan değerlerinin toplamı: 3 + 3 = 6 olur."
+  },
+  {
+    "id": "mat_17_3d_002",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "17. Veri - İstatistik",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen veri dizilerinin hangisinin modu vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3, 5, 9, 11",
+      "B) 2, 3, 3, 5, 7",
+      "C) 9, 9, 4, 4",
+      "D) 5, 5, 6, 6, 7, 7",
+      "E) 1, 1, 1, 3, 3, 3"
+    ],
+    "cevap": "B) 2, 3, 3, 5, 7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir veri dizisinin modunun (tepe değerinin) olabilmesi için diğerlerinden daha fazla tekrar eden bir değer bulunmalıdır. Tüm terimler eşit sayıda tekrar ediyorsa o veri dizisinin modu yoktur.\n2) A şıkkında tüm sayılar 1'er kez geçmektedir; modu yoktur.\n3) C ve D şıklarında tüm sayılar 2'şer kez, E şıkkında ise tüm sayılar 3'er kez tekrar ettiği için bu dizilerin de modu yoktur.\n4) B şıkkında ise 3 sayısı 2 kez, diğer sayılar 1'er kez tekrar etmektedir. Dolayısıyla modu 3'tür ve bu veri dizisinin modu vardır."
+  },
+  {
+    "id": "mat_17_3d_003",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "17. Veri - İstatistik",
+    "seviye": "Kolay",
+    "soru": "4, 4, 3, 2, 7\n\nYukarıda verilen veri dizisinin standart sapması kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) √(19/3)",
+      "B) √(19/4)",
+      "C) √(7/3)",
+      "D) √(7/2)",
+      "E) √(15/2)"
+    ],
+    "cevap": "D) √(7/2)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce veri dizisinin aritmetik ortalamasını bulalım:\nOrtalama = (4 + 4 + 3 + 2 + 7) ÷ 5 = 20 ÷ 5 = 4.\n2) Her bir verinin ortalamadan farkının karelerini toplayalım:\n(4 - 4)² + (4 - 4)² + (3 - 4)² + (2 - 4)² + (7 - 4)² = 0 + 0 + 1 + 4 + 9 = 14.\n3) Terim sayısı n = 5 olduğundan bu toplamı (n - 1) = 4'e bölüp karekökünü alalım:\nStandart sapma = √(14/4) = √(7/2) bulunur."
+  },
+  {
+    "id": "mat_17_3d_004",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "17. Veri - İstatistik",
+    "seviye": "Orta",
+    "soru": "5, 6, 3, 4, 6, x, 3\n\nYukarıda verilen veri dizisinin medyanı 5'tir.\nBuna göre, x'in alabileceği kaç farklı rakam vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 5",
+      "C) 6",
+      "D) 7",
+      "E) 8"
+    ],
+    "cevap": "B) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x dışındaki 6 terimi küçükten büyüğe sıralayalım: 3, 3, 4, 5, 6, 6.\n2) x de eklendiğinde 7 terimli bir dizi elde edilir. 7 terimli bir dizide medyan (ortanca), küçükten büyüğe sıralamadaki 4. terimdir.\n3) Medyanın 5 olabilmesi için 5'ten küçük 3 terim (3, 3, 4) varken x'in 5'ten küçük olmaması gerekir; yani x ≥ 5 olmalıdır.\n4) x bir rakam olduğu için x ∈ {5, 6, 7, 8, 9} değerlerini alabilir.\n5) Buna göre x'in alabileceği 5 farklı rakam vardır."
+  },
+  {
+    "id": "mat_17_3d_005",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "17. Veri - İstatistik",
+    "seviye": "Orta",
+    "soru": "a, b ve c sayılarının standart sapması 2'dir.\n• a + 4, b + 4 ve c + 4 sayılarının standart sapması x'tir.\n• 2a, 2b ve 2c sayılarının standart sapması y'dir.\n\nBuna göre, x + y toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 8",
+      "C) 10",
+      "D) 12",
+      "E) 14"
+    ],
+    "cevap": "A) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir veri grubundaki tüm sayılara aynı sabit sayı eklenirse verilerin ortalaması da aynı miktarda artar, dolayısıyla verilerin ortalamaya olan uzaklıkları (sapmaları) değişmez. Bu nedenle a + 4, b + 4 ve c + 4 sayılarının standart sapması değişmez: x = 2.\n2) Bir veri grubundaki tüm sayılar k gibi pozitif bir sabit sayı ile çarpılırsa standart sapma da k katına çıkar. Sayılar 2 ile çarpıldığı için y = 2 × 2 = 4 olur.\n3) x + y = 2 + 4 = 6 bulunur."
+  },
+  {
+    "id": "mat_17_3d_006",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "17. Veri - İstatistik",
+    "seviye": "Kolay",
+    "soru": "Ardışık 20 çift tam sayıdan oluşan bir sayı dizisinin aralık değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 30",
+      "B) 32",
+      "C) 34",
+      "D) 36",
+      "E) 38"
+    ],
+    "cevap": "E) 38",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ardışık çift tam sayılar arasındaki fark 2'dir.\n2) Dizinin en küçük terimine 2k dersek, 20. (en büyük) terim 2k + (20 - 1) × 2 = 2k + 38 olur.\n3) Bir veri dizisinin aralık (açıklık) değeri, en büyük terim ile en küçük terim arasındaki farktır: (2k + 38) - 2k = 38."
+  },
+  {
+    "id": "mat_17_3d_007",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "17. Veri - İstatistik",
+    "seviye": "Kolay",
+    "soru": "Bir mağazanın 10 gün süreyle sattığı ürün sayıları aşağıda verilmiştir.\n15, 30, 20, 30, 45, 52, 63, 36, 42, 56\nBuna göre, oluşan veri dizisinin medyan değeri mod'undan kaç fazladır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 8",
+      "B) 9",
+      "C) 10",
+      "D) 11",
+      "E) 12"
+    ],
+    "cevap": "B) 9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verileri küçükten büyüğe sıralayalım: 15, 20, 30, 30, 36, 42, 45, 52, 56, 63.\n2) Veri dizisinde 10 terim (çift sayıda) olduğu için medyan (ortanca), 5. ve 6. terimlerin aritmetik ortalamasıdır: (36 + 42) ÷ 2 = 78 ÷ 2 = 39.\n3) Mod, veri dizisinde en çok tekrar eden değerdir. 30 sayısı 2 kez tekrar ettiği için mod = 30'dur.\n4) Medyan değerinin mod'undan farkı: 39 - 30 = 9."
+  },
+  {
+    "id": "mat_17_3d_008",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "17. Veri - İstatistik",
+    "seviye": "Kolay",
+    "soru": "3, 7, 21, 19, 10\nYukarıda verilen sayı dizisine hangi sayı 6. eleman olarak dahil edilirse aritmetik ortalama değişmez?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 10",
+      "C) 11",
+      "D) 12",
+      "E) 13"
+    ],
+    "cevap": "D) 12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen 5 sayının toplamını bulalım: 3 + 7 + 21 + 19 + 10 = 60.\n2) Mevcut dizinin aritmetik ortalaması: 60 ÷ 5 = 12.\n3) Bir veri grubuna grubun aritmetik ortalamasına eşit bir sayı eklendiğinde yeni ortalama değişmez. Bu nedenle 6. eleman olarak 12 dahil edilmelidir."
+  },
+  {
+    "id": "mat_17_3d_009",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "17. Veri - İstatistik",
+    "seviye": "Orta",
+    "soru": "14, 10, 8, 4, 5, 7, x\nYukarıda verilen veri dizisi ile ilgili aşağıdaki bilgiler biliniyor:\n• Modu yoktur.\n• Medyanı 7'dir.\nBuna göre, x sayma sayısının alabileceği kaç farklı değer vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3",
+      "B) 4",
+      "C) 5",
+      "D) 6",
+      "E) 7"
+    ],
+    "cevap": "B) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x dışındaki 6 sayıyı küçükten büyüğe sıralayalım: 4, 5, 7, 8, 10, 14.\n2) Toplam 7 terim bulunduğu için sıralı dizide 4. terim medyandır. Medyanın 7 olabilmesi için 7'den küçük veya eşit üç terim bulunmalıdır; yani x ≤ 7 olmalıdır.\n3) Dizinin modu olmadığı için hiçbir terim birden fazla kez tekrar etmemelidir. Bu durumda x, mevcut terimlerden farklı olmalıdır (x ≠ 4, 5, 7).\n4) x bir sayma sayısı (1, 2, 3, ...) olduğundan x < 7 ve x ∉ {4, 5} koşullarını sağlayan değerler 1, 2, 3 ve 6'dır. Toplam 4 farklı değer vardır."
+  },
+  {
+    "id": "mat_17_3d_010",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "17. Veri - İstatistik",
+    "seviye": "Orta",
+    "soru": "Aritmetik ortalamaları 3 olan a, b ve c sayılarıyla ilgili,\n• a² - 6a - 5 = 0\n• b² - 6b - 12 = 0\n• c² - 6c - 20 = 0\nbilgileri veriliyor.\nBuna göre; a, b ve c sayılarının standart sapması kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2√2",
+      "B) 2√3",
+      "C) 4",
+      "D) 3√2",
+      "E) 4√2"
+    ],
+    "cevap": "E) 4√2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aritmetik ortalama x̄ = 3'tür. 3 terimli bir dizinin standart sapması s = √[((a - 3)² + (b - 3)² + (c - 3)²) ÷ (3 - 1)] formülüyle hesaplanır.\n2) Verilen denklemleri tam kareye tamamlayalım:\n   a² - 6a - 5 = 0 ⇒ (a - 3)² - 9 - 5 = 0 ⇒ (a - 3)² = 14\n   b² - 6b - 12 = 0 ⇒ (b - 3)² - 9 - 12 = 0 ⇒ (b - 3)² = 21\n   c² - 6c - 20 = 0 ⇒ (c - 3)² - 9 - 20 = 0 ⇒ (c - 3)² = 29\n3) Kareler toplamı: 14 + 21 + 29 = 64.\n4) Standart sapma: s = √(64 ÷ 2) = √32 = 4√2."
+  },
+  {
+    "id": "mat_17_3d_011",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "17. Veri - İstatistik",
+    "seviye": "Orta",
+    "soru": "Bir veri grubundaki sayılar küçükten büyüğe doğru sıralandığında gruptaki terim sayısı tek ise ortadaki sayıya, çift ise ortadaki iki sayının aritmetik ortalamasına o veri grubunun medyanı (ortanca) denir.\n\nBir basketbol takımında oyuncuların boylarının aritmetik ortalaması 180 cm'dir. Takımın en uzun oyuncusu olan Ali 193 cm, en kısa oyuncusu olan Berk ise 157 cm boyundadır.\n\nAli ve Berk takımdan ayrıldıktan sonra takımdaki oyuncuların boylarının aritmetik ortalama ve medyan değerlerindeki değişim aşağıdakilerin hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Aritmetik ortalama: Azalır, Medyan: Azalır",
+      "B) Aritmetik ortalama: Artar, Medyan: Artar",
+      "C) Aritmetik ortalama: Azalır, Medyan: Değişmez",
+      "D) Aritmetik ortalama: Artar, Medyan: Değişmez",
+      "E) Aritmetik ortalama: Değişmez, Medyan: Azalır"
+    ],
+    "cevap": "D) Aritmetik ortalama: Artar, Medyan: Değişmez",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Takımdan ayrılan Ali ve Berk'in boyları toplamı 193 + 157 = 350 cm, ikisinin aritmetik ortalaması ise 350 ÷ 2 = 175 cm'dir.\n2) Takımın genel ortalaması 180 cm olduğu için, ortalaması 175 cm (180'den küçük) olan iki kişi ayrıldığında kalan oyuncuların boy ortalaması artar.\n3) Ali en uzun (en büyük değer), Berk ise en kısa (en küçük değer) oyuncu olduğundan küçükten büyüğe sıralı veride biri baştan diğeri sondan çıkarılır.\n4) Baştan ve sondan birer terim çıkarıldığında ortadaki terim (veya ortadaki iki terim) aynı kalacağından medyan değişmez.\n5) Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_17_3d_012",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "17. Veri - İstatistik",
+    "seviye": "Kolay",
+    "soru": "Bir memur, maaşının %20'sini ev kirasına, kalan parasının %25'ini faturalara, kalan parasını ise mutfak masrafına harcıyor.\n\nBuna göre, harcadığı paralar daire grafiği ile gösterilirse, faturalara harcadığı parayı gösteren daire diliminin merkez açısı kaç derecedir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 56",
+      "B) 64",
+      "C) 72",
+      "D) 80",
+      "E) 90"
+    ],
+    "cevap": "C) 72",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Memurun maaşına 100x diyelim.\n2) Ev kirasına harcanan para: 100x · (20 ÷ 100) = 20x olur. Kalan para: 100x - 20x = 80x'tir.\n3) Faturalara harcanan para kalan paranın %25'idir: 80x · (25 ÷ 100) = 20x olur.\n4) Tüm maaş (100x) daire grafiğinde 360°'ye karşılık gelir.\n5) Faturalar maaşın 20x ÷ 100x = 1/5'i olduğundan merkez açısı 360° ÷ 5 = 72° bulunur."
+  },
+  {
+    "id": "mat_17_3d_013",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "17. Veri - İstatistik",
+    "seviye": "Orta",
+    "soru": "Pozitif terimli ve sonlu bir veri dizisinin aritmetik ortalaması geometrik ortalamasına eşittir.\n\nBu sayı dizisi ile ilgili;\nI. Açıklık değeri sıfırdır.\nII. Medyan, veri dizisinin bir elemanıdır.\nIII. Standart sapması sıfırdır.\n\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Pozitif terimli bir sayı dizisinin aritmetik ortalamasının geometrik ortalamasına eşit olması ancak dizideki tüm terimlerin birbirine eşit olması durumunda mümkündür.\n2) Tüm terimler aynı c değerine eşit olduğundan en büyük terim ile en küçük terim de c olur; dolayısıyla açıklık değeri c - c = 0'dır (I doğru).\n3) Tüm terimler c olduğu için ortanca (medyan) değeri de c'dir ve dizinin bir elemanıdır (II doğru).\n4) Her terimin aritmetik ortalamadan farkı c - c = 0 olduğu için standart sapma 0'dır (III doğru).\n5) Üç ifade de doğru olduğundan cevap E şıkkıdır."
+  },
+  {
+    "id": "mat_17_3d_014",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "17. Veri - İstatistik",
+    "seviye": "Orta",
+    "soru": "a, b ve c tam sayılar olmak üzere\n4, 7, 9, 10, 14, a, b, 17, c\nterimleri birbirinden farklı ve küçükten büyüğe doğru sıralanmış yukarıdaki sayı dizisinin aritmetik ortalaması 13'tür.\n\nBuna göre, bu sayı dizisinin aralık değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 21",
+      "C) 22",
+      "D) 23",
+      "E) 24"
+    ],
+    "cevap": "B) 21",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Dizide 9 terim vardır ve aritmetik ortalaması 13 olduğuna göre terimlerin toplamı 9 × 13 = 117'dir.\n2) Bilinen terimlerin toplamı: 4 + 7 + 9 + 10 + 14 + 17 = 61'dir.\n3) Buradan a + b + c = 117 - 61 = 56 bulunur.\n4) Terimler birbirinden farklı tam sayılar ve küçükten büyüğe sıralı olduğu için 14 < a < b < 17 eşitsizliğinden a = 15 ve b = 16 olmalıdır.\n5) a + b + c = 56 eşitliğinde 15 + 16 + c = 56 ⇒ c = 25 bulunur.\n6) Dizinin aralık değeri (açıklık) = en büyük terim - en küçük terim = 25 - 4 = 21'dir."
+  },
+  {
+    "id": "mat_17_3d_015",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "17. Veri - İstatistik",
+    "seviye": "Kolay",
+    "soru": "• 4, 5, 6, 7, 8 sayılarının standart sapması a'dır.\n• 5, 5, 5, 5, 5 sayılarının standart sapması b'dir.\n• 1, 7, 12, 10, 3 sayılarının standart sapması c'dir.\n\nBuna göre, aşağıdakilerden hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) a < b < c",
+      "B) a < c < b",
+      "C) b < a < c",
+      "D) b < c < a",
+      "E) c < a < b"
+    ],
+    "cevap": "C) b < a < c",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci grupta (5, 5, 5, 5, 5) tüm veriler birbirine eşit olduğu için ortalamadan sapma yoktur ve b = 0'dır.\n2) Birinci grupta (4, 5, 6, 7, 8) aritmetik ortalama 6'dır. Farkların kareleri toplamı (4 - 6)² + (5 - 6)² + (6 - 6)² + (7 - 6)² + (8 - 6)² = 4 + 1 + 0 + 1 + 4 = 10'dur. Standart sapma a = √(10 ÷ 4) = √2,5 olur.\n3) Üçüncü grupta (1, 7, 12, 10, 3) toplam 33 ve aritmetik ortalama 6,6'dır. Farkların kareleri toplamı (1 - 6,6)² + (7 - 6,6)² + (12 - 6,6)² + (10 - 6,6)² + (3 - 6,6)² = 31,36 + 0,16 + 29,16 + 11,56 + 12,96 = 85,2'dir. Standart sapma c = √(85,2 ÷ 4) = √21,3 olur.\n4) 0 < √2,5 < √21,3 olduğundan sıralama b < a < c şeklindedir."
+  },
+  {
+    "id": "mat_17_3d_016",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "17. Veri - İstatistik",
+    "seviye": "Orta",
+    "soru": "Altı kişinin aday olduğu bir seçimde adayların aldıkları oy sayıları olan A, B, C, D, E ve F arasında\n2A = 3B = 4C = D = E = 6F\nbağıntısı vardır.\nBuna göre; A, B, C, D, E ve F sayılarının oluşturduğu sayı dizisinin medyanı 20 olduğuna göre, aralık değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 30",
+      "B) 32",
+      "C) 35",
+      "D) 36",
+      "E) 40"
+    ],
+    "cevap": "E) 40",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 2, 3, 4, 1 ve 6 katsayılarının en küçük ortak katı 12 olduğundan 2A = 3B = 4C = D = E = 6F = 12k diyelim (k > 0).\n2) Her bir adayın oy sayısını k cinsinden yazalım: F = 2k, C = 3k, B = 4k, A = 6k, D = 12k, E = 12k.\n3) Sayı dizisini küçükten büyüğe sıralayalım: 2k, 3k, 4k, 6k, 12k, 12k.\n4) Dizide 6 terim (çift sayıda terim) olduğu için medyan, ortadaki 3. ve 4. terimlerin aritmetik ortalamasıdır: (4k + 6k) ÷ 2 = 5k.\n5) Medyan 20 verildiğinden 5k = 20 ⇒ k = 4 bulunur.\n6) En büyük değer 12k = 12 × 4 = 48, en küçük değer 2k = 2 × 4 = 8 olur. Aralık değeri (açıklık) = 48 - 8 = 40 olarak bulunur."
+  },
+  {
+    "id": "mat_17_3d_017",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "17. Veri - İstatistik",
+    "seviye": "Orta",
+    "soru": "m bir pozitif tam sayı olmak üzere,\nm, 3m, 2m, 3m, 2m, m\nveri dizisinin standart sapması 4√5 'tir.\nBuna göre, veri dizisinin açıklığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 30",
+      "B) 28",
+      "C) 24",
+      "D) 20",
+      "E) 15"
+    ],
+    "cevap": "D) 20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce 6 terimli veri dizisinin aritmetik ortalamasını bulalım: (m + 3m + 2m + 3m + 2m + m) ÷ 6 = 12m ÷ 6 = 2m.\n2) Her terimin aritmetik ortalamadan farkının karesini hesaplayalım:\n   • İki tane m için: (m - 2m)² = (-m)² = m² ⇒ toplam 2m²\n   • İki tane 2m için: (2m - 2m)² = 0 ⇒ toplam 0\n   • İki tane 3m için: (3m - 2m)² = m² ⇒ toplam 2m²\n   Kareler toplamı = 2m² + 0 + 2m² = 4m² olur.\n3) Standart sapma formülü s = √[(kareler toplamı) ÷ (terim sayısı - 1)] şeklindedir. Buna göre:\n   √(4m² ÷ 5) = 4√5\n4) Her iki tarafın karesini alalım (m > 0): 4m² ÷ 5 = 16 × 5 = 80 ⇒ 4m² = 400 ⇒ m² = 100 ⇒ m = 10.\n5) Veri dizisinin en büyük elemanı 3m, en küçük elemanı m olduğundan açıklık = 3m - m = 2m = 2 × 10 = 20 bulunur."
+  }
+]

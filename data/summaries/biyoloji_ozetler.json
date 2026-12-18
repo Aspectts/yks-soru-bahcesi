@@ -1,0 +1,341 @@
+[
+  {
+    "topic_id": 372,
+    "topic_name": "1. Yaşam Bilimi Biyoloji",
+    "title": "Yaşam Bilimi Biyoloji — 3 Dakikada Hap Bilgiler 🧬",
+    "icon": "🧪",
+    "sections": [
+      {
+        "heading": "1. Canlıların Ortak Özellikleri",
+        "points": [
+          "<b>Hücresel Yapı:</b> Tüm canlılar en az bir hücreden oluşur (Tek hücreli veya çok hücreli).",
+          "<b>Beslenme:</b> Ototrof (üretici) veya heterotrof (tüketici).",
+          "<b>Solunum & ATP:</b> Tüm canlılar hücresel solunumla ATP üretir ve harcar (fosforilasyon & defosforilasyon).",
+          "<b>Boşaltım:</b> Metabolik atıkları uzaklaştırma (Böbrek, ter, yaprak dökümü veya kontraktil koful).",
+          "<b>Metabolizma:</b> Anabolizma (yapım/özümleme) + Katabolizma (yıkım/yadımlama). Dehidrasyon yapım, hidroliz yıkımdır.",
+          "<b>Homostazi:</b> Kararlı iç çevre dengesi. Tüm canlılar iç dengesini korumak zorundadır.",
+          "<b>Uyarılara Tepki:</b> Çevreye adaptasyon ve refleks/yönelim.",
+          "<b>Üreme:</b> Türün devamı için şarttır; ancak <u>bireyin yaşamı için zorunlu değildir</u> (Kısır bireyler de yaşar!)."
+        ]
+      },
+      {
+        "heading": "2. İnorganik Bileşikler (Su, Mineraller, Asit-Baz-Tuz)",
+        "points": [
+          "<b>Su:</b> Kohezyon (su moleküllerinin birbirini çekmesi -> yüzey gerilimi), Adhezyon (su moleküllerinin borulara tutunması -> bitkide su iletimi). Özgül ısısı yüksektir (denizlerin geç ısınıp geç soğuması, vücut ısısının dengelenmesi). İyi bir çözücüdür.",
+          "<b>Mineraller:</b> Sindirilmezler, enerji vermezler! Enzimlerin yapısına <b>kofaktör</b> olarak katılırlar. Eksikliklerinde hastalıklar görülür (Fe eksikliği -> anemi, Ca eksikliği -> kemik erimesi/tetani, I eksikliği -> guatr)."
+        ]
+      },
+      {
+        "heading": "3. Organik Bileşikler (Karbonhidrat, Yağ, Protein, Enzim)",
+        "points": [
+          "<b>Enerji Verme Sırası:</b> 1. Karbonhidrat ➡️ 2. Yağ ➡️ 3. Protein",
+          "<b>En Çok Enerji Veren:</b> 1. Yağ (> 9 kcal/g, bol hidrojen içerir) ➡️ 2. Protein ➡️ 3. Karbonhidrat",
+          "<b>Yapıya Katılma Sırası:</b> 1. Protein (> %50) ➡️ 2. Yağ ➡️ 3. Karbonhidrat",
+          "<b>Karbonhidratlar:</b> Monosakkaritler (Glikoz, Fruktoz, Galaktoz - sindirilmez, doğrudan kana geçer). Disakkaritler (Maltoz, Sükroz/Sakkaroz, Laktoz). Polisakkaritler: Depo (Bitkide <i>Nişasta</i>, Hayvan/Mantar/Bakteride <i>Glikojen</i>) — Yapısal (Bitkide <i>Selüloz</i>, Eklem bacaklı ve Mantarda Azotlu <i>Kitin</i>).",
+          "<b>Lipitler (Yağlar):</b> Trigliserit (3 Yağ Asidi + 1 Gliserol + 3 Peptit/Ester bağı). Fosfolipit (Hücre zarının çift katlı yapısı; başı hidrofilik-suyu seven, kuyruğu hidrofobik-suyu sevmeyen). Steroitler (Kolesterol, eşey hormonları; monomer yapılıdır, sindirilmez).",
+          "<b>Proteinler:</b> Amino asitlerin peptit bağlarıyla birleşmesi. DNA şifresine göre ribozomda sentezlenir. Yüksek sıcaklık, pH ve basınçta yapısı bozulur (<b>Denatürasyon</b>). Primer yapıdaki peptit bağları kopmaz!",
+          "<b>Enzimler:</b> Biyolojik katalizörlerdir. <u>Reaksiyonu başlatmazlar</u>, başlamış reaksiyonu hızlandırır ve <b>aktivasyon enerjisini düşürürler</b>. Substrata anahtar-kilit uyumuyla bağlanırlar. Reaksiyondan değişmeden çıkarlar, tekrar tekrar kullanılırlar. Bileşik enzim = Apoenzim (protein) + Koenzim (vitamin) veya Kofaktör (mineral)."
+        ]
+      },
+      {
+        "heading": "4. Nükleik Asitler & ATP",
+        "points": [
+          "<b>Nükleotit:</b> Azotlu Organik Baz + Pentoz Şekeri (Riboz veya Deoksiriboz) + Fosfat grubu.",
+          "<b>DNA:</b> Çift zincirli, sarmal yapı. Şekeri Deoksiriboz, özel bazı Timin. Kendini eşler (Replikasyon). A=T (ikili hidrojen bağı), G≡C (üçlü hidrojen bağı).",
+          "<b>RNA:</b> Tek zincirli. Şekeri Riboz, özel bazı Urasil. Kendini eşleyemez, DNA tarafından sentezlenir. Türleri: mRNA (şifre taşır), tRNA (amino asit taşır), rRNA (ribozomun yapısına katılır).",
+          "<b>ATP:</b> Adenin bazı + Riboz şekeri + 3 Fosfat grubu. Hücrede depolanmaz, üretildiği yerde hemen tüketilir. Hücreden hücreye aktarılmaz!"
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Enerji kullanım önceliği:</b> <b>K</b>aygısız <b>Y</b>aşayan <b>P</b>rens (Karbonhidrat ➡️ Yağ ➡️ Protein)",
+      "💡 <b>Polisakkaritler Şifresi:</b> <b>G-N-K-S</b> (Depolar: Glikojen, Nişasta — Yapısallar: Kitin, Selüloz). Unutma: Kitin'de azot (N) vardır!",
+      "💡 <b>Vitamin Çözünürlüğü:</b> Yağda eriyenler <b>ADEK</b> (Karaciğerde depolanır, eksikliği geç hissedilir). Suda eriyenler <b>B ve C</b> (Günlük alınmalı, fazlası idrarla atılır)."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı 1:</b> Enzimler reaksiyonu BAŞLATMAZ! Başlatmak için gereken aktivasyon enerjisini düşürür.",
+      "⚠️ <b>ÖSYM Tuzağı 2:</b> Çizgili kaslardaki glikojen parçalanınca glikoz-6-fosfat oluşur, doğrudan kana glikoz olarak verilmez (kas kendi harcar). Karaciğer glikojeni ise kan şekerini yükseltir.",
+      "⚠️ <b>ÖSYM Tuzağı 3:</b> Monosakkaritler ve mineraller sindirilmez! Hücre zarındaki porlardan doğrudan geçer."
+    ],
+    "motivation_quote": "Aşkım Yaşam Bilimi TYT Biyoloji'nin temelidir. Buradaki 1 soru cepte! Sen yaparsın, çok akıllısın 🌸"
+  },
+  {
+    "topic_id": 373,
+    "topic_name": "2. Hücre ve Organelleri",
+    "title": "Hücre ve Organelleri — 3 Dakikada Hap Bilgiler 🧬",
+    "icon": "🔬",
+    "sections": [
+      {
+        "heading": "1. Prokaryot vs Ökaryot Hücre Farkı",
+        "points": [
+          "<b>Prokaryot (Bakteriler & Arkeler):</b> Çekirdek zarı YOK, zarlı organel (mitokondri, kloroplast vb.) YOK! Sadece zarsız tek organeli olan <b>Ribozom</b> vardır. DNA'sı halkasaldır ve sitoplazmada çıplak bulunur.",
+          "<b>Ökaryot (Protista, Mantar, Bitki, Hayvan):</b> Çekirdek zarı VAR, zarlı ve zarsız organelleri VAR. DNA doğrusal ve histon proteinleriyle sarılıdır.",
+          "<b>Hücre Duvarı Bulunanlar:</b> Bakteri (peptidoglikan), Arke (psödopeptidoglikan), Mantar (kitin), Bitki (selüloz). <u>Hayvan hücresinde hücre duvarı YOKTUR!</u>"
+        ]
+      },
+      {
+        "heading": "2. Zarsız, Tek Zarlı ve Çift Zarlı Organeller",
+        "points": [
+          "<b>Zarsız Organeller:</b> Ribozom (protein sentezi, tüm canlılarda ortak) ve Sentrozom (iğ ipliklerini üretir, hayvan hücrelerinde var, yüksek yapılı bitkilerde yok).",
+          "<b>Tek Zarlı Organeller:</b> Endoplazmik Retikulum (kanal sistemi/madde iletimi), Golgi (salgı ve paketleme), Lizozom (hücre içi sindirim, akrozom/otoliz, gelişmiş bitkide yok), Koful (depo, besin, kontraktil koful tatlı su tek hücrelilerinde fazla suyu atar), Peroksizom (katalaz enzimiyle H2O2 parçalar).",
+          "<b>Çift Zarlı Organeller:</b> <b>Mitokondri</b> (oksijenli solunumla ATP üretir; krista ve matriks; kendine ait DNA, RNA ve ribozomu var) ve <b>Plastitler</b> (Kloroplast, Kromoplast, Lökoplast; çift zarlıdır, kendilerine ait DNA, RNA, ribozomları vardır)."
+        ]
+      },
+      {
+        "heading": "3. Hücre Zarından Madde Geçişleri (ÖSYM'nin Favorisi!)",
+        "points": [
+          "<b>Pasif Taşıma (ATP harcanmaz, enzim kullanılmaz, çoktan aza):</b>",
+          "• <i>Basit Difüzyon:</i> Gazlar, yağda çözünenler (ADEK), fosfolipit tabakasından doğrudan geçer.",
+          "• <i>Kolaylaştırılmış Difüzyon:</i> Taşıyıcı protein veya kanal kullanılır (Glikoz, fruktoz vb.).",
+          "• <i>Osmoz:</i> Suyun yarı geçirgen zardan difüzyonu. Hipertonik (çok yoğun) ortamda hücre su kaybeder ve büzülür (<b>Plazmoliz</b>). Hipotonik (az yoğun) ortamda hücre su alıp şişer (<b>Deplazmoliz</b>). Fazla su alıp patlama (<b>Hemoliz</b> - çeperi olan bitkide görülmez, çepersiz hayvanda görülür!).",
+          "<b>Aktif Taşıma (ATP harcanır, enzim kullanılır, azdan çoğa):</b> Küçük moleküller derişim farkına zıt yönde taşınır. Canlılık şarttır!",
+          "<b>Büyük Moleküllerin Geçişi (Zardan geçemeyenler, daima ATP harcanır):</b>",
+          "• <i>Endositoz:</i> Hücre içine alma (Fagositoz katı, Pinositoz sıvı). Hücre zarı yüzeyi <u>küçülür</u>. Çeperi olan hücrelerde görülmez!",
+          "• <i>Ekzositoz:</i> Hücre dışına atma (Enzim, hormon salgılama). Hücre zarı yüzeyi <u>büyür</u>. Çeperli ve çepersiz tüm ökaryotlarda görülebilir."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Hücre İçi Yoğunluk & Su İlişkisi:</b> Su daima <b>çok yoğun (hipertonik)</b> olan tarafa doğru koşar!",
+      "💡 <b>Zarsız Organeller:</b> <b>R-S</b> (Ribozom - Sentrozom). Diğerleri ya tek zarlı ya çift zarlıdır.",
+      "💡 <b>Çift Zarlılar:</b> <b>M-P</b> (Mitokondri - Plastitler: Kloroplast, Kromoplast, Lökoplast)."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı 1:</b> Bakterilerde fotosentez yapanlar vardır ama <u>kloroplast organeli YOKTUR</u>, sitoplazmada klorofil pigmenti vardır!",
+      "⚠️ <b>ÖSYM Tuzağı 2:</b> Bakteriler oksijenli solunum yapabilir ama <u>mitokondrisi YOKTUR</u>, mezozom veya hücre zarı kıvrımlarında ETS elemanları vardır!",
+      "⚠️ <b>ÖSYM Tuzağı 3:</b> Endositozda hücre zarı küçülür, ekzositozda hücre zarı büyür. İkisinde de ATP mutlaka harcanır."
+    ],
+    "motivation_quote": "Hücre konusu soru kaçırmaman gereken en zevkli ünitedir sevgilim. Şıkları okurken organel özelliklerini hatırla, doğru cevap parlayacak! 🔬✨"
+  },
+  {
+    "topic_id": 374,
+    "topic_name": "3. Canlılar Dünyası ve Sınıflandırma",
+    "title": "Canlılar Dünyası ve Sınıflandırma — 3 Dakikada Hap Bilgiler 🧬",
+    "icon": "🦁",
+    "sections": [
+      {
+        "heading": "1. Sınıflandırma Basamakları (Taksonomi)",
+        "points": [
+          "<b>Hiyerarşik Sıra:</b> Tür ➡️ Cins ➡️ Familya (Aile) ➡️ Takım ➡️ Sınıf ➡️ Şube ➡️ Âlem",
+          "<b>Türden Âleme Doğru Gidildikçe:</b> Birey sayısı artar, çeşitlilik artar. Ortak gen, protein benzerliği ve akrabalık <u>azalır</u>.",
+          "<b>Âlemden Türe Doğru Gidildikçe:</b> Akrabalık artar, benzerlik artar, çeşitlilik azalır.",
+          "<b>İkili Adlandırma (Binomial):</b> <i>Felis leo</i> (Aslan). İlk kelime <b>Cins adı</b> (büyük harfle başlar), ikinci kelime <b>Tanımlayıcı ad</b> (küçük harf). Akrabalığı gösteren tek şey <u>cins adının aynı olmasıdır</u>!"
+        ]
+      },
+      {
+        "heading": "2. 6 Büyük Âlem Özeti",
+        "points": [
+          "<b>1. Bakteriler:</b> Prokaryot, tek hücreli, peptidoglikan çeper. Endospor (olumsuz koşullarda hayatta kalma zırhı; üreme değildir!). Plazmit DNA ile antibiyotik direnci aktarımı (Konjugasyon).",
+          "<b>2. Arkeler:</b> Prokaryot, aşırı (ekstrem) koşullarda yaşarlar (Termofil sıcak, Halofil tuzlu, Metanojen metan üreten). Metanojen arkeler zorunlu anaeroptur.",
+          "<b>3. Protista:</b> Ökaryot tek/çok hücreliler. Amip (yalancı ayak), Öglena (kloroplastı var, hem ototrof hem heterotrof), Paramesyum (siller, çift çekirdek, kontraktil koful), Algler (ototrof, selüloz çeper, suda oksijen kaynağı).",
+          "<b>4. Mantarlar (Fungi):</b> Ökaryot, heterotrof (ayrıştırıcı/parazit). Kitin çeper, glikojen depo. Hif ve miselyum yapıları. Kloroplastları KESİNLİKLE YOKTUR!",
+          "<b>5. Bitkiler:</b> Ökaryot, çok hücreli, ototrof (kloroplast var), selüloz çeper, nişasta depo. Damarsız tohumsuz (Kara yosunu), Damarlı tohumsuz (Eğrelti otu), Açık tohumlu (Çam - kozalaklı, yaprak dökmez), Kapalı tohumlu (Tek çenekli lale/mısır, çift çenekli fasulye/elma).",
+          "<b>6. Hayvanlar:</b> Ökaryot, çok hücreli, heterotrof, aktif hareket ederler, hücre duvarı YOKTUR, glikojen depolarlar. Omurgasızlar (Sünger, Sölenter, Solucan, Yumuşakça, Eklem bacaklı, Derisi dikenli) ve Omurgalılar (Balık, Kurbağa, Sürüngen, Kuş, Memeli)."
+        ]
+      },
+      {
+        "heading": "3. Omurgalı Hayvanların Karşılaştırması",
+        "points": [
+          "<b>Balıklar:</b> Kalpleri 2 odacıklı, kirli kan pompalar, solungaç solunumu, soğukkanlı.",
+          "<b>İki Yaşamlılar (Kurbağalar):</b> Kalpleri 3 odacıklı, başkalaşım (metamorfoz) geçirirler, deri ve akciğer solunumu.",
+          "<b>Sürüngenler:</b> Kalpleri 3 odacıklı (karıncıkta yarım perde var; Timsah'ta Panizza kanalı ile 4 odacık), pullu deri, akciğer solunumu.",
+          "<b>Kuşlar:</b> Kalpleri 4 odacıklı, <b>sıcakkanlı</b>, vücutları <u>tüy</u> ile kaplı, akciğerlerine bağlı hava keseleri var, çekirdeksiz alyuvar YOK (alyuvarları çekirdeklidir!).",
+          "<b>Memeliler (Sadece Memelilere Özgü 4 Şey):</b> 1) Vücutları <u>kıl</u> ile kaplıdır, 2) <b>Alveollü</b> akciğer, 3) <b>Çizgili kaslı diyafram</b> zarı, 4) Olgun alyuvarları <b>çekirdeksizdir</b>, 5) Ter ve süt bezleri vardır."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Taksonomi Sıralaması:</b> <b>T</b>ürkiye <b>C</b>umhuriyeti <b>F</b>utbol <b>T</b>akımı <b>S</b>ahada <b>Ş</b>ut <b>A</b>ttı (Tür ➡️ Cins ➡️ Familya ➡️ Takım ➡️ Sınıf ➡️ Şube ➡️ Âlem)",
+      "💡 <b>Sadece Memelilerde Olanlar:</b> <b>K-A-Ç-S</b> (<b>K</b>ıl, <b>A</b>lveol, <b>Ç</b>ekirdeksiz olgun alyuvar, <b>S</b>üt/ter bezi ve çizgili diyafram). Kuşta tüy, memelide kıl vardır!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı 1:</b> <i>Pinus nigra</i> (Karaçam) ile <i>Populus nigra</i> (Karasöğüt) yakın akraba DEĞİLDİR! İkinci kelimeleri (nigra=kara) sadece sıfattır. Akrabalık için ilk kelimeleri (cins) aynı olmalıdır!",
+      "⚠️ <b>ÖSYM Tuzağı 2:</b> Balina, yunus ve yarasa balık veya kuş DEĞİL; doğuran ve süt veren <b>MEMELİDİR</b>!",
+      "⚠️ <b>ÖSYM Tuzağı 3:</b> Bakterilerde endospor üreme değil, korunma yöntemidir; birey sayısı artmaz!"
+    ],
+    "motivation_quote": "Canlılar dünyası çok zengin ama taksonomi şifrelerimizle hepsi aklında! Bir soru buradan garanti 🦁🌸"
+  },
+  {
+    "topic_id": 375,
+    "topic_name": "4. Hücre Bölünmeleri ve Üreme",
+    "title": "Hücre Bölünmeleri ve Üreme — 3 Dakikada Hap Bilgiler 🧬",
+    "icon": "✂️",
+    "sections": [
+      {
+        "heading": "1. Hücre Neden Bölünür?",
+        "points": [
+          "Hacim / Yüzey oranının bozulması (r<sup>3</sup> / r<sup>2</sup> dengesizliği). Çekirdeğin hücreyi yönetmekte zorlanması (Sitoplazma / Çekirdek oranı).",
+          "Bölünme emrini <b>çekirdek</b> verir. DNA eşlenmişse (S evresi) bölünme artık durdurulamaz!"
+        ]
+      },
+      {
+        "heading": "2. Mitoz Bölünme Özeti",
+        "points": [
+          "Vücut (somatik) hücrelerinde görülür. <b>2n ➡️ 2n</b> veya <b>n ➡️ n</b> kromozom sayısı değişmez.",
+          "Kalıtsal çeşitlilik <u>sağlamaz</u> (Mutasyon hariç yavrular ana hücrenin kopyasıdır).",
+          "Tek hücrelilerde üremeyi; çok hücrelilerde büyüme, gelişme ve onarımı sağlar.",
+          "<b>Evreler (İ-P-M-A-T):</b>",
+          "• <i>İnterfaz:</i> G1, S (DNA replikasyonu), G2 hazırlık evreleri.",
+          "• <i>Profaz:</i> Kromatin iplikler kromozoma dönüşür, çekirdek zarı erir, iğ iplikleri oluşur.",
+          "• <i>Metafaz:</i> Kromozomlar ekvatoral düzlemde <u>tek sıra halinde</u> dizilir. Karyotip analizinin (en net görüldüğü) yapıldığı evredir.",
+          "• <i>Anafaz:</i> <b>Kardeş kromatitler</b> ayrılır ve zıt kutuplara çekilir. Ayrılan her kromatit artık bir kromozom sayıldığından, <u>kromozom sayısı geçici olarak 2 katına çıkar!</u>",
+          "• <i>Telofaz:</i> Profazın tersi, çekirdek zarı yeniden oluşur.",
+          "• <i>Sitokinez (Sitoplazma Bölünmesi):</i> Hayvan hücresinde mikrofilamentlerle <b>boğumlanma</b>; Bitki hücresinde pektin/selüloz içeren <b>ara lamel (hücre plağı)</b> oluşumuyla gerçekleşir."
+        ]
+      },
+      {
+        "heading": "3. Mayoz Bölünme ve Eşeyli Üreme",
+        "points": [
+          "Üreme ana hücrelerinde (2n) görülür ve <b>n kromozomlu gametler</b> (sperm, yumurta) oluşur.",
+          "Kalıtsal çeşitlilik sağlar! Çeşitliliğin sebepleri: 1) <b>Krossing-over</b> (Profaz 1'de homolog kromatitler arası parça değişimi), 2) <b>Homolog kromozomların rastgele kutuplara dağılması</b> (Anafaz 1).",
+          "<b>Mayoz 1:</b> Kromozom sayısı yarıya iner (2n ➡️ n). <u>Homolog kromozomlar ayrılır</u> (Anafaz 1). Tetrat, sinapsis ve krossing-over burada gerçekleşir.",
+          "<b>Mayoz 2:</b> Mitoza benzer. DNA tekrar eşlenmez! <u>Kardeş kromatitler ayrılır</u> (Anafaz 2). Sonuçta n kromozomlu 4 yeni hücre oluşur."
+        ]
+      },
+      {
+        "heading": "4. Eşeysiz Üreme Çeşitleri",
+        "points": [
+          "1. <i>Bölünerek Üreme:</i> Bakteri, amip, öglena, paramesyum.",
+          "2. <i>Tomurcuklanma:</i> Bira mayası, hidra, mercan.",
+          "3. <i>Sporla Üreme:</i> Plazmodyum, mantarlar, kara yosunu, eğrelti otu.",
+          "4. <i>Rejenerasyonla Üreme:</i> Planarya (yassı solucan), deniz yıldızı. (İnsanda karaciğer onarımı doku düzeyindedir, üreme değildir!).",
+          "5. <i>Vejetatif Üreme:</i> Gelişmiş bitkilerde çelik, yumru, soğan, sürünücü gövde, daldırma, aşı veya doku kültürüyle yapılan eşeysiz üreme.",
+          "6. <i>Partenogenez:</i> Döllenmemiş yumurtadan yeni birey gelişmesi (Bal arılarında döllenmemiş yumurtadan n kromozomlu <b>Erkek Arı</b> oluşumu!)."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Mitoz Evreleri:</b> <b>İ-P-M-A-T</b> (İnterfaz, Profaz, Metafaz, Anafaz, Telofaz) ➡️ <b>İ</b>pek <b>P</b>rofesörle <b>M</b>asaüstünde <b>A</b>nahtarları <b>T</b>opluyor.",
+      "💡 <b>Mayoz Ayrılma Kuralı:</b> <b>1'de Homologlar</b>, <b>2'de Kardeşler</b>! (Mayoz 1 Anafaz'da Homolog kromozomlar ayrılır, Mayoz 2 Anafaz'da Kardeş kromatitler ayrılır)."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı 1:</b> Krossing-over her mayozda olmak zorunda DEĞİLDİR! Olsa da olmasa da homolog kromozomların rastgele dağılması yüzünden çeşitlilik mutlaka sağlanır.",
+      "⚠️ <b>ÖSYM Tuzağı 2:</b> Anafaz evresinde kardeş kromatitler ayrıldığı an her biri bağımsız kromozom sayılır, kromozom sayısı geçici olarak 2 katına çıkar (46 ➡️ 92).",
+      "⚠️ <b>ÖSYM Tuzağı 3:</b> Bal arılarında erkek arılar (n) spermlerini mayozla DEĞİL, <b>mitozla</b> üretir! Çünkü kendileri zaten n kromozomludur."
+    ],
+    "motivation_quote": "Mitoz-Mayoz evrelerini gözünde canlandırınca sorular tıkır tıkır çözülecek. Gülse'm çok başarılısın! ✂️🌸"
+  },
+  {
+    "topic_id": 376,
+    "topic_name": "5. Kalıtımın Genel İlkeleri",
+    "title": "Kalıtımın Genel İlkeleri — 3 Dakikada Hap Bilgiler 🧬",
+    "icon": "👨‍👩‍👧‍👦",
+    "sections": [
+      {
+        "heading": "1. Temel Kavramlar",
+        "points": [
+          "<b>Genotip:</b> Canlının sahip olduğu genlerin tamamı (Örn: AA, Bb, cc).",
+          "<b>Fenotip:</b> Genotip ve çevrenin etkisiyle dışa yansıyan dış görünüş (Örn: Kahverengi göz, A grubu kan).",
+          "<b>Homozigot (Arı döl):</b> Gen çiftinin aynı olması (AA, aa).",
+          "<b>Heterozigot (Melez döl):</b> Gen çiftinin farklı olması (Aa, Bb).",
+          "<b>Gamet Çeşidi Bulma Formülü:</b> 2<sup>n</sup> (n = heterozigot karakter sayısı). Genler bağımsızsa geçerlidir. Genler bağlıysa krossing-over yoksa sadece 2 çeşit gamet oluşur."
+        ]
+      },
+      {
+        "heading": "2. Monohibrit ve Dihibrit Çaprazlama Oranları",
+        "points": [
+          "<b>Monohibrit (Aa x Aa):</b>",
+          "• Genotip Oranı: 1 AA : 2 Aa : 1 aa (1:2:1)",
+          "• Fenotip Oranı: 3 Baskın : 1 Çekinik (3:1)",
+          "<b>Dihibrit (AaBb x AaBb):</b>",
+          "• Fenotip Ayrışım Oranı: <b>9 : 3 : 3 : 1</b> (9 A_B_ : 3 A_bb : 3 aaB_ : 1 aabb)."
+        ]
+      },
+      {
+        "heading": "3. Kan Grupları ve Rh Faktörü",
+        "points": [
+          "<b>ABO Sistemi:</b> A ve B genleri birbirine <b>Eş Baskındır (A = B)</b>. O geni ise çekiniktir (A = B > O).",
+          "<b>Kan Grubu Belirleme Tablosu:</b>",
+          "• <i>A Grubu:</i> A antijeni taşır, Anti-B antikoru üretir.",
+          "• <i>B Grubu:</i> B antijeni taşır, Anti-A antikoru üretir.",
+          "• <i>AB Grubu:</i> A ve B antijenlerini taşır, antikor <u>bulundurmaz</u>.",
+          "• <i>0 Grubu:</i> Antijen <u>bulundurmaz</u>, hem Anti-A hem Anti-B antikoru taşır.",
+          "<b>Rh Faktörü:</b> R > r. Rh(+) olanlar R antijeni taşır (RR veya Rr). Rh(-) olanlar antijen taşımaz, antikor üretebilir (rr).",
+          "<b>Kan Uyuşmazlığı (Eritroblastozis Fetalis):</b> Anne mutlaka <b>Rh(-)</b>, Bebek mutlaka <b>Rh(+)</b> olmalıdır! (Baba da Rh(+) olmalı)."
+        ]
+      },
+      {
+        "heading": "4. Eşeye Bağlı Kalıtım (X ve Y Kromozomları)",
+        "points": [
+          "<b>X'e Bağlı Çekinik Kalıtım:</b> <i>Kırmızı-Yeşil Renk Körlüğü</i> (X<sup>r</sup>) ve <i>Hemofili</i> (X<sup>h</sup>).",
+          "• Erkeklerde tek bir X olduğu için (X<sup>r</sup>Y) tek genle doğrudan <b>hasta</b> olurlar. Erkeklerde taşıyıcılık YOKTUR!",
+          "• Dişilerde iki X olduğu için: X<sup>R</sup>X<sup>R</sup> Sağlam, X<sup>R</sup>X<sup>r</sup> <b>Taşıyıcı</b> (fenotipte sağlam), X<sup>r</sup>X<sup>r</sup> Hasta.",
+          "• <b>Altın Kural:</b> Hasta bir kız çocuğunun babası KESİNLİKLE HASTADIR! (X<sup>r</sup> babadan geçmek zorundadır). Hasta bir annenin bütün erkek çocukları KESİNLİKLE HASTADIR!",
+          "<b>Y'ye Bağlı Kalıtım:</b> Sadece erkeklerde görülür (Kulak kıllılığı, balık pulluluk vb.). Babadan tüm erkek çocuklarına doğrudan geçer."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>X'e Bağlı Kalıtım Altın İpucu:</b> Hasta kızın babası hasta olmak zorunda! Hasta annenin oğlu hasta olmak zorunda!",
+      "💡 <b>Kan Uyuşmazlığı Şifresi:</b> Anne <b>Negatif (-)</b>, Bebek <b>Pozitif (+)</b>! Başka hiçbir kombinasyonda kan uyuşmazlığı olmaz."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı 1:</b> Soyağacı sorularında 'Otozomal' diyorsa cinsiyete (kız/erkek) bakılmaz! Harflendirme yapılır (Aa, aa). 'X'e bağlı' diyorsa X<sup>R</sup>, X<sup>r</sup>, Y kullanılır.",
+      "⚠️ <b>ÖSYM Tuzağı 2:</b> 0 kan gruplu bir çocuğun annesi veya babası ASLA AB grubu olamaz; çünkü AB bir ebeveyn mutlaka A ya da B geni aktarır!",
+      "⚠️ <b>ÖSYM Tuzağı 3:</b> Çökelme testinde: Anti-A damlatılınca çökelme varsa kanda A antijeni vardır; Anti-Rh damlatılınca çökelme varsa kan Rh(+)'dir."
+    ],
+    "motivation_quote": "Kalıtım bir bulmaca gibidir, ipuçlarını takip edince cevap hemen çıkar. Sen bu bulmacayı çok rahat çözersin birtanem 🧩🌸"
+  },
+  {
+    "topic_id": 377,
+    "topic_name": "6. Ekosistem Ekolojisi ve Çevre",
+    "title": "Ekosistem Ekolojisi ve Güncel Çevre Sorunları — 3 Dakikada Hap Bilgiler 🧬",
+    "icon": "🌲",
+    "sections": [
+      {
+        "heading": "1. Ekolojik Terimler ve Kavramlar",
+        "points": [
+          "<b>Popülasyon:</b> Belirli bir alanda yaşayan <u>aynı türe</u> ait bireyler topluluğu (Örn: Karadeniz'deki hamsiler).",
+          "<b>Komünite:</b> Aynı alandaki farklı popülasyonların oluşturduğu birliktelik (Örn: Belgrad Ormanı'ndaki tüm canlılar).",
+          "<b>Ekosistem:</b> Komünite + Cansız çevre (biyotik + abiyotik etmenler).",
+          "<b>Biyosfer:</b> Dünyadaki canlıların yaşadığı katman (yaşam küre).",
+          "<b>Ekolojik Niş:</b> Canlının ekosistemdeki 'rolü, işi, mesleği'.",
+          "<b>Biyotop:</b> Komünitenin yaşamını sürdürdüğü coğrafi alan.",
+          "<b>Ekoton:</b> İki komünite arasındaki geçiş bölgesi (Örn: Orman ile çayır sınırı). Ekotonda: Tür çeşitliliği fazladır, birey sayısı azdır, rekabet fazladır, toleransı yüksek türler yaşar."
+        ]
+      },
+      {
+        "heading": "2. Besin Zinciri ve Enerji Piramidi Kuralları",
+        "points": [
+          "<b>Trofik Düzey:</b> Beslenme basamağı. 1. Trofik Düzey = Üreticiler, 2. Trofik Düzey = Birincil Tüketiciler (Otçul), 3. Trofik Düzey = İkincil Tüketiciler (Etçil). <i>Saprofitler (Ayrıştırıcılar) her trofik düzeyde yer alır!</i>",
+          "<b>Aşağıdan Yukarıya (Üreticiden Son Tüketiciye) Doğru Çıkıldıkça:</b>",
+          "• Aktarılan enerji <b>azalır</b> (Her basamakta enerjinin yalnızca <b>%10'u</b> aktarılır, %90'ı ısı ve metabolizmada kaybolur).",
+          "• Biyokütle (Biyomass) <b>azalır</b>.",
+          "• Birey sayısı genellikle <b>azalır</b>.",
+          "• Vücut büyüklüğü genellikle <b>artar</b>.",
+          "• <b>Biyolojik Birikim (DDT, ağır metaller, zehir):</b> <u>ARTAR!</u> En çok zehir birikimi en üst basamaktaki son tüketicide görülür!"
+        ]
+      },
+      {
+        "heading": "3. Canlılar Arasındaki Simbiyotik İlişkiler",
+        "points": [
+          "<b>Mutualizm (+, +):</b> İki taraf da kazanır (Sıkı: Liken birliği Mantar+Alg; Gevşek: Timsah ve kürdan kuşu).",
+          "<b>Kommensalizm (+, 0):</b> Biri yarar görür, diğeri etkilenmez (Köpekbalığı ve ona tutunan vantuzlu remora balığı).",
+          "<b>Parazitizm (+, -):</b> Biri yarar görürken diğeri zarar görür (İç parazit tenya, dış parazit kene/bit).",
+          "<b>Amensalizm (0, -):</b> Biri zarar görürken diğeri etkilenmez (Ceviz ağacının salgıladığı juglon maddesinin altındaki otları kurutması).",
+          "<b>Rekabet (-, -):</b> Aynı kaynak için yarışan iki tür de olumsuz etkilenir."
+        ]
+      },
+      {
+        "heading": "4. Madde Döngüleri ve Çevre Sorunları",
+        "points": [
+          "<b>Azot Döngüsü Sırası:</b> Organik Atık ➡️ <i>Saprofit</i> (Ayrıştırma) ➡️ NH<sub>3</sub> (Amonyak) ➡️ <i>Nitrosomonas</i> ➡️ NO<sub>2</sub><sup>-</sup> (Nitrit) ➡️ <i>Nitrobacter</i> ➡️ NO<sub>3</sub><sup>-</sup> (Nitrat). Bu olaya <b>Nitrifikasyon</b> denir (Kemosentezdir, topraktaki azotu artırır).",
+          "<b>Denitrifikasyon:</b> Topraktaki nitratın serbest azot gazına (N<sub>2</sub>) dönüştürülüp atmosfere verilmesidir (Toprak azotunu azaltır).",
+          "<b>Ötrofikasyon:</b> Suya aşırı azot ve fosfor karışmasıyla alglerin kontrolsüz çoğalması, su yüzeyinin yeşillenmesi, dipte oksijenin bitmesi ve balık ölümleri.",
+          "<b>Sera Etkisi & Küresel Isınma:</b> CO<sub>2</sub>, CH<sub>4</sub> ve su buharının ısıyı tutması sonucu dünya sıcaklığının artması."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Piramitte Yukarı Çıkarken Artan Tek Şey:</b> <b>Zehir (Biyolojik Birikim)</b>! Geri kalan her şey (enerji, biyokütle, birey sayısı) genellikle azalır.",
+      "💡 <b>Mutualizm:</b> <b>M</b>utlu <b>M</b>utlu beraberiz (+, +).",
+      "💡 <b>Kommensalizm:</b> Biri yer biri bakar, kıyamet ondan kopmaz (+, 0)."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı 1:</b> Trofik Düzey ile Tüketici Düzeyi karıştırılır! 1. Trofik Düzey = Üreticidir! 1. Tüketici (otçul) ise 2. Trofik Düzeydedir!",
+      "⚠️ <b>ÖSYM Tuzağı 2:</b> Ayrıştırıcılar (saprofitler) piramidin belirli bir katında değil, piramidin yanında TÜM BASAMAKLARA bağlıdır.",
+      "⚠️ <b>ÖSYM Tuzağı 3:</b> Nitrifikasyonu yapan bakteriler (Nitrosomonas ve Nitrobacter) kemosentetiktir, yani ototroftur!"
+    ],
+    "motivation_quote": "Ekoloji TYT'nin en garanti netidir aşkım. Besin piramidini ve azot döngüsünü kavradın mı bu soru kesin doğru! 🌲🌸"
+  }
+]

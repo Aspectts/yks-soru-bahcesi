@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#722F37">
+  <title>Gülse'nin Soru Bahçesi 🌸 | YKS Hazırlık Sistemi</title>
+  
+  <!-- TailwindCSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="min-h-screen overflow-x-hidden flex flex-col items-center justify-start p-2 sm:p-4 pb-24 transition-colors duration-300">
+
+  <!-- Confetti Canvas -->
+  <canvas id="confettiCanvas"></canvas>
+
+  <!-- Main Container -->
+  <div id="mainContainer" class="w-full max-w-lg rounded-3xl shadow-2xl overflow-hidden flex flex-col transition-all duration-300 border mb-8">
+    
+    <!-- ==================== HEADER BOX ==================== -->
+    <header id="headerBox" class="p-5 text-white flex flex-col gap-3.5 shadow-md relative z-10 transition-colors duration-300">
+      <div class="flex justify-between items-center">
+        <div>
+          <h1 class="text-xl sm:text-2xl font-extrabold tracking-wide flex items-center gap-2">
+            Gülse'nin Soru Bahçesi 🌸
+          </h1>
+          <p id="subTitle" class="text-xs sm:text-sm mt-1 opacity-90 flex items-center gap-2">
+            <span>YKS Hedefine Adım Adım</span>
+            <span id="streakBadge" class="bg-black/30 px-2.5 py-0.5 rounded-full text-[11px] font-semibold border border-white/20">
+              🔥 1 Günlük Seri
+            </span>
+          </p>
+        </div>
+
+        <!-- Header Actions -->
+        <div class="flex items-center gap-1.5">
+          <!-- Ses Aç/Kapat Butonu -->
+          <button id="soundToggleBtn" title="Sesler Açık" class="w-9 h-9 rounded-xl text-base flex items-center justify-center bg-black/20 hover:bg-black/35 transition shadow-sm border border-white/20">
+            🔔
+          </button>
+          
+          <!-- Sürpriz Sevgi Notu Butonu -->
+          <button onclick="toggleNoteModal()" title="Sürpriz Not 💌" class="w-9 h-9 rounded-xl text-base flex items-center justify-center bg-black/20 hover:bg-black/35 transition shadow-sm border border-white/20 relative group">
+            💌
+            <span class="absolute -top-1 -right-1 w-2.5 h-2.5 bg-rose-500 rounded-full border-2 border-white animate-ping"></span>
+            <span class="absolute -top-1 -right-1 w-2.5 h-2.5 bg-rose-500 rounded-full border-2 border-white"></span>
+          </button>
+
+          <!-- Doğru Sayısı Kutusu -->
+          <div id="scoreBox" class="text-right px-3 py-1 rounded-xl backdrop-blur-sm border border-white/20 bg-black/20">
+            <div class="text-[9px] sm:text-[10px] font-semibold uppercase tracking-wider opacity-80">Doğru</div>
+            <div id="headerScoreDisplay" class="text-lg sm:text-xl font-bold font-mono text-center">0</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tema Seçici Butonları -->
+      <div class="flex items-center gap-2 overflow-x-auto pb-1 pt-0.5 no-scrollbar justify-center sm:justify-start">
+        <span class="text-[11px] font-medium opacity-80 whitespace-nowrap mr-0.5">Tema:</span>
+        <button class="theme-selector-btn w-8 h-8 rounded-xl text-sm flex items-center justify-center bg-black/20 hover:bg-black/40 transition" data-theme="bordo" title="Bordo Gece">🍷</button>
+        <button class="theme-selector-btn w-8 h-8 rounded-xl text-sm flex items-center justify-center bg-black/20 hover:bg-black/40 transition" data-theme="yesil" title="Gece Yeşili">🌿</button>
+        <button class="theme-selector-btn w-8 h-8 rounded-xl text-sm flex items-center justify-center bg-black/20 hover:bg-black/40 transition" data-theme="mor" title="Gece Moru">💜</button>
+        <button class="theme-selector-btn w-8 h-8 rounded-xl text-sm flex items-center justify-center bg-black/20 hover:bg-black/40 transition" data-theme="bebek" title="Bebek Mavisi">🍼</button>
+        <button class="theme-selector-btn w-8 h-8 rounded-xl text-sm flex items-center justify-center bg-black/20 hover:bg-black/40 transition" data-theme="papatya" title="Papatya Krem">🌼</button>
+        <button class="theme-selector-btn w-8 h-8 rounded-xl text-sm flex items-center justify-center bg-black/20 hover:bg-black/40 transition" data-theme="nane" title="Nane Yeşili">🍃</button>
+      </div>
+    </header>
+
+    <!-- ==================== VIEW 1: DASHBOARD ==================== -->
+    <div id="view-dashboard" class="app-view p-5 sm:p-6 flex flex-col gap-5">
+      
+      <!-- 6 Soruluk TYT Biyoloji Prova Denemesi Hero Kartı -->
+      <div class="theme-card p-5 rounded-3xl border shadow-xl relative overflow-hidden bg-gradient-to-br from-emerald-600/15 via-teal-500/10 to-transparent border-emerald-500/30">
+        <div class="flex justify-between items-start mb-3">
+          <div class="flex items-center gap-2">
+            <span class="text-2xl p-2 rounded-2xl bg-emerald-500/20 text-emerald-400">🎯</span>
+            <div>
+              <span class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-400">GERÇEK TYT PROVASI</span>
+              <h3 class="text-base sm:text-lg font-black leading-tight">6 Soruluk TYT Biyoloji Denemesi</h3>
+            </div>
+          </div>
+          <span class="text-xs font-mono font-bold px-2.5 py-1 rounded-xl bg-black/30 text-amber-400 border border-amber-400/30 flex items-center gap-1">
+            ⏱️ 07:00
+          </span>
+        </div>
+        <p class="text-xs opacity-85 leading-relaxed mb-3.5">
+          ÖSYM formatında 6 üniteden tam 1'er soru: <b>2 Kolay, 2 Orta, 1 Zor, 1 ÖSYM Tarzı</b>. 7 dakika süreli gerçek sınav simülasyonu!
+        </p>
+        <div class="flex items-center justify-between gap-2 pt-2 border-t border-black/10 dark:border-white/10">
+          <div class="flex items-center gap-1.5 text-[11px] opacity-75">
+            <span>🧬 6 Ünite</span>
+            <span>•</span>
+            <span>⚡ Hızlı Net Analizi</span>
+          </div>
+          <button onclick="startTytMiniDeneme()" class="px-5 py-2.5 rounded-2xl font-black text-xs text-white shadow-lg transition transform active:scale-95 bg-emerald-600 hover:bg-emerald-500 flex items-center gap-1.5">
+            <span>Denemeyi Başlat</span>
+            <span>🚀</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 200k Hedef İlerleme & Günün Görevi Kartı -->
+      <div class="theme-card p-5 rounded-3xl border shadow-md flex flex-col gap-3.5">
+        <div class="flex justify-between items-center">
+          <div class="flex items-center gap-2">
+            <span class="text-xl">🌟</span>
+            <div>
+              <h4 class="text-xs font-bold uppercase tracking-wider opacity-80">200k Hedef Yolculuğu</h4>
+              <div id="targetStageBadge" class="text-xs font-bold text-amber-400">Temel Seviye 🚀</div>
+            </div>
+          </div>
+          <span id="targetQuestionsSolved" class="text-xs font-mono font-bold opacity-75">0 / 600 Soru</span>
+        </div>
+
+        <!-- İlerleme Çubuğu -->
+        <div class="w-full bg-black/20 dark:bg-white/10 h-2.5 rounded-full overflow-hidden">
+          <div id="targetProgressBar" class="h-full bg-gradient-to-r from-amber-500 to-emerald-500 rounded-full transition-all duration-700" style="width: 2%;"></div>
+        </div>
+
+        <!-- Günün Görevleri (Checklist) -->
+        <div class="pt-2 border-t border-black/10 dark:border-white/10 flex flex-col gap-2">
+          <div class="text-[11px] font-bold uppercase tracking-wider opacity-70 flex items-center justify-between">
+            <span>📋 Günün Görevleri</span>
+            <span id="dailyQuestProgressText" class="text-[10px] text-emerald-400">0 / 3 Tamamlandı</span>
+          </div>
+
+          <div class="grid grid-cols-1 gap-1.5 text-xs">
+            <div id="questItemDeneme" class="flex items-center justify-between p-2 rounded-xl bg-black/10 dark:bg-white/5 border border-black/5 dark:border-white/5">
+              <span class="flex items-center gap-2">
+                <span id="questCheckDeneme" class="text-sm">⭕</span>
+                <span>1 Adet TYT Biyoloji Mini Denemesi Çöz</span>
+              </span>
+              <span id="questCountDeneme" class="text-[11px] font-mono opacity-70">0/1</span>
+            </div>
+
+            <div id="questItemSolved" class="flex items-center justify-between p-2 rounded-xl bg-black/10 dark:bg-white/5 border border-black/5 dark:border-white/5">
+              <span class="flex items-center gap-2">
+                <span id="questCheckSolved" class="text-sm">⭕</span>
+                <span>Bugün 20 Soru Tamamla</span>
+              </span>
+              <span id="questCountSolved" class="text-[11px] font-mono opacity-70">0/20</span>
+            </div>
+
+            <div id="questItemReinforce" class="flex items-center justify-between p-2 rounded-xl bg-black/10 dark:bg-white/5 border border-black/5 dark:border-white/5">
+              <span class="flex items-center gap-2">
+                <span id="questCheckReinforce" class="text-sm">⭕</span>
+                <span>Yanlış Defterinden 5 Soru Pekiştir</span>
+              </span>
+              <span id="questCountReinforce" class="text-[11px] font-mono opacity-70">0/5</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sevgi ve Pekiştirme Banner'ı -->
+      <div class="theme-card p-5 rounded-3xl border shadow-md flex items-center justify-between gap-3 bg-gradient-to-r from-rose-500/10 via-amber-500/10 to-transparent">
+        <div>
+          <div class="flex items-center gap-1.5 text-xs font-bold text-rose-400 mb-1">
+            <span>✨</span>
+            <span>GÜLSE İÇİN AKILLI PEKİŞTİRME</span>
+          </div>
+          <h3 class="text-base font-bold">Yanlış Yaptığın Soruları Tekrarla</h3>
+          <p class="text-xs opacity-80 mt-0.5">Sıfırdan öğrenme metoduyla hatalarını kalıcı bilgiye dönüştür.</p>
+        </div>
+        <button onclick="startReinforcementQuiz()" class="px-4 py-2.5 rounded-2xl font-bold text-xs text-white shadow-md transition transform active:scale-95 whitespace-nowrap flex-shrink-0" style="background-color: var(--primary, #722F37);">
+          Pekiştir 💪
+        </button>
+      </div>
+
+      <!-- Temel Matematik (Sınırsız Pratik) Kartı -->
+      <div class="theme-card p-5 rounded-3xl border shadow-md flex items-center justify-between gap-3 bg-gradient-to-r from-sky-500/10 via-indigo-500/10 to-transparent border-sky-500/25">
+        <div>
+          <div class="flex items-center gap-1.5 text-xs font-bold text-sky-400 mb-1">
+            <span>🌱</span>
+            <span>TEMEL GÜÇLENDİRME • SINIRSIZ ÜRETİM</span>
+          </div>
+          <h3 class="text-base font-bold">Matematik (Temel) Pratik Modu</h3>
+          <p class="text-xs opacity-80 mt-0.5">Her konudan basit, temeli oturtan ve çözdükçe yenilenen sınırsız sorular.</p>
+        </div>
+        <button onclick="startBasicMathQuiz()" class="px-4 py-2.5 rounded-2xl font-bold text-xs text-white shadow-md transition transform active:scale-95 whitespace-nowrap flex-shrink-0 bg-sky-600 hover:bg-sky-500">
+          Başla ♾️
+        </button>
+      </div>
+
+      <!-- Ders Kartları -->
+      <div>
+        <div class="flex justify-between items-center mb-3">
+          <h2 class="text-sm font-bold uppercase tracking-wider opacity-80">Dersler & Soru Bankaları</h2>
+          <span class="text-xs opacity-60">YKS 2026</span>
+        </div>
+        <div id="subjectCardsContainer" class="flex flex-col gap-4">
+          <!-- Dinamik Ders Kartları JavaScript ile buraya basılır -->
+        </div>
+      </div>
+
+      <!-- Hızlı Özet İstatistikler -->
+      <div class="theme-card p-4 rounded-3xl border shadow-sm flex flex-col gap-3">
+        <h3 class="text-xs font-bold uppercase tracking-wider opacity-80">Genel İlerleme Özeti</h3>
+        <div class="grid grid-cols-3 gap-2 text-center">
+          <div class="p-2.5 rounded-2xl bg-black/10 dark:bg-white/5 border border-black/10 dark:border-white/10">
+            <div class="text-[10px] opacity-75 font-medium">Toplam Çözülen</div>
+            <div id="totalSolvedDisplay" class="text-lg font-bold font-mono">0</div>
+          </div>
+          <div class="p-2.5 rounded-2xl bg-black/10 dark:bg-white/5 border border-black/10 dark:border-white/10">
+            <div class="text-[10px] opacity-75 font-medium">Doğruluk Oranı</div>
+            <div id="accuracyDisplay" class="text-lg font-bold font-mono text-emerald-400">%0</div>
+          </div>
+          <div class="p-2.5 rounded-2xl bg-black/10 dark:bg-white/5 border border-black/10 dark:border-white/10">
+            <div class="text-[10px] opacity-75 font-medium">Çalışma Serisi</div>
+            <div id="streakDisplay" class="text-lg font-bold font-mono text-amber-400">1 Gün</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== VIEW 2: QUIZ ENGINE ==================== -->
+    <div id="view-quiz" class="app-view hidden p-5 sm:p-6 flex flex-col relative min-h-[480px]">
+      
+      <!-- Quiz Header / Tags & Timer -->
+      <div class="flex justify-between items-center mb-4 gap-2">
+        <div class="flex items-center gap-1.5 flex-wrap">
+          <span id="quizTopicTag" class="text-[11px] font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-sm border bg-black/20 dark:bg-white/10">
+            Konu
+          </span>
+          <span id="quizDifficultyTag" class="text-[11px] font-semibold px-2.5 py-1 rounded-lg border bg-black/10 dark:bg-white/5">
+            🟢 Kolay
+          </span>
+          <button onclick="openTopicSelector(appState.activeQuiz?.questions?.[0]?.subject_id || 1)" class="text-[10px] px-2 py-1 rounded-lg border opacity-70 hover:opacity-100 transition" title="Konu veya Seviye Değiştir">
+            🎯 Konu Değiştir
+          </button>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <div class="text-xs font-mono font-bold opacity-80 flex items-center gap-1">
+            <span>⏱️</span>
+            <span id="quizTimerDisplay">00:00</span>
+          </div>
+          <span id="quizProgressTag" class="text-xs font-bold font-mono px-2 py-0.5 rounded-md bg-black/20 dark:bg-white/10">
+            1 / 10
+          </span>
+        </div>
+      </div>
+
+      <!-- Soru İlerleme Çubuğu -->
+      <div class="w-full bg-black/20 dark:bg-white/10 h-1.5 rounded-full mb-5 overflow-hidden">
+        <div id="quizProgressBar" class="h-full transition-all duration-300 rounded-full" style="background-color: var(--primary, #722F37); width: 10%;"></div>
+      </div>
+
+      <!-- Soru Görsel Alanı (Şekilli Sorular) -->
+      <div id="quizImageWrapper" class="hidden mb-4 rounded-2xl overflow-hidden border flex flex-col items-center justify-center p-2.5 relative bg-black/10">
+        <img id="questionImage" src="" alt="Soru Şekli" class="max-h-60 w-auto object-contain rounded-xl cursor-pointer" onclick="window.open(this.src, '_blank')" title="Büyütmek için tıkla">
+      </div>
+
+      <!-- Soru Metni -->
+      <div class="mb-5 flex-1">
+        <p id="quizQuestionText" class="text-base sm:text-lg font-semibold leading-relaxed whitespace-pre-line"></p>
+      </div>
+
+      <!-- Seçenekler Listesi (5 Şıklı YKS Formatı) -->
+      <div id="quizOptionsContainer" class="flex flex-col gap-2.5 mb-4">
+        <!-- Dinamik Seçenek Butonları -->
+      </div>
+
+      <!-- Çözüm & Geri Bildirim Alanı -->
+      <div id="quizFeedbackArea" class="hidden rounded-2xl p-4 mb-4 text-left shadow-lg border">
+        <div class="flex items-center gap-2 mb-1.5">
+          <span id="quizFeedbackIcon" class="text-2xl"></span>
+          <h4 id="quizFeedbackTitle" class="font-bold text-sm sm:text-base"></h4>
+        </div>
+        <div id="quizFeedbackMessage" class="text-xs sm:text-sm leading-relaxed"></div>
+      </div>
+
+      <!-- Sonraki Soru Butonu -->
+      <button id="quizNextBtn" class="hidden w-full font-bold py-3.5 rounded-2xl shadow-lg transition-transform transform active:scale-95 text-base text-white" style="background-color: var(--primary, #722F37);">
+        Sonraki Soruya Geç ➡️
+      </button>
+    </div>
+
+    <!-- ==================== VIEW 3: WRONG NOTEBOOK ==================== -->
+    <div id="view-wrong_notebook" class="app-view hidden p-5 sm:p-6 flex flex-col gap-4">
+      <div class="flex justify-between items-center border-b pb-3 border-black/10 dark:border-white/10">
+        <div>
+          <h2 class="text-lg font-bold flex items-center gap-2">📕 Yanlış Soru Defteri</h2>
+          <p class="text-xs opacity-75">Hata yaptığın sorular burada birikir, pekiştirilince mastered olur.</p>
+        </div>
+        <button onclick="startReinforcementQuiz()" class="px-3.5 py-2 rounded-xl text-xs font-bold text-white shadow" style="background-color: var(--primary);">
+          Hepsini Pekiştir 🎯
+        </button>
+      </div>
+
+      <!-- Yanlış Sorular Listesi -->
+      <div id="wrongNotebookList" class="flex flex-col gap-3.5">
+        <!-- JS ile doldurulur -->
+      </div>
+    </div>
+
+    <!-- ==================== VIEW 4: ANALYTICS ==================== -->
+    <div id="view-analytics" class="app-view hidden p-5 sm:p-6 flex flex-col gap-5">
+      <div class="border-b pb-3 border-black/10 dark:border-white/10">
+        <h2 class="text-lg font-bold flex items-center gap-2">📊 Performans ve Zayıf Alan Analizi</h2>
+        <p class="text-xs opacity-75">Hangi konularda iyisin, nerelerde tekrar yapmalısın?</p>
+      </div>
+
+      <!-- 3'lü Özet Kart -->
+      <div class="grid grid-cols-3 gap-2 text-center">
+        <div class="theme-card p-3 rounded-2xl border">
+          <div class="text-[10px] opacity-75">Toplam Çözülen</div>
+          <div id="analyticsTotalSolved" class="text-lg font-bold font-mono">0</div>
+        </div>
+        <div class="theme-card p-3 rounded-2xl border">
+          <div class="text-[10px] opacity-75">Doğruluk Oranı</div>
+          <div id="analyticsAccuracy" class="text-lg font-bold font-mono text-emerald-400">%0</div>
+        </div>
+        <div class="theme-card p-3 rounded-2xl border">
+          <div class="text-[10px] opacity-75">Çalışma Serisi</div>
+          <div id="analyticsStreak" class="text-lg font-bold font-mono text-amber-400">1 Gün</div>
+        </div>
+      </div>
+
+      <!-- 7 Günlük Soru Çözüm Grafiği -->
+      <div class="theme-card p-4 rounded-3xl border shadow-sm flex flex-col gap-2">
+        <div class="text-xs font-bold uppercase tracking-wider opacity-80 mb-1">📈 Son 7 Günlük Soru Çözümü</div>
+        <div id="analyticsWeeklyChart" class="flex items-end gap-2 h-36 pt-2">
+          <!-- JS ile bar chart render edilir -->
+        </div>
+      </div>
+
+      <!-- Ders Bazlı Başarı Kıyaslaması -->
+      <div class="theme-card p-4 rounded-3xl border shadow-sm flex flex-col gap-3">
+        <h3 class="text-xs font-bold uppercase tracking-wider opacity-80">Ders Bazlı Başarı</h3>
+        <div id="analyticsSubjectStats" class="flex flex-col gap-2">
+          <!-- JS ile doldurulur -->
+        </div>
+      </div>
+
+      <!-- Öncelikli Çalışılması Gereken Zayıf Konular -->
+      <div class="theme-card p-4 rounded-3xl border shadow-sm flex flex-col gap-3">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-rose-400 flex items-center gap-1.5">
+          <span>⚠️</span>
+          <span>Öncelikli Tekrar Edilmesi Gereken Konular</span>
+        </h3>
+        <div id="analyticsWeakTopics" class="flex flex-col gap-2">
+          <!-- JS ile doldurulur -->
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== VIEW 5: PDF YÜKLEME ==================== -->
+    <div id="view-pdf_upload" class="app-view hidden p-5 sm:p-6 flex flex-col gap-4">
+      <div class="border-b pb-3 border-black/10 dark:border-white/10">
+        <h2 class="text-lg font-bold flex items-center gap-2">📄 PDF Soru Bankası Aktarıcı</h2>
+        <p class="text-xs opacity-75">PDF soru bankalarındaki soruları metin olarak aktar ve teste çevir.</p>
+      </div>
+
+      <div class="theme-card p-4 rounded-3xl border flex flex-col gap-3">
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="text-xs font-semibold opacity-80 block mb-1">Ders Seçimi</label>
+            <select id="pdfSubjectSelect" class="w-full p-2.5 rounded-xl border text-xs bg-transparent">
+              <option value="1">📐 Matematik</option>
+              <option value="2">🧬 Biyoloji</option>
+              <option value="3">⚗️ Kimya</option>
+            </select>
+          </div>
+          <div>
+            <label class="text-xs font-semibold opacity-80 block mb-1">Konu Başlığı</label>
+            <input type="text" id="pdfTopicNameInput" placeholder="Örn: Temel Kavramlar" class="w-full p-2.5 rounded-xl border text-xs bg-transparent">
+          </div>
+        </div>
+
+        <div>
+          <label class="text-xs font-semibold opacity-80 block mb-1">PDF'den Kopyalanan Soru Metni</label>
+          <textarea id="pdfTextInput" rows="6" placeholder="1. Soru metni burada...&#10;A) Şık 1&#10;B) Şık 2&#10;C) Şık 3&#10;D) Şık 4&#10;E) Şık 5&#10;Cevap: C" class="w-full p-3 rounded-2xl border text-xs font-mono bg-black/10 dark:bg-white/5 focus:outline-none"></textarea>
+        </div>
+
+        <button onclick="handlePdfTextParse()" class="w-full py-3 rounded-xl font-bold text-white text-xs shadow-md" style="background-color: var(--primary);">
+          🔍 Soruları Otomatik Ayrıştır ve İncele
+        </button>
+      </div>
+
+      <!-- Preview Area -->
+      <div id="pdfPreviewArea" class="hidden flex flex-col gap-3">
+        <div class="flex justify-between items-center text-xs">
+          <span class="font-bold">Ayrıştırılan Sorular Önizlemesi</span>
+          <span id="pdfParsedCount" class="px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-400 font-bold">0 Soru</span>
+        </div>
+        <div id="pdfParsedList" class="flex flex-col gap-2.5 max-h-72 overflow-y-auto">
+          <!-- JS ile doldurulur -->
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ==================== KONU SEÇİCİ MODAL ==================== -->
+  <div id="topicModal" class="hidden fixed inset-0 bg-black/75 backdrop-blur-sm z-50 flex items-center justify-center p-3 sm:p-4 fade-in">
+    <div class="theme-card w-full max-w-lg rounded-3xl p-5 sm:p-6 shadow-2xl border flex flex-col gap-4 max-h-[90vh] overflow-hidden pop-in relative">
+      
+      <!-- Modal Header -->
+      <div class="flex justify-between items-center border-b pb-3 border-black/10 dark:border-white/10">
+        <div>
+          <h3 id="topicModalTitle" class="text-base sm:text-lg font-bold flex items-center gap-2">
+            🎯 Konu ve Seviye Seçimi
+          </h3>
+          <p class="text-xs opacity-70">Çalışmak istediğin konuyu ve zorluk seviyesini seç</p>
+        </div>
+        <button onclick="closeTopicModal()" class="w-8 h-8 rounded-full flex items-center justify-center bg-black/10 dark:bg-white/10 font-bold hover:opacity-80 transition text-sm">
+          ✕
+        </button>
+      </div>
+
+      <!-- Ders Değiştirici Sekmeler -->
+      <div class="flex gap-2 p-1 rounded-2xl bg-black/10 dark:bg-white/5 border border-black/10 dark:border-white/10">
+        <button id="topicTabMath" onclick="switchTopicModalSubject(1)" class="flex-1 py-2 px-3 rounded-xl font-bold text-xs transition text-center shadow-sm">
+          📐 Matematik (TYT)
+        </button>
+        <button id="topicTabBio" onclick="switchTopicModalSubject(2)" class="flex-1 py-2 px-3 rounded-xl font-bold text-xs transition text-center opacity-70 hover:opacity-100">
+          🧬 Biyoloji
+        </button>
+        <button id="topicTabChem" onclick="switchTopicModalSubject(3)" class="flex-1 py-2 px-3 rounded-xl font-bold text-xs transition text-center opacity-70 hover:opacity-100">
+          ⚗️ Kimya
+        </button>
+      </div>
+
+      <!-- Konular Listesi (Scrollable) -->
+      <div id="topicModalList" class="flex flex-col gap-3 overflow-y-auto pr-1 max-h-[60vh] py-1">
+        <!-- JS ile dinamik olarak doldurulur -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SÜRPRİZ SEVGİ NOTU MODALI ==================== -->
+  <div id="noteModal" class="hidden fixed inset-0 bg-black/75 backdrop-blur-sm z-50 flex items-center justify-center p-4 fade-in">
+    <div class="theme-card w-full max-w-sm rounded-3xl p-6 shadow-2xl border flex flex-col gap-4 text-center pop-in relative">
+      <div class="text-4xl animate-bounce">💌</div>
+      <h3 id="secretNoteTitle" class="text-lg font-bold">Günün Sürpriz Notu</h3>
+      <div id="secretNoteText" class="p-4 rounded-2xl bg-black/10 dark:bg-white/5 text-sm sm:text-base leading-relaxed font-medium italic">
+        "Aşkım seni çok seviyorum, bu sınav senin hayallerine giden bir basamak sadece. Birlikte başaracağız! 🌸🫶🏻"
+      </div>
+      <button onclick="toggleNoteModal()" class="w-full py-3 rounded-xl font-bold text-white transition shadow-md" style="background-color: var(--primary, #722F37);">
+        Kalbe Yazıldı, Devam Et 🥰
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== HAP BİLGİ / KONU ÖZETİ MODALI ==================== -->
+  <div id="summaryModal" class="hidden fixed inset-0 bg-black/80 backdrop-blur-md z-50 flex items-center justify-center p-3 sm:p-4 fade-in">
+    <div class="theme-card w-full max-w-xl rounded-3xl p-5 sm:p-6 shadow-2xl border flex flex-col gap-4 max-h-[92vh] overflow-hidden pop-in relative">
+      
+      <!-- Modal Header -->
+      <div class="flex justify-between items-center border-b pb-3 border-black/10 dark:border-white/10">
+        <div class="flex items-center gap-2.5">
+          <div id="summaryModalIcon" class="w-10 h-10 rounded-2xl flex items-center justify-center text-2xl bg-black/10 dark:bg-white/10 shadow-inner">
+            🧬
+          </div>
+          <div>
+            <h3 id="summaryModalTitle" class="text-base sm:text-lg font-bold leading-tight">
+              3 Dakikada Hap Özet
+            </h3>
+            <span id="summaryModalSubtitle" class="text-xs opacity-70 flex items-center gap-2 mt-0.5">
+              <span>⏱️ Hızlı Tekrar</span> • <span>ÖSYM Odaklı</span>
+            </span>
+          </div>
+        </div>
+        <button onclick="closeSummaryModal()" class="w-8 h-8 rounded-full flex items-center justify-center bg-black/10 dark:bg-white/10 font-bold hover:opacity-80 transition text-sm">
+          ✕
+        </button>
+      </div>
+
+      <!-- Scrollable Summary Content -->
+      <div id="summaryModalContent" class="flex flex-col gap-3.5 overflow-y-auto pr-1 max-h-[65vh] py-1 text-xs sm:text-sm">
+        <!-- JS ile doldurulur -->
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="flex items-center justify-between gap-3 pt-3 border-t border-black/10 dark:border-white/10">
+        <button onclick="closeSummaryModal()" class="px-4 py-2.5 rounded-xl border font-semibold text-xs opacity-75 hover:opacity-100 transition">
+          Kapat
+        </button>
+        <button id="summaryStartQuizBtn" onclick="startQuizFromSummary()" class="px-5 py-2.5 rounded-xl font-bold text-xs text-white shadow-md transition transform active:scale-95 bg-emerald-600 hover:bg-emerald-500">
+          Anladım, Şimdi Soruları Çöz 🚀
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TYT MİNİ DENEME SONUÇ MODALI ==================== -->
+  <div id="denemeResultModal" class="hidden fixed inset-0 bg-black/85 backdrop-blur-md z-50 flex items-center justify-center p-3 sm:p-4 fade-in">
+    <div class="theme-card w-full max-w-lg rounded-3xl p-5 sm:p-6 shadow-2xl border flex flex-col gap-4 max-h-[92vh] overflow-hidden pop-in relative text-center">
+      
+      <div class="text-4xl animate-bounce">🏆</div>
+      <div>
+        <span class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-400">TYT BİYOLOJİ PROVASI TAMAMLANDI</span>
+        <h3 class="text-xl sm:text-2xl font-black mt-1">Deneme Karnesi</h3>
+      </div>
+
+      <!-- Net & Puan Kartı -->
+      <div class="grid grid-cols-3 gap-2 p-3.5 rounded-2xl bg-black/20 dark:bg-white/5 border border-black/10 dark:border-white/10">
+        <div>
+          <div class="text-[10px] opacity-70">Doğru</div>
+          <div id="denemeResultCorrect" class="text-xl font-black text-emerald-400">0</div>
+        </div>
+        <div>
+          <div class="text-[10px] opacity-70">Yanlış</div>
+          <div id="denemeResultWrong" class="text-xl font-black text-rose-400">0</div>
+        </div>
+        <div>
+          <div class="text-[10px] opacity-70">TYT Net</div>
+          <div id="denemeResultNet" class="text-xl font-black text-amber-400">0.00</div>
+        </div>
+      </div>
+
+      <!-- Gülse'ye Özel Motivasyon Mesajı -->
+      <div id="denemeResultFeedback" class="p-3.5 rounded-2xl bg-rose-500/10 border border-rose-500/20 text-xs sm:text-sm font-semibold text-rose-300 italic">
+        "Harikasın bitanem! Her deneme bizi 200k hedefine bir adım daha yaklaştırıyor. 🌸"
+      </div>
+
+      <!-- 6 Ünite Diagnostic Raporu -->
+      <div class="text-left">
+        <h4 class="text-xs font-bold uppercase tracking-wider opacity-75 mb-2">📋 Ünite Analiz Tablosu</h4>
+        <div id="denemeUnitList" class="flex flex-col gap-2 max-h-48 overflow-y-auto pr-1">
+          <!-- JS ile doldurulur: Ünite adı, Doğru/Yanlış ikonu, Hap Özet oku butonu -->
+        </div>
+      </div>
+
+      <!-- Action Butonları -->
+      <div class="grid grid-cols-2 gap-2 pt-2 border-t border-black/10 dark:border-white/10">
+        <button onclick="startTytMiniDeneme()" class="py-3 px-3 rounded-xl font-bold text-xs text-white shadow-md bg-emerald-600 hover:bg-emerald-500 transition transform active:scale-95">
+          Yeni Bir Deneme Çöz 🔄
+        </button>
+        <button onclick="closeDenemeResultModal()" class="py-3 px-3 rounded-xl font-semibold text-xs border hover:opacity-80 transition">
+          Ana Sayfaya Dön 🏠
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ==================== BOTTOM NAVIGATION (FIXED) ==================== -->
+  <nav class="fixed bottom-0 left-0 right-0 z-40 backdrop-blur-md border-t border-black/10 dark:border-white/10 bg-black/70 dark:bg-black/80 flex justify-center pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] px-3 shadow-2xl">
+    <div class="w-full max-w-lg flex justify-around items-center text-[10px] sm:text-xs">
+      <button onclick="switchView('dashboard')" data-view="dashboard" class="nav-item flex flex-col items-center gap-1 font-bold opacity-100 transition hover:opacity-100">
+        <span class="text-lg">🏠</span>
+        <span>Ana Sayfa</span>
+      </button>
+      <button onclick="startSubjectQuiz(1)" data-view="quiz" class="nav-item flex flex-col items-center gap-1 opacity-60 transition hover:opacity-100">
+        <span class="text-lg">📝</span>
+        <span>Soru Çöz</span>
+      </button>
+      <button onclick="switchView('wrong_notebook')" data-view="wrong_notebook" class="nav-item flex flex-col items-center gap-1 opacity-60 transition hover:opacity-100">
+        <span class="text-lg">📕</span>
+        <span>Yanlışlarım</span>
+      </button>
+      <button onclick="switchView('analytics')" data-view="analytics" class="nav-item flex flex-col items-center gap-1 opacity-60 transition hover:opacity-100">
+        <span class="text-lg">📊</span>
+        <span>Analiz</span>
+      </button>
+      <button onclick="switchView('pdf_upload')" data-view="pdf_upload" class="nav-item flex flex-col items-center gap-1 opacity-60 transition hover:opacity-100">
+        <span class="text-lg">📄</span>
+        <span>PDF Aktar</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Scripts -->
+  <script src="/js/theme.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

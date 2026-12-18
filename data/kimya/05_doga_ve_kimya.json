@@ -1,0 +1,1430 @@
+[
+  {
+    "id": "kim_05_orb_001",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "I. İçerisinde Ca²⁺ ve Mg²⁺ iyonlarını bol miktarda bulunduran sulara sert su denir.\nII. Sert sular ısıtıcılarda ve tesisatta tortu oluşmasına sebep olur.\nIII. Sabun sert sularda kolayca köpürür.\n\nYukarıdaki ifadelerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Suda çözünen Ca²⁺ (kalsiyum) ve Mg²⁺ (magnezyum) iyonlarının derişimi arttıkça suyun sertliği artar; bu sulara sert su denir. I. ifade doğrudur.\n2) Sert sular ısıtıldığında içindeki iyonlar kireç (tortu) halinde çöker ve su ısıtıcıları ile tesisat borularında birikir. II. ifade doğrudur.\n3) Sert sulardaki Ca²⁺ ve Mg²⁺ iyonları sabunla çökelek oluşturduğundan sabun sert sularda kolayca değil, zor köpürür. III. ifade yanlıştır.\nDoğru cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_05_orb_002",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Su döngüsü ile ilgili olarak,\nI. Akarsularda, denizlerde ve göllerde bulunan sular güneş enerjisi ile buharlaşarak havaya karışır.\nII. Havadaki su buharı yağmur, dolu ve kar gibi olaylarla yeryüzüne döner.\nIII. Canlıların hayatı ve yeryüzünün şekillenmesi açısından önemlidir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Su döngüsü, suyun güneş enerjisi etkisiyle yeryüzündeki su kaynaklarından buharlaşarak atmosfere geçmesiyle başlar. I. yargı doğrudur.\n2) Atmosferdeki su buharı soğuyup yoğuşarak yağmur, kar ve dolu gibi yağışlarla tekrar yeryüzüne iner. II. yargı doğrudur.\n3) Bu sürekli döngü sayesinde su kaynakları yenilenir, canlı yaşamı devam eder ve yağış-akış olayları yeryüzünü şekillendirir. III. yargı doğrudur.\nDoğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_05_orb_003",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "I. Ca²⁺\nII. Mg²⁺\nIII. Na⁺\n\nYukarıdaki iyonlardan hangileri sularda sertliğe neden olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Suda sertliğe temel olarak +2 yüklü kalsiyum (Ca²⁺) ve magnezyum (Mg²⁺) katyonları neden olur.\n2) Sodyum (Na⁺) iyonu ise suya sertlik kazandırmaz; aksine su yumuşatma işlemlerinde Ca²⁺ ve Mg²⁺ iyonlarıyla yer değiştirmek için kullanılır.\n3) Dolayısıyla sertliğe neden olan iyonlar I ve II'dir.\nDoğru cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_05_orb_004",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi içme suyunda aranan özelliklerdendir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yumuşaklık",
+      "B) Renkli olma",
+      "C) Kokulu olma",
+      "D) Bulanıklık",
+      "E) Mikroorganizma varlığı"
+    ],
+    "cevap": "A) Yumuşaklık",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sağlıklı ve kaliteli bir içme suyu renksiz, kokusuz, berrak (bulanık olmayan) olmalı ve hastalık yapıcı mikroorganizma içermemelidir.\n2) Ayrıca içimi kolay olması için suyun sert olmaması, yani yumuşak olması tercih edilir.\n3) Bu nedenle içme suyunda aranan özellik yumuşaklıktır.\nDoğru cevap A seçeneğidir."
+  },
+  {
+    "id": "kim_05_orb_005",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "İçme sularındaki HCO₃⁻ (bikarbonat) iyonundan kaynaklanan geçici sertliği gidermek için;\nI. Kaynatma\nII. Ca(OH)₂ ile çöktürme\nIII. Ozonlama\n\nişlemlerinden hangileri uygulanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bikarbonat (HCO₃⁻) iyonlarının oluşturduğu sertliğe geçici sertlik denir.\n2) Su kaynatıldığında bikarbonatlar kireç (CaCO₃) halinde çöker ve geçici sertlik giderilir. I. işlem uygulanabilir.\n3) Suya sönmüş kireç (Ca(OH)₂) eklenerek de bikarbonat iyonları karbonat halinde çöktürülüp sertlik giderilebilir. II. işlem uygulanabilir.\n4) Ozonlama işlemi ise sudaki mikroorganizmaları öldürmek (dezenfeksiyon) için yapılır, suyun sertliğini gidermez. III. işlem uygulanamaz.\nDoğru cevap B seçeneğidir."
+  },
+  {
+    "id": "kim_05_orb_006",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Hem organik maddeler hem de anorganik maddeler su kirliliğine yol açabilir.\nBuna göre;\nI. Plastikler\nII. Pestisitler\nIII. Mineraller\nIV. Deterjan aktif maddeleri\n\nyukarıda verilen maddelerden hangileri organik kirleticiler sınıfına girer?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) II ve IV",
+      "D) I, II ve III",
+      "E) I, II ve IV"
+    ],
+    "cevap": "E) I, II ve IV",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Plastikler (polimerler), pestisitler (tarım ilaçları) ve deterjanların yüzey aktif maddeleri karbon temelli organik bileşiklerdir ve sularda organik kirliliğe yol açarlar.\n2) Mineraller ise karbon-hidrojen bağı içermeyen inorganik (anorganik) maddelerdir.\n3) Bu nedenle organik kirleticiler I, II ve IV'tür.\nDoğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_05_orb_007",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "I. Yeraltı suları\nII. Akarsular\nIII. Deniz suları\n\nYukarıda verilenlerden hangileri tatlı su kaynaklarından değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yeryüzündeki suların büyük çoğunluğu tuzlu su (okyanuslar ve denizler), çok az bir kısmı ise tatlı sudur.\n2) Yeraltı suları, akarsular, buzullar ve tatlı su gölleri tatlı su kaynaklarıdır.\n3) Deniz suları yüksek oranda tuz içerdiği için tatlı su kaynağı değildir.\nDoğru cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_05_orb_008",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "I. Sağlığa zararlıdır.\nII. Sabunun köpürmesini zorlaştırır.\nIII. Buharlaştığında geride tortu bırakır.\n\nYukarıda verilenlerden hangileri sert suların özelliklerindendir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sert sular içerdikleri Ca²⁺ ve Mg²⁺ mineralleri nedeniyle insan sağlığına zararlı değildir (sadece içimi hoş olmayabilir). I. ifade yanlıştır.\n2) Sert sulardaki iyonlar sabunla tepkimeye girerek köpürmeyi zorlaştırır ve temizleme verimini düşürür. II. ifade doğrudur.\n3) Sert su buharlaştığında içindeki çözünmüş tuzlar kireç/tortu olarak kap yüzeyinde kalır. III. ifade doğrudur.\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_05_orb_009",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Su arıtma cihazlarında temizlenen su son olarak CaCO₃ içeren bir filtreden geçirilmektedir.\nBu durumda;\nI. Ca²⁺ iyon derişimi artar.\nII. Suyun sertliği artar.\nIII. Suyun içerisinde sabunun köpürmesi zorlaşır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Arıtılmış su CaCO₃ (kalsiyum karbonat) içeren filtreden geçtiğinde sudaki Ca²⁺ iyon derişimi bir miktar artar. I. yargı doğrudur.\n2) Ca²⁺ iyonları suya sertlik kazandıran iyonlar olduğu için suyun sertliği artar. II. yargı doğrudur.\n3) Suyun sertliği arttığında sabunun suda köpürmesi de zorlaşır. III. yargı doğrudur.\nDoğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_05_orb_010",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Yumuşak sularla ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Mg²⁺ ve Ca²⁺ iyonlarını derişimi azdır.",
+      "B) Yağmur suyu yumuşak sudur.",
+      "C) Sabunun iyi köpürmesini sağlar.",
+      "D) Çamaşırları yıpratır.",
+      "E) Buharlaştığında az miktarda tortu bırakır."
+    ],
+    "cevap": "D) Çamaşırları yıpratır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yumuşak sularda sertliğe neden olan Mg²⁺ ve Ca²⁺ iyonlarının derişimi azdır (A doğru). Bu nedenle buharlaştığında çok az tortu bırakır (E doğru) ve sabunu iyi köpürtür (C doğru).\n2) Yağmur suyu, buharlaşma ve yoğuşma sonucu oluştuğu için mineral bakımından fakirdir ve yumuşak sudur (B doğru).\n3) Çamaşırları yıpratan ve renklerini solduran sular yumuşak sular değil, sert sulardır. Bu nedenle D seçeneği yanlıştır.\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_05_orb_011",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Doğadaki su döngüsünde aşağıdaki olaylardan hangisi gerçekleşirken H₂O molekülleri daha düzensiz bir hale geçer?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yağmur yağması",
+      "B) Dolu yağması",
+      "C) Buharlaşma",
+      "D) Çiğ düşmesi",
+      "E) Kırağı düşmesi"
+    ],
+    "cevap": "C) Buharlaşma",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Maddenin halleri katıdan sıvıya, sıvıdan gaza doğru gidildikçe daha düzensiz hale geçer.\n2) Yağmur yağması ve çiğ düşmesi gazdan sıvıya (yoğuşma), dolu yağması ve kırağı düşmesi ise katı hale geçiş olduğu için tanecikler daha düzenli hale gelir.\n3) Buharlaşma sıvı halden gaz hale geçiştir; bu sırada H₂O molekülleri arasındaki uzaklık artar ve moleküller daha düzensiz olur."
+  },
+  {
+    "id": "kim_05_orb_012",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Atmosfere yayılan SO₂, SO₃, azot oksit (NOₓ) gibi gazlar havadaki su buharı ile birleşerek asit yağmurlarına sebep olurlar.\nAşağıdakilerden hangisi asit yağmurlarının etkilerinden biri değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yeryüzündeki bitki örtüsüne ciddi zararlar verir.",
+      "B) Toprak yapısını olumsuz etkileyerek toprağı verimsizleştirir",
+      "C) Sera gazı etkilerini azaltır",
+      "D) Binalarda, tarihi eserlerde, araçlarda vb. aşınma ve korozyona sebep olur.",
+      "E) Su kaynaklarında asit oranını arttırarak suyu kirletir ve sudaki canlı hayata zarar verir."
+    ],
+    "cevap": "C) Sera gazı etkilerini azaltır",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Asit yağmurları bitki örtüsüne, toprağın mineral yapısına, su kaynaklarındaki canlılara, binalara ve tarihi eserlere (mermer, metal vb.) aşındırıcı zarar verir.\n2) Asit yağmurlarının sera gazı etkilerini azaltma gibi olumlu bir etkisi yoktur; aksine çevre kirliliğine yol açar."
+  },
+  {
+    "id": "kim_05_orb_013",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki maddelerden hangisi çevreye zarar vermeyen biyobozunur bir türdür?",
+    "gorsel": null,
+    "siklar": [
+      "A) Tarım ilaçları",
+      "B) Sabunlar",
+      "C) Deterjanlar",
+      "D) Plastik Şişeler",
+      "E) Petrol türevleri"
+    ],
+    "cevap": "B) Sabunlar",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Biyobozunur maddeler, doğadaki mikroorganizmalar tarafından zararsız bileşenlere kolayca parçalanabilen maddelerdir.\n2) Sabunlar bitkisel ve hayvansal yağlardan elde edildiği için doğada kolayca parçalanır ve çevreye zarar vermez.\n3) Tarım ilaçları, deterjanlar, plastik şişeler ve petrol türevleri ise doğada uzun süre bozunmadan kalıp kirliliğe yol açar."
+  },
+  {
+    "id": "kim_05_orb_014",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Sera etkisi ile ilgili;\nI. Atmosferdeki H₂O, CO₂, CH₄ gibi gazların güneş ışınlarını soğurması sonucu oluşur.\nII. Küresel ısınmaya neden olur.\nIII. CFC gazları sera etkisine neden olan gazlardandır.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. H₂O buharı, CO₂ ve CH₄ başlıca sera gazlarıdır; ısı ışınlarını soğurarak atmosferde tutarlar (doğru).\n2) II. Sera gazlarının artışı dünyanın ortalama sıcaklığını yükselterek küresel ısınmaya yol açar (doğru).\n3) III. Kloroflorokarbon (CFC) gazları da güçlü sera gazlarındandır (doğru). Hepsi doğrudur."
+  },
+  {
+    "id": "kim_05_orb_015",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Sabun ve deterjanların özellikleri ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sabunlar doğal kaynaklardan, deterjanlar petrol kaynaklı maddelerden elde edilir.",
+      "B) Sabunlar çevreye deterjanlardan daha az zarar verirler.",
+      "C) Deterjanlar cildi tahriş eder ve alerjiye neden olur.",
+      "D) Deterjanlar doğada kolay parçalanabilirken sabunlar daha zor parçalanır.",
+      "E) Deterjanlar su kirliliğine neden olurken sabunlar su kirliliğine yol açmaz."
+    ],
+    "cevap": "D) Deterjanlar doğada kolay parçalanabilirken sabunlar daha zor parçalanır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sabunlar doğal yağlardan üretildiği için doğada mikroorganizmalar tarafından kolayca parçalanır.\n2) Deterjanlar ise petrol türevi (benzen halkası içeren) sentetik maddelerdir; bu yüzden doğada kolay parçalanamaz ve su kirliliğine yol açar.\n3) Dolayısıyla D seçeneğindeki bilgi tam tersi olduğu için yanlıştır."
+  },
+  {
+    "id": "kim_05_orb_016",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilenlerden hangileri yoğun kimyasal gübrelemenin olumsuz sonuçlarından biri değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Topraktaki tuz derişimi artar.",
+      "B) Yararlı mikroorganizma faaliyeti azalır.",
+      "C) Yer altı sularının kirlenmesine neden olur.",
+      "D) Elde edilen ürün miktarını artırır.",
+      "E) Elde edilen ürünün kalitesi düşer."
+    ],
+    "cevap": "D) Elde edilen ürün miktarını artırır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aşırı ve yoğun kimyasal gübre kullanımı toprakta tuzlanmaya, yararlı mikroorganizmaların azalmasına, yer altı sularının kirlenmesine ve ürün kalitesinin düşmesine neden olur.\n2) Elde edilen ürün miktarının artması ise gübrelemenin beklenen olumlu etkisidir, olumsuz sonuçlarından biri değildir."
+  },
+  {
+    "id": "kim_05_orb_017",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Çevre kirliliği ile ilgili;\nI. Toprak kirliliğine neden olan maddeler su kirliliğine de neden olur.\nII. Deterjan molekülleri doğada kolayca parçalanır.\nIII. Pillerin doğrudan doğaya atılması ağır metal kirliliğine yol açar.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. Toprağa karışan zararlı maddeler yağmur ve yer altı sularıyla taşınarak su kirliliğine de yol açar (doğru).\n2) II. Deterjanlar petrol türevi oldukları için doğada kolay parçalanmaz (yanlış).\n3) III. Piller kurşun, cıva, kadmiyum gibi ağır metaller içerdiğinden doğaya atıldığında ağır metal kirliliği oluşturur (doğru)."
+  },
+  {
+    "id": "kim_05_orb_018",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Atmosfere salınan gazlar ile ilgili,\nI. CO, zehirli bir gazdır.\nII. SO₂, asit yağmurlarına yol açar.\nIII. CFC, zehirli değildir ancak ozon tabakasına zarar verir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. Karbonmonoksit (CO) kandaki hemoglobine bağlanarak oksijen taşınmasını engeller, zehirli bir gazdır (doğru).\n2) II. Kükürt dioksit (SO₂) havadaki su buharıyla tepkimeye girerek asit yağmurlarına sebep olur (doğru).\n3) III. Kloroflorokarbonlar (CFC) toksik değildir ancak stratosferdeki ozon (O₃) tabakasını incelterek zarar verir (doğru)."
+  },
+  {
+    "id": "kim_05_orb_019",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Fabrika bacaları, araba egzozları ve elektrik santrallerden açığa çıkan CO₂ gazı ile ilgili,\nI. Zehirli bir gazdır.\nII. Küresel ısınmaya yol açar.\nIII. Sera etkisine yol açar.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. CO₂ zehirli (toksik) bir gaz değildir; yüksek derişimde boğucu etki gösterir (zehirli olan CO gazıdır). Bu yüzden I yanlıştır.\n2) II ve III. CO₂ başlıca sera gazlarından biridir; sera etkisine ve buna bağlı olarak küresel ısınmaya yol açar (doğru).\n3) Yanlışı sorduğu için cevap Yalnız I olur."
+  },
+  {
+    "id": "kim_05_orb_020",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Çevre kirliliği ile ilgili aşağıda verilen bilgilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) SO₂ ve NO₂ gazları asit yağmurlarına neden olur.",
+      "B) Hava kirliliği solunum yolu rahatsızlığına neden olur.",
+      "C) Kloroflorokarbon gazları atmosferi saran ozon tabakasının incelmesine neden olur.",
+      "D) N₂ gazı sera etkisi yapan başlıca gazlardandır.",
+      "E) Plastikler doğada çok uzun süre kalarak suları ve toprağı kirletir."
+    ],
+    "cevap": "D) N₂ gazı sera etkisi yapan başlıca gazlardandır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlıca sera gazları CO₂, H₂O buharı, CH₄, N₂O ve CFC gazlarıdır.\n2) Atmosferin yaklaşık %78'ini oluşturan azot gazı (N₂) sera etkisine neden olan bir gaz değildir.\n3) Diğer seçeneklerde verilen bilgiler çevre kimyası açısından doğrudur."
+  },
+  {
+    "id": "kim_05_orb_021",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "I. CO₂ salınımı\nII. Sera etkisi\nIII. Buzulların eriyerek okyanus sularının yükselmesi\nIV. Küresel ısınma\nYukarıda verilen olaylar neden ve sonuç ilişkisi içerisinde nasıl sıralanır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I – II – III – IV",
+      "B) I – II – IV – III",
+      "C) I – IV – II – III",
+      "D) II – III – IV – I",
+      "E) II – I – III – IV"
+    ],
+    "cevap": "B) I – II – IV – III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk olarak atmosfere CO₂ salınımı artar (I).\n2) Artan CO₂ gazı ısıyı atmosferde tutarak sera etkisini oluşturur (II).\n3) Sera etkisi dünya sıcaklığını artırarak küresel ısınmaya yol açar (IV).\n4) Küresel ısınma sonucunda buzullar erir ve okyanus suları yükselir (III).\n5) Doğru sıralama I – II – IV – III olur."
+  },
+  {
+    "id": "kim_05_orb_022",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilen gazlardan hangisi hava kirliliğine yol açmaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Fabrika bacalarından çıkan gazlar",
+      "B) Egzoz gazları",
+      "C) Deniz ve göllerden yükselen su buharı",
+      "D) Yanardağ gazları",
+      "E) Bina bacalarından çıkan gazlar."
+    ],
+    "cevap": "C) Deniz ve göllerden yükselen su buharı",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Hava kirliliği, atmosferdeki zararlı gazların ve partiküllerin canlı sağlığına ve çevreye zarar verecek düzeye ulaşmasıdır.\n2) Fabrika bacaları, motorlu taşıt egzozları, ısınma amaçlı bina bacaları ve yanardağ patlamaları atmosfere CO, SO₂, NOₓ gibi zehirli ve kirletici gazlar salar.\n3) Deniz ve göllerden buharlaşan su buharı (H₂O) ise doğal su döngüsünün bir parçasıdır; zehirli değildir ve hava kirliliğine yol açmaz."
+  },
+  {
+    "id": "kim_05_orb_023",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "I. Bozuk muslukları tamir ettirmek\nII. Tatlı su kaynaklarının kirletilmesini önlemek\nIII. Çamaşır ve bulaşık makinelerini tam doldurmadan çalıştırmamak\nYukarıdakilerden hangileri su tasarrufunu sağlamak için uygulanabilecek önlemlerdendir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) I ve III",
+      "C) I ve II",
+      "D) Yalnız II",
+      "E) Yalnız III"
+    ],
+    "cevap": "A) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. öncül: Damlatan veya bozuk muslukların tamir edilmesi, gereksiz su akışını durdurarak doğrudan su tasarrufu sağlar.\n2) II. öncül: Tatlı su kaynaklarının kirletilmesini önlemek, kullanılabilir temiz su miktarını koruyarak su kaynaklarının sürdürülebilirliğine katkı sağlar.\n3) III. öncül: Çamaşır ve bulaşık makinelerini tam dolduğunda çalıştırmak, yıkama sayısını azaltarak harcanan su miktarını düşürür.\n4) Bu nedenle verilen önlemlerin üçü de doğrudur."
+  },
+  {
+    "id": "kim_05_orb_024",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Havadaki CO₂ gazı su buharında çözünerek karbonik asite (H₂CO₃) dönüşür.\nBuna göre;\nI. Yağmur sularının pH'ı 7'den büyüktür.\nII. Asidik yağmur suları CaCO₃ ve MgCO₃ gibi minerallerin daha iyi çözünmesini sağlar.\nIII. Mermer ve metal heykellerin aşınmasına yol açar.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Asitlerin sulu çözeltilerinde pH değeri 7'den küçüktür. Havadaki CO₂ su buharında çözünüp zayıf bir asit olan H₂CO₃ oluşturduğu için yağmur suyunun pH'ı 7'den küçük olur; dolayısıyla I. yargı yanlıştır.\n2) CaCO₃ ve MgCO₃ bazik özellik gösteren karbonatlı minerallerdir. Asidik yağmur suları bu minerallerle tepkimeye girerek suda daha iyi çözünmelerini sağlar (II. yargı doğrudur).\n3) Mermerin ana bileşeni CaCO₃ olduğu ve metaller asitlerle tepkimeye girebildiği için asidik yağmurlar mermer ve metal heykelleri aşındırır (III. yargı doğrudur)."
+  },
+  {
+    "id": "kim_05_orb_025",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Ulaşımdan kaynaklı hava kirliliğini engellemek için alınacak tedbirler arasında aşağıdakilerden hangisi yer almaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Mümkünse toplu taşıma araçları tercih edilmelidir.",
+      "B) Modeli yüksek araçlar kullanılmalıdır.",
+      "C) CO₂ emisyonu yüksek araçlar tercih edilmelidir.",
+      "D) Araç egzoz muayeneleri düzenli yaptırılmalıdır.",
+      "E) Hibrit araçlar ve elektrik ile çalışan araçlar yaygınlaştırılmalıdır."
+    ],
+    "cevap": "C) CO₂ emisyonu yüksek araçlar tercih edilmelidir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ulaşımdan kaynaklanan hava kirliliğini azaltmak için atmosfere salınan zararlı gaz ve sera gazı miktarını düşürmek gerekir.\n2) Toplu taşıma kullanmak, yeni model ve bakımlı (egzoz muayenesi yapılmış) araçlar tercih etmek ve hibrit/elektrikli araçları yaygınlaştırmak emisyonu azaltır.\n3) Ancak CO₂ emisyonu yüksek araçların tercih edilmesi atmosfere daha fazla sera gazı salınmasına yol açar; bu bir önlem değil aksine kirliliği artıran bir durumdur."
+  },
+  {
+    "id": "kim_05_orb_026",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Aşağıdakilerden hangisi küresel ısınmaya yol açan gazlardan biri değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Su buharı",
+      "B) Azot",
+      "C) Metan",
+      "D) CFC'ler",
+      "E) Karbon dioksit"
+    ],
+    "cevap": "B) Azot",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Küresel ısınmaya, yer yüzünden yansıyan kızılötesi ışınları tutarak atmosferin ısınmasına neden olan sera gazları yol açar.\n2) Su buharı (H₂O), karbon dioksit (CO₂), metan (CH₄), diazot monoksit (N₂O) ve kloroflorokarbonlar (CFC'ler) başlıca sera gazlarıdır.\n3) Atmosferin yaklaşık %78'ini oluşturan azot gazı (N₂) ise sera gazı değildir ve küresel ısınmaya yol açmaz."
+  },
+  {
+    "id": "kim_05_orb_027",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Ozon tabakası ve ozon tabakasındaki incelme ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Ozon tabakası O₃ gazından oluşur.",
+      "B) Ozon tabakası dünyayı, güneşin zararlı ışınlarından korur.",
+      "C) O₃ gazı zararsız ve havayı kirletmeyen bir gazdır.",
+      "D) CFC gibi soğutucu akışkanlar ozon tabakasının incelmesine yol açar.",
+      "E) Ozon tabakası kendini yenileyebilir."
+    ],
+    "cevap": "C) O₃ gazı zararsız ve havayı kirletmeyen bir gazdır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ozon tabakası atmosferin üst katmanlarında (stratosferde) bulunan O₃ moleküllerinden oluşur ve Güneş'ten gelen zararlı morötesi (UV) ışınları süzerek canlıları korur (A ve B doğru).\n2) Kloroflorokarbon (CFC) gibi soğutucu gazlar ozon tabakasına zarar vererek incelmeye neden olur; ancak bu gazların kullanımı azaltıldığında ozon tabakası doğal döngüyle kendini yenileyebilir (D ve E doğru).\n3) Yer seviyesinde (troposferde) bulunan O₃ gazı ise solunum yollarına ve bitkilere zarar veren zehirli bir hava kirleticidir; dolayısıyla zararsız olduğu ifadesi yanlıştır (C yanlış)."
+  },
+  {
+    "id": "kim_05_orb_028",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "• Havalandırma\n• Koagülasyon\n• Süzme\n• Klorlama\n• Kireç giderme\nAtık suların arıtılması sürecinde yukarıdaki işlemlerden kaç tanesi kullanılmaktadır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "E) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Su ve atık su arıtımında suyun fiziksel, kimyasal ve biyolojik olarak temizlenmesi için birden fazla aşama uygulanır.\n2) Havalandırma suya oksijen kazandırarak kötü kokuları ve uçucu gazları uzaklaştırır. Koagülasyon (pıhtılaştırma) askıdaki küçük katı taneciklerin birleşip çökmesini sağlar.\n3) Süzme ile çökmeyen katı parçacıklar tutulur; klorlama ile zararlı mikroorganizmalar yok edilir (dezenfeksiyon); kireç giderme ile de suya sertlik veren iyonlar uzaklaştırılarak su yumuşatılır.\n4) Verilen 5 işlemin tamamı arıtma sürecinde kullanıldığı için doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_05_orb_029",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki iyonlardan hangisi suya sertlik vermez?",
+    "gorsel": null,
+    "siklar": [
+      "A) Mg²⁺",
+      "B) Ca²⁺",
+      "C) Na⁺",
+      "D) SO₄²⁻",
+      "E) Fe²⁺"
+    ],
+    "cevap": "C) Na⁺",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Suda sertlik, başta Ca²⁺ ve Mg²⁺ olmak üzere Fe²⁺ gibi çok değerlikli (+2 ve üzeri yüklü) metal katyonlarının çözünmüş hâlde bulunmasından kaynaklanır.\n2) SO₄²⁻ (sülfat) anyonu ise CaSO₄ ve MgSO₄ gibi tuzların yapısında yer alarak kalıcı sertliğin oluşumunda rol oynar.\n3) +1 yüklü sodyum iyonu (Na⁺) suya sertlik vermez; aksine su yumuşatma sistemlerinde (katyon değiştirici reçinelerde) Ca²⁺ ve Mg²⁺ iyonlarıyla yer değiştirerek suyun yumuşatılmasını sağlar. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_05_orb_030",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Uzun süre kullanılan çaydanlıkların dibinde beyaz bir tortu oluşur. Bu katı, sert suların kaynaması sırasında suyun uzaklaşması sonucu geriye kalır.\nKireç taşı olarak bilinen bu maddenin sistematik adı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kalsiyum karbonat",
+      "B) Magnezyum karbonat",
+      "C) Sodyum klorür",
+      "D) Sodyum karbonat",
+      "E) Sodyum bikarbonat"
+    ],
+    "cevap": "A) Kalsiyum karbonat",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Geçici sertlik içeren sularda çözünen Ca(HCO₃)₂ (kalsiyum bikarbonat), su kaynatıldığında parçalanarak suda çözünmeyen beyaz renkli CaCO₃ katısı oluşturur ve çaydanlık dibinde birikir.\n2) Halk arasında kireç taşı olarak bilinen CaCO₃ bileşiğinin sistematik (IUPAC) adı kalsiyum karbonattır.\n3) Bu nedenle doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_05_orb_031",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Ca²⁺ ve Mg²⁺ iyonları suya sertlik özelliği kazandırmaktadır.\nSuyun sertliğini azaltmak için;\nI. Katyon değiştirici reçine\nII. Uygun bir kimyasal madde yardımıyla çöktürme\nIII. Anyon değiştirici reçine\nIV. Basit damıtma\nyöntemlerinden hangileri kullanılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve IV",
+      "B) I ve II",
+      "C) Yalnız I",
+      "D) II, III ve IV",
+      "E) II ve IV"
+    ],
+    "cevap": "A) I, II ve IV",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Suyun sertliğini azaltmak için sertliğe neden olan Ca²⁺ ve Mg²⁺ katyonlarını sudan uzaklaştırmak gerekir.\n2) Katyon değiştirici reçineler sudaki Ca²⁺ ve Mg²⁺ iyonlarını tutarak yerlerine Na⁺ iyonu verir ve suyu yumuşatır (I doğru).\n3) Suya çamaşır sodası (Na₂CO₃) gibi uygun bir kimyasal eklenerek Ca²⁺ ve Mg²⁺ iyonları CaCO₃ ve MgCO₃ katıları hâlinde çöktürülüp süzülebilir (II doğru).\n4) Anyon değiştirici reçineler yalnızca eksi yüklü iyonları (anyonları) tuttuğu için pozitif yüklü Ca²⁺ ve Mg²⁺ katyonlarını gideremez (III yanlış).\n5) Basit damıtma ile su buharlaştırılıp yoğunlaştırıldığında çözünmüş iyonlar geride kalır ve sertliği giderilmiş saf su elde edilir (IV doğru).\n6) Bu durumda I, II ve IV kullanılabilir; doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_05_orb_032",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Yerden 10–50 km yükseklik aralığında bulunan O₃ gazı ozon tabakasını oluşturur.\nOzon tabakası ile ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Stratosfer tabakasında bulunur.",
+      "B) Güneşten gelen yüksek enerjili ışınları tutar.",
+      "C) İçerisindeki ozon miktarı sabittir.",
+      "D) Deodorant ve soğutucularda bulunan gazlar tarafından incelir.",
+      "E) Derişiminin azalması insanlarda cilt kanseri ve katarakt oluşumuna sebep olur."
+    ],
+    "cevap": "C) İçerisindeki ozon miktarı sabittir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ozon tabakası atmosferin stratosfer katmanında (10–50 km) bulunur (A doğru) ve Güneş'ten gelen zararlı yüksek enerjili morötesi (UV) ışınları soğurur (B doğru).\n2) Deodorantlarda ve soğutucularda kullanılan kloroflorokarbon (CFC) gibi gazlar stratosfere ulaşarak ozon (O₃) moleküllerini parçalar ve tabakanın incelmesine yol açar (D doğru).\n3) Ozon derişiminin azalmasıyla yeryüzüne daha fazla UV ışını ulaşır; bu da cilt kanseri ve katarakt gibi sağlık sorunlarına neden olur (E doğru).\n4) Ozon tabakasındaki O₃ miktarı doğal döngüler, mevsimsel değişimler ve insan kaynaklı kirleticiler nedeniyle sürekli değişmektedir, sabit değildir (C yanlış). Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_05_orb_033",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Havadaki kirleticiler her zaman görünür olmayabilir ve birçok farklı kaynaktan ortaya çıkmış olabilir. Doğal olaylardan havaya yayılmış olabileceği gibi, insan faaliyetleri sonucunda da ortaya çıkmış olabilir.\nAşağıdaki hava kirleticilerden hangisi insan faaliyetleri sonucunda oluşmaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Volkanik patlamalar",
+      "B) Katı atık yakma tesisleri",
+      "C) Ulaşım ve trafik",
+      "D) Isınma",
+      "E) Termik santraller"
+    ],
+    "cevap": "A) Volkanik patlamalar",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Hava kirliliği kaynakları doğal kaynaklar ve insan faaliyetlerine bağlı (yapay) kaynaklar olarak ikiye ayrılır.\n2) Katı atık yakma tesisleri, ulaşım ve trafikteki motorlu taşıt egzozları, ısınma amaçlı fosil yakıt kullanımı ve termik santraller insan faaliyetleri sonucu ortaya çıkan hava kirleticilerdir.\n3) Volkanik patlamalar ise doğada kendiliğinden gerçekleşen doğal bir olaydır ve insan faaliyetleri sonucunda oluşmaz. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_05_orb_034",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "\"Yağmur suyu hasadı\" yöntemi ile toplanan sular evde kullanılan sularda yaklaşık %50'ye yakın tasarruf sağlayabilir. Yağmur suyu başta çatılar olmak üzere, otopark gibi açık alanlar, yollar ve bina/duvar çevresindeki drenaj borularından toplanabilir. Toplanan yağmur suyu borularla yağmur suyu filtresine yönlendirilir ve filtrelenen su depoya alınır.\n\nAşağıdakilerden hangisi yağmur suyu hasadının faydalarından biri değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Tuvalet sifonlarında temiz içme suyu kullanılmasına gerek kalmaz.",
+      "B) Yer altı ve yer üstü su kaynaklarının korunmasına yardımcı olur.",
+      "C) Atıksu arıtma tesisleri ve kanalizasyon sistemlerine gerek kalmaz.",
+      "D) Araç yıkamak için kullanılarak birinci kalite suyun azalması önlenir.",
+      "E) Su faturalarının azalmasını sağlar."
+    ],
+    "cevap": "C) Atıksu arıtma tesisleri ve kanalizasyon sistemlerine gerek kalmaz.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yağmur suyu hasadı, yağmur sularını toplayıp filtreleyerek içme suyu kalitesi gerektirmeyen alanlarda (tuvalet sifonu, bahçe sulama, araç yıkama vb.) kullanmayı sağlar.\n2) Bu sayede şebeke suyu (birinci kalite su) tüketimi azalır, su faturaları düşer ve yer altı ile yer üstü tatlı su kaynakları korunur (A, B, D ve E doğrudur).\n3) Ancak evsel ve endüstriyel atık sular oluşmaya devam edeceği için kanalizasyon sistemlerine ve atıksu arıtma tesislerine her zaman ihtiyaç vardır. Bu nedenle C şıkkı yağmur suyu hasadının bir faydası değildir."
+  },
+  {
+    "id": "kim_05_orb_035",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Foseptik atığı içermeyen; duştan, küvetten ve lavabodan gelen evsel atık sulara gri su adı verilir. Su tasarrufu sağlamak için gri su kanalizasyon sularından farklı bir tesisat yolu ile ayrılıp arıtılmalı ve bu suların yeniden kullanımı sağlanmalıdır.\n\nI. Su tüketiminin azaltılması\nII. Enerji ve kimyasal kullanımının azaltılması\nIII. Arıtma tesislerinin iş yükünün artırılması\n\nGri su kullanımı yukarıdaki maddelerden hangilerine katkı sağlar?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Gri su (duş, küvet ve lavabodan gelen, tuvalet/foseptik atığı içermeyen su) yerinde arıtılıp tekrar kullanıldığında temiz su ihtiyacı ve toplam su tüketimi azalır (I doğrudur).\n2) Daha az temiz su çekilip arıtılacağı ve kanalizasyona daha az su gönderileceği için su arıtma ve pompalamada harcanan enerji ile kimyasal madde miktarı azalır (II doğrudur).\n3) Gri su kaynağında ayrılıp değerlendirildiği için merkezi atıksu arıtma tesislerinin iş yükü artmaz, aksine azalır (III yanlıştır). Doğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_05_orb_036",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Plastikler, doğada parçalanma süresi en uzun olan maddelerdir. Dolayısıyla su ve toprakta yüzlerce yıl parçalanmadan kalabilirler. Dünyada birçok ülkede plastik poşetlerin üretilmesi ve tüketilmesiyle ilgili olarak yasal düzenlemelere gidilmiştir.\n\nBu yasal düzenlemeler arasında aşağıdaki maddelerden hangisi yoktur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kanserojen madde içeren siyah plastik poşetlerin yasaklanması",
+      "B) Geri dönüşümü olmayan plastik poşetlerin üretiminin yasaklanması",
+      "C) Kullanımını azaltmak için plastik poşetler marketlerde ücret karşılığında verilmeye başlanması",
+      "D) Fabrikalarda oluşan plastik atıkların yakılması",
+      "E) Belirli mağazalarda plastik poşet geri dönüşüm kutusu yerleştirme zorunluluğu getirilmesi"
+    ],
+    "cevap": "D) Fabrikalarda oluşan plastik atıkların yakılması",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Plastik kirliliğini önlemek için yapılan yasal düzenlemeler; plastik kullanımını azaltmayı, zararlı plastikleri yasaklamayı ve geri dönüşümü teşvik etmeyi amaçlar.\n2) Zararlı siyah poşetlerin ve geri dönüşümsüz poşetlerin yasaklanması, poşetlerin ücretli hâle getirilmesi ve mağazalara geri dönüşüm kutuları konulması çevre koruma amaçlı yasal düzenlemelerdir (A, B, C, E doğru).\n3) Plastik atıkların yakılması ise atmosfere zehirli gazlar salarak hava kirliliğine ve çevre zararına yol açar; bu nedenle çevre koruma düzenlemeleri arasında yer almaz (D yanlıştır)."
+  },
+  {
+    "id": "kim_05_orb_037",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki gazlardan hangisi hem hava kirliliğine hem de sera etkisine sebep olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) CH₄",
+      "B) CO₂",
+      "C) O₃",
+      "D) SO₂",
+      "E) H₂S"
+    ],
+    "cevap": "B) CO₂",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Fosil yakıtların (kömür, petrol, doğal gaz) yanmasıyla atmosfere yüksek miktarda karbondioksit (CO₂) salınır.\n2) CO₂, TYT müfredatında hem temel hava kirletici gazlar (CO₂, NOₓ, SOₓ) arasında yer alır hem de Güneş'ten yansıyan ısıyı atmosferde tutarak küresel ısınmaya yol açan en önemli sera gazıdır.\n3) Diğer seçeneklerdeki SO₂ asit yağmurlarına, H₂S zehirli gaz kirliliğine yol açar; O₃ üst atmosferde koruyucu ozon tabakasını oluşturur; CH₄ ise daha çok yakıt ve sera gazı olarak bilinir. Dolayısıyla her iki etkiye de doğrudan sebep olan gaz CO₂'dir."
+  },
+  {
+    "id": "kim_05_orb_038",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bitkiler tarafından karbondioksit, su ve güneş enerjisi kullanılarak organik madde sentezlenmesi olayına fotosentez adı verilir.\nBununla ilgili;\nI. Bitkilerin fotosentez yapabilmesi için gereken temel maddelerden biri sudur.\nII. Su sadece insanlar için değil tüm canlılar için önemlidir.\nIII. Fotosentez ile inorganik maddelerden organik maddeler üretilir.\nyargılarından hangilerine ulaşılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanımda fotosentez için karbondioksit (CO₂), su (H₂O) ve güneş enerjisi gerektiği açıkça verilmiştir; dolayısıyla su temel maddelerden biridir (I doğru).\n2) Bitkilerin besin üretimi ve yaşamı da suya bağlı olduğu için su yalnızca insanlar için değil, tüm canlılar için yaşamsal öneme sahiptir (II doğru).\n3) CO₂ ve H₂O inorganik maddelerdir; bitkiler güneş enerjisiyle bu inorganik maddelerden organik besin (örneğin glikoz) sentezler (III doğru).\nBu nedenle I, II ve III yargılarının tamamına ulaşılabilir."
+  },
+  {
+    "id": "kim_05_orb_039",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Ülkemizde, atıkların toplanma ve geri kazanımı ile ekonomik kazanç sağlanmasını amaçlayan \"sıfır atık\" adında program yakın zamanda uygulanmaya başlanmıştır.\nBuna göre, sıfır atık programı kapsamında,\nI. Alışverişlerde kullanılan plastik poşetlerin ücretli hale getirilmesiyle kullanımının azaltılması.\nII. Atık malzemelerin geri dönüşümleri için uygun tesislerin kurulması.\nIII. Atıkların oluştuğu yerlere, atığın türüne göre atık kumbaralarının konulması.\nyukarıdaki çalışmalardan hangileri yapılmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sıfır atık yaklaşımı, israfı önlemeyi, atık oluşumunu azaltmayı ve oluşan atıkları kaynağında ayrıştırıp geri dönüştürmeyi hedefler.\n2) Plastik poşetlerin ücretli yapılması tüketimi azaltarak atık oluşumunu kaynağında önler (I doğru).\n3) Atıkların geri kazanımı ve ekonomiye kazandırılması için uygun geri dönüşüm tesislerinin kurulması gerekir (II doğru).\n4) Kâğıt, plastik, cam, metal gibi atıkların karışmadan toplanabilmesi için atık türüne özel kumbaraların yerleştirilmesi ayrıştırmayı kolaylaştırır (III doğru).\nDolayısıyla üç çalışma da sıfır atık programı kapsamında yapılmalıdır."
+  },
+  {
+    "id": "kim_05_ayd_001",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Su kaynaklarının korunması için tasarlanan projelerle ilgili;\nI. Azalan su kaynaklarına karşın hızla artan su ihtiyaçlarını karşılayabilmek için, su tasarrufu modellerinin geliştirilmesi, yaygınlaştırılması ve suyun geri dönüşümünden yararlanarak su kaynaklarının korunması.\nII. Çok yağışlı bölgeler ile mevcut su kaynaklarının kullanılmasının çok olduğu ya da var olan su kaynaklarının kullanımında yeterli teknolojilerin bulunduğu alanlarda; su tasarruf modellerinin kullanılarak suyun verimli kullanılmasını ve kullanılmış suların yeniden değerlendirilmesini kapsaması.\nIII. Su tasarruf modellerinin geliştirilip yaygınlaştırılması ve sınırlı olan su kaynaklarından tasarruf ile minimum oranda harcama yapılarak maksimum oranda faydalanılmasını sağlaması.\nyukarıda verilen amaçlardan hangileri doğru olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Su kaynaklarının korunması için tasarlanan projelerde hem su tasarrufu modellerinin geliştirilip yaygınlaştırılması hem de atık suların geri dönüştürülerek yeniden kullanılması amaçlanır (I). Bu projeler sadece su kıtlığı yaşanan kurak bölgelerde değil; çok yağışlı veya su altyapısı gelişmiş bölgelerde de suyun verimli kullanılması ve kullanılmış suların değerlendirilmesi için uygulanır (II). Ayrıca sınırlı su kaynaklarından minimum harcamayla maksimum verim alınması temel hedeftir (III). Bu nedenle üç yargı da doğrudur."
+  },
+  {
+    "id": "kim_05_ayd_002",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi gri suyun kullanım alanları arasında değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) İçme suyu",
+      "B) Çamaşır yıkama",
+      "C) Yeşil alan ve bahçe sulama",
+      "D) Tuvalet sifonları",
+      "E) Yangın söndürme"
+    ],
+    "cevap": "A) İçme suyu",
+    "aciklama": "Gri su; evlerde tuvaletler dışındaki duş, lavabo ve çamaşır makinesi gibi kaynaklardan çıkan, foseptik içermeyen evsel atık sudur. Arıtılmış gri su; tuvalet sifonları, bahçe ve yeşil alan sulama, yangın söndürme ve çamaşır yıkama gibi alanlarda kullanılabilir. Ancak hijyen ve sağlık açısından içme suyu olarak kullanılması uygun değildir."
+  },
+  {
+    "id": "kim_05_ayd_003",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Arıtılmış gri su kullanımının faydaları ile ilgili;\nI. Su tüketiminin azaltılması\nII. Enerji ve kimyasal kullanımının azaltılması\nIII. Arıtma tesislerinin ve septik tankların yükünün azaltılmasının sağlanması\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Arıtılmış gri suyun yeniden kullanılması şebekeden çekilen temiz su tüketimini azaltır (I). Daha az temiz su arıtılıp pompalandığı için arıtma süreçlerinde harcanan enerji ve kimyasal madde miktarı düşer (II). Aynı zamanda evsel atık suyun önemli bir kısmı yerinde değerlendirildiği için atık su arıtma tesislerinin ve septik tankların yükü de azalır (III). Dolayısıyla üç ifade de doğrudur."
+  },
+  {
+    "id": "kim_05_ayd_004",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "İçme ve kullanma suları içerisinde;\nI. Ağır metaller\nII. Fazla miktarda Ca²⁺ ve Mg²⁺ iyonları\nIII. Mikroorganizmalar\nverilen maddelerden hangileri bulunmamalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "İçme ve kullanma sularında insan sağlığını tehdit eden zehirli ağır metaller (I) ve hastalıklara yol açan zararlı mikroorganizmalar (III) kesinlikle bulunmamalıdır. Ayrıca fazla miktarda Ca²⁺ ve Mg²⁺ iyonları suyu sertleştirerek acı bir tat verir, sabun tüketimini artırır ve tesisatlarda kireç birikimine yol açar; bu nedenle fazla miktarda bulunması istenmez (II). Sonuç olarak her üç madde de bulunmamalıdır."
+  },
+  {
+    "id": "kim_05_ayd_005",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi su tüketim oranlarının düşürülmesi ve bilinçlendirme amacıyla yapılan işlemlerden değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sensörlü musluk yerine elle açılan musluk kullanılması",
+      "B) Diş fırçalarken, tıraş olurken musluğun açık bırakılmaması",
+      "C) Su tasarruflu duş başlıkları kullanılması",
+      "D) Bir su şebekesi mevcutsa şebekede yaşanan fiziksel kayıp ve diğer kayıpların en aza indirilmesi",
+      "E) Sebzeleri musluk altında yıkamak yerine su dolu bir kapta yıkamak"
+    ],
+    "cevap": "A) Sensörlü musluk yerine elle açılan musluk kullanılması",
+    "aciklama": "Sensörlü musluklar yalnızca el yaklaştırıldığında su akıttığı ve çekildiğinde suyu otomatik kestiği için önemli ölçüde su tasarrufu sağlar. Bunun yerine elle açılan klasik muslukların kullanılması su tüketimini azaltmaz, aksine musluğun açık unutulması gibi durumlarla su israfını artırır. Diğer seçenekler (B, C, D, E) ise su tüketimini düşürmeye yönelik doğru uygulamalardır."
+  },
+  {
+    "id": "kim_05_ayd_006",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi su tüketimini azaltan teknolojik sistemlerin kullanılması esasına dayanmaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kademeli sifonlama sisteminin kullanılması",
+      "B) Sensörlü musluk kullanımı",
+      "C) Düşük akışlı duş başlıklarının kullanımı",
+      "D) Damlayan su tesisatlarının tamir edilmesi",
+      "E) Az su tüketen tesisat sistemlerinin kullanılması"
+    ],
+    "cevap": "D) Damlayan su tesisatlarının tamir edilmesi",
+    "aciklama": "Kademeli sifonlama sistemi, sensörlü musluk, düşük akışlı duş başlıkları ve az su tüketen tesisat sistemleri su tasarrufu sağlamak üzere geliştirilmiş teknolojik donanımlardır. Damlayan su tesisatlarının tamir edilmesi ise yeni bir teknolojik sistem kullanmaktan ziyade mevcut arızanın bakım ve onarımının yapılmasıdır. Bu yüzden teknolojik sistem kullanımı esasına dayanmayan seçenek D şıkkıdır."
+  },
+  {
+    "id": "kim_05_ayd_007",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "I. Damlayan su tesisatlarını tamir etmek\nII. Duş süresini azaltmak\nIII. Sebzeleri musluk altında yıkamak yerine, su dolu bir kapta yıkamak.\nYukarıda verilen önlemlerden hangileri tüketicilerin kullandıkları suyu azaltarak, tasarruf etmelerini sağlayacak çeşitli yöntemler arasındadır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Damlayan musluk ve boruları tamir etmek gereksiz su sızıntısını önler (I). Duş süresini kısaltmak günlük bireysel su tüketimini doğrudan düşürür (II). Sebzeleri akan musluk altında yıkamak yerine su dolu bir kapta yıkamak ise çok daha az su harcanmasını sağlar (III). Bu nedenle üç önlem de tüketicilerin su tasarrufu yapmasını sağlayan yöntemlerdendir."
+  },
+  {
+    "id": "kim_05_ayd_008",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "I. Yağmurlama\nII. Damlama\nIII. Salma sulama\nYukarıdaki sulama tekniklerinden hangileri ile daha çok alanın daha az miktarda su ile sulanabilmesi mümkündür?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Salma sulama geleneksel bir yöntemdir; suyun büyük kısmı buharlaşma ve derine sızma yoluyla kaybolduğu için fazla su harcanır. Yağmurlama ve damlama sulama ise modern sulama teknikleridir; suyu doğrudan bitkinin ihtiyacına göre ve kontrollü biçimde ulaştırdıkları için çok daha az su ile daha geniş alanların sulanmasını sağlarlar. Doğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_05_ayd_009",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "• Ülkemizde sulamanın % 85 i geleneksel olan salma sulama yöntemi ile %15 i ise modern olan damlama ve yağmurlama sistemleri kullanılarak gerçekleştirilmektedir. ( )\n• Salma sulamada bitki suyun % 90 - 95 ini kullanabilmekte iken modern sulama sistemlerinde bu oran % 30-35 olmaktadır. ( )\n• Ülkemizde modern sulama sistemlerinin yaygınlaştırılması ile tarımsal kullanımdaki % 10 luk tasarruf, sanayideki kullanımı % 50 ye yakın arttırmaktadır. ( )\n• Dünyada olduğu gibi ülkemizde de su tüketiminin büyük kısmı tarımda kullanılmaktadır. ( )\nYukarıdaki verilen bilgilerin doğru (D) ya da yanlış (Y) olduğunu, doğru olarak belirleyip sıralamak isteyen bir öğrenci, aşağıdaki sıralamalardan hangisini yapmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) D, Y, Y, D",
+      "B) D, Y, D, D",
+      "C) D, D, D, D",
+      "D) Y, Y, D, D",
+      "E) D, Y, D, Y"
+    ],
+    "cevap": "B) D, Y, D, D",
+    "aciklama": "1. ifade doğrudur (D): Türkiye'de tarımsal sulamanın yaklaşık %85'i geleneksel salma sulama, %15'i damlama ve yağmurlama gibi modern yöntemlerle yapılır.\n2. ifade yanlıştır (Y): Tam tersi olarak modern sulama sistemlerinde bitki suyun %90-95'inden yararlanabilirken, salma sulamada bu oran %30-35 civarındadır.\n3. ifade doğrudur (D): Ülkemizde suyun en büyük payı tarımda kullanıldığı için tarımsal sulamada sağlanacak %10'luk bir tasarruf, sanayideki su kullanım kapasitesini %50'ye yakın artırabilmektedir.\n4. ifade doğrudur (D): Hem dünyada hem ülkemizde tatlı su tüketiminin en büyük kısmı tarım sektöründe gerçekleşir.\nSıralama D, Y, D, D olur."
+  },
+  {
+    "id": "kim_05_ayd_010",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "• İçerisinde Ca²⁺ ve Mg²⁺ katyonları bulundurmayan ya da çok az miktarda bulunduran sulara ................................. denir.\n• Sulardaki bikarbonat iyonlarının (HCO₃⁻) oluşturduğu sertliğe ................................. denir.\n• Sudaki bikarbonat iyonları ................................. eklenerek çöktürülebilir.\n• Kireçli su olarak adlandırılan ................................. tadı acıdır.\nYukarıdaki cümlelerde bulunan boşluklara doğru kelimeler yerleştirildiğinde, aşağıdakilerden hangisi boşta kalır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sert su",
+      "B) Yumuşak su",
+      "C) Geçici sertlik",
+      "D) Kalıcı sertlik",
+      "E) Kireç suyu"
+    ],
+    "cevap": "D) Kalıcı sertlik",
+    "aciklama": "Boşlukları sırayla dolduralım:\n1) Ca²⁺ ve Mg²⁺ katyonlarını bulundurmayan veya çok az bulunduran sulara \"yumuşak su\" denir (B).\n2) Bikarbonat iyonlarının (HCO₃⁻) oluşturduğu ve kaynatmayla giderilebilen sertliğe \"geçici sertlik\" denir (C).\n3) Sudaki bikarbonat iyonları \"kireç suyu\" (Ca(OH)₂ çözeltisi) eklenerek karbonat hâlinde çöktürülebilir (E).\n4) Kireçli su olarak da adlandırılan \"sert su\"yun tadı acıdır (A).\nSülfat (SO₄²⁻) ve klorür (Cl⁻) iyonlarının oluşturduğu \"kalıcı sertlik\" (D) kavramı yukarıdaki cümlelerde yer almadığı için boşta kalır."
+  },
+  {
+    "id": "kim_05_ayd_011",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "I. Ca(HCO₃)₂ —(ısı)→ CaCO₃(k)↓ + CO₂(g) + H₂O(s)\nII. Mg(HCO₃)₂ + Ca(OH)₂ → CaCO₃(k)↓ + Mg(OH)₂(k)↓ + CO₂(g) + H₂O(s)\nIII. MgCl₂(suda) + Na₂CO₃(suda) + H₂O → Mg(OH)₂(k)↓ + 2NaCl(suda) + CO₂(g)\n\nYukarıda tepkime denklemleri verilen çöktürme işlemlerinden hangileri geçici sertlik giderme amacıyla yapılır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Sulardaki geçici sertlik, Ca²⁺ ve Mg²⁺ iyonlarının bikarbonat (HCO₃⁻) tuzlarından kaynaklanır. I. tepkimede Ca(HCO₃)₂ ısıtılarak (kaynatılarak), II. tepkimede ise Mg(HCO₃)₂ sönmüş kireç [Ca(OH)₂] eklenerek çöktürülür; bu iki işlem geçici sertliği giderir. III. tepkimedeki MgCl₂ ise klorür tuzu olduğundan kalıcı sertliğe neden olur ve Na₂CO₃ ile kalıcı sertlik giderilir. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "kim_05_ayd_012",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Sert sularla ilgili;\nI. Kaynatıldıklarında kabın dibinde kireç tortusu bırakır.\nII. Daha az sabun ve temizlik malzemesi kullanımı sağlar.\nIII. İçim lezzeti daha iyidir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Sert sular fazla miktarda Ca²⁺ ve Mg²⁺ iyonu içerir. Kaynatıldıklarında çözünmüş bikarbonatlar kireç (CaCO₃) olarak dibe çöker ve tortu oluşturur (I doğru). Sert sularda sabun köpürmekte zorlanır, bu yüzden daha fazla sabun tüketilir (II yanlış). Ayrıca sert suların içim kalitesi ve lezzeti yumuşak sulara göre daha kötüdür (III yanlış). Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_05_ayd_013",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "İçerisinde Ca²⁺ ve Mg²⁺ katyonları bulundurmayan ya da çok az miktarda bulunduran sulara yumuşak su denir.\nBuna göre, yumuşak suyun özellikleri ile ilgili aşağıda verilen yargılardan hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Su ısıtma araçlarının ömrü daha uzundur.",
+      "B) Yumuşak sularla yapılan çay daha berrak olur.",
+      "C) Çamaşırları yıpratır ve grileştirir.",
+      "D) Cildi yumuşatır ve saça parlaklık kazandırır.",
+      "E) Çamaşır ve bulaşık makinalarının rezistans ömrünü uzatır, enerji tüketimini azaltır."
+    ],
+    "cevap": "C) Çamaşırları yıpratır ve grileştirir.",
+    "aciklama": "Yumuşak sular Ca²⁺ ve Mg²⁺ iyonlarını çok az içerdiği için kireç tortusu oluşturmaz; ısıtıcıların ve makinelerin rezistans ömrünü uzatır, enerji tasarrufu sağlar, çayı berrak yapar ve cildi yumuşatır. Çamaşırları yıpratmak ve grileştirmek yumuşak suyun değil, sert suyun bir özelliğidir. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_05_ayd_014",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Su ile ilgili;\n• Böbreklerin dengeli çalışmasını sağlar.\n• Hiçbir işleme tabi tutulmayan su, kaynak suyudur.\n• Ca²⁺ ve Mg²⁺ iyonları suya sertlik veren iyonlardır.\n• Su döngüsü sayesinde doğada kirlenen su arınıp yeniden kullanılabilir.\n• Sert sular sabun tüketimini azaltır.\nverilen yargılardan kaç tanesi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "Su böbreklerin düzenli çalışmasına yardımcı olur (doğru). Kaynak suları yer altından doğal olarak çıkar ve kimyasal bir işleme tabi tutulmaz (doğru). Ca²⁺ ve Mg²⁺ iyonları suya sertlik verir (doğru). Su döngüsündeki buharlaşma ve yoğuşma ile su doğal olarak arınır (doğru). Ancak sert sular sabunun köpürmesini engelleyerek sabun tüketimini azaltmaz, aksine artırır (yanlış). Toplam 4 yargı doğrudur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "kim_05_ayd_015",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Sert sularla ilgili;\nI. Isıtma sistemlerine zarar verirler.\nII. Enerjinin fazla tüketilmesine sebep olurlar.\nIII. Sertlik veren iyonlar çöktürüldüğünde yumuşak su elde edilir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Sert sulardaki Ca²⁺ ve Mg²⁺ iyonları ısıtma sistemlerinde ve borularda kireç tortusu biriktirerek sisteme zarar verir (I doğru). Biriken kireç tabakası ısı iletimini zorlaştırdığı için suyu ısıtmak adına daha fazla enerji harcanır (II doğru). Sertlik veren Ca²⁺ ve Mg²⁺ iyonları sudan çöktürülerek uzaklaştırıldığında yumuşak su elde edilir (III doğru). Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_05_ayd_016",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi suları kirleten nedenlerden değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sanayi kuruluşlarının atıkları",
+      "B) Evsel atıklar",
+      "C) Deterjanlar",
+      "D) Tarımsal mücadele ilaçları",
+      "E) Suya sertlik veren iyonlar"
+    ],
+    "cevap": "E) Suya sertlik veren iyonlar",
+    "aciklama": "Sanayi atıkları, evsel atıklar, deterjanlar ve tarımsal ilaçlar (pestisitler) su kaynaklarını kirleten başlıca etkenlerdir. Suya sertlik veren Ca²⁺ ve Mg²⁺ iyonları ise doğada kayaçlardan suya doğal olarak karışan minerallerdir ve su kirliliği nedeni değildir. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_05_ayd_017",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Sert sularla ilgili verilen aşağıdaki ifadelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) İçerisinde Na⁺, K⁺ gibi iyonlar bulunduran sulara \"sert su\" denir.",
+      "B) Su sertliği arttıkça suyun içim kalitesi azalır.",
+      "C) Sert sular, sabun ile temas edince sabun taşı denilen bir çökelek oluştururlar.",
+      "D) Sert su kullanılan borularda zamanla tortu oluşur.",
+      "E) Sert sular; kağıt, boya, tekstil ve gıda endüstrilerinde kullanım için uygun değildir."
+    ],
+    "cevap": "A) İçerisinde Na⁺, K⁺ gibi iyonlar bulunduran sulara \"sert su\" denir.",
+    "aciklama": "Suya sertlik veren iyonlar Na⁺ ve K⁺ değil, Ca²⁺ ve Mg²⁺ katyonlarıdır; bu nedenle A şıkkı yanlıştır. Sertlik arttıkça suyun içim lezzeti düşer, sabunla sabun taşı çökeleği oluşur, borularda kireç tortusu birikir ve sert sular pek çok endüstri dalında tercih edilmez. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_05_ayd_018",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "• H₂SO₄\n• Na₂S\n• Hg(NO₃)₂\n• NaCl\n• CH₃COOH\n\nYukarıda verilen maddelerden kaç tanesi suları kirleten kimyasallardandır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "Verilen maddelerden H₂SO₄ (kuvvetli asit, endüstriyel atık ve asit yağmuru bileşeni), Na₂S (toksik sülfür bileşiği) ve Hg(NO₃)₂ (zehirli ağır metal cıva içeren bileşik) su kaynaklarını kirleten kimyasallardandır. NaCl (sofra tuzu) ve CH₃COOH (sirke asidi) ise günlük gıda maddelerinde bulunan ve bu sınıfta temel su kirleticisi olarak sayılmayan bileşiklerdir. Toplam 3 tanesi suları kirleten kimyasallardandır. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_05_ayd_019",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Dünyadaki toplam su miktarı yaklaşık 1,4 milyar km³ kadardır.\nFarklı görünümlerde karşımıza çıkan suların dünyada bulunma oranı en fazla olan kaynak aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Akarsular",
+      "B) Buzullar",
+      "C) Okyanuslar ve denizler",
+      "D) Yeraltı suları",
+      "E) Göller"
+    ],
+    "cevap": "C) Okyanuslar ve denizler",
+    "aciklama": "Dünya üzerindeki toplam suyun yaklaşık %97'si tuzlu su olarak okyanuslarda ve denizlerde bulunur. Kalan %3'lük tatlı suyun büyük bölümü ise buzullarda ve yeraltı sularında yer alır. Bu nedenle bulunma oranı en fazla olan su kaynağı okyanuslar ve denizlerdir. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_05_ayd_020",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Kolay",
+    "soru": "Ca(HCO₃)₂ + Ca(OH)₂ → 2CaCO₃↓ + 2H₂O\nMg(HCO₃)₂ + Ca(OH)₂ → CaCO₃↓ + Mg(OH)₂↓ + H₂O + CO₂\n\nYukarıda tepkime denklemleri verilen olay ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Ham sudaki bikarbonatlardan ileri gelen sertliğe geçici sertlik denir.",
+      "B) Geçici sertlik, kaynatma gibi basit yöntemle de giderilebilir.",
+      "C) Kaynatarak sertlik giderme, küçük ölçekte uygulanabilir.",
+      "D) Sudaki bikarbonat tuzlarından ileri gelen katyonlar, Ca(OH)₂ (sönmüş kireç) eklenerek çöktürülebilir.",
+      "E) Bu yöntemle ayrıca Ca²⁺ ve Mg²⁺ iyonlarının klorür ve sülfat tuzları da çöktürülür."
+    ],
+    "cevap": "E) Bu yöntemle ayrıca Ca²⁺ ve Mg²⁺ iyonlarının klorür ve sülfat tuzları da çöktürülür.",
+    "aciklama": "Verilen tepkimeler, suda geçici sertliğe yol açan bikarbonat [Ca(HCO₃)₂ ve Mg(HCO₃)₂] tuzlarının sönmüş kireç [Ca(OH)₂] eklenerek çöktürülmesini gösterir. Ca²⁺ ve Mg²⁺ iyonlarının klorür ve sülfat tuzları ise kalıcı sertlik oluşturur; kaynatma veya kireç suyu [Ca(OH)₂] ekleme yöntemiyle giderilemez. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_05_ayd_021",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Aşağıdakilerden hangisi su kirliliğine neden olan sebeplerden değildir?",
+    "gorsel": null,
+    "siklar": [
+      "Tarımsal mücadele ilaçları",
+      "Evsel atıklar",
+      "Klor gazı ilavesi",
+      "Deterjanlar",
+      "Sanayi kuruluşlarının atıklarının akarsulara karışması"
+    ],
+    "cevap": "Klor gazı ilavesi",
+    "aciklama": "Su kirliliği; zararlı kimyasalların, atıkların ve çözünmeyen maddelerin su kaynaklarına karışmasıyla oluşur. Tarımsal mücadele ilaçları (pestisitler), evsel atıklar, deterjanlar ve sanayi atıkları suyu kirleten başlıca etkenlerdir. Klor gazı ilavesi ise sudaki zararlı mikroorganizmaları yok etmek amacıyla uygulanan bir dezenfeksiyon (arıtma) yöntemidir, su kirliliğine neden olmaz."
+  },
+  {
+    "id": "kim_05_ayd_022",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Sert sularla ilgili;\nI. Sabunun fazla tüketilmesine neden olurlar.\nII. Isıtma ve soğutma işlemlerinde sert sular, boru ve kazanlarda tortu oluşumuna sebep olur.\nIII. İçerisinde bol miktarda sodyum, potasyum iyonları bulunduran sular sert su olarak tanımlanır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "Suyun sertliğine içerisinde yüksek derişimde bulunan kalsiyum (Ca²⁺) ve magnezyum (Mg²⁺) iyonları neden olur; sodyum (Na⁺) ve potasyum (K⁺) iyonları sertlik oluşturmaz (III. yargı yanlıştır). Ca²⁺ ve Mg²⁺ iyonları sabunla çökelek oluşturarak sabunun köpürmesini zorlaştırır ve sabun tüketimini artırır (I. yargı doğrudur). Ayrıca ısıtma ve soğutma sistemlerinde boru ve kazanlarda kireç/tortu birikimine yol açar (II. yargı doğrudur)."
+  },
+  {
+    "id": "kim_05_ayd_023",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Aşağıdakilerden hangisi doğrudan kullanılabilir su kaynaklarındandır?",
+    "gorsel": null,
+    "siklar": [
+      "Okyanus suyu",
+      "Yer altı suları",
+      "Tuz gölleri",
+      "İç denizler",
+      "Buzullar"
+    ],
+    "cevap": "Yer altı suları",
+    "aciklama": "Dünya üzerindeki suların büyük bölümü okyanuslar, iç denizler ve tuz gölleri gibi tuzlu sulardır; bunlar arıtılmadan doğrudan kullanılamaz. Buzullar ise tatlı su kaynağı olmalarına rağmen katı halde oldukları için doğrudan kullanıma uygun değildir. Yer altı suları ise tatlı su kaynakları arasında yer alır ve doğrudan kullanılabilir."
+  },
+  {
+    "id": "kim_05_ayd_024",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Aşağıdakilerden hangisi havayı kirletici gazlar arasında yer almaz?",
+    "gorsel": null,
+    "siklar": [
+      "CO",
+      "CO₂",
+      "SO₂",
+      "H₂O",
+      "NO₂"
+    ],
+    "cevap": "H₂O",
+    "aciklama": "Fosil yakıtların yanması ve endüstriyel faaliyetler sonucu açığa çıkan CO, CO₂, SO₂ ve NO₂ gazları zehirli etkileri, sera etkisi veya asit yağmurlarına yol açmaları nedeniyle başlıca hava kirletici gazlardır. Su buharı (H₂O) ise atmosferin doğal bir bileşenidir ve hava kirletici gaz olarak sınıflandırılmaz."
+  },
+  {
+    "id": "kim_05_ayd_025",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Hava kirleticiler ile ilgili;\nI. Fabrika bacalarından çıkan dumanlar, diğer baca ve araba egzozlarından çıkan gazlar ve asbest hava kirliliğine sebep olan temel maddelerdir.\nII. Fosil yakıt olan kömür ve petrolün yanmasıyla oluşan azot oksitler (NOₓ), kükürt oksitler (SOₓ), CO ve CO₂ gazları havayı kirleten gazlardır.\nIII. Volkanik patlamalar, doğal yangınlar gibi olaylarda açığa çıkan gazlar kirliliğe sebep olmaktadır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "Hava kirliliği hem insan kaynaklı (yapay) hem de doğal kaynaklı etkenlerle oluşur. Fabrika ve araç egzoz gazları ile asbest gibi zararlı partiküller temel kirleticilerdir (I doğru). Kömür ve petrol gibi fosil yakıtların yanmasıyla oluşan NOₓ, SOₓ, CO ve CO₂ gazları atmosferi kirletir (II doğru). Ayrıca volkanik patlamalar ve orman yangınları gibi doğal olaylar da atmosfere zararlı gazlar ve partiküller salarak hava kirliliğine yol açar (III doğru)."
+  },
+  {
+    "id": "kim_05_ayd_026",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "3NO₂ + H₂O → 2HNO₃ + NO\nSO₃ + H₂O → H₂SO₄\nYukarıda tepkime denklemleri verilen olay ile ilgili;\nI. Atmosfere yayılan SO₂, SO₃, CO₂, azot oksit (NOₓ) gibi gazlar havadaki su buharı ile birleşerek asit yağmurlarına sebep olurlar.\nII. Topraktaki asit oranı arttığında toprağın verimi artar.\nIII. Su kaynaklarında asit oranının artması suyu kirletir ve sudaki canlı hayata zarar verir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve III",
+    "aciklama": "Verilen tepkimeler asit yağmurlarının oluşumunu göstermektedir. Atmosfere karışan SO₂, SO₃, CO₂ ve NOₓ gibi asidik oksitler su buharıyla tepkimeye girerek asit yağmurlarını oluşturur (I doğru). Asit yağmurları toprağın pH dengesini bozar, yararlı mineralleri çözerek uzaklaştırır ve toprağın verimini azaltır (II yanlış). Su kaynaklarının asitlik derecesini artırarak suyu kirletir ve suda yaşayan canlılara zarar verir (III doğru)."
+  },
+  {
+    "id": "kim_05_ayd_027",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki hava kirletici gazlardan hangisi asit yağmurlarına sebep olmaz?",
+    "gorsel": null,
+    "siklar": [
+      "SO₂",
+      "NO₂",
+      "SO₃",
+      "CO₂",
+      "CO"
+    ],
+    "cevap": "CO",
+    "aciklama": "Ametallerin oksijence zengin oksitleri (SO₂, NO₂, SO₃, CO₂) asidik oksit özelliği gösterir ve atmosferdeki su buharı ile tepkimeye girerek asit (H₂SO₃, HNO₃, H₂SO₄, H₂CO₃) oluşturdukları için asit yağmurlarına neden olurlar. Karbonmonoksit (CO) ise oksijence fakir bir ametal oksit olduğundan nötr oksittir; su ile tepkimeye girip asit oluşturmadığı için asit yağmurlarına sebep olmaz."
+  },
+  {
+    "id": "kim_05_ayd_028",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Fosil yakıtlardan oluşan X gazı, güneş ışığının etkisi ile kimyasal tepkimelerle, yoğun duman içinde boğucu sis oluşturur. Oluşan sis, astım gibi akciğer hastalığı olanlara ve bitkilere çok zararlıdır. X gazı çok zehirli bir gazdır. Solunum ile alındığında hemoglobinin oksijen ile bağlanmasını engelleyerek zehirlenmelere neden olur.\nBuna göre, yukarıda özellikleri anlatılan X gazı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "CO",
+      "CO₂",
+      "SO₃",
+      "SO₂",
+      "NO₂"
+    ],
+    "cevap": "CO",
+    "aciklama": "Fosil yakıtların tam yanmaması sonucu oluşan karbonmonoksit (CO) renksiz, kokusuz ve çok zehirli bir gazdır. Solunduğunda kandaki hemoglobine oksijenden çok daha güçlü bağlanarak dokulara oksijen taşınmasını engeller ve zehirlenmeye yol açar. Verilen diğer gazlar hemoglobinin oksijen bağlamasını bu şekilde bloke etmez."
+  },
+  {
+    "id": "kim_05_ayd_029",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Hava kirliliği yapan önemli maddelerden biri olan asbest ile ilgili;\nI. Asbest fiberli (lifli) yapıya sahip bir mineraldir.\nII. Isıya karşı dayanıklılığı sebebiyle lamba fitillerinde, fren balatalarında, conta yapımında, binalarda aleve dayanıklı izolasyon malzemesi olarak kullanılır.\nIII. Asbest fiberleri havada solunur hale geldiklerinde fiberler akciğer zarında birikerek akciğer zarının zedelenmesine ve kansere neden olur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "Asbest, doğada bulunan lifli (fiberli) yapıda bir mineraldir (I doğru). Yüksek ısıya ve kimyasal maddelere dayanıklı olması nedeniyle geçmişte fren balataları, contalar, lamba fitilleri ve yanmaz yalıtım malzemelerinde yaygın olarak kullanılmıştır (II doğru). Ancak aşınma veya yıkım sırasında havaya karışan asbest lifleri solunduğunda akciğerlerde ve akciğer zarında birikerek ciddi akciğer hastalıklarına ve kansere yol açtığı için günümüzde kullanımı yasaklanmış veya sınırlandırılmıştır (III doğru)."
+  },
+  {
+    "id": "kim_05_ayd_030",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "• Hava kirletici bir maddedir.\n• Asbest fiberleri çimento ve dokumayla karıştırılarak ısıya dayanıklı hale getirilir.\n• Kömürün yapısında doğal olarak bulunur. Kömürün yanmasıyla havaya karışır.\n• Kanserojen bir maddedir.\n• Doğal sera etkisi yaratır.\n\nAsbest ile ilgili yukarıda verilen bilgilerden kaç tanesi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "Asbest, lifli yapıda doğal bir silikat mineralidir. Solunduğunda akciğerlere zarar verdiği için kanserojendir ve havaya karıştığında hava kirletici olarak etki gösterir. Isıya ve ateşe dayanıklı olduğu için çimento ve dokuma ürünleriyle karıştırılarak yalıtım ve yanmaz malzeme üretiminde kullanılır. Ayrıca kömürün yapısında doğal olarak bulunabilir ve kömürün yanmasıyla havaya karışabilir. Ancak asbest katı bir mineraldir; su buharı (H₂O), CO₂ veya CH₄ gibi bir sera gazı olmadığı için doğal sera etkisi yaratmaz. Dolayısıyla ilk 4 bilgi doğru, son bilgi yanlıştır."
+  },
+  {
+    "id": "kim_05_ayd_031",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilen gazlardan hangisi doğal sera gazları arasında yer almaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) CO₂",
+      "B) CH₄",
+      "C) CF₂Cl₂",
+      "D) N₂O",
+      "E) O₃"
+    ],
+    "cevap": "C) CF₂Cl₂",
+    "aciklama": "Sera gazları, atmosferde yerden yansıyan ısıyı tutarak yerkürenin sıcak kalmasını sağlayan gazlardır. Karbon dioksit (CO₂), metan (CH₄), diazot monoksit (N₂O), ozon (O₃) ve su buharı (H₂O) doğada kendiliğinden bulunan başlıca doğal sera gazlarıdır. CF₂Cl₂ ise kloroflorokarbon (CFC) sınıfında yer alan insan yapımı (yapay) bir gazdır; bu nedenle doğal sera gazları arasında yer almaz."
+  },
+  {
+    "id": "kim_05_ayd_032",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Sera etkisi ile ilgili;\nI. Doğal sera etkisi yerküredeki sıcaklığın dengede olmasını sağlar.\nII. Küresel ısınmaya en çok etkisi olan başlıca sera gazları; CO₂, CH₄, H₂O ve N₂O dur. Bunun yanında klorofloro karbon bileşikleri (CFC) olarak bilinen CF₂Cl₂ ve CCl₃F bileşikleri de sera etkisi yapar.\nIII. Sera etkisine en fazla neden olan gaz su buharıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Doğal sera etkisi, Güneş'ten gelip yeryüzünden yansıyan ısı ışınlarının bir bölümünü atmosferde tutarak Dünya'nın aşırı soğumasını önler ve sıcaklığın dengede kalmasını sağlar (I. yargı doğru). Küresel ısınmaya en çok etki eden başlıca sera gazları CO₂, CH₄, H₂O ve N₂O'dur; bunların yanı sıra insan yapımı kloroflorokarbonlar (CF₂Cl₂ ve CCl₃F gibi) da sera etkisi oluşturur (II. yargı doğru). Atmosferde doğal sera etkisine en büyük katkıyı yapan gaz ise su buharıdır (III. yargı doğru)."
+  },
+  {
+    "id": "kim_05_ayd_033",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilen olaylardan hangisi sera etkisinin sonuçları arasında yer almaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Buzulların erimesi",
+      "B) Okyanusların yükselmesi",
+      "C) Dünyanın her yerinde kuraklık oluşması",
+      "D) İklim değişikliklerinden dolayı bitki örtüsünün değişmesi",
+      "E) Bazı canlı türlerinin yok olmaya başlaması"
+    ],
+    "cevap": "C) Dünyanın her yerinde kuraklık oluşması",
+    "aciklama": "Sera etkisinin artması küresel ısınmaya yol açar. Küresel ısınma sonucunda buzullar erir, okyanus ve deniz seviyeleri yükselir, iklim değişikliklerine bağlı olarak bitki örtüsü değişir ve yaşam koşulları bozulan bazı canlı türleri yok olmaya başlar. Ancak küresel ısınma Dünya'nın her yerinde aynı etkiyi göstermez; bazı bölgelerde kuraklık oluşurken bazı bölgelerde aşırı yağışlar ve seller meydana gelir."
+  },
+  {
+    "id": "kim_05_ayd_034",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Aşağıdakilerden hangisi ozon tabakasına zarar veren maddelerden değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) CFC",
+      "B) CO₂",
+      "C) Deodorant",
+      "D) Yangın söndürücüler",
+      "E) Böcek ilacı"
+    ],
+    "cevap": "B) CO₂",
+    "aciklama": "Ozon (O₃) tabakası, Güneş'ten gelen zararlı morötesi (UV) ışınları tutarak canlıları korur. Kloroflorokarbonlar (CFC), itici gaz içeren deodorantlar, halon içeren bazı yangın söndürücüler ve bazı tarım/böcek ilaçları atmosferin üst katmanlarına ulaşarak ozon tabakasını inceltir. Karbon dioksit (CO₂) ise başlıca bir sera gazıdır ve küresel ısınmaya neden olur; ozon tabakasına zarar veren maddeler arasında yer almaz."
+  },
+  {
+    "id": "kim_05_ayd_035",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilen maddelerden hangisinin doğadaki bozunma süresi en kısadır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Banka kartları",
+      "B) Plastik tabak",
+      "C) Kola kutusu",
+      "D) Bebek bezi",
+      "E) Gazete"
+    ],
+    "cevap": "E) Gazete",
+    "aciklama": "Banka kartları, plastik tabaklar ve bebek bezleri sentetik polimer (plastik) içerdiğinden doğada yüzlerce yıl boyunca bozunmadan kalır. Alüminyum kola kutusunun doğada parçalanması da çok uzun yıllar sürer. Kağıt (selüloz) esaslı gazete ise nem ve mikroorganizmaların etkisiyle çok daha kısa sürede (haftalar ya da birkaç ay içinde) doğada bozunur."
+  },
+  {
+    "id": "kim_05_ayd_036",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilenlerden hangisi çevreye zararlı maddelerin etkilerinin azaltılması için alınacak önlemler arasında değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Konut ve araçların kalorifer sistemlerinde, yanma sistemleri geliştirilerek yakıtların tam yanması sağlanmalı",
+      "B) Deterjan üretiminde bakterilerin zor parçalayabileceği kimyasallar kullanılmalı",
+      "C) Planlı yapılaşma sağlanmalı",
+      "D) Evsel ve endüstriyel atıkların toprak ve suya atılması önlenmeli",
+      "E) Buzdolabı ve klimalarda çevreye zararlı olan gazlar kullanılmamalı"
+    ],
+    "cevap": "B) Deterjan üretiminde bakterilerin zor parçalayabileceği kimyasallar kullanılmalı",
+    "aciklama": "Çevre kirliliğini azaltmak için yakıtların tam yanmasını sağlamak, planlı yapılaşma oluşturmak, atıkların toprak ve suya karışmasını önlemek ve ozona zararlı gazları kullanmamak doğru önlemlerdir. Ancak deterjan üretiminde bakterilerin zor parçalayabileceği kimyasalların kullanılması atıkların doğada birikmesine yol açarak su ve toprak kirliliğini artırır; bunun yerine bakterilerin kolayca parçalayabileceği (biyobozunur) maddeler tercih edilmelidir."
+  },
+  {
+    "id": "kim_05_ayd_037",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Aşağıdakilerden hangisi fiziksel ve kimyasal özelliklerinden dolayı çok yaygın olarak kullanılan formaldehitin kullanım alanlarından biri değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kadavraları saklamada",
+      "B) Laminant parkelerde",
+      "C) Parfüm yapımında",
+      "D) Plastik malzemelerde",
+      "E) Böcek ve zararlı mikroorganizmalara karşı dezenfektan olarak"
+    ],
+    "cevap": "C) Parfüm yapımında",
+    "aciklama": "Formaldehit (HCHO), sulu çözeltisi (formalin) halinde kadavraları saklamada ve böcek ile zararlı mikroorganizmalara karşı dezenfektan olarak kullanılır. Yapıştırıcı reçine üretiminde yer aldığı için laminat parke, sunta ve çeşitli plastik malzemelerin üretiminde de yaygın olarak kullanılır. Buna karşın keskin kokulu ve tahriş edici bir madde olduğu için parfüm yapımında kullanılmaz."
+  },
+  {
+    "id": "kim_05_ayd_038",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilen maddelerden hangisi başlıca toprak ve su kirleticileri arasında yer almaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Klorofloro karbon",
+      "B) Plastik",
+      "C) Deterjan",
+      "D) Pil",
+      "E) Endüstriyel atıklar"
+    ],
+    "cevap": "A) Klorofloro karbon",
+    "aciklama": "Plastikler, deterjanlar, ağır metal içeren piller ve endüstriyel atıklar doğrudan toprağa ve su kaynaklarına karışarak başlıca toprak ve su kirliliğine neden olur. Kloroflorokarbon (CFC) ise gaz halinde atmosfere yayılan ve özellikle ozon tabakasının incelmesine yol açan başlıca bir hava kirleticisidir; başlıca toprak ve su kirleticileri arasında yer almaz."
+  },
+  {
+    "id": "kim_05_ayd_039",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Fulya öğretmen, öğrencilerden suyu kirleten maddelerden organik sıvılar ile ilgili bildikleri bilgilerden birer tanesini söylemelerini istemiştir.\n\nÖğrenciler ise;\nAda: Alkoller, klorlu hidrokarbonlar, etil asetat, aseton, yağlı boyalarda kullanılan toluen ve ksilen gibi organik çözücüler bu sınıfa girer.\nRüzgar: Organik kirleticiler, sudaki mikroorganizmalar yardımıyla, sudaki çözünmüş oksijen ile tepkimeye girerek su canlılarının solunum yapmasını engeller.\nYağmur: Tarımda verimi artırmak için aşırı gübre kullanımı toprağın tuzluluk oranını arttırır. Bu tuzlar, suda çözünerek yeraltı ve yerüstü sularının mineral dengesini sağlayarak canlıların yaşamına katkıda bulunur.\n\ncevaplarını vermiştir.\n\nBuna göre, öğrencilerden hangilerinin söylediği bilgiler doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız Ada",
+      "B) Yalnız Rüzgar",
+      "C) Yalnız Yağmur",
+      "D) Ada ve Rüzgar",
+      "E) Ada, Rüzgar ve Yağmur"
+    ],
+    "cevap": "D) Ada ve Rüzgar",
+    "aciklama": "Su kirliliğine yol açan organik sıvılar arasında alkoller, klorlu hidrokarbonlar, etil asetat, aseton, toluen ve ksilen gibi organik çözücüler yer alır; bu nedenle Ada'nın bilgisi doğrudur. Bu organik kirleticiler sudaki mikroorganizmalar tarafından parçalanırken sudaki çözünmüş oksijeni (O₂) tüketir ve su canlılarının solunum yapmasını engeller; dolayısıyla Rüzgar'ın bilgisi de doğrudur. Aşırı gübre kullanımı ise suların tuzluluk oranını ve kirletici yükünü artırarak ötrofikasyona yol açar ve su canlılarına zarar verir; bu yüzden Yağmur'un bilgisi yanlıştır."
+  },
+  {
+    "id": "kim_05_ayd_040",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Çevrenin daha yaşanabilir olabilmesi için alınabilecek önlemler ile ilgili;\n\nI. Fosil yakıtların kullanımı azaltılmalı\nII. Binaların dış cepheleri yalıtım malzemeleri ile kaplanarak ısı kayıpları engellenmeli\nIII. Kanalizasyon suları, fabrika atıkları arıtılarak sulama sularına karıştırılmalı\n\nyargılardan hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Fosil yakıt kullanımının azaltılması hava kirliliğini ve sera gazı salımını düşürür (I doğru). Binalarda ısı yalıtımı yapılması enerji tasarrufu sağlayarak yakıt tüketimini ve zararlı gaz salımını azaltır (II doğru). Kanalizasyon ve fabrika atık sularının doğrudan doğaya verilmesi yerine arıtılarak tarımsal sulamada değerlendirilmesi hem su tasarrufu sağlar hem de toprak ve su kirliliğini önler (III doğru)."
+  },
+  {
+    "id": "kim_05_ayd_041",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Gübrelerdeki kimyasal maddeler suya karışarak su kaynakları ve denizlerde birikir. Bu kimyasal maddeler sulardaki küçük canlıların hızla çoğalarak büyümesine ve sudaki oksijenin tamamının kullanılmasına yol açar. Böylece sudaki yaşam dengesi bozulur.\n\nYukarıda anlatılan bu olaya ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Ötrofikasyon",
+      "B) Doğal sera etkisi",
+      "C) Ozon tabakasının incelmesi",
+      "D) Solvatasyon",
+      "E) Ağır metal zehirlenmesi"
+    ],
+    "cevap": "A) Ötrofikasyon",
+    "aciklama": "Tarımsal gübreler ve deterjanlardaki azot ve fosfor içeren kimyasalların su kaynaklarına karışmasıyla alglerin ve su içi mikroorganizmaların aşırı çoğalmasına ötrofikasyon denir. Aşırı çoğalan canlılar sudaki çözünmüş oksijeni (O₂) hızla tüketir, su bulanıklaşır ve oksijensiz kalan balıklar ile diğer su canlıları yaşamını yitirir."
+  },
+  {
+    "id": "kim_05_ayd_042",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Atmosferin canlılar için taşıdığı önem ile ilgili;\n\n• Hava akımı nedeniyle gece ve gündüz sıcaklık farkını azaltır.\n• Uzaydan dünyamıza gelen meteorların yeryüzüne ulaşmadan parçalanmasını sağlar.\n• Güneş ışınlarını tutarak gölge alanlarının kararmasını sağlar.\n• Meteorolojik olayların (yağmur, kar, dolu, rüzgâr, ...) oluşmasını sağlar.\n• Canlı yaşamı için gerekli gazları içerir.\n\nYukarıda verilen atmosferin canlılar için taşıdığı önem ile ilgili bilgilerden kaç tanesi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "Atmosfer; canlıların solunumu ve fotosentezi için gerekli gazları (O₂, CO₂, N₂) barındırır, hava akımlarıyla gece-gündüz sıcaklık farkını dengeler, meteorların sürtünmeyle parçalanmasını sağlar ve yağmur, kar, rüzgâr gibi meteorolojik olayların oluşmasına ortam hazırlar (4 bilgi doğru). Ancak atmosfer Güneş ışınlarını dağıtıp saçarak gölge alanların tamamen karanlık olmasını engeller; 'kararmasını sağlar' ifadesi yanlıştır."
+  },
+  {
+    "id": "kim_05_ayd_043",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Ozon (O₃) oranının yeryüzündeki orandan oldukça fazla olduğu bilinen bu nedenle ozon tabakası da denilen atmosfer tabakası aşağıdaki seçeneklerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Troposfer",
+      "B) Stratosfer",
+      "C) Mezosfer",
+      "D) Termosfer",
+      "E) Ekzosfer"
+    ],
+    "cevap": "B) Stratosfer",
+    "aciklama": "Atmosfer katmanlarından yeryüzüne en yakın olanı troposferdir; onun üzerinde yer alan stratosfer katmanında ise ozon (O₃) gazı yoğun olarak bulunur. Bu nedenle stratosferdeki bu bölge ozon tabakası olarak adlandırılır ve Güneş'ten gelen zararlı morötesi (UV) ışınları süzerek canlıları korur."
+  },
+  {
+    "id": "kim_05_ayd_044",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "I. CO\nII. CO₂\nIII. O₂\nIV. NO\nV. SO₂\n\nYukarıda verilen atmosferi kirleten gazlardan hangileri akciğer ve solunum yolu hastalıklarına neden olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) II ve III",
+      "D) II, III ve IV",
+      "E) I, IV ve V"
+    ],
+    "cevap": "E) I, IV ve V",
+    "aciklama": "Karbon monoksit (CO) kanda hemoglobine bağlanarak dokulara oksijen taşınmasını engelleyen zehirli bir gazdır; azot monoksit (NO) ve kükürt dioksit (SO₂) ise solunum yollarını tahriş ederek astım, bronşit gibi akciğer ve solunum yolu hastalıklarına yol açar. Oksijen (O₂) hava kirleticisi değildir, karbondioksit (CO₂) ise başlıca sera gazıdır."
+  },
+  {
+    "id": "kim_05_ayd_045",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "5. Doğa ve Kimya",
+    "seviye": "Orta",
+    "soru": "Küresel ısınma ile ilgili;\n\nI. Yerleşim amacıyla ormanların kesilerek yok edilmesi, fosil yakıtların aşırı kullanımı atmosferdeki CO₂ gazı su buharı ve metan gazının atmosferde aşırı artışına neden olur. Bu durum da atmosferin gereğinden fazla ısınmasına neden olur.\nII. Küresel ısınmaya en çok CFC (kloroflorokarbon) bileşikleri yol açar.\nIII. Atmosferin aşırı ısınması sonucu mevsimlerin zamanı değişerek ilkbahar erken, sonbahar geç gelir. İklim değişikliğinden dolayı bitki örtüsü de değişir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Fosil yakıtların aşırı kullanımı ve ormanların yok edilmesi atmosferdeki CO₂, su buharı (H₂O) ve metan (CH₄) gibi sera gazlarını artırarak küresel ısınmaya neden olur (I doğru). Küresel ısınmanın yol açtığı iklim değişikliği mevsimlerin kaymasına ve bitki örtüsünün değişmesine sebep olur (III doğru). Kloroflorokarbon (CFC) bileşikleri ise küresel ısınmadan ziyade başlıca ozon tabakasının incelmesine yol açar (II yanlış)."
+  }
+]

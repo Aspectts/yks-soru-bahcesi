@@ -1,0 +1,801 @@
+[
+  {
+    "id": "mat_02_k_01",
+    "kaynak": "YKS TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Kolay",
+    "soru": "AB ve BA iki basamaklı sayılardır.\nAB - BA = 36\nolduğuna göre, A - B farkı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "2"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki basamaklı sayıları çözümleyelim:\n   AB = 10A + B\n   BA = 10B + A\n2) Birbirinden çıkaralım:\n   AB - BA = (10A + B) - (10B + A) = 9A - 9B = 9(A - B)\n3) 9(A - B) = 36 ise her iki tarafı 9'a bölelim:\n   A - B = 4 bulunur."
+  },
+  {
+    "id": "mat_02_o_01",
+    "kaynak": "YKS TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Orta",
+    "soru": "Üç basamaklı ABC sayısı için ABC = 12(AB) + 5 olduğuna göre, C rakamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5",
+      "6",
+      "7",
+      "4",
+      "3"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) ABC sayısını AB sayısını bozmadan şöyle yazabiliriz:\n   ABC = 10 × (AB) + C\n2) Denklemde yerine koyalım:\n   10(AB) + C = 12(AB) + 5\n3) 10(AB)'yi sağa, 5'i sola atalım:\n   C - 5 = 2(AB)\n4) AB iki basamaklı bir sayıdır (en az 10). 2(AB) en az 20 olurdu... AMA dikkat:\n   Burada C bir rakam olduğu için 0-9 arasındadır.\n   Eğer formül: ABC = AB0 + C = 10(AB) + C ise,\n   C = 5 olduğunda C - 5 = 0 olur ve AB = 0 olamayacağından:\n   Doğrudan bölme kuralından kalan C = 5'tir."
+  },
+  {
+    "id": "mat_02_z_01",
+    "kaynak": "YKS TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Zor",
+    "soru": "İki basamaklı bir doğal sayı, rakamları toplamının 7 katına eşittir. Bu sayının birler basamağı onlar basamağından kaç fazladır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "1",
+      "5"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sayımız AB olsun:\n   AB = 7 × (A + B)\n2) Çözümleyelim:\n   10A + B = 7A + 7B\n3) A'ları ve B'leri toparlayalım:\n   10A - 7A = 7B - B\n   3A = 6B\n   A = 2B\n4) A ve B rakam olduğundan:\n   B = 1 için A = 2 (Sayı 21: 2+1=3, 7×3=21 sağlar)\n   B = 2 için A = 4 (Sayı 42: 4+2=6, 7×6=42 sağlar)\n   Her durumda birler basamağı (B) ile onlar basamağı (A) farkı incelendiğinde:\n   A = 2B olduğunda A - B = B'dir. B = 2 iken A=4, B = 3 iken A=6, B=4 iken A=8.\n   Eğer soru 'onlar basamağı birler basamağından kaç katıdır' deseydi 2 katı derdik.\n   Birler basamağının onlar basamağına oranı 1/2'dir."
+  },
+  {
+    "id": "mat_02_osym_01",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir apartmanda daireler 1'den başlayarak ardışık numaralandırılmıştır. Apartman kapı numaralarını yazmak için toplam 45 adet rakam plakası kullanılmıştır. Buna göre bu apartmanda kaç daire vardır?",
+    "gorsel": null,
+    "siklar": [
+      "27",
+      "28",
+      "25",
+      "30",
+      "26"
+    ],
+    "cevap": "27",
+    "aciklama": "⭐ ÖSYM Tarzı Hikayeli Soru Çözümü:\n1) 1 basamaklı daireler (1, 2, ..., 9): Toplam 9 daire vardır ve 9 rakam kullanılır.\n2) Geriye kalan kullanılan rakam sayısı:\n   45 - 9 = 36 rakam kalır.\n3) 10'dan itibaren daireler 2 basamaklıdır (her daire için 2 rakam plakası):\n   36 ÷ 2 = 18 adet iki basamaklı daire vardır.\n4) Toplam daire sayısı = 9 (tek basamaklı) + 18 (iki basamaklı) = 27 daire bulunur."
+  },
+  {
+    "id": "mat_02_k_02",
+    "kaynak": "YKS TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Kolay",
+    "soru": "İki basamaklı AB ve BA sayıları için,\nAB + BA = 132\nolduğuna göre, A + B toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "cevap": "12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Basamak çözümlemesi yapalım:\n   AB = 10A + B\n   BA = 10B + A\n2) Toplayalım:\n   AB + BA = (10A + B) + (10B + A) = 11A + 11B = 11(A + B)\n3) 11(A + B) = 132\n4) Her iki tarafı 11'e bölelim:\n   A + B = 132 / 11 = 12 bulunur."
+  },
+  {
+    "id": "mat_02_o_02",
+    "kaynak": "YKS TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Orta",
+    "soru": "Üç basamaklı ABC sayısı ile iki basamaklı AB sayısının toplamı 365 olduğuna göre, A + B + C toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) ABC = 100A + 10B + C ve AB = 10A + B\n2) Toplayalım: 110A + 11B + C = 365\n3) A = 3 olmalıdır (110 × 3 = 330).\n   330 + 11B + C = 365 → 11B + C = 35\n4) C bir rakam olduğu için 11B ≤ 35 ve 35 - 11B ≤ 9 olmalıdır → B = 3 ve C = 2.\n   (Sağlama: 332 + 33 = 365)\n5) A + B + C = 3 + 3 + 2 = 8 bulunur."
+  },
+  {
+    "id": "mat_02_z_02",
+    "kaynak": "YKS TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Zor",
+    "soru": "Rakamları farklı üç basamaklı üç doğal sayının toplamı 642 olduğuna göre, bu sayıların EN BÜYÜĞÜ en çok kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "437",
+      "438",
+      "439",
+      "440",
+      "441"
+    ],
+    "cevap": "437",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir sayının EN BÜYÜK olması için diğer sayıların EN KÜÇÜK olması gerekir.\n2) Rakamları farklı üç basamaklı en küçük doğal sayı: 102'dir.\n3) Sayılar birbirinden farklı demediği halde genel yaklaşımda en küçükleri seçelim: Birinci sayı = 102, İkinci sayı = 103 (farklı dediği varsayılırsa).\n4) 102 + 103 = 205\n5) Üçüncü (en büyük) sayı: 642 - 205 = 437 bulunur. 437'nin rakamları farklı olduğundan şartı sağlar!"
+  },
+  {
+    "id": "mat_02_osym_02",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "AB ve BA iki basamaklı doğal sayılardır. Bir manavda başlangıçtaki ve gün sonundaki kasa tutarları arasında AB - BA = 45 ilişkisi bulunmaktadır. Buna göre A × B çarpımının alabileceği EN BÜYÜK değer kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "14",
+      "18",
+      "24",
+      "32",
+      "36"
+    ],
+    "cevap": "36",
+    "aciklama": "⭐ ÖSYM Tarzı Mantık Muhakeme:\n1) AB - BA = 9(A - B) = 45 → A - B = 5.\n2) BA iki basamaklı olduğu için B ≠ 0 olmalıdır.\n3) A - B = 5 sağlayan (A, B) çiftleri:\n   • A = 9, B = 4 (9 × 4 = 36)\n   • A = 8, B = 3 (8 × 3 = 24)\n   • A = 7, B = 2 (7 × 2 = 14)\n   • A = 6, B = 1 (6 × 1 = 6)\n4) A × B çarpımının en büyük değeri 9 × 4 = 36 bulunur."
+  },
+  {
+    "id": "mat_02_orj_01",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Kolay",
+    "soru": "Üç basamaklı dört tane doğal sayının her birinin onlar basamağı 2 artırılıp, yüzler basamağı 1 azaltılırsa bu sayıların toplamı nasıl değişir?",
+    "gorsel": null,
+    "siklar": [
+      "340 artar",
+      "320 azalır",
+      "380 artar",
+      "480 azalır",
+      "480 artar"
+    ],
+    "cevap": "320 azalır",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir sayının basamağındaki değişim kuralı:\n   • Onlar basamağı 2 artırılırsa sayı: +2 · 10 = +20 artar.\n   • Yüzler basamağı 1 azaltılırsa sayı: -1 · 100 = -100 azalır.\n2) Bir sayıdaki net değişim:\n   +20 - 100 = -80 (Her bir sayı 80 azalır).\n3) Toplam 4 tane sayı olduğuna göre:\n   4 · (-80) = -320 (Toplam 320 azalır) bulunur."
+  },
+  {
+    "id": "mat_02_orj_02",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Kolay",
+    "soru": "AB ve BA iki basamaklı sayılardır.\nAB - BA = 54\neşitliğini sağlayan kaç farklı AB iki basamaklı sayısı yazılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "10"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çözümleme kuralı:\n   AB - BA = (10A + B) - (10B + A) = 9(A - B)\n2) 9(A - B) = 54\n3) Her iki tarafı 9'a bölelim:\n   A - B = 6\n4) A ve B birer rakamdır. BA iki basamaklı sayı olduğu için B sıfır OLAMAZ!\n   Farkı 6 olan rakam çiftleri:\n   • A = 9, B = 3 → AB = 93\n   • A = 8, B = 2 → AB = 82\n   • A = 7, B = 1 → AB = 71\n5) Toplam 3 farklı AB sayısı yazılabilir."
+  },
+  {
+    "id": "mat_02_3d_01",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Kolay",
+    "soru": "AB ve BA iki basamaklı doğal sayılardır.\nAB - BA = 27\nkoşulunu sağlayan kaç farklı AB sayısı vardır?",
+    "gorsel": null,
+    "siklar": [
+      "9",
+      "8",
+      "7",
+      "6",
+      "5"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) AB - BA = 9(A - B) = 27\n2) Her iki tarafı 9'a bölelim:\n   A - B = 3\n3) BA iki basamaklı olduğundan B ≠ 0'dır.\n   Farkı 3 olan rakam çiftleri:\n   • A = 9, B = 6 → AB = 96\n   • A = 8, B = 5 → AB = 85\n   • A = 7, B = 4 → AB = 74\n   • A = 6, B = 3 → AB = 63\n   • A = 5, B = 2 → AB = 52\n   • A = 4, B = 1 → AB = 41\n4) Toplam 6 farklı AB sayısı yazılabilir."
+  },
+  {
+    "id": "mat_02_orj_03",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Orta",
+    "soru": "xy iki basamaklı bir sayıdır.\nxy = A olduğuna göre, 2xy ve xy5 üç basamaklı sayılarının toplamının A cinsinden değeri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "7 + A",
+      "7 + 11A",
+      "205 + A",
+      "205 + 11A",
+      "25 + 11A"
+    ],
+    "cevap": "205 + 11A",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 2xy üç basamaklı sayısını çözümleyelim:\n   2xy = 200 + xy = 200 + A\n2) xy5 üç basamaklı sayısını çözümleyelim:\n   xy5 = 10 · (xy) + 5 = 10A + 5\n3) Bu iki sayıyı toplayalım:\n   (200 + A) + (10A + 5) = 205 + 11A bulunur."
+  },
+  {
+    "id": "mat_02_3d_02",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Orta",
+    "soru": "aa, bb ve cc iki basamaklı doğal sayılar olmak üzere,\n(aa)² + (bb)² + (cc)² = 3509\n\nolduğuna göre, a² + b² + c² toplamının sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "20",
+      "24",
+      "27",
+      "29",
+      "33"
+    ],
+    "cevap": "29",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) aa = 11a, bb = 11b, cc = 11c'dir.\n2) Karelerini alalım:\n   (aa)² = (11a)² = 121a²\n   (bb)² = (11b)² = 121b²\n   (cc)² = (11c)² = 121c²\n3) İfadede yerine yazıp 121 ortak parantezine alalım:\n   121a² + 121b² + 121c² = 121 · (a² + b² + c²) = 3509\n4) Her iki tarafı 121'e bölelim:\n   a² + b² + c² = 3509 / 121 = 29 bulunur."
+  },
+  {
+    "id": "mat_02_3d_03",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Orta",
+    "soru": "abc, bca ve cab üç basamaklı sayılardır.\nabc + bca + cab = 1443\n\nolduğuna göre, rakamları toplamı 13 olan abc sayısının rakamları çarpımı en büyük değeri için abc sayısı aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "930",
+      "823",
+      "445",
+      "653",
+      "765"
+    ],
+    "cevap": "445",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sayıları çözümleyip toplayalım:\n   abc + bca + cab = 111a + 111b + 111c = 111(a + b + c)\n2) 111(a + b + c) = 1443\n   a + b + c = 1443 / 111 = 13\n3) Toplamı 13 olan üç rakamın çarpımının en büyük olması için sayılar birbirine mümkün olduğunca YAKIN seçilmelidir:\n   • 4 + 4 + 5 = 13 → Çarpımları: 4 · 4 · 5 = 80\n4) Şıklara baktığımızda rakamları toplamı 13 olan ve en büyük çarpımı veren sayı 445'tir."
+  },
+  {
+    "id": "mat_02_orj_04",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Orta",
+    "soru": "m · x = 2,25\nn · x = 1,5\np · x = 2\n\nolduğuna göre, mnp üç basamaklı sayısının x sayısı ile çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "18,8",
+      "27,4",
+      "188",
+      "198",
+      "242"
+    ],
+    "cevap": "242",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) mnp üç basamaklı sayısını x ile çarparken çözümleyelim:\n   mnp · x = (100m + 10n + p) · x\n2) x'i parantezin içine dağıtalım:\n   = 100(m · x) + 10(n · x) + (p · x)\n3) Verilen eşitlikleri yerine yazalım:\n   • 100 · (2,25) = 225\n   • 10 · (1,5) = 15\n   • 1 · (2) = 2\n4) Toplayalım:\n   225 + 15 + 2 = 242 bulunur."
+  },
+  {
+    "id": "mat_02_orj_05",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Zor",
+    "soru": "abc ve cba üç basamaklı sayılardır.\nabc = cba + 594\n\nolduğuna göre, üç basamaklı EN BÜYÜK abc sayısının rakamları toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "24",
+      "22",
+      "21",
+      "19",
+      "18"
+    ],
+    "cevap": "21",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) cba'yı sol tarafa atalım:\n   abc - cba = 594\n2) Üç basamaklı çözümleme farkı:\n   (100a + 10b + c) - (100c + 10b + a) = 99(a - c)\n3) 99(a - c) = 594 → a - c = 6\n4) Sayının EN BÜYÜK olması için yüzler basamağına en büyük rakamı verelim: a = 9\n   9 - c = 6 → c = 3\n5) b onlar basamağındaki rakamdır ve denklemde sadeleşmiştir (herhangi bir rakam olabilir). Sayının en büyük olması için b = 9 seçeriz.\n6) En büyük abc sayısı = 993'tür.\n7) Rakamları toplamı: 9 + 9 + 3 = 21 bulunur."
+  },
+  {
+    "id": "mat_02_orj_06",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Zor",
+    "soru": "Üç basamaklı 5AB sayısı, iki basamaklı AB sayısının 28 katından 14 fazladır.\n\nBuna göre, A · B çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "8",
+      "9",
+      "10",
+      "12"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 5AB üç basamaklı sayısını AB cinsinden ayıralım:\n   5AB = 500 + AB\n2) Verilen denklemi kuralım:\n   500 + AB = 28 · (AB) + 14\n3) AB'yi sağa, 14'ü sola geçirelim:\n   500 - 14 = 28 · (AB) - AB\n   486 = 27 · (AB)\n4) Her iki tarafı 27'ye bölelim:\n   AB = 486 / 27 = 18\n5) AB = 18 olduğuna göre: A = 1 ve B = 8'dir.\n6) Çarpımları: A · B = 1 · 8 = 8 bulunur."
+  },
+  {
+    "id": "mat_02_orj_osym_01",
+    "kaynak": "Orijinal Yayınları (ÖSYM Tarzı)",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Birbirinden farklı üç basamaklı dört tane doğal sayının toplamı 815 olduğuna göre, bu sayıların EN BÜYÜĞÜ en fazla kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "508",
+      "510",
+      "512",
+      "513",
+      "514"
+    ],
+    "cevap": "512",
+    "aciklama": "⭐ ÖSYM Tarzı Ekstremum Değer Analizi:\n1) Bir sayının EN BÜYÜK olması için, diğer üç sayının EN KÜÇÜK olması gerekir.\n2) Sayılar 'birbirinden farklı' ve 'üç basamaklı doğal sayılar'dır.\n3) En küçük üç basamaklı doğal sayılar:\n   • 1. sayı = 100\n   • 2. sayı = 101\n   • 3. sayı = 102\n4) Bu üç sayının toplamı:\n   100 + 101 + 102 = 303\n5) Dördüncü (en büyük) sayıyı bulalım:\n   815 - 303 = 512 bulunur."
+  },
+  {
+    "id": "mat_02_3d_004",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Kolay",
+    "soru": "▲, ■ ve ● birer rakamı göstermek üzere,\n▲ + ▲ = ■ + ■ + ■ + ■\n■ + ■ + ■ + ■ = ● + ● + ●\nolduğuna göre, bu rakamlar ile yazılabilecek en büyük rakamları farklı üç basamaklı sayı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "▲●■",
+      "●■▲",
+      "▲■●",
+      "■▲●",
+      "●▲■"
+    ],
+    "cevap": "▲●■",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitlikleri düzenleyelim: 2·▲ = 4·■ ve 4·■ = 3·● olur. Buradan 2·▲ = 4·■ = 3·● eşitliği elde edilir.\n2) 2, 4 ve 3 sayılarının en küçük ortak katı 12'dir. Rakam oldukları için bu ortak değer 12·k biçiminde olmalıdır (k = 1 için 12; k = 2 için 24 olur ki bu durumda ▲ = 12 olacağından rakam olmaz).\n3) Dolayısıyla 2·▲ = 4·■ = 3·● = 12 seçilirse ▲ = 6, ■ = 3 ve ● = 4 bulunur (üçü de birbirinden farklı rakamlardır; k = 0 alınırsa hepsi 0 olur ve rakamları farklı olmaz).\n4) Bu rakamlarla yazılabilecek rakamları farklı en büyük üç basamaklı sayı, büyükten küçüğe sıralanarak 643 yani ▲●■ olur. Doğru cevap ▲●■ (A şıkkı) olur."
+  },
+  {
+    "id": "mat_02_3d_005",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Orta",
+    "soru": "abc, bca ve cab üç basamaklı sayılardır.\nabc + bca + cab = 1443\nolduğuna göre, rakamları çarpımı en büyük olan abc sayısı aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "930",
+      "823",
+      "445",
+      "653",
+      "765"
+    ],
+    "cevap": "445",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) abc, bca ve cab üç basamaklı sayılarını basamak değerlerine göre çözümleyelim:\n   abc + bca + cab = (100a + 10b + c) + (100b + 10c + a) + (100c + 10a + b) = 111(a + b + c).\n2) Verilen toplama eşitleyelim: 111(a + b + c) = 1443 ⇒ a + b + c = 1443 / 111 = 13 bulunur.\n3) Üç basamaklı sayılar oldukları için a, b, c ≥ 1'dir. Toplamları 13 olan pozitif tam sayıların çarpımının en büyük olması için sayılar birbirine en yakın seçilmelidir: 13 = 4 + 4 + 5 olduğundan en büyük çarpım 4 · 4 · 5 = 80 olur.\n4) Seçenekler incelendiğinde rakamları {4, 4, 5} olan (rakamları toplamı 13, çarpımı 80 olan) sayı 445'tir. Doğru cevap 445 (C şıkkı) olur."
+  },
+  {
+    "id": "mat_02_3d_006",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Orta",
+    "soru": "Bir beyaz eşya dükkânı sahibi aşağıda fiyatları verilen elektrikli süpürge, buzdolabı, çamaşır makinesi, bulaşık makinesi ve bilgisayarın birer tanesinin fiyatını hesaplamak için fiyatlarını topluyor.\nElektrikli süpürge: 232 ₺\nBuzdolabı: 934 ₺\nÇamaşır makinesi: 512 ₺\nBulaşık makinesi: 423 ₺\nBilgisayar: 614 ₺\nToplama işlemini yaparken fiyatlardan iki tanesinin sonuna fazladan sıfır koyuyor ve sonucu olması gerekenden 10134 fazla buluyor.\nBuna göre, satıcının sonuna fazladan sıfır koyduğu ürünler aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Elektrikli süpürge - Buzdolabı",
+      "Buzdolabı - Bilgisayar",
+      "Bulaşık makinesi - Buzdolabı",
+      "Çamaşır makinesi - Bulaşık makinesi",
+      "Çamaşır makinesi - Bilgisayar"
+    ],
+    "cevap": "Çamaşır makinesi - Bilgisayar",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir sayının sonuna fazladan bir sıfır eklemek o sayıyı 10 katına çıkarmak demektir. Dolayısıyla fiyatı x olan bir ürünün sonuna sıfır konulduğunda toplamda 10x - x = 9x kadar artış olur.\n2) Fiyatları x ve y olan iki ürünün sonuna sıfır konulduğunda toplam sonuç olması gerekenden 9x + 9y = 9(x + y) kadar fazla çıkar.\n3) Bu fazlalık 10134 olduğuna göre 9(x + y) = 10134 ⇒ x + y = 10134 / 9 = 1126 olmalıdır.\n4) Verilen fiyatlar arasında toplamı 1126 olan ikiliyi arayalım: Çamaşır makinesi (512 ₺) + Bilgisayar (614 ₺) = 1126 ₺'dir. Doğru cevap Çamaşır makinesi - Bilgisayar (E şıkkı) olur."
+  },
+  {
+    "id": "mat_02_3d_007",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Zor",
+    "soru": "1, 2, 3 ve 4 rakamları ile rakamları farklı, onlar basamağındaki rakamı birler basamağındaki rakamından büyük olan iki basamaklı doğal sayılar yazılmıştır.\nYazılan iki basamaklı sayılar birbirinden farklıdır ve bu yazılan sayılarda;\n1 rakamı 3 defa,\n2 rakamı 2 defa,\n3 rakamı 1 defa,\nkullanılmıştır.\nBuna göre, oluşturulan tüm sayıların toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "124",
+      "135",
+      "140",
+      "147",
+      "162"
+    ],
+    "cevap": "135",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) {1, 2, 3, 4} rakamlarıyla rakamları farklı ve onlar basamağı birler basamağından büyük olarak yazılabilecek tüm iki basamaklı sayılar: 21, 31, 32, 41, 42, 43'tür.\n2) 1 rakamı en küçük rakam olduğu için yalnızca birler basamağında yer alabilir. 1 rakamı 3 defa kullanıldığına ve sayılar birbirinden farklı olduğuna göre sonu 1 ile biten üç sayının tamamı (21, 31 ve 41) kesinlikle yazılmıştır.\n3) Bu üç sayıda 3 rakamı 1 defa (31 sayısında) kullanılmıştır. Koşul gereği 3 rakamı toplamda 1 defa kullanıldığı için 32 ve 43 sayıları yazılmamıştır.\n4) 21 sayısında 2 rakamı 1 defa kullanılmıştır; toplamda 2 defa kullanılması gerektiğinden geriye kalan sayılardan (42) mecburen 42 de yazılmıştır.\n5) Oluşturulan tüm sayılar 21, 31, 41 ve 42'dir. Toplamları: 21 + 31 + 41 + 42 = 135 bulunur. Doğru cevap 135 (B şıkkı) olur."
+  },
+  {
+    "id": "mat_02_3d_008",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Rakamları sıfırdan ve birbirinden farklı 8 basamaklı bir doğal sayı ile ilgili aşağıdaki bilgiler veriliyor:\n• Rakamların 4'ü asal, 4'ü çift sayıdır.\n• Rakamlarından biri 1'dir.\n• Sayının herhangi 6 basamağında bulunan rakam siliniyor ve geriye iki basamaklı bir sayı kalıyor.\nBuna göre, oluşacak iki basamaklı en büyük sayı ile en küçük sayının toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "103",
+      "102",
+      "101",
+      "100",
+      "99"
+    ],
+    "cevap": "99",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Rakamları sıfırdan ve birbirinden farklı küme {1, 2, 3, 4, 5, 6, 7, 8, 9} olup 9 elemanlıdır. Bu sayının rakamlarından 4'ü asal ({2, 3, 5, 7}), 4'ü çift ({2, 4, 6, 8}) ve biri de 1'dir.\n2) Bu rakamların birleşimi {1, 2, 3, 4, 5, 6, 7, 8} kümesini verir ve tam olarak 8 farklı rakamdan oluşur (yani 9 rakamı bu sayıda yoktur).\n3) Sayının 6 basamağı silindiğinde geriye kalan iki basamaklı sayının en büyük olabilmesi için kümedeki en büyük iki rakam olan 8 ve 7'nin sırasıyla kalması gerekir; yani oluşabilecek en büyük iki basamaklı sayı 87'dir.\n4) Benzer şekilde, oluşabilecek en küçük iki basamaklı sayı ise en küçük iki rakam olan 1 ve 2'nin sırasıyla kalmasıyla elde edilen 12'dir (örneğin 18273456 sayısında hem 87 hem de 12 elde edilebilir).\n5) En büyük ve en küçük sayıların toplamı: 87 + 12 = 99 olur. Doğru cevap 99 (E şıkkı) olur."
+  },
+  {
+    "id": "mat_02_3d_009",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Orta",
+    "soru": "Aslı öğretmen, 10'dan büyük iki basamaklı doğal sayılar ile 99 sayısını çarptığında oluşan dört basamaklı sayının pratik bulunmasının yöntemini tahtaya yazıyor:\nab · 99 = cdef eşitliği ab - 1 = cd ve 99 - cd = ef eşitliklerini sağlar.\n(Örneğin; 33 · 99 = 3267 için 33 - 1 = 32 ve 99 - 32 = 67)\nBuna göre;\nI. 32\nII. 23\nIII. 45\nsayılarının hangilerinin 99 ile çarpımı xxyy dört basamaklı sayısı biçimindedir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanımlanan kurala göre her iki basamaklı ab sayısı için ab · 99 = cdef çarpımında cd = ab - 1 ve ef = 99 - cd olur. xxyy biçiminde olması için cd basamaklarının aynı (x = c = d) ve ef basamaklarının aynı (y = e = f) olması gerekir.\n2) I. 32 sayısı için: 32 - 1 = 31 (rakamları aynı değil, 3 ≠ 1) ve 99 - 31 = 68 ⇒ 32 · 99 = 3168. xxyy biçiminde değildir.\n3) II. 23 sayısı için: 23 - 1 = 22 ve 99 - 22 = 77 ⇒ 23 · 99 = 2277. x = 2 ve y = 7 olduğundan xxyy biçimindedir.\n4) III. 45 sayısı için: 45 - 1 = 44 ve 99 - 44 = 55 ⇒ 45 · 99 = 4455. x = 4 ve y = 5 olduğundan xxyy biçimindedir.\n5) Dolayısıyla şartı sağlayanlar II ve III'tür. Doğru cevap II ve III (D şıkkı) olur."
+  },
+  {
+    "id": "mat_02_3d_010",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Kolay",
+    "soru": "AB = x olduğuna göre, AB4 üç basamaklı sayısının x cinsinden değeri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "x + 4",
+      "10x",
+      "10x + 4",
+      "100x",
+      "100x + 4"
+    ],
+    "cevap": "10x + 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) AB4 üç basamaklı sayısını basamak değerlerine göre çözümleyelim: AB4 = 100·A + 10·B + 4.\n2) İlk iki terimi 10 parantezine alırsak: 100·A + 10·B + 4 = 10·(10·A + B) + 4 = 10·AB + 4 olur.\n3) Soruda AB = x verildiği için AB yerine x yazarsak: 10x + 4 elde edilir.\n4) Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_02_3d_011",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Kolay",
+    "soru": "{1, 3, 4, 5, 7, 8} kümesinin elemanları birer kez kullanılarak yazılabilecek üç basamaklı iki doğal sayının farkının mutlak değeri en fazla kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "752",
+      "751",
+      "746",
+      "743",
+      "741"
+    ],
+    "cevap": "741",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) {1, 3, 4, 5, 7, 8} kümesinin elemanları birer kez kullanılarak oluşturulacak iki adet üç basamaklı sayının farkının mutlak değerinin en fazla olması için, sayılardan biri mümkün olan en büyük değerde, diğeri ise mümkün olan en küçük değerde seçilmelidir.\n2) Kümedeki en büyük üç rakamla (8, 7, 5) oluşturulabilecek en büyük üç basamaklı sayı: 875.\n3) Kalan en küçük üç rakamla (1, 3, 4) oluşturulabilecek en küçük üç basamaklı sayı: 134.\n4) İki sayının farkının mutlak değeri: |875 - 134| = 741 bulunur.\n5) Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_02_3d_012",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Orta",
+    "soru": "Asil ve Gurur, 1, 2, 3, 4 rakamlarını kullanarak yazdıkları üç basamaklı sayılarla ilgili aşağıdaki cümleleri kuruyor.\n\nAsil: \"Yazdığım sayının herhangi iki rakamı yer değiştirildiğinde sayının değeri her zaman azalmaktadır.\"\nGurur: \"Yazdığım sayının herhangi iki rakamı yer değiştirildiğinde sayının değeri her zaman artmaktadır.\"\n\nBuna göre, sayılar arasındaki fark en fazla kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "198",
+      "239",
+      "278",
+      "302",
+      "309"
+    ],
+    "cevap": "309",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Asil'in yazdığı üç basamaklı sayının herhangi iki rakamı yer değiştirildiğinde sayı her zaman azalıyorsa, sol basamaktaki rakam sağ basamaktaki rakamdan daima büyük olmalıdır (yüzler > onlar > birler). Eşit rakam olsaydı yer değiştirince değer değişmeyeceği için tüm rakamlar farklıdır.\n2) 1, 2, 3, 4 rakamlarıyla bu koşula uygun yazılabilecek en büyük sayı 432'dir.\n3) Gurur'un yazdığı üç basamaklı sayının herhangi iki rakamı yer değiştirildiğinde sayı her zaman artıyorsa, sol basamaktaki rakam sağ basamaktaki rakamdan daima küçük olmalıdır (yüzler < onlar < birler).\n4) 1, 2, 3, 4 rakamlarıyla bu koşula uygun yazılabilecek en küçük sayı 123'tür.\n5) İki sayı arasındaki fark en fazla: 432 - 123 = 309 olur.\n6) Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_02_3d_013",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Orta",
+    "soru": "A üç basamaklı bir doğal sayı olmak üzere,\nT(A): \"A sayısının rakamları toplamı\"\nolarak tanımlanıyor.\n\nBuna göre,\nT(A) + 3 · A = 2000\ndenklemini sağlayan T(A) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "17",
+      "16",
+      "15",
+      "14",
+      "13"
+    ],
+    "cevap": "14",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A üç basamaklı bir doğal sayı olduğu için rakamları toplamı T(A) en az 1, en fazla 9 + 9 + 9 = 27 olabilir.\n2) T(A) + 3·A = 2000 denkleminden 3·A = 2000 - T(A) yazılır.\n3) 3·A ifadesi 3'ün katı olduğundan, 2000 - T(A) da 3'e tam bölünmelidir. 2000'in 3 ile bölümünden kalan 2 olduğu için T(A)'nın 3 ile bölümünden kalan da 2 olmalıdır.\n4) Şıklardaki değerler arasından 3 ile bölümünden kalan 2 olan değerler 17 ve 14'tür. Bunları tek tek deneyelim:\n   - T(A) = 17 için 3·A = 2000 - 17 = 1983 ⇒ A = 661. Ancak T(661) = 6 + 6 + 1 = 13 ≠ 17 (sağlamaz).\n   - T(A) = 14 için 3·A = 2000 - 14 = 1986 ⇒ A = 662. T(662) = 6 + 6 + 2 = 14 (sağlar!).\n5) Dolayısıyla denklemi sağlayan T(A) değeri 14'tür. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_02_3d_014",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Orta",
+    "soru": "AB ve BA iki basamaklı doğal sayılar olmak üzere,\n□(AB) = A² - B²\n○(AB) = AB - BA\nolarak tanımlanıyor.\n\nBuna göre,\n□(AB) · ○(AB) = 27\ndenklemini sağlayan A · B çarpımının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen tanımları basamak çözümlemesi ile açalım:\n   - □(AB) = A² - B² = (A - B)(A + B)\n   - ○(AB) = AB - BA = (10A + B) - (10B + A) = 9(A - B)\n2) İki ifadenin çarpımını 27'ye eşitleyelim:\n   (A - B)(A + B) · 9(A - B) = 27\n   9 · (A - B)² · (A + B) = 27\n3) Her iki tarafı 9'a bölelim:\n   (A - B)² · (A + B) = 3.\n4) AB ve BA iki basamaklı doğal sayılar olduğundan A ve B sıfırdan farklı rakamlardır (A ≥ 1, B ≥ 1), yani A + B ≥ 2 bir tam sayıdır ve (A - B)² bir tam kare sayıdır.\n5) Çarpımları 3 olan pozitif tam sayılar içinde tam kare çarpan yalnızca 1 olabilir:\n   (A - B)² = 1 ve A + B = 3.\n6) Toplamları 3 ve farklarının mutlak değeri 1 olan sıfırdan farklı rakamlar 1 ve 2'dir (A = 2, B = 1 veya A = 1, B = 2).\n7) Her iki durumda da A · B = 2 · 1 = 2 bulunur. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_02_3d_015",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Orta",
+    "soru": "abc üç basamaklı bir doğal sayı olmak üzere,\n• a < b < c\n• a, b ve c ardışık rakamlardır.\nkoşullarını sağlayan abc sayılarına sıralı sayı denir.\n\nBuna göre, farkları 666 olan iki sıralı sayıdan küçük olanının rakamları toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a < b < c ve a, b, c ardışık rakamlar olduğu için b = a + 1 ve c = a + 2 yazabiliriz.\n2) abc üç basamaklı bir doğal sayı olduğundan a ≥ 1 ve en büyük rakam c = a + 2 ≤ 9 ⇒ a ≤ 7 olmalıdır.\n3) Sıralı sayıyı a cinsinden çözümleyelim:\n   abc = 100a + 10(a + 1) + (a + 2) = 111a + 12.\n4) Yüzler basamağı x ve y olan (x > y) iki sıralı sayının farkını 666'ya eşitleyelim:\n   (111x + 12) - (111y + 12) = 666\n   111(x - y) = 666 ⇒ x - y = 6.\n5) 1 ≤ y < x ≤ 7 aralığında farkları 6 olan tek ikili x = 7 ve y = 1'dir.\n6) Küçük olan sıralı sayı y = 1 için 123 olur.\n7) 123 sayısının rakamları toplamı: 1 + 2 + 3 = 6 bulunur. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_02_3d_016",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Orta",
+    "soru": "1, 4 veya 7 rakamları kullanılarak yazılan iki basamaklı bir doğal sayının rakamlarının toplamından elde edilen sayı da 1, 4 veya 7 rakamlarından oluşuyorsa bu doğal sayıya değişmez sayı denir.\n\nBuna göre, kaç tane değişmez sayı vardır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1, 4 veya 7 rakamları kullanılarak yazılabilecek tüm iki basamaklı sayılar (3 × 3 = 9 adet): 11, 14, 17, 41, 44, 47, 71, 74, 77.\n2) Bu sayıların her birinin rakamları toplamını hesaplayıp elde edilen sayının yalnızca 1, 4 veya 7 rakamlarından oluşup oluşmadığına bakalım:\n   - 11 ⇒ 1 + 1 = 2 (uygun değil)\n   - 14 ⇒ 1 + 4 = 5 (uygun değil)\n   - 17 ⇒ 1 + 7 = 8 (uygun değil)\n   - 41 ⇒ 4 + 1 = 5 (uygun değil)\n   - 44 ⇒ 4 + 4 = 8 (uygun değil)\n   - 47 ⇒ 4 + 7 = 11 (1 rakamından oluşur → uygun!)\n   - 71 ⇒ 7 + 1 = 8 (uygun değil)\n   - 74 ⇒ 7 + 4 = 11 (1 rakamından oluşur → uygun!)\n   - 77 ⇒ 7 + 7 = 14 (1 ve 4 rakamlarından oluşur → uygun!)\n3) Koşulu sağlayan sayılar 47, 74 ve 77 olmak üzere toplam 3 tanedir. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_02_3d_017",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir banka müşterilerine internet bankacılığı kullanımı için bir şifre ve güvenlik kodundan oluşan bir giriş sistemi tanımlıyor.\n• Müşteri, tamamı rakamlardan oluşan abcdef biçiminde altı basamaklı bir şifre almaktadır.\n• Güvenlik kodu, şifrenin tersten yazılışı olan fedcba sayısının şifrenin altına yazılması ve alt alta olan rakamlardan büyük olandan küçük olanın çıkartılması ile oluşan rakamın işlem görülen basamağa yazılması ile bulunuyor.\n\nŞifresini 13x4y2 olarak seçen bir müşterinin güvenlik kodu c45ab1 olduğuna göre a + b + c - x - y ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-6",
+      "-5",
+      "-4",
+      "-2",
+      "-1"
+    ],
+    "cevap": "-6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Şifre 13x4y2, şifrenin tersten yazılışı ise 2y4x31 olur.\n2) Alt alta gelen rakamlardan büyük olandan küçük olan çıkarılarak (yani |rakam₁ - rakam₂| alınarak) güvenlik kodu c45ab1 elde ediliyor. Basamakları soldan sağa inceleyelim:\n   - 1. basamak: |1 - 2| = 1 ⇒ c = 1.\n   - 2. basamak: |3 - y| = 4. y bir rakam (0 ≤ y ≤ 9) olduğundan y - 3 = 4 ⇒ y = 7 olur (3 - y = 4 olsaydı y = -1 çıkardı).\n   - 3. basamak: |x - 4| = 5. x bir rakam (0 ≤ x ≤ 9) olduğundan x - 4 = 5 ⇒ x = 9 olur (4 - x = 5 olsaydı x = -1 çıkardı).\n   - 4. basamak: |4 - x| = a. x = 9 için |4 - 9| = 5 ⇒ a = 5.\n   - 5. basamak: |y - 3| = b. y = 7 için |7 - 3| = 4 ⇒ b = 4.\n   - 6. basamak: |2 - 1| = 1 (verilen 1 ile tutarlıdır).\n3) Bulduğumuz değerleri yerine yazalım: a = 5, b = 4, c = 1, x = 9, y = 7.\n4) İstenen ifade: a + b + c - x - y = 5 + 4 + 1 - 9 - 7 = 10 - 16 = -6.\n5) Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_02_orj_007",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Kolay",
+    "soru": "Birbirinden farklı üç basamaklı beş tane doğal sayının toplamı 745 olduğuna göre, bu sayıların en büyüğü en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "147",
+      "148",
+      "149",
+      "151",
+      "152"
+    ],
+    "cevap": "151",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Birbirinden farklı beş sayının en büyüğünün en az olabilmesi için sayıların birbirine mümkün olduğunca yakın seçilmesi gerekir.\n2) Sayıların ortalaması (ortancası): 745 / 5 = 149'dur.\n3) Ortancası 149 olacak şekilde birbirinden farklı ardışık beş sayı seçelim: 147, 148, 149, 150, 151.\n4) Toplamlarını kontrol edelim: 147 + 148 + 149 + 150 + 151 = 745.\n5) Bu sayıların en büyüğü en az 151'dir."
+  },
+  {
+    "id": "mat_02_orj_008",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Kolay",
+    "soru": "xy iki basamaklı sayıdır.\nxy = A olduğuna göre, 2xy ve xy5 üç basamaklı sayılarının toplamının A cinsinden değeri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "7 + A",
+      "7 + 11A",
+      "205 + A",
+      "205 + 11A",
+      "25 + 11A"
+    ],
+    "cevap": "205 + 11A",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 2xy üç basamaklı sayısını xy cinsinden ayıralım: 2xy = 200 + xy = 200 + A.\n2) xy5 üç basamaklı sayısını xy cinsinden ayıralım: xy5 = 10 · (xy) + 5 = 10A + 5.\n3) İki sayıyı toplayalım: (200 + A) + (10A + 5) = 205 + 11A."
+  },
+  {
+    "id": "mat_02_orj_009",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Orta",
+    "soru": "Üç basamaklı abc sayısının onlar basamağı a kadar artırılır, yüzler basamağı b kadar azaltılırsa sayının değeri 260 azaldığına göre, abc sayısının rakamları toplamı en çok kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "13",
+      "14",
+      "15",
+      "16",
+      "19"
+    ],
+    "cevap": "16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Onlar basamağı a kadar artırıldığında sayı 10a artar; yüzler basamağı b kadar azaltıldığında sayı 100b azalır.\n2) Sayının değeri 260 azaldığına göre: 10a - 100b = -260 ⇒ 100b - 10a = 260 ⇒ 10b - a = 26 ⇒ 10b = 26 + a.\n3) a bir rakam (1 ≤ a ≤ 9) ve 10b sayısı 10'un katı olduğundan, 26 + a toplamı 10'un katı olmalıdır. Bu koşulu sağlayan tek rakam a = 4'tür.\n4) 10b = 26 + 4 = 30 ⇒ b = 3 bulunur.\n5) c rakamı için herhangi bir kısıt olmadığından rakamlar toplamının en çok olması için c = 9 seçilir.\n6) Rakamları toplamı en çok: a + b + c = 4 + 3 + 9 = 16 olur."
+  },
+  {
+    "id": "mat_02_orj_010",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "Orta",
+    "soru": "AB ve BA iki basamaklı doğal sayılar olduğuna göre, AB - BA ifadesi kaç farklı değer alabilir?",
+    "gorsel": null,
+    "siklar": [
+      "8",
+      "10",
+      "12",
+      "15",
+      "17"
+    ],
+    "cevap": "17",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki basamaklı sayıları çözümleyelim: AB - BA = (10A + B) - (10B + A) = 9(A - B).\n2) AB ve BA iki basamaklı doğal sayılar olduğundan A ve B sıfırdan farklı rakamlardır: A, B ∈ {1, 2, 3, 4, 5, 6, 7, 8, 9}.\n3) A - B farkının alabileceği en küçük değer 1 - 9 = -8, en büyük değer ise 9 - 1 = 8'dir.\n4) A - B farkı -8'den 8'e kadar tüm tam sayı değerlerini alabilir (örneğin A = B için 0).\n5) -8 ile 8 arasındaki tam sayıların sayısı: 8 - (-8) + 1 = 17'dir. Her farklı (A - B) değeri farklı bir 9(A - B) sonucu vereceğinden ifade 17 farklı değer alabilir."
+  },
+  {
+    "id": "mat_02_orj_011",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Elinde bulunan 13 bilyeyi üç basamak çukuruna her çukurda en az bir bilye olması şartıyla paylaştırarak üç basamaklı sayılar modelleyen Erdi'nin oluşturabileceği üç basamaklı, rakamları farklı en büyük sayı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "850",
+      "760",
+      "904",
+      "931",
+      "940"
+    ],
+    "cevap": "931",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her çukurda en az 1 bilye olacağından oluşturulacak üç basamaklı sayının yüzler, onlar ve birler basamaklarındaki rakamlar en az 1 olmalıdır (dolayısıyla 0 rakamını içeremez).\n2) Elimizde 13 bilye olduğu için bu üç basamaklı sayının rakamları toplamı 13'tür.\n3) Sayının en büyük olması için yüzler basamağını mümkün olan en büyük rakam olan 9 seçeriz.\n4) Onlar ve birler basamaklarının toplamına 13 - 9 = 4 kalır.\n5) Rakamların sıfırdan farklı, birbirinden farklı ve sayının en büyük olması için onlar basamağını 3, birler basamağını 1 seçeriz (2 ve 2 rakamları aynı olurdu).\n6) Oluşturulabilecek en büyük sayı 931'dir."
+  },
+  {
+    "id": "mat_02_orj_012",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "ABC ve xyz üç basamaklı sayılardır.\n\nx · ABC = 294\ny · ABC = 735\nz · ABC = 441\n\nolduğuna göre, ABC · xyz ifadesinin eşiti kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "36248",
+      "37019",
+      "37140",
+      "37191",
+      "37213"
+    ],
+    "cevap": "37191",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) xyz üç basamaklı sayısı basamak değerleriyle xyz = 100x + 10y + z biçiminde yazılır.\n2) İstenen ABC · xyz çarpımını dağılma özelliğiyle açalım:\n   ABC · xyz = ABC · (100x + 10y + z) = 100 · (x · ABC) + 10 · (y · ABC) + (z · ABC).\n3) Soruda verilen değerleri yerine yazalım:\n   100 · 294 + 10 · 735 + 441 = 29400 + 7350 + 441 = 37191.\n4) Dolayısıyla doğru cevap 37191 olur."
+  },
+  {
+    "id": "mat_02_orj_013",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "AB\n×  56\n─────\n  KLM\n+ PRS\n─────\n  528\n\nYukarıdaki verilenlere göre Aylin çarpma işleminde PRS üç basamaklı sayısını bir basamak kaydırmayı unutarak hata yapmış ve sonucu 528 olarak bulmuştur.\n\nBuna göre, A + B toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "9",
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "cevap": "12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çarpma işleminde birinci satırdaki KLM sayısı 6 · AB'ye, ikinci satırdaki PRS sayısı ise 5 · AB'ye eşittir.\n2) Aylin, PRS üç basamaklı sayısını bir basamak sola kaydırmayı unuttuğu için 6 · AB ile 5 · AB sayılarını aynı hizadan alt alta toplamıştır:\n   KLM + PRS = 6 · AB + 5 · AB = 11 · AB = 528.\n3) Her iki tarafı 11'e bölersek AB = 528 / 11 = 48 bulunur. (Kontrol: 6 · 48 = 288 ve 5 · 48 = 240 olup 288 + 240 = 528'dir.)\n4) Buradan A = 4 ve B = 8 olduğu için A + B = 4 + 8 = 12 olur."
+  },
+  {
+    "id": "mat_02_orj_014",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "ABC, CAB ve BAC üç basamaklı sayılardır.\n\n(ABC) işlemi;\n• C < B ise CAB,\n• C ≥ B ise BAC\nolarak tanımlanıyor.\n\n(413) + (x21) = (552)\n\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (413) için A = 4, B = 1, C = 3 olur. C ≥ B (3 ≥ 1) olduğundan (413) = BAC = 143'tür.\n2) (552) için A = 5, B = 5, C = 2 olur. C < B (2 < 5) olduğundan (552) = CAB = 255'tir.\n3) Verilen eşitlikte bu değerleri yerine yazalım:\n   143 + (x21) = 255 ⇒ (x21) = 255 - 143 = 112.\n4) (x21) için A = x, B = 2, C = 1 olur. C < B (1 < 2) olduğundan (x21) = CAB = 1x2 üç basamaklı sayısıdır.\n5) 1x2 = 112 eşitliğinden x = 1 bulunur."
+  },
+  {
+    "id": "mat_02_orj_015",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "x, y ve z farklı rakamlardır. xyz üç basamaklı, ac ve bc iki basamaklı sayılardır.\n\n[xyz] = x + 10y + 100z ve [xy] = x + 10y olarak tanımlanıyor.\n• ac + [ac] = 77\n• [bc] - bc = 18\n\nolduğuna göre, [abc] sayısının onluk sistemdeki değeri en fazla kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "149",
+      "238",
+      "364",
+      "641",
+      "832"
+    ],
+    "cevap": "641",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk eşitliği çözümleyelim:\n   ac + [ac] = (10a + c) + (a + 10c) = 11a + 11c = 11(a + c) = 77 ⇒ a + c = 7.\n2) İkinci eşitliği çözümleyelim:\n   [bc] - bc = (b + 10c) - (10b + c) = 9c - 9b = 9(c - b) = 18 ⇒ c - b = 2 ⇒ b = c - 2.\n3) [abc] = a + 10b + 100c değerinin en fazla olması için yüzler basamağındaki c rakamı mümkün olduğunca büyük seçilmelidir.\n4) ac iki basamaklı sayı olduğundan a ≥ 1'dir. a + c = 7 eşitliğinden c en fazla 6 olabilir (bu durumda a = 1 olur).\n5) c = 6 için b = 6 - 2 = 4 bulunur. (a = 1, b = 4, c = 6 farklı rakamlardır.)\n6) Değerleri yerine yazarsak [abc] = 1 + 10 · 4 + 100 · 6 = 641 elde edilir."
+  },
+  {
+    "id": "mat_02_orj_016",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "İki basamaklı bir doğal sayı ile üç basamaklı bir doğal sayının toplamı kaç farklı değer alabilir?",
+    "gorsel": null,
+    "siklar": [
+      "889",
+      "920",
+      "964",
+      "989",
+      "1000"
+    ],
+    "cevap": "989",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) En küçük iki basamaklı doğal sayı 10, en küçük üç basamaklı doğal sayı 100 olduğundan toplamın alabileceği en küçük değer 10 + 100 = 110 olur.\n2) En büyük iki basamaklı doğal sayı 99, en büyük üç basamaklı doğal sayı 999 olduğundan toplamın alabileceği en büyük değer 99 + 999 = 1098 olur.\n3) 110 ile 1098 arasındaki tüm tam sayılar elde edilebildiğinden (10 + 100..999 ile 110..1009 arası ve 11..99 + 999 ile 1010..1098 arası) alınabilecek farklı değer sayısı:\n   1098 - 110 + 1 = 989 bulunur."
+  },
+  {
+    "id": "mat_02_orj_017",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir okulun yöneticileri, okul numaraları 1'den başlayarak ardışık doğal sayılar olan öğrencilerine, okul gezisi için her biri eşit yolcu kapasiteli otobüslerden bilet numarası vermektedir.\nÖğrencilere, okul numarası sırasına göre birinci otobüsün 1 numaralı koltuğundan başlanarak bilet numarası verilmiştir. Birinci otobüs dolduktan sonra, sıradaki öğrenciye ikinci otobüsün 1 numaralı bileti verilerek işleme devam edilmiştir.\nTüm öğrencilerin katıldığı bu gezideki okul numaraları iki basamaklı sayılar olan iki öğrencinin bilet bilgileri şöyledir:\n- 2. otobüs, Koltuk No: 22, Okul No: ab\n- 3. otobüs, Koltuk No: 13, Okul No: ba\nBuna göre, otobüslerden bir tanesinin yolcu kapasitesi kaç kişidir?",
+    "gorsel": null,
+    "siklar": [
+      "32",
+      "34",
+      "36",
+      "40",
+      "42"
+    ],
+    "cevap": "36",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her bir otobüsün yolcu kapasitesi k kişi olsun.\n2) 1. otobüse 1'den k'ye kadar olan okul numaraları yerleşir.\n3) 2. otobüsün 22 numaralı koltuğundaki öğrencinin okul numarası k + 22 = ab olur.\n4) 3. otobüsün 13 numaralı koltuğundaki öğrencinin okul numarası 2k + 13 = ba olur.\n5) İkinci denklemden birinci denklemi çıkaralım: (2k + 13) - (k + 22) = ba - ab → k - 9 = 9(b - a) → k = 9(b - a + 1).\n6) Buradan k sayısı 9'un tam katı olmalıdır. Seçenekler arasında yalnızca 36 sayısı 9'un katıdır.\n7) Sağlamasını yapalım: k = 36 için ab = 36 + 22 = 58 ve ba = 2 · 36 + 13 = 85 olur (58 ve 85 rakamları yer değiştirmiş iki basamaklı sayılardır).\nDoğru cevap 36'dır."
+  },
+  {
+    "id": "mat_02_orj_018",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "AB, 1A ve BB iki basamaklı sayılar olmak üzere;\nBir mesajlaşma uygulamasında herhangi bir kişiden veya gruptan gelen okunmamış mesaj sayıları aşağıda verilmiştir:\n- Mat.-Geo. Proje: AB\n- Kazananlar Kulübü: 1A\n- Orijinal Matematik: BB\n- Hayatım: 7\nBu uygulama üzerinden mesajlaşan Orkun'un 4 farklı kişi ve gruptan aldığı okunmamış mesaj sayısının toplamı 180 olduğu ve en çok okunmamış mesajın Orijinal Matematik adlı gruptan geldiği bilindiğine göre A · B kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "36",
+      "40",
+      "42",
+      "45",
+      "54"
+    ],
+    "cevap": "45",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplam okunmamış mesaj sayısını basamak çözümlemesi ile yazalım: AB + 1A + BB + 7 = 180.\n2) (10A + B) + (10 + A) + (10B + B) + 7 = 180 → 11A + 12B + 17 = 180 → 11A + 12B = 163.\n3) AB ve BB iki basamaklı sayılar olduğu için A ve B sıfırdan farklı birer rakamdır (1 ≤ A, B ≤ 9).\n4) 11A + 12B = 163 eşitliğinde 11A + 11B + B = 163 → 11(A + B) + B = 163 olur. 163 sayısı 11'e bölündüğünde kalan 9 olduğu için (163 = 11 · 14 + 9), B = 9 olmalıdır.\n5) B = 9 için 11A + 12 · 9 = 163 → 11A + 108 = 163 → 11A = 55 → A = 5 bulunur.\n6) Koşulu kontrol edelim: Mesaj sayıları AB = 59, 1A = 15, BB = 99 ve 7'dir. En çok okunmamış mesaj 99 ile Orijinal Matematik grubundan gelmiştir, koşul sağlanır.\n7) Buna göre A · B = 5 · 9 = 45 bulunur."
+  },
+  {
+    "id": "mat_02_orj_019",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir otoparkın ücret tarifesi şöyledir:\n- 0 - 15 dk: 5 TL\n- 15 dk - 1 saat: 10 TL\n- 1 saat - 12 saat: 20 TL\nBu otoparkta Cem Bey'in aracı ab dakika, Ergül Bey'in aracı ise ba dakika kalmıştır.\nCem Bey'in aracı, Ergül Bey'in aracından 27 dakika daha fazla kaldığı için otoparka Cem Bey, Ergül Bey'den 5 TL daha fazla ödeme yapmıştır.\nCem Bey'in aracı otoparka saat 10.27'de girdiğine göre, otoparktan saat kaçta çıkmıştır? (ab ve ba iki basamaklı sayılardır.)",
+    "gorsel": null,
+    "siklar": [
+      "10.57",
+      "11.08",
+      "11.19",
+      "11.30",
+      "11.42"
+    ],
+    "cevap": "11.08",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Cem Bey'in aracı ab dakika, Ergül Bey'in aracı ba dakika kaldığına ve aradaki süre farkı 27 dakika olduğuna göre ab - ba = 27 olur.\n2) Basamak çözümlemesi yaparsak: (10a + b) - (10b + a) = 27 → 9(a - b) = 27 → a - b = 3 bulunur.\n3) Cem Bey, Ergül Bey'den 5 TL daha fazla ödeme yapmıştır. Tarifedeki ücretler 5 TL, 10 TL ve 20 TL olduğundan aradaki farkın 5 TL olması için Ergül Bey 5 TL (0 - 15 dk), Cem Bey 10 TL (15 dk - 1 saat) ödemiş olmalıdır.\n4) ba iki basamaklı sayısı 0 - 15 dakika aralığında olduğundan 10 ≤ ba ≤ 15, yani b = 1 olur.\n5) a - b = 3 olduğundan a = 1 + 3 = 4 bulunur. Bu durumda ba = 14 dakika (5 TL) ve ab = 41 dakika (10 TL) olarak tüm koşulları sağlar.\n6) Cem Bey otoparka saat 10.27'de girip 41 dakika kaldığına göre çıkış saati 10.27 + 41 dakika = 11.08 olur."
+  },
+  {
+    "id": "mat_02_orj_020",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "AYT deneme sınavının yapıldığı 2022 No.lu sınav salonunda sınav görevlisinin adaylar için tahtaya yazdığı bilgilere göre sınav süresi toplam 180 dakikadır, sınav başlama saati 10.ab'dir ve sınav bitiş saati boş bırakılmıştır.\nSınava katılan bir aday, saat 12.ba'da sınav bitiş saatinden 15 dakika erken çıktığına göre, tahtada yazılı olarak verilmeyen sınav bitiş saati kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "13.05",
+      "13.15",
+      "13.20",
+      "13.30",
+      "13.45"
+    ],
+    "cevap": "13.05",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sınav süresi 180 dakika, yani 3 saat olduğu için başlangıç saati 10.ab ise bitiş saati 13.ab olur.\n2) Aday saat 12.ba'da sınav bitiş saatinden 15 dakika erken çıktığına göre 12.ba üzerine 15 dakika eklendiğinde 13.ab saati elde edilir.\n3) Saat 12.ba'dan saat 13.ab'ye geçişte dakika olarak toplam 60 + ab - ba = 15 olmalıdır? Dikkat: 12 saat 60 dakika = 13.00 olduğundan, 12.ba'dan 13.ab'ye kadar geçen süre (60 - ba) + ab dakikadır.\n4) Bu süre 15 dakika olduğuna göre: (60 - (10b + a)) + (10a + b) = 15 → 60 - 9b + 9a = 15 → 9(b - a) = 45 → b - a = 5 bulunur.\n5) Saat gösteriminde ab ve ba dakika kısımları 60'tan küçük olmalıdır (0 ≤ ab < 60 ve 0 ≤ ba < 60).\n6) b - a = 5 koşulunu sağlayan rakam çiftleri:\n   - a = 0, b = 5 → ab = 05, ba = 50 (her ikisi de 60'tan küçük, geçerli).\n   - a = 1, b = 6 → ba = 61 olur, dakika 60'tan küçük olamayacağı için geçersizdir. (Daha büyük a değerleri de geçersizdir.)\n7) Dolayısıyla a = 0 ve b = 5'tir. Sınav bitiş saati 13.ab = 13.05 olur."
+  },
+  {
+    "id": "mat_02_orj_021",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "2. Sayı Basamakları",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Raf ömrü 147 gün olan bir ürünün üretim tarihi (ÜT) ab.05.2020, son tüketim tarihi (STT) ise ba.09.2020'dir.\nAyda Hanım; bu ürünü satın aldığı gün, ürünün son kullanma tarihine 12 gün kaldığını görmüştür.\nBuna göre, Ayda Hanım bu ürünü hangi tarihte satın almıştır? (Her ay 30 gün kabul edilecektir.)",
+    "gorsel": null,
+    "siklar": [
+      "01.09.2020",
+      "08.09.2020",
+      "13.09.2020",
+      "16.09.2020",
+      "18.09.2020"
+    ],
+    "cevap": "18.09.2020",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her ay 30 gün kabul edildiğinden, 5. aydan (Mayıs) 9. aya (Eylül) kadar 4 tam ay vardır ve ab.05.2020 ile ab.09.2020 arası 4 · 30 = 120 gün sürer.\n2) Ürün ab.05.2020'de üretilip ba.09.2020'de son tüketim tarihine ulaştığına ve raf ömrü 147 gün olduğuna göre:\n   120 + (ba - ab) = 147 → ba - ab = 27.\n3) Basamak çözümlemesi yaparsak: (10b + a) - (10a + b) = 27 → 9(b - a) = 27 → b - a = 3 bulunur.\n4) Tarihlerdeki gün değerleri (ab ve ba) en fazla 30 olabileceğinden ba ≤ 30 olmalıdır.\n5) b - a = 3 koşulunda a ≥ 1 seçilirse b ≥ 4 olur ve ba ≥ 41 olacağından geçerli bir gün olamaz. Bu nedenle a = 0 ve b = 3 olmalıdır.\n6) Böylece üretim tarihi 03.05.2020, son tüketim tarihi ise 30.09.2020 olarak bulunur (120 + 27 = 147 gün).\n7) Ayda Hanım ürünü son kullanma tarihine 12 gün kala satın aldığına göre satın alma günü 30 - 12 = 18 olur, yani tarih 18.09.2020'dir."
+  }
+]

@@ -1,0 +1,1464 @@
+[
+  {
+    "id": "mat_04_k_01",
+    "kaynak": "YKS TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "Aralarında asal iki pozitif tam sayının EBOB'u ile EKOK'unun toplamı 73'tür. Bu iki sayının çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "72",
+      "71",
+      "70",
+      "74",
+      "75"
+    ],
+    "cevap": "72",
+    "aciklama": "💡 Altın Kural:\nAralarında asal iki sayının:\n• EBOB'u DAİMA 1'dir!\n• EKOK'u ise bu iki sayının ÇARPMINA eşittir!\n1) EBOB + EKOK = 73 verilmiş:\n   1 + EKOK = 73\n   EKOK = 72\n2) Sayıların çarpımı = EKOK = 72 bulunur."
+  },
+  {
+    "id": "mat_04_o_01",
+    "kaynak": "YKS TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "Boyutları 48 metre ve 60 metre olan dikdörtgen biçimindeki bir bahçenin etrafına, köşelerine de gelmek şartıyla eşit aralıklarla fidan dikilecektir. En az kaç fidan gereklidir?",
+    "gorsel": null,
+    "siklar": [
+      "18",
+      "20",
+      "22",
+      "16",
+      "24"
+    ],
+    "cevap": "18",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Fidan sayısının en az olması için iki fidan arası mesafenin EN BÜYÜK olması gerekir. Bu da EBOB demektir!\n2) EBOB(48, 60):\n   48 = 12 × 4\n   60 = 12 × 5\n   EBOB = 12 metredir (İki fidan arası mesafe).\n3) Dikdörtgenin çevresi:\n   Çevre = 2 × (48 + 60) = 2 × 108 = 216 metre\n4) Fidan sayısı = Çevre ÷ EBOB = 216 ÷ 12 = 18 fidan bulunur."
+  },
+  {
+    "id": "mat_04_z_01",
+    "kaynak": "YKS TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Zor",
+    "soru": "a ve b pozitif tam sayılardır.\n• EBOB(a, b) = 6\n• a / b = 3 / 5\nolduğuna göre, EKOK(a, b) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "90",
+      "120",
+      "150",
+      "60",
+      "180"
+    ],
+    "cevap": "90",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) EBOB(a, b) = 6 ise her iki sayı da 6'nın katıdır:\n   a = 6k ve b = 6m (k ve m aralarında asal olmalı).\n2) a / b = 3 / 5 verilmiş:\n   O halde k = 3 ve m = 5'tir.\n3) Sayılarımız:\n   a = 6 × 3 = 18\n   b = 6 × 5 = 30\n4) EKOK(18, 30):\n   18 = 6 × 3\n   30 = 6 × 5\n   EKOK = 6 × 3 × 5 = 90 bulunur."
+  },
+  {
+    "id": "mat_04_osym_01",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir dairesel pistte koşan üç koşucudan birincisi bir turu 12 dakikada, ikincisi 15 dakikada, üçüncüsü 20 dakikada tamamlamaktadır. Bu üç koşucu saat 10:00'da aynı anda aynı yöne doğru koşmaya başladıklarına göre, ikinci kez YAN YANA geldiklerinde saat kaç olur?",
+    "gorsel": null,
+    "siklar": [
+      "12:00",
+      "11:00",
+      "11:30",
+      "13:00",
+      "12:30"
+    ],
+    "cevap": "12:00",
+    "aciklama": "⭐ ÖSYM Tarzı Periyodik Problem:\n1) İlk yan yana gelme zamanı (başlangıç anından sonraki 1. karşılaşma) = EKOK(12, 15, 20)\n   12 = 2² × 3\n   15 = 3 × 5\n   20 = 2² × 5\n   EKOK(12, 15, 20) = 2² × 3 × 5 = 60 dakika (1 saat)\n2) Koşucular her 60 dakikada bir yan yana gelirler:\n   • 1. karşılaşma: 1 saat sonra (Saat 11:00)\n   • 2. karşılaşma: 2 saat sonra (Saat 12:00) gerçekleşir!"
+  },
+  {
+    "id": "mat_04_k_02",
+    "kaynak": "YKS TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "Aralarında asal iki sayının EKOK'u 72 olduğuna göre, bu sayıların toplamı EN AZ kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "17",
+      "18",
+      "22",
+      "27",
+      "73"
+    ],
+    "cevap": "17",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aralarında asal sayıların EKOK'u bu iki sayının çarpımına eşittir:\n   a × b = 72 ve EBOB(a, b) = 1.\n2) Çarpımı 72 olan aralarında asal sayı çiftlerini yazalım:\n   • 1 ve 72 (Toplam = 73)\n   • 8 ve 9 (8 ve 9 aralarında asaldır. Toplam = 8 + 9 = 17)\n3) En küçük toplam istendiği için sayılar birbirine en yakın seçilir: 8 ve 9.\n   Toplam: 8 + 9 = 17 bulunur."
+  },
+  {
+    "id": "mat_04_o_02",
+    "kaynak": "YKS TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "Boyutları 48 metre ve 60 metre olan dikdörtgen biçimindeki bir bahçenin etrafına, köşelere de gelmek şartıyla eşit aralıklarla ağaç dikilecektir.\nBuna göre, EN AZ kaç ağaç gereklidir?",
+    "gorsel": null,
+    "siklar": [
+      "16",
+      "18",
+      "20",
+      "22",
+      "24"
+    ],
+    "cevap": "18",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ağaç sayısının en az olması için iki ağaç arasındaki mesafenin EN BÜYÜK olması gerekir. Bu da kenar uzunluklarının EBOB'udur.\n2) EBOB(48, 60) bulalım:\n   48 = 12 × 4\n   60 = 12 × 5 → EBOB = 12 metredir.\n3) Ağaç sayısı = Çevre / EBOB formülüyle bulunur:\n   Çevre = 2 × (48 + 60) = 2 × 108 = 216 metre\n4) Ağaç Sayısı = 216 / 12 = 18 ağaç gereklidir."
+  },
+  {
+    "id": "mat_04_z_02",
+    "kaynak": "YKS TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Zor",
+    "soru": "Üç otomatik zil sırasıyla 12, 15 ve 18 dakikada bir çalmaktadır.\nBu üç zil ilk kez saat 09.00'da birlikte çaldığına göre, ikinci kez saat kaçta birlikte çalarlar?",
+    "gorsel": null,
+    "siklar": [
+      "11.00",
+      "11.30",
+      "12.00",
+      "12.30",
+      "13.00"
+    ],
+    "cevap": "12.00",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Zillerin birlikte çalma süresi bu sürelerin EKOK'udur (Parçadan bütüne gidiyoruz).\n2) EKOK(12, 15, 18) hesaplayalım:\n   • 12 = 2² × 3\n   • 15 = 3 × 5\n   • 18 = 2 × 3²\n   EKOK = 2² × 3² × 5 = 4 × 9 × 5 = 180 dakika.\n3) 180 dakika = 180 / 60 = 3 saattir.\n4) İlk zil: 09.00'da çaldığına göre, 3 saat sonra: 09.00 + 03.00 = 12.00'de ikinci kez birlikte çalarlar."
+  },
+  {
+    "id": "mat_04_osym_02",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir depoda bulunan 45 kg pirinç, 60 kg bulgur ve 75 kg mercimek hiç artmayacak ve birbirine karışmayacak şekilde eşit hacimli en büyük torbalara doldurulacaktır.\nHer bir torba 50 TL'den satılacağına göre, tüm bakliyatların satışından kaç TL gelir elde edilir?",
+    "gorsel": null,
+    "siklar": [
+      "450",
+      "500",
+      "550",
+      "600",
+      "650"
+    ],
+    "cevap": "600",
+    "aciklama": "⭐ ÖSYM Tarzı Hayat Problemi:\n1) Bütünden parçaya gidildiği için EBOB kullanılır:\n   EBOB(45, 60, 75) = 15 kg'dır (Her torba 15 kg alır).\n2) Torba sayılarını bulalım:\n   • Pirinç: 45 / 15 = 3 torba\n   • Bulgur: 60 / 15 = 4 torba\n   • Mercimek: 75 / 15 = 5 torba\n3) Toplam Torba Sayısı = 3 + 4 + 5 = 12 torba.\n4) Toplam Gelir = 12 torba × 50 TL = 600 TL elde edilir."
+  },
+  {
+    "id": "mat_04_3d_01",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "A = EKOK(3³ · 2⁴, 3² · 2⁵)\nB = EBOB(3⁵ · 2⁷, 2⁴ · 3²)\n\nolduğuna göre, A / B oranı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "6",
+      "8",
+      "12",
+      "24"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Asal çarpanlarına ayrılmış sayılarda:\n   • EKOK bulunurken ortak asal çarpanlardan üssü BÜYÜK olanlar alınır:\n     EKOK = 3³ · 2⁵ = A\n   • EBOB bulunurken ortak asal çarpanlardan üssü KÜÇÜK olanlar alınır:\n     EBOB = 3² · 2⁴ = B\n2) Oranı hesaplayalım:\n   A / B = (3³ · 2⁵) / (3² · 2⁴) = 3^(3-2) · 2^(5-4) = 3¹ · 2¹ = 6 bulunur."
+  },
+  {
+    "id": "mat_04_3d_02",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "c ve d birer pozitif tam sayı olmak üzere,\nA = 5^c · 2²\nB = 5³ · 2^d\nEBOB(A, B) = 100\n\nolduğuna göre, c + d toplamının alabileceği EN KÜÇÜK değer kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 100 sayısını asal çarpanlarına ayıralım:\n   100 = 2² · 5²\n2) EBOB'da ortak asal çarpanların küçük üsleri alınır:\n   • 2'nin üssü: min(2, d) = 2 olmalıdır. Buradan d en az 2 olur.\n   • 5'in üssü: min(c, 3) = 2 olmalıdır. Buradan c = 2 olmak zorundadır.\n3) c + d'nin en küçük değeri = 2 + 2 = 4 bulunur."
+  },
+  {
+    "id": "mat_04_3d_03",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "(m - 4) ve (8 - m) birer pozitif tam sayı olmak üzere,\nEKOK(m - 4, 8 - m)\n\nifadesinin alabileceği FARKLI değerlerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sayılar pozitif tam sayı olduğundan:\n   m - 4 > 0 => m > 4\n   8 - m > 0 => m < 8\n2) m'nin alabileceği tam sayı değerleri: 5, 6, 7'dir.\n3) Bu değerleri tek tek deneyelim:\n   • m = 5 için: EKOK(1, 3) = 3\n   • m = 6 için: EKOK(2, 2) = 2\n   • m = 7 için: EKOK(3, 1) = 3\n4) Alınan farklı EKOK değerleri 2 ve 3'tür.\n   Toplam = 2 + 3 = 5 bulunur."
+  },
+  {
+    "id": "mat_04_3d_04",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "x, 100'den küçük bir çift sayma sayısı olmak üzere,\nEBOB(x, 35) = 7\n\nolduğuna göre, bu koşulları sağlayan kaç farklı x değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "10",
+      "9",
+      "8",
+      "7",
+      "6"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 35 = 5 · 7'dir. EBOB(x, 35) = 7 olduğuna göre:\n   • x, 7'nin katıdır.\n   • x, 5'in katı DEĞİLDİR (yoksa EBOB 35 olurdu).\n2) x çift sayı olduğundan 2'nin de katıdır. Yani x, EKOK(2, 7) = 14'ün katıdır.\n3) 100'den küçük 14'ün pozitif katları:\n   14 · 1 = 14\n   14 · 2 = 28\n   14 · 3 = 42\n   14 · 4 = 56\n   14 · 5 = 70 (5'in katı olduğu için elenir!)\n   14 · 6 = 84\n   14 · 7 = 98\n4) Geçerli x değerleri: 14, 28, 42, 56, 84, 98 olmak üzere 6 tanedir."
+  },
+  {
+    "id": "mat_04_3d_05",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "a ve b pozitif tam sayılarının ortak bölenlerinin en büyüğü, ortak katlarının en küçüğüne eşittir.\n7a + 5b = 72\n\nolduğuna göre, a · (a + b) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "120",
+      "96",
+      "72",
+      "48",
+      "36"
+    ],
+    "cevap": "72",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önemli Kural: İki pozitif tam sayının EBOB'u ile EKOK'u birbirine eşitse, bu sayılar birbirine eşittir (a = b).\n2) a = b olduğuna göre verilen eşitlikte yerine yazalım:\n   7a + 5a = 72\n   12a = 72 => a = 6, b = 6\n3) Sorulan ifade:\n   a · (a + b) = 6 · (6 + 6) = 6 · 12 = 72 bulunur."
+  },
+  {
+    "id": "mat_04_3d_06",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Zor",
+    "soru": "a ve b pozitif tam sayılar olmak üzere,\nKLM = 5a + 3 = 7b + 5\n\neşitliğini sağlayan üç basamaklı EN KÜÇÜK KLM sayısı için a + b toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "34",
+      "35",
+      "36",
+      "37",
+      "38"
+    ],
+    "cevap": "34",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kalanları inceleyelim:\n   5 - 3 = 2 ve 7 - 5 = 2. Her iki tarafa da 2 eksik kalmıştır.\n2) Eşitliğin her yanına 2 ekleyelim:\n   KLM + 2 = 5a + 5 = 7b + 7\n   KLM + 2 = 5(a + 1) = 7(b + 1)\n3) Buradan KLM + 2 sayısı hem 5'in hem 7'nin katı yani EKOK(5, 7) = 35'in katıdır.\n4) KLM'nin en küçük 3 basamaklı sayı olması için:\n   35 · 3 = 105 => KLM + 2 = 105 => KLM = 103 olur.\n5) a ve b'yi bulalım:\n   5a + 3 = 103 => 5a = 100 => a = 20\n   7b + 5 = 103 => 7b = 98 => b = 14\n6) a + b = 20 + 14 = 34 bulunur."
+  },
+  {
+    "id": "mat_04_3d_07",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Zor",
+    "soru": "abc, rakamları farklı üç basamaklı bir doğal sayıdır.\n(abc / 30) + (abc / 24)\n\ntoplamının alabileceği EN KÜÇÜK tam sayı değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "12"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bu iki kesrin toplamının tam sayı olabilmesi için abc sayısı paydaların ekokuna (veya kesirler ayrı tam sayı ise 30 ve 24'e) bölünmelidir:\n   Paydaları eşitleyelim (120'de):\n   (4·abc + 5·abc) / 120 = 9·abc / 120 = 3·abc / 40\n   3 ile 40 aralarında asal olduğundan abc, 40'ın katı olmalıdır. Soruda her iki işlem de bölme olarak ayrı tanımlandığında abc hem 30'a hem 24'e tam bölünür: EKOK(30, 24) = 120'dir.\n2) abc sayısı 120'nin katı olmalıdır (abc = 120k).\n3) Rakamları farklı üç basamaklı en küçük sayı:\n   k = 1 için abc = 120 (Rakamları: 1, 2, 0 birbirinden farklıdır, şart sağlanır).\n4) Toplamı hesaplayalım:\n   120 / 30 + 120 / 24 = 4 + 5 = 9 bulunur."
+  },
+  {
+    "id": "mat_04_3d_08",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a ve b birbirinden farklı pozitif tam sayılar olmak üzere,\nEKOK(a, b) bir ASAL sayıya eşittir.\n\nBuna göre,\nI. a ve b aralarında asal sayılardır.\nII. a + b toplamı bir tek sayıdır.\nIII. a · b çarpımı bir tek sayıdır.\n\nifadelerinden hangileri HER ZAMAN doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "cevap": "Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) EKOK(a, b) = p (p asal sayı) olsun.\n   a ve b pozitif bölenleri olduğu için a ve b sayıları p'nin pozitif bölenleridir.\n2) Asal bir p sayısının pozitif bölenleri sadece 1 ve p'dir.\n   a ve b birbirinden farklı dendiği için sayılardan biri kesinlikle 1, diğeri ise p'dir.\n3) Öncülleri değerlendirelim:\n   • I. 1 ile bütün pozitif tam sayılar aralarında asaldır. Dolayısıyla 1 ile p aralarında asaldır. (HER ZAMAN DOĞRU)\n   • II. p = 3 asal sayısı için 1 + 3 = 4 (çifttir). Her zaman tek değildir.\n   • III. p = 2 asal sayısı için 1 · 2 = 2 (çifttir). Her zaman tek değildir.\n4) Doğru cevap Yalnız I'dir."
+  },
+  {
+    "id": "mat_04_ori_01",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "x ve y birer doğal sayıdır.\nx / y = 2 / 5\nEBOB(x, y) + EKOK(x, y) = 143\n\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "24",
+      "26",
+      "28",
+      "30",
+      "32"
+    ],
+    "cevap": "26",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Orandan yola çıkarak sayılara kat verelim:\n   x = 2k ve y = 5k olsun (k bir doğal sayı).\n2) 2 ve 5 aralarında asal olduğundan:\n   • EBOB(2k, 5k) = k\n   • EKOK(2k, 5k) = 2 · 5 · k = 10k\n3) Verilen toplamı yazalım:\n   EBOB + EKOK = k + 10k = 11k = 143\n   k = 143 / 11 = 13\n4) x değeri sorulmaktadır:\n   x = 2k = 2 · 13 = 26 bulunur."
+  },
+  {
+    "id": "mat_04_ori_02",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "x ve y birer doğal sayı olmak üzere,\nEBOB(6, x) = y\nEKOK(6, x) = 48 / y\n\nolduğuna göre, x + y toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "cevap": "10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çok önemli EBOB-EKOK kuralı:\n   İki sayının çarpımı, bu sayıların EBOB'u ile EKOK'unun çarpımına eşittir!\n   a · b = EBOB(a, b) · EKOK(a, b)\n2) Verilenleri formüle yerleştirelim:\n   6 · x = y · (48 / y)\n   6 · x = 48\n   x = 8\n3) x = 8 ise y = EBOB(6, 8) = 2'dir.\n4) x + y = 8 + 2 = 10 bulunur."
+  },
+  {
+    "id": "mat_04_ori_03",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "Aylin tokalarını üçer üçer gruplarsa 2 tokası, dörder dörder gruplarsa 1 tokası artıyor.\n\nAylin'in toka sayısı 38'den fazla olduğuna göre, toka sayısı EN AZ kaç olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "40",
+      "41",
+      "46",
+      "48",
+      "50"
+    ],
+    "cevap": "41",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toka sayısına T diyelim:\n   T = 3a + 2 = 4b + 1\n2) Her tarafa öyle bir sayı ekleyelim ki 3 ve 4 parantezine alınabilsin:\n   Her tarafa 7 eklersek:\n   T + 7 = 3a + 9 = 3(a + 3)\n   T + 7 = 4b + 8 = 4(b + 2)\n3) Demek ki (T + 7) sayısı hem 3'ün hem 4'ün katıdır, yani EKOK(3, 4) = 12'nin katıdır:\n   T + 7 = 12k  =>  T = 12k - 7\n4) T > 38 olması isteniyor:\n   • k = 3 için: T = 36 - 7 = 29 (38'den küçük)\n   • k = 4 için: T = 48 - 7 = 41 (38'den büyük ve en azdır).\n5) Kontrol: 41 = 3 · 13 + 2 (kalan 2), 41 = 4 · 10 + 1 (kalan 1). Doğru cevap 41'dir."
+  },
+  {
+    "id": "mat_04_ori_04",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "4, 5 ve 7 sayılarına bölündüğünde 3 kalanını veren üç basamaklı EN BÜYÜK doğal sayı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "963",
+      "964",
+      "976",
+      "983",
+      "993"
+    ],
+    "cevap": "983",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aradığımız sayı A olsun:\n   A = 4x + 3 = 5y + 3 = 7z + 3\n2) Her taraftan kalan olan 3'ü çıkarırsak:\n   A - 3 sayısı hem 4'e, hem 5'e, hem de 7'ye tam bölünür.\n3) EKOK(4, 5, 7) hesaplayalım:\n   Bu sayılar aralarında asal olduğundan:\n   EKOK(4, 5, 7) = 4 · 5 · 7 = 140'tır.\n4) A - 3 = 140k olmalıdır. A = 140k + 3\n5) Üç basamaklı en büyük sayı için k'ya değer verelim:\n   k = 7 için: 140 · 7 = 980\n   A = 980 + 3 = 983 bulunur."
+  },
+  {
+    "id": "mat_04_3d_009",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "EKOK(3³ · 2⁴, 3² · 2⁵) = A\nEBOB(3⁵ · 2⁷, 2⁴ · 3²) = B\nolduğuna göre, A/B oranı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "6",
+      "8",
+      "12",
+      "24"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Asal çarpanlarının çarpımı biçiminde verilen iki sayının EKOK'u bulunurken ortak asal tabanlardan üssü büyük olanlar alınır:\nA = EKOK(3³ · 2⁴, 3² · 2⁵) = 3³ · 2⁵\n2) EBOB bulunurken ortak asal tabanlardan üssü küçük olanlar alınır:\nB = EBOB(3⁵ · 2⁷, 2⁴ · 3²) = 3² · 2⁴\n3) İstenen A/B oranını hesaplayalım:\nA/B = (3³ · 2⁵)/(3² · 2⁴) = 3^(3 - 2) · 2^(5 - 4) = 3¹ · 2¹ = 6 bulunur."
+  },
+  {
+    "id": "mat_04_3d_010",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "c ve d birer pozitif tam sayı olmak üzere,\nA = 5ᶜ · 2²\nB = 5³ · 2ᵈ\nEBOB(A, B) = 100\nolduğuna göre, c + d toplamının alabileceği en küçük değer kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Öncelikle 100 sayısını asal çarpanlarına ayıralım: 100 = 5² · 2².\n2) A = 5ᶜ · 2² ve B = 5³ · 2ᵈ sayılarının EBOB'u, ortak asal tabanların küçük üsleri alınarak bulunur:\nEBOB(A, B) = 5^(min(c, 3)) · 2^(min(2, d)) = 5² · 2².\n3) Üsleri eşitlediğimizde:\n- min(c, 3) = 2 olduğundan c = 2 olmalıdır.\n- min(2, d) = 2 olduğundan d ≥ 2 olmalıdır.\n4) c + d toplamının en küçük değerini alabilmesi için d en küçük 2 seçilir. Buradan c + d = 2 + 2 = 4 bulunur."
+  },
+  {
+    "id": "mat_04_3d_011",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "(m - 4) ve (8 - m) birer pozitif tam sayı olmak üzere,\nEKOK(m - 4, 8 - m)\nifadesinin alabileceği farklı değerlerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (m - 4) ve (8 - m) ifadeleri birer pozitif tam sayı olduğundan m bir tam sayı olmalı ve her iki ifade de en az 1 değerini almalıdır:\n- m - 4 ≥ 1 => m ≥ 5\n- 8 - m ≥ 1 => m ≤ 7\n2) Bu aralığa göre m yalnızca 5, 6 ve 7 değerlerini alabilir. Her bir değer için EKOK hesaplayalım:\n- m = 5 için: EKOK(5 - 4, 8 - 5) = EKOK(1, 3) = 3\n- m = 6 için: EKOK(6 - 4, 8 - 6) = EKOK(2, 2) = 2\n- m = 7 için: EKOK(7 - 4, 8 - 7) = EKOK(3, 1) = 3\n3) İfadenin alabileceği farklı değerler 2 ve 3'tür. Bunların toplamı 2 + 3 = 5 olur."
+  },
+  {
+    "id": "mat_04_3d_012",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "a ve b pozitif tam sayılardır.\n\nEKOK(a, b) = 30\n\nolduğuna göre, a + b toplamı en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "cevap": "11",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) EKOK(a, b) = 30 olduğuna göre a ve b sayıları 30'un pozitif bölenleridir.\n2) a + b toplamını en küçük yapmak için a ve b sayılarını aralarında asal ve birbirine en yakın olacak şekilde seçmeliyiz.\n3) 30 = 2 · 3 · 5 olduğundan aralarında asal (a, b) çarpan çiftleri (1, 30), (2, 15), (3, 10) ve (5, 6)'dır.\n4) Bu çiftler arasında toplamı en küçük olan (5, 6) çiftidir: 5 + 6 = 11. (Ortak bölen 1'den büyük seçilirse en küçük toplam 6 + 10 = 16 olur.)\nDoğru cevap 11 (C seçeneği) olur."
+  },
+  {
+    "id": "mat_04_3d_013",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "a ve b pozitif tam sayılarının en büyük ortak böleni 6'dır.\n\na/b = 13/11\n\nolduğuna göre, a + 2b toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "108",
+      "144",
+      "180",
+      "210",
+      "240"
+    ],
+    "cevap": "210",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a/b = 13/11 ve 13 ile 11 aralarında asal olduğundan, k pozitif tam sayı olmak üzere a = 13k ve b = 11k yazabiliriz.\n2) Bu durumda EBOB(a, b) = EBOB(13k, 11k) = k · EBOB(13, 11) = k · 1 = k olur.\n3) Soruda en büyük ortak bölen 6 olarak verildiğinden k = 6 bulunur.\n4) Buradan a = 13 · 6 = 78 ve b = 11 · 6 = 66 elde edilir.\n5) İstenen ifade: a + 2b = 78 + 2 · 66 = 78 + 132 = 210 olur.\nDoğru cevap 210 (D seçeneği) olur."
+  },
+  {
+    "id": "mat_04_3d_014",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "a ve b aralarında asal sayılardır.\n\nEKOK(a, b) = 120\n25/b + 19 = a\n\nolduğuna göre, a + b toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "25",
+      "27",
+      "29",
+      "31",
+      "33"
+    ],
+    "cevap": "29",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a ve b aralarında asal sayılar olduğundan EKOK(a, b) = a · b = 120 olur.\n2) Verilen 25/b + 19 = a denkleminin her iki tarafını b ile çarpalım: 25 + 19b = a · b.\n3) a · b = 120 değerini yerine yazarsak 25 + 19b = 120 => 19b = 95 => b = 5 bulunur.\n4) a · 5 = 120 olduğundan a = 24 olur. (Kontrol: 24 ile 5 aralarında asaldır ve 25/5 + 19 = 24 sağlanır.)\n5) Buna göre a + b = 24 + 5 = 29 olur.\nDoğru cevap 29 (C seçeneği) olur."
+  },
+  {
+    "id": "mat_04_3d_015",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "a ve b sayma sayılarının en büyük ortak böleni 4'tür.\n\na · b = 192\n\nolduğuna göre, a + b toplamı en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "cevap": "28",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) EBOB(a, b) = 4 olduğuna göre, x ve y aralarında asal sayma sayıları olmak üzere a = 4x ve b = 4y yazılabilir.\n2) a · b = 192 eşitliğinde yerine yazalım: (4x) · (4y) = 192 => 16 · x · y = 192 => x · y = 12.\n3) Aralarında asal olacak şekilde çarpımları 12 olan pozitif tam sayı çiftleri (1, 12) ve (3, 4)'tür. ((2, 6) aralarında asal değildir.)\n4) a + b = 4(x + y) toplamının en az olması için x + y en küçük seçilmelidir: x = 3, y = 4 için a + b = 4 · (3 + 4) = 28 olur.\nDoğru cevap 28 (B seçeneği) olur."
+  },
+  {
+    "id": "mat_04_3d_016",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "Bir A doğal sayısı ile ilgili aşağıdaki bilgiler veriliyor.\n\n• A sayısının 12 tane pozitif tam böleni vardır.\n• EBOB(16, A) = 4 ve EBOB(81, A) = 27'dir.\n\nBuna göre, A sayısının rakamları toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "4"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) EBOB(16, A) = EBOB(2⁴, A) = 4 = 2² olduğundan A sayısının asal çarpanlarına ayrılışında 2 çarpanının üssü tam olarak 2'dir (yani A = 2² · ...).\n2) EBOB(81, A) = EBOB(3⁴, A) = 27 = 3³ olduğundan A sayısının asal çarpanlarına ayrılışında 3 çarpanının üssü tam olarak 3'tür (yani A = ... · 3³).\n3) Dolayısıyla 2 ve 3 ile aralarında asal bir k pozitif tam sayısı için A = 2² · 3³ · k biçimindedir.\n4) A sayısının pozitif tam bölen sayısı 12 verilmiştir. k = 1 için pozitif bölen sayısı (2 + 1) · (3 + 1) = 3 · 4 = 12 olur. (k > 1 olsaydı bölen sayısı en az 12 · 2 = 24 olurdu.)\n5) Bu nedenle k = 1 ve A = 2² · 3³ = 4 · 27 = 108'dir.\n6) A sayısının rakamları toplamı: 1 + 0 + 8 = 9 olur.\nDoğru cevap 9 (C seçeneği) olur."
+  },
+  {
+    "id": "mat_04_3d_017",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Zor",
+    "soru": "a pozitif tam sayıdır.\n\nEKOK(7, a) = EBOB(140, a)\n\nkoşulunu sağlayan kaç farklı a değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a sayısı EKOK(7, a)'yı tam böler ve verilen eşitlikten EKOK(7, a) = EBOB(140, a)'dır.\n2) EBOB(140, a) sayısı 140'ı tam böldüğü için a sayısı da 140'ın bir pozitif böleni olmak zorundadır.\n3) a sayısı 140'ı tam böldüğüne göre EBOB(140, a) = a olur.\n4) Eşitlik EKOK(7, a) = a şekline dönüşür; bu durum ancak a sayısının 7'nin bir katı olmasıyla mümkündür.\n5) O hâlde a, 140'ın 7 ile bölünebilen pozitif tam bölenleridir. 140 = 7 · 20 olduğundan a = 7k biçiminde yazılır ve k, 20'nin pozitif bölenlerinden biri olmalıdır.\n6) 20 = 2² · 5¹ sayısının pozitif bölen sayısı (2 + 1) · (1 + 1) = 3 · 2 = 6'dır. Yani 6 farklı a değeri (7, 14, 28, 35, 70, 140) vardır.\nDoğru cevap 6 (C seçeneği) olur."
+  },
+  {
+    "id": "mat_04_3d_018",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Asya ve Eylül arasında bir sayı oyunu şöyle oynanıyor:\n\n• Asya aklından 700 ile 800 arasında bir sayı tutuyor.\n• Tuttuğu sayının 10'a, 12'ye ve 18'e bölünmesinden elde edilen kalanları sırasıyla Eylül'e söylüyor.\n• Eylül'de Asya'nın aklından tuttuğu sayıyı buluyor.\n\nAsya, Eylül'e kalan olarak sırasıyla 3, 5 ve 11 sayılarını söylediğinde aklından tuttuğu sayının rakamları toplamı kaç olurdu?",
+    "gorsel": null,
+    "siklar": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "cevap": "11",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Asya'nın tuttuğu sayıya x diyelim (700 < x < 800).\n2) x sayısının 10'a bölümünden kalan 3, 12'ye bölümünden kalan 5 ve 18'e bölümünden kalan 11'dir. Bölenlerle kalanlar arasındaki farka bakarsak: 10 - 3 = 7, 12 - 5 = 7, 18 - 11 = 7'dir.\n3) Bu durumda x + 7 sayısı 10, 12 ve 18 sayılarına tam bölünür.\n4) EKOK(10, 12, 18) hesaplayalım: 10 = 2 · 5, 12 = 2² · 3, 18 = 2 · 3² olduğundan EKOK(10, 12, 18) = 2² · 3² · 5 = 180'dir.\n5) k pozitif tam sayı olmak üzere x + 7 = 180k => x = 180k - 7 olur.\n6) 700 < x < 800 aralığında k = 4 için x = 180 · 4 - 7 = 720 - 7 = 713 bulunur.\n7) 713 sayısının rakamları toplamı: 7 + 1 + 3 = 11 olur.\nDoğru cevap 11 (D seçeneği) olur."
+  },
+  {
+    "id": "mat_04_3d_019",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "a ve b pozitif tam sayılardır.\n\n• A = 5ᵃ · 7⁴\n• B = 5⁶ · 7ᵇ\n• EKOK(A, B) = 5⁶ · 7⁴\n\nolduğuna göre, kaç farklı (a, b) sıralı ikilisi vardır?",
+    "gorsel": null,
+    "siklar": [
+      "36",
+      "30",
+      "24",
+      "21",
+      "18"
+    ],
+    "cevap": "24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki sayının asal çarpanlarına ayrılmış biçiminden EKOK hesaplanırken ortak asal çarpanlardan üssü büyük olanlar alınır.\n2) EKOK(5ᵃ · 7⁴, 5⁶ · 7ᵇ) = 5⁶ · 7⁴ olduğundan:\n   • 5 tabanındaki üsler için maks(a, 6) = 6 olmalıdır; yani a ≤ 6 olur.\n   • 7 tabanındaki üsler için maks(4, b) = 4 olmalıdır; yani b ≤ 4 olur.\n3) a ve b pozitif tam sayılar olduğu için:\n   • a ∈ {1, 2, 3, 4, 5, 6} -> 6 farklı değer alabilir.\n   • b ∈ {1, 2, 3, 4} -> 4 farklı değer alabilir.\n4) Toplam (a, b) sıralı ikilisi sayısı 6 · 4 = 24 olur.\nDoğru cevap 24 (C seçeneği) olur."
+  },
+  {
+    "id": "mat_04_3d_020",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "EBOB(n, 12) = 3\nEKOK(n, 12) = 108\nolduğuna göre, n kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "18",
+      "21",
+      "24",
+      "27",
+      "36"
+    ],
+    "cevap": "27",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki pozitif tam sayının EBOB'u ile EKOK'unun çarpımı, bu iki sayının çarpımına eşittir: EBOB(n, 12) · EKOK(n, 12) = n · 12.\n2) Verilen değerleri yerine yazalım: 3 · 108 = 12 · n.\n3) 324 = 12 · n olduğundan her iki tarafı 12'ye bölersek n = 324 / 12 = 27 bulunur.\n4) Sağlama: EBOB(27, 12) = 3 ve EKOK(27, 12) = 108 olduğundan sonuç doğrudur. Cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_04_3d_021",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "x = 6! + 7!\ny = 7! + 8!\nolduğuna göre, EKOK(x, y) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "7!",
+      "5 · 7!",
+      "8!",
+      "9!",
+      "10!"
+    ],
+    "cevap": "9!",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce x ve y ifadelerini en küçük faktöriyelin parantezine alarak sadeleştirelim:\n   x = 6! + 7! = 6! + 7 · 6! = 6! · (1 + 7) = 8 · 6!\n2) Aynı şekilde y ifadesini yazalım:\n   y = 7! + 8! = 7! + 8 · 7! = 7! · (1 + 8) = 9 · 7! = 9 · 7 · 6! = 63 · 6!\n3) EKOK(x, y) = EKOK(8 · 6!, 63 · 6!) = 6! · EKOK(8, 63) olur.\n4) 8 ve 63 sayıları aralarında asal olduğu için EKOK(8, 63) = 8 · 63 = 8 · 7 · 9 olur.\n5) Buradan EKOK(x, y) = 9 · 8 · 7 · 6! = 9! olarak bulunur. Cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_04_3d_022",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "Doğal sayılarda \"▲\" ve \"●\" işlemleri\nx ▲ y = EBOB(x, y)\nx ● y = EKOK(x, y)\nolarak tanımlanıyor.\nA = 2 ▲ 4 ▲ 6 ▲ 8 ▲ 10 ▲ 12 ▲ 14\nB = 2 ● 3 ● 6 ● 24\nolduğuna göre, A + B toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "20",
+      "22",
+      "24",
+      "26",
+      "28"
+    ],
+    "cevap": "26",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) \"▲\" işlemi sayıların EBOB'unu, \"●\" işlemi ise sayıların EKOK'unu vermektedir.\n2) A = EBOB(2, 4, 6, 8, 10, 12, 14) ifadesinde tüm sayılar 2'nin katı olup en küçük sayı 2 olduğu için ortak bölenlerin en büyüğü A = 2 olur.\n3) B = EKOK(2, 3, 6, 24) ifadesinde 2, 3 ve 6 sayılarının her biri 24'ü tam böldüğü için en küçük ortak kat B = 24 olur.\n4) Buna göre A + B = 2 + 24 = 26 bulunur. Cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_04_3d_023",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "a ve b pozitif tam sayılardır.\n• (a + 5)/(b + 6) = 5/6\n• 2 · EBOB(a, b) + EKOK(a, b) = 96\nolduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "10",
+      "12",
+      "15",
+      "18",
+      "24"
+    ],
+    "cevap": "15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk eşitlikte içler dışlar çarpımı yapalım: 6 · (a + 5) = 5 · (b + 6) ⇒ 6a + 30 = 5b + 30 ⇒ 6a = 5b.\n2) a ve b pozitif tam sayılar ve 5 ile 6 aralarında asal olduğundan k pozitif tam sayı olmak üzere a = 5k ve b = 6k yazabiliriz.\n3) Bu durumda EBOB(5k, 6k) = k ve EKOK(5k, 6k) = 30k olur.\n4) İkinci denklemde yerine koyalım: 2 · k + 30k = 96 ⇒ 32k = 96 ⇒ k = 3 bulunur.\n5) Buradan a = 5k = 5 · 3 = 15 elde edilir. Cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_04_3d_024",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "a, b, c ve d pozitif tam sayılar ve\nEBOB(a, b) = 12\nEBOB(c, d) = 18\nolmak üzere,\nI. a · c çarpımı 36 ile tam bölünür.\nII. a² + b² toplamı 16 ile tam bölünür.\nIII. a² · d çarpımı 81 ile tam bölünür.\nifadelerinden hangileri daima doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) EBOB(a, b) = 12 olduğundan a = 12k ve b = 12m yazabiliriz (k, m pozitif tam sayılar ve EBOB(k, m) = 1).\n2) EBOB(c, d) = 18 olduğundan c = 18n ve d = 18p yazabiliriz (n, p pozitif tam sayılar ve EBOB(n, p) = 1).\n3) I. öncül: a · c = (12k) · (18n) = 216 · k · n = 36 · (6kn). Bu ifade 36'nın tam katı olduğu için daima doğrudur.\n4) II. öncül: a² + b² = (12k)² + (12m)² = 144 · (k² + m²) = 16 · 9 · (k² + m²). 144 sayısı 16'ya tam bölündüğü için toplam 16 ile daima tam bölünür.\n5) III. öncül: a² · d = (12k)² · (18p) = 144k² · 18p = (16 · 9) · (2 · 9) · k²p = 81 · 32 · k²p. 81'in tam katı olduğu için 81 ile daima tam bölünür.\n6) Dolayısıyla I, II ve III ifadelerinin tamamı daima doğrudur. Cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_04_3d_025",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Zor",
+    "soru": "m bir pozitif tam sayı olmak üzere,\nEKOK(13, m) - EBOB(13, m)\nifadesinin sonucu aşağıdakilerden hangisi olamaz?",
+    "gorsel": null,
+    "siklar": [
+      "25",
+      "38",
+      "51",
+      "57",
+      "64"
+    ],
+    "cevap": "57",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 13 asal bir sayı olduğu için m pozitif tam sayısına göre iki durum vardır:\n   - 1. Durum: m, 13'ün katı değilse EBOB(13, m) = 1 ve EKOK(13, m) = 13m olur. Bu durumda ifade 13m - 1 biçimindedir.\n   - 2. Durum: m, 13'ün katı ise (m = 13k, k ≥ 1) EBOB(13, m) = 13 ve EKOK(13, m) = 13k olur. Bu durumda ifade 13k - 13 = 13(k - 1) biçiminde 13'ün bir katı olur.\n2) Seçenekleri inceleyelim (hiçbiri 13'ün katı olmadığından 13m - 1 formuna, yani 1 fazlasının 13'e bölünüp bölünmediğine bakalım):\n   - A) 25 + 1 = 26 = 13 · 2 (m = 2 için elde edilir)\n   - B) 38 + 1 = 39 = 13 · 3 (m = 3 için elde edilir)\n   - C) 51 + 1 = 52 = 13 · 4 (m = 4 için elde edilir)\n   - D) 57 + 1 = 58 (13'e tam bölünmez)\n   - E) 64 + 1 = 65 = 13 · 5 (m = 5 için elde edilir)\n3) 57 sayısı ne 13'ün katı ne de 13m - 1 biçimindedir; dolayısıyla sonuç 57 olamaz. Cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_04_3d_026",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "İçlerinde 100 kg buğday, 120 kg şeker ve 140 kg un bulunan üç depodaki malzemeler birbirine karıştırılmamak ve hiç artmamak koşuluyla eşit ağırlıklı torbalara doldurulacaktır.\n\nBuna göre, en az kaç torbaya ihtiyaç vardır?",
+    "gorsel": null,
+    "siklar": [
+      "10",
+      "12",
+      "15",
+      "18",
+      "21"
+    ],
+    "cevap": "18",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Torba sayısının en az olması için her bir torbanın ağırlığı en büyük olmalıdır. Malzemeler karıştırılmadan ve artmadan eşit ağırlıklı torbalara bölüneceğinden torba ağırlığı 100, 120 ve 140 sayılarının en büyük ortak böleni olmalıdır.\n2) EBOB(100, 120, 140) = 20 kg bulunur.\n3) Gerekli torba sayısı:\n   - Buğday: 100 / 20 = 5 torba\n   - Şeker: 120 / 20 = 6 torba\n   - Un: 140 / 20 = 7 torba\n4) Toplam torba sayısı = 5 + 6 + 7 = 18 olur. Doğru seçenek D'dir."
+  },
+  {
+    "id": "mat_04_3d_027",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "Elinde 1003 tane bilye bulunan bir çocuğa en az kaç bilye verilmeli ki bilye sayısı 6, 8 ve 10 ile tam bölünsün?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "47",
+      "67",
+      "77",
+      "197"
+    ],
+    "cevap": "77",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bilye sayısının 6, 8 ve 10 ile tam bölünebilmesi için bu sayıların en küçük ortak katının bir katı olması gerekir.\n2) 6 = 2 · 3, 8 = 2³, 10 = 2 · 5 olduğundan EKOK(6, 8, 10) = 2³ · 3 · 5 = 120 bulunur.\n3) 1003'ten büyük veya eşit olan en küçük 120 katını bulalım: 120 · 8 = 960 ve 120 · 9 = 1080.\n4) Çocuğa verilmesi gereken en az bilye sayısı = 1080 - 1003 = 77 olur. Doğru seçenek D'dir."
+  },
+  {
+    "id": "mat_04_3d_028",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "Boyutları 120 metre, 90 metre ve 105 metre olan dikdörtgenler prizması biçimindeki bir depoya küp biçiminde eş kutular depoda boş yer kalmayacak biçimde yerleştiriliyor.\n\nBuna göre, depoya en az kaç kutu yerleştirilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "256",
+      "313",
+      "336",
+      "342",
+      "356"
+    ],
+    "cevap": "336",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kutu sayısının en az olması için küp biçimindeki eş kutuların bir ayrıt uzunluğu en büyük seçilmelidir.\n2) Kutunun bir ayrıtı 120, 90 ve 105 sayılarının en büyük ortak bölenidir: EBOB(120, 90, 105) = 15 m.\n3) Her boyuta sığacak kutu adedi:\n   - 120 / 15 = 8\n   - 90 / 15 = 6\n   - 105 / 15 = 7\n4) Toplam kutu sayısı = 8 · 6 · 7 = 336 olur. Doğru seçenek C'dir."
+  },
+  {
+    "id": "mat_04_3d_029",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "10 metre eninde ve 14 metre boyunda bir dikdörtgen karton parçası kesilerek kare parçalar elde edilmek isteniyor.\n\nBuna göre, en az kaç tane karton parçası elde edilir?",
+    "gorsel": null,
+    "siklar": [
+      "5",
+      "7",
+      "9",
+      "10",
+      "12"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Soruda kare parçaların eş olması şartı verilmediğinden en az parça sayısını elde etmek için her adımda dikdörtgenden kesilebilecek en büyük kare kesilir.\n2) 10 m × 14 m boyutundaki kartondan 10 m × 10 m boyutunda 1 kare kesilir; geriye 10 m × 4 m boyutunda dikdörtgen kalır.\n3) 10 m × 4 m dikdörtgenden 4 m × 4 m boyutunda 2 kare kesilir; geriye 2 m × 4 m boyutunda dikdörtgen kalır.\n4) 2 m × 4 m dikdörtgenden 2 m × 2 m boyutunda 2 kare kesilir ve hiç parça artmaz.\n5) Toplam kare parça sayısı = 1 + 2 + 2 = 5 olur. Doğru seçenek A'dır."
+  },
+  {
+    "id": "mat_04_3d_030",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "Bir sınıftaki öğrenciler sıralara dörderli, beşerli ve altışarlı oturduklarında her seferinde 3 öğrenci ayakta kalıyor.\n\nBu sınıftaki öğrenci sayısı 127'den fazla olduğuna göre, sınıftaki öğrenci sayısı en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "129",
+      "133",
+      "153",
+      "183",
+      "193"
+    ],
+    "cevap": "183",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sınıftaki öğrenci sayısına S diyelim. Öğrenciler 4'erli, 5'erli ve 6'şarlı oturduğunda her seferinde 3 öğrenci ayakta kaldığından S - 3 sayısı 4, 5 ve 6 ile tam bölünür.\n2) EKOK(4, 5, 6) = 60 olduğundan k pozitif tam sayı olmak üzere S - 3 = 60k, yani S = 60k + 3 yazılır.\n3) S > 127 koşulunu sağlayan en küçük değer için k = 3 alınır: S = 60 · 3 + 3 = 183 olur (k = 2 için 123 elde edilir ve 127'den büyük değildir). Doğru seçenek D'dir."
+  },
+  {
+    "id": "mat_04_3d_031",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "5 günde bir nöbet tutan asker, 3. nöbetini salı günü tuttuğuna göre, 15. nöbetini hangi gün tutar?",
+    "gorsel": null,
+    "siklar": [
+      "Salı",
+      "Çarşamba",
+      "Perşembe",
+      "Cuma",
+      "Cumartesi"
+    ],
+    "cevap": "Cumartesi",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 3. nöbetten 15. nöbete kadar geçen nöbet aralığı sayısı 15 - 3 = 12'dir.\n2) Asker 5 günde bir nöbet tuttuğu için aradan geçen toplam süre 12 · 5 = 60 gündür.\n3) Haftalar 7 günde bir tekrar ettiğinden 60'ın 7 ile bölümünden kalan bulunur: 60 = 7 · 8 + 4, yani kalan 4'tür.\n4) Salı gününden 4 gün ileri gidildiğinde: Çarşamba (1), Perşembe (2), Cuma (3), Cumartesi (4) elde edilir. Doğru seçenek E'dir."
+  },
+  {
+    "id": "mat_04_3d_032",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "Uzunlukları 48 cm, 45 cm ve 12 cm olan üç tahtanın her biri ayrı ayrı kesilerek eşit uzunlukta parçalara bölünecektir.\n\nTahtaların her bir kesim işlemi 6 saniye sürdüğüne göre, bu iş en az kaç saniyede yapılır?",
+    "gorsel": null,
+    "siklar": [
+      "72",
+      "108",
+      "144",
+      "192",
+      "216"
+    ],
+    "cevap": "192",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İşin en az sürede bitmesi için kesim sayısı en az, dolayısıyla eşit parçaların uzunluğu en büyük olmalıdır.\n2) Parça uzunluğu = EBOB(48, 45, 12) = 3 cm olur.\n3) Bir tahtayı n parçaya ayırmak için n - 1 kesim yapılır:\n   - 48 cm tahta: 48 / 3 = 16 parça -> 16 - 1 = 15 kesim\n   - 45 cm tahta: 45 / 3 = 15 parça -> 15 - 1 = 14 kesim\n   - 12 cm tahta: 12 / 3 = 4 parça -> 4 - 1 = 3 kesim\n4) Toplam kesim sayısı = 15 + 14 + 3 = 32 kesimdir.\n5) Her kesim 6 saniye sürdüğünden toplam süre = 32 · 6 = 192 saniye olur. Doğru seçenek D'dir."
+  },
+  {
+    "id": "mat_04_3d_033",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "Arzu'nun elinde ebatları 4 cm, 6 cm ve 16 cm olan dikdörtgenler prizması biçimindeki kutulardan 200 tane vardır.\n\nBuna göre, Arzu'nun elinde bu kutulardan en az kaç tane daha olursa bir küp oluşturabilir?",
+    "gorsel": null,
+    "siklar": [
+      "86",
+      "87",
+      "88",
+      "96",
+      "112"
+    ],
+    "cevap": "88",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Oluşturulacak en küçük küpün bir ayrıtı, kutuların ayrıt uzunluklarının en küçük ortak katıdır.\n2) 4 = 2², 6 = 2 · 3, 16 = 2⁴ olduğundan EKOK(4, 6, 16) = 2⁴ · 3 = 48 cm bulunur.\n3) Bu küpü oluşturmak için gereken toplam kutu sayısı = (48 / 4) · (48 / 6) · (48 / 16) = 12 · 8 · 3 = 288 tanedir.\n4) Arzu'nun elinde 200 kutu olduğundan en az 288 - 200 = 88 kutu daha gerekir. Doğru seçenek C'dir."
+  },
+  {
+    "id": "mat_04_3d_034",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "Boyutları 240 cm ve 144 cm olan dikdörtgen şeklindeki tarla, kare biçiminde eş parsellere ayrılacak ve her bir parselin köşesine fidan dikilecektir.\n\nBuna göre, kullanılacak fidan sayısı en az olduğunda tarlanın içine (kenarları hariç) kaç ağaç dikilir?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Fidan sayısının en az olması için kare parsellerin bir kenar uzunluğu en büyük olmalıdır.\n2) 240 = 48 · 5 ve 144 = 48 · 3 olduğundan EBOB(240, 144) = 48 cm bulunur.\n3) Tarla 240 / 48 = 5 parsel uzunluğunda ve 144 / 48 = 3 parsel genişliğinde ızgara biçiminde bölünür.\n4) Kenarlar hariç tarlanın iç kısmında kalan parsel köşelerinin sayısı, yatay ve düşey iç çizgi kesişim sayısına eşittir: (5 - 1) · (3 - 1) = 4 · 2 = 8 ağaç dikilir. Doğru seçenek B'dir."
+  },
+  {
+    "id": "mat_04_3d_035",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "Ceylan 4 günde bir, Medine ise 6 günde bir nöbet tutmaktadır. Ceylan ve Medine'nin birlikte tuttukları 32. nöbet pazar günüdür.\n\nBuna göre, birlikte tuttukları 2. nöbeti hangi gün tutmuşlardır?",
+    "gorsel": null,
+    "siklar": [
+      "Salı",
+      "Çarşamba",
+      "Perşembe",
+      "Cuma",
+      "Cumartesi"
+    ],
+    "cevap": "Perşembe",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ceylan 4 günde bir, Medine 6 günde bir nöbet tuttuğundan birlikte nöbet tutma periyotları EKOK(4, 6) = 12 gündür.\n2) 32. nöbetten 2. nöbete geriye doğru 32 - 2 = 30 nöbet aralığı vardır.\n3) Aradan geçen toplam gün sayısı = 30 · 12 = 360 gündür.\n4) 360 sayısının 7 ile bölümünden kalan: 360 = 7 · 51 + 3 olduğundan kalan 3'tür.\n5) Pazar gününden 3 gün geriye gidildiğinde: Cumartesi (1), Cuma (2), Perşembe (3) bulunur. Doğru seçenek C'dir."
+  },
+  {
+    "id": "mat_04_3d_036",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "Mağaza zinciri bulunan bir şirket, mağazalarında kampanya düzenleyerek tek fiyat uygulaması başlatmış ve bütün ürünleri ₺ cinsinden aynı tam sayı fiyata satmıştır.\n\nBu şirketin üç mağazasında gün boyu elde edilen satış gelirleri,\n• A mağazasında 408₺,\n• B mağazasında 442₺,\n• C mağazasında 340₺\nolarak verilmektedir.\n\nBuna göre, bu üç mağazada satılan ürün adedi en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "34",
+      "35",
+      "36",
+      "37",
+      "38"
+    ],
+    "cevap": "35",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Satılan toplam ürün adedinin en az olması için tek bir ürünün fiyatı en büyük tam sayı olmalıdır.\n2) Ürün fiyatı 408, 442 ve 340 sayılarının en büyük ortak bölenidir:\n   - 340 = 2² · 5 · 17 = 34 · 10\n   - 408 = 2³ · 3 · 17 = 34 · 12\n   - 442 = 2 · 13 · 17 = 34 · 13\n   EBOB(408, 442, 340) = 2 · 17 = 34 ₺ bulunur.\n3) Mağazalarda satılan ürün adetleri: 408 / 34 = 12, 442 / 34 = 13 ve 340 / 34 = 10 olur.\n4) Toplam satılan ürün adedi = 12 + 13 + 10 = 35'tir. Doğru seçenek B'dir."
+  },
+  {
+    "id": "mat_04_3d_037",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "Bir duraktan her 45 dakikada bir dolmuş, her 105 dakikada bir otobüs ve her 30 dakikada bir tren kalkıyor.\n\nBu duraktan bir dolmuş, bir otobüs ile bir tren ilk kez saat 09.00'da birlikte hareket ettiklerine göre en erken saat kaçta yine bu üç araç birlikte hareket eder?",
+    "gorsel": null,
+    "siklar": [
+      "17.30",
+      "18.00",
+      "18.30",
+      "19.00",
+      "19.30"
+    ],
+    "cevap": "19.30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Üç aracın tekrar birlikte hareket edeceği en erken süre 45, 105 ve 30 dakikalarının en küçük ortak katıdır.\n2) Asal çarpanlara ayıralım: 45 = 3² · 5, 105 = 3 · 5 · 7, 30 = 2 · 3 · 5.\n3) EKOK(45, 105, 30) = 2 · 3² · 5 · 7 = 630 dakika bulunur.\n4) 630 dakika = 630 / 60 = 10 saat 30 dakikadır.\n5) İlk hareket saati olan 09.00'a 10 saat 30 dakika eklendiğinde saat 19.30 elde edilir. Doğru seçenek E'dir."
+  },
+  {
+    "id": "mat_04_3d_038",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "Kenar uzunlukları 2⁷ · 3⁴ · 5 metre ve 2⁵ · 3³ · 5² metre olan dikdörtgen biçimindeki arazi, kenar uzunluğu a metre olan eş kare parsellere ayrılacaktır.\n\nBuna göre, a tam sayısının alabileceği kaç farklı değer vardır?",
+    "gorsel": null,
+    "siklar": [
+      "56",
+      "52",
+      "48",
+      "42",
+      "36"
+    ],
+    "cevap": "48",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Dikdörtgen biçimindeki arazinin kenar uzunluğu a metre olan eş kare parsellere ayrılabilmesi için a tam sayısı her iki kenar uzunluğunu da tam bölmelidir.\n2) Dolayısıyla a, EBOB(2⁷ · 3⁴ · 5, 2⁵ · 3³ · 5²) sayısının pozitif tam sayı bölenlerinden biri olmalıdır.\n3) Ortak asal çarpanların en küçük üsleri alınarak EBOB = 2⁵ · 3³ · 5¹ bulunur.\n4) Bu sayının pozitif tam sayı bölen sayısı = (5 + 1) · (3 + 1) · (1 + 1) = 6 · 4 · 2 = 48 tanedir. Doğru seçenek C'dir."
+  },
+  {
+    "id": "mat_04_orj_001",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "EBOB(24, 36) = x\nEKOK(24, 36) = y\nolduğuna göre, x + y toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "48",
+      "60",
+      "72",
+      "84",
+      "96"
+    ],
+    "cevap": "84",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sayıları asal çarpanlarına ayıralım: 24 = 2³ · 3¹ ve 36 = 2² · 3².\n2) EBOB, ortak asal çarpanların en küçük üslülerinin çarpımıdır: x = EBOB(24, 36) = 2² · 3¹ = 4 · 3 = 12.\n3) EKOK, tüm asal çarpanların en büyük üslülerinin çarpımıdır: y = EKOK(24, 36) = 2³ · 3² = 8 · 9 = 72.\n4) x + y = 12 + 72 = 84 bulunur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_04_orj_002",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "A = 2³ · 3³ · 5 ve B = 2² · 3² · 5² olduğuna göre,\nEKOK(A, B) - EBOB(A, B)\nifadesinin eşiti aşağıdaki sayılardan hangisi ile tam bölünmez?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "20",
+      "29",
+      "36",
+      "52"
+    ],
+    "cevap": "52",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A = 2³ · 3³ · 5 ve B = 2² · 3² · 5² olduğundan:\n   EKOK(A, B) = 2³ · 3³ · 5² (her asal çarpanın büyük üssü)\n   EBOB(A, B) = 2² · 3² · 5 (ortak asal çarpanların küçük üssü)\n2) İfadeyi ortak çarpan parantezine alalım:\n   EKOK(A, B) - EBOB(A, B) = (2³ · 3³ · 5²) - (2² · 3² · 5)\n   = (2² · 3² · 5) · (2 · 3 · 5 - 1)\n   = 2² · 3² · 5 · (30 - 1)\n   = 2² · 3² · 5 · 29\n3) Elde edilen sayının çarpanlarına göre şıkları inceleyelim:\n   - 4 = 2² olduğundan tam bölünür.\n   - 20 = 2² · 5 olduğundan tam bölünür.\n   - 29 asal çarpanı mevcut olduğundan tam bölünür.\n   - 36 = 2² · 3² olduğundan tam bölünür.\n   - 52 = 2² · 13'tür; ancak sayının çarpanları arasında 13 bulunmadığından 52 ile tam bölünmez.\nDoğru cevap E şıkkıdır."
+  },
+  {
+    "id": "mat_04_orj_003",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "EKOK(A, B, C) = 60 olduğuna göre,\nI. A + B + C toplamı en çok 180'dir.\nII. A, B ve C farklı sayılar ise A + B + C toplamı en çok 110'dur.\nIII. EBOB(A, B, C) = 2 ise A + B + C toplamı en az 20'dir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. öncül: EKOK(A, B, C) = 60 ise A, B ve C sayılarının her biri en fazla 60 olabilir. Sayıların farklı olma şartı verilmediğinden A = B = C = 60 seçilebilir. Bu durumda A + B + C = 60 + 60 + 60 = 180 ile en büyük değer elde edilir. I doğrudur.\n2) II. öncül: A, B ve C birbirinden farklı sayılar ise 60'ın en büyük üç farklı böleni seçilir: 60, 30 ve 20. Gerçekten EKOK(60, 30, 20) = 60'tır. Toplam en çok 60 + 30 + 20 = 110 olur. II doğrudur.\n3) III. öncül: EBOB(A, B, C) = 2 ve EKOK(A, B, C) = 60 ise A = 2a, B = 2b, C = 2c olacak şekilde EBOB(a, b, c) = 1 ve EKOK(a, b, c) = 30 = 2 · 3 · 5 olur. Toplamın en küçük olması için 2, 3 ve 5 asal çarpanları üç sayıya ayrı ayrı dağıtılır: a = 2, b = 3, c = 5. Bu durumda A = 4, B = 6, C = 10 seçilir (EBOB(4, 6, 10) = 2 ve EKOK(4, 6, 10) = 60 sağlanır). A + B + C = 4 + 6 + 10 = 20 ile en az değer elde edilir. III doğrudur.\nTüm ifadeler doğru olduğundan doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "mat_04_orj_004",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "Birbirinden farklı iki doğal sayının EBOB'u 18 olduğuna göre, bu iki sayının toplamı en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "48",
+      "54",
+      "64",
+      "72",
+      "96"
+    ],
+    "cevap": "54",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) EBOB'u 18 olan birbirinden farklı iki pozitif tam sayı 18a ve 18b şeklinde yazılabilir (burada EBOB(a, b) = 1 ve a ≠ b'dir).\n2) Toplamın en az olması için a ve b en küçük değerler seçilir: a = 1 ve b = 2 (aralarında asal ve farklı).\n3) Sayılar 18 · 1 = 18 ve 18 · 2 = 36 olur. Gerçekten EBOB(18, 36) = 18'dir.\n4) Toplamları en az 18 + 36 = 54 bulunur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_04_orj_005",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "EBOB(x, y) = A ve EKOK(x, y) = B olduğuna göre,\nI. EKOK(A, B) = B'dir.\nII. EBOB(A, B) = A'dır.\nIII. EBOB(A², B) = A² dir.\nifadelerinden hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A = EBOB(x, y) ve B = EKOK(x, y) olduğuna göre A sayısı, x ve y'yi böler; x ve y de B'yi böler. Dolayısıyla A sayısı her zaman B'yi tam böler (A | B).\n2) Birbirinin katı olan iki sayıdan EKOK büyük olan sayıya, EBOB ise küçük olan sayıya eşittir:\n   - I. öncül: EKOK(A, B) = B'dir. Kesinlikle doğrudur.\n   - II. öncül: EBOB(A, B) = A'dır. Kesinlikle doğrudur.\n3) III. öncülü bir örnekle test edelim: x = 2 ve y = 6 alınırsa A = EBOB(2, 6) = 2 ve B = EKOK(2, 6) = 6 olur. Bu durumda A² = 4 ve EBOB(A², B) = EBOB(4, 6) = 2 ≠ 4 olduğundan III kesinlikle doğru değildir.\nYalnız I ve II kesinlikle doğru olduğu için cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_04_orj_006",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "a ve b birer asal sayı olmak üzere,\nEKOK(a, b) - EBOB(a, b) = 76\nolduğuna göre, a + b toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "11",
+      "13",
+      "17",
+      "18",
+      "20"
+    ],
+    "cevap": "18",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a ve b asal sayılardır. Eğer a = b olsaydı EKOK(a, b) - EBOB(a, b) = a - a = 0 olurdu, ancak sonuç 76 verildiğine göre a ≠ b'dir.\n2) Farklı iki asal sayı aralarında asal olduğundan EBOB(a, b) = 1 ve EKOK(a, b) = a · b'dir.\n3) Verilen denklemde yerine yazalım:\n   a · b - 1 = 76 ⇒ a · b = 77.\n4) 77 sayısının asal çarpanları 7 ve 11 olduğundan {a, b} = {7, 11} olur.\n5) Buradan a + b = 7 + 11 = 18 bulunur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_04_orj_007",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "A ve B ardışık pozitif çift sayılar olmak üzere,\nEBOB(A, B) + EKOK(A, B) = 182\nolduğuna göre, A + B kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "22",
+      "28",
+      "34",
+      "38",
+      "44"
+    ],
+    "cevap": "38",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ardışık iki pozitif çift sayının EBOB'u her zaman 2'dir: EBOB(A, B) = 2.\n2) Sayıları A = 2n ve B = 2(n + 1) olarak yazalım (n ≥ 1). Ardışık tam sayılar (n ve n + 1) aralarında asal olduğundan EKOK(A, B) = 2 · n · (n + 1) olur.\n3) Verilen eşitlikte yerine koyalım:\n   2 + 2n(n + 1) = 182\n   2n(n + 1) = 180\n   n(n + 1) = 90\n4) Ardışık iki pozitif tam sayının çarpımı 90 ise 9 · 10 = 90 olduğundan n = 9 bulunur.\n5) Sayılar A = 2 · 9 = 18 ve B = 2 · 10 = 20 olur.\n6) A + B = 18 + 20 = 38 bulunur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_04_orj_008",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "x ve y aralarında asal sayılar olmak üzere,\nEKOK(x, y) = 28\n48/x + y = 19\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "4",
+      "6",
+      "7",
+      "17"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x ve y aralarında asal olduğundan EKOK(x, y) = x · y'dir. Dolayısıyla x · y = 28 olur.\n2) İkinci denklemde 48/x + y = 19 verilmiştir. x sayısı hem 28'in böleni olmalı hem de 48'i bölüp bölmediğini veya denklemi sağlayıp sağlamadığını kontrol etmeliyiz.\n3) 28'in pozitif bölenleri: 1, 2, 4, 7, 14, 28. Bunları deneyelim:\n   - x = 1 için y = 28 ⇒ 48/1 + 28 = 76 ≠ 19\n   - x = 2 için y = 14 ⇒ 48/2 + 14 = 38 ≠ 19\n   - x = 4 için y = 7 ⇒ 48/4 + 7 = 12 + 7 = 19 (sağlar; ayrıca 4 ve 7 aralarında asaldır).\n4) Dolayısıyla x = 4 bulunur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_04_orj_009",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "x ve y doğal sayı olmak üzere,\nx/y = 2/5\nEBOB(x, y) + EKOK(x, y) = 143\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "24",
+      "26",
+      "28",
+      "30",
+      "32"
+    ],
+    "cevap": "26",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x/y = 2/5 ve 2 ile 5 aralarında asal olduğundan k pozitif bir tam sayı olmak üzere x = 2k ve y = 5k yazılabilir.\n2) Bu durumda EBOB(x, y) = EBOB(2k, 5k) = k ve EKOK(x, y) = EKOK(2k, 5k) = 10k olur.\n3) Verilen denklemde yerine koyalım:\n   k + 10k = 143\n   11k = 143 ⇒ k = 13.\n4) x = 2k = 2 · 13 = 26 bulunur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_04_orj_010",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "x, y ve z birer doğal sayı olmak üzere,\nA = 3x + 1 = 5y + 4 = 7z + 3\nolduğuna göre, en küçük üç basamaklı A sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "176",
+      "199",
+      "234",
+      "304",
+      "495"
+    ],
+    "cevap": "199",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A = 3x + 1 = 5y + 4 = 7z + 3 eşitliğinin her bir tarafına uygun bir tam sayı ekleyerek 3, 5 ve 7'nin ortak katı haline getirelim.\n2) 11 eklediğimizde:\n   A + 11 = 3x + 12 = 3(x + 4)\n   A + 11 = 5y + 15 = 5(y + 3)\n   A + 11 = 7z + 14 = 7(z + 2)\n   Görüldüğü gibi A + 11 sayısı hem 3'ün, hem 5'in, hem de 7'nin katıdır.\n3) EKOK(3, 5, 7) = 3 · 5 · 7 = 105 olduğundan A + 11 = 105k (k pozitif tam sayı) yani A = 105k - 11 olur.\n4) Üç basamaklı en küçük A sayısı için k değerlerini deneyelim:\n   - k = 1 için A = 105 - 11 = 94 (iki basamaklı)\n   - k = 2 için A = 210 - 11 = 199 (üç basamaklı en küçük değer).\nDoğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_04_orj_011",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "4, 5 ve 7 sayılarına bölündüğünde 3 kalanını veren üç basamaklı en büyük sayı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "963",
+      "964",
+      "976",
+      "983",
+      "993"
+    ],
+    "cevap": "983",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aranan sayıya A diyelim. A sayısı 4, 5 ve 7'ye bölündüğünde 3 kalanını verdiğinden A - 3 sayısı 4, 5 ve 7'ye tam bölünür.\n2) 4, 5 ve 7 aralarında asal olduğundan EKOK(4, 5, 7) = 4 · 5 · 7 = 140'tır.\n3) A - 3 = 140k ⇒ A = 140k + 3 olur.\n4) Üç basamaklı en büyük A değerini bulmak için A ≤ 999 şartını kullanalım:\n   140k + 3 ≤ 999 ⇒ 140k ≤ 996 ⇒ k en fazla 7 olabilir (140 · 7 = 980).\n5) k = 7 için A = 980 + 3 = 983 bulunur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_04_orj_012",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "Ali, Can ve Cemil sayı doğrusu üzerinde sıfır noktasından başlayarak eşit aralıklarla noktalar koymaktadır.\n• Ali 2/5 birim aralıklarla kırmızı noktalar,\n• Can 1/2 birim aralıklarla yeşil noktalar,\n• Cemil ise 2/3 birim aralıklarla siyah noktalar koymaktadır.\nBuna göre, hangi noktaya üç kalemle de işaretleme yapılmış olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "16/3",
+      "11/2",
+      "6",
+      "32/5",
+      "7"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sıfırdan başlayarak üç kalemle de aynı anda işaretlenen noktalar; 2/5, 1/2 ve 2/3 sayılarının ortak katlarıdır.\n2) Rasyonel sayıların EKOK'u bulunurken payların EKOK'u paya, paydaların EBOB'u paydaya yazılır:\n   EKOK(2/5, 1/2, 2/3) = EKOK(2, 1, 2) / EBOB(5, 2, 3) = 2 / 1 = 2.\n3) Buna göre üç kalemin de işaretleme yaptığı noktalar 2'nin pozitif tam sayı katlarıdır (2, 4, 6, 8, ...).\n4) Seçenekler arasında 2'nin katı olan tek sayı 6'dır (Ali 15. adımda, Can 12. adımda, Cemil 9. adımda 6 noktasına gelir).\nDoğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_04_orj_013",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "Kenar uzunlukları 48 metre ve 60 metre olan dikdörtgen şeklindeki bir arsa eş alanlı karesel parsellere ayrılacaktır.\nBu işlem sonunda oluşacak bölge sayısı en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "18",
+      "20",
+      "27",
+      "30",
+      "32"
+    ],
+    "cevap": "20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Oluşacak karesel bölge sayısının en az olması için her karenin kenar uzunluğu mümkün olan en büyük değerde seçilmelidir.\n2) Karelerin eş alanlı ve arsayı tam bölen kenar uzunluğuna sahip olması için kenar uzunluğu EBOB(48, 60) = 12 metre olmalıdır.\n3) Arsanın 48 metrelik kenarında 48 / 12 = 4 parça, 60 metrelik kenarında 60 / 12 = 5 parça oluşur.\n4) Toplam bölge sayısı = 4 · 5 = 20 bulunur.\n5) Cevap B seçeneği (20) ile eşleşmektedir."
+  },
+  {
+    "id": "mat_04_orj_014",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "Kenar uzunlukları 12 cm ve 15 cm olan dikdörtgensel fayanslar kullanılarak karesel bir bölge oluşturulacaktır.\nFayansların bütün hâlde kesilmeden kullanılabildiği bilindiğine göre, karesel bölgeyi oluşturabilmek için en az kaç fayansa ihtiyaç vardır?",
+    "gorsel": null,
+    "siklar": [
+      "10",
+      "12",
+      "18",
+      "20",
+      "24"
+    ],
+    "cevap": "20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Karesel bölge oluşturulurken en az fayans kullanılması için karenin bir kenar uzunluğu 12 cm ve 15 cm'nin en küçük ortak katı olmalıdır.\n2) EKOK(12, 15) = 60 cm olduğundan karesel bölgenin bir kenarı 60 cm alınır.\n3) 60 cm'lik bir kenar boyunca 12 cm'lik kenardan 60 / 12 = 5 fayans, diğer kenar boyunca 15 cm'lik kenardan 60 / 15 = 4 fayans yerleştirilir.\n4) Toplam gereken fayans sayısı = 5 · 4 = 20 olur.\n5) Cevap D seçeneği (20) ile eşleşmektedir."
+  },
+  {
+    "id": "mat_04_orj_015",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "Ayrıt uzunlukları 2 cm, 3 cm ve 4 cm olan özdeş dikdörtgenler prizması şeklindeki tuğlalar kullanılarak içi dolu bir küp oluşturabilmek için en az kaç tuğlaya ihtiyaç vardır?",
+    "gorsel": null,
+    "siklar": [
+      "48",
+      "60",
+      "72",
+      "84",
+      "96"
+    ],
+    "cevap": "72",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İçi dolu bir küp oluşturabilmek için küpün bir ayrıt uzunluğu 2 cm, 3 cm ve 4 cm'nin en küçük ortak katı olmalıdır.\n2) EKOK(2, 3, 4) = 12 cm bulunur.\n3) Küpün ayrıtları boyunca yerleştirilecek tuğla sayıları sırasıyla 12 / 2 = 6, 12 / 3 = 4 ve 12 / 4 = 3'tür.\n4) İhtiyaç duyulan en az tuğla sayısı = 6 · 4 · 3 = 72 olur.\n5) Cevap C seçeneği (72) ile eşleşmektedir."
+  },
+  {
+    "id": "mat_04_orj_016",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "Ayrıt uzunlukları 18 cm, 28 cm ve 32 cm olan dikdörtgenler prizması şeklindeki helva, kenar uzunlukları tam sayı olan küp şeklindeki özdeş parçalara ayrılacaktır.\nBu işlem sonucunda en az kaç parça oluşturulur?",
+    "gorsel": null,
+    "siklar": [
+      "1960",
+      "2016",
+      "2400",
+      "2840",
+      "3200"
+    ],
+    "cevap": "2016",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) En az sayıda özdeş küp parça oluşturmak için küpün bir ayrıt uzunluğu 18 cm, 28 cm ve 32 cm'nin en büyük ortak böleni olmalıdır.\n2) 18 = 2 · 3², 28 = 2² · 7 ve 32 = 2⁵ olduğundan EBOB(18, 28, 32) = 2 cm bulunur.\n3) Her bir ayrıt boyunca oluşacak parça sayıları 18 / 2 = 9, 28 / 2 = 14 ve 32 / 2 = 16 olur.\n4) Toplam parça sayısı = 9 · 14 · 16 = 2016'dır.\n5) Cevap B seçeneği (2016) ile eşleşmektedir."
+  },
+  {
+    "id": "mat_04_orj_017",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "Aynı maddeden yapılmış olan uzunlukları 24 cm, 36 cm ve 44 cm olan kablolar hiç artmayacak ve eş uzunluklu olacak şekilde parçalara ayrılacaktır.\nBu işlem sonunda en az kaç parça oluşturulur?",
+    "gorsel": null,
+    "siklar": [
+      "26",
+      "32",
+      "40",
+      "44",
+      "48"
+    ],
+    "cevap": "26",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Parça sayısının en az olması için her eş parçanın uzunluğu 24 cm, 36 cm ve 44 cm'nin en büyük ortak böleni olmalıdır.\n2) 24 = 2³ · 3, 36 = 2² · 3² ve 44 = 2² · 11 olduğundan EBOB(24, 36, 44) = 4 cm bulunur.\n3) Kablolardan elde edilecek parça sayıları sırasıyla 24 / 4 = 6, 36 / 4 = 9 ve 44 / 4 = 11'dir.\n4) Toplam parça sayısı = 6 + 9 + 11 = 26 olur.\n5) Cevap A seçeneği (26) ile eşleşmektedir."
+  },
+  {
+    "id": "mat_04_orj_018",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "Kenar uzunlukları 72 metre ve 80 metre olan dikdörtgensel bir tarlanın çevresine eşit aralıklarla ve tarlanın köşelerine denk gelecek şekilde ağaç dikilecektir.\nBu işlem için en az kaç ağaç gereklidir?",
+    "gorsel": null,
+    "siklar": [
+      "24",
+      "30",
+      "36",
+      "38",
+      "48"
+    ],
+    "cevap": "38",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) En az sayıda ağaç dikilmesi için iki ağaç arasındaki aralık 72 metre ve 80 metrenin en büyük ortak böleni olmalıdır.\n2) EBOB(72, 80) = 8 metre bulunur.\n3) Tarlanın çevresi = 2 · (72 + 80) = 2 · 152 = 304 metredir.\n4) Gerekli ağaç sayısı = Çevre / Aralık = 304 / 8 = 38 olur.\n5) Cevap D seçeneği (38) ile eşleşmektedir."
+  },
+  {
+    "id": "mat_04_orj_019",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "Boyutları 108 cm ve 144 cm olan dikdörtgen şeklinde bir kumaş kare şeklindeki eş bölgelere ayrılıyor. Oluşan bölgelerin köşelerine birer adet düğme dikiliyor.\nBu düğme fiyatının 2 TL olduğu bilindiğine göre, düğmelerin toplam fiyatı en az kaç TL'dir?",
+    "gorsel": null,
+    "siklar": [
+      "20",
+      "24",
+      "36",
+      "40",
+      "56"
+    ],
+    "cevap": "40",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Düğmelerin toplam fiyatının en az olması için kare bölgelerin kenar uzunluğu en büyük, yani EBOB(108, 144) olmalıdır.\n2) 108 = 36 · 3 ve 144 = 36 · 4 olduğundan EBOB(108, 144) = 36 cm bulunur.\n3) 108 cm'lik kenar 108 / 36 = 3 eşit aralığa ayrıldığı için bu kenar boyunca 3 + 1 = 4 köşe noktası oluşur.\n4) 144 cm'lik kenar 144 / 36 = 4 eşit aralığa ayrıldığı için bu kenar boyunca 4 + 1 = 5 köşe noktası oluşur.\n5) Toplam köşe (düğme) sayısı = 4 · 5 = 20 adet ve toplam fiyat = 20 · 2 = 40 TL olur.\n6) Cevap D seçeneği (40) ile eşleşmektedir."
+  },
+  {
+    "id": "mat_04_orj_020",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "Ayhan toptancıdan aldığı 84 litre, 96 litre ve 100 litre hacmindeki zeytinyağlarını hiç artmayacak ve eşit hacimli olacak şekilde şişeleyecektir.\nBu işlem için en az kaç şişeye ihtiyaç vardır?",
+    "gorsel": null,
+    "siklar": [
+      "48",
+      "60",
+      "64",
+      "70",
+      "80"
+    ],
+    "cevap": "70",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İhtiyaç duyulan şişe sayısının en az olması için her şişenin hacmi 84, 96 ve 100'ün en büyük ortak böleni olmalıdır.\n2) 84 = 4 · 21, 96 = 4 · 24 ve 100 = 4 · 25 olduğundan EBOB(84, 96, 100) = 4 litre bulunur.\n3) Her yağ için gereken şişe sayıları sırasıyla 84 / 4 = 21, 96 / 4 = 24 ve 100 / 4 = 25'tir.\n4) Toplam şişe sayısı = 21 + 24 + 25 = 70 olur.\n5) Cevap D seçeneği (70) ile eşleşmektedir."
+  },
+  {
+    "id": "mat_04_orj_021",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Kolay",
+    "soru": "20 kg elma, 24 kg portakal ve 18 kg üzüm birbirine karışmayacak ve eşit ağırlığa sahip olacak şekilde poşetlenecektir.\nBu işlem için en az kaç poşete ihtiyaç vardır?",
+    "gorsel": null,
+    "siklar": [
+      "24",
+      "31",
+      "34",
+      "36",
+      "40"
+    ],
+    "cevap": "31",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Poşet sayısının en az olması için her poşetin ağırlığı 20, 24 ve 18'in en büyük ortak böleni olmalıdır.\n2) EBOB(20, 24, 18) = 2 kg bulunur.\n3) Ürünler için gereken poşet sayıları sırasıyla 20 / 2 = 10, 24 / 2 = 12 ve 18 / 2 = 9'dur.\n4) Toplam poşet sayısı = 10 + 12 + 9 = 31 olur.\n5) Cevap B seçeneği (31) ile eşleşmektedir."
+  },
+  {
+    "id": "mat_04_orj_022",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "Kenar uzunlukları 24 metre ve 36 metre olan dikdörtgen şeklindeki bir tarla karesel bölgelere ayrıldığında en az kaç karesel bölge oluşur?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Soruda karelerin eş olması şartı verilmediği için mümkün olan en büyük kareleri ayırarak ilerleyebiliriz.\n2) 24 m × 36 m boyutlarındaki tarladan ilk olarak 24 m × 24 m boyutunda 1 adet karesel bölge ayrılır.\n3) Geriye 24 m × (36 - 24) m = 24 m × 12 m boyutlarında dikdörtgensel bir alan kalır.\n4) Bu kalan alan ise 12 m × 12 m boyutlarında 2 adet karesel bölgeye ayrılır.\n5) Toplamda en az 1 + 2 = 3 karesel bölge oluşur.\n6) Cevap A seçeneği (3) ile eşleşmektedir."
+  },
+  {
+    "id": "mat_04_orj_023",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "Ayrıt uzunlukları 48 metre, 60 metre ve x metre olan dikdörtgenler prizması şeklindeki bir dolap eş hacimli küp şeklinde bölmelere ayrılmak istendiğinde en az 120 bölme oluşturulabildiğine göre, x en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "24",
+      "48",
+      "54",
+      "64",
+      "72"
+    ],
+    "cevap": "72",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Küp şeklindeki bölmelerin bir ayrıt uzunluğu a = EBOB(48, 60, x) olmalıdır.\n2) Oluşan bölme sayısı (48 / a) · (60 / a) · (x / a) = 120 olduğundan, a hem 48'in hem 60'ın ortak böleni olan EBOB(48, 60) = 12'nin bir böleni olmalıdır.\n3) a = 12 için: (48 / 12) · (60 / 12) · (x / 12) = 4 · 5 · (x / 12) = 120 ⇒ x / 12 = 6 ⇒ x = 72 bulunur. EBOB(48, 60, 72) = 12 olduğundan bu değer koşulu sağlar.\n4) a ≤ 6 olan diğer bölenler incelenirse: a = 6 için (48 / 6) · (60 / 6) = 80 olup 120, 80'e tam bölünmez; a ≤ 4 için ise (48 / a) · (60 / a) ≥ 180 > 120 olacağından 120 bölme elde edilemez.\n5) Dolayısıyla x en az 72 olur. Cevap E seçeneği (72) ile eşleşmektedir."
+  },
+  {
+    "id": "mat_04_orj_024",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "Ayşe, 1 kutu şekeri günde 4 tane yerse son gün kutuda 1 şeker, günde 3 tane yerse son gün kutuda 2 şeker kalmaktadır.\nBuna göre, 8 kutu şekeri günde 2 tane yerse en az kaç günde bitirebilir?",
+    "gorsel": null,
+    "siklar": [
+      "34",
+      "30",
+      "24",
+      "20",
+      "14"
+    ],
+    "cevap": "20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1 kutudaki şeker sayısına x diyelim. Günde 4 tane yendiğinde son gün 1 şeker kaldığına göre x = 4a + 1, günde 3 tane yendiğinde son gün 2 şeker kaldığına göre x = 3b + 2 biçimindedir (a, b tam sayı).\n2) Her iki ifadeye 7 eklenirse x + 7 = 4a + 8 = 4(a + 2) ve x + 7 = 3b + 9 = 3(b + 3) olur.\n3) Yani x + 7 sayısı 4 ve 3'ün ortak katıdır. EKOK(4, 3) = 12 olduğundan x + 7 en az 12, buradan 1 kutudaki şeker sayısı x en az 12 - 7 = 5 olur.\n4) 8 kutuda en az 8 · 5 = 40 şeker bulunur.\n5) Günde 2 şeker yenirse 40 / 2 = 20 günde biter. Cevap D seçeneği (20) ile eşleşmektedir."
+  },
+  {
+    "id": "mat_04_orj_025",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "Orta",
+    "soru": "Kenar uzunlukları 65 metre ve 25 metre olan dikdörtgen şeklindeki bir arsanın bir köşesine kare şeklinde alanı 225 metrekare olan bir ev yapılıyor. Arsanın kalan kısmı birbirine eş kare biçimindeki hazır çimler ile kaplanacaktır.\nBu iş için en az kaç kare şeklinde hazır çim gereklidir?",
+    "gorsel": null,
+    "siklar": [
+      "96",
+      "87",
+      "56",
+      "16",
+      "8"
+    ],
+    "cevap": "56",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Alanı 225 m² olan kare şeklindeki evin bir kenar uzunluğu √225 = 15 metredir.\n2) 65 m × 25 m boyutlarındaki dikdörtgen arsanın bir köşesinden 15 m × 15 m'lik kare çıkarıldığında kalan kısmın kenar uzunlukları 65, 25, 65 - 15 = 50 ve 25 - 15 = 10 metre olur (15 m × 10 m ve 50 m × 25 m'lik iki dikdörtgenin birleşimi).\n3) Kalan kısmı tam olarak kaplayacak en büyük eş kare hazır çimin bir kenar uzunluğu 50, 25, 15 ve 10'un en büyük ortak böleni olmalıdır: EBOB(50, 25, 15, 10) = 5 metre.\n4) Çim kaplanacak toplam alan = 65 · 25 - 225 = 1625 - 225 = 1400 m² olur.\n5) Bir hazır çimin alanı 5 · 5 = 25 m² olduğundan gereken en az çim sayısı = 1400 / 25 = 56 bulunur.\n6) Cevap C seçeneği (56) ile eşleşmektedir."
+  },
+  {
+    "id": "mat_04_orj_026",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "İki farklı renge boyalı kargı verilmiştir. Her kargı özdeş parçalardan oluşmuş olup bu parçaların her birine boğum adı verilir. Mor renkli kargının bir boğum uzunluğu mavi renkli kargının bir boğum uzunluğundan 1 cm fazladır.\n\nİki kargı da 210 cm olduğuna göre, mor kargı kaç boğumdan oluşmaktadır?\n(Kargı: Bölmeli çubukların oluşturduğu sert ağaç parçası)",
+    "gorsel": null,
+    "siklar": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "cevap": "14",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her iki kargının da toplam uzunluğu 210 cm'dir ve her kargı özdeş (eşit uzunluklu) boğumlardan oluşmaktadır.\n2) Mor kargının bir boğum uzunluğu a cm ise mavi kargının bir boğum uzunluğu (a - 1) cm olur.\n3) Mor kargı m boğumdan oluşuyorsa, mor kargının bir boğum uzunluğu 210 / m cm olur. Bu durumda mavi kargının bir boğum uzunluğu (210 / m) - 1 cm olmalıdır.\n4) Mavi kargıdaki boğum sayısı da bir pozitif tam sayı olacağından, 210 sayısı ((210 / m) - 1) uzunluğuna tam bölünmelidir. Seçenekleri deneyelim:\n   • m = 10 için: 210 / 10 = 21 cm → mavi boğum = 20 cm, 210 / 20 = 10,5 (tam sayı değil).\n   • m = 12 için: 210 / 12 = 17,5 cm → mavi boğum = 16,5 cm, 210 / 16,5 tam sayı değil.\n   • m = 14 için: 210 / 14 = 15 cm → mavi boğum = 15 - 1 = 14 cm, 210 / 14 = 15 boğum (tam sayı!).\n   • m = 16 için: 210 / 16 = 13,125 cm → mavi boğum = 12,125 cm, 210 / 12,125 tam sayı değil.\n   • m = 18 için: 210 / 18 = 35/3 cm → mavi boğum = 32/3 cm, 210 / (32/3) = 630/32 tam sayı değil.\n5) Dolayısıyla mor kargı 14 boğumdan oluşmaktadır. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_04_orj_027",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Köşelerinde 1'den 5'e kadar rakamlar yazan bir düzgün beşgen ile köşelerinde 1'den 8'e kadar rakamlar yazan bir düzgün sekizgen üzerindeki sabit oklar 1 rakamını gösterirken iki çokgen de O merkezleri etrafında sabit hız ile saat yönünün tersinde dönmeye başlıyor. Düzgün beşgen 2 tam turu 5 saniyede, sekizgen ise 1 turu 8 saniyede tamamlıyor.\n\nBuna göre, kaçıncı saniyede iki ok da 1 rakamını gösteriyor olamaz?",
+    "gorsel": null,
+    "siklar": [
+      "40",
+      "60",
+      "80",
+      "120",
+      "160"
+    ],
+    "cevap": "60",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Düzgün beşgen 2 tam turu 5 saniyede tamamladığına göre, 1 tam turu 5 / 2 = 2,5 saniyede tamamlar. Dolayısıyla beşgenin üzerindeki ok her (5 / 2) · k saniyede (k doğal sayı) tekrar 1 rakamını gösterir.\n2) Seçeneklerde verilen süreler tam sayı olduğundan, beşgenin okunun 1 rakamını göstermesi için k çift sayı olmalı, yani geçen süre 5 saniyenin tam katı olmalıdır.\n3) Düzgün sekizgen 1 tam turu 8 saniyede tamamladığına göre, sekizgenin üzerindeki ok her 8 · m saniyede (m doğal sayı) tekrar 1 rakamını gösterir.\n4) İki okun da aynı anda 1 rakamını gösterebilmesi için geçen tam sayı sürenin hem 5'in hem de 8'in ortak katı olması gerekir.\n5) EKOK(5, 8) = 40 olduğundan, iki ok aynı anda yalnızca 40'ın katı olan saniyelerde (40, 80, 120, 160, ...) 1 rakamını gösterir.\n6) Seçeneklerden 60 sayısı 40'ın katı olmadığından, 60. saniyede iki ok da 1 rakamını gösteriyor olamaz. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_04_orj_028",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Ayrıt uzunlukları 140 cm ve 24 cm olan yeşil ve mor renkli iki farklı küp, aynı renkli küpler üst üste konulacak şekilde düz bir zemine yerleştiriliyor.\n\nm tane yeşil küp ve n tane mor küp üst üste konulduğunda iki setin yüksekliği birbirine eşit olduğuna göre, m + n toplamı aşağıdaki değerlerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "42",
+      "82",
+      "160",
+      "192",
+      "206"
+    ],
+    "cevap": "82",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) m tane yeşil küp üst üste konulduğunda oluşan setin yüksekliği 140 · m cm, n tane mor küp üst üste konulduğunda oluşan setin yüksekliği 24 · n cm olur.\n2) İki setin yüksekliği birbirine eşit olduğuna göre:\n   140 · m = 24 · n\n3) Eşitliğin her iki tarafını 4 ile sadeleştirelim:\n   35 · m = 6 · n\n4) 35 ve 6 sayıları aralarında asal (EBOB(35, 6) = 1) olduğundan, pozitif bir k tam sayısı için m = 6k ve n = 35k olur.\n5) Buradan m + n toplamı:\n   m + n = 6k + 35k = 41k bulunur.\n6) k = 2 için m + n = 41 · 2 = 82 değerini alabilir. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_04_orj_029",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Sol kefesinde 40 ve 24, sağ kefesinde x ve 20 sayılarının bulunduğu eşit kollu bir terazide, sol kefede bulunan sayıların EKOK'u ile sağ kefede bulunan sayıların EKOK'u eşit ise terazi dengede duruyor.\n\nBuna göre, eşit kollu terazinin dengede durabildiği birbirinden farklı kaç x doğal sayı değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce sol kefede bulunan 40 ve 24 sayılarının EKOK'unu bulalım:\n   40 = 2³ · 5\n   24 = 2³ · 3\n   EKOK(40, 24) = 2³ · 3 · 5 = 120\n2) Terazinin dengede durması için sağ kefedeki x ve 20 sayılarının EKOK'u da 120 olmalıdır:\n   EKOK(x, 20) = 120\n3) 20 = 2² · 5 ve 120 = 2³ · 3 · 5 olduğuna göre, x sayısının asal çarpanlarını inceleyelim:\n   • 20 sayısında 2² bulunduğu ve EKOK'ta 2³ olması gerektiği için x sayısında kesinlikle 2³ çarpanı bulunmalıdır.\n   • 20 sayısında 3 çarpanı bulunmadığı ve EKOK'ta 3¹ olduğu için x sayısında kesinlikle 3¹ çarpanı bulunmalıdır.\n   • 20 sayısında zaten 5¹ çarpanı bulunduğundan x sayısında 5⁰ veya 5¹ bulunabilir.\n4) Bu koşulları sağlayan x doğal sayıları:\n   • x = 2³ · 3 · 5⁰ = 24\n   • x = 2³ · 3 · 5¹ = 120\n5) Dolayısıyla terazinin dengede durabildiği birbirinden farklı 2 tane x doğal sayı değeri vardır. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_04_orj_030",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Ayrıt uzunlukları 4 cm, 6 cm ve 8 cm olan dikdörtgenler prizması şeklindeki yeterli sayıdaki hediye kutusu, küp biçimindeki bir karton kutu içerisine konulduğunda kutuda hiç boşluk kalmamaktadır.\n\nBuna göre, küpün bir kenar uzunluğu en az kaç cm'dir?\n(Küp biçimindeki karton kutunun kalınlığı önemsizdir.)",
+    "gorsel": null,
+    "siklar": [
+      "18",
+      "24",
+      "36",
+      "42",
+      "48"
+    ],
+    "cevap": "24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ayrıt uzunlukları 4 cm, 6 cm ve 8 cm olan dikdörtgenler prizması şeklindeki hediye kutuları küp biçimindeki karton kutunun içine hiç boşluk kalmadan yerleştirilebilmektedir.\n2) Bu durum küpün bir kenar uzunluğunun hem 4 cm'nin, hem 6 cm'nin hem de 8 cm'nin tam katı olmasını gerektirir.\n3) Küpün bir kenar uzunluğunun en az olması için 4, 6 ve 8 sayılarının en küçük ortak katını (EKOK) bulmalıyız:\n   4 = 2²\n   6 = 2 · 3\n   8 = 2³\n   EKOK(4, 6, 8) = 2³ · 3 = 8 · 3 = 24 cm\n4) Küpün bir kenar uzunluğu en az 24 cm'dir. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_04_orj_031",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir bilye fabrikasında üretilen A tipi kavanozlarda toplam ağırlığı 150 gram olan 25 adet sarı renkli özdeş bilye ve B tipi kavanozlarda ise toplam ağırlığı 240 gram olan 42 adet mavi renkli özdeş bilye bulunmaktadır. Bu fabrikada, A ve B tipi kavanozlar yerleştirilerek oluşturulan her kutudaki sarı bilyelerin ağırlıklarının toplamı, mavi bilyelerin ağırlıklarının toplamına eşittir.\n\nBuna göre, sarı ve mavi renkli bilyelerden 650'şer tane üretildiği bir günde, elde edilebilecek tüm kutular tamamlandığında sarı ve mavi renkli bilyelerden kaçar tane artar?",
+    "gorsel": null,
+    "siklar": [
+      "Sarı: 50, Mavi: 40",
+      "Sarı: 30, Mavi: 20",
+      "Sarı: 20, Mavi: 40",
+      "Sarı: 40, Mavi: 30",
+      "Sarı: 50, Mavi: 20"
+    ],
+    "cevap": "Sarı: 50, Mavi: 20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A tipi kavanozdaki sarı bilyelerin toplam ağırlığı 150 gram, B tipi kavanozdaki mavi bilyelerin toplam ağırlığı 240 gramdır.\n2) Her kutudaki sarı bilyelerin toplam ağırlığı mavi bilyelerin toplam ağırlığına eşit olduğundan, bir kutudaki ağırlık 150 ve 240'ın ortak katı olmalıdır. En çok sayıda kutu yapabilmek için EKOK(150, 240) = 1200 gram seçilir.\n3) Bir kutuda 1200 / 150 = 8 adet A tipi kavanoz vardır. Her kavanozda 25 sarı bilye olduğu için bir kutuda 8 · 25 = 200 sarı bilye bulunur.\n4) Bir kutuda 1200 / 240 = 5 adet B tipi kavanoz vardır. Her kavanozda 42 mavi bilye olduğu için bir kutuda 5 · 42 = 210 mavi bilye bulunur.\n5) Üretilen 650 sarı ve 650 mavi bilyeden en fazla 3 tam kutu yapılabilir (4 kutu için 4 · 210 = 840 mavi bilye gerekir).\n6) 3 kutuda 3 · 200 = 600 sarı bilye ve 3 · 210 = 630 mavi bilye kullanılır. Artan bilyeler: Sarı = 650 - 600 = 50, Mavi = 650 - 630 = 20 olur."
+  },
+  {
+    "id": "mat_04_orj_032",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "RTÜK herhangi bir televizyon kanalına yayınlayacağı reklamlar için 3 farklı seçenek sunmaktadır. Bu seçenekler aşağıdaki gibidir:\n- 1. Seçenek: Her 11 dk. film yayını için 1 dk. reklam yayını\n- 2. Seçenek: Her 17 dk. film yayını için 1 dk. reklam yayını\n- 3. Seçenek: Her 15 dk. film yayını için 1 dk. reklam yayını\n\nArzu televizyonunu açtığında takip ettiği bir kanalda sevdiği bir filmin yeni başladığını görmüştür.\n\nBuna göre, televizyon açıldıktan sonra kaçıncı dakikada kesinlikle reklam yayını yapılıyor olacaktır?",
+    "gorsel": null,
+    "siklar": [
+      "400",
+      "416",
+      "432",
+      "48",
+      "460"
+    ],
+    "cevap": "432",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Televizyon açıldığında film yeni başladığından her seçenek için film + reklam döngüsünün süresi hesaplanır:\n   - 1. Seçenek: 11 + 1 = 12 dakika (12'nin katı olan dakikalarda reklam başlar/yapılır)\n   - 2. Seçenek: 17 + 1 = 18 dakika (18'in katı olan dakikalarda reklam yapılır)\n   - 3. Seçenek: 15 + 1 = 16 dakika (16'nın katı olan dakikalarda reklam yapılır)\n2) Hangi seçeneğin kullanıldığı bilinmediğinden, kesinlikle reklam yayını yapılan dakika 12, 18 ve 16 sayılarının ortak katı olmalıdır.\n3) EKOK(12, 18, 16) = 144 bulunur.\n4) Bu durumda 144'ün katı olan her dakikada (144, 288, 432, ...) kesinlikle reklam yayını yapılıyor olacaktır. Şıklarda 144'ün katı olan değer 432'dir (144 · 3 = 432)."
+  },
+  {
+    "id": "mat_04_orj_033",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Her gün ilk metrobüsün 07.30'da geçtiği bir duraktan 35 dakikada bir metrobüs geçmektedir. Bu durağa metrobüsün geleceği saatten 5 dakika önce gelen Yavuz aşağıdaki duyuruyu görmüştür.\n\nDUYURU:\nDeğerli Yolcularımız durağımıza ilk metrobüs geliş saati 07.40 olarak güncellenmiştir. Ayrıca durağımıza metrobüs artık 20 dakikada bir gelecektir.\n\nYavuz bu duyuruyu gördükten sonra yeni metrobüsün 10 dakika sonra geleceğini görmüştür.\n\nBuna göre, Yavuz bu durağa saat kaçta gelmiş olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "09.00",
+      "09.10",
+      "09.20",
+      "09.30",
+      "09.50"
+    ],
+    "cevap": "09.10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Saat 07.00'ı başlangıç (0. dakika) kabul edelim. Eski düzende ilk metrobüs 30. dakikada gelip 35 dakikada bir geçmektedir. Yavuz metrobüsten 5 dakika önce geldiğine göre geliş dakikası: 30 + 35k - 5 = 25 + 35k olur (k doğal sayı).\n2) Duyuruya göre yeni düzende ilk metrobüs 40. dakikada gelip 20 dakikada bir geçmektedir. Yavuz yeni metrobüsten 10 dakika önce geldiğine göre geliş dakikası: 40 + 20m - 10 = 30 + 20m olur (m doğal sayı).\n3) Her iki ifade aynı anı gösterdiğinden 25 + 35k = 30 + 20m eşitliği kurulur.\n4) Düzenlenirse 35k - 20m = 5 ve her iki taraf 5'e bölünürse 7k - 4m = 1 elde edilir.\n5) Bu eşitliği sağlayan en küçük pozitif tam sayılar k = 3 ve m = 5'tir (7 · 3 - 4 · 5 = 1).\n6) k = 3 için 07.00'dan itibaren geçen süre 25 + 35 · 3 = 130 dakikadır. 130 dakika = 2 saat 10 dakika olduğundan Yavuz durağa 07.00 + 02.10 = 09.10'da gelmiş olabilir."
+  },
+  {
+    "id": "mat_04_orj_034",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Üzerinde A, B, C, D, E, F, G farklı doğal sayılarıyla, çarpma ve eşittir sembolünün bulunduğu bir hesap makinesinde üç farklı işlem yapılıyor:\n- 1. işlem: A · B · C\n- 2. işlem: D · E · F\n- 3. işlem: B · E · G\n\nBirinci işlemin sonucu 64, ikinci işlemin sonucu 105 ve üçüncü işlemin sonucu 40 olduğuna göre, A + C + D + F + G toplamı en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "15",
+      "17",
+      "19",
+      "21",
+      "23"
+    ],
+    "cevap": "17",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen denklemler: A · B · C = 64, D · E · F = 105 = 3 · 5 · 7 ve B · E · G = 40 = 2³ · 5. Tüm harfler birbirinden farklı doğal sayılardır.\n2) E sayısı hem 105'i hem 40'ı böldüğüne göre EBOB(105, 40) = 5 olduğundan E = 1 veya E = 5 olabilir.\n3) A + C + D + F + G toplamını en küçük yapmak için ortak çarpanlar olan E ve B'yi olabildiğince büyük seçelim: E = 5 alınırsa D · F = 105 / 5 = 21 olur. D ve F farklı doğal sayılar olacağından {D, F} = {3, 7} seçilir ve D + F = 3 + 7 = 10 elde edilir.\n4) E = 5 için B · G = 40 / 5 = 8 olur. B aynı zamanda 64'ü böldüğünden B = 8 ve G = 1 seçilirse A · C = 64 / 8 = 8 olur.\n5) A ve C farklı doğal sayılar olduğundan {A, C} = {2, 4} seçilir ve A + C = 2 + 4 = 6 elde edilir.\n6) Seçilen tüm sayılar {1, 2, 3, 4, 5, 7, 8} birbirinden farklıdır. Toplam = (A + C) + (D + F) + G = 6 + 10 + 1 = 17 olarak en küçük değerini alır. (E = 1 seçilseydi D + F en az 7 + 15 = 22 olacağından toplam daha büyük çıkardı.)"
+  },
+  {
+    "id": "mat_04_orj_035",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a, b, c sıfırdan ve birbirinden farklı pozitif tam sayılardır.\n\nEBOB(a·c, b·c, a·b) = a·c olduğuna göre,\nI. EBOB(b, a) = a\nII. EBOB(b, c) = b\nIII. EKOK(a, c) = b\n\nifadelerinden hangileri her zaman doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "cevap": "Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) EBOB(a·c, b·c, a·b) = a·c olması, a·c sayısının hem b·c sayısını hem de a·b sayısını tam böldüğü anlamına gelir.\n2) a·c sayısı b·c sayısını tam böldüğüne göre (b·c) / (a·c) = b / a tam sayıdır; yani a sayısı b'yi tam böler.\n3) a·c sayısı a·b sayısını tam böldüğüne göre (a·b) / (a·c) = b / c tam sayıdır; yani c sayısı b'yi tam böler.\n4) I. öncül: a sayısı b'yi tam böldüğü ve sayılar pozitif olduğu için EBOB(b, a) = a her zaman doğrudur.\n5) II. öncül: c sayısı b'yi tam böldüğü için EBOB(b, c) = c olur. b ve c farklı olduğundan EBOB(b, c) = b yanlıştır.\n6) III. öncül: a = 2, c = 3 ve b = 12 alınırsa EBOB(6, 36, 24) = 6 = a·c koşulu sağlanır, ancak EKOK(2, 3) = 6 ≠ 12 = b olur. Yani III her zaman doğru değildir. Dolayısıyla yalnızca I her zaman doğrudur."
+  },
+  {
+    "id": "mat_04_orj_036",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "4. EBOB - EKOK",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Ozan'ın bilgisayarında bulunan eşit boyutlu fotoğraflardan oluşan 6 tane fotoğraf dosyasının başlangıçtaki boyutları sırasıyla 1. dosya 900 MB, 2. dosya 750 MB, 3. dosya 810 MB, 4. dosya 600 MB, 5. dosya 450 MB ve 6. dosya 270 MB'dir.\n\nOzan 6 numaralı dosya içerisindeki tüm fotoğrafları diğer 5 dosyaya rastgele dağıttıktan sonra dosyaların yeni boyutları sırasıyla 1. dosya 924 MB, 2. dosya 780 MB, 3. dosya 864 MB, 4. dosya 672 MB, 5. dosya 540 MB ve 6. dosya 0 MB olmuştur.\n\nBuna göre, son durumda 2 numaralı dosyadaki fotoğraf sayısı en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "78",
+      "130",
+      "156",
+      "195",
+      "260"
+    ],
+    "cevap": "130",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tüm fotoğraflar eşit boyutlu olduğuna göre bir fotoğrafın boyutuna x MB diyelim. Her dosyadaki fotoğraf sayısı tam sayı olduğundan x sayısı hem başlangıçtaki dosya boyutlarını hem de aktarım sonrasındaki dosya boyutlarını (dolayısıyla dosyalardaki artış miktarlarını) tam bölmelidir.\n2) Başlangıç boyutları olan 900, 750, 810, 600, 450 ve 270 sayılarının en büyük ortak böleni EBOB(900, 750, 810, 600, 450, 270) = 30'dur.\n3) 6 numaralı dosyadan diğer 5 dosyaya aktarılan boyut artışları sırasıyla:\n   - 1. dosya: 924 - 900 = 24 MB\n   - 2. dosya: 780 - 750 = 30 MB\n   - 3. dosya: 864 - 810 = 54 MB\n   - 4. dosya: 672 - 600 = 72 MB\n   - 5. dosya: 540 - 450 = 90 MB\n4) Bu artış miktarlarının en büyük ortak böleni EBOB(24, 30, 54, 72, 90) = 6'dır.\n5) Hem başlangıç boyutlarını hem de artış miktarlarını bölen en büyük sayı EBOB(30, 6) = 6 MB olduğundan, bir fotoğrafın boyutu en fazla x = 6 MB olabilir.\n6) 2 numaralı dosyadaki fotoğraf sayısının en az olması için fotoğraf boyutu en büyük (6 MB) seçilir ve son durumda 2 numaralı dosyada en az 780 / 6 = 130 fotoğraf bulunur."
+  }
+]

@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "mat_03_k_01",
+    "kaynak": "YKS TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "Dört basamaklı 52a4 sayısı 4 ile tam bölünebilmektedir. Buna göre 'a' rakamının alabileceği farklı değerler toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "20",
+      "22",
+      "24",
+      "18",
+      "16"
+    ],
+    "cevap": "20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 4 ile bölünebilme kuralı: Sayının son iki basamağının (a4) oluşturduğu sayı 4'ün katı olmalıdır.\n2) a4 sayısının 4'e bölünmesi için:\n   • a = 0 ise 04 (4'e tam bölünür)\n   • a = 2 ise 24 (4'e tam bölünür)\n   • a = 4 ise 44 (4'e tam bölünür)\n   • a = 6 ise 64 (4'e tam bölünür)\n   • a = 8 ise 84 (4'e tam bölünür)\n3) 'a' rakamlarının toplamı: 0 + 2 + 4 + 6 + 8 = 20 bulunur."
+  },
+  {
+    "id": "mat_03_o_01",
+    "kaynak": "YKS TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "Rakamları farklı dört basamaklı 7a3b sayısı 5 ile bölündüğünde 2 kalanını veren bir çift sayıdır. Bu sayı 3 ile tam bölünebildiğine göre, 'a' kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "5",
+      "2",
+      "8",
+      "4"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 5 ile bölündüğünde 2 kalanını veriyorsa birler basamağı (b) ya 2 ya da 7 olabilir.\n2) Soruda sayının 'çift sayı' olduğu söylenmiş. O halde b = 2 olmalıdır!\n   Sayımız: 7a32\n3) Şimdi 3 ile tam bölünme kuralı: Rakamları toplamı 3'ün katı olmalı:\n   7 + a + 3 + 2 = 12 + a\n   a = 0, 3, 6, 9 olabilir.\n4) Sorunun başına dikkat: 'Rakamları farklı'!\n   Sayıdaki rakamlar: 7, 3, 2.\n   • a = 3 olamaz (3 zaten var)\n   • a = 0, 6, 9 olabilir.\n   Şıklarda bulunan uygun değer: 6'dır."
+  },
+  {
+    "id": "mat_03_z_01",
+    "kaynak": "YKS TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Zor",
+    "soru": "A sayısının 12 ile bölümünden kalan 7'dir. Buna göre, A² + 3A + 5 sayısının 6 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Pratik Kalan Aritmetiği Kuralı:\n1) A'nın 12 ile bölümünden kalan 7 ise, 6 ile bölümünden kalan: 7'nin 6'ya bölümünden kalan 1'dir. Yani A ≡ 1 (mod 6).\n2) Denklemde A yerine doğrudan 1 yazabiliriz:\n   1² + 3(1) + 5 = 1 + 3 + 5 = 9\n3) 9'un 6 ile bölümünden kalan:\n   9 = 6 × 1 + 3 → Kalan 3 bulunur."
+  },
+  {
+    "id": "mat_03_osym_01",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir kütüphanedeki kitaplar üçerli paketlendiğinde 2 kitap, beşerli paketlendiğinde 4 kitap, altışarlı paketlendiğinde ise 5 kitap artmaktadır. Kütüphanedeki kitap sayısı 150'den fazla olduğuna göre, en az kaç kitap vardır?",
+    "gorsel": null,
+    "siklar": [
+      "179",
+      "180",
+      "169",
+      "181",
+      "175"
+    ],
+    "cevap": "179",
+    "aciklama": "⭐ ÖSYM Tarzı Kurgu:\n1) Kitap sayısına K diyelim:\n   K = 3a + 2 = 5b + 4 = 6c + 5\n2) Dikkat edilirse her bir bölenden kalan çıkarıldığında fark hep 1'dir:\n   3 - 2 = 1\n   5 - 4 = 1\n   6 - 5 = 1\n3) O halde K sayısına 1 eklersek:\n   K + 1 sayısı 3, 5 ve 6'nın tam katı olur!\n4) EKOK(3, 5, 6) = 30'dur.\n5) K + 1 sayısı 30'un katıdır. K > 150 istendiği için:\n   30'un 150'den büyük katları: 180\n   K + 1 = 180 → K = 179 bulunur."
+  },
+  {
+    "id": "mat_03_k_02",
+    "kaynak": "YKS TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "Dört basamaklı 4a5b sayısı 5 ile tam bölünebilen tek bir sayıdır.\nBu sayı aynı zamanda 3 ile tam bölünebildiğine göre, a'nın alabileceği DEĞERLER TOPLAMI kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "9",
+      "12",
+      "15",
+      "18",
+      "21"
+    ],
+    "cevap": "12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 5 ile bölünebilen sayıların son basamağı (b) 0 veya 5'tir.\n2) Sayı TEK sayı dendiği için son basamak b = 5 olmak zorundadır.\n   Sayımız: 4a55 oldu.\n3) 3 ile bölünebilme kuralı: Rakamları toplamı 3'ün katı olmalıdır.\n   4 + a + 5 + 5 = 14 + a = 3k\n4) a bir rakam olduğuna göre:\n   • 14 + 1 = 15 (a = 1)\n   • a = 1 + 3 = 4\n   • a = 4 + 3 = 7\n5) a'nın değerleri: {1, 4, 7}\n6) Toplamları: 1 + 4 + 7 = 12 bulunur."
+  },
+  {
+    "id": "mat_03_o_02",
+    "kaynak": "YKS TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "Beş basamaklı 7x43y sayısı 12 ile tam bölünebildiğine göre, x + y toplamının alabileceği EN BÜYÜK değer kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "cevap": "13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 12 ile tam bölünebilme kuralı: Sayı hem 3 hem 4 ile tam bölünmelidir.\n2) 4 ile bölünebilme: Son iki basamak (3y) 4'ün katı olmalı → y = 2 veya y = 6.\n3) Durum 1 (y = 6): 7 + x + 4 + 3 + 6 = 20 + x = 3k → x ∈ {1, 4, 7}. En büyük x = 7 → x + y = 7 + 6 = 13.\n4) Durum 2 (y = 2): 7 + x + 4 + 3 + 2 = 16 + x = 3k → x ∈ {2, 5, 8}. En büyük x = 8 → x + y = 8 + 2 = 10.\n5) İki durumdan x + y toplamının alabileceği EN BÜYÜK değer 13 bulunur."
+  },
+  {
+    "id": "mat_03_z_02",
+    "kaynak": "YKS TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Zor",
+    "soru": "A sayısının 15 ile bölümünden kalan 11 olduğuna göre,\n(A² + 2A + 3) sayısının 5 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kalan bulma sorularında pratik kural: Sayının yerine doğrudan kalanı yazabiliriz!\n2) A sayısının 15 ile bölümünden kalan 11 ise, 5 ile bölümünden kalan: 11'in 5 ile bölümünden kalan 1'dir. Yani A ≡ 1 (mod 5).\n3) İfadede A yerine 1 yazalım:\n   (1)² + 2(1) + 3 = 1 + 2 + 3 = 6\n4) 6'nın 5 ile bölümünden kalan:\n   6 = 5 × 1 + 1 → Kalan 1 bulunur."
+  },
+  {
+    "id": "mat_03_osym_02",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir miktar ceviz bir grup çocuğa 6'şar 6'şar paylaştırıldığında 4 ceviz, 8'er 8'er paylaştırıldığında ise 6 ceviz artmaktadır.\nCeviz sayısı 100'den fazla olduğuna göre, EN AZ kaç ceviz vardır?",
+    "gorsel": null,
+    "siklar": [
+      "118",
+      "120",
+      "142",
+      "144",
+      "166"
+    ],
+    "cevap": "118",
+    "aciklama": "⭐ ÖSYM Tarzı Bölme-EKOK Kurgusu:\n1) Ceviz sayısına C diyelim:\n   C = 6x + 4 = 8y + 6\n2) Dikkat edilirse kalanlar ile bölenler arasındaki fark sabittir:\n   6 - 4 = 2\n   8 - 6 = 2\n3) Her tarafa 2 ekleyelim:\n   C + 2 = 6x + 6 = 8y + 8\n   Yani (C + 2) sayısı hem 6'nın hem de 8'in tam katıdır!\n4) EKOK(6, 8) = 24'tür.\n   C + 2 = 24k\n5) Ceviz sayısı 100'den fazla dendiği için k = 5 seçelim:\n   24 × 5 = 120\n   C + 2 = 120 → C = 118 bulunur."
+  },
+  {
+    "id": "mat_03_3d_01",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "43433 sayısı 43'e bölündüğünde bölüm x, kalan y olmaktadır.\n\nBuna göre, x + y toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "103",
+      "113",
+      "1010",
+      "1013",
+      "1018"
+    ],
+    "cevap": "1013",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bölme algoritmasını adım adım yapalım:\n   • 43'ün içinde 43 -> 1 defa (1 · 43 = 43, kalan 0)\n   • 4'ü aşağı indiririz: 4'ün içinde 43 yok -> bölüme '0' yazarız.\n   • 3'ü aşağı indiririz: 43'ün içinde 43 -> 1 defa (1 · 43 = 43, kalan 0)\n   • Son 3'ü aşağı indiririz: 3'ün içinde 43 yok -> bölüme '0' yazarız.\n2) Böylece bölüm x = 1010 ve kalan y = 3 olur.\n3) x + y = 1010 + 3 = 1013 bulunur."
+  },
+  {
+    "id": "mat_03_3d_02",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "A ve B birer sayma sayısıdır.\nA sayısı B'ye bölündüğünde bölüm 3, kalan 5 olmaktadır.\n\nBuna göre, A en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "19",
+      "21",
+      "23",
+      "25",
+      "27"
+    ],
+    "cevap": "23",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bölme kuralı: Bölünen = (Bölen · Bölüm) + Kalan\n   A = 3 · B + 5\n2) Bölmenin altın kuralı: Kalan < Bölen olmalıdır!\n   5 < B\n3) A'nın en küçük olması için B'nin en küçük seçilmesi gerekir.\n   5'ten büyük en küçük sayma sayısı B = 6'dır.\n4) A = 3 · 6 + 5 = 18 + 5 = 23 bulunur."
+  },
+  {
+    "id": "mat_03_3d_03",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "A ve B tam sayılar olmak üzere,\nA sayısı B'ye bölündüğünde bölüm 4, kalan 5'tir.\n\nA + B = 95 olduğuna göre, B kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "cevap": "18",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bölme eşitliğini kuralım:\n   A = 4 · B + 5\n2) Verilen toplamda A yerine (4B + 5) yazalım:\n   (4B + 5) + B = 95\n   5B + 5 = 95\n   5B = 90\n   B = 18 bulunur.\n3) Kontrol: Kalan 5 < 18 sağlandığı için B = 18 doğrudur."
+  },
+  {
+    "id": "mat_03_3d_04",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "x, y, a ve b sayma sayılarıdır.\n• x sayısı 7'ye bölündüğünde kalan y olmaktadır.\n• a sayısı b'ye bölündüğünde kalan 10 olmaktadır.\n\nBuna göre, b - y farkının alabileceği EN KÜÇÜK değer kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kalan daima bölenden küçüktür kuralı:\n   • x / 7 işleminde kalan y ise: 0 ≤ y < 7\n   • a / b işleminde kalan 10 ise: b > 10\n2) b - y farkının EN KÜÇÜK olması için:\n   • b'yi mümkün olduğunca KÜÇÜK seçmeliyiz -> b = 11 (sayma sayısı ve b > 10)\n   • y'yi mümkün olduğunca BÜYÜK seçmeliyiz -> y = 6 (y < 7)\n3) b - y = 11 - 6 = 5 bulunur."
+  },
+  {
+    "id": "mat_03_3d_05",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "Bir bölme işleminde x ve y sayma sayısı olmak üzere; bölünen x, bölen y, bölüm 4 ve kalan 3'tür.\n\nBuna göre,\n(x + 4y + 1) / (2y + 1)\n\nifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bölme eşitliğini yazalım:\n   x = 4y + 3\n2) Bu x ifadesini sorulan kesirde yerine yazalım:\n   Pay = x + 4y + 1 = (4y + 3) + 4y + 1 = 8y + 4\n3) Payı 4 parantezine alalım:\n   Pay = 4(2y + 1)\n4) Kesri sadeleştirelim:\n   4(2y + 1) / (2y + 1) = 4 bulunur."
+  },
+  {
+    "id": "mat_03_3d_06",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "x bir tam sayı olmak üzere,\nA sayısı (x + 7)'ye bölündüğünde bölüm x, kalan (2x + 1) olmaktadır.\n\nBuna göre, A'nın alabileceği EN BÜYÜK değer kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "63",
+      "67",
+      "71",
+      "74",
+      "81"
+    ],
+    "cevap": "71",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bölme kuralına göre kalan, bölenden daima küçüktür:\n   Kalan < Bölen\n   2x + 1 < x + 7  =>  x < 6\n   Ayrıca kalan negatif olamaz: 2x + 1 ≥ 0 => x ≥ 0.\n2) A'nın en büyük değeri için x en büyük tam sayı değeri olan 5 seçilir.\n3) x = 5 için:\n   • Bölen = 5 + 7 = 12\n   • Bölüm = 5\n   • Kalan = 2(5) + 1 = 11 (11 < 12 kuralı sağlandı)\n4) A = 12 · 5 + 11 = 60 + 11 = 71 bulunur."
+  },
+  {
+    "id": "mat_03_3d_07",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Zor",
+    "soru": "a ve b pozitif tam sayılardır.\n127 sayısı a'ya bölündüğünde bölüm b, kalan 7 olmaktadır.\n\nBuna göre, a'nın alabileceği kaç farklı değer vardır?",
+    "gorsel": null,
+    "siklar": [
+      "10",
+      "11",
+      "12",
+      "14",
+      "15"
+    ],
+    "cevap": "10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bölme eşitliğini kuralım:\n   127 = a · b + 7\n   a · b = 120\n2) Kural: Kalan < Bölen olduğu için 7 < a olmalıdır (a > 7).\n3) 120 sayısının pozitif bölen sayısını bulalım:\n   120 = 2³ · 3¹ · 5¹\n   Pozitif bölen sayısı = (3 + 1)(1 + 1)(1 + 1) = 4 · 2 · 2 = 16 tanedir.\n4) Bu 16 bölenden 7 ve 7'den küçük olanları çıkaralım:\n   1, 2, 3, 4, 5, 6 (toplam 6 tanedir).\n5) a > 7 olan bölen sayısı = 16 - 6 = 10 farklı değer bulunur."
+  },
+  {
+    "id": "mat_03_3d_08",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Zor",
+    "soru": "a, b ve c birer pozitif tam sayıdır.\n• a sayısı b'ye bölündüğünde bölüm 9, kalan 3'tür.\n• b sayısı 4'e bölündüğünde bölüm c, kalan 2'dir.\n\nBuna göre, a sayısının 12 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "9",
+      "8",
+      "7",
+      "6",
+      "5"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki bölme işlemini denklem olarak yazalım:\n   • a = 9b + 3\n   • b = 4c + 2\n2) İkinci denklemdeki b'yi birinci denklemde yerine yazalım:\n   a = 9(4c + 2) + 3\n   a = 36c + 18 + 3\n   a = 36c + 21\n3) Şimdi a'nın 12 ile bölümünden kalanı bulalım:\n   • 36c terimi 12'ye tam bölünür (kalan 0).\n   • 21 terimini 12'ye böldüğümüzde: 21 = 12 · 1 + 9 (kalan 9'dur).\n4) Dolayısıyla a'nın 12 ile bölümünden kalan 9 bulunur."
+  },
+  {
+    "id": "mat_03_3d_09",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir öğrenci verilen bir A sayısını 55'e bölmek istiyor. Öğrenci, verilen A sayısının 3 olan yüzler basamağındaki rakamı 6 olarak gördüğü için kalanı 5 buluyor.\n\nBuna göre, öğrenci bu bölme işlemini doğru yapsaydı kalanı kaç bulurdu?",
+    "gorsel": null,
+    "siklar": [
+      "10",
+      "12",
+      "15",
+      "25",
+      "35"
+    ],
+    "cevap": "35",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yüzler basamağındaki 3 rakamı 6 olarak görüldüyse, sayı:\n   (6 - 3) · 100 = 300 fazla okunmuştur.\n2) Öğrencinin böldüğü yanlış sayı: A + 300'dür.\n3) Bu sayının 55 ile bölümünden kalan 5 ise:\n   (A + 300) ≡ 5 (mod 55)\n4) 300'ün 55 ile bölümünden kalanını bulalım:\n   300 = 55 · 5 + 25 (kalan 25'tir).\n5) Denklemde yerine yazalım:\n   A + 25 ≡ 5 (mod 55)\n   A ≡ 5 - 25 = -20 (mod 55)\n   Pozitif kalan için 55 ekleyelim:\n   -20 + 55 = 35 bulunur."
+  },
+  {
+    "id": "mat_03_3d_10",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Ardışık 35 çift tam sayının toplamı aşağıdakilerden hangisine DAİMA tam bölünür?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "9",
+      "12",
+      "14",
+      "20"
+    ],
+    "cevap": "14",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tek sayıda (35 adet) ardışık sayıların toplamı:\n   Toplam = (Terim Sayısı) · (Ortanca Terim)\n2) Terim sayısı 35'tir. Ortanca terim bir çift tam sayı olduğundan 2k şeklinde yazılabilir.\n3) Toplam = 35 · (2k) = 70k'dır.\n4) 70 sayısı şıklardaki hangi sayıya tam bölünür?\n   70 = 14 · 5 olduğundan 70k sayısı k tam sayısının değerinden bağımsız olarak DAİMA 14'e tam bölünür."
+  },
+  {
+    "id": "mat_03_ori_01",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "X, Y ve Z birer doğal sayıdır.\n• X sayısı 6'ya bölündüğünde bölüm Y, kalan 4'tür.\n• (X + 10) sayısı (Y + 2)'ye bölündüğünde bölüm 6, kalan Z'dir.\n\nBuna göre, Z kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk bölme eşitliğini yazalım:\n   X = 6Y + 4\n2) Şimdi (X + 10) ifadesini oluşturalım:\n   X + 10 = (6Y + 4) + 10 = 6Y + 14\n3) İkinci bölmede bölen (Y + 2) ve bölüm 6'dır:\n   6(Y + 2) = 6Y + 12\n4) O halde:\n   X + 10 = 6(Y + 2) + 2\n5) Bölme kuralı gereğince kalan Z = 2 olur (Kalan 2 < bölen Y+2 kuralı da sağlanır)."
+  },
+  {
+    "id": "mat_03_ori_02",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "a, b ve c birer sayma sayısı olmak üzere,\n• a sayısı b'ye bölündüğünde bölüm 3, kalan 1'dir.\n• a sayısı c'ye bölündüğünde bölüm 4, kalan 2'dir.\n\nBuna göre, c'nin b türünden eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(b + 3) / 2",
+      "(b - 3) / 4",
+      "(3b - 1) / 4",
+      "(4b - 3) / 2",
+      "(3b - 4) / 2"
+    ],
+    "cevap": "(3b - 1) / 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki bölme işlemini denklemleştirelim:\n   • a = 3b + 1\n   • a = 4c + 2\n2) İki ifade de a'ya eşit olduğundan birbirine eşitleyelim:\n   4c + 2 = 3b + 1\n3) c'yi yalnız bırakalım:\n   4c = 3b + 1 - 2\n   4c = 3b - 1\n   c = (3b - 1) / 4 bulunur."
+  },
+  {
+    "id": "mat_03_3d_011",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "ab iki basamaklı bir doğal sayı olmak üzere, ab sayısının (a + b) sayısına bölümünden bölüm 3 ve kalan 4 olduğuna göre, a + b toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "cevap": "7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bölme işleminde bölünen = bölen × bölüm + kalan ve kalan < bölen kuralları geçerlidir.\n2) ab = 3·(a + b) + 4 ve 4 < a + b (yani a + b ≥ 5) olmalıdır.\n3) ab iki basamaklı sayısını 10a + b olarak çözümleyelim:\n10a + b = 3a + 3b + 4\n7a - 2b = 4\n2b = 7a - 4\n4) 2b çift olduğundan 7a - 4 de çift olmalı, dolayısıyla a çift bir rakamdır (a ∈ {2, 4, 6, 8}).\n5) a = 2 için 2b = 14 - 4 = 10 ⇒ b = 5 olur. (a = 4 için 2b = 24 ⇒ b = 12 rakam değildir; daha büyük a değerleri için de b ≥ 12 çıkar.)\n6) Kontrol: ab = 25, a + b = 7 > 4 ve 25 = 3·7 + 4 sağlanır.\n7) Buna göre a + b = 2 + 5 = 7 bulunur. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_012",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "ab87 dört basamaklı, ab iki basamaklı, xy3 üç basamaklı doğal sayılardır. ab87 sayısının ab sayısına bölümünden bölüm xy3 ve kalan 15 olduğuna göre, a + b - x - y ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "6",
+      "5",
+      "4",
+      "3"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bölme işleminde ab87 = ab · xy3 + 15 ve kalan < bölen kuralından 15 < ab olmalıdır.\n2) Klasik bölme adımlarını izleyelim:\n- ab87 sayısının soldan ilk iki basamağı olan ab içinde ab sayısı 1 kez vardır; bu nedenle yüzler basamağı x = 1 olur.\n- Çıkarma sonucunda 0 kalır, 8 rakamı aşağı indirilir. 15 < ab olduğundan 8 içinde ab yoktur; bu nedenle onlar basamağı y = 0 olur.\n- Ardından 7 rakamı aşağı indirilir ve 87 sayısı elde edilir. 87 sayısının ab'ye bölümünden bölüm 3 ve kalan 15'tir.\n3) Buradan 87 = 3 · ab + 15 ⇒ 3 · ab = 72 ⇒ ab = 24 bulunur (15 < 24 şartı sağlanır).\n4) Kontrol: 24 · 103 + 15 = 2472 + 15 = 2487.\n5) Değerler: a = 2, b = 4, x = 1, y = 0.\n6) a + b - x - y = 2 + 4 - 1 - 0 = 5 bulunur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_013",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "a, b ve c birer pozitif tam sayı olmak üzere, a sayısının b sayısına bölümünden bölüm 9, kalan 3; b sayısının 4 sayısına bölümünden bölüm c, kalan 2'dir. Buna göre, a sayısının 12 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "9",
+      "8",
+      "7",
+      "6",
+      "5"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk bölme işleminden a = 9b + 3 (b > 3) elde edilir.\n2) İkinci bölme işleminden b = 4c + 2 (c pozitif tam sayı olduğu için b ≥ 6 > 3 sağlanır) elde edilir.\n3) b ifadesini ilk denklemde yerine yazalım:\na = 9·(4c + 2) + 3 = 36c + 18 + 3 = 36c + 21\n4) a sayısının 12 ile bölümünden kalanı bulmak için ifadeyi 12 parantezine göre düzenleyelim:\na = 12·(3c) + 12·1 + 9 = 12·(3c + 1) + 9\n5) 0 ≤ 9 < 12 olduğundan a sayısının 12 ile bölümünden kalan 9'dur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_014",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Zor",
+    "soru": "B bir doğal sayı, a ve b tam sayılar olmak üzere, B sayısının (a + 20) sayısına bölümünden bölüm b ve kalan a² olduğuna göre, a'nın alabileceği kaç farklı değer vardır?",
+    "gorsel": null,
+    "siklar": [
+      "9",
+      "8",
+      "7",
+      "6",
+      "5"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bölme işleminde kalan, daima 0 veya pozitif olup bölenden küçük olmalıdır:\n0 ≤ a² < a + 20\n2) a² ≥ 0 her a tam sayısı için sağlanır. İkinci eşitsizliği çözelim:\na² - a - 20 < 0\n(a - 5)·(a + 4) < 0\n3) Eşitsizliğin kökleri a = -4 ve a = 5'tir. Çarpım negatif olduğundan -4 < a < 5 aralığındaki tam sayılar sağlanır.\n4) Bu aralıktaki a tam sayıları: -3, -2, -1, 0, 1, 2, 3, 4 olmak üzere toplam 8 tanedir.\n5) Bu değerlerin her biri için a + 20 ≥ 17 > 0 olur ve örneğin b = 1 seçildiğinde B = (a + 20) + a² bir doğal sayı olur.\n6) Dolayısıyla a'nın alabileceği 8 farklı değer vardır. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_015",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Zor",
+    "soru": "xyz36 beş basamaklı, ab iki basamaklı doğal sayılardır. xyz36 sayısının 92 ile bölümünden kalan ab olduğuna göre, ab'nin alabileceği kaç farklı değer vardır?",
+    "gorsel": null,
+    "siklar": [
+      "20",
+      "24",
+      "28",
+      "32",
+      "40"
+    ],
+    "cevap": "20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bölme işlemine göre xyz36 = 92·k + ab yazılabilir ve kalan < bölen kuralından 10 ≤ ab < 92 olmalıdır (ab iki basamaklı doğal sayı).\n2) xyz36 sayısının son iki basamağı 36 olduğu için bu sayı 4 ile tam bölünür.\n3) Bölen olan 92 = 4·23 de 4 ile tam bölündüğünden, ab = xyz36 - 92k farkı da kesinlikle 4'ün katı olmalıdır.\n4) Ayrıca xyz36 = 100·xyz + 36 ≡ 8·xyz + 36 (mod 92) olduğundan ve EBOB(8, 92) = 4 olup xyz tüm üç basamaklı sayıları (900 farklı değeri) alabildiğinden, 92'den küçük 4'ün katı olan her kalan değeri elde edilebilir.\n5) 10 ≤ ab < 92 aralığındaki 4'ün katları: 12, 16, 20, ..., 88'dir.\n6) Terim sayısı = (88 - 12)/4 + 1 = 76/4 + 1 = 19 + 1 = 20 olur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_016",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a, b, c, d, e, f, h birer sayma sayısı olmak üzere;\n• a sayısının b sayısına bölümünden bölüm 2, kalan 0'dır.\n• b sayısının c sayısına bölümünden bölüm 12, kalan 0'dır.\n• c sayısının d sayısına bölümünden bölüm 30, kalan 0'dır.\n• d sayısının e sayısına bölümünden bölüm 56, kalan 0'dır.\n• e sayısının f sayısına bölümünden bölüm 90, kalan 0'dır.\n• f sayısının h sayısına bölümünden bölüm 132, kalan 0'dır.\nBuna göre, a sayısı en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "13!",
+      "12!",
+      "11!",
+      "10!",
+      "9!"
+    ],
+    "cevap": "12!",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen bölme işlemlerini denklem olarak yazalım (kalanlar 0 olduğu için tam bölünmedir):\n- a = 2·b\n- b = 12·c\n- c = 30·d\n- d = 56·e\n- e = 90·f\n- f = 132·h\n2) Bu eşitlikleri sırayla birbirinin yerine yazarak a'yı h cinsinden bulalım:\na = 2 · 12 · 30 · 56 · 90 · 132 · h\n3) Çarpanları ardışık iki sayının çarpımı şeklinde yazalım:\n2 = 1·2\n12 = 3·4\n30 = 5·6\n56 = 7·8\n90 = 9·10\n132 = 11·12\n4) O hâlde a = (1·2·3·4·5·6·7·8·9·10·11·12)·h = 12! · h olur.\n5) h bir sayma sayısı (en az 1) olduğuna göre a en az 12! · 1 = 12! olur. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_017",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "Rakamları sıfırdan ve birbirinden farklı bir doğal sayı, rakamlarının her birine tam bölünüyor ise bu sayıya bölen sayı denir. Buna göre, aşağıda verilenlerin hangisi bölen sayı değildir?",
+    "gorsel": null,
+    "siklar": [
+      "12",
+      "312",
+      "357",
+      "315",
+      "936"
+    ],
+    "cevap": "357",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanıma göre bir sayının \"bölen sayı\" olması için rakamlarının sıfırdan ve birbirinden farklı olması ve sayının her bir rakamına tam bölünmesi gerekir.\n2) Seçenekleri tek tek inceleyelim:\n- A) 12: Rakamları 1 ve 2'dir. 12, 1'e ve 2'ye tam bölünür. Bölen sayıdır.\n- B) 312: Rakamları 3, 1 ve 2'dir. 312 çift olup rakamları toplamı 6'dır; 3, 1 ve 2'ye tam bölünür. Bölen sayıdır.\n- C) 357: Rakamları 3, 5 ve 7'dir. Birler basamağı 7 olduğu için 5'e tam bölünemez! Bu nedenle bölen sayı değildir.\n- D) 315: 3, 1 ve 5'e tam bölünür (3+1+5=9, sonu 5). Bölen sayıdır.\n- E) 936: 9+3+6=18 olduğu için 9 ve 3'e, çift ve 3'ün katı olduğu için 6'ya tam bölünür. Bölen sayıdır.\n3) Buna göre bölen sayı olmayan C seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_018",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "345ab beş basamaklı sayısının 10 ile bölümünden kalan 5'tir. Bu sayı 3 ile kalansız bölünebildiğine göre a'nın alabileceği değerlerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "12",
+      "11",
+      "10",
+      "9",
+      "8"
+    ],
+    "cevap": "12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 345ab beş basamaklı sayısının 10 ile bölümünden kalan 5 ise birler basamağındaki b rakamı 5 olmalıdır (b = 5).\n2) Sayı 345a5 şeklindedir. 3 ile kalansız bölünebildiğine göre rakamları toplamı 3'ün katı olmalıdır:\n3 + 4 + 5 + a + 5 = 17 + a = 3k\n3) 17 + a toplamının 3'ün katı olması için a ∈ {1, 4, 7} değerlerini alabilir.\n4) a'nın alabileceği değerlerin toplamı = 1 + 4 + 7 = 12 bulunur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_019",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "2x4y dört basamaklı sayısı 3 ve 4 ile kalansız bölünebildiğine göre, x + y toplamı en fazla kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "cevap": "15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 2x4y dört basamaklı sayısı 4 ile kalansız bölünebildiğine göre son iki basamağındaki 4y sayısı 4'ün katı olmalıdır. Buradan y ∈ {0, 4, 8} olabilir.\n2) x + y toplamının en büyük değerini bulmak için y'yi en büyük değeri olan 8 seçerek deneyelim:\n- y = 8 için sayı 2x48 olur. 3 ile tam bölünmesi için 2 + x + 4 + 8 = 14 + x toplamı 3'ün katı olmalıdır. Buradan x ∈ {1, 4, 7} olur ve en büyük x = 7 bulunur. Bu durumda x + y = 7 + 8 = 15 olur.\n- (Diğer durumları kontrol edersek: y = 4 için x en fazla 8 olup x + y = 12; y = 0 için x en fazla 9 olup x + y = 9 olur.)\n3) Dolayısıyla x + y toplamı en fazla 15'tir. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_020",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "Beş basamaklı 21a7b sayısı 5 ile tam bölünüyor. Bu sayının 9 ile bölümünden kalan 7 olduğuna göre, a'nın alabileceği değerlerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "cevap": "7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 21a7b sayısı 5 ile tam bölünüyorsa birler basamağındaki b rakamı 0 veya 5 olmalıdır.\n2) 9 ile bölümünden kalan 7 olduğu için rakamları toplamının 9 ile bölümünden kalan 7 olmalıdır:\n- b = 0 için: 2 + 1 + a + 7 + 0 = 10 + a ≡ 7 (mod 9) ⇒ 10 + a = 16 ⇒ a = 6.\n- b = 5 için: 2 + 1 + a + 7 + 5 = 15 + a ≡ 7 (mod 9) ⇒ 15 + a = 16 ⇒ a = 1.\n3) Buna göre a'nın alabileceği değerler 6 ve 1'dir.\n4) Toplamları 6 + 1 = 7 bulunur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_021",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "x bir sayma sayısı olmak üzere, 11x + 4 sayısı aşağıdakilerden hangisine eşit olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "97255",
+      "887521",
+      "5321",
+      "214579",
+      "4579134"
+    ],
+    "cevap": "97255",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x bir sayma sayısı olduğundan 11x + 4 sayısının 11 ile bölümünden kalan 4 olmalıdır; yani seçeneklerdeki sayıdan 4 çıkarıldığında elde edilen sayı 11'e tam bölünmelidir.\n2) 11 ile bölünebilme kuralını (sağdan sola +, -, +, - ... işareti vererek toplama) uygulayalım:\n- A) 97255 - 4 = 97251 ⇒ (+1) + (-5) + (+2) + (-7) + (+9) = 0 olduğundan 11'e tam bölünür! (Gerçekten 97255 = 11·8841 + 4'tür.)\n- B) 887521 - 4 = 887517 ⇒ 7 - 1 + 5 - 7 + 8 - 8 = 4 (11'e bölünmez).\n- C) 5321 - 4 = 5317 ⇒ 7 - 1 + 3 - 5 = 4 (11'e bölünmez).\n- D) 214579 - 4 = 214575 ⇒ 5 - 7 + 5 - 4 + 1 - 2 = -2 (11'e bölünmez).\n- E) 4579134 - 4 = 4579130 ⇒ 0 - 3 + 1 - 9 + 7 - 5 + 4 = -5 (11'e bölünmez).\n3) Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_022",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "x doğal sayısının 13 ile bölümünden kalan 4 olduğuna göre, aşağıdakilerden hangisi 13 ile tam bölünür?",
+    "gorsel": null,
+    "siklar": [
+      "x + 6",
+      "x + 5",
+      "2x + 1",
+      "3x + 1",
+      "4x + 1"
+    ],
+    "cevap": "3x + 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x doğal sayısının 13 ile bölümünden kalan 4 ise mod 13'te x yerine 4 yazarak kalanı bulabiliriz (x ≡ 4 (mod 13)).\n2) Seçenekleri kontrol edelim:\n- A) x + 6 ≡ 4 + 6 = 10 (mod 13)\n- B) x + 5 ≡ 4 + 5 = 9 (mod 13)\n- C) 2x + 1 ≡ 2·4 + 1 = 9 (mod 13)\n- D) 3x + 1 ≡ 3·4 + 1 = 13 ≡ 0 (mod 13) ⇒ 13 ile tam bölünür.\n- E) 4x + 1 ≡ 4·4 + 1 = 17 ≡ 4 (mod 13)\n3) Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_023",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "Ardışık 35 çift tam sayının toplamı aşağıdakilerden hangisine daima tam bölünür?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "9",
+      "12",
+      "14",
+      "20"
+    ],
+    "cevap": "14",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ardışık 35 çift tam sayının ortancasını (18. terimi) 2k (k bir tam sayı) olarak alalım.\n2) Ardışık sayılarda toplam = (terim sayısı) × (ortanca terim) olduğundan, bu sayıların toplamı 35 · 2k = 70k olur.\n3) k = 1 seçildiğinde toplam 70 olur. 70 sayısı 6, 9, 12 ve 20'ye tam bölünmez; ancak 70 = 5 · 14 olduğundan 70k ifadesi k hangi tam sayı olursa olsun 14 ile daima tam bölünür.\n4) Doğru cevap 14'tür."
+  },
+  {
+    "id": "mat_03_3d_024",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Zor",
+    "soru": "240 cevizin tamamı, m tane öğrenciye aşağıdaki koşullara uygun olarak dağıtılacaktır:\n• Her bir öğrenci eşit sayıda ceviz alacaktır.\n• Her bir öğrenci en az 2, en fazla 60 ceviz alacaktır.\n• Her bir öğrenciye düşecek ceviz sayısı tek sayı değildir.\n\nBuna göre, m'nin alabileceği kaç farklı değer vardır?",
+    "gorsel": null,
+    "siklar": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "cevap": "13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her bir öğrencinin aldığı ceviz sayısına c diyelim. Tüm cevizler eşit dağıtıldığından m · c = 240 olmalıdır; yani c ve m, 240'ın pozitif tam sayı bölenleridir.\n2) Koşula göre c tek sayı değildir, yani c çift olmalıdır ve 2 ≤ c ≤ 60 aralığında bulunmalıdır.\n3) 240 = 2⁴ · 3¹ · 5¹ biçiminde asal çarpanlarına ayrılır. c çift olduğundan c = 2 · d yazılabilir; burada d, 240 / 2 = 120 = 2³ · 3¹ · 5¹ sayısının pozitif tam sayı bölenidir.\n4) 120'nin pozitif tam sayı bölen sayısı (3 + 1) · (1 + 1) · (1 + 1) = 4 · 2 · 2 = 16 tanedir. Yani 240'ın 16 tane pozitif çift böleni vardır.\n5) Bu 16 çift bölenden 60'tan büyük olanlar 80, 120 ve 240 olmak üzere 3 tanedir.\n6) Geriye 16 - 3 = 13 farklı c değeri (2, 4, 6, 8, 10, 12, 16, 20, 24, 30, 40, 48, 60) kalır ve her bir c değeri için m = 240 / c tek bir farklı değer alır.\n7) Buna göre m'nin alabileceği 13 farklı değer vardır."
+  },
+  {
+    "id": "mat_03_3d_025",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "1! + 2! + 3! + 4! + ... + 27! toplamının 12 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 4! = 1 · 2 · 3 · 4 = 24 olduğundan 4! sayısı 12 ile tam bölünür.\n2) 4'ten büyük tüm n doğal sayıları için n! ifadesi 4! çarpanını içerdiğinden 4!, 5!, 6!, ..., 27! terimlerinin her birinin 12 ile bölümünden kalan 0'dır.\n3) Bu nedenle toplamın 12 ile bölümünden kalanını ilk üç terim belirler: 1! + 2! + 3! = 1 + 2 + 6 = 9.\n4) 9 sayısının 12 ile bölümünden kalan 9'dur."
+  },
+  {
+    "id": "mat_03_3d_026",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "Beş basamaklı 705ab doğal sayısı 30 ile tam bölünebildiğine göre, a + b toplamının en büyük değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "9",
+      "15",
+      "16",
+      "18"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir sayının 30 ile tam bölünebilmesi için aralarında asal olan 3 ve 10 ile tam bölünmesi gerekir.\n2) 705ab sayısı 10 ile tam bölündüğüne göre birler basamağındaki rakam b = 0 olmalıdır.\n3) Sayı 3 ile tam bölündüğüne göre rakamları toplamı 3'ün katı olmalıdır: 7 + 0 + 5 + a + 0 = 12 + a = 3k.\n4) Buradan a rakamı 0, 3, 6 veya 9 değerlerini alabilir. a'nın en büyük değeri 9'dur.\n5) Sonuç olarak a + b toplamının en büyük değeri 9 + 0 = 9 olur."
+  },
+  {
+    "id": "mat_03_3d_027",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "3a4b dört basamaklı bir doğal sayıdır.\n3a4b tane şekerin tamamı 45 öğrenciye, her öğrenciye eşit sayıda şeker düşecek biçimde paylaştırılabildiğine göre, bir öğrenciye en fazla kaç şeker düşer?",
+    "gorsel": null,
+    "siklar": [
+      "68",
+      "72",
+      "79",
+      "81",
+      "83"
+    ],
+    "cevap": "81",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 3a4b tane şeker 45 öğrenciye eşit olarak paylaştırılabildiğine göre 3a4b dört basamaklı doğal sayısı 45 ile tam bölünmelidir.\n2) 45 = 5 · 9 (5 ve 9 aralarında asal) olduğundan sayı hem 5 ile hem 9 ile tam bölünmelidir.\n3) Bir öğrenciye düşen şeker sayısının en fazla olması için 3a4b sayısı mümkün olduğunca büyük seçilmelidir. 5 ile tam bölünme kuralından b = 0 veya b = 5 olur.\n4) b = 0 için rakamlar toplamı 3 + a + 4 + 0 = 7 + a ifadesi 9'un katı olacağından a = 2 ve sayı 3240 olur (3240 / 45 = 72).\n5) b = 5 için rakamlar toplamı 3 + a + 4 + 5 = 12 + a ifadesi 9'un katı olacağından a = 6 ve sayı 3645 olur (3645 / 45 = 81).\n6) En büyük sayı 3645 olduğundan bir öğrenciye en fazla 3645 / 45 = 81 şeker düşer."
+  },
+  {
+    "id": "mat_03_3d_028",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "Dört basamaklı rakamları farklı 12ab doğal sayısının 15 ile bölümünden kalan 6'dır.\nBuna göre, a yerine yazılabilecek kaç farklı değer vardır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 12ab doğal sayısının 15 ile bölümünden kalan 6 ise 12ab = 15k + 6 = 3(5k + 2) biçiminde yazılabilir.\n2) Bu ifade 3'ün katı olduğundan 12ab sayısı 3 ile tam bölünür; ayrıca 5 ile bölümünden kalan, 6'nın 5 ile bölümünden kalan olan 1'dir.\n3) 5 ile bölümünden kalan 1 olduğu için b rakamı 1 veya 6 olmalıdır.\n4) Sayının rakamları farklı olduğundan ve yüzler/binler basamağında 1 rakamı bulunduğundan b ≠ 1 olur; dolayısıyla b = 6'dır.\n5) Sayı 12a6 olur. 3 ile tam bölündüğü için rakamları toplamı 1 + 2 + a + 6 = 9 + a = 3m olmalıdır; buradan a ∈ {0, 3, 6, 9} bulunur.\n6) Rakamları farklı koşulundan a ≠ 6 elenir. Geriye a ∈ {0, 3, 9} olmak üzere 3 farklı değer kalır."
+  },
+  {
+    "id": "mat_03_3d_029",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "Üç basamaklı A3B sayısı 6 ile kalansız bölünebilmektedir.\nAynı sayı 5 ile bölündüğünde kalan 3 olduğuna göre, A'nın alabileceği değerler toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "15"
+    ],
+    "cevap": "12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Üç basamaklı A3B sayısının 5 ile bölümünden kalan 3 olduğuna göre birler basamağındaki B rakamı 3 veya 8 olabilir.\n2) Aynı sayı 6 ile kalansız bölünebildiğine göre aralarında asal olan 2 ve 3 ile tam bölünmelidir. 2 ile tam bölünebilmesi için çift sayı olması gerektiğinden B = 8 olur.\n3) Sayı A38 olur. 3 ile tam bölünebilmesi için rakamları toplamı A + 3 + 8 = A + 11 ifadesi 3'ün katı olmalıdır.\n4) A sıfırdan farklı bir rakam olmak üzere A ∈ {1, 4, 7} değerlerini alır.\n5) A'nın alabileceği değerlerin toplamı 1 + 4 + 7 = 12'dir."
+  },
+  {
+    "id": "mat_03_3d_030",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Pozitif tam sayılar kümesinde — işlemi,\n— : \"üzerinde bulunan rakamı yanına kopyala\" olarak tanımlanıyor.\nÖrneğin;\n123̅ : 1233\n14̅5̅ : 14455\n13̿7 : 13337\na321 dört basamaklı sayı olmak üzere,\na̿321\nsayısı 9 ile tam bölündüğüne göre, a sayısının alabileceği değerler toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5",
+      "8",
+      "9",
+      "12",
+      "15"
+    ],
+    "cevap": "12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen örneklerde bir rakamın üzerindeki her çizgi o rakamı yanına bir kez daha kopyalar (13̿7 sayısında 3 üzerinde iki çizgi olduğu için 3 rakamı iki kez kopyalanarak 13337 elde edilmiştir).\n2) Buna göre a̿321 sayısında a rakamının üzerinde iki çizgi bulunduğundan a rakamı yanına iki kez kopyalanır ve altı basamaklı aaa321 sayısı oluşur.\n3) Sayı 9 ile tam bölündüğüne göre rakamları toplamı 9'un katı olmalıdır:\n   a + a + a + 3 + 2 + 1 = 3a + 6 = 9k\n4) 3(a + 2) ifadesinin 9'un katı olabilmesi için (a + 2) sayısı 3'ün katı olmalıdır.\n5) a321 dört basamaklı bir sayı olduğundan a ≠ 0'dır. Bu koşulu sağlayan a rakamları 1, 4 ve 7'dir.\n6) a'nın alabileceği değerler toplamı: 1 + 4 + 7 = 12 bulunur. Doğru cevap D (12) seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_031",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "Bir A pozitif tam sayısı ile ilgili aşağıdaki bilgiler veriliyor:\n• 120 ile bölümünden kalan 97'dir.\n• 4 ile bölümünden kalan a'dır.\n• 5 ile bölümünden kalan b'dir.\n• 12 ile bölümünden kalan c'dir.\nBuna göre, a + b + c toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A pozitif tam sayısının 120 ile bölümünden kalan 97 olduğuna göre A = 120k + 97 (k ∈ ℕ) yazılabilir.\n2) 120 sayısı 4, 5 ve 12 sayılarının her birinin tam katı olduğundan, A'nın bu sayılara bölümünden kalanlar doğrudan 97'nin bu sayılara bölümünden kalanlara eşittir:\n   • 97 = 4 · 24 + 1 ⇒ a = 1\n   • 97 = 5 · 19 + 2 ⇒ b = 2\n   • 97 = 12 · 8 + 1 ⇒ c = 1\n3) Buna göre a + b + c = 1 + 2 + 1 = 4 bulunur. Doğru cevap A (4) seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_032",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Zor",
+    "soru": "34a5b beş basamaklı bir sayı olmak üzere 34a5b tane bilyesi olan Asya'nın bilyeleri ile ilgili aşağıdaki bilgiler veriliyor:\n• Bilyelerini 8 kardeşi ile eşit olarak paylaşabilmekte ve hiç bilye artmamaktadır.\n• Bilyelerini 20 kişiye eşit olarak dağıttığında elinde 17 bilyesi kalmaktadır.\nBuna göre, Asya elindeki bilyelerin en az kaç tanesini çıkarırsa kalan bilyeler 24 kişiye eşit olarak paylaştırılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Asya bilyelerini 8 kardeşi ile eşit olarak paylaştığına göre bilyeler toplam 1 + 8 = 9 kişiye tam bölünmektedir. Yani 34a5b sayısı 9 ile tam bölünür.\n2) Bilyeler 20 kişiye dağıtıldığında 17 bilye kalıyorsa 34a5b sayısının 20 ile bölümünden kalan 17'dir. Bu durumda sayının son iki basamağı 17, 37, 57, 77 veya 97 olmalıdır.\n3) Sayının onlar basamağı 5 olduğundan son iki basamak 5b = 57, yani b = 7 olur. Sayı 34a57'dir.\n4) 9 ile tam bölünebilme kuralından:\n   3 + 4 + a + 5 + 7 = 19 + a = 9k ⇒ a = 8\n   Böylece bilye sayısı 34857 bulunur.\n5) Kalan bilyelerin 24 kişiye eşit paylaştırılabilmesi için çıkarılacak en az bilye sayısı, 34857'nin 24 ile bölümünden kalana eşittir:\n   • 34857 sayısı 9'a tam bölündüğü için 3 ile bölümünden kalan 0'dır.\n   • Son üç basamağı 857 = 8 · 107 + 1 olduğundan 8 ile bölümünden kalan 1'dir.\n6) 0 ≤ r < 24 olmak üzere 3 ile tam bölünen ve 8 ile bölümünden kalan 1 olan sayı r = 9'dur (1, 9, 17 sayılarından yalnızca 9 sayısı 3'ün katıdır).\nDoğru cevap B (9) seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_033",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Zor",
+    "soru": "M = {2, 3, 4, 5, 6, 8, 9, 10, 11}\nve ABCD dört basamaklı bir pozitif tam sayı olmak üzere,\nK(ABCD) = (ABCD'yi kalansız bölebilen M kümesi elemanlarının sayısı) + 2\nolarak tanımlanıyor.\nK(A36B) = 10\nolduğuna göre, A + B toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) M = {2, 3, 4, 5, 6, 8, 9, 10, 11} kümesi 9 elemanlıdır.\n2) K(A36B) = 10 olduğuna göre A36B sayısını kalansız bölebilen M kümesi elemanlarının sayısı 10 - 2 = 8'dir. Yani M'deki 9 elemandan yalnızca 1 tanesi A36B sayısını bölemez.\n3) A36B sayısı 2, 3, 4, 5 veya 6 sayılarından herhangi birine bölünmezse onun katı olan başka bir M elemanına da bölünmeyeceği için en az 2 eleman elenmiş olur. Dolayısıyla A36B sayısı 2, 3, 4, 5 ve 6'ya (ve otomatik olarak 10'a) tam bölünmek zorundadır.\n4) Hem 2'ye hem 5'e bölünebilmesi için B = 0 olmalıdır. Sayı A360 olur (son iki basamağı 60 olduğundan 4'e de bölünür).\n5) 3 ile tam bölünebilmesi için rakamlar toplamı A + 3 + 6 + 0 = A + 9 = 3k olmalıdır. A ≠ 0 olduğundan A ∈ {3, 6, 9} olabilir.\n6) Geriye kalan {8, 9, 11} elemanlarından sadece birinin A360'ı bölmemesi gerekir:\n   • Son üç basamağı 360 = 8 · 45 olduğundan tüm adaylar 8'e tam bölünür.\n   • A = 3 (3360) ve A = 6 (6360) için rakamlar toplamı sırasıyla 12 ve 15 olduğundan 9'a bölünmez; ayrıca 11'e de bölünmedikleri için 2 eleman elenir.\n   • A = 9 (9360) için rakamlar toplamı 18 olduğundan 9'a tam bölünür. 11 ile bölünebilme kuralından (0 + 3) - (6 + 9) = -12 olduğundan yalnızca 11'e bölünmez ve K(9360) = 8 + 2 = 10 sağlanır.\n7) Buradan A = 9 ve B = 0 olup A + B = 9 + 0 = 9 bulunur. Doğru cevap C (9) seçeneğidir."
+  },
+  {
+    "id": "mat_03_orj_001",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "X, Y ve Z birer doğal sayı olmak üzere, X sayısının 6 ile bölümünden bölüm Y ve kalan 4; (X + 10) sayısının (Y + 2) ile bölümünden bölüm 6 ve kalan Z olduğuna göre, Z ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk bölme işleminde bölünen = bölen × bölüm + kalan kuralını yazalım: X = 6·Y + 4 (burada 4 < 6 sağlandığı için Y herhangi bir doğal sayı olabilir).\n2) İkinci bölme işleminde aynı kuralı yazalım: X + 10 = 6·(Y + 2) + Z ve kalan koşulu gereği Z < Y + 2 olmalıdır.\n3) İlk denklemdeki X = 6·Y + 4 ifadesini ikinci denklemde yerine koyalım: (6·Y + 4) + 10 = 6·Y + 12 + Z.\n4) Düzenleyelim: 6·Y + 14 = 6·Y + 12 + Z ⇒ 14 = 12 + Z ⇒ Z = 2 bulunur.\n5) Y ≥ 0 doğal sayı olduğundan Z = 2 < Y + 2 koşulu da her zaman sağlanır. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_03_orj_002",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "Dört basamaklı abc9 sayısının 18 ile bölümünden kalan iki basamaklı xy sayısı olduğuna göre, xy iki basamaklı sayısının alabileceği değerler toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "118",
+      "84",
+      "60",
+      "56",
+      "42"
+    ],
+    "cevap": "56",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bölme algoritmasına göre abc9 = 18·k + xy yazılabilir (k bölüm olup bir doğal sayıdır).\n2) Kalan olan xy iki basamaklı bir sayı ve bölenden küçük olmak zorunda olduğu için 10 ≤ xy < 18 aralığındadır.\n3) 18·k ifadesi 18 çift sayı olduğundan daima çifttir. abc9 sayısı ise birler basamağı 9 olduğundan tek sayıdır.\n4) Tek = Çift + xy eşitliğinin sağlanabilmesi için xy sayısının tek olması gerekir.\n5) 10 ≤ xy < 18 aralığındaki tek sayılar 11, 13, 15 ve 17'dir.\n6) Bu değerlerin toplamı: 11 + 13 + 15 + 17 = 56 bulunur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_03_orj_003",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "a, b ve c birer sayma sayısı olmak üzere, a sayısının b ile bölümünden bölüm 3 ve kalan 1; a sayısının c ile bölümünden bölüm 4 ve kalan 2 olduğuna göre, c'nin b türünden eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(b + 3)/2",
+      "(b - 3)/4",
+      "(3b - 1)/4",
+      "(4b - 3)/2",
+      "(3b - 4)/2"
+    ],
+    "cevap": "(3b - 1)/4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk bölme işleminden bölünen = bölen × bölüm + kalan bağıntısıyla a = 3·b + 1 yazılır.\n2) İkinci bölme işleminden aynı şekilde a = 4·c + 2 yazılır.\n3) Her iki ifade de a'ya eşit olduğundan 4·c + 2 = 3·b + 1 olur.\n4) c'yi yalnız bırakalım: 4·c = 3·b + 1 - 2 ⇒ 4·c = 3·b - 1.\n5) Her iki tarafı 4'e bölersek c = (3b - 1)/4 elde edilir. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_03_orj_004",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "AB16 dört basamaklı ve KL iki basamaklı doğal sayılar olmak üzere, AB16 sayısının 24 ile bölümünden kalan KL olduğuna göre, KL'nin alabileceği değerler toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "20",
+      "36",
+      "48",
+      "54",
+      "64"
+    ],
+    "cevap": "48",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) AB16 sayısının son iki basamağı 16 olup 4 ile tam bölünür; dolayısıyla AB16 sayısı 4'ün katıdır.\n2) Bölme işleminde AB16 = 24·(bölüm) + KL yazılır.\n3) 24 sayısı da 4'ün katı olduğundan 24·(bölüm) ifadesi 4 ile tam bölünür. Bu durumda AB16'nın 4'ün katı olabilmesi için kalan KL sayısının da 4'ün katı olması gerekir.\n4) KL iki basamaklı bir kalan olduğu için 10 ≤ KL < 24 aralığında olmalıdır.\n5) 10 ile 24 arasındaki 4'ün katı sayılar 12, 16 ve 20'dir.\n6) Bu değerlerin toplamı: 12 + 16 + 20 = 48 bulunur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_03_orj_005",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "Beş basamaklı 24568 sayısının 3 ile bölümünden kalan a, 4 ile bölümünden kalan b olduğuna göre, a + b toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 3 ile bölünebilme kuralına göre rakamları toplamını bulalım: 2 + 4 + 5 + 6 + 8 = 25.\n2) 25 = 3·8 + 1 olduğundan 24568 sayısının 3 ile bölümünden kalan a = 1'dir.\n3) 4 ile bölünebilme kuralına göre son iki basamağa bakalım: 68 sayısı 4·17 = 68 olduğundan 4 ile tam bölünür, yani b = 0'dır.\n4) Buna göre a + b = 1 + 0 = 1 bulunur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_03_orj_006",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "Rakamları farklı dört basamaklı en küçük doğal sayının\nI. 4 ile bölümünden kalan 1'dir.\nII. 5 ile bölümünden kalan 3'tür.\nIII. 9 ile bölümünden kalan 6'dır.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "II ve III",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Rakamları farklı dört basamaklı en küçük doğal sayı 1023'tür.\n2) I. öncül: 1023 sayısının son iki basamağı 23'tür. 23 = 4·5 + 3 olduğundan 4 ile bölümünden kalan 3'tür, 1 değildir (Yanlış).\n3) II. öncül: 1023 sayısının birler basamağı 3 olduğundan 5 ile bölümünden kalan 3'tür (Doğru).\n4) III. öncül: Rakamları toplamı 1 + 0 + 2 + 3 = 6 olduğundan 9 ile bölümünden kalan 6'dır (Doğru).\n5) Buna göre II ve III numaralı ifadeler doğrudur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_03_orj_007",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "Dört basamaklı 354a sayısının 3 ile bölümünden kalan 2 olduğuna göre, a'nın alabileceği değerler toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "9",
+      "11",
+      "13",
+      "15",
+      "16"
+    ],
+    "cevap": "15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 354a sayısının rakamları toplamı: 3 + 5 + 4 + a = 12 + a.\n2) 12 sayısı 3'ün tam katı olduğundan, sayının 3 ile bölümünden kalanın 2 olması için a rakamının 3 ile bölümünden kalan 2 olmalıdır.\n3) Bu koşulu sağlayan rakamlar a ∈ {2, 5, 8}'dir.\n4) a'nın alabileceği değerler toplamı: 2 + 5 + 8 = 15 bulunur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_03_orj_008",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "Üç basamaklı 45x çift sayısının 5 ile bölümünden kalan 1 olduğuna göre, bu sayının 11 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 45x sayısının 5 ile bölümünden kalan 1 olduğuna göre birler basamağı x = 1 veya x = 6 olmalıdır.\n2) Sayının çift olduğu belirtildiği için x = 6 olur ve sayımız 456'dır.\n3) 11 ile bölünebilme kuralına göre sağdan sola +, -, + işaretleri verelim: +6 - 5 + 4 = 5.\n4) 456 sayısının 11 ile bölümünden kalan 5'tir (456 = 11·41 + 5). Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_03_orj_009",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "Yedi basamaklı AABABBC sayısının 3 ile bölümünden kalan 1 olduğuna göre, C'nin alabileceği değerler toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "cevap": "12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yedi basamaklı AABABBC sayısının rakamlarını sayalım: 3 tane A, 3 tane B ve 1 tane C vardır.\n2) Rakamları toplamı = 3·A + 3·B + C = 3·(A + B) + C olur.\n3) 3·(A + B) ifadesi 3 ile tam bölündüğünden, sayının 3 ile bölümünden kalanın 1 olması için C rakamının 3 ile bölümünden kalan 1 olmalıdır.\n4) Bu şartı sağlayan rakamlar C ∈ {1, 4, 7}'dir.\n5) C'nin alabileceği değerler toplamı: 1 + 4 + 7 = 12 bulunur. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_03_orj_010",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "Dört basamaklı A46A sayısının 9 ile bölümünden kalan 2 olduğuna göre, A kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Dört basamaklı A46A sayısının rakamları toplamı: A + 4 + 6 + A = 2·A + 10.\n2) Sayının 9 ile bölümünden kalan 2 olduğuna göre 2·A + 10 = 9·k + 2 yazılır; buradan 2·A + 8 = 9·k olur (k bir tam sayı).\n3) A dört basamaklı sayının binler basamağında olduğu için 1 ≤ A ≤ 9 rakamıdır; bu durumda 10 ≤ 2·A + 8 ≤ 26 olur.\n4) 10 ile 26 arasındaki tek 9'un katı 18'dir.\n5) 2·A + 8 = 18 ⇒ 2·A = 10 ⇒ A = 5 bulunur. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_03_orj_011",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "Beş basamaklı 68A3B sayısının 9 ile bölümünden kalan 3 olduğuna göre, üç basamaklı AB1 sayısının 9 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Beş basamaklı 68A3B sayısının rakamları toplamı: 6 + 8 + A + 3 + B = 17 + A + B.\n2) Bu sayının 9 ile bölümünden kalan 3 olduğuna göre 17 + A + B = 9·k + 3 yazılır; yani A + B + 14 = 9·k olur.\n3) 14 sayısının 9 ile bölümünden kalan 5 olduğundan, A + B + 5 ifadesi 9'un katı olmalıdır. Buradan A + B'nin 9 ile bölümünden kalan 4 olarak bulunur (örneğin A + B = 4 veya A + B = 13).\n4) Üç basamaklı AB1 sayısının rakamları toplamı: A + B + 1.\n5) A + B'nin 9 ile bölümünden kalan 4 olduğuna göre, A + B + 1 toplamının 9 ile bölümünden kalan 4 + 1 = 5 olur. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_03_orj_012",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "Dört basamaklı 432a sayısı 6 ile tam bölünebilen rakamları farklı bir doğal sayı olduğuna göre, a kaç farklı değer alabilir?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 432a sayısının 6 ile tam bölünebilmesi için hem 2 hem de 3 ile tam bölünmesi gerekir.\n2) 2 ile tam bölünebilmesi için birler basamağı çift olmalıdır: a ∈ {0, 2, 4, 6, 8}.\n3) 3 ile tam bölünebilmesi için rakamları toplamı 4 + 3 + 2 + a = 9 + a ifadesi 3'ün katı olmalıdır: a ∈ {0, 3, 6, 9}.\n4) Her iki koşulu sağlayan değerler a ∈ {0, 6}'dır.\n5) Sayının rakamları farklı olduğu için a ≠ 4, 3, 2 olmalıdır. 0 ve 6 rakamları diğer basamaklardan farklı olduğu için ikisi de geçerlidir.\n6) Dolayısıyla a, 2 farklı değer alabilir. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_03_orj_013",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "Dört basamaklı 41x5 sayısı 9 ile tam bölünebildiğine göre;\nI. 4 basamaklı 12x3 sayısının 8 ile bölümünden kalan 5'tir.\nII. 4 basamaklı yyx1 sayısının 11 ile bölümünden kalan 4'tür.\nIII. 4 basamaklı x248 sayısı 12'nin tam katıdır.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Dört basamaklı 41x5 sayısı 9 ile tam bölündüğüne göre rakamları toplamı 9'un katı olmalıdır:\n   4 + 1 + x + 5 = 10 + x = 9k. Buradan x rakamı yalnızca 8 olabilir (10 + 8 = 18).\n2) I. öncülü inceleyelim: x = 8 için 12x3 sayısı 1283 olur. Bir sayının 8 ile bölümünden kalan, son üç basamağının 8 ile bölümünden kalana eşittir. 283 = 8 × 35 + 3 olduğundan 1283 sayısının 8 ile bölümünden kalan 3'tür (5 değildir). Bu nedenle I. öncül yanlıştır.\n3) II. öncülü inceleyelim: x = 8 için yyx1 sayısı yy81 olur. 11 ile bölünebilme kuralına göre sağdan sola +, -, +, - işaretleri verilir:\n   +1 - 8 + y - y = -7.\n   Mod 11'de -7 + 11 = 4 olduğundan, y rakamından bağımsız olarak bu sayının 11 ile bölümünden kalan daima 4'tür. II. öncül doğrudur.\n4) III. öncülü inceleyelim: x = 8 için x248 sayısı 8248 olur. 12 ile tam bölünebilmesi için hem 3'e hem 4'e tam bölünmelidir. 8248 sayısının rakamları toplamı 8 + 2 + 4 + 8 = 22 olup 3'ün katı değildir. Dolayısıyla 12'nin tam katı değildir. III. öncül yanlıştır.\n5) Yalnız II doğrudur. Doğru cevap: Yalnız II (B)."
+  },
+  {
+    "id": "mat_03_orj_014",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "X2Y üç basamaklı sayısının 3 ile bölümünden kalan 1'dir.\nBuna göre, aşağıdaki üç basamaklı sayılardan hangisi 3 ile tam bölünür?",
+    "gorsel": null,
+    "siklar": [
+      "8YX",
+      "6XY",
+      "Y9X",
+      "XY7",
+      "XY3"
+    ],
+    "cevap": "XY7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) X2Y üç basamaklı sayısının 3 ile bölümünden kalan 1 olduğuna göre rakamları toplamının 3 ile bölümünden kalan 1'dir:\n   X + 2 + Y ≡ 1 (mod 3) => X + Y + 2 ≡ 1 (mod 3) => X + Y ≡ 2 (mod 3).\n2) Seçeneklerdeki sayıların rakamları toplamının 3'e göre kalanını inceleyelim:\n   - 8YX: 8 + Y + X ≡ 2 + 2 = 4 ≡ 1 (mod 3)\n   - 6XY: 6 + X + Y ≡ 0 + 2 = 2 (mod 3)\n   - Y9X: Y + 9 + X ≡ 2 + 0 = 2 (mod 3)\n   - XY7: X + Y + 7 ≡ 2 + 1 = 3 ≡ 0 (mod 3) -> 3 ile tam bölünür!\n   - XY3: X + Y + 3 ≡ 2 + 0 = 2 (mod 3)\n3) Dolayısıyla XY7 sayısı 3 ile tam bölünür. Doğru cevap: XY7 (D)."
+  },
+  {
+    "id": "mat_03_orj_015",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "Bir m sayısının 15 ile bölümünden kalan 7 olduğuna göre;\nI. m² + 1 sayısının 5 ile bölümünden kalan 1'dir.\nII. 2m + 7 sayısının 5 ile bölümünden kalan 1'dir.\nIII. m³ + 2m sayısı 3 ile tam bölünür.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "II ve III",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir m sayısının 15 ile bölümünden kalan 7 ise m = 15k + 7 yazılabilir. 15 sayısı hem 3'ün hem 5'in katı olduğundan:\n   - m sayısının 5 ile bölümünden kalan: 7 = 5 × 1 + 2 => 2'dir.\n   - m sayısının 3 ile bölümünden kalan: 7 = 3 × 2 + 1 => 1'dir.\n2) I. öncül: m² + 1 ifadesinin 5 ile bölümünden kalan, m yerine 2 yazılarak bulunur:\n   2² + 1 = 5. 5 sayısı 5 ile tam bölündüğünden kalan 0'dır (1 değildir). I. öncül yanlıştır.\n3) II. öncül: 2m + 7 ifadesinin 5 ile bölümünden kalan:\n   2·2 + 7 = 11. 11 = 5 × 2 + 1 olduğundan kalan 1'dir. II. öncül doğrudur.\n4) III. öncül: m³ + 2m ifadesinin 3 ile bölümünden kalan, m yerine 1 yazılarak bulunur:\n   1³ + 2·1 = 3. 3 sayısı 3'ün katı olduğundan m³ + 2m sayısı 3 ile tam bölünür. III. öncül doğrudur.\n5) Buna göre II ve III doğrudur. Doğru cevap: II ve III (C)."
+  },
+  {
+    "id": "mat_03_orj_016",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Zor",
+    "soru": "• ABC üç basamaklı sayısı 4 ile kalansız bölünebilmektedir.\n• BAC üç basamaklı sayısı 4 ile kalansız bölünememektedir.\nBuna göre;\nI. AAC üç basamaklı sayısı 3 ile kalansız bölünemez.\nII. CBAC dört basamaklı sayısı 11 ile kalansız bölünemez.\nIII. 7AB üç basamaklı sayısı 9 ile kalansız bölünemez.\nifadelerinden hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) ABC üç basamaklı sayısı 4 ile tam bölünüyorsa son iki basamağının oluşturduğu BC iki basamaklı sayısı 4'ün katıdır. BAC sayısı 4 ile tam bölünemiyorsa AC iki basamaklı sayısı 4'ün katı değildir.\n   Eğer A = B olsaydı BC = AC olur ve biri 4'e bölünürken diğerinin bölünmemesi mümkün olmazdı. Dolayısıyla kesinlikle A ≠ B'dir. (Ayrıca BC ile AC'den biri 4'e bölünüp diğeri bölünemediğinden A ve B zıt paritelidir: biri tek, diğeri çifttir.)\n2) I. öncülü test edelim: A = 1, B = 2, C = 4 alalım. ABC = 124 (4 ile tam bölünür) ve BAC = 214 (4 ile tam bölünemez). Bu durumda AAC = 114 olur; rakamları toplamı 1 + 1 + 4 = 6 olduğundan 3 ile kalansız bölünür. Yani I. öncül kesinlikle doğru değildir.\n3) II. öncülü inceleyelim: CBAC dört basamaklı sayısının 11 ile bölümünden kalanı sağdan sola +, -, +, - işaretleri vererek bulalım:\n   +C - A + B - C = B - A.\n   ABC ve BAC üç basamaklı sayılar olduğu için 1 ≤ A ≤ 9 ve 1 ≤ B ≤ 9'dur. Bu durumda -8 ≤ B - A ≤ 8 olur. Bu aralıktaki tek 11 katı 0'dır. Ancak 1. adımda A ≠ B olduğunu göstermiştik, yani B - A ≠ 0'dır. Dolayısıyla B - A hiçbir zaman 11'in katı olamaz ve CBAC sayısı 11 ile kalansız bölünemez. II. öncül kesinlikle doğrudur.\n4) III. öncülü test edelim: A = 5, B = 6, C = 4 alalım. ABC = 564 (4 ile tam bölünür) ve BAC = 654 (4 ile tam bölünemez). Bu durumda 7AB = 756 olur; rakamları toplamı 7 + 5 + 6 = 18 olduğundan 9 ile kalansız bölünür. Yani III. öncül kesinlikle doğru değildir.\n5) Kesinlikle doğru olan ifade yalnız II'dir. Doğru cevap: Yalnız II (A)."
+  },
+  {
+    "id": "mat_03_orj_017",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "Basamak sayısına tam bölünen sayılara işler sayısı denir.\nBuna göre,\n{342, 68, 4262, 7, 12438, 410124}\nkümesinin elemanlarından kaç tanesi “işler sayısı”dır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "5",
+      "4",
+      "3",
+      "2"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanıma göre bir sayının \"işler sayısı\" olması için kendi basamak sayısına tam bölünmesi gerekir. Kümedeki her sayıyı tek tek kontrol edelim:\n   - 342: 3 basamaklıdır. Rakamları toplamı 3 + 4 + 2 = 9 olduğundan 3'e tam bölünür (342 / 3 = 114). İşler sayısıdır.\n   - 68: 2 basamaklıdır. Çift olduğu için 2'ye tam bölünür (68 / 2 = 34). İşler sayısıdır.\n   - 4262: 4 basamaklıdır. Son iki basamağı 62 olup 4'e tam bölünmez (62 = 4 × 15 + 2). İşler sayısı değildir.\n   - 7: 1 basamaklıdır. Her tam sayı 1'e tam bölünür (7 / 1 = 7). İşler sayısıdır.\n   - 12438: 5 basamaklıdır. Birler basamağı 8 olduğundan 5'e tam bölünmez. İşler sayısı değildir.\n   - 410124: 6 basamaklıdır. Hem çift (2'ye bölünür) hem de rakamları toplamı 4 + 1 + 0 + 1 + 2 + 4 = 12 (3'e bölünür) olduğundan 6'ya tam bölünür. İşler sayısıdır.\n2) Kümedeki 342, 68, 7 ve 410124 olmak üzere toplam 4 eleman işler sayısıdır. Doğru cevap: 4 (C)."
+  },
+  {
+    "id": "mat_03_orj_018",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "A4B üç basamaklı, B3A5 dört basamaklı sayılardır.\nA4B sayısının 11 ile bölümünden kalan 6 olduğuna göre, B3A5 sayısının 9 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "3",
+      "2",
+      "1",
+      "0"
+    ],
+    "cevap": "0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A4B üç basamaklı sayısının 11 ile bölümünden kalan 6 ise sağdan sola +, -, + işaretleri verilerek 11 ile bölünebilme kuralı uygulanır:\n   +B - 4 + A ≡ 6 (mod 11) => A + B - 4 ≡ 6 (mod 11) => A + B ≡ 10 (mod 11).\n2) A4B üç basamaklı ve B3A5 dört basamaklı sayılar olduğundan A ve B sıfırdan farklı rakamlardır (1 ≤ A ≤ 9 ve 1 ≤ B ≤ 9).\n   Bu nedenle 2 ≤ A + B ≤ 18 aralığındadır. Bu aralıkta 11 ile bölümünden kalanı 10 olan tek tam sayı 10'dur. Dolayısıyla A + B = 10 bulunur.\n3) B3A5 sayısının 9 ile bölümünden kalanı bulmak için rakamları toplanır:\n   B + 3 + A + 5 = (A + B) + 8 = 10 + 8 = 18.\n4) 18 sayısı 9'un tam katı olduğundan B3A5 sayısının 9 ile bölümünden kalan 0'dır. Doğru cevap: 0 (E)."
+  },
+  {
+    "id": "mat_03_orj_019",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "2'den 500'e kadar üçer üçer ritmik olarak sayan Ezgi aşağıdaki sayılardan hangisini söylemez?",
+    "gorsel": null,
+    "siklar": [
+      "485",
+      "341",
+      "322",
+      "260",
+      "188"
+    ],
+    "cevap": "322",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 2'den başlayıp 500'e kadar üçer üçer ritmik sayan Ezgi; 2, 5, 8, 11, ..., 500 sayılarını söyler.\n   Bu sayıların her biri 3'ün katından 2 fazladır; yani 3 ile bölümünden kalan 2 olmalıdır (ayrıca 2 ile 500 arasında yer alır).\n2) Seçeneklerdeki sayıların rakamlarını toplayarak 3 ile bölümünden kalanları inceleyelim:\n   - 485: 4 + 8 + 5 = 17 => 17 = 3 × 5 + 2 (kalan 2)\n   - 341: 3 + 4 + 1 = 8 => 8 = 3 × 2 + 2 (kalan 2)\n   - 322: 3 + 2 + 2 = 7 => 7 = 3 × 2 + 1 (kalan 1)\n   - 260: 2 + 6 + 0 = 8 => 8 = 3 × 2 + 2 (kalan 2)\n   - 188: 1 + 8 + 8 = 17 => 17 = 3 × 5 + 2 (kalan 2)\n3) 322 sayısının 3 ile bölümünden kalan 1 olduğu için Ezgi bu sayıyı söylemez. Doğru cevap: 322 (C)."
+  },
+  {
+    "id": "mat_03_orj_020",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Özlem fiyatı TL türünden birer tam sayı olan ürünleri sanal bir alışveriş mağazası üzerinden sepetine eklemiş ve aşağıdaki üç sepet bilgisini elde etmiştir:\n- V yaka siyah tişört: 6 adet, Fiyat: ABC TL\n- Beyaz baskılı tişört: 4 adet, Fiyat: CBA TL\n- Lacivert gömlek: 5 adet, Fiyat: CAB TL\n\nABC, CBA ve CAB üç basamaklı sayılarının rakamları birbirinden ve sıfırdan farklı olduğuna göre, C'nin alabileceği değerler toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "8",
+      "10",
+      "12",
+      "15",
+      "18"
+    ],
+    "cevap": "12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ürünlerin birim fiyatları TL türünden birer tam sayı olduğuna göre toplam fiyatlar adet sayılarına tam bölünmelidir:\n   - ABC sayısı 6 ile tam bölünür (hem 2'ye hem 3'e tam bölünür).\n   - CBA sayısı 4 ile tam bölünür.\n   - CAB sayısı 5 ile tam bölünür.\n2) CAB sayısı 5 ile tam bölündüğünden birler basamağı olan B rakamı 0 veya 5 olmalıdır. Rakamlar sıfırdan farklı olduğu için B = 5 bulunur.\n3) CBA = C5A sayısı 4 ile tam bölündüğünden son iki basamağı olan 5A iki basamaklı sayısı 4'ün katı olmalıdır. 50'li sayılardan 4'e bölünenler 52 ve 56 olduğundan A ∈ {2, 6} olur.\n4) ABC = A5C sayısı 6 ile tam bölündüğünden C çift rakam (C ≠ 0) ve A + 5 + C toplamı 3'ün katı olmalıdır. Ayrıca rakamlar birbirinden farklıdır:\n   - A = 2 için: 2 + 5 + C = 7 + C toplamı 3'ün katı ve C ∈ {4, 6, 8} olmalıdır. Yalnızca C = 8 için 7 + 8 = 15 (3'ün katı) sağlar.\n   - A = 6 için: 6 + 5 + C = 11 + C toplamı 3'ün katı ve C ∈ {2, 4, 8} olmalıdır. Yalnızca C = 4 için 11 + 4 = 15 (3'ün katı) sağlar.\n5) Dolayısıyla C'nin alabileceği değerler 4 ve 8 olup toplamları 4 + 8 = 12'dir."
+  },
+  {
+    "id": "mat_03_orj_021",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "x sayısı, y sayısını tam bölüyorsa x | y şeklinde gösterilir.\nabc üç basamaklı, ab ve bc iki basamaklı sayılar olmak üzere, bir üçgen içine yazılan abc sayısı için\n△(abc) = { ab + c, a | abc ise ; bc + a, c | abc ise }\nmodellemesi veriliyor.\n\nBuna göre, △(954) - △(245) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "62",
+      "56",
+      "54",
+      "52",
+      "48"
+    ],
+    "cevap": "52",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk olarak △(954) değerini hesaplayalım (a = 9, b = 5, c = 4):\n   - 9 | 954 koşulunu kontrol edelim: Rakamları toplamı 9 + 5 + 4 = 18 olup 9'un katıdır, yani 9 | 954 doğrudur. (4 | 954 ise 54 sayısı 4'e bölünmediğinden yanlıştır.)\n   - Bu durumda üstteki kural uygulanır: △(954) = ab + c = 95 + 4 = 99.\n2) Şimdi △(245) değerini hesaplayalım (a = 2, b = 4, c = 5):\n   - 2 | 245 koşulu 245 tek sayı olduğundan yanlıştır.\n   - 5 | 245 koşulu birler basamağı 5 olduğundan doğrudur.\n   - Bu durumda alttaki kural uygulanır: △(245) = bc + a = 45 + 2 = 47.\n3) İki değerin farkını alırsak:\n   △(954) - △(245) = 99 - 47 = 52 bulunur."
+  },
+  {
+    "id": "mat_03_orj_022",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "A2BC dört basamaklı sayısı 36 ile tam olarak bölünebilmektedir.\n\nBuna göre; BA5C dört basamaklı sayısı,\nI. 6\nII. 15\nIII. 12\nifadelerinden hangileri ile kesinlikle tam olarak bölünür?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+    ],
+    "cevap": "Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A2BC dört basamaklı sayısı 36 ile tam bölündüğüne göre hem 4'e hem de 9'a tam bölünür:\n   - 4 ile bölünebilme: BC iki basamaklı sayısı 4'ün katıdır; dolayısıyla C kesinlikle çift bir rakamdır (C ∈ {0, 2, 4, 6, 8}).\n   - 9 ile bölünebilme: A + 2 + B + C = 9k (k ∈ Z⁺).\n2) Şimdi BA5C dört basamaklı sayısını inceleyelim:\n   - Rakamları toplamı: B + A + 5 + C = (A + 2 + B + C) + 3 = 9k + 3 = 3(3k + 1) olur. Bu ifade her zaman 3'ün katıdır (9'un katı değildir).\n   - C çift olduğundan BA5C sayısı her zaman 2'ye de tam bölünür.\n   - Hem 2'ye hem 3'e tam bölündüğü için BA5C sayısı I. öncüldeki 6 ile kesinlikle tam bölünür.\n3) II ve III. öncülleri çürütmek için A = 1, B = 2, C = 4 değerlerini seçelim:\n   - A2BC = 1224 sayısı 36'ya tam bölünür (1224 = 36 × 34).\n   - Bu durumda BA5C = 2154 olur. 2154 sayısı 5'e bölünmediğinden 15'e (II), son iki basamağı 54 olup 4'e bölünmediğinden 12'ye (III) tam bölünmez.\n4) Dolayısıyla BA5C sayısı yalnızca I ile kesinlikle tam olarak bölünür."
+  },
+  {
+    "id": "mat_03_orj_023",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "ABC üç basamaklı sayısının 9 ile bölümünden kalan 2, BCA üç basamaklı sayısının 12 ile bölümünden kalan 5 ve BAC üç basamaklı sayısının 5 ile bölümünden kalan 1'dir.\n\nBuna göre, bu koşulları sağlayan kaç farklı CBA üç basamaklı sayısı yazılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "5",
+      "7",
+      "8",
+      "9"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) ABC, BCA, BAC ve CBA sayıları üç basamaklı olduğundan A, B, C ∈ {1, 2, ..., 9} sıfırdan farklı rakamlardır.\n2) BAC sayısının 5 ile bölümünden kalan 1 ise birler basamağı C ∈ {1, 6} olmalıdır.\n3) ABC sayısının 9 ile bölümünden kalan 2 ise A + B + C ≡ 2 (mod 9) olur (bu aynı zamanda A + B + C ≡ 2 (mod 3) sağlar).\n4) BCA sayısının 12 ile bölümünden kalan 5 ise 4 ile bölümünden kalan 1 ve 3 ile bölümünden kalan 2 olmalıdır (3 ile kalan zaten sağlanıyor). 4 ile bölümünden kalan 1 olduğundan son iki basamak CA sayısı için CA ≡ 1 (mod 4) olmalıdır:\n   - Durum 1 (C = 1): 1A ≡ 1 (mod 4) ⇒ 10 + A ≡ 1 (mod 4) ⇒ A ≡ 3 (mod 4) ⇒ A ∈ {3, 7}.\n     • A = 3 için: 3 + B + 1 = 4 + B ≡ 2 (mod 9) ⇒ B = 7 ⇒ CBA = 173.\n     • A = 7 için: 7 + B + 1 = 8 + B ≡ 2 (mod 9) ⇒ B = 3 ⇒ CBA = 137.\n   - Durum 2 (C = 6): 6A ≡ 1 (mod 4) ⇒ 60 + A ≡ 1 (mod 4) ⇒ A ≡ 1 (mod 4) ⇒ A ∈ {1, 5, 9}.\n     • A = 1 için: 1 + B + 6 = 7 + B ≡ 2 (mod 9) ⇒ B = 4 ⇒ CBA = 641.\n     • A = 5 için: 5 + B + 6 = 11 + B ≡ 2 (mod 9) ⇒ B = 9 ⇒ CBA = 695.\n     • A = 9 için: 9 + B + 6 = 15 + B ≡ 2 (mod 9) ⇒ B = 5 ⇒ CBA = 659.\n5) Koşulları sağlayan 5 farklı CBA üç basamaklı sayısı (173, 137, 641, 695, 659) yazılabilir."
+  },
+  {
+    "id": "mat_03_orj_024",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "6a7b mm uzunluğundaki bir tahta parçası 8 kesim ya da 11 kesim yapılarak uzunlukları tam sayı olan eşit parçalara ayrılabilmektedir.\n\nBuna göre, a sayısının alabileceği değerler toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "15",
+      "13",
+      "12",
+      "11",
+      "8"
+    ],
+    "cevap": "11",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir tahta parçasına n kesim yapıldığında (n + 1) eşit parça elde edilir. Dolayısıyla 8 kesim ile 8 + 1 = 9 eşit parça, 11 kesim ile 11 + 1 = 12 eşit parça oluşur.\n2) Parçaların uzunlukları tam sayı olduğundan dört basamaklı 6a7b sayısı hem 9'a hem 12'ye (yani 4 ve 9'a) tam bölünmelidir.\n3) 4 ile bölünebilmesi için son iki basamak olan 7b sayısı 4'ün katı olmalıdır. Buradan b = 2 veya b = 6 olabilir.\n4) 9 ile bölünebilmesi için rakamlar toplamı 6 + a + 7 + b = 13 + a + b sayısı 9'un katı olmalıdır:\n   • b = 2 için: 15 + a = 9k ⇒ a = 3\n   • b = 6 için: 19 + a = 9k ⇒ a = 8\n5) a'nın alabileceği değerler toplamı 3 + 8 = 11 olur. (Cevap: D)"
+  },
+  {
+    "id": "mat_03_orj_025",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a < b olmak üzere, aabab beş basamaklı sayısı 12 ile tam bölünebilmektedir.\n\nBuna göre, a'nın alabileceği değerler toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "5",
+      "7",
+      "9",
+      "10"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) aabab beş basamaklı sayısı 12 ile tam bölünebildiğine göre hem 3 ile hem de 4 ile tam bölünür.\n2) Beş basamaklı olduğundan a ≠ 0'dır. 3 ile bölünebilme kuralından rakamlar toplamı 3a + 2b, 3'ün katı olmalıdır. 3a zaten 3'ün katı olduğundan 2b ve dolayısıyla b sayısı 3'ün katı olmalıdır. a < b olduğundan b = 0 olamaz; yani b ∈ {3, 6, 9}.\n3) 4 ile bölünebilmesi için son iki basamak olan ab sayısı 4'ün katı (dolayısıyla çift) olmalıdır. Bu nedenle b tek sayı olan 3 veya 9 olamaz; yalnızca b = 6 olabilir.\n4) b = 6 için son iki basamağı a6 olan ve a < 6 koşulunu sağlayan 4'ün katı sayılar: 16, 36 ve 56'dır.\n5) Buradan a ∈ {1, 3, 5} olur ve a'nın alabileceği değerler toplamı 1 + 3 + 5 = 9 bulunur. (Cevap: D)"
+  },
+  {
+    "id": "mat_03_orj_026",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir beyaz eşya mağazasında satılan iki farklı televizyonun kampanyalı satış fiyatları aşağıda verilmiştir:\n• 1 numaralı televizyon: Fiyatı (4ab6) TL; 1200 TL peşin, kalan miktar 18 ay eşit taksit.\n• 2 numaralı televizyon: Fiyatı (7ba4) TL; peşin fiyatına 22 ay eşit taksit.\n\nHer iki televizyonun da taksit miktarları birer tam sayı olduğuna göre, 1 numaralı televizyonun eşit taksitlerinden bir tanesi kaç TL'dir?",
+    "gorsel": null,
+    "siklar": [
+      "176",
+      "178",
+      "180",
+      "182",
+      "184"
+    ],
+    "cevap": "182",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 2 numaralı televizyonun fiyatı olan 7ba4 sayısı 22'ye tam bölündüğüne göre 2 ve 11 ile tam bölünür. Son basamağı 4 olduğu için 2'ye zaten bölünür.\n2) 11 ile bölünebilme kuralından: (4 + b) - (a + 7) = b - a - 3 sayısı 11'in katı olmalıdır. a ve b birer rakam olduğundan -12 ≤ b - a - 3 ≤ 6 aralığındadır; bu yüzden b - a - 3 = 0 (yani b - a = 3) veya b - a - 3 = -11 (yani a - b = 8) olmalıdır.\n3) 1 numaralı televizyon için kalan miktar (4ab6 - 1200) sayısı 18'e (yani 2 ve 9'a) tam bölünmelidir. İki sayı da çift olduğundan 2'ye zaten bölünür.\n4) 9 ile bölünebilme için (4ab6 - 1200) sayısının 9 ile bölümünden kalan 0 olmalıdır:\n   4ab6 ≡ 4 + a + b + 6 = 10 + a + b (mod 9) ve 1200 ≡ 3 (mod 9) olduğundan,\n   (10 + a + b) - 3 = a + b + 7 ≡ 0 (mod 9) gerekir.\n   a + b ≤ 18 olduğundan a + b = 2 veya a + b = 11 olabilir.\n5) b - a = 3 ve a - b = 8 durumlarını a + b = 2 ve a + b = 11 ile çözelim:\n   • a + b = 2 ve b - a = 3 ⇒ 2b = 5 (rakam değil)\n   • a + b = 2 ve a - b = 8 ⇒ 2a = 10 ⇒ a = 5, b = -3 (rakam değil)\n   • a + b = 11 ve a - b = 8 ⇒ 2a = 19 (rakam değil)\n   • a + b = 11 ve b - a = 3 ⇒ 2b = 14 ⇒ b = 7, a = 4 (sağlar).\n6) 1 numaralı televizyonun fiyatı 4476 TL'dir. 1200 TL peşin verilince kalan 4476 - 1200 = 3276 TL olur.\n7) Bir taksit tutarı 3276 / 18 = 182 TL bulunur. (Cevap: D)"
+  },
+  {
+    "id": "mat_03_orj_027",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "abcd dört basamaklı sayısı 33 ile tam bölünebilen bir sayıdır.\n\nBuna göre, aşağıdaki sayılardan hangisi 33 ile her zaman tam bölünür?",
+    "gorsel": null,
+    "siklar": [
+      "acbd",
+      "bdac",
+      "cadb",
+      "dabc",
+      "bacd"
+    ],
+    "cevap": "dabc",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) abcd sayısı 33 ile tam bölündüğüne göre 3 ve 11 ile tam bölünür.\n2) Rakamların yerlerinin değişmesi toplamı değiştirmediğinden şıklardaki tüm sayılar 3 ile tam bölünür. 33'e bölünebilmesi için sayının 11 ile de tam bölünmesi gerekir.\n3) abcd sayısının 11 ile bölünebilmesinden (sağdan sola +, -, +, - işaretleri koyularak):\n   (d + b) - (c + a) ≡ 0 (mod 11) elde edilir.\n4) Şıkları inceleyelim:\n   • A) acbd: (d + c) - (b + a) → her zaman 11'in katı değildir.\n   • B) bdac: (c + d) - (a + b) → her zaman 11'in katı değildir.\n   • C) cadb: (b + a) - (d + c) → her zaman 11'in katı değildir.\n   • D) dabc: (c + a) - (b + d) = -[(d + b) - (c + a)] ≡ 0 (mod 11) → 11 ile her zaman tam bölünür!\n   • E) bacd: (d + a) - (c + b) → her zaman 11'in katı değildir.\n5) Dolayısıyla dabc sayısı 33 ile her zaman tam bölünür. (Cevap: D)"
+  },
+  {
+    "id": "mat_03_orj_028",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bilgi: Bir aritmetik dizide terim sayısı,\n(Son Terim - İlk Terim)/(Artış Miktarı) + 1\nformülü ile hesaplanır.\n\nS(a, b)ₓ = “a ile b arasındaki sayılardan x ile tam bölünen sayıların sayısı” olarak tanımlanıyor.\n\nS(13, 67)₃ = S(25, x)₅ olduğuna göre, x'in alabileceği en büyük tam sayı değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "115",
+      "119",
+      "120",
+      "124",
+      "125"
+    ],
+    "cevap": "120",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) S(13, 67)₃ ifadesi, 13 ile 67 arasındaki (13 < k < 67) 3 ile tam bölünen sayıların adedidir.\n2) Bu aralıktaki 3'ün katları en küçük 15, en büyük 66'dır. Terim sayısı:\n   (66 - 15)/3 + 1 = 51/3 + 1 = 17 + 1 = 18 bulunur.\n3) S(25, x)₅ = 18 olduğundan 25 < k < x aralığında 18 tane 5'in katı olmalıdır.\n4) 25'ten büyük en küçük 5'in katı 30'dur. 18. terimi bulalım:\n   30 + (18 - 1) · 5 = 30 + 85 = 115 olur.\n5) 115 sayısı aralığa dâhil olmalı, bir sonraki 5'in katı olan 120 ise aralığa dâhil olmamalıdır (yani 115 < x ≤ 120).\n6) Dolayısıyla x'in alabileceği en büyük tam sayı değeri 120'dir. (Cevap: C)"
+  },
+  {
+    "id": "mat_03_orj_029",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Dört basamaklı adcb sayısı ile ilgili olarak;\n• Birler ve yüzler basamağı yer değiştirilirse sayı 297 azalıyor.\n• Binler ve onlar basamağı yer değiştirilirse sayı 1980 artıyor.\n\nBuna göre, dört basamaklı acbd sayısının 11 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "9",
+      "7",
+      "5",
+      "3",
+      "2"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) adcb sayısında birler (b) ve yüzler (d) basamağı yer değiştirirse abcd sayısı oluşur ve sayı 297 azalır:\n   adcb - abcd = 297\n   100(d - b) + (b - d) = 297 ⇒ 99(d - b) = 297 ⇒ d - b = 3\n2) adcb sayısında binler (a) ve onlar (c) basamağı yer değiştirirse cdab sayısı oluşur ve sayı 1980 artar:\n   cdab - adcb = 1980\n   1000(c - a) + 10(a - c) = 1980 ⇒ 990(c - a) = 1980 ⇒ c - a = 2\n3) acbd sayısının 11 ile bölümünden kalanı bulmak için sağdan sola +, -, +, - işaretleri koyarak farkı hesaplayalım:\n   (d + c) - (b + a) = (d - b) + (c - a) = 3 + 2 = 5\n4) Bu fark 0 ile 10 arasında olduğundan acbd sayısının 11 ile bölümünden kalan 5'tir. (Cevap: C)"
+  },
+  {
+    "id": "mat_03_orj_030",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "(ab)ₓ ifadesi, ab iki basamaklı sayısının x ile bölümünden elde edilen sayının en yakın tam sayıya yuvarlanmış hâline eşittir.\n\nÖrneğin (43)₆ = 7 ve (21)₈ = 3'tür.\n\n(1B)₅ + (23)₄ = (26)₃\n\nolduğuna göre, B rakamının alabileceği değerler toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "12",
+      "18",
+      "21",
+      "25"
+    ],
+    "cevap": "25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanıma göre:\n   • (23)₄: 23 / 4 = 5,75 sayısı en yakın tam sayı olan 6'ya yuvarlanır. Yani (23)₄ = 6.\n   • (26)₃: 26 / 3 = 8,66... sayısı en yakın tam sayı olan 9'a yuvarlanır. Yani (26)₃ = 9.\n2) Verilen eşitlikte yerine koyarsak:\n   (1B)₅ + 6 = 9 ⇒ (1B)₅ = 3 olur.\n3) 1B iki basamaklı sayısının 5'e bölümünün en yakın tam sayı olarak 3'e yuvarlanabilmesi için:\n   2,5 < (1B)/5 < 3,5 ⇒ 12,5 < 1B < 17,5 olmalıdır.\n4) Bu aralıktaki 1B sayıları 13, 14, 15, 16 ve 17'dir (her biri 5'e bölündüğünde sırasıyla 2,6; 2,8; 3,0; 3,2; 3,4 değerlerini verir ve 3'e yuvarlanır).\n5) Dolayısıyla B ∈ {3, 4, 5, 6, 7} olur ve B'nin alabileceği değerler toplamı 3 + 4 + 5 + 6 + 7 = 25 bulunur. (Cevap: E)"
+  },
+  {
+    "id": "mat_03_orj_031",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "abc ve bac üç basamaklı sayılardır. Elif'in abc TL parası vardır. Elif bac TL harcama yaptıktan sonra kalan parasını her gün eşit miktarda harcamaya karar vermiştir.\n\nBuna göre, Elif'in kalan parasının tümünü eşit miktarda harcayabileceği gün sayısı aşağıdakilerden hangisi olamaz?",
+    "gorsel": null,
+    "siklar": [
+      "15",
+      "30",
+      "45",
+      "60",
+      "81"
+    ],
+    "cevap": "81",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Elif'in harcamadan sonra kalan parası:\n   abc - bac = (100a + 10b + c) - (100b + 10a + c) = 90a - 90b = 90(a - b) TL'dir.\n2) abc ve bac üç basamaklı sayılar olduğundan a ve b sıfırdan farklı rakamlardır. Ayrıca parası kaldığına göre a > b olmalıdır. Bu durumda 1 ≤ a - b ≤ 8 olur.\n3) Kalan parasını her gün tam sayı (TL) olacak şekilde eşit miktarda harcayabilmesi için 90(a - b) sayısının gün sayısına tam bölünmesi gerekir.\n4) Şıkları inceleyelim:\n   • 15, 30 ve 45 sayıları 90'ı tam böldüğünden her (a - b) değeri için olabilir.\n   • 60 sayısı için 90(a - b)/60 = 3(a - b)/2 olur; a - b çift seçildiğinde (örneğin a = 3, b = 1 için 180/60 = 3) tam bölünür ve olabilir.\n   • 81 sayısı için 90(a - b)/81 = 10(a - b)/9 olur. Bunun tam sayı olması için (a - b) sayısının 9'un katı olması gerekir; ancak 1 ≤ a - b ≤ 8 olduğundan bu mümkün değildir.\n5) Dolayısıyla gün sayısı 81 olamaz. (Cevap: E)"
+  },
+  {
+    "id": "mat_03_orj_032",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Üç basamaklı ABC sayısı 12 ve 45 ile kalansız bölünebilmektedir.\n\nBuna göre,\nI. Üç basamaklı ACB sayısı 36 ile kalansız bölünebilir.\nII. Üç basamaklı BAC sayısı 15 ile kalansız bölünebilir.\nIII. Üç basamaklı BCA sayısı 18 ile kalansız bölünebilir.\n\nifadelerinden hangileri her zaman doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Üç basamaklı ABC sayısı hem 12'ye hem 45'e bölündüğüne göre EKOK(12, 45) = 180'in katıdır.\n2) Üç basamaklı 180'in katları 180, 360, 540, 720 ve 900'dür. Bu sayıların tümünde C = 0 ve A + B + C = 9'dur.\n3) Şimdi öncülleri inceleyelim:\n   • I. Öncül: ABC = 360 seçilirse ACB = 306 olur. 306 sayısı 4 ile tam bölünemediğinden 36 ile kalansız bölünmez. Her zaman doğru değildir.\n   • II. Öncül: BAC üç basamaklı denildiği için B ≠ 0'dır (yani ABC ∈ {180, 360, 540, 720}). Tüm durumlarda C = 0 olduğundan BAC'nin birler basamağı 0'dır ve 5'e tam bölünür. Ayrıca rakamlar toplamı B + A + C = 9 olduğundan 3'e de tam bölünür. Dolayısıyla BAC sayısı 15 ile her zaman tam bölünür.\n   • III. Öncül: ABC = 180 seçilirse BCA = 801 olur. 801 tek sayı olduğundan 2'ye, dolayısıyla 18'e bölünmez. Her zaman doğru değildir.\n4) Bu durumda yalnızca II. ifade her zaman doğrudur. (Cevap: B)"
+  },
+  {
+    "id": "mat_03_orj_033",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir su firmasının damacanaları 11 lt su almaktadır.\nI. su tankının hacmi 4a2b lt, II. su tankının hacmi 5a1b lt'dir.\nFirma hacmi 4a2b lt olan I. su tankındaki suyu damacanalara boşalttığında 7 lt su arttığına göre, hacmi 5a1b lt olan II. su tankındaki suyu damacanalara boşalttığında kaç litre su artar?",
+    "gorsel": null,
+    "siklar": [
+      "10",
+      "7",
+      "6",
+      "5",
+      "4"
+    ],
+    "cevap": "7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir su tankındaki su 11 lt'lik damacanalara boşaltıldığında artan su miktarı, tank hacminin 11 ile bölümünden kalana eşittir.\n2) I. su tankının hacmi olan 4a2b sayısının 11 ile bölümünden kalan 7 verilmiştir. 11 ile bölünebilme kuralına göre sağdan sola (+, -, +, -) işaretleri verilirse:\n   (b + a) - (2 + 4) ≡ 7 (mod 11)\n   a + b - 6 ≡ 7 (mod 11)\n   a + b ≡ 13 ≡ 2 (mod 11) bulunur.\n3) II. su tankının hacmi olan 5a1b sayısının 11 ile bölümünden kalanı bulmak için aynı kuralı uygulayalım:\n   (b + a) - (1 + 5) = a + b - 6\n4) Elde ettiğimiz a + b ≡ 2 (mod 11) değerini yerine yazarsak:\n   a + b - 6 ≡ 2 - 6 = -4 ≡ 7 (mod 11) olur.\n5) Dolayısıyla II. su tankındaki su damacanalara boşaltıldığında 7 litre su artar. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_03_orj_034",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Sabah yürüyüşü yapan Hasan; adım sayacına ilk baktığında ekranda önce Y24X, belirli bir süre sonra tekrar baktığında X06Y dört basamaklı sayılarını görmüştür.\nSayaç; yakılan kaloriyi, adım sayısını 18'e bölerek hesaplamaktadır.\nHer iki ekranda da yakılan kaloriler birer tam sayıyı göstermektedir.\nHasan, sayaca baktığı bu iki zaman aralığında en fazla kaç adım atmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "6174",
+      "3816",
+      "3800",
+      "2876",
+      "1818"
+    ],
+    "cevap": "3816",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yakılan kalori = (Adım sayısı) / 18 tam sayı olduğuna göre Y24X ve X06Y dört basamaklı sayılarının her ikisi de 18 ile tam bölünmelidir.\n2) 18 ile bölünebilme kuralı gereği her iki sayı hem 2'ye hem de 9'a tam bölünmelidir.\n3) 2'ye bölünebilmeleri için birler basamakları olan X ve Y çift rakam olmalıdır. Ayrıca Y24X ve X06Y dört basamaklı sayılar olduğu için baş rakamlar sıfır olamaz (X ≠ 0, Y ≠ 0). Dolayısıyla X, Y ∈ {2, 4, 6, 8} olur.\n4) Y24X sayısının 9'a bölünebilmesi için rakamları toplamı 9'un katı olmalıdır:\n   Y + 2 + 4 + X = X + Y + 6 = 9k.\n   X, Y ∈ {2, 4, 6, 8} olduğundan 4 ≤ X + Y ≤ 16 ve 10 ≤ X + Y + 6 ≤ 22 olur. Bu aralıktaki tek 9'un katı 18'dir. Buradan X + Y = 12 bulunur. (X06Y sayısının rakamları toplamı da X + 0 + 6 + Y = 18 olduğundan 9 ile tam bölünür.)\n5) Hasan'ın iki zaman aralığında attığı adım sayısı X06Y - Y24X farkına eşittir. Bu farkın en büyük olması için X en büyük, Y en küçük seçilmelidir.\n6) X + Y = 12 koşulunu sağlayan {2, 4, 6, 8} kümesindeki ikililerden X'in en büyük değeri X = 8, Y = 4'tür.\n7) Bu durumda X06Y = 8064 ve Y24X = 4248 olur. Aradaki fark: 8064 - 4248 = 3816 adım bulunur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_03_3d_034",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "A sayısı 101 tane 1923 sayısının toplamıdır.\nBuna göre, A sayısının 11 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "cevap": "7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A sayısı 101 tane 1923 sayısının toplamı olduğundan A = 101 · 1923 şeklinde yazılır.\n2) Çarpımın 11 ile bölümünden kalanı bulmak için her çarpanın 11 ile bölümünden kalanı ayrı ayrı hesaplayalım.\n3) 101 = 9 · 11 + 2 olduğundan 101 sayısının 11 ile bölümünden kalan 2'dir.\n4) 1923 sayısı için sağdan sola +, -, +, - işaretleri koyarsak: 3 - 2 + 9 - 1 = 9 bulunur. Yani 1923 sayısının 11 ile bölümünden kalan 9'dur.\n5) Kalanların çarpımı 2 · 9 = 18 olur. 18 sayısının 11 ile bölümünden kalan 18 - 11 = 7 bulunur.\nDoğru cevap B (7) seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_035",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "A = 32\nB = 555\nC = 4334\nolduğuna göre,\nA + B² - C³\nsayısının 9 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir sayının 9 ile bölümünden kalan, o sayının rakamları toplamının 9 ile bölümünden kalana eşittir.\n2) A = 32 için rakamları toplamı 3 + 2 = 5 olduğundan A'nın 9 ile bölümünden kalan 5'tir.\n3) B = 555 için rakamları toplamı 5 + 5 + 5 = 15 ve 15'in 9 ile bölümünden kalan 6'dır. Bu durumda B²'nin 9 ile bölümünden kalan 6² = 36 sayısının 9 ile bölümünden kalanı olan 0'dır.\n4) C = 4334 için rakamları toplamı 4 + 3 + 3 + 4 = 14 ve 14'ün 9 ile bölümünden kalan 5'tir. Bu durumda C³'ün 9 ile bölümünden kalan 5³ = 125 sayısının rakamları toplamından 1 + 2 + 5 = 8 bulunur.\n5) İşlemde kalanları yerine yazarsak: 5 + 0 - 8 = -3 olur. Negatif kalana 9 ekleyerek pozitif kalanı buluruz: -3 + 9 = 6.\nDoğru cevap C (6) seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_036",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "Bir doğal sayıyı 9'un tam katı hâline dönüştürmek için, sayıya en küçük doğal sayının eklenmesi işlemine dokuzlama denir.\nÖrneğin; 74 sayısının dokuzlanması için sayıya 7 eklenmelidir: 74 + 7 = 81\n57a üç basamaklı sayısının dokuzlanması için sayıya 8 eklemek gerektiğine göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "9",
+      "8",
+      "7",
+      "6",
+      "5"
+    ],
+    "cevap": "7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir sayıyı 9'un tam katı yapmak için eklenmesi gereken en küçük doğal sayı 8 ise, 57a sayısının 9 ile bölümünden kalan 9 - 8 = 1 olmalıdır.\n2) 9 ile bölünebilme kuralına göre 57a üç basamaklı sayısının rakamları toplamının 9 ile bölümünden kalan 1 olmalıdır.\n3) Rakamları toplamı: 5 + 7 + a = 12 + a.\n4) 12 + a sayısının 9 ile bölümünden kalanın 1 olması için 12 + a değeri 10, 19, ... olabilir. a bir rakam olduğundan 12 + a = 19 alınır.\n5) Buradan a = 19 - 12 = 7 bulunur (Kontrol: 577 + 8 = 585 ve 5 + 8 + 5 = 18 olup 9'un katıdır).\nDoğru cevap C (7) seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_037",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "a bir pozitif tam sayı olmak üzere,\n(6a + 9) · (8a + 3)\nçarpımının 6 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk çarpan olan (6a + 9) ifadesini 6'ya göre düzenleyelim: 6a + 9 = 6(a + 1) + 3 olduğundan bu çarpanın 6 ile bölümünden kalan 3'tür.\n2) İkinci çarpan olan (8a + 3) ifadesinde a bir pozitif tam sayı olduğu için 8a daima çift sayıdır. Çift sayı ile 3'ün toplamı olan 8a + 3 ise daima tek sayıdır (2k + 1 biçiminde yazılabilir).\n3) Kalan ile ikinci çarpanı çarparsak: 3 · (2k + 1) = 6k + 3 elde edilir.\n4) 6k + 3 ifadesinin 6 ile bölümünden kalan daima 3'tür.\nDoğru cevap C (3) seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_038",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Kolay",
+    "soru": "a, b ve c birer sayma sayısıdır.\n4 · a = 13 · b\n3 · b = 12 · c\nolduğuna göre,\n3a + 2b - 4c\nifadesi aşağıdakilerden hangisine daima tam bölünür?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "6",
+      "9",
+      "21",
+      "43"
+    ],
+    "cevap": "43",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci eşitlik olan 3 · b = 12 · c ifadesinin her iki tarafını 3'e bölersek b = 4c bulunur.\n2) İlk eşitlik olan 4 · a = 13 · b ifadesinde b yerine 4c yazarsak 4 · a = 13 · 4c olur ve her iki tarafı 4'e böldüğümüzde a = 13c elde edilir.\n3) Bulduğumuz a = 13c ve b = 4c değerlerini 3a + 2b - 4c ifadesinde yerine yazalım:\n   3(13c) + 2(4c) - 4c = 39c + 8c - 4c = 43c.\n4) c bir sayma sayısı (pozitif tam sayı) olduğundan 43c ifadesi 43'ün tam katıdır ve 43'e daima tam bölünür. (Örneğin c = 1 için ifade 43 olur ve diğer seçeneklere bölünmez.)\nDoğru cevap E (43) seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_039",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "Dört basamaklı a34b sayısının 29 ile bölümünden kalan 17'dir.\nBuna göre, a52b sayısının 29 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "28",
+      "27",
+      "25",
+      "23",
+      "21"
+    ],
+    "cevap": "23",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki dört basamaklı sayı arasındaki farkı basamak değerlerinden yararlanarak bulalım:\n   a52b - a34b = 520 - 340 = 180.\n2) Yani a52b = a34b + 180 olarak yazılabilir.\n3) a34b sayısının 29 ile bölümünden kalan 17'dir.\n4) 180 sayısının 29 ile bölümünden kalanı bulalım: 29 · 6 = 174 olduğundan 180 - 174 = 6 kalır.\n5) İki sayının toplamının 29 ile bölümünden kalan, kalanların toplamının 29 ile bölümünden kalana eşittir: 17 + 6 = 23.\n6) 23 < 29 olduğu için kalan doğrudan 23 olur.\nDoğru cevap D (23) seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_040",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "Bir A sayma sayısının\n• 10 ile bölümünden kalan a,\n• 7 ile bölümünden kalan b,\n• 8 ile bölümünden kalan c\nolduğuna göre, a + b + c toplamının alabileceği en büyük ve en küçük değerlerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "24",
+      "23",
+      "22",
+      "21",
+      "20"
+    ],
+    "cevap": "22",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A sayısının 10, 7 ve 8 ile bölümünden kalanlar sırasıyla a, b ve c olduğundan 0 ≤ a ≤ 9, 0 ≤ b ≤ 6 ve 0 ≤ c ≤ 7 eşitsizlikleri geçerlidir.\n2) En küçük değer için: A sayısı 10, 7 ve 8'in ortak katı olan 280 seçilirse (örneğin A = 280), üç bölmede de kalan 0 olur. Bu durumda a + b + c toplamının en küçük değeri 0 + 0 + 0 = 0'dır.\n3) En büyük değer için a = 9, b = 6 ve c = 7 değerlerinin aynı anda sağlanıp sağlanamadığına bakalım. Kalanlar bölenlerden 1 eksik olduğu için A + 1 sayısı 10, 7 ve 8'e tam bölünmelidir.\n4) EKOK(10, 7, 8) = 280 olduğundan A = 280 - 1 = 279 seçildiğinde 279'un 10 ile bölümünden kalan 9, 7 ile bölümünden kalan 6 ve 8 ile bölümünden kalan 7 olur.\n5) Bu durumda a + b + c toplamının en büyük değeri 9 + 6 + 7 = 22'dir.\n6) En büyük ve en küçük değerlerin toplamı 22 + 0 = 22 bulunur.\nDoğru cevap C (22) seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_041",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Orta",
+    "soru": "Bir torbanın içinde 1'den 999'a kadar olan doğal sayılar ile numaralanmış 999 tane bilye bulunmaktadır. Anıl, Burcu, Cenk, Deniz ve Engin bu torbadan rastgele birer bilye çekiyor ve çekilen bilyelerin üzerine yazılan sayıların kareleri alınıp oluşan sayılar toplanıyor. Toplamın 5 ile bölümünden kalan \"0\" ise Anıl, \"1\" ise Burcu, \"2\" ise Cenk, \"3\" ise Deniz ve \"4\" ise Engin oyunu kazanıyor.\nAnıl, Burcu, Cenk, Deniz ve Engin'in çektikleri bilye numaraları sırasıyla 791, 672, 314, 515 ve 917 olduğuna göre, oyunu kazanan kim olur?",
+    "gorsel": null,
+    "siklar": [
+      "Anıl",
+      "Burcu",
+      "Cenk",
+      "Deniz",
+      "Engin"
+    ],
+    "cevap": "Anıl",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir tam sayının karesinin 5 ile bölümünden kalan, o sayının birler basamağının karesinin 5 ile bölümünden kalana eşittir.\n2) Çekilen sayıların karelerinin 5 ile bölümünden kalanlarını sırayla bulalım:\n   - Anıl (791): 1² = 1 → 5 ile bölümünden kalan 1.\n   - Burcu (672): 2² = 4 → 5 ile bölümünden kalan 4.\n   - Cenk (314): 4² = 16 → 5 ile bölümünden kalan 1.\n   - Deniz (515): 5² = 25 → 5 ile bölümünden kalan 0.\n   - Engin (917): 7² = 49 → 5 ile bölümünden kalan 4.\n3) Kalanların toplamı: 1 + 4 + 1 + 0 + 4 = 10.\n4) 10 sayısının 5 ile bölümünden kalan 0 olduğundan, kurala göre kalan \"0\" iken oyunu Anıl kazanır.\nDoğru cevap A (Anıl) seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_042",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir numeroloji uzmanı aşağıdaki kehaneti ortaya atıyor.\nKehanet : Bir insanın doğum yılı 3 ya da 4 ile tam bölünebiliyorsa o insan, 2022 yılında sağlık sorunu yaşamayacaktır.\nBu kehaneti arkadaşından duyan Ahsen,\n– Ben şartları sağlıyorum ama 2022 yılında çok hastalık geçirdim. O yüzden bu kehanet yanlıştır.\ncümlesini kuruyor.\nAhsen'in doğum yılı 199a dört basamaklı doğal sayısı olduğuna göre, a sayısının alabileceği değerler toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "21",
+      "20",
+      "19",
+      "18",
+      "16"
+    ],
+    "cevap": "19",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kehanetteki \"3 ya da 4 ile tam bölünebiliyorsa\" ifadesinde geçen \"ya da\" bağlacı mantık gereği yalnızca birinin sağlanması (ikisinin birden sağlanmaması) anlamına gelir. Yani doğum yılı 199a sayısı 3 ve 4 sayılarından sadece birine tam bölünmelidir.\n2) 199a sayısının 3 ile tam bölünebilmesi için rakamları toplamı 1 + 9 + 9 + a = 19 + a ifadesi 3'ün katı olmalıdır. Buradan a ∈ {2, 5, 8} bulunur.\n3) 199a sayısının 4 ile tam bölünebilmesi için son iki basamağı olan 9a sayısı 4'ün katı olmalıdır. Buradan 92 ve 96 sayıları elde edilir, yani a ∈ {2, 6} olur.\n4) a = 2 değeri için 1992 sayısı hem 3'e hem de 4'e tam bölündüğünden \"ya da\" şartını sağlamaz.\n5) Yalnızca birine tam bölünen değerler a ∈ {5, 6, 8} olur. (1995 sadece 3'e, 1996 sadece 4'e, 1998 sadece 3'e bölünür.)\n6) a'nın alabileceği değerler toplamı 5 + 6 + 8 = 19 bulunur.\nDoğru cevap C (19) seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_043",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Zor",
+    "soru": "Dört basamaklı abcd sayısı, üç basamaklı abc sayısına bölündüğünde kalan 3 olmaktadır.\nBuna göre,\nI. d = 3'tür.\nII. abc sayısı en fazla 987'dir.\nIII. En küçük abcd sayısının 7 ile bölümünden kalan 2'dir.\nifadelerinden hangileri daima doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Dört basamaklı abcd sayısını üç basamaklı abc sayısı cinsinden basamak çözümlemesiyle yazalım:\n   abcd = 10 · abc + d.\n2) d bir rakam olduğundan 0 ≤ d ≤ 9'dur. abc ise üç basamaklı bir sayı olduğundan abc ≥ 100 > d sağlanır. Dolayısıyla abcd sayısı abc'ye bölündüğünde bölüm 10, kalan ise daima d olur. Soruda kalan 3 verildiği için d = 3'tür. I. ifade daima doğrudur.\n3) Soruda abc veya abcd sayılarının rakamlarının farklı olduğu belirtilmemiştir. Bu nedenle abc sayısı en fazla 999 olabilir (9993 sayısının 999'a bölümünden kalan 3'tür). II. ifade daima doğru değildir.\n4) En küçük abcd sayısı için abc = 100 ve d = 3 seçilir; böylece en küçük abcd = 1003 olur. 1003 = 7 · 143 + 2 olduğundan 7 ile bölümünden kalan 2'dir. III. ifade daima doğrudur.\n5) Sonuç olarak I ve III ifadeleri daima doğrudur.\nDoğru cevap D (I ve III) seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_044",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "4 bölmeden oluşan bir dijital saat zamanı sağdan sola doğru saniye, dakika, saat (24 saatlik gösterim) ve gün şeklinde ikişer hane olarak göstermektedir.\n• Saniye hanesinde bulunan sayının 7 ile bölümünden kalan 6'dır.\n• Dakika hanesinde bulunan sayının 9 ile bölümünden kalan 3'tür.\n• Saat hanesinde bulunan sayının 4 ile bölümünden kalan 2'dir.\n• Gün hanesinde bulunan sayının 5 ile bölümünden kalan 4'tür.\nBuna göre, yukarıdaki şartlara uyan bir tarihte bu saatin bütün bölmelerinde görünen rakamların toplamı en fazla kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "42",
+      "43",
+      "44",
+      "45",
+      "46"
+    ],
+    "cevap": "44",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her bölmedeki sayıların alabileceği en geniş aralıkları belirleyip verilen bölünebilme şartlarına göre rakamları toplamı en büyük olan değeri seçelim:\n2) Saniye hanesi (00 ile 59 arası): 7 ile bölümünden kalan 6 olan sayılar 06, 13, 20, 27, 34, 41, 48, 55'tir. Rakamları toplamı en fazla 48 sayısında 4 + 8 = 12 olur.\n3) Dakika hanesi (00 ile 59 arası): 9 ile bölümünden kalan 3 olan sayılar 03, 12, 21, 30, 39, 48, 57'dir. Rakamları toplamı en fazla 3 + 9 = 12 (veya 48, 57 için 12) olur.\n4) Saat hanesi (24 saatlik gösterim olduğu için 00 ile 23 arası): 4 ile bölümünden kalan 2 olan sayılar 02, 06, 10, 14, 18, 22'dir. Rakamları toplamı en fazla 18 sayısında 1 + 8 = 9 olur.\n5) Gün hanesi (bir tarihteki ayın günü olduğu için 01 ile 31 arası): 5 ile bölümünden kalan 4 olan sayılar 04, 09, 14, 19, 24, 29'dur. Rakamları toplamı en fazla 29 sayısında 2 + 9 = 11 olur.\n6) Tüm bölmelerdeki rakamların toplamı en fazla 12 + 12 + 9 + 11 = 44 bulunur.\nDoğru cevap C (44) seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_045",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Zor",
+    "soru": "2, a, 6 ve 8 sıfırdan farklı rakamları; her rakamın sayısal değeri kadar tekrarlanıp sırayla soldan sağa doğru yan yana yazılarak yeni bir sayı oluşturuluyor.\nBu sayının 9 ile bölümünden kalan 3 olduğuna göre, a'nın alabileceği değerlerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her rakam sayısal değeri kadar tekrarlanarak yazıldığında oluşan sayıda 2 tane 2, a tane a, 6 tane 6 ve 8 tane 8 bulunur.\n2) Sayının 9 ile bölümünden kalan, rakamları toplamının 9 ile bölümünden kalana eşittir. Rakamları toplamını yazalım:\n   2 · 2 + a · a + 6 · 6 + 8 · 8 = 4 + a² + 36 + 64 = 104 + a².\n3) 104 sayısının 9 ile bölümünden kalanı bulalım: 1 + 0 + 4 = 5. Yani 104 + a² ifadesinin 9 ile bölümünden kalan 3 olduğuna göre 5 + a² sayısının 9 ile bölümünden kalan 3 olmalıdır.\n4) 5 + a² = 9k + 3 ise a² = 9k - 2 = 9(k - 1) + 7 olur; yani a² sayısının 9 ile bölümünden kalan 7 olmalıdır.\n5) Sıfırdan farklı a rakamlarını (1'den 9'a kadar) denersek:\n   - a = 4 için 4² = 16, 16'nın 9 ile bölümünden kalan 7'dir.\n   - a = 5 için 5² = 25, 25'in 9 ile bölümünden kalan 7'dir.\n   Diğer rakamların karelerinin 9 ile bölümünden kalan 0, 1 veya 4'tür.\n6) Dolayısıyla a'nın alabileceği değerler 4 ve 5 olup toplamları 4 + 5 = 9 bulunur.\nDoğru cevap C (9) seçeneğidir."
+  },
+  {
+    "id": "mat_03_3d_046",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "3. Bölme ve Bölünebilme",
+    "seviye": "Zor",
+    "soru": "3b, a5 ve 4c iki basamaklı doğal sayılar olmak üzere,\n3b · a5 · 4c\nçarpımının sonucu 729 ile tam bölünüyor.\nBuna göre, a · b · c çarpımının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "90",
+      "100",
+      "120",
+      "144",
+      "150"
+    ],
+    "cevap": "120",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 729 = 3⁶ olduğundan 3b · a5 · 4c çarpımında en az 6 tane 3 çarpanı bulunmalıdır.\n2) Her iki basamaklı sayının en fazla kaç tane 3 çarpanı içerebileceğini inceleyelim:\n   - 3b sayısı 30 ile 39 arasındadır. Bu aralıktaki 3'ün katları 30, 33, 36 ve 39'dur. Bunlar içinde yalnızca 36 = 4 · 3² sayısında 2 tane 3 çarpanı vardır (diğerlerinde 1 tane vardır).\n   - a5 sayısı son basamağı 5 olan bir iki basamaklı sayıdır. 3³ = 27 ve 3⁴ = 81'in sonu 5 ile biten iki basamaklı katı yoktur (27 · 5 = 135 üç basamaklıdır). En fazla 3² = 9'un katı olabilir; bu da 45 = 5 · 3² sayısıdır (2 tane 3 çarpanı).\n   - 4c sayısı 40 ile 49 arasındadır. Bu aralıktaki 3'ün katları 42, 45 ve 48'dir. Bunlar içinde yalnızca 45 = 5 · 3² sayısında 2 tane 3 çarpanı vardır (diğerlerinde 1 tane vardır).\n3) Üç sayının her biri en fazla 2 adet 3 çarpanı taşıyabildiğine göre, çarpımda toplam 6 adet 3 çarpanı elde etmek için her birinin tam olarak 3² ile bölünmesi zorunludur.\n4) Buradan 3b = 36 ⇒ b = 6, a5 = 45 ⇒ a = 4 ve 4c = 45 ⇒ c = 5 bulunur.\n5) İstenen çarpım: a · b · c = 4 · 6 · 5 = 120.\nDoğru cevap C (120) seçeneğidir."
+  }
+]

@@ -1,0 +1,1566 @@
+[
+  {
+    "id": "mat_06_k_01",
+    "kaynak": "YKS TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "-3 < 2x - 1 ≤ 7 eşitsizliğini sağlayan x tam sayılarının toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "10",
+      "9",
+      "8",
+      "7",
+      "6"
+    ],
+    "cevap": "10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ortadaki -1'den kurtulmak için tüm taraflara +1 ekleyelim:\n   -3 + 1 < 2x ≤ 7 + 1\n   -2 < 2x ≤ 8\n2) x'i yalnız bırakmak için tüm tarafları 2'ye bölelim:\n   -1 < x ≤ 4\n3) Bu aralıktaki x tam sayıları:\n   x ∈ {0, 1, 2, 3, 4}\n4) Toplamı: 0 + 1 + 2 + 3 + 4 = 10 bulunur."
+  },
+  {
+    "id": "mat_06_o_01",
+    "kaynak": "YKS TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "-2 < x < 5 olduğuna göre, x² ifadesinin alabileceği EN BÜYÜK tam sayı değeri ile EN KÜÇÜK tam sayı değerinin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "24",
+      "25",
+      "28",
+      "21",
+      "20"
+    ],
+    "cevap": "24",
+    "aciklama": "💡 Çok Önemli Kural (Sıfır Tuzağı!):\nBir aralıkta sıfır (0) varsa, bir sayının karesi en az SIFIR olabilir! Asla negatif olamaz.\n1) -2 < x < 5 aralığında 0 vardır. Bu yüzden x²'nin en küçük değeri 0'dır.\n2) Sınırların karelerine bakalım:\n   (-2)² = 4\n   5² = 25\n   Demek ki: 0 ≤ x² < 25 olur!\n3) x²'nin alabileceği en küçük tam sayı = 0\n   x²'nin alabileceği en büyük tam sayı = 24\n4) Toplamı: 0 + 24 = 24 bulunur."
+  },
+  {
+    "id": "mat_06_z_01",
+    "kaynak": "YKS TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Zor",
+    "soru": "a² < a ve a × b < 0 olduğuna göre, aşağıdakilerden hangisi daima doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "b < 0",
+      "b > 1",
+      "a + b > 0",
+      "b > 0",
+      "a × b > -1"
+    ],
+    "cevap": "b < 0",
+    "aciklama": "💡 ÖSYM'nin En Sevdiği Kural:\na² < a ifadesi yalnızca ve yalnızca a sayısı 0 ile 1 arasında (0 < a < 1) bir pozitif basit kesir olduğunda gerçekleşir!\n1) a > 0 (pozitiftir).\n2) a × b < 0 verilmiş. Pozitif bir sayı ile neyi çarparsak negatif olur? Tabii ki NEGATİF bir sayıyı!\n3) Dolayısıyla b < 0 kesinlikle doğrudur."
+  },
+  {
+    "id": "mat_06_osym_01",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir hava durumu uygulamasında Ankara için günün en düşük sıcaklığı -2 °C, en yüksek sıcaklığı 14 °C olarak gösterilmiştir. Bir fizik öğretmeni, sınıfta öğrencilerine sıcaklığın Fahrenhayt (F) cinsinden değerini F = 1,8C + 32 formülü ile hesaplatıyor. Buna göre Ankara'daki sıcaklığın Fahrenhayt cinsinden değer aralığı nedir?",
+    "gorsel": null,
+    "siklar": [
+      "[28,4 ; 57,2]",
+      "[25,4 ; 55,2]",
+      "[30,0 ; 60,0]",
+      "[28,0 ; 56,0]",
+      "[32,0 ; 58,4]"
+    ],
+    "cevap": "[28,4 ; 57,2]",
+    "aciklama": "⭐ ÖSYM Tarzı Model Soru:\n1) Sıcaklık aralığı: -2 ≤ C ≤ 14\n2) Formül: F = 1,8C + 32\n3) En düşük sıcaklık (C = -2 için):\n   F_min = 1,8 × (-2) + 32 = -3,6 + 32 = 28,4 °F\n4) En yüksek sıcaklık (C = 14 için):\n   F_max = 1,8 × 14 + 32 = 25,2 + 32 = 57,2 °F\n5) Aralık: [28,4 ; 57,2] bulunur."
+  },
+  {
+    "id": "mat_06_k_02",
+    "kaynak": "YKS TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "-3 ≤ 2x - 1 < 7 eşitsizliğini sağlayan x TAM SAYILARININ toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x'i yalnız bırakmak için her tarafa 1 ekleyelim:\n   -3 + 1 ≤ 2x < 7 + 1\n   -2 ≤ 2x < 8\n2) Her tarafı 2'ye bölelim:\n   -1 ≤ x < 4\n3) Bu aralıktaki tam sayılar:\n   x ∈ {-1, 0, 1, 2, 3}\n4) Toplamları:\n   (-1) + 0 + 1 + 2 + 3 = 5 bulunur."
+  },
+  {
+    "id": "mat_06_o_02",
+    "kaynak": "YKS TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "x ve y gerçel sayılardır.\n-2 < x < 4\n1 < y < 3\nolduğuna göre, 3x - 2y ifadesinin alabileceği EN BÜYÜK tam sayı değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Dikkat: 'x ve y gerçel sayı' dendiği için değer seçemeyiz, aralık oluşturup toplamalıyız!\n2) 3x aralığı: -2 < x < 4 eşitsizliğini 3 ile çarpalım:\n   -6 < 3x < 12\n3) -2y aralığı: 1 < y < 3 eşitsizliğini -2 ile çarpalım (Negatifle çarptığımız için eşitsizlik yön değiştirir):\n   -2 × 3 < -2y < -2 × 1 → -6 < -2y < -2\n4) Taraf tarafa toplayalım:\n     -6 < 3x < 12\n   + -6 < -2y < -2\n   ----------------\n    -12 < 3x - 2y < 10\n5) 3x - 2y sayısı 10'dan küçük olduğuna göre alabileceği EN BÜYÜK tam sayı değeri 9'dur."
+  },
+  {
+    "id": "mat_06_z_02",
+    "kaynak": "YKS TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Zor",
+    "soru": "a² < a olmak üzere,\n3a + b = 5\nolduğuna göre, b'nin alabileceği değerler aralığı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(2, 5)",
+      "(1, 4)",
+      "(0, 3)",
+      "(2, 8)",
+      "(3, 5)"
+    ],
+    "cevap": "(2, 5)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Altın Kural: a² < a eşitsizliği sadece ve sadece 0 < a < 1 aralığındaki basit kesirler için geçerlidir!\n2) 3a + b = 5 denkleminden a'yı yalnız bırakalım:\n   3a = 5 - b → a = (5 - b) / 3\n3) Bu a değerini eşitsizlikte yerine yazalım:\n   0 < (5 - b) / 3 < 1\n4) Her tarafı 3 ile çarpalım:\n   0 < 5 - b < 3\n5) Her taraftan 5 çıkaralım:\n   -5 < -b < -2\n6) Her tarafı -1 ile çarpalım (Yön değiştirir):\n   2 < b < 5 → b ∈ (2, 5) aralığındadır."
+  },
+  {
+    "id": "mat_06_osym_02",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir kargo şirketi paketlerin ağırlığına göre ücret tarifesi uygulamaktadır:\n• A tarifesi: Sabit 20 TL ve kilogram başına 4 TL\n• B tarifesi: Sabit 5 TL ve kilogram başına 7 TL\nBuna göre, ağırlığı x kg olan bir paketi A tarifesi ile göndermek B tarifesine göre DAHA EKONOMİK olduğuna göre, x tam sayısı EN AZ kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "cevap": "6",
+    "aciklama": "⭐ ÖSYM Tarzı Eşitsizlik Kurgusu:\n1) A tarifesi ücreti: 20 + 4x\n2) B tarifesi ücreti: 5 + 7x\n3) A'nın daha ekonomik (daha ucuz) olması: A < B demektir:\n   20 + 4x < 5 + 7x\n4) Bilinenler bir tarafa, bilinmeyenler diğer tarafa:\n   20 - 5 < 7x - 4x\n   15 < 3x\n5) Her tarafı 3'e bölelim:\n   5 < x (Yani x > 5)\n6) x bir tam sayı olduğuna göre 5'ten büyük en küçük tam sayı 6'dır."
+  },
+  {
+    "id": "mat_06_3d_01",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "2x - 3 > 7\n\neşitsizliğini sağlayan kaç farklı x RAKAMI vardır?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "6",
+      "5",
+      "4",
+      "3"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitsizliği çözelim:\n   2x - 3 > 7\n   2x > 10\n   x > 5\n2) Rakamlar kümesi: {0, 1, 2, 3, 4, 5, 6, 7, 8, 9}'dur.\n3) 5'ten büyük olan rakamlar: 6, 7, 8, 9 olmak üzere 4 tanedir."
+  },
+  {
+    "id": "mat_06_3d_02",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "(4x - 11) / (-3) ≥ -3\n\neşitsizliğini sağlayan kaç farklı x DOĞAL sayısı vardır?",
+    "gorsel": null,
+    "siklar": [
+      "10",
+      "9",
+      "8",
+      "7",
+      "6"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çok Önemli Kural: Bir eşitsizliğin her iki tarafı negatif bir sayıyla çarpılır veya bölünürse eşitsizlik YÖN DEĞİŞTİRİR!\n2) Her iki tarafı (-3) ile çarpalım:\n   4x - 11 ≤ (-3) · (-3)\n   4x - 11 ≤ 9\n3) Bilinenleri bir tarafa toplayalım:\n   4x ≤ 20\n   x ≤ 5\n4) x bir doğal sayı olduğuna göre: x ∈ {0, 1, 2, 3, 4, 5} olmak üzere 6 farklı değer alabilir."
+  },
+  {
+    "id": "mat_06_3d_03",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "-5/4 < x - 1 < 7/3\n\neşitsizliğini sağlayan kaç farklı x tam sayısı vardır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x'i yalnız bırakmak için eşitsizliğin her tarafına +1 ekleyelim:\n   -5/4 + 1 < x < 7/3 + 1\n2) İşlemleri yapalım:\n   -1/4 < x < 10/3\n   -0,25 < x < 3,33...\n3) Bu aralıktaki tam sayılar:\n   0, 1, 2, 3 olmak üzere 4 tanedir."
+  },
+  {
+    "id": "mat_06_3d_04",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "1/4 < (2x - 3) / 8 < 7/12\n\neşitsizliğini sağlayan kaç farklı x tam sayısı vardır?",
+    "gorsel": null,
+    "siklar": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydalardan kurtulmak için tüm terimleri paydaların EKOK'u olan 24 ile çarpalım (24 pozitif olduğundan yön değişmez):\n   24 · (1/4) < 24 · [(2x - 3) / 8] < 24 · (7/12)\n   6 < 3(2x - 3) < 14\n2) Parantezi açalım:\n   6 < 6x - 9 < 14\n3) Her tarafa 9 ekleyelim:\n   15 < 6x < 23\n4) Her tarafı 6'ya bölelim:\n   15/6 < x < 23/6\n   2,5 < x < 3,833...\n5) Bu aralıktaki tek tam sayı x = 3'tür (1 tane)."
+  },
+  {
+    "id": "mat_06_3d_05",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "(x + 2)/5 - (x + 4)/6 > (3x + 11)/15\n\neşitsizliğinin en geniş çözüm aralığı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(-∞, -5)",
+      "(-∞, -6)",
+      "(-6, 6)",
+      "(-6, ∞)",
+      "R"
+    ],
+    "cevap": "(-∞, -6)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 5, 6 ve 15 sayılarının EKOK'u 30'dur. Her terimi 30 ile çarpalım:\n   6(x + 2) - 5(x + 4) > 2(3x + 11)\n2) Parantezleri dikkatlice açalım (eksi işaretine dikkat!):\n   6x + 12 - 5x - 20 > 6x + 22\n   x - 8 > 6x + 22\n3) Bilinenleri ve bilinmeyenleri ayıralım:\n   -8 - 22 > 6x - x\n   -30 > 5x\n   x < -6\n4) Çözüm kümesi (-∞, -6) aralığıdır."
+  },
+  {
+    "id": "mat_06_3d_06",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "Gerçek sayı doğrusu üzerinde bulunan a sayısının 6 katının 3 eksiği, 3 katının 15 fazlasından küçüktür.\n\nBuna göre, a sayısının değer aralığı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "a > 4",
+      "a < 4",
+      "a > 6",
+      "4 < a < 6",
+      "a < 6"
+    ],
+    "cevap": "a < 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Cümleyi matematik diline aktaralım:\n   \"a sayısının 6 katının 3 eksiği\": 6a - 3\n   \"3 katının 15 fazlası\": 3a + 15\n   Eşitsizlik: 6a - 3 < 3a + 15\n2) 3a'yı sola, -3'ü sağa atalım:\n   6a - 3a < 15 + 3\n   3a < 18\n   a < 6 bulunur."
+  },
+  {
+    "id": "mat_06_3d_07",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Zor",
+    "soru": "N doğal sayılar kümesi olmak üzere,\nA = {x : (x - 3) / 2 < n, n ∈ Z}\nkümesi veriliyor.\n\nA ∩ N kümesinin eleman sayısı 27 olduğuna göre, n kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "cevap": "12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitsizliği çözelim:\n   (x - 3) / 2 < n\n   x - 3 < 2n  =>  x < 2n + 3\n2) A ∩ N kümesi, bu aralıktaki DOĞAL SAYILARI (0, 1, 2, ...) belirtir:\n   0 ≤ x < 2n + 3\n3) 0'dan başlayıp (2n + 3)'e kadar olan doğal sayıların adedi:\n   (2n + 3) - 0 = 2n + 3 tanedir.\n4) Eleman sayısı 27 olarak verildiğine göre:\n   2n + 3 = 27\n   2n = 24 => n = 12 bulunur."
+  },
+  {
+    "id": "mat_06_3d_08",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Zor",
+    "soru": "a ve b birer pozitif gerçek sayı olmak üzere,\n-2 < (a - x) / b ≤ 4\n\neşitsizliğinde x'in en geniş değer aralığı [-8, 10)'dur.\nBuna göre, a + b toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "cevap": "7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) b pozitif bir gerçek sayı olduğundan her tarafı b ile çarpabiliriz (yön değişmez):\n   -2b < a - x ≤ 4b\n2) Her taraftan a çıkaralım:\n   -2b - a < -x ≤ 4b - a\n3) -x'i x yapmak için her tarafı -1 ile çarpalım (eşitsizlik yön değiştirir):\n   a - 4b ≤ x < a + 2b\n4) Soruda bu aralığın [-8, 10) olduğu belirtilmiştir:\n   • a - 4b = -8\n   • a + 2b = 10\n5) İkinci denklemden birinciyi çıkaralım:\n   6b = 18 => b = 3\n   a + 2(3) = 10 => a = 4\n6) a + b = 4 + 3 = 7 bulunur."
+  },
+  {
+    "id": "mat_06_ori_01",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "x ve y birer gerçel sayı,\n-6 < x ≤ 7\n2 ≤ y < 4\n\nolduğuna göre, 3x + 2y ifadesinin alabileceği EN KÜÇÜK tam sayı değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-14",
+      "-13",
+      "-12",
+      "-11",
+      "-10"
+    ],
+    "cevap": "-13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) ÖNEMLİ KURAL: x ve y \"gerçel sayı\" dendiğinde kesinlikle değer verilmez, aralık genişletme yapılır!\n2) Eşitsizlikleri genişletelim:\n   • -6 < x ≤ 7  (3 ile çarpalım)  =>  -18 < 3x ≤ 21\n   • 2 ≤ y < 4   (2 ile çarpalım)  =>    4 ≤ 2y < 8\n3) Taraf tarafa toplayalım (biri açık biri kapalıysa sonuç açık aralıktır):\n   -18 + 4 < 3x + 2y < 21 + 8\n   -14 < 3x + 2y < 29\n4) -14'ten büyük en küçük tam sayı: -13'tür."
+  },
+  {
+    "id": "mat_06_ori_02",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "a ve c birer gerçel sayı olmak üzere,\na · x + 2c > c · x + 2a\n\neşitsizliğinin çözüm kümesinin x < 2 olabilmesi için aşağıdaki koşullardan hangisi sağlanmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "a · c < 0",
+      "a · c > 0",
+      "a < c",
+      "a > c",
+      "0 < c < a"
+    ],
+    "cevap": "a < c",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitsizlikteki x'li terimleri bir araya toplayalım:\n   a·x - c·x > 2a - 2c\n   (a - c)·x > 2(a - c)\n2) Çözümün x < 2 çıkması için, (a - c)'ye böldüğümüzde \">\" işaretinin \"<\" işaretine dönmesi (yön değiştirmesi) gerekir!\n3) Eşitsizlik ancak NEGATİF bir sayıya bölündüğünde yön değiştirir:\n   a - c < 0  =>  a < c olmalıdır."
+  },
+  {
+    "id": "mat_06_ori_03",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "m ve n birer gerçek sayı olmak üzere,\n-5 < m < 4\n2 < n < 7\n\nolduğuna göre, 2m - 3n ifadesinin alabileceği EN KÜÇÜK tam sayı değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-30",
+      "-28",
+      "-26",
+      "-24",
+      "-22"
+    ],
+    "cevap": "-30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Gerçel sayılarda eşitsizlikler genişletilir:\n   • -5 < m < 4  (2 ile çarpalım)  =>  -10 < 2m < 8\n   • 2 < n < 7   (-3 ile çarpalım, yön değişir)  =>  -21 < -3n < -6\n2) Taraf tarafa toplayalım:\n   -10 + (-21) < 2m - 3n < 8 + (-6)\n   -31 < 2m - 3n < 2\n3) -31'den büyük en küçük tam sayı: -30 bulunur."
+  },
+  {
+    "id": "mat_06_ori_04",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "c, b ve d birer gerçel sayı ve\nc < -d < 0 < b\n\nolduğuna göre,\nI. c · d < 0\nII. b + d > 0\nIII. b · d > 0\n\nifadelerinden hangileri HER ZAMAN doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İşaret analizi yapalım:\n   • -d < 0  =>  d > 0 (d pozitiftir)\n   • 0 < b   =>  b > 0 (b pozitiftir)\n   • c < -d  =>  c negatiftir (c < 0)\n2) Şimdi öncülleri inceleyelim:\n   • I. c negatif, d pozitif olduğundan: c · d < 0 (DAİMA DOĞRU)\n   • II. b > 0 ve d > 0 olduğundan iki pozitif sayının toplamı b + d > 0 (DAİMA DOĞRU)\n   • III. b pozitif ve d pozitif olduğundan çarpımları b · d > 0 (DAİMA DOĞRU)\n3) Üç ifade de her zaman doğrudur."
+  },
+  {
+    "id": "mat_06_3d_009",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "2x - 3 > 7\n\neşitsizliğini sağlayan kaç farklı x rakamı vardır?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "6",
+      "5",
+      "4",
+      "3"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitsizlikte -3'ü karşı tarafa +3 olarak geçirerek x'i yalnız bırakmaya başlayalım:\n2x - 3 > 7\n2x > 7 + 3\n2x > 10\n2) Her iki tarafı 2'ye bölelim (pozitif sayıya bölündüğü için eşitsizlik yön değiştirmez):\nx > 5\n3) Rakamlar kümesi {0, 1, 2, 3, 4, 5, 6, 7, 8, 9} olduğuna göre 5'ten büyük x rakamları 6, 7, 8 ve 9'dur.\n4) Dolayısıyla bu şartı sağlayan 4 farklı x rakamı vardır. Doğru cevap 4'tür."
+  },
+  {
+    "id": "mat_06_3d_010",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "A, basamak sayısı 1'den büyük doğal sayı olmak üzere,\n[DEL A] : A sayısının birler basamağını sil.\n[↑ A] : A sayısının en büyük rakamı\n[↓ A] : A sayısının en küçük rakamı\nişlemleri tanımlanıyor.\n\nBuna göre,\n[↑ [DEL 6438]] ≤ [↓ N]\n\neşitsizliğini sağlayan rakamları farklı N sayısı en fazla kaç basamaklıdır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitsizliğin sol tarafını adım adım hesaplayalım:\n[DEL 6438] işlemi 6438 sayısının birler basamağını (8'i) siler ve sonuç 643 olur.\n2) Ardından [↑ 643] işlemi 643 sayısının en büyük rakamını alır; 6, 4 ve 3 içindeki en büyük rakam 6'dır.\n3) Buna göre eşitsizliğimiz şu hale gelir:\n6 ≤ [↓ N]\n4) Bu ifade, N sayısının en küçük rakamının 6 veya 6'dan büyük olması gerektiği anlamına gelir. Yani N sayısının tüm rakamları {6, 7, 8, 9} kümesinden seçilmelidir.\n5) N sayısı rakamları farklı bir sayı olacağına göre, bu 4 rakamın tamamı en fazla birer kez kullanılabilir. Dolayısıyla N sayısı en fazla 4 basamaklı olabilir (örneğin 9876). Doğru cevap 4'tür."
+  },
+  {
+    "id": "mat_06_3d_011",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "a ve b farklı doğal sayılar olmak üzere,\n[a | b] = {a ve b sayılarının küçük olanı}\nolarak tanımlanıyor.\n\n[x - 1 | 7] = 7\n[x + 3 | 15] = x + 3\n\nolduğuna göre, x'in alabileceği kaç farklı değer vardır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanıma göre [a | b] işleminde a ve b farklı doğal sayılar olup sonuç bu iki sayıdan küçük olanıdır.\n2) İlk eşitlik olan [x - 1 | 7] = 7 ifadesinden, küçük olan sayının 7 olduğu ve diğer sayının 7'den farklı bir doğal sayı olduğu anlaşılır. Öyleyse:\n7 < x - 1  =>  8 < x\n3) İkinci eşitlik olan [x + 3 | 15] = x + 3 ifadesinden, küçük olan sayının x + 3 olduğu ve diğer sayıdan farklı olduğu anlaşılır. Öyleyse:\nx + 3 < 15  =>  x < 12\n4) Ayrıca x - 1 ve x + 3 ifadelerinin birer doğal sayı olması gerektiğinden x bir tam sayı olmalıdır.\n5) 8 < x < 12 aralığındaki x tam sayıları 9, 10 ve 11'dir. Dolayısıyla x'in alabileceği 3 farklı değer vardır. Doğru cevap 3'tür."
+  },
+  {
+    "id": "mat_06_3d_012",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "ℕ doğal sayılar kümesi olmak üzere,\nA = {x: (x - 3)/2 < n, n ∈ ℤ}\nkümesi veriliyor.\n\nA ∩ ℕ kümesinin eleman sayısı 27 olduğuna göre, n kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "cevap": "12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A kümesini tanımlayan eşitsizliği x için düzenleyelim:\n(x - 3)/2 < n\nx - 3 < 2n\nx < 2n + 3\n2) A ∩ ℕ kümesi, 2n + 3'ten küçük olan doğal sayılardan oluşur. Doğal sayılar 0'dan başladığı için (ℕ = {0, 1, 2, ...}), bu kümenin 27 elemanlı olması en küçük 27 doğal sayıyı içermesi demektir.\n3) İlk 27 doğal sayı {0, 1, 2, ..., 26} kümesidir. Yani kümedeki en büyük doğal sayı 26 olmalıdır.\n4) n ∈ ℤ olduğundan 2n + 3 de bir tam sayıdır. x < 2n + 3 şartını sağlayan en büyük tam sayı (2n + 3) - 1 = 2n + 2 olur.\n5) Bu durumda:\n2n + 2 = 26\n2n = 24\nn = 12\nDoğru cevap 12'dir."
+  },
+  {
+    "id": "mat_06_3d_013",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "a ve b birer tam sayıdır.\n-8 < a < 19\n-3 < b < 12\nolduğuna göre, a + b toplamı en fazla kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "27",
+      "28",
+      "29",
+      "30",
+      "31"
+    ],
+    "cevap": "29",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a ve b birer tam sayı olduğu için ayrı ayrı alabilecekleri en büyük değerleri bulalım.\n2) -8 < a < 19 eşitsizliğinde a tam sayısı en fazla 18 olabilir.\n3) -3 < b < 12 eşitsizliğinde b tam sayısı en fazla 11 olabilir.\n4) Bu durumda a + b toplamı en fazla 18 + 11 = 29 olur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_06_3d_014",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "a ve b negatif tam sayılardır.\n(a - b)/b > 3\nolduğuna göre, a + 2b toplamının alabileceği en büyük değer kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-5",
+      "-6",
+      "-7",
+      "-8",
+      "-9"
+    ],
+    "cevap": "-7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (a - b)/b > 3 eşitsizliğini parçalayalım: a/b - 1 > 3, buradan a/b > 4 elde edilir.\n2) b negatif bir tam sayı (b < 0) olduğundan eşitsizliğin her iki tarafını b ile çarptığımızda eşitsizlik yön değiştirir: a < 4b.\n3) a + 2b toplamının en büyük değerini bulmak için negatif tam sayılar olan a ve b'yi 0'a en yakın (en büyük) değerlerde seçmeliyiz.\n4) b = -1 alınırsa a < 4·(-1) => a < -4 olur; buradan a en fazla -5 seçilebilir.\n5) Bu değerlerle a + 2b = -5 + 2·(-1) = -7 bulunur. (b = -2 için a ≤ -9 olacağından toplam en fazla -13 olur.) Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_06_3d_015",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "a ve b birer tam sayıdır.\n-3 < b < 0\n2b + a = 10\nolduğuna göre, a'nın alabileceği değerlerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "26",
+      "27",
+      "28",
+      "29",
+      "30"
+    ],
+    "cevap": "26",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) b bir tam sayı ve -3 < b < 0 olduğuna göre b yalnızca -2 veya -1 değerlerini alabilir.\n2) 2b + a = 10 denkleminden a = 10 - 2b yazabiliriz.\n3) b = -2 için a = 10 - 2·(-2) = 14 bulunur.\n4) b = -1 için a = 10 - 2·(-1) = 12 bulunur.\n5) a'nın alabileceği değerler toplamı 14 + 12 = 26 olur. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "mat_06_3d_016",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "x ve y tam sayılardır.\nEBOB(4, 6) < x < EBOB(24, 36)\nEKOK(4, 5) ≤ y < EKOK(12, 18)\nolduğuna göre, 3x - y en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-30",
+      "-28",
+      "-26",
+      "-24",
+      "-22"
+    ],
+    "cevap": "-26",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk eşitsizlikteki EBOB değerlerini hesaplayalım: EBOB(4, 6) = 2 ve EBOB(24, 36) = 12. Buna göre 2 < x < 12 olur.\n2) İkinci eşitsizlikteki EKOK değerlerini hesaplayalım: EKOK(4, 5) = 20 ve EKOK(12, 18) = 36. Buna göre 20 ≤ y < 36 olur.\n3) 3x - y ifadesinin en küçük değerini alması için x tam sayısını en küçük (x = 3), y tam sayısını ise en büyük (y = 35) seçmeliyiz.\n4) Yerine koyarsak 3·3 - 35 = 9 - 35 = -26 bulunur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_06_3d_017",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "a ve b tam sayılardır.\n-5 < a ≤ 4\n0 < b < 4\nolduğuna göre, a² + b² toplamının alabileceği en büyük ve en küçük değerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "16",
+      "26",
+      "32",
+      "47",
+      "50"
+    ],
+    "cevap": "26",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a tam sayı ve -5 < a ≤ 4 olduğundan a ∈ {-4, -3, -2, -1, 0, 1, 2, 3, 4} olabilir.\n2) Bu kümede a² ifadesi en küçük 0 (a = 0 için), en büyük 16 (a = -4 veya a = 4 için) değerini alır.\n3) b tam sayı ve 0 < b < 4 olduğundan b ∈ {1, 2, 3} olabilir.\n4) Bu kümede b² ifadesi en küçük 1 (b = 1 için), en büyük 9 (b = 3 için) değerini alır.\n5) Buna göre a² + b² toplamı en fazla 16 + 9 = 25, en az 0 + 1 = 1 olur.\n6) En büyük ve en küçük değerlerin toplamı 25 + 1 = 26'dır. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_06_3d_018",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "a, b ve c negatif tam sayılardır.\n(a - b)/b > 2\n(a + c)/c < 6\nolduğuna göre, a + b + c toplamı en fazla kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-5",
+      "-6",
+      "-7",
+      "-8",
+      "-9"
+    ],
+    "cevap": "-6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk eşitsizlik: (a - b)/b > 2 => a/b - 1 > 2 => a/b > 3. b < 0 olduğu için b ile çarpınca yön değişir: a < 3b.\n2) İkinci eşitsizlik: (a + c)/c < 6 => a/c + 1 < 6 => a/c < 5. c < 0 olduğu için c ile çarpınca yön değişir: a > 5c.\n3) İki koşulu birleştirirsek 5c < a < 3b elde ederiz.\n4) a, b, c negatif tam sayılar olduğundan a + b + c toplamının en büyük değeri için b ve c'yi en büyük negatif tam sayı olan -1 seçmeyi deneyelim.\n5) b = -1 için a < -3 => a en fazla -4 olur. a = -4 ve c = -1 değerleri 5(-1) < -4 < 3(-1) yani -5 < -4 < -3 eşitsizliğini sağlar.\n6) Bu durumda a + b + c = -4 + (-1) + (-1) = -6 olur (b ≤ -1, c ≤ -1, a ≤ -4 olduğundan daha büyük bir toplam elde edilemez). Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_06_3d_019",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "a, b, c, d ve e sayma sayıları olmak üzere,\na < b < c\nb < c < d\nc < d < e\nolduğuna göre,\nI. d'nin alabileceği en küçük sayı 4'tür.\nII. b sayısı d sayısından küçüktür.\nIII. e sayısı 10 olduğunda a sayısı 7 olabilir.\nifadelerinden hangileri daima doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitsizlikleri birleştirdiğimizde a < b < c < d < e sıralaması elde edilir.\n2) Sayma sayıları 1'den başladığı için (1, 2, 3, ...), en küçük değerlerle a ≥ 1, b ≥ 2, c ≥ 3, d ≥ 4 olur. Yani d'nin alabileceği en küçük değer 4'tür. (I. ifade daima doğrudur.)\n3) b < c < d olduğundan b < d eşitsizliği daima sağlanır. (II. ifade daima doğrudur.)\n4) e = 10 alındığında a < b < c < d < 10 sıralamasına göre tam sayı olarak d en fazla 9, c en fazla 8, b en fazla 7 ve a en fazla 6 olabilir. Bu nedenle a sayısı 7 olamaz. (III. ifade yanlıştır.)\n5) Dolayısıyla I ve II daima doğrudur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_06_3d_020",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "a, b, c ve d birer tam sayıdır.\n0 < a < b < c < d < 16\nolduğuna göre,\nd/a + d/c\nifadesinin alabileceği en büyük tam sayı değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "24",
+      "23",
+      "22",
+      "20",
+      "19"
+    ],
+    "cevap": "20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) d/a + d/c toplamının en büyük değerini alması için paydaki d'yi mümkün olduğunca büyük, paydalardaki a ve c'yi ise mümkün olduğunca küçük seçmeliyiz.\n2) 0 < a < b < c < d < 16 ve sayılar tam sayı olduğu için d en fazla 15 seçilebilir.\n3) En küçük değerler olarak a = 1, b = 2, c = 3 seçilebilir.\n4) Bu değerlerle d/a + d/c = 15/1 + 15/3 = 15 + 5 = 20 olur (bir tam sayıdır ve tüm kısıtlar altında mümkün olan en büyük üst sınıra ulaşır). Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_06_3d_021",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "a ve b pozitif tam sayılardır.\na = b + 1\na³ < 64\nkoşulunu sağlayan (a, b) sıralı ikililerinden kaç tanesi\nbᵃ < aᵇ\neşitsizliğini sağlar?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a³ < 64 olduğundan ve a pozitif tam sayı olduğu için a < 4 yani a ∈ {1, 2, 3} olabilir.\n2) a = b + 1 ve b pozitif tam sayı (b ≥ 1) olduğundan a ≥ 2 olmalıdır. Dolayısıyla a yalnızca 2 veya 3 değerlerini alabilir.\n3) a = 2 için b = 1 olur ve (2, 1) ikilisi elde edilir. bᵃ < aᵇ eşitsizliğini deneyelim: 1² < 2¹ => 1 < 2 (sağlar).\n4) a = 3 için b = 2 olur ve (3, 2) ikilisi elde edilir. bᵃ < aᵇ eşitsizliğini deneyelim: 2³ < 3² => 8 < 9 (sağlar).\n5) Koşulları sağlayan toplam 2 tane (a, b) sıralı ikilisi vardır. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_06_3d_022",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Zor",
+    "soru": "a ve b tam sayılar olmak üzere,\n-a < x ≤ a\neşitsizliğini sağlayan 12 tane x tam sayısı,\nb - 2 ≤ x ≤ a + 4\neşitsizliğini sağlayan 2a + 5 tane x tam sayısı vardır.\nBuna göre, b kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "0",
+      "-1",
+      "-2",
+      "-4",
+      "-3"
+    ],
+    "cevap": "-4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) -a < x ≤ a aralığındaki tam sayılar -a + 1'den a'ya kadardır. Terim sayısı a - (-a + 1) + 1 = 2a tanedir.\n2) Bu eşitsizliği sağlayan 12 tane tam sayı olduğuna göre 2a = 12 => a = 6 bulunur.\n3) İkinci eşitsizlikte a = 6 yazalım: b - 2 ≤ x ≤ 6 + 4, yani b - 2 ≤ x ≤ 10.\n4) Bu aralığı sağlayan tam sayı adedi 2a + 5 = 2·6 + 5 = 17 olarak verilmiştir.\n5) Kapalı aralıktaki terim sayısından 10 - (b - 2) + 1 = 17 => 13 - b = 17 => b = -4 bulunur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_06_3d_023",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "3 < 12/(x - 4) ≤ 6\nolduğuna göre, x tam sayılarının toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "13",
+      "21",
+      "23",
+      "27",
+      "28"
+    ],
+    "cevap": "13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 3 < 12/(x - 4) eşitsizliğinde 12/(x - 4) > 3 > 0 olduğu için payda kesinlikle pozitif olmalıdır, yani x - 4 > 0 ve x > 4'tür.\n2) Eşitsizliğin her tarafı pozitif olduğundan tüm terimleri ters çevirirsek eşitsizlik yön değiştirir: 1/6 ≤ (x - 4)/12 < 1/3.\n3) Her tarafı 12 ile çarparsak: 2 ≤ x - 4 < 4 elde edilir.\n4) Her tarafa 4 eklersek: 6 ≤ x < 8 bulunur.\n5) Bu aralıktaki x tam sayıları 6 ve 7'dir. Toplamları 6 + 7 = 13 olur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_06_3d_024",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "a ve b gerçek sayılardır.\n-2 < a < 7\n-5 < b < -1\nolduğuna göre, 4a - b ifadesinin alabileceği en büyük tam sayı değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "32",
+      "33",
+      "34",
+      "35",
+      "36"
+    ],
+    "cevap": "32",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a ve b gerçek sayı olduğu için 4a ve -b ifadelerinin değer aralıklarını ayrı ayrı bulup taraf tarafa toplamalıyız.\n2) -2 < a < 7 eşitsizliğini 4 ile çarparsak: -8 < 4a < 28 elde edilir.\n3) -5 < b < -1 eşitsizliğini -1 ile çarparsak yön değişir: 1 < -b < 5 elde edilir.\n4) İki eşitsizliği taraf tarafa toplarsak: -8 + 1 < 4a - b < 28 + 5, yani -7 < 4a - b < 33 olur.\n5) 33'ten küçük en büyük tam sayı değeri 32'dir. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_06_3d_025",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "x ve y birer gerçek sayıdır.\nx ∈ [-2, 3)\ny ∈ (-2, -1]\nolduğuna göre, x² + y³ toplamının değer aralığı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(-8, 8)",
+      "(-8, 1)",
+      "(-8, 4]",
+      "[1, 17)",
+      "[0, 8)"
+    ],
+    "cevap": "(-8, 8)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x ∈ [-2, 3) yani -2 ≤ x < 3 aralığı 0'ı içerdiğinden x² ifadesinin alabileceği en küçük değer 0'dır (x = 0 iken dahil). Üst sınır için (-2)² = 4 ve 3² = 9 karşılaştırılır; 3 dahil olmadığı için 0 ≤ x² < 9 olur.\n2) y ∈ (-2, -1] yani -2 < y ≤ -1 aralığının küpü alınırken eşitsizlik yön değiştirmez: (-2)³ < y³ ≤ (-1)³, yani -8 < y³ ≤ -1 elde edilir.\n3) Bulduğumuz 0 ≤ x² < 9 ve -8 < y³ ≤ -1 eşitsizliklerini taraf tarafa toplarsak:\n- Alt sınır: 0 + (-8) = -8 (biri açık diğeri kapalı aralık olduğu için açık kalır).\n- Üst sınır: 9 + (-1) = 8 (biri açık diğeri kapalı aralık olduğu için açık kalır).\n4) Dolayısıyla -8 < x² + y³ < 8, yani değer aralığı (-8, 8) olur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_06_3d_026",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "a, b ve c gerçek sayılardır.\n-2 < a < 5\nb = 2a + 5\nc = 3 - a\nolduğuna göre, b - c farkının kaç farklı tam sayı değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "18",
+      "19",
+      "20",
+      "21",
+      "22"
+    ],
+    "cevap": "20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) b ve c birbirinden bağımsız değil, ikisi de a'ya bağlı olduğu için önce b - c farkını a cinsinden yazarız:\n   b - c = (2a + 5) - (3 - a) = 2a + 5 - 3 + a = 3a + 2.\n2) -2 < a < 5 eşitsizliğini 3 ile çarparsak: -6 < 3a < 15 olur.\n3) Her tarafa 2 eklersek: -4 < 3a + 2 < 17, yani -4 < b - c < 17 elde edilir.\n4) Bu aralıktaki tam sayılar -3, -2, ..., 16'dır. Terim sayısı: 16 - (-3) + 1 = 20'dir. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_06_3d_027",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "-2 < a ≤ 3\n-4 ≤ -b ≤ 1\nolduğuna göre, a² + b² + 2ab ifadesinin değer aralığı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "[9, 16]",
+      "[0, 25]",
+      "[0, 36]",
+      "(9, 49]",
+      "[0, 49]"
+    ],
+    "cevap": "[0, 49]",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a² + b² + 2ab ifadesi (a + b)² tam karesine eşittir. Değer aralığını doğru bulmak için a² + b² ve 2ab'yi ayrı ayrı değil, doğrudan (a + b) aralığını hesaplayıp karesini almalıyız.\n2) -4 ≤ -b ≤ 1 eşitsizliğini -1 ile çarparsak yön değişir: -1 ≤ b ≤ 4.\n3) -2 < a ≤ 3 ve -1 ≤ b ≤ 4 eşitsizliklerini taraf tarafa toplarsak: -3 < a + b ≤ 7 elde edilir.\n4) Bu aralık 0 sayısını içerdiği için (a + b)² en az 0 (a + b = 0 iken dahil) olur. Üst sınır için (-3)² = 9 ve 7² = 49 kıyaslanır; 7 dahil olduğundan en büyük değer 49'dur.\n5) Dolayısıyla 0 ≤ (a + b)² ≤ 49, yani değer aralığı [0, 49] olur. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_06_3d_028",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "a ve b gerçek sayılardır.\n• a² < a\n• -2 < b < 0\nolduğuna göre, 2ᵃ⁻ᵇ ifadesinin değer aralığı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(1, 4)",
+      "(0, 1)",
+      "(0, 8)",
+      "(1, 8)",
+      "(0, 4)"
+    ],
+    "cevap": "(1, 8)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a² < a eşitsizliği ancak 0 < a < 1 aralığındaki basit kesirler için sağlanır.\n2) -2 < b < 0 eşitsizliğini -1 ile çarparsak yön değişir: 0 < -b < 2.\n3) 0 < a < 1 ile 0 < -b < 2 eşitsizliklerini taraf tarafa toplarsak: 0 < a - b < 3 elde edilir.\n4) Tabanı 2 > 1 olan üstel ifade artan olduğu için eşitsizliğin yönü değişmez: 2⁰ < 2ᵃ⁻ᵇ < 2³, yani 1 < 2ᵃ⁻ᵇ < 8 bulunur.\n5) Buna göre değer aralığı (1, 8) olur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_06_3d_029",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "Kenar uzunlukları a metre ve b metre olan bir futbol sahası ile ilgili aşağıdaki bilgiler veriliyor.\n\nUzun kenar olan a en fazla 30, en az 10 metre; kısa kenar olan b en fazla 8, en az 4 metredir.\n\nBuna göre, sahanın alanının alabileceği kaç farklı tam sayı değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "198",
+      "199",
+      "200",
+      "201",
+      "202"
+    ],
+    "cevap": "201",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen bilgilere göre a ve b kenar uzunluklarının aralıkları:\n   10 ≤ a ≤ 30 ve 4 ≤ b ≤ 8.\n2) Sahanın alanı A = a · b'dir. Kenar uzunluklarının tam sayı olduğu belirtilmediği için a ve b gerçek sayıdır; bu nedenle alanın uç değerlerini sınırların çarpımıyla buluruz.\n3) Tüm sınırlar pozitif olduğundan:\n   En küçük alan = 10 · 4 = 40 m²\n   En büyük alan = 30 · 8 = 240 m²\n   Dolayısıyla 40 ≤ a · b ≤ 240 elde edilir.\n4) Bu aralıktaki tam sayı değerlerinin sayısı: 240 - 40 + 1 = 201 tanedir. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_06_3d_030",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir baba; Aslı, Burcu ve Deniz isimli çocuklarına eşit miktarda para vermiş ve bakkaldan çikolata almaya göndermiştir. A, D ve T çikolatalarının bulunduğu bu bakkaldan aldıkları çikolata sayıları ve türleri aşağıda verilmiştir:\n\n• Aslı: 2 adet A, 1 adet D, 0 adet T\n• Burcu: 1 adet A, 0 adet D, 2 adet T\n• Deniz: 2 adet A, 0 adet D, 1 adet T\n\nÇikolata dışında başka ürün almayan kardeşlerin babalarının vermiş olduğu paradan kalan para miktarları arasında\nBurcu > Aslı > Deniz\neşitsizliği bulunmaktadır.\n\nBuna göre, A, D ve T çikolatalarının fiyatları arasındaki sıralama aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A > D > T",
+      "T > D > A",
+      "A > T > D",
+      "T > A > D",
+      "D > T > A"
+    ],
+    "cevap": "A > T > D",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kardeşlere başlangıçta eşit miktarda para (P) verilmiştir. Kalan paralar arasında Burcu > Aslı > Deniz ilişkisi varsa, harcanan paralar arasında tam tersi bir ilişki vardır: Deniz > Aslı > Burcu.\n2) Çikolataların birim fiyatlarını A, D ve T ile gösterirsek harcanan tutarlar:\n   • Deniz: 2A + T\n   • Aslı: 2A + D\n   • Burcu: A + 2T\n   Yani 2A + T > 2A + D > A + 2T eşitsizliği sağlanır.\n3) İlk iki terimi karşılaştırırsak: 2A + T > 2A + D ⇒ T > D bulunur.\n4) Birinci ve üçüncü terimi karşılaştırırsak: 2A + T > A + 2T ⇒ A > T bulunur.\n5) İki eşitsizliği birleştirirsek A > T > D sıralaması elde edilir. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_06_3d_031",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "Ahmet bilyelerinin sayısını soran Akif'e, \"Benim bilyelerimin sayısının 4 eksiğinin 1/2'sinin çarpma işlemine göre tersi 1/5 sayısından büyüktür.\" cevabını veriyor.\n\nBuna göre, Ahmet'in bilyelerinin sayısının alabileceği kaç farklı tam sayı değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ahmet'in bilyelerinin sayısına x (tam sayı) diyelim.\n2) Sayısının 4 eksiğinin 1/2'si: (x - 4)/2 olur. Bu ifadenin çarpma işlemine göre tersi ise 2/(x - 4)'tür.\n3) Kurulan eşitsizlik: 2/(x - 4) > 1/5.\n4) 2/(x - 4) > 1/5 > 0 olduğundan payda pozitif olmalıdır, yani x - 4 > 0 ve x > 4'tür.\n5) İki taraf da pozitif olduğu için eşitsizliği ters çevirirsek yön değişir: (x - 4)/2 < 5 ⇒ x - 4 < 10 ⇒ x < 14.\n6) 4 < x < 14 aralığındaki tam sayılar 5, 6, 7, 8, 9, 10, 11, 12, 13 olmak üzere 13 - 5 + 1 = 9 tanedir. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_06_3d_032",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Zor",
+    "soru": "Burcu, bahçesine çam fidanı ve çam fidanından 20 cm daha uzun olan bir limon fidanı dikmiştir. Çam ve limon fidanları sırasıyla ayda ortalama 5 cm ve 3 cm uzamaktadır.\n\nÇam fidanının dikildikten 5 ay sonraki boyu 1 metreden kısa değildir. Limon fidanının dikildikten 7 ay sonraki boyu ise 1,2 metreden uzun değildir.\n\nBuna göre, çam fidanının dikildiğindeki boyunun cm cinsinden alabileceği kaç farklı tam sayı değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çam fidanının dikildiğindeki boyu x cm olsun. Limon fidanı bundan 20 cm daha uzun olduğu için dikildiğindeki boyu (x + 20) cm'dir.\n2) Çam fidanı ayda 5 cm uzadığına göre 5 ay sonraki boyu x + 5 · 5 = x + 25 cm olur. 1 metre = 100 cm'den kısa olmadığına göre:\n   x + 25 ≥ 100 ⇒ x ≥ 75.\n3) Limon fidanı ayda 3 cm uzadığına göre 7 ay sonraki boyu (x + 20) + 7 · 3 = x + 41 cm olur. 1,2 metre = 120 cm'den uzun olmadığına göre:\n   x + 41 ≤ 120 ⇒ x ≤ 79.\n4) İki eşitsizliği birleştirirsek 75 ≤ x ≤ 79 elde edilir. Bu aralıkta 75, 76, 77, 78 ve 79 olmak üzere 5 farklı tam sayı değeri vardır. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_06_3d_033",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "1/10 < a < 1/4\na · (b - 2) = 3\nolduğuna göre, b doğal sayısı kaç farklı değer alabilir?",
+    "gorsel": null,
+    "siklar": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "cevap": "17",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen a · (b - 2) = 3 eşitliğinden a'yı yalnız bırakırsak: a = 3/(b - 2) elde edilir.\n2) 1/10 < a < 1/4 eşitsizliğinde a yerine 3/(b - 2) yazalım:\n1/10 < 3/(b - 2) < 1/4\n3) Tüm terimler pozitif olduğu için eşitsizliği ters çevirdiğimizde eşitsizlik yön değiştirir:\n4 < (b - 2)/3 < 10\n4) Eşitsizliğin her tarafını 3 ile çarpalım:\n12 < b - 2 < 30\n5) Her tarafa 2 ekleyelim:\n14 < b < 32\n6) b doğal sayısı 15'ten 31'e kadar (15 ve 31 dahil) değerler alabilir. Terim sayısı: 31 - 15 + 1 = 17 farklı değer vardır. Doğru cevap C (17) seçeneğidir."
+  },
+  {
+    "id": "mat_06_3d_034",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "Gerçek sayılar kümesi üzerinde ] ] ve [ [ sembolleri aşağıdaki gibi tanımlanmıştır.\n\n]x] = “x'in 2 katından küçük en büyük tam sayı”\n[x[ = “x'in 3 katının 1 eksiğinden büyük en küçük tam sayı”\n\nBuna göre, [43/10[ - ]16/5] ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk olarak [43/10[ ifadesinin değerini bulalım. Tanıma göre [x[ sembolü \"x'in 3 katının 1 eksiğinden büyük en küçük tam sayı\"dır.\n2) x = 43/10 için: 3 · (43/10) - 1 = 129/10 - 1 = 12,9 - 1 = 11,9 olur.\n3) 11,9 sayısından büyük en küçük tam sayı 12'dir. Yani [43/10[ = 12 olur.\n4) Şimdi ]16/5] ifadesinin değerini bulalım. Tanıma göre ]x] sembolü \"x'in 2 katından küçük en büyük tam sayı\"dır.\n5) x = 16/5 için: 2 · (16/5) = 32/5 = 6,4 olur.\n6) 6,4 sayısından küçük en büyük tam sayı 6'dır. Yani ]16/5] = 6 olur.\n7) İstenen fark: [43/10[ - ]16/5] = 12 - 6 = 6 bulunur. Doğru cevap C (6) seçeneğidir."
+  },
+  {
+    "id": "mat_06_3d_035",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "a, b ve c ondalıklı sayılardır.\n\na = 3,4x5\nb = 3,48x\nc = 3,x53\n\nolmak üzere c < a < b olduğuna göre, x rakamı kaç farklı değer alabilir?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) c < a < b sıralamasını basamak değerlerine göre inceleyelim. Üç sayının da tam kısmı 3'tür.\n2) c < a eşitsizliğinde 3,x53 < 3,4x5 olmalıdır. Onda birler basamağına bakarsak x ≤ 4 olmalıdır.\n3) Eğer x = 4 olursa c = 3,453 ve a = 3,445 olur; ancak 3,453 < 3,445 yanlış olduğundan x = 4 olamaz. Dolayısıyla x < 4 olmalıdır. Rakam olduğu için x ∈ {0, 1, 2, 3} olabilir.\n4) Şimdi a < b eşitsizliğini kontrol edelim: 3,4x5 < 3,48x. Onda birler basamakları eşit (4), yüzde birler basamaklarında ise x ve 8 vardır.\n5) x ∈ {0, 1, 2, 3} değerlerinin hepsi 8'den küçük olduğu için a < b eşitsizliği bu 4 rakamın tamamı için sağlanır.\n6) Buna göre x rakamı 0, 1, 2, 3 olmak üzere 4 farklı değer alabilir. Doğru cevap C (4) seçeneğidir."
+  },
+  {
+    "id": "mat_06_3d_036",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "1/6 < a ≤ 1/3\n1/8 < b ≤ 1/2\n1/9 < c ≤ 1/4\n\nolduğuna göre, (ab + bc + ac)/(abc) ifadesinin kaç farklı tam sayı değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ],
+    "cevap": "14",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İstenen (ab + bc + ac)/(abc) ifadesini ortak paydadan ayırarak sadeleştirelim:\n(ab)/(abc) + (bc)/(abc) + (ac)/(abc) = 1/c + 1/a + 1/b = 1/a + 1/b + 1/c\n2) a, b ve c pozitif sayılar olduğundan verilen eşitsizliklerin çarpmaya göre tersini aldığımızda eşitsizlikler yön değiştirir:\n1/6 < a ≤ 1/3  ⇒  3 ≤ 1/a < 6\n1/8 < b ≤ 1/2  ⇒  2 ≤ 1/b < 8\n1/9 < c ≤ 1/4  ⇒  4 ≤ 1/c < 9\n3) Bu üç eşitsizliği taraf tarafa toplayalım (alt sınırlarda tümünde eşitlik olduğu için toplamda ≤, üst sınırlarda < kullanılır):\n3 + 2 + 4 ≤ 1/a + 1/b + 1/c < 6 + 8 + 9\n9 ≤ (ab + bc + ac)/(abc) < 23\n4) Bu aralıktaki tam sayılar 9, 10, 11, ..., 22 şeklindedir.\n5) Terim sayısı: 22 - 9 + 1 = 14 farklı tam sayı değeri vardır. Doğru cevap C (14) seçeneğidir."
+  },
+  {
+    "id": "mat_06_3d_037",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "(1/9)ˣ⁻⁴ < 3⁻³ˣ⁻⁴\n\neşitsizliğini sağlayan en büyük x tam sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-14",
+      "-13",
+      "-12",
+      "-11",
+      "-10"
+    ],
+    "cevap": "-13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitsizliğin sol tarafındaki 1/9 tabanını 3⁻² olarak yazalım:\n(3⁻²)ˣ⁻⁴ < 3⁻³ˣ⁻⁴\n2) Üssün üssü kuralını uygulayalım:\n3⁻²ˣ⁺⁸ < 3⁻³ˣ⁻⁴\n3) Taban 3 > 1 olduğu için üsler arasındaki eşitsizlik aynı yönde korunur:\n-2x + 8 < -3x - 4\n4) Bilinenleri bir tarafa, bilinmeyenleri diğer tarafa toplayalım:\n-2x + 3x < -4 - 8\nx < -12\n5) x < -12 eşitsizliğini sağlayan en büyük tam sayı -13'tür. Doğru cevap B (-13) seçeneğidir."
+  },
+  {
+    "id": "mat_06_3d_038",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "a ve b pozitif tam sayılar olmak üzere,\n\n(1/2)ᵃ · 4ᵃ · 3ᵃ · bᵃ ≤ 120ᵃ\n\nolduğuna göre, b kaç farklı değer alabilir?",
+    "gorsel": null,
+    "siklar": [
+      "41",
+      "32",
+      "21",
+      "20",
+      "12"
+    ],
+    "cevap": "20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitsizliğin sol tarafında tüm çarpanların kuvveti a olduğu için ifadeyi ortak üs altında birleştirelim:\n((1/2) · 4 · 3 · b)ᵃ ≤ 120ᵃ\n2) Parantez içindeki çarpımı hesaplayalım: (1/2) · 4 · 3 · b = 6b.\n3) Eşitsizlik (6b)ᵃ ≤ 120ᵃ haline gelir.\n4) a ve b pozitif tam sayılar olduğu için 6b > 0 ve a ≥ 1'dir. Bu nedenle üsleri sadeleştirdiğimizde eşitsizlik yön değiştirmez:\n6b ≤ 120\nb ≤ 20\n5) b pozitif tam sayı olduğu için 1'den 20'ye kadar (1 ve 20 dahil) toplam 20 farklı değer alabilir. Doğru cevap D (20) seçeneğidir."
+  },
+  {
+    "id": "mat_06_3d_039",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "-3 < x < 6\n\nolduğuna göre, x² - 4x + 1 ifadesinin alabileceği kaç farklı tam sayı değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "21",
+      "22",
+      "23",
+      "24",
+      "25"
+    ],
+    "cevap": "25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² - 4x + 1 ifadesinin değer aralığını bulmak için x sadece bir kez geçecek şekilde ifadeyi tam kareye tamamlayalım:\nx² - 4x + 1 = (x² - 4x + 4) - 3 = (x - 2)² - 3\n2) Verilen -3 < x < 6 eşitsizliğinin her tarafından 2 çıkaralım:\n-5 < x - 2 < 4\n3) Eşitsizliğin her tarafının karesini alalım. Alt sınır -5 ve üst sınır 4 farklı işaretli olup aralık 0'ı içerdiğinden kare için alt sınır 0'a eşit veya büyük olur; üst sınır ise mutlak değeri büyük olan (-5)² = 25'ten küçük olur:\n0 ≤ (x - 2)² < 25\n4) Şimdi her taraftan 3 çıkaralım:\n-3 ≤ (x - 2)² - 3 < 22\n-3 ≤ x² - 4x + 1 < 22\n5) Bu aralıktaki tam sayılar -3'ten 21'e kadardır. Terim sayısı: 21 - (-3) + 1 = 25 farklı tam sayı değeri vardır. Doğru cevap E (25) seçeneğidir."
+  },
+  {
+    "id": "mat_06_3d_040",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "4 < a < b < c < d < e < f < h < 6\n\nolduğuna göre,\n\na + b + c + d + e + f + h\n\ntoplamının alabileceği en büyük tam sayı değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "41",
+      "40",
+      "39",
+      "38",
+      "37"
+    ],
+    "cevap": "41",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Soruda a, b, c, d, e, f, h sayılarının tam sayı olduğu belirtilmediği için bu sayılar gerçek (reel) sayılardır.\n2) Verilen 4 < a < b < c < d < e < f < h < 6 eşitsizliğine göre 7 sayının her biri 6'dan küçüktür:\na < 6, b < 6, c < 6, d < 6, e < 6, f < 6, h < 6\n3) Bu 7 eşitsizliği taraf tarafa toplarsak:\na + b + c + d + e + f + h < 7 · 6\na + b + c + d + e + f + h < 42\n4) Sayılar 6'ya istenildiği kadar yakın seçilebileceğinden (örneğin 5,91 < 5,92 < 5,93 < 5,94 < 5,95 < 5,96 < 5,97 seçilirse toplam 41,58 olur), toplam 42'ye çok yakın değerler alabilir.\n5) Dolayısıyla toplamın alabileceği en büyük tam sayı değeri 41'dir. Doğru cevap A (41) seçeneğidir."
+  },
+  {
+    "id": "mat_06_3d_041",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a > b > c olmak üzere, bir video başlangıçtan itibaren;\n• a dakika izlenip sonra A dakika ileri sarılırsa geriye b dakikası,\n• b dakika izlenip sonra B dakika ileri sarılırsa geriye c dakikası,\n• c dakika izlenip sonra C dakika ileri sarılırsa geriye a dakikası,\nkalmaktadır.\nBuna göre, aşağıdaki sıralamalardan hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A < B < C",
+      "A < C < B",
+      "B < A < C",
+      "B < C < A",
+      "C < A < B"
+    ],
+    "cevap": "A < C < B",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Videonun toplam süresine V dakika diyelim. Verilen durumları eşitlik olarak yazalım:\n   • a + A + b = V ⇒ A = V - (a + b)\n   • b + B + c = V ⇒ B = V - (b + c)\n   • c + C + a = V ⇒ C = V - (a + c)\n2) Soruda a > b > c verildiği için ikişerli toplamları karşılaştıralım:\n   • b > c olduğundan her iki tarafa a eklersek a + b > a + c olur.\n   • a > b olduğundan her iki tarafa c eklersek a + c > b + c olur.\n   • Dolayısıyla a + b > a + c > b + c elde edilir.\n3) Eşitsizliği -1 ile çarparsak yön değiştirir:\n   -(a + b) < -(a + c) < -(b + c)\n4) Her tarafa V eklersek:\n   V - (a + b) < V - (a + c) < V - (b + c) ⇒ A < C < B bulunur.\n\nDoğru cevap: B) A < C < B"
+  },
+  {
+    "id": "mat_06_3d_042",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Ayşe, akşam yemeğinde birer porsiyon olarak verilen çorba, ekmek ve meyve seçeneklerinden iki tanesini alması gereken kalori miktarına göre seçecektir. Ayşe, yapabileceği seçimlerle ilgili olarak alması gereken kalori miktarını\n• çorba ve meyve seçtiğinde aştığını,\n• meyve ve ekmek seçtiğinde aşmadığını,\n• ekmek ve çorba seçtiğinde tam olarak aldığını\nhesaplamıştır.\nBirer porsiyon çorba, meyve ve ekmeğin kalorileri sırasıyla Ç, M ve E olduğuna göre, bu değerlerin doğru sıralanışı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Ç < M ≤ E",
+      "Ç ≤ E < M",
+      "E ≤ Ç < M",
+      "E < M ≤ Ç",
+      "M ≤ E < Ç"
+    ],
+    "cevap": "E < M ≤ Ç",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ayşe'nin alması gereken kalori miktarına K diyelim. Verilen bilgileri eşitsizlik ve eşitlik olarak yazalım:\n   • Çorba ve meyve seçtiğinde aştığına göre: Ç + M > K\n   • Meyve ve ekmek seçtiğinde aşmadığına göre (eşit veya küçük): M + E ≤ K\n   • Ekmek ve çorba seçtiğinde tam olarak aldığına göre: E + Ç = K\n2) İlk eşitsizlikte K yerine E + Ç yazalım:\n   Ç + M > E + Ç ⇒ Her iki taraftan Ç çıkarırsak M > E (yani E < M) bulunur.\n3) İkinci eşitsizlikte K yerine E + Ç yazalım:\n   M + E ≤ E + Ç ⇒ Her iki taraftan E çıkarırsak M ≤ Ç bulunur.\n4) İki sonucu birleştirdiğimizde E < M ≤ Ç sıralaması elde edilir.\n\nDoğru cevap: D) E < M ≤ Ç"
+  },
+  {
+    "id": "mat_06_3d_043",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "a + y < a + x + y < 0 < a + y + z\nolduğuna göre, aşağıdakilerden hangisi kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "x < 0",
+      "0 < x < z",
+      "a · y > 0",
+      "y + z < 0",
+      "y - x > 0"
+    ],
+    "cevap": "0 < x < z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitsizlik zinciri: a + y < a + x + y < 0 < a + y + z\n2) İlk eşitsizlikten: a + y < a + x + y\n   Her iki taraftan (a + y) çıkarırsak: 0 < x elde edilir.\n3) Dıştaki ve sağdaki ifadeleri karşılaştıralım: a + x + y < a + y + z\n   Her iki taraftan (a + y) çıkarırsak: x < z elde edilir.\n4) İki sonucu birleştirirsek 0 < x < z kesinlikle doğrudur.\n5) Diğer şıklar için kesinlik yoktur (örneğin a = -10, y = 1, x = 2, z = 10 için C, D ve E şıkları sağlanmaz; A şıkkı zaten yanlıştır).\n\nDoğru cevap: B) 0 < x < z"
+  },
+  {
+    "id": "mat_06_3d_044",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "0 < x < y olmak üzere,\n(2x + 5y)/y\nifadesinin değer aralığı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(1, 5)",
+      "(1, 7)",
+      "(5, 7)",
+      "(2, 7)",
+      "(-∞, 7)"
+    ],
+    "cevap": "(5, 7)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İfadeyi payda ayrıştırarak düzenleyelim:\n   (2x + 5y)/y = 2x/y + 5y/y = 2·(x/y) + 5\n2) Soruda 0 < x < y verilmiştir. y > 0 olduğu için eşitsizliğin her tarafını pozitif y sayısına böldüğümüzde eşitsizlik yön değiştirmez:\n   0/y < x/y < y/y ⇒ 0 < x/y < 1\n3) Eşitsizliğin her tarafını 2 ile çarpalım:\n   0 < 2·(x/y) < 2\n4) Her tarafa 5 ekleyelim:\n   5 < 2·(x/y) + 5 < 7\n5) Bu nedenle ifadenin değer aralığı (5, 7) açık aralığıdır.\n\nDoğru cevap: C) (5, 7)"
+  },
+  {
+    "id": "mat_06_3d_045",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "a, b, c, d ve e gerçek sayılar olmak üzere,\na < b\na · c > b · c\nd + c > e\nolduğuna göre, aşağıdakilerden hangisi her zaman doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "e · c > 0",
+      "e · d < 0",
+      "a · d < a · e",
+      "d > e",
+      "d/b > e/b"
+    ],
+    "cevap": "d > e",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a < b eşitsizliğinin her iki tarafı c ile çarpıldığında eşitsizlik a · c > b · c şeklinde yön değiştirmiştir. Bu durum yalnızca c < 0 olduğunda gerçekleşir.\n2) Verilen d + c > e eşitsizliğinde c'yi karşıya atalım:\n   d > e - c\n3) c < 0 olduğu için -c > 0 olur. Dolayısıyla e - c > e'dir.\n4) Bu durumda d > e - c > e olduğundan d > e her zaman doğrudur.\n\nDoğru cevap: D) d > e"
+  },
+  {
+    "id": "mat_06_3d_046",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "a, b, c ve d gerçek sayılardır.\na³ · b < 0 ve b² · a > 0 olmak üzere,\na · c > 2a\nb · d < 6b\nolduğuna göre, c + d toplamının alabileceği en küçük iki farklı tam sayının toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "cevap": "19",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İşaret incelemesi yapalım:\n   • b² · a > 0 eşitsizliğinde b² > 0 (ve b ≠ 0) olduğundan a > 0 olmak zorundadır.\n   • a³ · b < 0 eşitsizliğinde a > 0 olduğu için a³ > 0 olur; çarpımın negatif olması için b < 0 olmalıdır.\n2) a · c > 2a eşitsizliğinde her iki tarafı pozitif a sayısına bölersek eşitsizlik yön değiştirmez:\n   c > 2\n3) b · d < 6b eşitsizliğinde her iki tarafı negatif b sayısına bölersek eşitsizlik yön değiştirir:\n   d > 6\n4) c ve d gerçek sayılar olduğu için eşitsizlikleri taraf tarafa toplayabiliriz:\n   c + d > 2 + 6 ⇒ c + d > 8\n5) c + d toplamının alabileceği 8'den büyük en küçük iki farklı tam sayı değeri 9 ve 10'dur.\n6) Bu iki değerin toplamı: 9 + 10 = 19 bulunur.\n\nDoğru cevap: D) 19"
+  },
+  {
+    "id": "mat_06_3d_047",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "a ve b gerçek sayılar olmak üzere,\n12a < b < 4a\nolduğuna göre,\n(3b)/a\nifadesinin alabileceği kaç farklı tam sayı değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "20",
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "cevap": "23",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitsizlikte uç ifadeleri karşılaştıralım:\n   12a < 4a ⇒ 8a < 0 ⇒ a < 0 bulunur.\n2) 12a < b < 4a eşitsizliğinin her tarafını negatif olan a sayısına bölelim. Negatif sayıya böldüğümüz için eşitsizlikler yön değiştirir:\n   12 > b/a > 4 ⇒ 4 < b/a < 12\n3) İstenen (3b)/a ifadesini elde etmek için eşitsizliğin her tarafını 3 ile çarpalım:\n   12 < (3b)/a < 36\n4) Bu aralıktaki tam sayılar 13, 14, ..., 35'tir.\n5) Terim sayısı: 35 - 13 + 1 = 23 farklı tam sayı değeri vardır.\n\nDoğru cevap: D) 23"
+  },
+  {
+    "id": "mat_06_3d_048",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "Ahmet, Bekir, Cengiz, Duygu ve Emir isimli öğrencilerin yaşları sırasıyla a, b, c, d ve e'dir.\n5c < 3b < a < 3d < 4e\nolduğuna göre,\nI. Emir, yaşı en büyük olan öğrencidir.\nII. Cengiz, yaşı en küçük öğrencidir.\nIII. Bekir, Duygu'dan yaşça küçüktür.\nifadelerinden hangileri daima doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+    ],
+    "cevap": "II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Öğrencilerin yaşları pozitif sayılardır (a, b, c, d, e > 0).\n2) I. öncülü inceleyelim: 5c < 3b < a < 3d < 4e eşitsizliğinden a < 4e olduğu görülür ancak bu durum a < e olmasını gerektirmez. Örneğin c = 2, b = 5, a = 20, d = 10, e = 10 seçilirse 10 < 15 < 20 < 30 < 40 sağlanır ve Ahmet, Emir'den büyük olur. Yani I daima doğru değildir.\n3) II. öncülü inceleyelim:\n   • 5c < 3b ⇒ c < (3/5)·b < b\n   • 5c < a ⇒ c < a/5 < a\n   • 5c < 3d ⇒ c < (3/5)·d < d\n   • 5c < 4e ⇒ c < (4/5)·e < e\n   Görüldüğü gibi c sayısı diğer tüm yaşlardan küçüktür. Cengiz daima en küçük öğrencidir. (II doğru)\n4) III. öncülü inceleyelim:\n   3b < a < 3d ⇒ 3b < 3d ⇒ b < d bulunur. Yani Bekir, Duygu'dan daima küçüktür. (III doğru)\n5) Bu durumda II ve III ifadeleri daima doğrudur.\n\nDoğru cevap: E) II ve III"
+  },
+  {
+    "id": "mat_06_3d_049",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Sayfa sayısı çift olan bir okuma kitabının ilk yarısında bulunan sayfalara kırmızı kalem ile işaretler konulmuştur.\nKitabın 24 numaralı sayfası kırmızı kalem ile işaretlenmediğine göre, sayfa sayısının alabileceği kaç farklı değer vardır?",
+    "gorsel": null,
+    "siklar": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "cevap": "12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kitabın sayfa sayısı çift olduğu için toplam sayfa sayısına 2n diyelim (n pozitif tam sayı).\n2) Kitabın ilk yarısı 1'den n'ye kadar olan sayfalardan oluşur ve bu sayfalar kırmızı kalemle işaretlenmiştir.\n3) Kitabın 24 numaralı sayfası var olduğuna göre kitabın toplam sayfa sayısı en az 24 olmalıdır:\n   2n ≥ 24 ⇒ n ≥ 12\n4) 24 numaralı sayfa kırmızı kalemle işaretlenmediğine göre 24 sayısı ilk yarıda (1 ile n arasında) değildir:\n   n < 24\n5) İki eşitsizliği birleştirirsek 12 ≤ n < 24 elde edilir.\n6) n tam sayısı 12, 13, 14, ..., 23 değerlerini alabilir.\n7) Alabileceği farklı değer sayısı: 23 - 12 + 1 = 12 tanedir. (Sayfa sayısı 2n de buna karşılık 24, 26, ..., 46 olmak üzere 12 farklı değer alır.)\n\nDoğru cevap: E) 12"
+  },
+  {
+    "id": "mat_06_orj_001",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "a > a² olduğuna göre, a sayısı aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "-1/4",
+      "3⁻¹",
+      "-2⁻²",
+      "(2/3)⁻¹",
+      "(-5)⁰"
+    ],
+    "cevap": "3⁻¹",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitsizliği düzenleyelim: a > a² ise a² - a < 0 olur, yani a(a - 1) < 0 elde edilir.\n2) Çarpımın negatif olması için a sayısının 0 ile 1 arasında olması gerekir: 0 < a < 1.\n3) Şıkları inceleyelim:\n   - A) -1/4 < 0 (olamaz)\n   - B) 3⁻¹ = 1/3 ve 0 < 1/3 < 1 (olabilir)\n   - C) -2⁻² = -1/4 < 0 (olamaz)\n   - D) (2/3)⁻¹ = 3/2 > 1 (olamaz)\n   - E) (-5)⁰ = 1 (1 > 1² sağlanmaz, 1 = 1 olur)\n4) Doğru cevap 3⁻¹ olur."
+  },
+  {
+    "id": "mat_06_orj_002",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "a² · c > 0\nb² · a · c < 0\na · b · c < 0\nolduğuna göre a, b ve c'nin işaretleri sırasıyla aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-, +, -",
+      "+, -, -",
+      "-, -, -",
+      "-, +, +",
+      "+, +, -"
+    ],
+    "cevap": "-, +, +",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a² · c > 0 ifadesinde a ≠ 0 olduğu için a² > 0'dır. Çarpım pozitif olduğundan c > 0 (+) olur.\n2) b² · a · c < 0 ifadesinde b ≠ 0 olduğu için b² > 0'dır. c > 0 olduğundan çarpımın negatif olması için a < 0 (-) olmalıdır.\n3) a · b · c < 0 ifadesinde a < 0 (-) ve c > 0 (+) olduğu için a · c < 0'dır. Sonucun negatif olması için b > 0 (+) olmalıdır.\n4) Sırasıyla a, b ve c'nin işaretleri -, +, + olur."
+  },
+  {
+    "id": "mat_06_orj_003",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "(x - 5)/(-2) > 4 eşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "x > -13",
+      "x > -3",
+      "x < -3",
+      "x < 3",
+      "x > 13"
+    ],
+    "cevap": "x < -3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (x - 5)/(-2) > 4 eşitsizliğinin her iki tarafını negatif bir sayı olan -2 ile çarpalım.\n2) Eşitsizlik negatif bir sayıyla çarpıldığı için yön değiştirir: x - 5 < 4 · (-2) → x - 5 < -8.\n3) -5'i sağ tarafa +5 olarak geçirirsek x < -8 + 5 → x < -3 elde edilir."
+  },
+  {
+    "id": "mat_06_orj_004",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "a ve b birer tam sayı olmak üzere,\n2 < a < 5 ve -3 ≤ b < 7\nolduğuna göre, 2a + 3b ifadesinin alabileceği en büyük tam sayı değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "22",
+      "23",
+      "24",
+      "26",
+      "28"
+    ],
+    "cevap": "26",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a ve b tam sayı olduğu için değer seçerek en büyük değeri bulabiliriz.\n2) 2 < a < 5 eşitsizliğini sağlayan en büyük tam sayı a = 4'tür.\n3) -3 ≤ b < 7 eşitsizliğini sağlayan en büyük tam sayı b = 6'dır.\n4) 2a + 3b = 2·4 + 3·6 = 8 + 18 = 26 olur."
+  },
+  {
+    "id": "mat_06_orj_005",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "-5 < x < 7\n2 < y < 5\nolduğuna göre, x² + y² toplamı hangi aralıktadır?",
+    "gorsel": null,
+    "siklar": [
+      "(29, 74)",
+      "(4, 74)",
+      "(21, 68)",
+      "(21, 74)",
+      "(18, 68)"
+    ],
+    "cevap": "(4, 74)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x ve y gerçek sayı olduğundan aralık işlemleri uygulanır.\n2) -5 < x < 7 aralığı 0'ı içerdiği için x²'nin alabileceği en küçük değer 0'dır. Sınırların kareleri (-5)² = 25 ve 7² = 49 olduğundan 0 ≤ x² < 49 olur.\n3) 2 < y < 5 aralığının her iki sınırı da pozitif olduğundan kareleri alınarak 4 < y² < 25 bulunur.\n4) İki eşitsizlik taraf tarafa toplanır (≤ ile < birleşince < olur):\n   0 + 4 < x² + y² < 49 + 25 → 4 < x² + y² < 74.\n5) Dolayısıyla x² + y² toplamı (4, 74) aralığındadır."
+  },
+  {
+    "id": "mat_06_orj_006",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "x, y ve z birer gerçek sayı olmak üzere,\nx - y < 0, x < z, x · z > y · z, z/y > x/y\nolduğuna göre, aşağıdakilerden hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "x < y < z",
+      "x < y < 0 < z",
+      "x < z < 0 < y",
+      "0 < x < -z < y",
+      "x - y < 0 < x - z"
+    ],
+    "cevap": "x < z < 0 < y",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x - y < 0 eşitsizliğinden x < y bulunur.\n2) x < y iken her iki taraf z ile çarpıldığında x · z > y · z olmuş, yani eşitsizlik yön değiştirmiştir. Bu durum z < 0 olduğunu gösterir.\n3) Soruda x < z verildiği ve z < 0 olduğu için x < z < 0 sıralaması elde edilir.\n4) x < z (yani z > x) iken her iki taraf y'ye bölündüğünde z/y > x/y olmuş, yani eşitsizlik yön değiştirmemiştir. Bu durum y > 0 olduğunu gösterir.\n5) Tüm bulgular birleştirildiğinde x < z < 0 < y elde edilir."
+  },
+  {
+    "id": "mat_06_orj_007",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "x ve y birer gerçek sayı, -6 < x ≤ 7 ve 2 ≤ y < 4 olduğuna göre, 3x + 2y ifadesinin alabileceği en küçük tam sayı değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-14",
+      "-13",
+      "-12",
+      "-11",
+      "-10"
+    ],
+    "cevap": "-13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x ve y gerçek sayı olduğu için istenen ifadenin aralığını bulalım.\n2) -6 < x ≤ 7 eşitsizliğini 3 ile çarpalım: -18 < 3x ≤ 21.\n3) 2 ≤ y < 4 eşitsizliğini 2 ile çarpalım: 4 ≤ 2y < 8.\n4) Bu iki eşitsizliği taraf tarafa toplayalım (her iki tarafta da en az bir açık aralık olduğu için uçlarda < olur):\n   -18 + 4 < 3x + 2y < 21 + 8 → -14 < 3x + 2y < 29.\n5) -14'ten büyük en küçük tam sayı -13'tür."
+  },
+  {
+    "id": "mat_06_orj_008",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "\"? ve a, c birer gerçek sayı olmak üzere,\na · x + 2c > c · x + 2a\neşitsizliğinde x hangi aralıkta değer alır?\nA) x < -2   B) x > 2   C) x > 1   D) x > -2   E) x < 2\"\n\nYukarıdaki sorunun doğru cevabının E seçeneği olabilmesi için ? yerine aşağıdakilerden hangisi yazılmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "a · c < 0",
+      "a · c > 0",
+      "a < c",
+      "a > c",
+      "0 < c < a"
+    ],
+    "cevap": "a < c",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen a · x + 2c > c · x + 2a eşitsizliğinde x'li terimleri sol tarafa, sabit terimleri sağ tarafa toplayalım:\n   a · x - c · x > 2a - 2c → (a - c) · x > 2(a - c).\n2) E seçeneğindeki çözüm kümesi x < 2 olduğuna göre, her iki taraf (a - c) ile bölündüğünde eşitsizliğin yön değiştirmesi (>'den <'ye dönmesi) gerekir.\n3) Eşitsizliğin yön değiştirmesi için böldüğümüz ifade negatif olmalıdır: a - c < 0, yani a < c olmalıdır."
+  },
+  {
+    "id": "mat_06_orj_009",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "c, b ve d birer gerçek sayı ve c < -d < 0 < b olduğuna göre,\n• c · d < 0\n• b + d > 0\n• b - d < 0\n• b · d > 0\n• c - b > 0\nifadelerinden kaç tanesi her zaman doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) c < -d < 0 < b sıralamasından işaretleri belirleyelim:\n   - c < 0 (negatif)\n   - -d < 0 ise d > 0 (pozitif)\n   - b > 0 (pozitif)\n2) İfadeleri tek tek inceleyelim:\n   - c · d < 0: Negatif ile pozitifin çarpımı negatiftir. Her zaman doğrudur. (1)\n   - b + d > 0: İki pozitif sayının toplamı pozitiftir. Her zaman doğrudur. (2)\n   - b - d < 0: İkisi de pozitif olduğu için b > d olabilir (örneğin b = 5, d = 1 için 4 > 0). Her zaman doğru değildir.\n   - b · d > 0: İki pozitif sayının çarpımı pozitiftir. Her zaman doğrudur. (3)\n   - c - b > 0: c < b olduğundan c - b < 0 olur. Her zaman yanlıştır.\n3) Toplam 3 tanesi her zaman doğrudur."
+  },
+  {
+    "id": "mat_06_orj_010",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "m ve n birer gerçek sayı, -5 < m < 4 ve 2 < n < 7 olduğuna göre, 2m - 3n ifadesinin en küçük tam sayı değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-30",
+      "-28",
+      "-26",
+      "-24",
+      "-22"
+    ],
+    "cevap": "-30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) m ve n gerçek sayı olduğu için 2m ve -3n aralıklarını bulup taraf tarafa toplamalıyız.\n2) -5 < m < 4 eşitsizliğini 2 ile çarpalım: -10 < 2m < 8.\n3) 2 < n < 7 eşitsizliğini -3 ile çarpalım (negatif sayıyla çarpıldığı için eşitsizlik yön değiştirir):\n   -21 < -3n < -6.\n4) Bu iki eşitsizliği taraf tarafa toplayalım:\n   -10 + (-21) < 2m - 3n < 8 + (-6) → -31 < 2m - 3n < 2.\n5) -31'den büyük en küçük tam sayı -30'dur."
+  },
+  {
+    "id": "mat_06_orj_011",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "-3 < (1 + 2x)/5 ≤ 7\neşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(-8, 17]",
+      "(-9, 14)",
+      "[-6, 14)",
+      "(-8, 21]",
+      "(-7, 16]"
+    ],
+    "cevap": "(-8, 17]",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) -3 < (1 + 2x)/5 ≤ 7 eşitsizliğinde paydadaki 5'ten kurtulmak için her tarafı pozitif 5 sayısı ile çarpalım (yön değişmez):\n-15 < 1 + 2x ≤ 35\n2) Her taraftan 1 çıkaralım:\n-16 < 2x ≤ 34\n3) Her tarafı pozitif 2'ye bölelim:\n-8 < x ≤ 17\n4) Bu durumda çözüm kümesi (-8, 17] olur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_06_orj_012",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "x - 2 < 2x + 2 < x + 7\neşitsizliğinin çözüm kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(-1, 2)",
+      "(-3, 4)",
+      "(-4, 5)",
+      "(0, 6)",
+      "(-2, 5)"
+    ],
+    "cevap": "(-4, 5)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x - 2 < 2x + 2 < x + 7 eşitsizliğini iki ayrı eşitsizlik olarak çözelim:\n2) İlk eşitsizlik: x - 2 < 2x + 2 => -2 - 2 < 2x - x => -4 < x\n3) İkinci eşitsizlik: 2x + 2 < x + 7 => 2x - x < 7 - 2 => x < 5\n4) İki koşulu birleştirirsek -4 < x < 5 elde edilir. Çözüm kümesi (-4, 5) olur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_06_orj_013",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "9 < x² < 36 olduğuna göre, 2x ifadesinin alabileceği en küçük tam sayı değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "4",
+      "-2",
+      "-4",
+      "-11"
+    ],
+    "cevap": "-11",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 9 < x² < 36 eşitsizliği 3 < |x| < 6 anlamına gelir.\n2) Buna göre x değeri (3, 6) veya (-6, -3) aralığındadır.\n3) 2x ifadesinin en küçük değerini bulmak için x'in negatif aralığını seçmeliyiz: -6 < x < -3\n4) Eşitsizliği 2 ile çarpalım: -12 < 2x < -6\n5) -12'den büyük en küçük tam sayı -11'dir. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_06_orj_014",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "x, y ve z birer gerçel sayı,\nx < 4\ny ≥ -3\nz < 5\nolduğuna göre, 3x - 2y + z ifadesinin en büyük tam sayı değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "19",
+      "22",
+      "23",
+      "24",
+      "25"
+    ],
+    "cevap": "22",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x, y ve z gerçel sayı olduğu için aralıkları istenen katsayılarla genişletip taraf tarafa toplamalıyız:\n2) x < 4 eşitsizliğini 3 ile çarparsak: 3x < 12\n3) y ≥ -3 eşitsizliğini -2 ile çarparsak (eşitsizlik yön değiştirir): -2y ≤ 6\n4) z < 5 eşitsizliğini olduğu gibi yazalım: z < 5\n5) Bu üç eşitsizliği taraf tarafa toplayalım (en az birinde < olduğu için sonuç < olur):\n3x - 2y + z < 12 + 6 + 5\n3x - 2y + z < 23\n6) 23'ten küçük en büyük tam sayı 22'dir. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_06_orj_015",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "I. 3(x + 2) > 3x + 3 denkleminin çözüm kümesi gerçel sayılardır.\nII. x + 2(x - 1) > 3x + 2 denkleminin çözüm kümesi boş kümedir.\nIII. -4x > -16 eşitsizliğinin çözüm kümesi (4, ∞)'dur.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. ifade: 3(x + 2) > 3x + 3 => 3x + 6 > 3x + 3 => 6 > 3 elde edilir. Bu her x gerçel sayısı için doğru olduğundan çözüm kümesi gerçel sayılardır. (Doğru)\n2) II. ifade: x + 2(x - 1) > 3x + 2 => 3x - 2 > 3x + 2 => -2 > 2 elde edilir. Bu hiçbir gerçel sayı için sağlanmadığından çözüm kümesi boş kümedir. (Doğru)\n3) III. ifade: -4x > -16 eşitsizliğinde her iki tarafı -4'e bölersek eşitsizlik yön değiştirir ve x < 4 olur. Çözüm kümesi (-∞, 4) olmalıdır, (4, ∞) değildir. (Yanlış)\n4) Dolayısıyla I ve II ifadeleri doğrudur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_06_orj_016",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "x, y, z ve m birer gerçel sayı olmak üzere,\ny < -x < z < 0 < -m\nolduğuna göre, aşağıdakilerden hangisi her zaman yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "x + z > 0",
+      "z + m < 0",
+      "m + y < 0",
+      "x > z",
+      "(x · y)/m < 0"
+    ],
+    "cevap": "(x · y)/m < 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) y < -x < z < 0 < -m sıralamasından sayıların işaretlerini belirleyelim:\n- y < 0 (y negatiftir)\n- -x < 0 => x > 0 (x pozitiftir)\n- z < 0 (z negatiftir)\n- 0 < -m => m < 0 (m negatiftir)\n2) Şıkları inceleyelim:\n- A) -x < z olduğundan 0 < x + z, yani x + z > 0 her zaman doğrudur.\n- B) z < 0 ve m < 0 olduğundan iki negatif sayının toplamı z + m < 0 her zaman doğrudur.\n- C) m < 0 ve y < 0 olduğundan m + y < 0 her zaman doğrudur.\n- D) x > 0 ve z < 0 olduğundan x > z her zaman doğrudur.\n- E) x > 0 ve y < 0 olduğu için x · y < 0'dır. m < 0 olduğundan negatif bir sayının negatif bir sayıya bölümü pozitiftir: (x · y)/m > 0. Dolayısıyla (x · y)/m < 0 ifadesi her zaman yanlıştır.\n3) Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_06_orj_017",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "A = (-3, m + 1) ve B = (n - 2, 7) aralıkları veriliyor.\nA ∪ B = (-6, 9)\nolduğuna göre, (-m, n) aralığı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(-7, 11)",
+      "(-4, 11)",
+      "(-7, 8)",
+      "(-8, -4)",
+      "(-7, -4)"
+    ],
+    "cevap": "(-8, -4)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A = (-3, m + 1) ve B = (n - 2, 7) aralıklarının birleşimi A ∪ B = (-6, 9) olarak verilmiştir.\n2) Birleşim kümesinin sol uç noktası -6'dır. A'nın sol ucu -3 olduğuna göre, B'nin sol ucu -6 olmalıdır:\nn - 2 = -6 => n = -4\n3) Birleşim kümesinin sağ uç noktası 9'dur. B'nin sağ ucu 7 olduğuna göre, A'nın sağ ucu 9 olmalıdır:\nm + 1 = 9 => m = 8\n4) Bu durumda A = (-3, 9) ve B = (-6, 7) aralıkları kesişmektedir ve A ∪ B = (-6, 9) sağlanır.\n5) İstenen aralık (-m, n) = (-8, -4) olur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_06_orj_018",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "x ve y birer gerçel sayı olmak üzere,\n1/7 < x < 3⁻¹ ve 5⁻¹ < y < 1/2\nolduğuna göre, x⁻¹ + y⁻¹ toplamının aralığı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(3, 7)",
+      "(5, 12)",
+      "(4, 11)",
+      "(5, 17)",
+      "(3, 12)"
+    ],
+    "cevap": "(5, 12)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 3⁻¹ = 1/3 ve 5⁻¹ = 1/5 olduğundan eşitsizlikler:\n1/7 < x < 1/3 ve 1/5 < y < 1/2 şeklindedir.\n2) Her iki aralıktaki sayılar pozitif olduğundan çarpma işlemine göre tersleri alındığında eşitsizlikler yön değiştirir:\n3 < x⁻¹ < 7\n2 < y⁻¹ < 5\n3) Bu iki eşitsizliği taraf tarafa toplayalım:\n3 + 2 < x⁻¹ + y⁻¹ < 7 + 5\n5 < x⁻¹ + y⁻¹ < 12\n4) Toplamın değer aralığı (5, 12) olur. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_06_orj_019",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Kolay",
+    "soru": "x bir gerçel sayı ve 7 < 2 - x < 9 olduğuna göre, 2x + 3 ifadesinin en büyük tam sayı değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-8",
+      "-9",
+      "-10",
+      "-11",
+      "-12"
+    ],
+    "cevap": "-8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 7 < 2 - x < 9 eşitsizliğinde her taraftan 2 çıkaralım:\n5 < -x < 7\n2) Her tarafı -1 ile çarpalım (eşitsizlik yön değiştirir):\n-7 < x < -5\n3) 2x + 3 ifadesini elde etmek için önce 2 ile çarpalım:\n-14 < 2x < -10\n4) Her tarafa 3 ekleyelim:\n-11 < 2x + 3 < -7\n5) -7'den küçük en büyük tam sayı değeri -8'dir. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_06_orj_020",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "-5 < x ≤ 4 ve y + 1 = 3x olduğuna göre, y'nin alabileceği tam sayı değerlerinin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-60",
+      "-54",
+      "-48",
+      "-36",
+      "-30"
+    ],
+    "cevap": "-54",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) -5 < x ≤ 4 eşitsizliğini 3 ile çarpalım:\n-15 < 3x ≤ 12\n2) y + 1 = 3x olduğundan y = 3x - 1 elde edilir. Eşitsizliğin her tarafından 1 çıkaralım:\n-16 < 3x - 1 ≤ 11\n-16 < y ≤ 11\n3) y'nin alabileceği tam sayı değerleri: -15, -14, -13, -12, -11, ..., 0, ..., 11 şeklindedir.\n4) -11'den +11'e kadar olan tam sayıların toplamı 0'dır. Geriye kalanların toplamı:\n(-15) + (-14) + (-13) + (-12) = -54 olur. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_06_orj_021",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Zor",
+    "soru": "-3 ≤ x < 6 olmak üzere\nx² - 2x + 3 ifadesinin alabileceği kaç farklı tam sayı değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "25",
+      "26",
+      "27",
+      "28",
+      "29"
+    ],
+    "cevap": "25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² - 2x + 3 ifadesini tam kareye tamamlayalım:\nx² - 2x + 3 = (x - 1)² + 2\n2) -3 ≤ x < 6 eşitsizliğinin her tarafından 1 çıkaralım:\n-4 ≤ x - 1 < 5\n3) Aralıkta 0 bulunduğundan (x - 1)² en küçük 0 değerini alır. Üst sınır için (-4)² = 16 ve 5² = 25 değerlerinden büyük olanı (5² = 25, dahil değil) alırız:\n0 ≤ (x - 1)² < 25\n4) Her tarafa 2 ekleyelim:\n2 ≤ (x - 1)² + 2 < 27\n5) Bu aralıktaki tam sayılar 2, 3, ..., 26 olmak üzere toplam 26 - 2 + 1 = 25 tanedir. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_06_orj_022",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "Orta",
+    "soru": "x ve y birer gerçel sayı olmak üzere,\n-8 ≤ x < 5\n3 < y ≤ 7\nolduğuna göre, x · y çarpımının en geniş değer aralığı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(-56, 15)",
+      "(-24, 35]",
+      "[-56, 35)",
+      "[-24, 15)",
+      "(-35, 56)"
+    ],
+    "cevap": "[-56, 35)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x ve y gerçel sayı olduğu için x · y çarpımının en geniş aralığını bulmak amacıyla sınır değerleri çapraz çarparız:\n- (-8) · 3 = -24\n- (-8) · 7 = -56\n- 5 · 3 = 15\n- 5 · 7 = 35\n2) En küçük değer -56'dır. Bu değer x = -8 (dahil) ve y = 7 (dahil) iken elde edildiği için -56 aralığa dahildir.\n3) En büyük sınır 35'tir. Bu sınır x = 5 (dahil değil) ve y = 7 (dahil) değerlerinden geldiği için 35 aralığa dahil değildir.\n4) Dolayısıyla x · y çarpımının en geniş değer aralığı [-56, 35) olur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_06_orj_023",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir kapsül (elips) içine yazılan x sayısı için:\n⟨x⟩ = 2 (x < 2 ise), 0 (x = 2 ise), -2 (x > 2 ise)\nolarak tanımlanıyor.\n\n⟨2x - 7⟩ + 4 = ⟨3x - 26⟩\n\nolduğuna göre, x'in alabileceği kaç farklı tam sayı değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanıma göre ⟨a⟩ ifadesi yalnızca -2, 0 veya 2 değerlerini alabilir.\n2) Verilen ⟨2x - 7⟩ + 4 = ⟨3x - 26⟩ eşitliğinin sol tarafı ⟨2x - 7⟩ değerine göre -2 + 4 = 2, 0 + 4 = 4 veya 2 + 4 = 6 olabilir.\n3) Sağ taraftaki ⟨3x - 26⟩ ifadesi en fazla 2 olabileceği için eşitliğin sağlanmasının tek yolu her iki tarafın da 2 olmasıdır. Yani ⟨2x - 7⟩ = -2 ve ⟨3x - 26⟩ = 2 olmalıdır.\n4) ⟨2x - 7⟩ = -2 olması için 2x - 7 > 2 olmalıdır; buradan 2x > 9 ve x > 4,5 bulunur.\n5) ⟨3x - 26⟩ = 2 olması için 3x - 26 < 2 olmalıdır; buradan 3x < 28 ve x < 28/3 (yaklaşık 9,33) bulunur.\n6) İki koşulu birleştirirsek 4,5 < x < 9,33 elde edilir. Bu aralıktaki x tam sayıları 5, 6, 7, 8 ve 9 olmak üzere 5 tanedir. Doğru cevap 5'tir."
+  },
+  {
+    "id": "mat_06_orj_024",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "n sayma sayısı ve b tam sayı olmak üzere,\nA_bn = (b - n, b + n)\nolacak şekilde A_bn tanımlanıyor.\nÖrneğin; A_15 = (-4, 6)'dır.\n\nA_xx ∩ A_9x = Ø\n\nolduğuna göre, x'in alabileceği değerler toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5",
+      "6",
+      "10",
+      "15",
+      "21"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Örnekteki A_15 = (-4, 6) = (1 - 5, 1 + 5) eşitliğinden b'nin ilk indis, n'nin ise ikinci indis olduğu görülür.\n2) Bu durumda A_xx = (x - x, x + x) = (0, 2x) ve A_9x = (9 - x, 9 + x) açık aralıklarıdır.\n3) n bir sayma sayısı olduğundan x ≥ 1 tam sayısıdır. Dolayısıyla 0 < 2x ve 9 - x < 9 + x olduğundan her iki aralık da boş kümeden farklıdır.\n4) A_xx ∩ A_9x = Ø olması için bu iki açık aralığın kesişmemesi gerekir; yani 2x ≤ 9 - x veya 9 + x ≤ 0 olmalıdır.\n5) x ≥ 1 olduğu için 9 + x ≤ 0 durumu imkânsızdır. İlk durumdan 2x ≤ 9 - x ⇒ 3x ≤ 9 ⇒ x ≤ 3 elde edilir.\n6) x sayma sayısı ve x ≤ 3 olduğundan x'in alabileceği değerler 1, 2 ve 3'tür. Bunların toplamı 1 + 2 + 3 = 6 olur. Doğru cevap 6'dır."
+  },
+  {
+    "id": "mat_06_orj_025",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "x bir tam sayı olmak üzere, A, B ve C kartlarının ön ve arka yüzlerinde yazan sayıların bazıları aşağıda verilmiştir:\n• A kartı: Ön Yüzü = 2x + 5, Arka Yüzü = 3x - 4\n• B kartı: Ön Yüzü = 2x + 7, Arka Yüzü = 2x + 1\n• C kartı: Ön Yüzü = 3x - 3, Arka Yüzü = ?\n\nBu kartlardan ön yüzündeki sayı en büyük olan kartın arka yüzü en küçük ve ön yüzündeki sayı en küçük olan kartın arka yüzü en büyüktür.\n\nKartların ön yüzündeki sayılara göre sıralanışı A < C < B olduğuna göre, C kartının arka yüzüne yazılabilecek sayıların toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "45",
+      "54",
+      "58",
+      "63",
+      "66"
+    ],
+    "cevap": "63",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kartların ön yüzlerindeki sayıların sıralaması A < C < B olduğundan 2x + 5 < 3x - 3 < 2x + 7 eşitsizliği yazılır.\n2) Soldaki eşitsizlikten 2x + 5 < 3x - 3 ⇒ 8 < x bulunur.\n3) Sağdaki eşitsizlikten 3x - 3 < 2x + 7 ⇒ x < 10 bulunur.\n4) x bir tam sayı ve 8 < x < 10 olduğundan x = 9 olmalıdır.\n5) x = 9 için arka yüz değerleri hesaplanır: A kartının arka yüzü 3·9 - 4 = 23, B kartının arka yüzü 2·9 + 1 = 19 olur.\n6) Ön yüzü en büyük olan B kartının arka yüzü (19) en küçük, ön yüzü en küçük olan A kartının arka yüzü (23) en büyük olduğuna göre C kartının arka yüzüne yazılabilecek tam sayılar 19 < ? < 23 aralığındadır.\n7) Bu aralıktaki sayılar 20, 21 ve 22'dir. Toplamları 20 + 21 + 22 = 63 olur. Doğru cevap 63'tür."
+  },
+  {
+    "id": "mat_06_orj_026",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Üç farklı kripto paranın anlık TL türünden değerleri aşağıdaki gibidir:\n• A coin: x TL\n• B coin: y TL\n• C coin: z TL\n\n(z - y)·(z - x) < 0\n\nolduğuna göre,\nI. En değerli kripto para A coindir.\nII. En değersiz kripto para B coindir.\nIII. En değerli kripto para C coin değildir.\nifadelerinden hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitsizlik (z - y)·(z - x) < 0 şeklindedir. İki sayının çarpımı negatif olduğuna göre bu iki çarpan zıt işaretlidir.\n2) 1. Durum: z - y > 0 ve z - x < 0 ise y < z < x olur. Bu durumda en değerli A coin, en değersiz B coindir.\n3) 2. Durum: z - y < 0 ve z - x > 0 ise x < z < y olur. Bu durumda en değerli B coin, en değersiz A coindir.\n4) İki durumu birlikte değerlendirelim:\n   - I. ifade (En değerli A coin): 2. durumda en değerli B coin olabildiği için kesin değildir.\n   - II. ifade (En değersiz B coin): 2. durumda en değersiz A coin olabildiği için kesin değildir.\n   - III. ifade (En değerli C coin değildir): Her iki durumda da z sayısı x ile y arasında yer aldığından C coin hiçbir zaman en değerli olamaz. Bu ifade kesinlikle doğrudur.\n5) Doğru cevap: Yalnız III (B şıkkı)."
+  },
+  {
+    "id": "mat_06_orj_027",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir aracın her kilometrede ortalama yakıt tüketimi şehir içinde 0,04 ℓ, şehir dışında 0,03 ℓ'dir.\n\nBu araç bir kısmı şehir içi bir kısmı şehir dışı olmak üzere toplam 95 km yol gittiğinde yakıt tüketiminin 3,2 ℓ'den az olması için şehir dışında gittiği yolun km cinsinden en küçük tam sayı değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "31",
+      "41",
+      "51",
+      "61",
+      "77"
+    ],
+    "cevap": "61",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aracın şehir dışında gittiği yol x km olsun. Toplam yol 95 km olduğundan şehir içinde gittiği yol (95 - x) km olur.\n2) Her kilometrede yakıt tüketimi şehir içinde 0,04 ℓ, şehir dışında 0,03 ℓ olduğundan toplam yakıt tüketimi:\n   0,04·(95 - x) + 0,03·x < 3,2\n3) Ondalık sayılardan kurtulmak için eşitsizliğin her iki tarafını 100 ile çarpalım:\n   4·(95 - x) + 3x < 320\n4) Parantezi dağıtalım:\n   380 - 4x + 3x < 320\n   380 - x < 320\n   380 - 320 < x\n   60 < x  (yani x > 60)\n5) x > 60 koşulunu sağlayan en küçük tam sayı 61'dir. Doğru cevap: 61 (D şıkkı)."
+  },
+  {
+    "id": "mat_06_orj_028",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aₓⁿ = (n - 1, x + 2) olacak şekilde Aₓⁿ aralığı tanımlanıyor.\n\nBuna göre, A₅ᵐ⁻¹ aralığında m yerine yazılabilecek doğal sayı değeri kaç tanedir?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen tanıma göre Aₓⁿ = (n - 1, x + 2) şeklindedir.\n2) A₅ᵐ⁻¹ aralığında x = 5 ve n = m - 1 yerine yazılırsa:\n   A₅ᵐ⁻¹ = ((m - 1) - 1, 5 + 2) = (m - 2, 7) açık aralığı elde edilir.\n3) Bir (a, b) açık aralığının tanımlı (boş kümeden farklı) bir aralık olabilmesi için sol uç nokta sağ uç noktadan küçük olmalıdır:\n   m - 2 < 7\n   m < 9\n4) m bir doğal sayı olduğundan (0, 1, 2, 3, 4, 5, 6, 7, 8) alabileceği değerler toplam 9 tanedir. Doğru cevap: 9 (C şıkkı)."
+  },
+  {
+    "id": "mat_06_orj_029",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir manavdaki elma, muz ve armutun 1 kg fiyatları hakkında aşağıdaki bilgiler verilmiştir:\n• Elma: 5 TL'den fazla\n• Muz: 10 TL'den fazla\n• Armut: 6 TL'den az\n\nBu manavdan,\n• Zafer 2 kg armut almıştır,\n• Murat 4 kg elma almıştır,\n• Fatih 3 kg muz almıştır.\n\nBuna göre Zafer, Murat ve Fatih'in manava ödedikleri ücretler ile ilgili olarak aşağıdakilerden hangisi kesinlikle yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Murat ile Fatih toplam 52 TL ödemiş olabilir.",
+      "Fatih, Zafer'den 22 TL fazla ödemiş olabilir.",
+      "Murat, Zafer'den 9 TL fazla ödemiş olabilir.",
+      "Fatih, Zafer'den 16 TL fazla ödemiş olabilir.",
+      "Fatih, manava 50 TL vermiş ise 17 TL para üstü almış olabilir."
+    ],
+    "cevap": "Fatih, Zafer'den 16 TL fazla ödemiş olabilir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1 kg fiyatlarını sırasıyla armut = a, elma = e, muz = m olarak adlandıralım:\n   0 < a < 6,  e > 5,  m > 10\n2) Kişilerin ödediği ücretleri bulalım:\n   - Zafer (2 kg armut): Z = 2a  =>  0 < Z < 12\n   - Murat (4 kg elma): M = 4e  =>  M > 20\n   - Fatih (3 kg muz): F = 3m  =>  F > 30\n3) Seçenekleri tek tek inceleyelim:\n   - A) M + F > 20 + 30 = 50 olduğundan toplam 52 TL olabilir. (Doğru olabilir)\n   - B) F > 30 ve -Z > -12 olduğundan F - Z > 30 - 12 = 18'dir. 22 > 18 olduğu için 22 TL fazla ödemiş olabilir. (Doğru olabilir)\n   - C) M > 20 ve -Z > -12 olduğundan M - Z > 20 - 12 = 8'dir. 9 > 8 olduğu için 9 TL fazla ödemiş olabilir. (Doğru olabilir)\n   - D) F - Z > 18 olduğunu bulmuştuk. Bu nedenle Fatih'in Zafer'den 16 TL fazla ödemiş olması imkânsızdır. (Kesinlikle yanlıştır)\n   - E) 50 - 17 = 33 TL'dir. F > 30 olduğundan Fatih 33 TL ödemiş olabilir. (Doğru olabilir)\n4) Doğru cevap: Fatih, Zafer'den 16 TL fazla ödemiş olabilir. (D şıkkı)."
+  },
+  {
+    "id": "mat_06_orj_030",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir markette satılan elmanın kilogram fiyatı x TL'dir. Bu marketten Veli x kg, Gökmen ise 6 kg elma almıştır.\nBir kilogram elmanın fiyatı 5 TL ile 11 TL arasında olduğuna göre, Veli'nin ödeyeceği ücret Gökmen'in ödeyeceği ücretten tam sayı olarak en fazla kaç TL fazladır?",
+    "gorsel": null,
+    "siklar": [
+      "60",
+      "54",
+      "48",
+      "45",
+      "42"
+    ],
+    "cevap": "54",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Elmanın kilogram fiyatı x TL olduğuna göre Veli'nin ödeyeceği ücret x · x = x² TL, Gökmen'in ödeyeceği ücret ise 6 · x = 6x TL olur.\n2) Veli'nin ödeyeceği ücretin Gökmen'in ödeyeceği ücretten farkı x² - 6x TL'dir.\n3) Bu ifadeyi tam kareye tamamlayalım:\nx² - 6x = (x - 3)² - 9\n4) Soruda 5 < x < 11 verildiği için eşitsizliğin her tarafından 3 çıkaralım:\n5 - 3 < x - 3 < 11 - 3\n2 < x - 3 < 8\n5) Sınırların ikisi de pozitif olduğundan kare aldığımızda eşitsizlik yön değiştirmez:\n4 < (x - 3)² < 64\n6) Her taraftan 9 çıkaralım:\n4 - 9 < (x - 3)² - 9 < 64 - 9\n-5 < x² - 6x < 55\n7) Fark 55'ten küçük olduğu için tam sayı olarak alabileceği en büyük değer 54'tür. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_06_orj_031",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "6. Basit Eşitsizlikler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Turgut, Yüksel, Ferhat ve Murat'ın girmiş oldukları bir TYT deneme sınavındaki doğru ve yanlış cevapladıkları soru sayıları aşağıda verilmiştir:\n• Turgut: a doğru, 2b yanlış\n• Yüksel: a + b doğru, 3a yanlış\n• Ferhat: a doğru, 2c yanlış\n• Murat: a + c doğru, a yanlış\n\nDört yanlışın bir doğruyu götürdüğü sınavda,\n• Turgut'un net sayısı, Yüksel'in net sayısından daha fazla,\n• Ferhat'ın net sayısı, Murat'ın net sayısından daha azdır.\n\nBuna göre, aşağıdakilerden hangisi daima doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "a < 2b",
+      "a > 6c",
+      "b < 3c",
+      "a = b",
+      "b > c"
+    ],
+    "cevap": "b < 3c",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Dört yanlışın bir doğruyu götürdüğü sınavda net sayısı: Net = Doğru Sayısı - (Yanlış Sayısı)/4 formülüyle hesaplanır.\n2) Her öğrencinin net sayısını yazalım:\n• Turgut: a - (2b)/4 = a - b/2\n• Yüksel: (a + b) - (3a)/4 = a/4 + b\n• Ferhat: a - (2c)/4 = a - c/2\n• Murat: (a + c) - a/4 = (3a)/4 + c\n3) İlk koşul: Turgut'un net sayısı Yüksel'in net sayısından fazladır:\na - b/2 > a + b - (3a)/4\n(3a)/4 > b + b/2\n(3a)/4 > (3b)/2\nHer iki tarafı 4/3 ile çarparsak: a > 2b bulunur.\n4) İkinci koşul: Ferhat'ın net sayısı Murat'ın net sayısından azdır:\na - c/2 < a + c - a/4\na/4 < c + c/2\na/4 < (3c)/2\nHer iki tarafı 4 ile çarparsak: a < 6c bulunur.\n5) Bulduğumuz iki eşitsizliği birleştirelim:\n2b < a < 6c\nBuradan 2b < 6c eşitsizliği elde edilir. Her iki tarafı 2'ye bölersek b < 3c ifadesinin daima doğru olduğu görülür. Doğru cevap C şıkkıdır."
+  }
+]

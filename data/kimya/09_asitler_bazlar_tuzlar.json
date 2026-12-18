@@ -1,0 +1,1923 @@
+[
+  {
+    "id": "kim_09_orb_001",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Asitlerle ilgili,\nI. Mavi turnusolun rengini kırmızıya çevirirler.\nII. Sulu çözeltileri elektrik akımı iletir.\nIII. Sulu çözeltilerinin pH değeri 7'den büyüktür.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Asitler turnusol kağıdına etki eder ve mavi turnusolun rengini kırmızıya çevirir (I doğrudur).\n2) Asitler suda iyonlaşarak H⁺ (H₃O⁺) ve anyonlar oluşturduğu için sulu çözeltileri elektrik akımını iletir (II doğrudur).\n3) 25 °C'da asidik çözeltilerin pH değeri 7'den küçüktür; pH > 7 bazik çözeltiler için geçerlidir (III yanlıştır). Bu nedenle doğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_09_orb_002",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "I. CO₂ (Karbon dioksit)\nII. NH₃ (Amonyak)\nIII. Ca(OH)₂ (Sönmüş kireç)\nYukarıda verilen maddelerden hangilerinin sulu çözeltisi mavi turnusolu kırmızıya çevirir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mavi turnusolu kırmızıya çeviren maddeler asidik özellik gösterir.\n2) CO₂ oksijence zengin bir ametal oksit (asidik oksit) olduğundan suyla tepkimeye girerek karbonik asit (H₂CO₃) oluşturur ve çözeltisi asidiktir.\n3) NH₃ (amonyak) zayıf baz, Ca(OH)₂ (sönmüş kireç) ise kuvvetli bazdır; bazlar kırmızı turnusolu maviye çevirir. Dolayısıyla yalnız CO₂ mavi turnusolu kırmızıya çevirir."
+  },
+  {
+    "id": "kim_09_orb_003",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "I. Lavabo açıcı (Sudkostik)\nII. Sirke\nIII. Çeşme suyu\nYukarıdaki maddelerin 25 °C'da sulu çözeltilerinin pH'ları arasındaki ilişki aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I > II > III",
+      "B) I > III > II",
+      "C) II > I > III",
+      "D) II > III > I",
+      "E) III > I > II"
+    ],
+    "cevap": "B) I > III > II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 25 °C'da asitlerin pH'ı 7'den küçük, nötr maddelerin pH'ı yaklaşık 7, bazların pH'ı ise 7'den büyüktür.\n2) Lavabo açıcı (sudkostik, NaOH) kuvvetli bir bazdır, bu yüzden pH'ı en büyüktür (pH > 7).\n3) Çeşme suyu yaklaşık nötrdür (pH ≈ 7), sirke ise asetik asit içerdiği için asidiktir (pH < 7). Buna göre pH sıralaması I > III > II olur."
+  },
+  {
+    "id": "kim_09_orb_004",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "I. NH₃(g) + H₂O(s) ⇌ NH₄⁺(suda) + OH⁻(suda)\nII. HNO₃(suda) → H⁺(suda) + NO₃⁻(suda)\nIII. SO₂(g) + H₂O(s) ⇌ H⁺(suda) + HSO₃⁻(suda)\nYukarıda verilen denklemlere göre NH₃, HNO₃ ve SO₂ maddelerinden hangileri asit özelliği göstermiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sulu çözeltisine H⁺ iyonu veren (veya H⁺ derişimini artıran) maddeler asit, OH⁻ iyonu veren maddeler baz özelliği gösterir.\n2) I. tepkimede NH₃ suda OH⁻ iyonu oluşturduğu için bazdır.\n3) II. ve III. tepkimelerde HNO₃ ve SO₂ suya H⁺ iyonu verdiği için asit özelliği göstermiştir. Doğru cevap II ve III'tür."
+  },
+  {
+    "id": "kim_09_orb_005",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Mg(OH)₂ bileşiği ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Magnezyum hidroksit olarak adlandırılır.",
+      "B) Suda çözündüğünde Mg²⁺ ve OH⁻ iyonları oluşturur.",
+      "C) Kırmızı turnusolu maviye çevirir.",
+      "D) Asitlerle nötrleşme tepkimesi verir.",
+      "E) Sulu çözeltisinde H₃O⁺ iyonları bulunmaz."
+    ],
+    "cevap": "E) Sulu çözeltisinde H₃O⁺ iyonları bulunmaz.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mg(OH)₂, magnezyum hidroksit olarak adlandırılan bir bazdır; suda Mg²⁺ ve OH⁻ iyonlarına ayrışır, kırmızı turnusolu maviye çevirir ve asitlerle nötrleşme tepkimesi verir.\n2) Suyun kendi iyonlaşması nedeniyle bütün sulu çözeltilerde (asidik, bazik veya nötr fark etmeksizin) hem H₃O⁺ (H⁺) hem de OH⁻ iyonları bulunur.\n3) Bazik çözeltilerde yalnızca OH⁻ iyonu sayısı H₃O⁺ iyonu sayısından fazladır; hiç H₃O⁺ bulunmaz ifadesi yanlıştır."
+  },
+  {
+    "id": "kim_09_orb_006",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Ortanca çiçeği pH değeri 7'nin altında olan asidik toprakta mavi renkte, pH değeri 5,5 ve daha altında olan asidik toprakta beyaz renkte olur. Bazik (pH değeri 7'nin üstünde olan) toprakta mor ve pembe tonlarında renk alır.\nBuna göre beyaz renkli ortanca çiçeğinin yetiştiği toprak aşağıdakilerden hangisiyle sulanırsa önce mavi sonra mor–pembe renkli olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Limon suyu",
+      "B) Sirkeli su",
+      "C) Elma suyu",
+      "D) Kireçli su",
+      "E) Domates suyu"
+    ],
+    "cevap": "D) Kireçli su",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Beyaz renkli ortanca pH ≤ 5,5 olan topraktadır. Çiçeğin önce mavi (5,5 < pH < 7), ardından mor-pembe (pH > 7) olması için toprağın pH değerinin artması gerekir.\n2) pH değerini yükseltmek için toprağa bazik özellikte bir madde eklenmelidir.\n3) Limon suyu, sirkeli su, elma suyu ve domates suyu asidik; kireçli su (Ca(OH)₂ içerir) ise bazik özelliktedir. Bu yüzden toprak kireçli suyla sulanmalıdır."
+  },
+  {
+    "id": "kim_09_orb_007",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "I. Suda iyonlaşarak çözünürler.\nII. Mermer yüzeyleri aşındırırlar.\nIII. İndikatörlerin rengini değiştirebilirler.\nYukarıda verilen özelliklerden hangileri asit ve bazların sulu çözeltileri için ortaktır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Hem asitler hem de bazlar suda iyonlaşarak çözünür ve elektrik akımını iletir (I ortaktır).\n2) Mermer (CaCO₃) bazik yapılı bir tuz olduğu için asitlerle tepkimeye girerek aşınır, ancak bazlarla tepkime vermez (II ortak değildir).\n3) İndikatörler (turnusol, fenolftalein vb.) asit ve bazlarda farklı renklere dönüşür, yani her ikisi de indikatör rengini değiştirebilir (III ortaktır)."
+  },
+  {
+    "id": "kim_09_orb_008",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Bromtimol mavisi indikatörü,\n• Asidik çözeltinin rengini sarıya\n• Bazik çözeltinin rengini maviye\nçevirir.\nBuna göre aşağıdaki maddelerin hangisinin çözeltisine bromtimol mavisi damlatıldığında oluşan renk yanlış verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) HCl - Sarı",
+      "B) H₂SO₄ - Mavi",
+      "C) CH₃COOH - Sarı",
+      "D) KOH - Mavi",
+      "E) HClO₄ - Sarı"
+    ],
+    "cevap": "B) H₂SO₄ - Mavi",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Soruya göre bromtimol mavisi asidik çözeltilerde sarı, bazik çözeltilerde mavi renk verir.\n2) HCl, H₂SO₄ (sülfürik asit), CH₃COOH (asetik asit) ve HClO₄ (perklorik asit) asittir; KOH ise kuvvetli bir bazdır.\n3) Bu nedenle H₂SO₄ çözeltisi asidik olduğundan bromtimol mavisiyle mavi değil sarı renk vermelidir. B seçeneği yanlıştır."
+  },
+  {
+    "id": "kim_09_orb_009",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "CH₃NH₂ + H₂O ⇌ CH₃NH₃⁺ + OH⁻\nYukarıda metilaminin (CH₃NH₂) suda iyonlaşma denklemi verilmiştir.\nBuna göre,\nI. Sulu çözeltide hidronyum iyonu açığa çıkmıştır.\nII. CH₃NH₂ zayıf bazdır.\nIII. Çözeltinin pH'ı 7'den küçüktür.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tepkime sonucunda suda OH⁻ (hidroksit) iyonu açığa çıkmıştır; hidronyum (H₃O⁺) iyonu değil (I yanlıştır).\n2) İyonlaşma denklemi çift yönlü ok (⇌) ile gösterildiğinden kısmi iyonlaşma vardır ve OH⁻ verdiği için CH₃NH₂ zayıf bir bazdır (II doğrudur).\n3) Bazik çözeltilerin 25 °C'daki pH değeri 7'den büyüktür (III yanlıştır)."
+  },
+  {
+    "id": "kim_09_orb_010",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "I. Suda çözündüklerinde H⁺ iyonu verirler.\nII. Sudaki iyonlaşma denklemleri çift yönlü okla gösterilir.\nIII. Elektriği iyi iletirler.\nYukarıda verilenlerden hangileri zayıf asit çözeltilerinin özelliklerindendir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Zayıf asitler de asit oldukları için suda çözündüklerinde H⁺ (H₃O⁺) iyonu oluştururlar (I doğrudur).\n2) Suda %100 oranında iyonlaşamadıkları (kısmen iyonlaştıkları) için iyonlaşma denklemleri dengeyi gösteren çift yönlü okla (⇌) yazılır (II doğrudur).\n3) Ortamdaki iyon derişimi az olduğundan elektriği iyi değil, zayıf iletirler (III yanlıştır)."
+  },
+  {
+    "id": "kim_09_orb_011",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Mermer, CaCO₃ formülüne sahip iyonik bağlı bir bileşiktir. Asitler ile CaCO₃ arasında bir kimyasal tepkime gerçekleşir ve bunun sonucunda tuz, su ve CO₂ gazı açığa çıkar.\n\nBuna göre mermerden yapılmış bir mutfak tezgahına,\nI. Limon suyu\nII. Sirke\nIII. Sabunlu su\nmaddelerinden hangileri dökülür ve bir süre bekletilirse tezgahta aşınma gözlenir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Soruda mermerin (CaCO₃) asitlerle kimyasal tepkimeye girerek aşındığı belirtilmiştir.\n2) Verilen maddelerin asit-baz özelliklerini inceleyelim:\n   - Limon suyu sitrik asit içerdiğinden asidiktir.\n   - Sirke asetik asit (CH₃COOH) içerdiğinden asidiktir.\n   - Sabunlu su ise bazik özellik gösterir.\n3) Yalnızca asidik maddeler (I ve II) mermerle tepkime vererek aşınmaya neden olur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "kim_09_orb_012",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki maddelerden hangisinin pH'ı 7'den küçüktür?",
+    "gorsel": null,
+    "siklar": [
+      "A) Turşu suyu",
+      "B) Deniz suyu",
+      "C) Amonyak",
+      "D) Çamaşır suyu",
+      "E) Magnezya sütü"
+    ],
+    "cevap": "A) Turşu suyu",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Oda sıcaklığında (25 °C) pH değerinin 7'den küçük olması maddenin asidik olduğunu, 7'den büyük olması ise bazik olduğunu gösterir.\n2) Seçenekleri inceleyelim:\n   - Turşu suyu sirke veya limon tuzu gibi asitler içerdiği için asidiktir (pH < 7).\n   - Deniz suyu, amonyak (NH₃), çamaşır suyu (NaOCl) ve magnezya sütü (Mg(OH)₂) bazik maddelerdir (pH > 7).\n3) Dolayısıyla pH'ı 7'den küçük olan madde turşu suyudur. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_09_orb_013",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "CaO + H₂O → Ca(OH)₂\n\nYukarıdaki tepkime ve tepkimede yer alan maddelerle ilgili;\nI. CaO sönmüş kireçtir.\nII. Ca(OH)₂ sönmemiş kireçtir.\nIII. CaO nem çekici bir maddedir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kalsiyum oksidin (CaO) yaygın adı sönmemiş kireçtir. Bu nedenle I. yargı yanlıştır.\n2) CaO'nun su (H₂O) ile tepkimesi sonucu oluşan kalsiyum hidroksidin (Ca(OH)₂) yaygın adı sönmüş kireçtir. Bu nedenle II. yargı yanlıştır.\n3) CaO su ile tepkimeye girme eğiliminde olduğu için ortamdaki suyu (nemi) tutar, yani nem çekici bir maddedir. Bu nedenle III. yargı doğrudur.\n4) Yalnız III doğru olduğundan cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_09_orb_014",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Çamaşır suyu (NaOCl) çözeltisinin pH'ı 7'den büyüktür. Buna göre,\nI. Asidik bir çözeltidir.\nII. Kırmızı turnusol kağıdının rengini maviye çevirir.\nIII. H⁺ iyon derişimi, OH⁻ iyon derişiminden fazladır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) pH değeri 7'den büyük olan sulu çözeltiler bazik özellik gösterir; bu yüzden I. yargı yanlıştır.\n2) Bazik çözeltiler kırmızı turnusol kağıdının rengini maviye çevirir; bu yüzden II. yargı doğrudur.\n3) Bazik çözeltilerde OH⁻ iyon derişimi, H⁺ iyon derişiminden fazladır; bu yüzden III. yargı yanlıştır.\n4) Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_09_orb_015",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Asitlerle ilgili aşağıda verilenlerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sulu çözeltilerinde tamamen iyonlaşan asitlere kuvvetli asit denir.",
+      "B) CH₃COOH ve HCOOH zayıf asitlere örnektir.",
+      "C) Asitler tüm metallere etki ederek H₂ gazı açığa çıkarır.",
+      "D) Asitlerin sulu çözeltilerinde H⁺ iyonları, su molekülü ile etkileşerek H₃O⁺ şeklinde bulunur.",
+      "E) 25 °C'de asitlerin sulu çözeltilerinin pH'ı 7'den küçüktür."
+    ],
+    "cevap": "C) Asitler tüm metallere etki ederek H₂ gazı açığa çıkarır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Suda %100'e yakın oranda iyonlaşan asitler kuvvetli asittir; asetik asit (CH₃COOH) ve formik asit (HCOOH) ise kısmen iyonlaşan zayıf asitlerdir (A ve B doğru).\n2) Sulu çözeltide H⁺ iyonları H₂O molekülüne bağlanarak hidronyum (H₃O⁺) iyonunu oluşturur ve 25 °C'de asitlerin pH değeri 7'den küçüktür (D ve E doğru).\n3) Asitler yalnızca aktif metallerle H₂ gazı açığa çıkarır. Yarı soy metaller (Cu, Hg, Ag) oksijensiz asitlerle tepkime vermez, oksijenli kuvvetli asitlerle ise H₂ yerine farklı gazlar (NO, NO₂, SO₂) çıkarır; tam soy metaller (Au, Pt) ise asitlerle tek başına tepkime vermez (C yanlış).\n4) Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_09_orb_016",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Kimyasal formülü HCOOH olan maddeyle ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yaygın adı karınca asitidir.",
+      "B) Isırgan otu ve karınca salgısında bulunur.",
+      "C) Zayıf asit özelliği gösterir.",
+      "D) Yakıcı ve kaşındırıcı özelliği vardır.",
+      "E) Asetik asit olarak adlandırılabilir."
+    ],
+    "cevap": "E) Asetik asit olarak adlandırılabilir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) HCOOH formülüne sahip madde formik asittir; yaygın adı karınca asididir (A doğru).\n2) Doğada karınca salgısında ve ısırgan otunda bulunur; temas ettiğinde yakıcı ve kaşındırıcı etki yapar (B ve D doğru).\n3) Karboksilik asitlerin çoğu gibi suda kısmen iyonlaştığından zayıf asittir (C doğru).\n4) Asetik asidin formülü CH₃COOH olup sirke asidi olarak bilinir; HCOOH ise formik asittir (E yanlış).\n5) Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_09_orb_017",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "X, Y ve Z maddeleri ile hazırlanan sulu çözeltiler ile ilgili,\n• X'in sulu çözeltisinin tadı ekşidir.\n• Y'nin sulu çözeltisinin pH'ı 7'dir.\n• Z maddesi suda çözündüğünde OH⁻ iyonları açığa çıkarır.\nbilgileri veriliyor.\n\nBuna göre X, Y ve Z maddeleri aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) X: CH₃COOH, Y: NH₃, Z: NaCl",
+      "B) X: NH₃, Y: CH₃COOH, Z: NaCl",
+      "C) X: CH₃COOH, Y: NaCl, Z: NH₃",
+      "D) X: NH₃, Y: NaCl, Z: CH₃COOH",
+      "E) X: NaCl, Y: CH₃COOH, Z: NH₃"
+    ],
+    "cevap": "C) X: CH₃COOH, Y: NaCl, Z: NH₃",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tadı ekşi olan sulu çözeltiler asidiktir. Seçenekler arasında asit olan madde asetik asittir (X = CH₃COOH).\n2) pH'ı 7 olan sulu çözelti nötrdür. Sodyum klorür (NaCl) kuvvetli asit ve kuvvetli bazdan oluşan nötr bir tuzdur (Y = NaCl).\n3) Suda çözündüğünde OH⁻ iyonu oluşturan maddeler bazdır. Amonyak (NH₃) suda NH₄⁺ ve OH⁻ iyonları oluşturduğu için bazdır (Z = NH₃).\n4) Bu eşleşmeyi veren doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_09_orb_018",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Asitli içecekler hazırlanırken su içerisinde CO₂ gazı çözünür.\nCO₂(g) + H₂O(s) ⇌ 2H⁺(suda) + CO₃²⁻(suda)\nYukarıda CO₂ gazının suda çözünme denklemi verilmiştir.\nBuna göre aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) CO₂'nin suda çözünmesi kimyasal bir değişimdir.",
+      "B) Sulu çözeltisi mavi turnusolu kırmızıya çevirir.",
+      "C) CO₂ gazı çözünmüş çözeltinin pH'ı 7'den büyüktür.",
+      "D) CO₂ gazı uzaklaştığında içeceğin asitliği azalır.",
+      "E) Asitli içecekler elektrik akımını iletir."
+    ],
+    "cevap": "C) CO₂ gazı çözünmüş çözeltinin pH'ı 7'den büyüktür.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen denklemde CO₂ gazı suyla tepkimeye girerek ortama H⁺ (hidrojen) iyonu ve CO₃²⁻ (karbonat) iyonu vermektedir. Yeni türler oluştuğu için bu çözünme kimyasal bir değişimdir (A doğru).\n2) Ortamda H⁺ iyonu oluştuğu için çözelti asidik özellik gösterir. Asitler mavi turnusol kağıdını kırmızıya çevirir (B doğru).\n3) Oda koşullarında (25 °C) asidik çözeltilerin pH değeri 7'den küçüktür (pH < 7). Bu nedenle pH'ın 7'den büyük olduğu ifadesi yanlıştır (C yanlış).\n4) CO₂ gazı çözeltiden uzaklaşırsa tepkime girenlere doğru kayar, H⁺ iyonu sayısı azalır ve asitlik azalır (D doğru).\n5) Çözeltide serbest hareket eden H⁺ ve CO₃²⁻ iyonları bulunduğu için asitli içecekler elektrik akımını iletir (E doğru)."
+  },
+  {
+    "id": "kim_09_orb_019",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Eski Türkçe'de asite haml (turşu), baza kalevi (alkali) denilmektedir.\nBuna göre, aşağıdaki maddelerden hangisi kalevi özellik gösterir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sirke",
+      "B) Üzüm suyu",
+      "C) Turşu",
+      "D) Diş macunu",
+      "E) Gazoz"
+    ],
+    "cevap": "D) Diş macunu",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Soruda \"kalevi\" kelimesinin \"baz\" anlamına geldiği belirtilmiştir. Yani şıklardan bazik özellik gösteren maddeyi bulmalıyız.\n2) Sirke (asetik asit içerir), üzüm suyu (tartarik/sitrik asit içerir), turşu ve gazoz (karbonik asit içerir) günlük hayatta karşılaştığımız asidik maddelerdir.\n3) Diş macunu ise ağızdaki asidik ortamı nötrleştirmek için bazik (kalevi) yapıda üretilir."
+  },
+  {
+    "id": "kim_09_orb_020",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "25°C'de saf su ile ilgili,\nI. H₂O(s) ⇌ H⁺(suda) + OH⁻(suda) tepkimesine göre iyonlaşır.\nII. H⁺ içerdiği için asidik özellik gösterir.\nIII. H⁺ iyonlarının sayısı OH⁻ iyonlarının sayısına eşit olduğundan nötrdür.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Saf su çok az da olsa kendi kendine iyonlaşır (otoiyonizasyon) ve H₂O(s) ⇌ H⁺(suda) + OH⁻(suda) dengesini kurar (I. yargı doğru).\n2) Bir maddenin asidik veya bazik olması, yalnızca H⁺ ya da OH⁻ içermesine değil, bu iki iyonun sayılarının karşılaştırılmasına bağlıdır.\n3) Saf suda H⁺ ve OH⁻ iyonlarının sayısı birbirine eşit olduğu için saf su asidik değil nötrdür (II. yargı yanlış, III. yargı doğru)."
+  },
+  {
+    "id": "kim_09_orb_021",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "I. Elektriği iyi iletirler.\nII. Suda çözündüklerinde ortama OH⁻ iyonu verirler.\nIII. Suda kısmen iyonlaşırlar.\nYukarıda verilenlerden hangileri zayıf asitlere ait özelliklerdendir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Zayıf asitler suda %100 oranında iyonlaşmaz, sadece küçük bir kısmı iyonlarına ayrışır. Bu duruma \"kısmen iyonlaşma\" denir (III. yargı doğru).\n2) Suda az iyonlaştıkları için çözeltilerindeki iyon derişimi düşüktür; bu yüzden elektrik akımını iyi değil, zayıf (az) iletirler (I. yargı yanlış).\n3) Asit oldukları için suda çözündüklerinde ortama OH⁻ değil, H⁺ (veya H₃O⁺) iyonu verirler (II. yargı yanlış)."
+  },
+  {
+    "id": "kim_09_orb_022",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Asitlerle ilgili;\nI. Suda %100 oranında iyonlaşırlar.\nII. Mavi turnusolun rengini kırmızıya çevirirler.\nIII. Sulu çözeltileri elektriği iyi iletir.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kuvvetli asitler suda %100'e yakın iyonlaşır ve elektriği iyi iletir. Ancak zayıf asitler suda kısmen iyonlaşır ve elektriği az iletir. Bu nedenle I ve III. yargılar tüm asitler için kesin değildir.\n2) Kuvvetli ya da zayıf fark etmeksizin tüm asitlerin sulu çözeltileri mavi turnusol kağıdının rengini kırmızıya çevirir (II. yargı kesinlikle doğru)."
+  },
+  {
+    "id": "kim_09_orb_023",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Çay deminin rengi asidik ortamlarda turuncu - sarı, bazik ortamlarda koyu kırmızıdır.\nBardaktaki çaya (çay demi + sıcak su) aşağıdaki maddelerden hangisi eklenirse rengi koyu kırmızı olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Limon",
+      "B) Çamaşır sodası",
+      "C) Sirke",
+      "D) Turşu suyu",
+      "E) Portakal"
+    ],
+    "cevap": "B) Çamaşır sodası",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Soruya göre çay deminin renginin koyu kırmızı olması için ortamın bazik olması gerekir.\n2) Şıkları incelediğimizde limon, sirke, turşu suyu ve portakal asidik özellik gösteren maddelerdir; çayın rengini sarıya/turuncuya çevirirler.\n3) Çamaşır sodası (Na₂CO₃) ise bazik bir tuzdur. Çaya eklendiğinde ortamı bazikleştirir ve rengi koyu kırmızıya çevirir."
+  },
+  {
+    "id": "kim_09_orb_024",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Gül yaprakları asidik ortamda pembe bazik ortamda ise sarı renk alan, doğal bir asit baz indikatörüdür. Yapılan bir deneyde aşağıdaki işlem basamakları gerçekleştiriliyor.\n1. adım: Bir beherde bulunan saf su üzerine gül yaprakları atılıyor ve bir süre karıştırılıyor.\n2. adım: Süzgeç kağıdı ve huni yardımıyla yapraklar süzülüyor.\n3. adım: Süzüntü üzerine limon suyu damlatılıyor.\nBuna göre;\nI. 1. adımda ekstraksiyon işlemi gerçekleştirilmiştir.\nII. 2. adımda fiziksel bir ayırma işlemi yapılmıştır.\nIII. 3. adımda sulu çözelti sarı renk alır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1. adımda gül yapraklarının içindeki doğal indikatör (renk verici) maddenin su yardımıyla çekilip alınması işlemine ekstraksiyon (özütleme) denir (I. yargı doğru).\n2) 2. adımda yapılan süzme işlemi, katı-sıvı heterojen karışımı ayırmaya yarayan fiziksel bir ayırma yöntemidir (II. yargı doğru).\n3) 3. adımda eklenen limon suyu asidiktir. Gül yaprakları asidik ortamda sarı değil, pembe renk alır (III. yargı yanlış)."
+  },
+  {
+    "id": "kim_09_orb_025",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki tepkimelerde su ile etkileşen türlerden hangisi asit özelliği göstermiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) CaO + H₂O ⟶ Ca²⁺ + 2OH⁻",
+      "B) FeCl₃ + 6H₂O ⟶ Fe(OH)₃ + 3Cl⁻ + 3H₃O⁺",
+      "C) Na₂CO₃ + H₂O ⟶ NaHCO₃ + Na⁺ + OH⁻",
+      "D) NaCN + H₂O ⟶ HCN + Na⁺ + OH⁻",
+      "E) CH₃ONa + H₂O ⟶ CH₃OH + Na⁺ + OH⁻"
+    ],
+    "cevap": "B) FeCl₃ + 6H₂O ⟶ Fe(OH)₃ + 3Cl⁻ + 3H₃O⁺",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Suda çözündüğünde veya suyla tepkimeye girdiğinde ortama H⁺ (hidronyum, H₃O⁺) iyonu veren maddeler asidik, OH⁻ (hidroksit) iyonu veren maddeler ise bazik özellik gösterir.\n2) A, C, D ve E şıklarındaki tepkimelerin ürünlerinde OH⁻ iyonu oluştuğu için bu maddeler bazik özellik göstermiştir.\n3) B şıkkında ise FeCl₃ suyla etkileşerek ortama 3H₃O⁺ iyonu vermiştir; dolayısıyla asit özelliği göstermiştir."
+  },
+  {
+    "id": "kim_09_orb_026",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıda bazı kimyasal maddeler ve karşılarında yaygın isimleri verilmiştir.\nBuna göre, hangi kimyasal maddenin karşısındaki yaygın adı yanlış verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) H₂SO₄ - Zaç yağı",
+      "B) HCl - Tuz ruhu",
+      "C) NaOH - Sud kostik",
+      "D) CH₃COOH - Karınca asidi",
+      "E) Mg(OH)₂ - Magnezya sütü"
+    ],
+    "cevap": "D) CH₃COOH - Karınca asidi",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kimyada sık kullanılan bazı bileşiklerin yaygın adlarını hatırlayalım:\n   - H₂SO₄ (sülfürik asit) ⟶ Zaç yağı (Doğru)\n   - HCl (hidroklorik asit) ⟶ Tuz ruhu (Doğru)\n   - NaOH (sodyum hidroksit) ⟶ Sud kostik (Doğru)\n   - Mg(OH)₂ (magnezyum hidroksit) ⟶ Magnezya sütü (Doğru)\n2) CH₃COOH (asetik asit) bileşiğinin yaygın adı \"sirke asidi\"dir. \"Karınca asidi\" ise HCOOH (formik asit) bileşiğinin yaygın adıdır. Bu nedenle D şıkkındaki eşleştirme yanlıştır."
+  },
+  {
+    "id": "kim_09_orb_027",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "H₂SO₄(suda) + Ca(OH)₂ → X(suda) + 2H₂O(s)\nYukarıda verilen tepkime ile ilgili,\nI. Asit-baz tepkimesidir.\nII. X'in formülü CaSO₄'dır.\nIII. Net iyon denklemi H⁺(suda) + OH⁻(suda) → H₂O(s) şeklindedir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) H₂SO₄ (sülfürik asit) bir asit, Ca(OH)₂ (kalsiyum hidroksit) ise bir bazdır. Asit ile baz tepkimeye girip tuz ve su oluşturduğundan bu bir asit-baz (nötralleşme) tepkimesidir (I. yargı doğru).\n2) Tepkimede H₂SO₄'ten gelen SO₄²⁻ iyonu ile Ca(OH)₂'den gelen Ca²⁺ iyonu birleşerek X = CaSO₄ tuzunu oluşturur. Atom sayıları da denktir (II. yargı doğru).\n3) X yani CaSO₄(suda) suda çözünmüş halde iyonlarına ayrışır; bu yüzden Ca²⁺ ve SO₄²⁻ seyirci iyonlardır. Seyirci iyonlar elendiğinde net iyon denklemi H⁺(suda) + OH⁻(suda) → H₂O(s) olur (III. yargı doğru)."
+  },
+  {
+    "id": "kim_09_orb_028",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen asit ve baz çiftlerinden hangilerinin tepkimesi sonucu tam nötrleşme olmaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Asit: 1 mol HCl, Baz: 1 mol NaOH",
+      "B) Asit: 0,5 mol HNO₃, Baz: 0,5 mol KOH",
+      "C) Asit: 1 mol H₂SO₄, Baz: 1 mol NaOH",
+      "D) Asit: 1 mol HCl, Baz: 0,5 mol Ca(OH)₂",
+      "E) Asit: 0,5 mol H₂SO₄, Baz: 0,5 mol Ca(OH)₂"
+    ],
+    "cevap": "C) Asit: 1 mol H₂SO₄, Baz: 1 mol NaOH",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tam nötrleşme gerçekleşmesi için asidin suya verdiği H⁺ iyonu mol sayısı ile bazın verdiği OH⁻ iyonu mol sayısı birbirine eşit olmalıdır: n(H⁺) = n(OH⁻).\n2) Seçenekleri kontrol edelim:\n- A) 1 mol HCl → 1 mol H⁺; 1 mol NaOH → 1 mol OH⁻ (1 = 1, tam nötrleşme olur).\n- B) 0,5 mol HNO₃ → 0,5 mol H⁺; 0,5 mol KOH → 0,5 mol OH⁻ (0,5 = 0,5, tam nötrleşme olur).\n- C) 1 mol H₂SO₄ → 2 mol H⁺; 1 mol NaOH → 1 mol OH⁻ (2 ≠ 1, asit artar ve tam nötrleşme olmaz!).\n- D) 1 mol HCl → 1 mol H⁺; 0,5 mol Ca(OH)₂ → 0,5 × 2 = 1 mol OH⁻ (1 = 1, tam nötrleşme olur).\n- E) 0,5 mol H₂SO₄ → 1 mol H⁺; 0,5 mol Ca(OH)₂ → 1 mol OH⁻ (1 = 1, tam nötrleşme olur)."
+  },
+  {
+    "id": "kim_09_orb_029",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki maddelerden hangisinin sulu çözeltisine nitrik asit çözeltisi eklendiğinde nötralleşme tepkimesi gerçekleşmez?",
+    "gorsel": null,
+    "siklar": [
+      "A) NaOH",
+      "B) CH₃COOH",
+      "C) NH₃",
+      "D) Mg(OH)₂",
+      "E) LiOH"
+    ],
+    "cevap": "B) CH₃COOH",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Nitrik asit (HNO₃) kuvvetli bir asittir. Bir çözeltiye asit eklendiğinde nötralleşme tepkimesi olması için çözeltideki maddenin bazik özellik göstermesi gerekir.\n2) NaOH, Mg(OH)₂, LiOH ve NH₃ bazdır; bu nedenle nitrik asit ile asit-baz tepkimesi verirler.\n3) CH₃COOH (asetik asit) ise zayıf bir asittir. Asit ile asit arasında nötralleşme tepkimesi gerçekleşmez."
+  },
+  {
+    "id": "kim_09_orb_030",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki metal-asit çiftlerinden hangisinin tepkimesi vermesi beklenmez?",
+    "gorsel": null,
+    "siklar": [
+      "A) Metal: Au, Asit: HCl",
+      "B) Metal: Mg, Asit: HNO₃",
+      "C) Metal: Al, Asit: HCl",
+      "D) Metal: Na, Asit: HNO₃",
+      "E) Metal: Ag, Asit: HNO₃"
+    ],
+    "cevap": "A) Metal: Au, Asit: HCl",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Metallerin asitlerle tepkime verme durumu metallerin aktifliğine bağlıdır:\n- Aktif metaller (Na, Mg, Al gibi) tüm asitlerle tepkime verir.\n- Yarı soy metaller (Cu, Ag, Hg) sadece HNO₃ ve derişik H₂SO₄ gibi oksijenli kuvvetli asitlerle tepkime verir (bu yüzden Ag + HNO₃ tepkime verir).\n- Tam soy metaller (Au, Pt) hiçbir tek asitle tepkime vermez (sadece kral suyu karışımıyla tepkime verir).\n2) Au (altın) tam soy metal olduğu için HCl ile tepkime vermesi beklenmez."
+  },
+  {
+    "id": "kim_09_orb_031",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Metallerin asitlerle tepkimeleri ile ilgili,\nI. Na, K, Mg gibi aktif metaller asitler ile H₂ gazı oluşturur.\nII. Cu, Ag, Hg gibi yarı soy metaller HNO₃ ile H₂ gazı oluşturur.\nIII. Au, Pt, Pd gibi tam soy metaller HCl ile tepkime vermezler.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Na, K, Mg gibi hidrojenden aktif metaller asitlerle tepkimeye girerek tuz ve H₂ gazı oluşturur (I. yargı doğru).\n2) Cu, Ag, Hg gibi yarı soy metaller HNO₃ ile tepkimeye girer ancak H₂ gazı değil, NO veya NO₂ gazı açığa çıkarır (II. yargı yanlış).\n3) Au, Pt, Pd gibi tam soy metaller çok pasif olduklarından HCl gibi asitlerle tepkime vermezler (III. yargı doğru).\n4) Bu nedenle I ve III doğrudur."
+  },
+  {
+    "id": "kim_09_orb_032",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "I. Al + 3X → AlCl₃ + 3/2 H₂(g)\nII. Al + 3NaOH → Na₃AlO₃ + 3/2 Y(g)\nAlüminyum metalinin verdiği tepkimeler ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I. tepkimedeki X, HCl'dir.",
+      "B) Al'nin asit ve bazlarla tepkimesinden H₂ gazı açığa çıkar.",
+      "C) II. tepkimede tuz ve su oluşmuştur.",
+      "D) Al metali amfoter özellik gösterir.",
+      "E) NaOH kuvvetli bir bazdır."
+    ],
+    "cevap": "C) II. tepkimede tuz ve su oluşmuştur.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. tepkimede atomların korunumundan 3X içinde 3 tane H ve 3 tane Cl olmalıdır; yani X = HCl'dir (A doğru).\n2) Alüminyum (Al) hem asitlerle (HCl) hem de kuvvetli bazlarla (NaOH) tepkime verebildiği için amfoter metaldir ve bu tepkimelerden H₂ gazı açığa çıkar (B, D ve E doğru).\n3) II. tepkimede atom denkliğine bakıldığında sağ tarafta 3 tane H kaldığı için Y = H₂'dir. Yani II. tepkimede tuz (Na₃AlO₃) ve H₂ gazı oluşmuştur; su (H₂O) oluşmamıştır (C yanlıştır)."
+  },
+  {
+    "id": "kim_09_orb_033",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Asitlerle ilgili,\nI. Zayıf bir asit olan HF, cam şişede saklanamaz.\nII. Asitler mermer yüzeyleri aşındırır.\nIII. Tüm asitler metal kaplarda saklanır.\nyukarıdaki ifadelerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Hidroflorik asit (HF) zayıf bir asit olmasına rağmen cama (SiO₂) etki edip camı aşındırır; bu yüzden cam şişede değil plastik kaplarda saklanır (I. ifade doğru).\n2) Mermerin yapısında bazik özellikli kalsiyum karbonat (CaCO₃) bulunur. Asitler karbonatlı bileşiklerle tepkimeye girerek CO₂ gazı çıkarır ve mermeri aşındırır (II. ifade doğru).\n3) Asitler aktif metallerle tepkimeye girip onları aşındırdığı ve H₂ gazı oluşturduğu için tüm asitler metal kaplarda saklanamaz (III. ifade yanlış)."
+  },
+  {
+    "id": "kim_09_orb_034",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Sülfürik asit ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Zaç yağı olarak bilinir.",
+      "B) Formülü H₂SO₄'tür.",
+      "C) Cilde zarar veren bir asit değildir.",
+      "D) Nem çekici (higroskopik) özellik gösterir.",
+      "E) Sulu çözeltisi elektrolittir."
+    ],
+    "cevap": "C) Cilde zarar veren bir asit değildir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sülfürik asidin formülü H₂SO₄, yaygın (geleneksel) adı ise zaç yağıdır (A ve B doğru).\n2) Nem çekici (higroskopik) özelliğe sahip çok kuvvetli ve aşındırıcı bir asittir; su çözeltisi iyon içerdiği için elektriği iletir (elektrolittir) (D ve E doğru).\n3) Kuvvetli ve nem çekici yapısı nedeniyle cilde temas ettiğinde çok ciddi yanıklara ve doku tahribatına yol açar; dolayısıyla C şıkkındaki ifade yanlıştır."
+  },
+  {
+    "id": "kim_09_orb_035",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "İnsan stres altındayken mide aşırı asit salgılar. Bu da mide ağrısına ve yanmasına neden olur.\nMide ağrısını azaltmak için aşağıdaki maddelerden hangisi en uygundur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Portakal",
+      "B) Gazlı içecek",
+      "C) Turşu",
+      "D) Domates suyu",
+      "E) Magnezya sütü"
+    ],
+    "cevap": "E) Magnezya sütü",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mide öz suyundaki aşırı asidi (HCl) gidermek ve nötralleştirmek için bazik özellikli bir madde kullanılmalıdır.\n2) Portakal, gazlı içecek, turşu ve domates suyu asidik maddelerdir; tüketildiklerinde midedeki asitliği daha da artırırlar.\n3) Magnezya sütü (magnezyum hidroksit, Mg(OH)₂) bazik özelliktedir; mide asidini nötralleştirerek ağrı ve yanmayı azaltır."
+  },
+  {
+    "id": "kim_09_orb_036",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Sodyum hidroksit (NaOH) ile ilgili;\nI. Sabun üretiminde kullanılır.\nII. Ticari adı potas kostiktir.\nIII. Sulu çözeltisi bazik özellik gösterir.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sodyum hidroksit (NaOH) yağlarla tepkimeye girerek beyaz (katı) sabun üretiminde kullanılır (I. yargı doğru).\n2) NaOH'in ticari (yaygın) adı \"sud kostik\"tir. \"Potas kostik\" ise potasyum hidroksitin (KOH) ticari adıdır (II. yargı yanlış).\n3) NaOH kuvvetli bir baz olduğu için sulu çözeltisi bazik özellik gösterir (III. yargı doğru).\n4) Soruda yanlış olan yargı sorulduğu için cevap Yalnız II'dir."
+  },
+  {
+    "id": "kim_09_orb_037",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Tuzlar ile ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Oda sıcaklığında katı halde bulunurlar.",
+      "B) İyonik bağlı bileşiklerdir.",
+      "C) Kristal yapıdadırlar.",
+      "D) Katı halde elektriği iletirler.",
+      "E) Sert ve kırılgandırlar."
+    ],
+    "cevap": "D) Katı halde elektriği iletirler.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tuzlar, katyon ve anyonların elektrostatik çekimle bir araya geldiği iyonik bağlı bileşiklerdir.\n2) Oda sıcaklığında düzenli kristal örgü yapısında katı halde bulunurlar, sert ve kırılgandırlar.\n3) Elektrik iletkenliği için serbest hareket eden yüklü tanecikler gerekir. Tuzların katı halinde iyonlar sabit konumda titreşir, hareket edemez; bu nedenle katı halde elektriği iletmezler (ancak erimiş halde veya sulu çözeltilerinde iletirler)."
+  },
+  {
+    "id": "kim_09_orb_038",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki tepkimelerden hangisinin sonucunda tuz elde edilmemiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) HCl + NaOH → NaCl + H₂O",
+      "B) K + ½ Br₂ → KBr",
+      "C) CO₂ + NaOH → NaHCO₃",
+      "D) CO₂ + Na₂O → Na₂CO₃",
+      "E) CO₂ + H₂O → H₂CO₃"
+    ],
+    "cevap": "E) CO₂ + H₂O → H₂CO₃",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A şıkkında asit (HCl) ile baz (NaOH) tepkimeye girerek NaCl tuzunu oluşturur.\n2) B şıkkında aktif metal (K) ile ametal (Br₂) tepkimesinden iyonik KBr tuzu oluşur.\n3) C ve D şıklarında asidik oksit (CO₂), baz (NaOH) veya bazik oksit (Na₂O) ile tepkimeye girerek NaHCO₃ ve Na₂CO₃ tuzlarını oluşturur.\n4) E şıkkında ise asidik oksit olan CO₂ su ile birleşerek karbonik asit (H₂CO₃) oluşturur; oluşan ürün bir tuz değil asittir."
+  },
+  {
+    "id": "kim_09_orb_039",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "I. NH₄Cl\nII. NaCl\nIII. NaCN\nYukarıdaki tuzların 25 °C'da sulu çözeltilerinin pH'ları arasındaki ilişki aşağıdakilerden hangisinde doğru olarak verilmiştir?\n(NH₃: Zayıf baz, HCN: Zayıf asit, NaOH: Kuvvetli baz, HCl: Kuvvetli asit)",
+    "gorsel": null,
+    "siklar": [
+      "A) I < II < III",
+      "B) III < II < I",
+      "C) II < III < I",
+      "D) III < I < II",
+      "E) I < III < II"
+    ],
+    "cevap": "A) I < II < III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir tuzun asidik, bazik veya nötr oluşu kendisini oluşturan asit ve bazın kuvvetine bağlıdır.\n2) I. NH₄Cl: Zayıf baz (NH₃) ve kuvvetli asit (HCl) tuzudur; kuvvetli olan asidin özelliğini gösterir, yani asidiktir (25 °C'ta pH < 7).\n3) II. NaCl: Kuvvetli baz (NaOH) ve kuvvetli asit (HCl) tuzudur; nötr özellik gösterir (25 °C'ta pH = 7).\n4) III. NaCN: Kuvvetli baz (NaOH) ve zayıf asit (HCN) tuzudur; bazik özellik gösterir (25 °C'ta pH > 7).\n5) Bu durumda pH sıralaması I < II < III olur."
+  },
+  {
+    "id": "kim_09_orb_040",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "NH₄Cl bileşiğiyle ilgili;\nI. Yaygın adı nişadırdır.\nII. Sulu çözeltisi asidik özellik gösterir.\nIII. Suda iyi çözünür.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) NH₄Cl (amonyum klorür) bileşiğinin yaygın adı nişadırdır. (I doğru)\n2) Zayıf baz olan NH₃ ile kuvvetli asit olan HCl'nin tepkimesinden oluştuğu için asidik bir tuzdur ve sulu çözeltisi asidik özellik gösterir. (II doğru)\n3) Amonyum (NH₄⁺) içeren iyonik tuzlar suda iyi çözünür. (III doğru)"
+  },
+  {
+    "id": "kim_09_orb_041",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Kimyasal formülü Na₂CO₃·10H₂O olan bileşikle ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Halk arasında çamaşır sodası olarak bilinir.",
+      "B) 10 mol kristal su içerir.",
+      "C) Bazik bir tuzdur.",
+      "D) Sudaki çözünürlüğü düşüktür.",
+      "E) Susuz haline soda külü denir."
+    ],
+    "cevap": "D) Sudaki çözünürlüğü düşüktür.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Na₂CO₃·10H₂O (sodyum karbonat dekahidrat), halk arasında çamaşır sodası olarak bilinir ve 1 molünde 10 mol kristal suyu içerir.\n2) Susuz hali olan Na₂CO₃'a soda külü denir.\n3) Kuvvetli baz (NaOH) ve zayıf asit (H₂CO₃) kökenli olduğu için bazik bir tuzdur.\n4) Sodyum tuzları suda çok iyi çözünür; dolayısıyla sudaki çözünürlüğünün düşük olduğu bilgisi yanlıştır."
+  },
+  {
+    "id": "kim_09_orb_042",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Yaygın adı güherçile olan ve kara barut üretiminde kullanılan bileşik aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) NaCl",
+      "B) KNO₃",
+      "C) NH₄Cl",
+      "D) CaCO₃",
+      "E) CaSO₄"
+    ],
+    "cevap": "B) KNO₃",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Potasyum nitrat (KNO₃) tuzunun yaygın adı güherçiledir ve geleneksel olarak kara barut, gübre ve havai fişek yapımında kullanılır.\n2) Diğer seçeneklerdeki tuzların yaygın adları: NaCl (sofra tuzu), NH₄Cl (nişadır), CaCO₃ (kireç taşı), CaSO₄ (alçı taşı)."
+  },
+  {
+    "id": "kim_09_orb_043",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Yemek sodası olarak da bilinen ve kek yapımında kullanılan kabartma tozunun ana bileşeni olan madde aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Na₂CO₃",
+      "B) CaCO₃",
+      "C) NaHCO₃",
+      "D) CaSO₄",
+      "E) KNO₃"
+    ],
+    "cevap": "C) NaHCO₃",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sodyum bikarbonat (NaHCO₃), yaygın olarak yemek sodası olarak bilinir.\n2) Isıtıldığında veya asitlerle tepkimeye girdiğinde CO₂ gazı açığa çıkardığı için kek ve hamur işlerinde kullanılan kabartma tozunun ana bileşenidir.\n3) Na₂CO₃ ise yemek sodası değil çamaşır sodasıdır."
+  },
+  {
+    "id": "kim_09_orb_044",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki tuzlardan hangisinin sulu çözeltisi asidik özellik gösterir?",
+    "gorsel": null,
+    "siklar": [
+      "A) NH₄Cl",
+      "B) CaCO₃",
+      "C) KBr",
+      "D) Na₂CO₃",
+      "E) NaCl"
+    ],
+    "cevap": "A) NH₄Cl",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) NH₄Cl, zayıf baz (NH₃) ve kuvvetli asit (HCl) tepkimesinden oluşan bir tuzdur; bu nedenle sulu çözeltisi asidik özellik gösterir.\n2) CaCO₃ ve Na₂CO₃ bazik tuzlardır; KBr ve NaCl ise kuvvetli asit ve kuvvetli bazdan oluştukları için nötr tuzlardır."
+  },
+  {
+    "id": "kim_09_orb_045",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Aşağıda bazı tuzların yaygın isimleri ve karşılarında kimyasal formülleri verilmiştir.\nHangi tuzun isminin karşısında verilen kimyasal formülü yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yemek sodası - Na₂CO₃",
+      "B) Nişadır - NH₄Cl",
+      "C) Güherçile - KNO₃",
+      "D) Sofra tuzu - NaCl",
+      "E) Kireç taşı - CaCO₃"
+    ],
+    "cevap": "A) Yemek sodası - Na₂CO₃",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yemek sodasının kimyasal adı sodyum bikarbonat, formülü ise NaHCO₃'tür.\n2) Na₂CO₃ formülü yemek sodasına değil çamaşır sodasına (soda külü) aittir.\n3) Nişadır (NH₄Cl), güherçile (KNO₃), sofra tuzu (NaCl) ve kireç taşı (CaCO₃) eşleştirmeleri doğrudur."
+  },
+  {
+    "id": "kim_09_orb_046",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "HCl kuvvetli asit, NaOH kuvvetli baz, CH₃COOH zayıf asit, NH₃ zayıf bazdır.\nCH₃COONa, NaCl ve NH₄Cl tuzlarının sınıflandırılması aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) CH₃COONa: Nötr, NaCl: Bazik, NH₄Cl: Asidik",
+      "B) CH₃COONa: Bazik, NaCl: Nötr, NH₄Cl: Asidik",
+      "C) CH₃COONa: Nötr, NaCl: Asidik, NH₄Cl: Bazik",
+      "D) CH₃COONa: Asidik, NaCl: Nötr, NH₄Cl: Bazik",
+      "E) CH₃COONa: Bazik, NaCl: Asidik, NH₄Cl: Nötr"
+    ],
+    "cevap": "B) CH₃COONa: Bazik, NaCl: Nötr, NH₄Cl: Asidik",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) CH₃COONa: Zayıf asit (CH₃COOH) ve kuvvetli baz (NaOH) tuzudur → Bazik tuz.\n2) NaCl: Kuvvetli asit (HCl) ve kuvvetli baz (NaOH) tuzudur → Nötr tuz.\n3) NH₄Cl: Zayıf baz (NH₃) ve kuvvetli asit (HCl) tuzudur → Asidik tuz.\n4) Doğru sıralama B şıkkındadır."
+  },
+  {
+    "id": "kim_09_orb_047",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "KNO₃(k) → K⁺(suda) + NO₃⁻(suda)\nKNO₃ tuzunun sudaki iyonlaşma denklemi verilmiştir.\nBuna göre, oluşan çözeltiyle ilgili, aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) KNO₃ suda çözündüğünde K⁺ ve NO₃⁻ iyonlarını oluşturur.",
+      "B) Fiziksel bir olaydır.",
+      "C) H⁺ ve OH⁻ iyonu içermez.",
+      "D) pH değeri 7'dir.",
+      "E) Nötral bir çözeltidir."
+    ],
+    "cevap": "C) H⁺ ve OH⁻ iyonu içermez.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İyonik bir katı olan KNO₃ (potasyum nitrat) suda çözündüğünde K⁺ ve NO₃⁻ iyonlarına ayrışır. Çözünme olayı kimyasal yapıyı değiştirmediği için fizikseldir.\n2) KNO₃, kuvvetli baz (KOH) ile kuvvetli asidin (HNO₃) tepkimesinden oluşan nötr bir tuzdur; dolayısıyla 25 °C'de sulu çözeltisinin pH değeri 7'dir ve çözelti nötraldir.\n3) Bütün sulu çözeltilerde su molekülleri çok az da olsa iyonlaştığı (H₂O ⇌ H⁺ + OH⁻) için ortamda mutlaka H⁺ ve OH⁻ iyonları bulunur. Nötral çözeltide bu iki iyonun derişimi birbirine eşittir; yani hiç bulunmaması söz konusu değildir. Bu nedenle C şıkkı yanlıştır."
+  },
+  {
+    "id": "kim_09_orb_048",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "NaOH + HNO₃ → X + H₂O\nYukarıdaki tepkime sonucu oluşan X tuzuyla ilgili;\nI. Formülü NaNO₃'tür.\nII. Kimyasal adı, sodyum nitrattır.\nIII. Asidik özellik gösterir.\nyargılarından hangileri doğrudur?\n(NaOH kuvvetli baz, HNO₃ ise kuvvetli asittir.)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Asit-baz nötralleşme tepkimesinde bazın katyonu (Na⁺) ile asidin anyonu (NO₃⁻) birleşerek tuzu oluşturur: NaOH + HNO₃ → NaNO₃ + H₂O. Dolayısıyla X tuzunun formülü NaNO₃'tür (I doğru).\n2) Na⁺ iyonu sodyum, NO₃⁻ kökü ise nitrat olarak okunduğu için tuzun kimyasal adı sodyum nitrattır (II doğru).\n3) Kuvvetli bir baz (NaOH) ile kuvvetli bir asidin (HNO₃) tepkimesinden oluşan tuzlar nötr özellik gösterir; asidik özellik göstermez (III yanlış).\n4) Doğru yargılar I ve II'dir."
+  },
+  {
+    "id": "kim_09_orb_049",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "İnsan vücudundaki elektrolit dengeyi sağlayan ve serumlarda izotonik çözelti olarak kullanılan tuz aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Na₂SO₄",
+      "B) CaCO₃",
+      "C) NaCl",
+      "D) Na₂CO₃",
+      "E) NaHCO₃"
+    ],
+    "cevap": "C) NaCl",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sodyum klorür (NaCl, yemek tuzu), insan vücudunda sıvı ve elektrolit dengesinin korunmasında temel rol oynar.\n2) Tıpta serum fizyolojik (izotonik çözelti) olarak kütlece %0,9'luk NaCl sulu çözeltisi kullanılır.\n3) Bu nedenle doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_09_orb_050",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Na₂CO₃ tuzunun suda çözünmesiyle oluşan çözelti ile ilgili,\nI. Oluşan katyonların mol sayısı anyonların mol sayısına eşittir.\nII. Elektrik akımını iletir.\nIII. pH'ı 7'den büyüktür.\nyukarıda verilenlerden hangileri yanlıştır?\n(NaOH, Kuvvetli baz, H₂CO₃, zayıf asittir)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) Yalnız II",
+      "D) Yalnız III",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Na₂CO₃ tuzunun suda iyonlaşma denklemi: Na₂CO₃(k) → 2Na⁺(suda) + CO₃²⁻(suda) şeklindedir. 1 mol Na₂CO₃ çözündüğünde 2 mol Na⁺ katyonu ve 1 mol CO₃²⁻ anyonu oluşur; yani katyon ve anyon mol sayıları eşit değildir (I yanlış).\n2) Çözeltide serbest hareket edebilen Na⁺ ve CO₃²⁻ iyonları bulunduğu için çözelti elektrik akımını iletir (II doğru).\n3) Na₂CO₃, kuvvetli baz (NaOH) ile zayıf asit (H₂CO₃) tepkimesinden oluşan bazik bir tuzdur; bu nedenle sulu çözeltisinin pH değeri 7'den büyüktür (III doğru).\n4) Yanlış olan yargı yalnız I'dir."
+  },
+  {
+    "id": "kim_09_orb_051",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki tuzlardan hangisinin sulu çözeltisi nötr değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) NaCl",
+      "B) KNO₃",
+      "C) NH₄Cl",
+      "D) KCl",
+      "E) NaNO₃"
+    ],
+    "cevap": "C) NH₄Cl",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir tuzun asidik, bazik veya nötr olduğunu anlamak için kendisini oluşturan asit ve bazın kuvvetine bakılır.\n2) NaCl (NaOH + HCl), KNO₃ (KOH + HNO₃), KCl (KOH + HCl) ve NaNO₃ (NaOH + HNO₃) tuzları kuvvetli baz ve kuvvetli asitlerden oluştuğu için sulu çözeltileri nötrdür.\n3) NH₄Cl (amonyum klorür) ise zayıf bir baz olan NH₃ ile kuvvetli bir asit olan HCl'nin tepkimesinden oluşur. Kuvvetli olan asit özelliği baskın geleceği için NH₄Cl sulu çözeltisi asidiktir, yani nötr değildir."
+  },
+  {
+    "id": "kim_09_orb_052",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki tuzlardan hangisi yanlış adlandırılmıştır? (Tuzun formülü — Tuzun adı)",
+    "gorsel": null,
+    "siklar": [
+      "A) NH₄Cl — Amonyum klorür",
+      "B) CH₃COONa — Sodyum asetat",
+      "C) NaHSO₄ — Sodyum sülfat",
+      "D) Al₂(SO₄)₃ — Alüminyum sülfat",
+      "E) FeCl₃ — Demir-III-klorür"
+    ],
+    "cevap": "C) NaHSO₄ — Sodyum sülfat",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tuzlar adlandırılırken önce katyonun adı, sonra anyonun adı söylenir.\n2) NH₄⁺ (amonyum) ve Cl⁻ (klorür) → Amonyum klorür (doğru). CH₃COO⁻ (asetat) ve Na⁺ (sodyum) → Sodyum asetat (doğru). Al³⁺ (alüminyum) ve SO₄²⁻ (sülfat) → Alüminyum sülfat (doğru). Fe³⁺ (demir(III)) ve Cl⁻ (klorür) → Demir-III-klorür (doğru).\n3) C şıkkındaki NaHSO₄ bileşiğinde anyon SO₄²⁻ (sülfat) değil, HSO₄⁻ (bisülfat / hidrojen sülfat) iyonudur. Bu nedenle doğru adı \"sodyum bisülfat\" olmalıdır; \"sodyum sülfat\" ise Na₂SO₄ formülüne aittir."
+  },
+  {
+    "id": "kim_09_orb_053",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "C₆H₅COOH + NaOH → C₆H₅COONa + H₂O\nBenzoik asit (C₆H₅COOH) ve sodyum hidroksitin (NaOH) tepkimesi sonucu oluşan C₆H₅COONa tuzuyla ilgili;\nI. Sodyum benzoat şeklinde adlandırılır.\nII. Bazik özellik gösteren bir tuzdur.\nIII. Sulu çözeltisi elektrolittir.\nyargılarından hangileri doğrudur?\n(NaOH kuvvetli baz, C₆H₅COOH zayıf asittir)",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) Yalnız I"
+    ],
+    "cevap": "A) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Benzoik asidin tuzu olan C₆H₅COONa bileşiğinde katyon Na⁺ (sodyum), anyon C₆H₅COO⁻ (benzoat) iyonudur; dolayısıyla tuzun adı sodyum benzoat olur (I doğru).\n2) Kuvvetli baz (NaOH) ile zayıf asit (C₆H₅COOH) tepkimesinden oluştuğu için bazın karakteri baskın gelir ve tuz bazik özellik gösterir (II doğru).\n3) Tuzlar iyonik bileşiklerdir ve suda iyonlarına ayrışarak çözündükleri için sulu çözeltileri elektrik akımını iletir, yani elektrolittir (III doğru).\n4) Üç yargı da doğrudur."
+  },
+  {
+    "id": "kim_09_orb_054",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Amonyum klorür (NH₄Cl) tuzunun suda çözünme denklemi aşağıdaki gibidir.\nNH₄Cl + H₂O → NH₃ + H₃O⁺ + Cl⁻\nBuna göre, oluşan çözeltiyle ilgili;\nI. Asit özelliği gösterir.\nII. Elektriği iletmez.\nIII. Bazik özellik gösterir.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen denklemde çözeltide H₃O⁺ (hidronyum) iyonu oluştuğu görülmektedir. H₃O⁺ iyonu ortama asidik özellik kazandırır (I doğru, III yanlış).\n2) Çözeltide H₃O⁺ ve Cl⁻ gibi serbest hareket edebilen iyonlar bulunduğu için çözelti elektriği iletir; \"iletmez\" ifadesi yanlıştır (II yanlış).\n3) Soruda yanlış olan yargılar istendiği için cevap II ve III'tür."
+  },
+  {
+    "id": "kim_09_orb_055",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "H₂CO₃ + Ca(OH)₂ →\nYukarıdaki asit-baz tepkimesinin sonucunda oluşan tuzun yaygın adı aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kireç taşı",
+      "B) Alçı taşı",
+      "C) Yemek sodası",
+      "D) Güherçile",
+      "E) Nişadır"
+    ],
+    "cevap": "A) Kireç taşı",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Karbonik asit (H₂CO₃) ile kalsiyum hidroksitin (Ca(OH)₂) tepkimesinden kalsiyum karbonat tuzu ve su oluşur: H₂CO₃ + Ca(OH)₂ → CaCO₃ + 2H₂O.\n2) CaCO₃ tuzunun sistematik adı kalsiyum karbonat, yaygın (geleneksel) adı ise kireç taşıdır.\n3) Diğer şıklardaki yaygın adların formülleri: Alçı taşı (CaSO₄·2H₂O), Yemek sodası (NaHCO₃), Güherçile (KNO₃), Nişadır (NH₄Cl)."
+  },
+  {
+    "id": "kim_09_orb_056",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "C₆H₅COOH : zayıf asit\nNH₃ : zayıf baz\nHNO₃ : kuvvetli asit\nNaOH : kuvvetli baz\nYukarıda özellikleri verilen asit ve bazların tepkimesinden oluşan;\nI. C₆H₅COONa\nII. NH₄NO₃\nIII. NaNO₃\ntuzların sulu çözeltilerinin pH'ları arasındaki ilişki aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I > II > III",
+      "B) I > III > II",
+      "C) II > III > I",
+      "D) III > II > I",
+      "E) II > I > III"
+    ],
+    "cevap": "B) I > III > II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. C₆H₅COONa: Zayıf asit (C₆H₅COOH) + kuvvetli baz (NaOH) tepkimesinden oluştuğu için bazik tuzdur ve 25 °C'de pH > 7'dir.\n2) II. NH₄NO₃: Zayıf baz (NH₃) + kuvvetli asit (HNO₃) tepkimesinden oluştuğu için asidik tuzdur ve 25 °C'de pH < 7'dir.\n3) III. NaNO₃: Kuvvetli baz (NaOH) + kuvvetli asit (HNO₃) tepkimesinden oluştuğu için nötr tuzdur ve 25 °C'de pH = 7'dir.\n4) Bu değerlere göre çözeltilerin pH sıralaması Bazik (I) > Nötr (III) > Asidik (II), yani I > III > II şeklindedir."
+  },
+  {
+    "id": "kim_09_orb_057",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Madde — Sulu Çözeltisinin Özelliği:\nI. NaNO₃ — Nötr\nII. NH₄Cl — Asidik\nIII. Na₂CO₃ — Bazik\n\nYukarıdaki tuzlardan hangilerinin sulu çözeltilerinin özelliği doğru olarak verilmiştir?\n(NaOH kuvvetli baz, HNO₃ ve HCl kuvvetli asit, NH₃ zayıf baz, H₂CO₃ zayıf asit)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir tuzun asidik, bazik veya nötr özellik göstermesi, kendisini oluşturan asit ve bazın kuvvetine bağlıdır.\n2) I. NaNO₃ tuzu, kuvvetli baz (NaOH) ile kuvvetli asidin (HNO₃) tepkimesinden oluştuğu için nötr tuzdur. Doğrudur.\n3) II. NH₄Cl tuzu, zayıf baz (NH₃) ile kuvvetli asidin (HCl) tepkimesinden oluştuğu için asidik tuzdur. Doğrudur.\n4) III. Na₂CO₃ tuzu, kuvvetli baz (NaOH) ile zayıf asidin (H₂CO₃) tepkimesinden oluştuğu için bazik tuzdur. Doğrudur."
+  },
+  {
+    "id": "kim_09_orb_058",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "I. CO₂ + NaOH →\nII. Na₂O + HCl →\nIII. CO₂ + Na₂O →\n\nYukarıdaki tepkimelerden hangilerinde tuz oluşur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) II ve III",
+      "C) I ve III",
+      "D) I ve II",
+      "E) Yalnız I"
+    ],
+    "cevap": "A) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ametallerin oksijence zengin oksitleri (CO₂) asidik oksit, metallerin oksitleri (Na₂O) ise bazik oksit özelliği gösterir.\n2) I. Asidik oksit (CO₂) ile baz (NaOH) tepkimeye girerek Na₂CO₃ tuzu ve H₂O oluşturur.\n3) II. Bazik oksit (Na₂O) ile asit (HCl) tepkimeye girerek NaCl tuzu ve H₂O oluşturur.\n4) III. Asidik oksit (CO₂) ile bazik oksit (Na₂O) birleşerek doğrudan Na₂CO₃ tuzunu oluşturur. Üç tepkimede de tuz oluşur."
+  },
+  {
+    "id": "kim_09_orb_059",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Saf suya oda sıcaklığında bir miktar Na₂CO₃ katısı ekleniyor ve çözülüyor.\n\nOluşan çözeltiyle ilgili;\nI. Asidik özellik gösterir.\nII. Elektriği iletir.\nIII. pH > 7'dir.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Na₂CO₃, kuvvetli bir baz (NaOH) ile zayıf bir asidin (H₂CO₃) tepkimesinden oluşan bazik bir tuzdur.\n2) Sulu çözeltisi bazik özellik gösterdiğinden oda sıcaklığında pH > 7'dir; bu nedenle I. yargı yanlış, III. yargı doğrudur.\n3) Tuzlar suda Na⁺ ve CO₃²⁻ iyonlarına ayrışarak çözündüğü için çözelti elektrik akımını iletir (II. yargı doğrudur). Yanlış olan yalnız I'dir."
+  },
+  {
+    "id": "kim_09_orb_060",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "I. Pencere camı yapımında\nII. Suların sertliğinin giderilmesinde\nIII. Temizlik maddesi olarak evlerde\n\nYukarıda bazı kullanım alanları verilen bileşiğin yaygın bilinen adı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sofra tuzu",
+      "B) Nişadır",
+      "C) Çamaşır sodası",
+      "D) Güherçile",
+      "E) Alçıtaşı"
+    ],
+    "cevap": "C) Çamaşır sodası",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sodyum karbonat (Na₂CO₃) bileşiğinin yaygın adı çamaşır sodasıdır.\n2) Çamaşır sodası; cam üretiminde, sert sulardaki Ca²⁺ ve Mg²⁺ iyonlarını çöktürerek suyun yumuşatılmasında ve evlerde temizlik maddesi olarak kullanılır.\n3) Diğer seçenekler: Sofra tuzu (NaCl), Nişadır (NH₄Cl), Güherçile (KNO₃) ve Alçıtaşı (CaSO₄·2H₂O) farklı kullanım alanlarına sahiptir."
+  },
+  {
+    "id": "kim_09_orb_061",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Oda koşullarında formülleri ve sulu çözeltilerinin pH değerleri verilen tuzlar:\n• Na₂CO₃ : pH > 7\n• NH₄Cl : pH < 7\n• NaCl : pH = 7\n\nBu tuzlar ile ilgili;\nI. NH₄Cl tuzunun sulu çözeltisi asidik özellik gösterir.\nII. Na₂CO₃ tuzu bazlar ile tepkime verir.\nIII. NaCl tuzu suya atıldığında Na⁺ ve Cl⁻ şeklinde iyonlaşır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Oda koşullarında pH < 7 olması çözeltinin asidik olduğunu gösterir; bu nedenle NH₄Cl sulu çözeltisi asidiktir (I. yargı doğrudur).\n2) Na₂CO₃ çözeltisi pH > 7 olduğundan bazik bir tuzdur; bazik tuzlar bazlarla değil, asitlerle tepkime verir (II. yargı yanlıştır).\n3) İyonik bir bileşik olan NaCl suya atıldığında Na⁺ ve Cl⁻ iyonlarına ayrışır (III. yargı doğrudur)."
+  },
+  {
+    "id": "kim_09_orb_062",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "CaCO₃ bileşiğiyle ilgili olarak;\nI. Sistematik adı kalsiyum karbonattır.\nII. Yerleşik adı kireç taşıdır.\nIII. Asitlerle tepkimesinden CO₂ gazı oluşur.\nbilgilerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) CaCO₃ bileşiğinin sistematik (IUPAC) adı kalsiyum karbonat, yaygın (yerleşik) adı ise kireç taşıdır; bu nedenle I ve II doğrudur.\n2) Karbonat (CO₃²⁻) içeren tuzlar asitlerle tepkimeye girdiğinde tuz, su ve karbondioksit (CO₂) gazı açığa çıkar (örneğin CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂). III. yargı da doğrudur."
+  },
+  {
+    "id": "kim_09_orb_063",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "I. Sulu çözeltileri elektriği iletir.\nII. Oda sıcaklığında katı haldedirler.\nIII. Kristal yapıdadırlar.\n\nTuzlarla ilgili yukarıda verilen bilgilerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tuzlar iyonik yapılı bileşiklerdir ve suda iyonlarına ayrışarak çözündükleri için sulu çözeltileri elektriği iletir (I. yargı doğrudur).\n2) İyonlar arasındaki elektrostatik çekim kuvvetleri çok güçlü olduğundan erime noktaları yüksektir ve oda sıcaklığında katı haldedirler (II. yargı doğrudur).\n3) Katyon ve anyonların düzenli iyonik örgü oluşturması nedeniyle kristal yapıdadırlar (III. yargı doğrudur)."
+  },
+  {
+    "id": "kim_09_orb_064",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "NH₃(g) + HCl(g) → NH₄Cl(k)\n\nYukarıdaki tepkimeyle ilgili;\nI. Asit - baz tepkimesidir.\nII. NH₄Cl tuzu asidik bir tuzdur.\nIII. NH₄Cl tuzu suda çok iyi çözünür.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) NH₃ baz, HCl ise asit özellik gösterir; bu nedenle tepkime bir asit-baz tepkimesidir (I. yargı doğrudur).\n2) NH₄Cl; zayıf baz (NH₃) ile kuvvetli asit (HCl) tepkimesinden oluştuğu için asidik bir tuzdur (II. yargı doğrudur).\n3) Amonyum (NH₄⁺) ve klorür (Cl⁻) içeren tuzlar suda çok iyi çözünür (III. yargı doğrudur)."
+  },
+  {
+    "id": "kim_09_orb_065",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "HCOOH, zayıf asit\nNaOH, kuvvetli baz\n\nYukarıda verilen bilgilere göre;\nI. HCOONa tuzu bazik bir tuzdur.\nII. NaOH suda çok iyi çözünür.\nIII. HCOOH suda tamamen iyonlarına ayrışır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Zayıf asit (HCOOH) ile kuvvetli bazın (NaOH) tepkimesinden oluşan HCOONa tuzu, kuvvetli olan bazın özelliğini taşır ve bazik bir tuzdur (I. yargı doğrudur).\n2) NaOH kuvvetli bir bazdır ve suda çok iyi çözünerek tamamen iyonlaşır (II. yargı doğrudur).\n3) HCOOH zayıf bir asit olduğu için suda tamamen değil, kısmen iyonlarına ayrışır (III. yargı yanlıştır)."
+  },
+  {
+    "id": "kim_09_orb_066",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Aşağıda bazı asit ve bazlar ile adları verilmiştir.\nBuna göre, hangi maddenin adlandırılması yanlış yapılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) NaOH - Sodyum hidroksit",
+      "B) HNO₃ - Nitrik Asit",
+      "C) CH₃COOH - Asetik asit",
+      "D) NH₃ - Amonyak",
+      "E) KOH - Kalsiyum hidroksit"
+    ],
+    "cevap": "E) KOH - Kalsiyum hidroksit",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bazların sistematik adlandırılmasında katyon adı ve ardından \"hidroksit\" kelimesi söylenir.\n2) NaOH sodyum hidroksit, HNO₃ nitrik asit (kezzap), CH₃COOH asetik asit (sirke asidi) ve NH₃ amonyaktır.\n3) KOH bileşiğindeki K sembolü potasyum elementine aittir; bu nedenle KOH'ın adı potasyum hidroksit olmalıdır. Kalsiyum hidroksitin formülü ise Ca(OH)₂'dir."
+  },
+  {
+    "id": "kim_09_orb_067",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "NaOH, CO₂, NaCl, H₂SO₄, CH₃NH₂, MgO, Ca(OH)₂, N₂O₅\nYukarıda verilen maddelerden kaç tanesinin sulu çözeltisi asidik özellik gösterir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5",
+      "E) 6"
+    ],
+    "cevap": "B) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Asitler ve oksijence zengin ametal oksitler (asidik oksitler) suda çözündüğünde asidik çözelti oluşturur.\n2) H₂SO₄ doğrudan kuvvetli bir asittir. CO₂ ve N₂O₅ ise oksijen sayısı ametal sayısından fazla olan asidik oksitlerdir ve suyla tepkimeye girerek asit oluştururlar.\n3) NaOH ve Ca(OH)₂ kuvvetli baz, CH₃NH₂ (metilamin) zayıf organik baz, MgO ise metal oksit olduğu için bazik özellik gösterir. NaCl ise kuvvetli asit (HCl) ve kuvvetli bazdan (NaOH) oluşan nötr bir tuzdur.\n4) Bu durumda asidik çözelti oluşturan maddeler CO₂, H₂SO₄ ve N₂O₅ olmak üzere 3 tanedir."
+  },
+  {
+    "id": "kim_09_orb_068",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Asitler ve bazlar insan derisindeki (cildindeki) suyu çekerek cilt yanıklarına neden olurlar.\nAşağıdaki asit ya da bazlardan hangisinin cilde vereceği zarar diğerlerine göre en azdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Hidroklorik asit",
+      "B) Potas kostik",
+      "C) Nitrik asit",
+      "D) Sülfürik asit",
+      "E) Tartarik asit"
+    ],
+    "cevap": "E) Tartarik asit",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kuvvetli asitler ve kuvvetli bazlar yüksek tahriş edici, yakıcı ve aşındırıcı etkiye sahiptir.\n2) Hidroklorik asit (HCl), nitrik asit (HNO₃) ve sülfürik asit (H₂SO₄) kuvvetli mineral asitler; potas kostik (KOH) ise kuvvetli bir bazdır. Özellikle sülfürik asit güçlü nem çekici özelliğiyle ciddi cilt yanıklarına yol açar.\n3) Tartarik asit ise üzüm gibi meyvelerde doğal olarak bulunan zayıf bir organik asittir; bu nedenle cilde vereceği zarar diğerlerine göre en azdır."
+  },
+  {
+    "id": "kim_09_orb_069",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "NH₃ gazının suda iyonlaşma denklemi;\nNH₃(g) + H₂O(s) ⇌ NH₄⁺(suda) + OH⁻(suda)\nşeklindedir.\nBuna göre,\nI. NH₃ zayıf bazdır.\nII. NH₃ çözeltisi elektrik akımını iletir.\nIII. Çözeltinin pH'ı 7'den küçüktür.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tepkimede çift yönlü denge oku (⇌) kullanılması iyonlaşmanın %100 olmadığını, ortama OH⁻ iyonu verilmesi ise maddenin baz olduğunu gösterir. Bu nedenle NH₃ zayıf bir bazdır (I doğrudur).\n2) Sulu çözeltisinde NH₄⁺ ve OH⁻ iyonları serbest halde bulunduğu için elektrik akımını iletir (II doğrudur).\n3) Bazik çözeltilerin oda sıcaklığında (25 °C) pH değeri 7'den büyüktür. Dolayısıyla pH'ın 7'den küçük olduğu yargısı yanlıştır (III yanlıştır)."
+  },
+  {
+    "id": "kim_09_orb_070",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "HCl'nin sulu çözeltisine,\nI. Saf su\nII. NaOH çözeltisi\nIII. NH₃ çözeltisi\nyukarıdaki çözeltilerden hangileri eklendiğinde pH değeri artar?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) HCl kuvvetli bir asit olduğu için sulu çözeltisinin pH değeri 7'den küçüktür. Çözeltideki H⁺ iyon derişimi azaldıkça pH değeri artar.\n2) Saf su eklendiğinde çözelti seyrelir, birim hacimdeki H⁺ iyonu sayısı azalır ve pH değeri 7'ye doğru yükselir (I artar).\n3) NaOH (kuvvetli baz) ve NH₃ (zayıf baz) çözeltileri eklendiğinde asit-baz (nötralleşme) tepkimesi gerçekleşir; ortamdaki H⁺ iyonları tüketildiği için pH değeri artar (II ve III artar)."
+  },
+  {
+    "id": "kim_09_orb_071",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Aşağıda günlük hayatta karşımıza çıkan bazı asit-bazların yaygın adları, formülleri ve özellikleri verilmiştir.\nBuna göre hangisinde hata yapılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sud kostik - NaOH - Bazik",
+      "B) Tuz ruhu - HCl - Bazik",
+      "C) Sönmüş kireç - Ca(OH)₂ - Bazik",
+      "D) Sirke ruhu - CH₃COOH - Asidik",
+      "E) Zaç yağı - H₂SO₄ - Asidik"
+    ],
+    "cevap": "B) Tuz ruhu - HCl - Bazik",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sud kostik (NaOH) ve sönmüş kireç (Ca(OH)₂) kuvvetli bazlardır; yani bazik özellik gösterirler.\n2) Sirke ruhu / asetik asit (CH₃COOH) ve zaç yağı / sülfürik asit (H₂SO₄) asidik özellik gösterir.\n3) Tuz ruhu olarak bilinen HCl (hidroklorik asit) kuvvetli bir asittir. Özelliğinin \"Bazik\" olarak yazılması hatalıdır; doğrusu \"Asidik\" olmalıdır."
+  },
+  {
+    "id": "kim_09_orb_072",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "• Korozif özellik gösterir.\n• Nem çekici özelliğe sahiptir.\n• Piyasada potas kostik olarak adlandırılır.\nYukarıda bazı özellikleri verilen maddenin formülü aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Ca(OH)₂",
+      "B) KOH",
+      "C) NaOH",
+      "D) KCl",
+      "E) KNO₃"
+    ],
+    "cevap": "B) KOH",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kuvvetli bazlar yakıcı ve aşındırıcı (korozif) özellik taşır, ayrıca katı hâlde ortamdan nem çekebilirler.\n2) Yaygın (piyasa) adlara bakalım: Ca(OH)₂ sönmüş kireç, NaOH sud kostik, KOH ise potas kostik olarak bilinir. KCl ve KNO₃ ise tuzdur.\n3) Potas kostik ifadesi potasyum hidroksiti (KOH) tanımladığı için doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_09_orb_073",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Aşağıdaki maddelerden hangisi korozif değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kostik",
+      "B) Tuz ruhu",
+      "C) Zaç yağı",
+      "D) Kezzap",
+      "E) Süt"
+    ],
+    "cevap": "E) Süt",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Korozif (aşındırıcı) maddeler; canlı dokuları, metalleri veya yüzeyleri tahriş edip aşındıran kuvvetli asit ve kuvvetli bazlardır.\n2) Kostik (NaOH veya KOH) kuvvetli bazdır; tuz ruhu (HCl), zaç yağı (H₂SO₄) ve kezzap (HNO₃) ise kuvvetli asitlerdir. Bu dört madde de koroziftir.\n3) Süt ise çok zayıf asidik özellikte (laktik asit içeren) doğal bir besindir ve korozif değildir. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_09_orb_074",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Derişik HNO₃ ve H₂SO₄ asitlerinin,\nAg(k) + HNO₃(suda) →\nCu(k) + H₂SO₄(suda) →\ntepkimeleri sonucunda aşağıdakilerden hangisi oluşmaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) AgNO₃",
+      "B) NO₂",
+      "C) SO₂",
+      "D) H₂",
+      "E) CuSO₄"
+    ],
+    "cevap": "D) H₂",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ag ve Cu yarı soy metallerdir. Yarı soy metaller (Cu, Hg, Ag) yalnızca oksijenli ve yükseltgen kuvvetli asitlerle (HNO₃ ve derişik H₂SO₄) tepkime verir.\n2) Bu tepkimelerde H₂ gazı değil, asidin yapısına bağlı olarak azot veya kükürt oksit gazları açığa çıkar:\n   Ag(k) + 2HNO₃(derişik) → AgNO₃(suda) + NO₂(g) + H₂O(s)\n   Cu(k) + 2H₂SO₄(derişik) → CuSO₄(suda) + SO₂(g) + 2H₂O(s)\n3) Ürünlerde AgNO₃, NO₂, SO₂ ve CuSO₄ oluşurken H₂ gazı oluşmaz. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "kim_09_orb_075",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "CaO bileşiği ile ilgili;\nI. Halk arasında sönmemiş kireç olarak bilinir.\nII. Sistematik adı, kalsiyum oksittir.\nIII. Asidik özellik gösterir.\nIV. Higroskopik özellik gösterir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) I, II ve IV",
+      "C) II, III ve IV",
+      "D) II ve III",
+      "E) I, II, III ve IV"
+    ],
+    "cevap": "B) I, II ve IV",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) CaO bileşiğinin yaygın adı sönmemiş kireç, sistematik (IUPAC) adı ise kalsiyum oksittir. Bu nedenle I ve II. yargılar doğrudur.\n2) CaO bir metal oksit olduğu için bazik oksittir ve bazik özellik gösterir; III. yargı yanlıştır.\n3) CaO ortamdan su (nem) çekerek Ca(OH)₂ oluşturduğu için nem çekici (higroskopik) özellik gösterir; IV. yargı doğrudur.\n4) Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_09_orb_076",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Pt, Ag ve Ca metallerinden oluşan bir alaşımdan Ag ve Ca metalleri uzaklaştırılıp, Pt metali saf olarak elde edilmek isteniyor.\nBu işlem için toz haline getirilen alaşım üzerine,\nI. Derişik HCl çözeltisi\nII. Derişik NaOH çözeltisi\nIII. Derişik H₂SO₄ çözeltisi\nçözeltilerinden hangilerinin eklenmesi yeterlidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Metallerin aktiflik sınıflarını belirleyelim: Ca aktif metal, Ag yarı soy metal, Pt ise tam soy metaldir.\n2) Derişik HCl (I) yalnızca aktif metal Ca ile tepkime verir; Ag ve Pt çözünmeden kalır, yeterli değildir.\n3) Derişik NaOH (II) yalnızca amfoter metallerle tepkime verir; Ca, Ag ve Pt amfoter olmadığı için hiçbiriyle tepkime vermez.\n4) Derişik H₂SO₄ (III) hem aktif metal Ca ile (H₂ gazı çıkararak) hem de yarı soy metal Ag ile (SO₂ gazı çıkararak) tepkime verip onları çözer; tam soy metal Pt ise tepkime vermediği için saf hâlde kalır. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_09_orb_077",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Mide fazla HCl salgılarsa veya dışarıdan vücuda aşırı asitli gıdalar alınırsa mide duvarı aşınabilir. Mide duvarının aşınması durumunda gastrit ve ülser gibi mide hastalıkları oluşur.\nMide asidini nötralleştirmek için;\nI. Mg(OH)₂\nII. H₂CO₃\nIII. NaHCO₃\nyukarıdaki maddelerden hangileri kullanılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mide öz suyunda bulunan HCl asidini nötralleştirmek için bazik özellikte (antiasit) maddeler kullanılmalıdır.\n2) Mg(OH)₂ (magnezyum hidroksit) zayıf bir bazdır ve antiasit ilaçlarda yaygın olarak kullanılır (I doğru).\n3) H₂CO₃ (karbonik asit) bir asit olduğu için asidi nötralleştirmez, aksine asitliği artırır (II yanlış).\n4) NaHCO₃ (sodyum bikarbonat) bazik karakterli bir tuzdur ve mide asidini nötralleştirmede kullanılır (III doğru).\n5) Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_09_orb_078",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Antosiyanin maddesi, kırmızı lahanada bulunan organik bir moleküldür. Antosiyanin içeren bir çözelti farklı pH'larda farklı renkler almaktadır.\n\nBir parça kırmızı lahana örneği sıcak suda bekletilerek süzülüyor. Bu süzüntü,\n• İçinde sirkeli su bulunan kaba eklendiğinde kırmızı renk alıyor.\n• Yumurta akına karıştırılıp çırpıldığında ise yeşil renk alıyor.\n\nBuna göre,\nI. Antosiyanin asit-baz indikatörü olarak kullanılabilir.\nII. Yumurta akı asidik, sirke bazik özellik gösterir.\nIII. Sıcak su kullanarak antosiyanin bileşiğinin kırmızı lahanadan ayrılması bir ekstraksiyon işlemidir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İndikatör (belirteç), ortamın asidik veya bazik olmasına (pH değişimine) bağlı olarak renk değiştiren maddelerdir. Antosiyanin farklı pH'larda farklı renkler aldığı için doğal bir asit-baz indikatörüdür (I. yargı doğru).\n2) Sirke, yapısında asetik asit (CH₃COOH) bulunduran asidik bir karışımdır; yumurta akı ise bazik özellik gösterir. Bu nedenle II. yargı tam tersi verilmiş olup yanlıştır.\n3) Bir karışımdaki istenen maddenin uygun bir çözücü (burada sıcak su) yardımıyla çözülerek ayrılmasına özütleme (ekstraksiyon) denir (III. yargı doğru).\nDoğru yanıt I ve III olduğundan D şıkkıdır."
+  },
+  {
+    "id": "kim_09_ayd_001",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Günlük hayatta kullandığımız bazı maddeler aşağıda asidik veya bazik olarak sınıflandırılmıştır.\nBuna göre, hangi maddenin karşısında verilen sınıflandırma yanlış yapılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Tuz ruhu - Asidik",
+      "B) Sud kostik - Bazik",
+      "C) Sabun - Bazik",
+      "D) Çamaşır suyu - Asidik",
+      "E) Limon suyu - Asidik"
+    ],
+    "cevap": "D) Çamaşır suyu - Asidik",
+    "aciklama": "Günlük hayatta kullanılan maddelerin asidik-bazik özelliklerini tanıyalım: Tuz ruhu (HCl) kuvvetli bir asittir, yani asidiktir. Limon suyu içeriğindeki sitrik asit nedeniyle asidiktir. Sud kostik (NaOH) kuvvetli bir bazdır, sabun ise yağ asitlerinin bazlarla tepkimesinden elde edilen bazik bir temizlik maddesidir. Çamaşır suyunun etken maddesi sodyum hipoklorit (NaClO) olup sulu çözeltisi bazik özellik gösterir; bu nedenle asidik olarak sınıflandırılması yanlıştır."
+  },
+  {
+    "id": "kim_09_ayd_002",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki maddelerden hangisinin sulu çözeltisi kırmızı turnusolun rengini maviye çevirmez?",
+    "gorsel": null,
+    "siklar": [
+      "A) Na₂O",
+      "B) CaO",
+      "C) Ca(OH)₂",
+      "D) SO₂",
+      "E) NH₃"
+    ],
+    "cevap": "D) SO₂",
+    "aciklama": "Turnusol kağıdı asidik ortamda kırmızı, bazik ortamda mavi renk alır. Dolayısıyla kırmızı turnusolu maviye çeviren maddeler bazik özellik gösterir. Ca(OH)₂ ve NH₃ doğrudan bazdır. Na₂O ve CaO ise metal oksitlerdir (bazik oksit); suyla tepkimeye girdiklerinde sırasıyla NaOH ve Ca(OH)₂ bazlarını oluşturdukları için sulu çözeltileri baziktir. SO₂ ise oksijence zengin bir ametal oksit (asidik oksit) olup suyla tepkimeye girdiğinde H₂SO₃ asidini oluşturur. Asidik olduğu için kırmızı turnusolun rengini maviye çevirmez."
+  },
+  {
+    "id": "kim_09_ayd_003",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Kırmızı lahana doğal bir indikatördür. Asidik ortamda pembe bazik ortamda yeşil renk verir.\nBuna göre, aşağıda verilen maddelerin hangisinin sulu çözeltisinin lahana suyu indikatörü ile verdiği renk yanlış verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) HCl - Pembe",
+      "B) NH₃ - Yeşil",
+      "C) N₂O₅ - Pembe",
+      "D) KOH - Yeşil",
+      "E) CH₃COOH - Yeşil"
+    ],
+    "cevap": "E) CH₃COOH - Yeşil",
+    "aciklama": "İndikatörler ortamın asidik ya da bazik oluşuna göre renk değiştiren maddelerdir. Verilen bilgiye göre kırmızı lahana suyu asidik ortamda pembe, bazik ortamda yeşil renk verir. HCl kuvvetli bir asit, N₂O₅ ise suda HNO₃ oluşturan asidik bir oksit olduğu için asidik ortamda pembe renk verir. NH₃ ve KOH baz oldukları için bazik ortamda yeşil renk verir. CH₃COOH (asetik asit / sirke asidi) ise zayıf bir asittir; asidik olduğu için yeşil değil pembe renk vermelidir."
+  },
+  {
+    "id": "kim_09_ayd_004",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki maddelerden hangisinin karşısında verilen türü yanlış verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) H₂SO₄ - Asit",
+      "B) CH₃OH - Baz",
+      "C) NH₃ - Baz",
+      "D) CH₃COOH - Asit",
+      "E) Mg(OH)₂ - Baz"
+    ],
+    "cevap": "B) CH₃OH - Baz",
+    "aciklama": "Bir maddenin asit mi yoksa baz mı olduğunu anlamak için sulu çözeltisindeki davranışına bakarız. H₂SO₄ (sülfürik asit) ve CH₃COOH (asetik asit) suya H⁺ iyonu veren asitlerdir. Mg(OH)₂ suya OH⁻ iyonu veren bir baz, NH₃ (amonyak) ise suyla tepkimeye girerek OH⁻ iyonu oluşturan zayıf bir bazdır. CH₃OH (metil alkol) yapısında -OH grubu bulundurmasına rağmen alkol sınıfı nötr bir bileşiktir; suda iyonlaşarak OH⁻ vermediği için baz değildir."
+  },
+  {
+    "id": "kim_09_ayd_005",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "• Turnusol kağıdını maviye boyarlar.\n• Aktif metallerle tepkimeye girerek H₂ gazı açığa çıkarırlar.\n• Tatları ekşidir.\n• Karbonatlı bileşiklerle tepkimeye girerek CO₂ gazı açığa çıkarırlar.\n• Sulu çözeltilerinde OH⁻ sayısı H⁺ sayısından fazladır.\n\nAsit çözeltileri ile ilgili yukarıda verilen yargılardan kaç tanesi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "Asit çözeltilerinin özelliklerini tek tek inceleyelim:\n1. Turnusol kağıdını maviye değil kırmızıya boyarlar (Yanlış; bazlar maviye boyar).\n2. Aktif metallerle tepkimeye girerek H₂ gazı açığa çıkarırlar (Doğru).\n3. Tatları ekşidir (Doğru; örneğin limon ve sirke).\n4. Karbonatlı bileşiklerle tepkimeye girerek CO₂ gazı açığa çıkarırlar (Doğru).\n5. Sulu çözeltilerinde H⁺ sayısı OH⁻ sayısından fazladır; OH⁻ sayısının fazla olması bazik çözeltilerin özelliğidir (Yanlış).\nBu durumda verilen yargılardan 3 tanesi doğrudur."
+  },
+  {
+    "id": "kim_09_ayd_006",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Alizarin sarısı asit ve bazlar için ayraç olarak kullanılan indikatörlerdendir. Alizarin sarısı NaOH çözeltisine damlatıldığında kırmızı, HCl çözeltisine damlatıldığında sarı renk vermektedir.\n\nBuna göre, aşağıda günlük hayatımızda kullanılan maddelerin sulu çözeltisinin alizarin sarısı indikatöründe verdiği renk hangisinde doğru verilmiştir? (Madde - Alizarin indikatörü)",
+    "gorsel": null,
+    "siklar": [
+      "A) Sirke - Sarı",
+      "B) Gazoz - Kırmızı",
+      "C) Sabun - Sarı",
+      "D) Süt - Kırmızı",
+      "E) Diş macunu - Sarı"
+    ],
+    "cevap": "A) Sirke - Sarı",
+    "aciklama": "İndikatörler (ayıraçlar) asidik ve bazik ortamlarda farklı renk alarak maddenin türünü anlamamızı sağlar. Soruda verilen bilgiye göre alizarin sarısı, NaOH gibi bazik çözeltilerde kırmızı; HCl gibi asidik çözeltilerde sarı renk vermektedir. Seçeneklerdeki maddelerin asit-baz özellikleri incelendiğinde: Sirke (asetik asit içerir) asidik olduğu için sarı renk verir (A doğru). Gazoz ve süt asidik olduğu için sarı renk vermeliydi (B ve D yanlış). Sabun ve diş macunu bazik olduğu için kırmızı renk vermeliydi (C ve E yanlış)."
+  },
+  {
+    "id": "kim_09_ayd_007",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "I. Yapısında H atomu bulunduran tüm bileşikler asit özelliği gösterir.\nII. Sulu çözeltileri elektrolittir.\nIII. Yarı soy metallerle tepkimeye girerek H₂ gazı açığa çıkarırlar.\n\nYukarıda asitlerin özellikleri ile ilgili verilen yargılardan hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "I. Yapısında H atomu bulunan her bileşik asit değildir. Örneğin amonyak (NH₃) baz, metan (CH₄) ve etil alkol (C₂H₅OH) ise nötrdür (I yanlış). II. Asitler suda çözündüğünde iyonlarına ayrıştığı için sulu çözeltileri elektrik akımını iletir, yani elektrolittir (II doğru). III. Yarı soy metaller (Cu, Hg, Ag) asitlerle tepkimeye girdiğinde H₂ gazı değil; kullanılan asidin türüne göre NO, NO₂ veya SO₂ gibi gazlar açığa çıkarır (III yanlış). Bu nedenle yalnız II doğrudur."
+  },
+  {
+    "id": "kim_09_ayd_008",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Na₂O, N₂O₅ maddelerinin sulu çözeltileri ile ilgili;\nI. Elektriği iletir.\nII. Tahriş edicidir.\nIII. Amfoter metalleri aşındırırlar.\n\nyargılarından hangileri ortaktır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) I ve II",
+      "C) II ve III",
+      "D) I ve III",
+      "E) Yalnız I"
+    ],
+    "cevap": "A) I, II ve III",
+    "aciklama": "Na₂O bir metal oksit (bazik oksit) olduğu için suda çözündüğünde kuvvetli bir baz olan NaOH çözeltisini oluşturur. N₂O₅ ise oksijen sayısı ametal sayısından fazla olan bir ametal oksit (asit oksit) olduğu için suda çözündüğünde kuvvetli bir asit olan HNO₃ çözeltisini oluşturur. Hem asit hem de baz çözeltileri suda iyon içerdiğinden elektriği iletir (I ortak). Kuvvetli asit ve baz çözeltileri tahriş edici ve yakıcıdır (II ortak). Ayrıca Al ve Zn gibi amfoter metaller hem asitlerle hem de kuvvetli bazlarla tepkimeye girerek aşınır ve H₂ gazı açığa çıkarır (III ortak). Dolayısıyla üç özellik de ortaktır."
+  },
+  {
+    "id": "kim_09_ayd_009",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "I. SO₂   II. NH₃   III. CH₃OH   IV. K₂O\n\nYukarıdaki maddelerden hangilerinin sulu çözeltisi bazik özellik gösterir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) II ve III",
+      "C) I, II ve III",
+      "D) II ve IV",
+      "E) II, III ve IV"
+    ],
+    "cevap": "D) II ve IV",
+    "aciklama": "Maddelerin sulu çözeltilerindeki özelliklerini inceleyelim: I. SO₂, oksijence zengin bir ametal oksit (asit oksit) olduğu için suda asidik çözelti oluşturur. II. NH₃ (amonyak), suda OH⁻ iyonu derişimini artıran zayıf bir bazdır, çözeltisi baziktir. III. CH₃OH (metanol) bir alkoldür; suda moleküler olarak çözünür ve nötr özellik gösterir. IV. K₂O bir metal oksit (bazik oksit) olduğu için suda KOH bazını oluşturur ve çözeltisi baziktir. Bu nedenle sulu çözeltisi bazik olanlar II ve IV'tür."
+  },
+  {
+    "id": "kim_09_ayd_010",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi bazların genel özelliklerinden değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Tatları acıdır.",
+      "B) Sulu çözeltileri elektrolittir.",
+      "C) Sulu çözeltilerinde pH > pOH dır.",
+      "D) Kuvvetli olanları amfoter metalleri aşındırır.",
+      "E) Sulu çözeltilerinde H⁺ sayısı OH⁻ sayısından fazladır."
+    ],
+    "cevap": "E) Sulu çözeltilerinde H⁺ sayısı OH⁻ sayısından fazladır.",
+    "aciklama": "Bazların genel özellikleri: Tatları acıdır (A doğru), suda iyonlaştıkları için sulu çözeltileri elektrolittir (B doğru), oda koşullarında pH > 7 ve pOH < 7 olduğundan pH > pOH'dır (C doğru) ve kuvvetli bazlar amfoter metallerle (Al, Zn vb.) tepkime vererek onları aşındırır (D doğru). Ancak sulu çözeltilerde H⁺ iyonu sayısının OH⁻ iyonu sayısından fazla olması bazların değil, asitlerin özelliğidir; bazik çözeltilerde OH⁻ sayısı H⁺ sayısından fazladır (E yanlış)."
+  },
+  {
+    "id": "kim_09_ayd_011",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen oksit türlerinden hangisinin özelliği karşısında yanlış verilmiştir? (Bileşik - Oksit türü)",
+    "gorsel": null,
+    "siklar": [
+      "A) Na₂O - Bazik oksit",
+      "B) CO₂ - Asit oksit",
+      "C) Al₂O₃ - Amfoter oksit",
+      "D) CO - Nötr oksit",
+      "E) N₂O - Asit oksit"
+    ],
+    "cevap": "E) N₂O - Asit oksit",
+    "aciklama": "Oksitler elementin türüne ve oksijen sayısına göre sınıflandırılır: Na₂O (amfoter olmayan metal oksit) bazik oksittir (A doğru). CO₂ (oksijen sayısı ametal sayısından fazla olan ametal oksit) asit oksittir (B doğru). Al₂O₃ (amfoter metal oksit) amfoter oksittir (C doğru). Oksijen sayısı ametal sayısına eşit veya ametal sayısından az olan CO, NO ve N₂O gibi ametal oksitler ise nötr oksittir. Bu nedenle D doğru iken, E seçeneğindeki N₂O asit oksit değil nötr oksittir ve yanlış eşleştirilmiştir."
+  },
+  {
+    "id": "kim_09_ayd_012",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen tepkimelerden hangisi nötralleşme tepkimesi değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) HCl(suda) + NaOH(suda) → NaCl(suda) + H₂O(s)",
+      "B) HCl(g) + NH₃(g) → NH₄Cl(k)",
+      "C) H₂SO₄(suda) + Ca(OH)₂(suda) → CaSO₄(suda) + H₂O(s)",
+      "D) CH₃COOH(suda) + NH₃(suda) → CH₃COONH₄(suda)",
+      "E) Mg(OH)₂(suda) + 2HNO₃(suda) → Mg(NO₃)₂(suda) + 2H₂O(s)"
+    ],
+    "cevap": "B) HCl(g) + NH₃(g) → NH₄Cl(k)",
+    "aciklama": "Asit ile bazın sulu çözelti ortamında tepkimeye girerek tuz (ve su) oluşturduğu tepkimelere nötralleşme tepkimesi denir. A, C, D ve E seçeneklerindeki tepkimeler sulu ortamda gerçekleştiği için nötralleşme tepkimesidir. B seçeneğindeki HCl(g) + NH₃(g) → NH₄Cl(k) tepkimesi ise gaz fazında (susuz ortamda) gerçekleşip su oluşturmadığı için bir asit-baz tepkimesidir ancak nötralleşme tepkimesi değildir."
+  },
+  {
+    "id": "kim_09_ayd_013",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "I. SO₃(g) + 2KOH(suda) → K₂SO₄(suda) + H₂O(s)\nII. NH₃(g) + HCl(g) → NH₄Cl(k)\nIII. HNO₃(suda) + NaOH(suda) → NaNO₃(suda) + H₂O(s)\n\nYukarıda verilen tepkimelerden hangileri nötralleşme tepkimesidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Asit ve bazın tepkimeye girerek tuz ve su (H₂O) oluşturduğu tepkimelere nötralleşme tepkimesi denir.\n• I. tepkimede asidik oksit olan SO₃ ile KOH bazı tepkimeye girip K₂SO₄ tuzu ve H₂O oluşturduğu için nötralleşme tepkimesidir.\n• II. tepkimede baz (NH₃) ve asit (HCl) gaz fazında tepkimeye girerek yalnızca NH₄Cl tuzunu oluşturmuştur; su açığa çıkmadığı için asit-baz tepkimesi olmasına rağmen nötralleşme tepkimesi değildir.\n• III. tepkimede HNO₃ asidi ile NaOH bazı tepkimeye girerek NaNO₃ tuzu ve H₂O oluşturduğu için nötralleşme tepkimesidir.\nBu nedenle I ve III numaralı tepkimeler nötralleşme tepkimesidir."
+  },
+  {
+    "id": "kim_09_ayd_014",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "• HClO₂\n• NH₃\n• HNO₃\n• CH₃COOH\n• NaOH\n\nYukarıda verilen asit ve bazlardan kaç tanesinin tesir (etki) değerliği 1 dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "E) 5",
+    "aciklama": "Bir asidin tesir (etki) değerliği sulu çözeltisine verdiği H⁺ iyonu sayısına, bir bazın tesir değerliği ise sulu çözeltisine verdiği veya suda oluşturduğu OH⁻ iyonu sayısına eşittir.\n• HClO₂: Suya 1 tane H⁺ iyonu verir (tesir değerliği = 1).\n• NH₃: Su ile NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ tepkimesini vererek 1 tane OH⁻ oluşturur (tesir değerliği = 1).\n• HNO₃: Suya 1 tane H⁺ iyonu verir (tesir değerliği = 1).\n• CH₃COOH: Organik bir asit olup yapısında 4 hidrojen bulunmasına rağmen yalnızca karboksil (-COOH) grubundaki 1 tane H⁺ iyonunu suya verir (tesir değerliği = 1).\n• NaOH: Suya 1 tane OH⁻ iyonu verir (tesir değerliği = 1).\nVerilen 5 maddenin tamamının tesir değerliği 1'dir."
+  },
+  {
+    "id": "kim_09_ayd_015",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Asit yağmurlarının canlılar, çevre ve nesneler üzerinde çok fazla olumsuz etkisi vardır.\n\nAşağıda verilenlerden hangisi bu olumsuz etkilerden biri değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Göl ve nehir sularının asitliğini arttırarak, sularda yaşayan canlılara zarar verir.",
+      "B) Tarihi ve doğal yapıtların aşınıp zarar görmesine neden olur.",
+      "C) İnsanlarda çeşitli solunum yolu rahatsızlıklarına neden olur.",
+      "D) Ormanlardaki ağaçların büyüme ve gelişmesini durdurur.",
+      "E) Topraktaki minerallerin oranını azaltarak, toprağın verimini arttırır."
+    ],
+    "cevap": "E) Topraktaki minerallerin oranını azaltarak, toprağın verimini arttırır.",
+    "aciklama": "Fosil yakıtların yanmasıyla oluşan SO₂, SO₃ ve NO₂ gibi asidik oksitler atmosferdeki su buharıyla tepkimeye girerek asit yağmurlarını oluşturur. Asit yağmurları suların pH değerini düşürerek su canlılarına zarar verir, tarihi yapıları ve metalleri aşındırır, solunum yolu hastalıklarına yol açar ve bitkilerin gelişimini engeller. Ayrıca topraktaki yararlı mineralleri çözüp uzaklaştırarak mineral oranını azaltır; ancak bu durum toprağın verimini arttırmaz, aksine toprağı verimsizleştirir. Bu nedenle E seçeneğindeki ifade yanlıştır."
+  },
+  {
+    "id": "kim_09_ayd_016",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Bir X maddesinin sulu çözeltisi için;\n• Elektrik akımını iletir.\n• Mavi turnusol kağıdının rengini değiştirmez.\n• Ele kayganlık hissi verir.\nbilgileri veriliyor.\n\nBuna göre, X maddesi aşağıda verilenlerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) SO₃",
+      "B) NH₃",
+      "C) HCl",
+      "D) NaCl",
+      "E) H₂SO₄"
+    ],
+    "cevap": "B) NH₃",
+    "aciklama": "Verilen özellikleri sırayla inceleyelim:\n1. Sulu çözeltisi elektrik akımını iletiyorsa madde suda iyonlarına ayrışıyordur (asit, baz veya tuz olabilir).\n2. Mavi turnusol kağıdının rengini değiştirmiyorsa madde asit değildir (asitler mavi turnusolu kırmızıya çevirir); bazik veya nötr olabilir.\n3. Ele kayganlık hissi vermesi bazların ayırt edici bir özelliğidir.\nDolayısıyla X maddesi bir baz olmalıdır. Seçeneklerde SO₃ asidik oksit, HCl ve H₂SO₄ asit, NaCl nötr tuz, NH₃ (amonyak) ise zayıf bir bazdır. Bu nedenle X maddesi NH₃ olabilir."
+  },
+  {
+    "id": "kim_09_ayd_017",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "H₂SO₄ sanayide çok fazla kullanım alanına sahip asitlerden biridir. Bu asit ile ilgili aşağıda verilen bilgilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Halk arasında zaç yağı olarak bilinir.",
+      "Boya sanayinde ve patlayıcı yapımında kullanılır.",
+      "Su çekici özelliği nedeniyle organik reaksiyonlarda kullanılır.",
+      "Suda %100 e yakın iyonlaşır.",
+      "Cu metali ile tepkimesinden H₂ gazı açığa çıkar."
+    ],
+    "cevap": "Cu metali ile tepkimesinden H₂ gazı açığa çıkar.",
+    "aciklama": "Sülfürik asit (H₂SO₄) halk arasında zaç yağı olarak bilinen kuvvetli bir asittir; suda neredeyse tamamen iyonlaşır, nem ve su çekici özelliği vardır, boya ve patlayıcı sanayisinde kullanılır. Ancak bakır (Cu) bir yarı soy metaldir ve asitlerle H₂ gazı çıkarmaz. Derişik H₂SO₄ ile tepkimesinden H₂ yerine SO₂ gazı açığa çıkar. Bu nedenle E seçeneği yanlıştır."
+  },
+  {
+    "id": "kim_09_ayd_018",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "• Nem çekici özelliğe sahiptir.\n• Sabun ve deterjan yapımında kullanılır.\n• Sudkostik olarak bilinir.\nYukarıda özellikleri verilen madde aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "KOH",
+      "NaOH",
+      "NH₃",
+      "H₂SO₄",
+      "CaO"
+    ],
+    "cevap": "NaOH",
+    "aciklama": "Sodyum hidroksit (NaOH) halk arasında \"sudkostik\" olarak bilinen kuvvetli bir bazdır. Nem çekici özelliğe sahiptir ve başta beyaz sabun ile deterjan yapımı olmak üzere birçok temizlik ürününün üretiminde kullanılır. (KOH ise potas kostik olarak bilinir.)"
+  },
+  {
+    "id": "kim_09_ayd_019",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Günlük hayatta kullanılan birçok maddenin ambalajında pH değerleri yazar.\nBuna göre;\nI. Kahve\nII. Diş macunu\nIII. Çamaşır suyu\nIV. Tuz ruhu\nverilenlerden hangilerinin ambalajında pH > 7 yazar?",
+    "gorsel": null,
+    "siklar": [
+      "I ve II",
+      "II ve III",
+      "I, II ve IV",
+      "III ve IV",
+      "I, II, III ve IV"
+    ],
+    "cevap": "II ve III",
+    "aciklama": "Oda koşullarında pH > 7 olması maddenin bazik özellik gösterdiğini ifade eder. Kahve asidik (pH < 7), tuz ruhu (HCl) kuvvetli asidik (pH < 7), diş macunu ve çamaşır suyu ise baziktir (pH > 7). Bu nedenle II ve III numaralı maddelerin ambalajında pH > 7 yazar."
+  },
+  {
+    "id": "kim_09_ayd_020",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "I. Fosil yakıtların kullanımını azaltmak\nII. Fabrika bacalarına filtre takmak\nIII. Ağaçlandırma çalışmalarında yeşil yapraklı bitkiler tercih etmek\nIV. Motorlu taşıtların sayısını arttırmak\nV. Temiz ve yenilenebilir enerji kaynaklarını kullanmak\nAsit yağmurlarının etkilerini en aza indirmek için yukarıda verilenlerden hangisi yapılmamalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "cevap": "IV",
+    "aciklama": "Asit yağmurlarına SO₂, SO₃ ve azot oksit (NOₓ) gazları neden olur. Fosil yakıt tüketimini azaltmak, bacalara filtre takmak, yeşil yapraklı bitkilerle ağaçlandırma yapmak ve yenilenebilir enerji kullanmak asit yağmurlarını azaltır. Motorlu taşıt sayısını arttırmak ise egzoz gazı salımını artıracağından yapılmamalıdır."
+  },
+  {
+    "id": "kim_09_ayd_021",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilen oksitlerden hangisi asit yağmurlarına neden olmaz?",
+    "gorsel": null,
+    "siklar": [
+      "NO₂",
+      "NO",
+      "SO₂",
+      "N₂O₅",
+      "SO₃"
+    ],
+    "cevap": "NO",
+    "aciklama": "Asit yağmurları, havadaki asit oksitlerin su buharıyla tepkimeye girerek asit oluşturması sonucu meydana gelir. Ametallerin oksijence zengin oksitleri (NO₂, SO₂, N₂O₅, SO₃) asit oksittir ve suyla tepkimeye girerek asit oluştururlar. NO ise oksijence fakir bir ametal oksit olduğundan nötr oksittir; suyla tepkimeye girip asit oluşturmaz ve doğrudan asit yağmuruna neden olmaz."
+  },
+  {
+    "id": "kim_09_ayd_022",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "I. Lavabo açıcılar asidik olup, bu maddelere çıplak elle dokunulmamalıdır.\nII. Çaydanlıkta biriken kireç, çaydanlık içine sirkeli su konulup kaynatılarak çözülebilir.\nIII. HNO₃ asidinin yaygın adı kezzap olup TNT gibi patlayıcı maddelerin yapımında kullanılır.\nIV. Amonyak; gübre, ilaç, boya, parfüm, temizlik malzemesi yapımında kullanılır.\nV. NaOH, KOH gibi bazlar sabun ve deterjan üretiminde kullanılır.\nYukarıda verilen bilgilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "cevap": "I",
+    "aciklama": "Lavabo açıcılar genellikle sodyum hidroksit (NaOH) veya potasyum hidroksit (KOH) içeren kuvvetli bazlardır; asidik değillerdir. Çıplak elle dokunulmaması doğru olmakla birlikte \"asidik\" ifadesi nedeniyle I. bilgi yanlıştır. Diğer öncüllerdeki kireç-sirke tepkimesi, HNO₃'ün kezzap olarak adlandırılması, NH₃ ve NaOH/KOH kullanım alanları doğrudur."
+  },
+  {
+    "id": "kim_09_ayd_023",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "I. SO₃ (g) + H₂O (s) → H₂SO₄ (suda)\nII. Na₂O (k) + H₂O (s) → 2NaOH (suda)\nIII. CO₂ (g) + H₂O (s) → H₂CO₃ (suda)\nYukarıda verilen tepkimelerden hangileri asit yağmurlarının oluşumuna ait olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve III",
+    "aciklama": "Asit yağmurları, havadaki SO₂, SO₃, NO₂ ve CO₂ gibi asit oksitlerin yağmur suyu ile tepkimeye girerek H₂SO₄, HNO₃ ve H₂CO₃ gibi asitleri oluşturmasıyla meydana gelir. Bu nedenle I ve III numaralı tepkimeler asit yağmurlarının oluşumuna aittir. II numaralı tepkimede ise bir metal oksit (bazik oksit) su ile tepkimeye girerek NaOH bazını oluşturmaktadır."
+  },
+  {
+    "id": "kim_09_ayd_024",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilenlerden hangisi asit ve bazlar ile çalışırken alınacak önlemlerden değildir?",
+    "gorsel": null,
+    "siklar": [
+      "Laboratuvar önlüğü ve eldiven kullanmak",
+      "Çeker ocaklarda çalışmak",
+      "Asit veya baz çözeltilerinin tadına bakmamak",
+      "Asit çözeltileri seyreltilirken üzerine su eklemek",
+      "Uygun maske kullanmak"
+    ],
+    "cevap": "Asit çözeltileri seyreltilirken üzerine su eklemek",
+    "aciklama": "Derişik asit çözeltileri seyreltilirken kesinlikle asidin üzerine su eklenmez; çünkü asit-su karışımı çok fazla ısı açığa çıkararak çözeltinin sıçramasına ve yanıklara neden olur. Doğru yöntem suyun üzerine yavaşça ve karıştırarak asit eklemektir. Bu nedenle D seçeneği alınacak önlemlerden değildir."
+  },
+  {
+    "id": "kim_09_ayd_025",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "H₃PO₄ ile ilgili;\nI. Suda iyonlaşma denklemi, H₃PO₄ (suda) ⇌ H⁺ (suda) + H₂PO₄⁻ (suda) şeklinde olabilir.\nII. Gübre, gıda ve ilaç sanayisinde kullanılır.\nIII. Çürütücü ve aşındırıcı özelliğe sahip olup buharı solunum yollarını tahriş eder.\nyukarıda verilen yargılardan hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "Fosforik asit (H₃PO₄) zayıf bir asit olduğundan suda denge (⇌) tepkimesiyle kademeli olarak iyonlaşır; ilk basamakta H⁺ ve H₂PO₄⁻ iyonları verir (I doğru). Fosfatlı gübre, gıda (örneğin asitlik düzenleyici) ve ilaç sanayisinde yaygın kullanılır (II doğru). Ayrıca çürütücü ve aşındırıcı özelliğe sahip olup buharı solunum yollarını tahriş eder (III doğru)."
+  },
+  {
+    "id": "kim_09_ayd_026",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Aşağıda bazı asitler ve bu asitlerin kullanım alanları verilmiştir.\n\nAsit — Kullanım Alanı\nI. HCOOH — Gıda koruyucusu ve ilaç yapımında\nII. HF — Camı işlemede\nIII. HNO₃ — Patlayıcı yapımı\n\nBu asitlerden hangilerinin karşısında verilen kullanım alanı doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Verilen asitlerin yaygın kullanım alanlarını inceleyelim:\n- I. HCOOH (formik asit / karınca asidi): Mikroorganizmaların üremesini engellediği için gıda koruyucusu olarak ve ilaç yapımında kullanılır. (Doğru)\n- II. HF (hidroflorik asit): Camın yapısındaki silisyum dioksit (SiO₂) ile tepkimeye girebilen özel bir asittir; bu yüzden camı aşındırma ve işlemede kullanılır. (Doğru)\n- III. HNO₃ (nitrik asit / kezzap): Yapısındaki azot nedeniyle dinamit, TNT gibi patlayıcıların ve gübrelerin üretiminde kullanılır. (Doğru)\n\nÜç ifade de doğru olduğundan cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_09_ayd_027",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "I. Hidroklorik asit, tuz ruhu olarak bilinir.\nII. Benzoik asit, gıdaların raf ömrünü uzatmak için kullanılır.\nIII. Formik asit, karınca asidi olarak bilinir.\n\nYukarıdaki ifadelerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "İfadeleri tek tek inceleyelim:\n- I. Hidroklorik asidin (HCl) halk arasındaki yaygın adı tuz ruhudur. Temizlik ve sanayide yaygın olarak kullanılır. (Doğru)\n- II. Benzoik asit (C₆H₅COOH) ve tuzları, gıdalarda küf ve bakteri oluşumunu engelleyerek raf ömrünü uzatan gıda koruyucu maddelerdir. (Doğru)\n- III. Formik asit (HCOOH), doğada karıncaların salgısında bulunduğu için halk arasında karınca asidi olarak bilinir. (Doğru)\n\nÜç ifade de doğru olduğundan cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_09_ayd_028",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Sülfirik asit ile ilgili;\nI. Kuvvetli bir asittir.\nII. Halk arasında kezzap olarak bilinir.\nIII. Gübre ve patlayıcı yapımında kullanılır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Sülfürik asit (H₂SO₄) ile ilgili yargıları inceleyelim:\n- I. Suda büyük oranda iyonlaşan kuvvetli bir asittir. (Doğru)\n- II. Sülfürik asidin halk arasındaki yaygın adı \"zaç yağı\"dır. \"Kezzap\" olarak bilinen asit ise nitrik asittir (HNO₃). (Yanlış)\n- III. Sülfürik asit; gübre, patlayıcı, boya ve akü üretiminde temel kimyasallardan biri olarak kullanılır. (Doğru)\n\nDoğru yargılar I ve III olduğu için cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_09_ayd_029",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Asitlerin kullanım alanları ile ilgili aşağıdaki yargılardan hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Formik asit, mikrobiyal bozunmayı önlemek için kullanılır.",
+      "B) Nitrik asit, lavabo açıcı olarak kullanılır.",
+      "C) Fosforik asit gübre ve ilaç üretiminde kullanılır.",
+      "D) Sülfürik asit akü yapımında kullanılır.",
+      "E) Hidroflorik asit, cam ve porseleni eritir."
+    ],
+    "cevap": "B) Nitrik asit, lavabo açıcı olarak kullanılır.",
+    "aciklama": "Seçenekleri asitlerin kullanım alanlarına göre inceleyelim:\n- A) Formik asit (HCOOH) gıdalarda mikrobiyal bozunmayı önleyen bir koruyucudur. (Doğru)\n- B) Lavabo açıcı olarak yağ ve saç gibi organik kalıntıları çözebilen sodyum hidroksit (NaOH - sud kostik) gibi kuvvetli bazlar kullanılır; nitrik asit (HNO₃) kullanılmaz. Nitrik asit daha çok gübre, patlayıcı ve boya yapımında kullanılır. (Yanlış)\n- C) Fosforik asit (H₃PO₄) fosfatlı gübre ve ilaç üretiminde kullanılır. (Doğru)\n- D) Sülfürik asit (H₂SO₄) akülerde elektrolit olarak kullanılır, bu nedenle akü asidi olarak da bilinir. (Doğru)\n- E) Hidroflorik asit (HF) cam ve porseleni aşındırıp eritebilen tek asittir, bu yüzden plastik kaplarda saklanır. (Doğru)\n\nYanlış olan yargı B seçeneğidir."
+  },
+  {
+    "id": "kim_09_ayd_030",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "• Kimyasal formülü H₃PO₄ olan ............... zayıf bir asittir.\n• Halk arasında karınca asidi olarak bilinen ............... gıda koruyucu olarak kullanılır.\n• Patlayıcıların ve başka organik maddelerin sentezinde kullanılan nitrik asitin formülü ............... dür.\n\nYukarıdaki ifadelerde boşluklara gelmesi gereken asitler sırasıyla aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Fosforik asit / Formik asit / HNO₃",
+      "B) Hidroflorik asit / Asetik asit / HNO₃",
+      "C) Tartarik asit / Formik asit / H₂SO₄",
+      "D) Fosforik asit / Benzoik asit / HCl",
+      "E) Sülfirik asit / Asetik asit / C₆H₅COOH"
+    ],
+    "cevap": "A) Fosforik asit / Formik asit / HNO₃",
+    "aciklama": "Boşluklara gelmesi gereken kavramları sırasıyla bulalım:\n1. Kimyasal formülü H₃PO₄ olan zayıf asit, fosforik asittir.\n2. Halk arasında karınca asidi olarak bilinen ve gıda koruyucu olarak kullanılan asit, formik asittir (HCOOH).\n3. Patlayıcı ve gübre üretiminde kullanılan nitrik asidin (kezzap) kimyasal formülü HNO₃'tür.\n\nBu sıraya göre doğru eşleşme \"Fosforik asit / Formik asit / HNO₃\" olup cevap A seçeneğidir."
+  },
+  {
+    "id": "kim_09_ayd_031",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Asitler:\nI. Asetik asit\nII. Sülfirik asit\nIII. Tuz ruhu\n\nKullanım Alanları:\na. Dinamit ve yapay gübre yapımında kullanılır.\nb. PVC üretiminde kullanılır.\nc. Gıdalarda mikroorganizmaların çoğalmasını engeller.\n\nYukarıda asitler ve kullanım alanları verilmiştir.\nBuna göre, asitler ve kullanım alanlarının eşleştirilmesi aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I. a, II. b, III. c",
+      "B) I. c, II. a, III. b",
+      "C) I. c, II. b, III. a",
+      "D) I. b, II. a, III. c",
+      "E) I. b, II. c, III. a"
+    ],
+    "cevap": "B) I. c, II. a, III. b",
+    "aciklama": "Verilen asitleri kullanım alanlarıyla eşleştirelim:\n- I. Asetik asit (sirke asidi, CH₃COOH): Gıdalarda (örneğin turşuda) mikroorganizmaların çoğalmasını engelleyerek gıdanın bozulmasını önler (I - c).\n- II. Sülfirik asit (H₂SO₄): Akü yapımı dışında dinamit gibi patlayıcıların ve yapay gübrelerin üretiminde kullanılır (II - a).\n- III. Tuz ruhu (hidroklorik asit, HCl): Temizlik sektörünün yanı sıra PVC (polivinil klorür) plastiklerinin üretiminde kullanılır (III - b).\n\nDoğru eşleştirme \"I. c, II. a, III. b\" şeklinde olduğundan cevap B seçeneğidir."
+  },
+  {
+    "id": "kim_09_ayd_032",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Halk arasında sud kostik olarak bilinen madde ile ilgili;\nI. Kimyasal adı sodyum hidroksit olup kuvvetli bir bazdır.\nII. Nem çekici bir maddedir.\nIII. Sabun ve deterjan üretiminde kullanılır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Halk arasında \"sud kostik\" olarak bilinen madde sodyum hidroksittir (NaOH). Özelliklerini inceleyelim:\n- I. Kimyasal adı sodyum hidroksit olup suda tamamen iyonlaşan kuvvetli bir bazdır. (Doğru)\n- II. Ortamdaki suyu tutabilen, yani nem çekici (higroskopik) bir katıdır. (Doğru)\n- III. Yağlarla tepkimeye girerek sabun oluşturur; ayrıca deterjan, kâğıt ve tekstil üretiminde kullanılır. (Doğru)\n\nÜç yargı da doğru olduğundan cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_09_ayd_033",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Kalsiyum hidroksit ile ilgili;\nI. CaCO₃(k) → CaO(k) + CO₂(g) (ısı ile)\n   CaO(k) + H₂O(s) → Ca(OH)₂(k)\n   tepkimeleri sonucu kalsiyum hidroksit oluşur.\nII. Halk arasında sönmemiş kireç olarak bilinir.\nIII. Gübre sanayinde kullanılır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Kalsiyum hidroksit, Ca(OH)₂ formülüne sahip kuvvetli bir bazdır. Yargıları inceleyelim:\n- I. Kireç taşının (CaCO₃) ısıtılmasıyla sönmemiş kireç (CaO) ve CO₂ gazı oluşur; sönmemiş kirecin suyla tepkimesinden de kalsiyum hidroksit [Ca(OH)₂] elde edilir. (Doğru)\n- II. Kalsiyum hidroksit halk arasında \"sönmüş kireç\" olarak bilinir. \"Sönmemiş kireç\" olarak bilinen bileşik ise CaO'dur. (Yanlış)\n- III. I. yargı doğru, II. yargı yanlış olduğundan seçenekler arasında tek uygun şık A'dır.\n\nDoğru cevap A seçeneğidir."
+  },
+  {
+    "id": "kim_09_ayd_034",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Potasyum hidroksitin kullanım alanları ile ilgili;\nI. Bazı özel pillerin (alkali pil) üretiminde kullanılır.\nII. Yumuşak sabun (arap sabunu) elde etmek için kullanılır.\nIII. Tarım ilaçları ve suni gübre üretiminde kullanılır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Potasyum hidroksitin (KOH - potas kostik) kullanım alanlarını inceleyelim:\n- I. İletkenliği ve bazik özelliği nedeniyle alkali pil gibi özel pillerin üretiminde elektrolit olarak kullanılır. (Doğru)\n- II. Bitkisel veya hayvansal yağlarla tepkimeye sokularak yumuşak sabun (arap sabunu) elde edilmesinde kullanılır. (Doğru)\n- III. Potasyum kaynağı olarak suni gübre ve tarım ilaçlarının üretiminde kullanılır. (Doğru)\n\nÜç yargı da doğru olduğundan cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_09_ayd_035",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Kimyasal formülü Mg(OH)₂ olan bileşik ile ilgili aşağıda verilen yargılardan hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) MgCO₃(k) → MgO(k) + CO₂(g) (ısı ile), MgO(k) + H₂O(s) → Mg(OH)₂(k) tepkimeleri sonucu oluşur.",
+      "B) Suda çözündüğünde H₃O⁺ sayısını artırır.",
+      "C) Bu bileşiğin suyla karışımına magnezya sütü denir.",
+      "D) Mide için antiasit ilaçlarının üretiminde kullanılır.",
+      "E) Sulu çözeltisinin pH değeri 7 büyüktür."
+    ],
+    "cevap": "B) Suda çözündüğünde H₃O⁺ sayısını artırır.",
+    "aciklama": "Magnezyum hidroksit [Mg(OH)₂] bir bazdır. Seçenekleri inceleyelim:\n- A) Magnezyum karbonatın (MgCO₃) ısıtılmasıyla MgO oluşur, MgO'nun suyla tepkimesinden de Mg(OH)₂ elde edilir. (Doğru)\n- B) Bazlar suda çözündüğünde hidroksit (OH⁻) iyonu sayısını artırır, hidronyum (H₃O⁺) iyonu sayısını ise azaltır. H₃O⁺ sayısını artıran maddeler asitlerdir. (Yanlış)\n- C) Mg(OH)₂ suda az çözünür ve suyla oluşturduğu beyaz süspansiyona \"magnezya sütü\" denir. (Doğru)\n- D) Mide asidini nötrleştirdiği için antiasit (mide ilacı) yapımında kullanılır. (Doğru)\n- E) Bazik özellik gösterdiği için 25 °C'ta sulu çözeltisinin pH değeri 7'den büyüktür. (Doğru)\n\nYanlış olan yargı B seçeneğidir."
+  }
+]

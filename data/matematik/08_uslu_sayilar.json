@@ -1,0 +1,2212 @@
+[
+  {
+    "id": "mat_08_k_01",
+    "kaynak": "YKS TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(-2)⁴ - (-3)² + (-1)¹⁰³ işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "8",
+      "-6",
+      "24",
+      "7"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (-2)⁴ = +16 (Parantez içi ve çift kuvvet pozitif yapar)\n2) (-3)² = +9\n3) (-1)¹⁰³ = -1 (Negatif sayının tek kuvveti negatiftir)\n4) İşlem: 16 - 9 + (-1) = 7 - 1 = 6 bulunur."
+  },
+  {
+    "id": "mat_08_o_01",
+    "kaynak": "YKS TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "(3^(x+2) - 3^(x+1)) / 3^x işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "3",
+      "9",
+      "2",
+      "18"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Ortak Paranteze Alma Yolu:\n1) 3^(x+2) = 3^x × 3² = 9 × 3^x\n2) 3^(x+1) = 3^x × 3¹ = 3 × 3^x\n3) Pay kısmı: 9 × 3^x - 3 × 3^x = 6 × 3^x\n4) Paydaya bölelim:\n   (6 × 3^x) / 3^x = 3^x'ler sadeleşir ve 6 kalır."
+  },
+  {
+    "id": "mat_08_z_01",
+    "kaynak": "YKS TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Zor",
+    "soru": "8⁴ × 25⁶ sayısı kaç basamaklıdır?",
+    "gorsel": null,
+    "siklar": [
+      "13",
+      "12",
+      "14",
+      "11",
+      "10"
+    ],
+    "cevap": "13",
+    "aciklama": "💡 Basamak Sayısı Bulma Kuralı (10'un Kuvveti Yapma):\n10 = 2 × 5 olduğundan sayıları 2 ve 5 tabanına çeviririz:\n1) 8⁴ = (2³)⁴ = 2¹²\n2) 25⁶ = (5²)⁶ = 5¹²\n3) Çarpalım:\n   2¹² × 5¹² = (2 × 5)¹² = 10¹²\n4) 10¹² demek 1'in yanına 12 tane sıfır gelmesi demektir:\n   1 (bir basamak) + 12 sıfır = Toplam 13 basamaklıdır!"
+  },
+  {
+    "id": "mat_08_osym_01",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir laboratuvardaki bakteri popülasyonu her 20 dakikada bir 2 katına çıkmaktadır. Başlangıçta 16 adet bakterinin bulunduğu bir petri kabında 3 saatin sonunda toplam kaç bakteri bulunur?",
+    "gorsel": null,
+    "siklar": [
+      "2¹³",
+      "2¹²",
+      "2¹⁴",
+      "2¹⁰",
+      "2¹⁵"
+    ],
+    "cevap": "2¹³",
+    "aciklama": "⭐ ÖSYM Tarzı Üslü Artış Modeli:\n1) 3 saat = 3 × 60 = 180 dakikadır.\n2) Her 20 dakikada bir bölündüğüne göre bölünme sayısı:\n   180 ÷ 20 = 9 kez bakteri sayısı 2 katına çıkacaktır.\n3) Başlangıçtaki bakteri sayısı: 16 = 2⁴\n4) 9 kez 2 katına çıkarsa:\n   2⁴ × 2⁹ = 2^(4 + 9) = 2¹³ bakteri bulunur."
+  },
+  {
+    "id": "mat_08_k_02",
+    "kaynak": "YKS TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(2⁴ × 4³ × 8²) / 16³ işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "cevap": "16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tüm sayıları ortak taban olan 2 tabanında yazalım:\n   • 2⁴ = 2⁴\n   • 4³ = (2²)³ = 2⁶\n   • 8² = (2³)² = 2⁶\n   • 16³ = (2⁴)³ = 2¹²\n2) Pay kısmını hesaplayalım (Tabanlar aynıysa üsler toplanır):\n   2⁴ × 2⁶ × 2⁶ = 2⁴⁺⁶⁺⁶ = 2¹⁶\n3) Payda: 2¹²\n4) Bölme işleminde tabanlar aynıysa üsler çıkarılır:\n   2¹⁶ / 2¹² = 2¹⁶⁻¹² = 2⁴ = 16 bulunur."
+  },
+  {
+    "id": "mat_08_o_02",
+    "kaynak": "YKS TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "2ˣ = a ve 3ˣ = b olduğuna göre,\n72ˣ ifadesinin a ve b türünden eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "a³ × b²",
+      "a² × b³",
+      "a³ × b",
+      "a × b³",
+      "a² × b²"
+    ],
+    "cevap": "a³ × b²",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 72 sayısını asal çarpanlarına ayıralım:\n   72 = 8 × 9 = 2³ × 3²\n2) 72ˣ = (2³ × 3²)ˣ = (2³)ˣ × (3²)ˣ = (2ˣ)³ × (3ˣ)²\n3) Soruda verilen 2ˣ = a ve 3ˣ = b eşitliklerini yerine yazalım:\n   (a)³ × (b)² = a³ × b² bulunur."
+  },
+  {
+    "id": "mat_08_z_02",
+    "kaynak": "YKS TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Zor",
+    "soru": "3^(x + 2) - 3^x = 216 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 3^(x + 2) ifadesini parçalayalım:\n   3^(x + 2) = 3^x × 3² = 9 × 3^x\n2) Denklemde yerine yazalım:\n   9 × 3^x - 3^x = 216\n3) 3^x ortak parantezine alalım:\n   3^x × (9 - 1) = 216\n   3^x × 8 = 216\n4) Her iki tarafı 8'e bölelim:\n   3^x = 216 / 8 = 27\n5) 27 = 3³ olduğuna göre x = 3 bulunur."
+  },
+  {
+    "id": "mat_08_osym_02",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir laboratuvarda incelenen bir bakteri türünün sayısı her 20 dakikada bir 2 katına çıkmaktadır.\nBaşlangıçta kapta 8 adet bakteri olduğuna göre, 3 saatin sonunda kapta kaç adet bakteri bulunur?",
+    "gorsel": null,
+    "siklar": [
+      "2¹⁰",
+      "2¹¹",
+      "2¹²",
+      "2¹³",
+      "2¹⁴"
+    ],
+    "cevap": "2¹²",
+    "aciklama": "⭐ ÖSYM Tarzı Üstel Artış Modeli:\n1) 3 saat = 3 × 60 = 180 dakikadır.\n2) Her 20 dakikada bir ikiye katlandığına göre bölünme sayısı:\n   180 / 20 = 9 kez ikiye katlanır.\n3) Başlangıçtaki bakteri sayısı: 8 = 2³ adettir.\n4) 9 kez 2 ile çarpılacaktır:\n   Sonuç = 2³ × 2⁹ = 2³⁺⁹ = 2¹² adet bakteri bulunur."
+  },
+  {
+    "id": "mat_08_3d_01",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(5⁻¹ + 7⁰)⁻² · 6²\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "12",
+      "15",
+      "20",
+      "24",
+      "25"
+    ],
+    "cevap": "25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Üsleri hesaplayalım:\n   • 5⁻¹ = 1/5\n   • 7⁰ = 1 (Sıfırıncı kuvvet 1'dir)\n2) Parantez içini toplayalım:\n   1/5 + 1 = 6/5\n3) Parantezin -2. kuvvetini alalım (negatif kuvvet kesri ters çevirir):\n   (6/5)⁻² = (5/6)² = 25 / 36\n4) Şimdi 6² = 36 ile çarpalım:\n   (25 / 36) · 36 = 25 bulunur."
+  },
+  {
+    "id": "mat_08_3d_02",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "12¹² + 5 · 12¹² + 6 · 12¹²\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "12¹³",
+      "12¹⁴",
+      "3 · 12¹⁴",
+      "12¹⁵",
+      "15¹²"
+    ],
+    "cevap": "12¹³",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ortak çarpan olan 12¹² parantezine alalım:\n   12¹² · (1 + 5 + 6)\n2) Parantez içindeki katsayıları toplayalım:\n   1 + 5 + 6 = 12\n3) İşlemi tamamlayalım:\n   12¹² · 12¹ = 12^(12 + 1) = 12¹³ bulunur."
+  },
+  {
+    "id": "mat_08_3d_03",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "4¹⁰ · 3²⁰ · (1/6)²⁰\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/6",
+      "1/3",
+      "1",
+      "3",
+      "6"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 4¹⁰ üslü sayısını 2 tabanında yazalım:\n   4¹⁰ = (2²)¹⁰ = 2²⁰\n2) Şimdi 2²⁰ ile 3²⁰ çarpımını inceleyelim (üsler aynıysa tabanlar çarpılır):\n   2²⁰ · 3²⁰ = (2 · 3)²⁰ = 6²⁰\n3) Son olarak (1/6)²⁰ ile çarpalım:\n   6²⁰ · (1/6)²⁰ = [6 · (1/6)]²⁰ = 1²⁰ = 1 bulunur."
+  },
+  {
+    "id": "mat_08_3d_04",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "Elif, bir pozitif tam sayının karesini almak isterken yanlışlıkla küpünü almış ve sonucu 9¹⁵ olarak bulmuştur.\n\nBuna göre, bulması gereken doğru sonuç kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3⁸",
+      "3¹⁰",
+      "3¹⁵",
+      "3¹⁸",
+      "3²⁰"
+    ],
+    "cevap": "3²⁰",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Elif'in işlem yaptığı sayı x olsun.\n   Küpünü aldığında: x³ = 9¹⁵\n2) 9'u 3 tabanında yazalım:\n   x³ = (3²)¹⁵ = 3³⁰\n3) x'i bulmak için her iki tarafın 1/3 kuvvetini alalım:\n   x = (3³⁰)^(1/3) = 3¹⁰\n4) Elif karesini alması gerekiyordu:\n   x² = (3¹⁰)² = 3²⁰ bulunur."
+  },
+  {
+    "id": "mat_08_3d_05",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "16¹⁵ + 8²⁰\n\ntoplamının %12,5'i aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "2⁶¹",
+      "2⁶⁰",
+      "2⁵⁹",
+      "2⁵⁸",
+      "2⁵⁷"
+    ],
+    "cevap": "2⁵⁸",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen terimleri 2 tabanında yazalım:\n   • 16¹⁵ = (2⁴)¹⁵ = 2⁶⁰\n   • 8²⁰ = (2³)²⁰ = 2⁶⁰\n2) Toplayalım:\n   2⁶⁰ + 2⁶⁰ = 2 · 2⁶⁰ = 2⁶¹\n3) %12,5 kesir olarak:\n   12,5 / 100 = 125 / 1000 = 1 / 8 = 1 / 2³ = 2⁻³\n4) Çarpımı yapalım:\n   2⁶¹ · 2⁻³ = 2^(61 - 3) = 2⁵⁸ bulunur."
+  },
+  {
+    "id": "mat_08_3d_06",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "a = 8 + 8 + ... + 8 (16 tane)\nb = 2 · 2 · ... · 2 (15 tane)\n\nolduğuna göre, a · b çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2²²",
+      "2²¹",
+      "2²⁰",
+      "2¹⁹",
+      "2¹⁸"
+    ],
+    "cevap": "2²²",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplama ve çarpma farkını iyi ayırt edelim:\n   • 16 tane 8'in TOPLAMI: a = 16 · 8\n     16 = 2⁴ ve 8 = 2³  =>  a = 2⁴ · 2³ = 2⁷\n   • 15 tane 2'nin ÇARPIMI: b = 2¹⁵\n2) a · b çarpımını hesaplayalım:\n   a · b = 2⁷ · 2¹⁵ = 2^(7 + 15) = 2²² bulunur."
+  },
+  {
+    "id": "mat_08_3d_07",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(2⁹⁴ - 2⁹³) / 2⁹⁵\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/2",
+      "1/4",
+      "1/8",
+      "1/16",
+      "1/32"
+    ],
+    "cevap": "1/4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Pay kısmında küçük üs olan 2⁹³ parantezine alalım:\n   2⁹⁴ - 2⁹³ = 2⁹³ · (2¹ - 1) = 2⁹³ · 1 = 2⁹³\n2) Kesri düzenleyelim:\n   2⁹³ / 2⁹⁵ = 2^(93 - 95) = 2⁻²\n3) 2⁻² = 1 / 2² = 1/4 bulunur."
+  },
+  {
+    "id": "mat_08_3d_08",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Zor",
+    "soru": "64¹⁵ · 25⁴⁶ · 40³\n\nçarpımının sonucu KAÇ BASAMAKLI bir sayıdır?",
+    "gorsel": null,
+    "siklar": [
+      "60",
+      "67",
+      "92",
+      "94",
+      "97"
+    ],
+    "cevap": "97",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sayının kaç basamaklı olduğunu bulmak için 10'un kuvvetini (2 · 5 = 10) elde etmeliyiz.\n2) Sayıları asal çarpanlarına ayıralım:\n   • 64¹⁵ = (2⁶)¹⁵ = 2⁹⁰\n   • 25⁴⁶ = (5²)⁴⁶ = 5⁹²\n   • 40³ = (2³ · 5)³ = 2⁹ · 5³\n3) Tüm çarpanları birleştirelim:\n   2^(90 + 9) · 5^(92 + 3) = 2⁹⁹ · 5⁹⁵\n4) 10 tabanını oluşturmak için 2⁹⁹'u ayıralım:\n   2⁹⁹ = 2⁴ · 2⁹⁵\n   2⁴ · (2 · 5)⁹⁵ = 16 · 10⁹⁵\n5) 16 sayısı 2 basamaklıdır. Yanına 95 tane sıfır eklenir.\n   Toplam basamak sayısı = 2 + 95 = 97 basamaklıdır."
+  },
+  {
+    "id": "mat_08_3d_09",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "2^x · 3^y = 90\n3^x · 2^y = 12 · 5⁻¹\n\nolduğuna göre, x + y toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki eşitliği taraf tarafa çarpalım:\n   (2^x · 3^y) · (3^x · 2^y) = 90 · (12 / 5)\n2) Sol tarafı tabanları aynı olanlar veya üsleri aynı olanlar şeklinde düzenleyelim:\n   (2 · 3)^x · (3 · 2)^y = 6^x · 6^y = 6^(x + y)\n3) Sağ tarafı hesaplayalım:\n   (90 / 5) · 12 = 18 · 12 = 216\n4) 216 sayısını 6 tabanında yazalım:\n   216 = 6³\n5) 6^(x + y) = 6³  =>  x + y = 3 bulunur."
+  },
+  {
+    "id": "mat_08_ori_01",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "1 / (1 + 3^x) = A\n\nolduğuna göre, 1 / (1 + 3⁻ˣ) ifadesinin A cinsinden eşiti nedir?",
+    "gorsel": null,
+    "siklar": [
+      "1/A",
+      "A - 1",
+      "1 - A",
+      "A + 1",
+      "2 + A"
+    ],
+    "cevap": "1 - A",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci ifadeyi düzenleyelim (3⁻ˣ = 1 / 3^x):\n   1 / [1 + (1 / 3^x)] = 1 / [(3^x + 1) / 3^x] = 3^x / (3^x + 1)\n2) Şimdi ilk ifade ile ikinci ifadeyi toplayalım:\n   A + [3^x / (3^x + 1)] = [1 / (3^x + 1)] + [3^x / (3^x + 1)] = (1 + 3^x) / (1 + 3^x) = 1\n3) Toplamları 1 olduğuna göre:\n   İkinci ifade = 1 - A bulunur."
+  },
+  {
+    "id": "mat_08_ori_02",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "3^x - M = 0 olduğuna göre,\n9^(x + 1)\n\nifadesinin M türünden değeri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "9 + M",
+      "9M",
+      "9M²",
+      "M/9",
+      "9/M"
+    ],
+    "cevap": "9M²",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 3^x - M = 0  =>  3^x = M'dir.\n2) 9^(x + 1) ifadesini üslü sayı kurallarıyla parçalayalım:\n   9^(x + 1) = 9^x · 9¹\n3) 9 = 3² olduğundan:\n   9^x = (3²)^x = (3^x)²\n4) 3^x yerine M yazalım:\n   (M)² · 9 = 9M² bulunur."
+  },
+  {
+    "id": "mat_08_ori_03",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "2^a = 3 olduğuna göre,\n8^a + 4^(a + 1)\n\nifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "40",
+      "48",
+      "52",
+      "56",
+      "63"
+    ],
+    "cevap": "63",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Terimleri 2^a cinsinden yazalım:\n   • 8^a = (2³)^a = (2^a)³ = 3³ = 27\n   • 4^(a + 1) = 4^a · 4¹ = (2²)^a · 4 = (2^a)² · 4 = 3² · 4 = 9 · 4 = 36\n2) Toplayalım:\n   27 + 36 = 63 bulunur."
+  },
+  {
+    "id": "mat_08_3d_010",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "((0,0032)⁻² · (0,00004)⁻³) / (0,02)⁻¹¹ işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5/16",
+      "5/32",
+      "10",
+      "20",
+      "30"
+    ],
+    "cevap": "5/16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ondalıklı sayıları 2 ve 10'un kuvvetleri biçiminde yazalım:\n   - 0,0032 = 32 · 10⁻⁴ = 2⁵ · 10⁻⁴\n   - 0,00004 = 4 · 10⁻⁵ = 2² · 10⁻⁵\n   - 0,02 = 2 · 10⁻²\n2) Paydaki ifadeleri hesaplayalım:\n   - (2⁵ · 10⁻⁴)⁻² = 2⁻¹⁰ · 10⁸\n   - (2² · 10⁻⁵)⁻³ = 2⁻⁶ · 10¹⁵\n   Pay = 2⁻¹⁰ · 2⁻⁶ · 10⁸ · 10¹⁵ = 2⁻¹⁶ · 10²³.\n3) Paydayı hesaplayalım: (2 · 10⁻²)⁻¹¹ = 2⁻¹¹ · 10²².\n4) Payı paydaya bölelim: (2⁻¹⁶ · 10²³) / (2⁻¹¹ · 10²²) = 2⁻¹⁶⁻⁽⁻¹¹⁾ · 10²³⁻²² = 2⁻⁵ · 10¹ = 10/32 = 5/16. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "mat_08_3d_011",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "a = 8 + 8 + 8 + ... + 8 (16 tane)\nb = 2 · 2 · 2 · ... · 2 (15 tane)\nolduğuna göre, a · b çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2²²",
+      "2²¹",
+      "2²⁰",
+      "2¹⁹",
+      "2¹⁸"
+    ],
+    "cevap": "2²²",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a sayısı 16 tane 8'in toplamı olduğundan: a = 16 · 8 = 2⁴ · 2³ = 2⁷ olur.\n2) b sayısı 15 tane 2'nin çarpımı olduğundan: b = 2¹⁵ olur.\n3) İki sayının çarpımı: a · b = 2⁷ · 2¹⁵ = 2⁷⁺¹⁵ = 2²². Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "mat_08_3d_012",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "64¹⁵ · 25⁴⁶ · 40³ çarpımının sonucu kaç basamaklı bir sayıdır?",
+    "gorsel": null,
+    "siklar": [
+      "60",
+      "67",
+      "92",
+      "94",
+      "97"
+    ],
+    "cevap": "97",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tüm çarpanları asal çarpanlarının kuvveti şeklinde yazalım:\n   - 64¹⁵ = (2⁶)¹⁵ = 2⁹⁰\n   - 25⁴⁶ = (5²)⁴⁶ = 5⁹²\n   - 40³ = (2³ · 5)³ = 2⁹ · 5³\n2) Çarpımı düzenleyelim: 2⁹⁰ · 2⁹ · 5⁹² · 5³ = 2⁹⁹ · 5⁹⁵.\n3) 10'un kuvvetini elde etmek için 2⁹⁹ ifadesini 2⁴ · 2⁹⁵ şeklinde ayıralım: 2⁴ · (2⁹⁵ · 5⁹⁵) = 16 · 10⁹⁵.\n4) 16 sayısı 2 basamaklıdır ve sonuna 95 tane sıfır gelir; dolayısıyla sayı 2 + 95 = 97 basamaklıdır. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "mat_08_3d_013",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Zor",
+    "soru": "a ve b pozitif tam sayılardır.\n(9/4)ᵃ⁻ᵇ · (3/4)ᵇ⁻ᵃ = 27²⁷\nolduğuna göre, a + b toplamı en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "82",
+      "83",
+      "84",
+      "85",
+      "86"
+    ],
+    "cevap": "83",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitliğin sol tarafındaki (3/4)ᵇ⁻ᵃ ifadesini üssün işaretini değiştirerek ters çevirelim: (3/4)⁻⁽ᵃ⁻ᵇ⁾ = (4/3)ᵃ⁻ᵇ.\n2) Üsler aynı (a - b) olduğu için tabanları çarpalım: (9/4 · 4/3)ᵃ⁻ᵇ = 3ᵃ⁻ᵇ.\n3) Sağ taraftaki 27²⁷ ifadesini 3 tabanında yazalım: 27²⁷ = (3³)²⁷ = 3⁸¹.\n4) 3ᵃ⁻ᵇ = 3⁸¹ eşitliğinden a - b = 81, yani a = b + 81 bulunur.\n5) a ve b pozitif tam sayılar olduğundan a + b = 2b + 81 toplamını en küçük yapmak için b = 1 seçilir. Bu durumda a = 82 ve a + b = 82 + 1 = 83 olur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_08_3d_014",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Zor",
+    "soru": "2ˣ · 3ʸ = 90\n3ˣ · 2ʸ = 12 · 5⁻¹\nolduğuna göre, x + y toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen iki denklemi taraf tarafa çarpalım: (2ˣ · 3ʸ) · (3ˣ · 2ʸ) = 90 · 12 · 5⁻¹.\n2) Sol tarafta aynı tabanlı üslü ifadeleri birleştirelim: 2ˣ⁺ʸ · 3ˣ⁺ʸ = (2 · 3)ˣ⁺ʸ = 6ˣ⁺ʸ.\n3) Sağ tarafı hesaplayalım: 90 · 12 · (1/5) = 18 · 12 = 216 = 6³.\n4) 6ˣ⁺ʸ = 6³ eşitliğinden tabanlar aynı olduğu için x + y = 3 bulunur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_08_3d_015",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(-1/27)^(-2/3) ifadesinin en sade şekli aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "1/18",
+      "1/9",
+      "9",
+      "18",
+      "27"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Negatif üssü pozitife çevirmek için tabandaki kesri ters çevirelim: (-1/27)^(-2/3) = (-27)^(2/3).\n2) -27 sayısını üslü biçimde yazalım: -27 = (-3)³.\n3) İfadeyi yerine yazıp üssün üssünü çarpalım: ((-3)³)^(2/3) = (-3)^(3 · 2/3) = (-3)².\n4) (-3)² = 9 bulunur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_08_3d_016",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(((-2)³)⁴)⁵ + ((-2⁴)³)⁵ işleminin sonucu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-2⁶¹",
+      "-2⁶⁰",
+      "0",
+      "2⁶⁰",
+      "2⁶¹"
+    ],
+    "cevap": "0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk terim olan (((-2)³)⁴)⁵ ifadesinin işaretini inceleyelim: (-2)³ negatiftir, 4. kuvveti çift olduğu için pozitif olur, 5. kuvveti de pozitif kalır. Üsleri çarparsak 3 · 4 · 5 = 60 olur; yani ilk terim 2⁶⁰ değerine eşittir.\n2) İkinci terim olan ((-2⁴)³)⁵ ifadesinde parantez içindeki -2⁴ = -(2⁴) olduğundan taban negatiftir. 3 ve 5 tek sayılar olduğu için sonuç negatif kalır.\n3) Üsleri çarparsak 4 · 3 · 5 = 60 olur; yani ikinci terim -2⁶⁰ değerine eşittir.\n4) İki terimi toplayalım: 2⁶⁰ + (-2⁶⁰) = 0 bulunur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_08_3d_017",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "a ve b pozitif tam sayılardır.\n324¹⁰ = 2ᵃ · 3ᵇ\nolduğuna göre, a + b toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "40",
+      "50",
+      "60",
+      "70",
+      "80"
+    ],
+    "cevap": "60",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 324 sayısını asal çarpanlarına ayıralım: 324 = 4 · 81 = 2² · 3⁴.\n2) Eşitliğin sol tarafını düzenleyelim: 324¹⁰ = (2² · 3⁴)¹⁰ = 2²⁰ · 3⁴⁰.\n3) 2²⁰ · 3⁴⁰ = 2ᵃ · 3ᵇ ve a, b pozitif tam sayılar olduğuna göre a = 20 ve b = 40 olur.\n4) Buna göre a + b = 20 + 40 = 60 bulunur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_08_3d_018",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "3ᵃ = 64\n4ᵇ = 27\nolduğuna göre, a · b çarpımının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "4",
+      "6",
+      "8",
+      "9"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitliklerdeki sayıları aynı tabanlarda yazalım: 64 = 4³ ve 27 = 3³ olduğundan 3ᵃ = 4³ ve 4ᵇ = 3³ olur.\n2) İlk eşitliğin her iki tarafının b. kuvvetini alalım: (3ᵃ)ᵇ = (4³)ᵇ.\n3) Üslerin yerini değiştirip 4ᵇ = 3³ bilgisini kullanalım: 3^(a·b) = (4ᵇ)³ = (3³)³ = 3⁹.\n4) Tabanlar eşit olduğu için üsler de eşittir: a · b = 9 bulunur. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_08_3d_019",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "Bazı varlıkların kütlelerinin kilogram cinsinden yaklaşık değerleri aşağıda verilmiştir:\n• Güneş (G): 2 × 10³⁰ kg\n• Dünya (D): 6 × 10²⁴ kg\n• Kamyon (K): 5 × 10³ kg\n• Ağaç (A): 7 × 10¹ kg\n• Bakteri (B): 1 × 10⁻¹⁵ kg\n• Elektron (E): 9 × 10⁻³¹ kg\n\nBu verilere göre G/D, K/A, B/E oranları arasındaki sıralamalardan hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "G/D < K/A < B/E",
+      "K/A < G/D < B/E",
+      "B/E < K/A < G/D",
+      "K/A < B/E < G/D",
+      "B/E < G/D < K/A"
+    ],
+    "cevap": "K/A < G/D < B/E",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) G/D oranını hesaplayalım: (2 × 10³⁰) / (6 × 10²⁴) = (1/3) × 10⁶ ≈ 3,33 × 10⁵.\n2) K/A oranını hesaplayalım: (5 × 10³) / (7 × 10¹) = (5/7) × 10² ≈ 71,4.\n3) B/E oranını hesaplayalım: (1 × 10⁻¹⁵) / (9 × 10⁻³¹) = (1/9) × 10¹⁶ ≈ 1,11 × 10¹⁵.\n4) Bulduğumuz 10 kuvveti mertebelerini karşılaştırdığımızda K/A < G/D < B/E sıralaması elde edilir. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_08_3d_020",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "5²ˣ⁻¹ = 20\nolduğuna göre, 5ˣ⁺¹ ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "10",
+      "20",
+      "50",
+      "100"
+    ],
+    "cevap": "50",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 5²ˣ⁻¹ = 20 eşitliğini parçalayalım: 5²ˣ / 5 = 20 olur.\n2) Buradan 5²ˣ = 100, yani (5ˣ)² = 100 elde edilir.\n3) 5ˣ daima pozitif olduğu için 5ˣ = 10 bulunur.\n4) İstenen ifadeyi düzenleyelim: 5ˣ⁺¹ = 5ˣ · 5 = 10 · 5 = 50 olur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_08_3d_021",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "5ˣ = 3ʸ = 12\nolduğuna göre, 15^(x·y) / 12^(x + y) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "25",
+      "9",
+      "8",
+      "1",
+      "1/2"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 5ˣ = 12 eşitliğinin her iki tarafının y. kuvvetini alalım: 5^(x·y) = 12ʸ.\n2) 3ʸ = 12 eşitliğinin her iki tarafının x. kuvvetini alalım: 3^(x·y) = 12ˣ.\n3) İstenen kesrin payını düzenleyelim: 15^(x·y) = (5 · 3)^(x·y) = 5^(x·y) · 3^(x·y) = 12ʸ · 12ˣ = 12^(x + y).\n4) Pay ve payda eşit olduğu için 12^(x + y) / 12^(x + y) = 1 bulunur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_08_3d_022",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Zor",
+    "soru": "32ᵃ = 2ᵇ\naᵇ = 5²⁵⁰\nolduğuna göre, a + b toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "200",
+      "175",
+      "150",
+      "125",
+      "100"
+    ],
+    "cevap": "150",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 32ᵃ = 2ᵇ eşitliğinde 32 = 2⁵ yazalım: (2⁵)ᵃ = 2ᵇ ⇒ 2⁵ᵃ = 2ᵇ ⇒ b = 5a.\n2) İkinci eşitlikte b yerine 5a yazalım: a⁵ᵃ = 5²⁵⁰.\n3) Her iki tarafı 5. kuvvet şeklinde düzenleyelim: (aᵃ)⁵ = (5⁵⁰)⁵ ⇒ aᵃ = 5⁵⁰.\n4) 5⁵⁰ ifadesini taban ve üssü eşit olacak biçimde yazalım: 5⁵⁰ = (5²)²⁵ = 25²⁵. Buradan a = 25 bulunur.\n5) b = 5a = 5 · 25 = 125 olur. Böylece a + b = 25 + 125 = 150 bulunur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_08_3d_023",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Zor",
+    "soru": "9 < 3ᵃ < 243\n1/4 < (1/2)ᵇ < 8\nolduğuna göre, 3a - 2b ifadesinin alabileceği en büyük ve en küçük tam sayı değerinin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "23",
+      "24",
+      "25",
+      "26",
+      "27"
+    ],
+    "cevap": "23",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk eşitsizliği 3 tabanında yazalım: 3² < 3ᵃ < 3⁵. Taban 1'den büyük olduğu için 2 < a < 5 olur.\n2) İkinci eşitsizliği 2 tabanında yazalım: 2⁻² < 2⁻ᵇ < 2³. Taban 1'den büyük olduğu için -2 < -b < 3 olur; buradan -3 < b < 2 elde edilir.\n3) 3a - 2b ifadesinin aralığını bulmak için 2 < a < 5 eşitsizliğini 3 ile çarpalım: 6 < 3a < 15.\n4) -3 < b < 2 eşitsizliğini -2 ile çarpalım (yön değişir): -4 < -2b < 6.\n5) İki eşitsizliği taraf tarafa toplayalım: 6 - 4 < 3a - 2b < 15 + 6 ⇒ 2 < 3a - 2b < 21.\n6) Bu aralıktaki en küçük tam sayı 3, en büyük tam sayı 20 olduğundan toplamları 3 + 20 = 23 olur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_08_3d_024",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıda 3 ile başlayıp sekizer kat artarak (1/3)²⁻⁵ˣ ile biten bir sayı dizisi verilmiştir.\n3, 27, 243, ..., (1/3)²⁻⁵ˣ\nSayı dizisinin terim sayısı 12 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir sayının sekizer kat artması, kendisinin 1 + 8 = 9 katına (yani 3² katına) çıkması demektir. Dizideki terimler 3¹ = 3, 3³ = 27, 3⁵ = 243 şeklinde 3² katına çıkarak ilerlemektedir.\n2) Terim sayısı 12 olduğuna göre 12. terim, 1. terimin 11 kez 3² ile çarpılmasıyla elde edilir: 3¹ · (3²)¹¹ = 3¹ · 3²² = 3²³.\n3) Son terim olan (1/3)²⁻⁵ˣ ifadesini 3 tabanında yazalım: (3⁻¹)²⁻⁵ˣ = 3⁵ˣ⁻².\n4) İki ifadeyi eşitleyelim: 3⁵ˣ⁻² = 3²³ ⇒ 5x - 2 = 23 ⇒ 5x = 25 ⇒ x = 5 bulunur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_08_3d_025",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "64^(0,1̅) · 64^(0,2̅) · 64^(0,3̅)\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "6",
+      "8",
+      "16",
+      "32"
+    ],
+    "cevap": "16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Devirli ondalık sayıları rasyonel sayıya çevirelim: 0,1̅ = 1/9, 0,2̅ = 2/9 ve 0,3̅ = 3/9 olur.\n2) Tabanlar aynı (64) olduğu için çarpma işleminde üsler toplanır: 64^(1/9 + 2/9 + 3/9) = 64^(6/9) = 64^(2/3).\n3) 64 = 2⁶ olduğundan ifadeyi düzenleyelim: (2⁶)^(2/3) = 2^(6 · 2/3) = 2⁴ = 16 bulunur.\n4) Doğru seçenek D şıkkı olan 16'dır."
+  },
+  {
+    "id": "mat_08_3d_026",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "((-1/3)⁷ · (-3⁶)) / (-(-3)³)\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3⁻⁴",
+      "3⁻³",
+      "3³",
+      "3⁴",
+      "3⁵"
+    ],
+    "cevap": "3⁻⁴",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Pay kısmındaki terimleri 3 tabanında ve işaretlerine dikkat ederek yazalım: (-1/3)⁷ = -3⁻⁷ ve parantez içindeki -3⁶ ifadesinin işareti negatiftir (-3⁶).\n2) Payı çarpalım: (-3⁻⁷) · (-3⁶) = +3^(-7 + 6) = 3⁻¹.\n3) Payda kısmını hesaplayalım: (-3)³ = -3³ olduğundan -(-3)³ = -(-3³) = 3³ olur.\n4) Bölme işlemini yapalım: 3⁻¹ / 3³ = 3^(-1 - 3) = 3⁻⁴ bulunur.\n5) Doğru seçenek A şıkkı olan 3⁻⁴'tür."
+  },
+  {
+    "id": "mat_08_3d_027",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "7^(x + 2) = 343^(2 - x)\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/5",
+      "1/4",
+      "1/2",
+      "1",
+      "2"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 343 sayısını 7'nin kuvveti olarak yazalım: 343 = 7³.\n2) Eşitliği düzenleyelim: 7^(x + 2) = (7³)^(2 - x) = 7^(6 - 3x).\n3) Tabanlar aynı (7) olduğundan üsleri eşitleyelim: x + 2 = 6 - 3x.\n4) Denklemi çözelim: 4x = 4 => x = 1 bulunur.\n5) Doğru seçenek D şıkkı olan 1'dir."
+  },
+  {
+    "id": "mat_08_3d_028",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "Benzer olan iki üçgenin alanlarının oranı, benzerlik oranının karesine eşittir.\nBuna göre, alanları 16⁶ cm² ve 32⁴ cm² olan benzer üçgenlerin benzerlik oranı aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "√2",
+      "2",
+      "2√2",
+      "4",
+      "4√2"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen alanları 2 tabanında yazalım: 16⁶ = (2⁴)⁶ = 2²⁴ cm² ve 32⁴ = (2⁵)⁴ = 2²⁰ cm².\n2) Benzer iki üçgenin alanlarının oranı, benzerlik oranının (k) karesine eşittir: k² = 2²⁴ / 2²⁰ = 2⁴ = 16 (veya 2²⁰ / 2²⁴ = 1/16).\n3) k² = 16 ise pozitif benzerlik oranı k = 4 olur (diğer durumda 1/4 olur).\n4) Şıklarda 4 bulunduğu için doğru seçenek D şıkkıdır."
+  },
+  {
+    "id": "mat_08_3d_029",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "(2ˣ / 4)ˣ = 1/2\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-3",
+      "-2",
+      "-1",
+      "0",
+      "1"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Parantez içini ve sağ tarafı 2 tabanında yazalım: (2ˣ / 2²)ˣ = 2⁻¹.\n2) Üslü ifadelerde bölme ve üssün üssü kurallarını uygulayalım: (2^(x - 2))ˣ = 2⁻¹ => 2^(x² - 2x) = 2⁻¹.\n3) Tabanlar aynı olduğu için üsleri eşitleyelim: x² - 2x = -1.\n4) Denklemi düzenleyelim: x² - 2x + 1 = 0 => (x - 1)² = 0 => x = 1 bulunur.\n5) Doğru seçenek E şıkkı olan 1'dir."
+  },
+  {
+    "id": "mat_08_3d_030",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "(3x - 10)⁴ = (2x - 20)⁴\nolduğuna göre, x'in alabileceği en büyük değer kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "6",
+      "8",
+      "10",
+      "15"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitlikteki üs 4 (çift sayı) olduğu için tabanlar birbirine eşit ya da zıt işaretli olabilir.\n2) 1. durum: 3x - 10 = 2x - 20 => x = -10.\n3) 2. durum: 3x - 10 = -(2x - 20) => 3x - 10 = -2x + 20 => 5x = 30 => x = 6.\n4) x'in alabileceği değerler -10 ve 6 olduğundan en büyük değer 6'dır.\n5) Doğru seçenek B şıkkı olan 6'dır."
+  },
+  {
+    "id": "mat_08_3d_031",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir anne çocuğunun boyundaki değişimi takip edebilmek için kapının kenarına bir boy ölçme düzeneği hazırlıyor.\nA noktasının yerden yüksekliği 7 · 2⁹ milimetre, B noktasının yerden yüksekliği 3 · 2⁷ milimetredir.\nA ve B noktası arasına bu noktaların arasını eşit uzunluklara ayıracak şekilde 39 çizgi atıldığına göre, atılan ardışık iki çizgi arasındaki mesafe kaç milimetredir?",
+    "gorsel": null,
+    "siklar": [
+      "72",
+      "80",
+      "96",
+      "100",
+      "120"
+    ],
+    "cevap": "80",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A ve B noktaları arasındaki mesafeyi bulalım: 7 · 2⁹ - 3 · 2⁷ = 7 · 2² · 2⁷ - 3 · 2⁷ = (28 - 3) · 2⁷ = 25 · 128 = 3200 milimetre.\n2) A ile B noktası arasına 39 çizgi atıldığında iki nokta arası 39 + 1 = 40 eşit parçaya bölünür.\n3) Ardışık iki çizgi arasındaki mesafe = 3200 / 40 = 80 milimetre olur.\n4) Doğru seçenek B şıkkı olan 80'dir."
+  },
+  {
+    "id": "mat_08_3d_032",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "2ˣ = 3\n4^(2y) = 12\nolduğuna göre, 4y - x ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci eşitliği 2 tabanında yazalım: 4^(2y) = (2²)^(2y) = 2^(4y) = 12.\n2) İstenen üs olan (4y - x) ifadesini elde etmek için 2^(4y) değerini 2ˣ değerine bölelim:\n   2^(4y - x) = 2^(4y) / 2ˣ = 12 / 3 = 4.\n3) 2^(4y - x) = 2² olduğundan 4y - x = 2 bulunur.\n4) Doğru seçenek B şıkkı olan 2'dir."
+  },
+  {
+    "id": "mat_08_3d_033",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "(1 - 1/25ˣ) : (1 + 1/5ˣ) = -24\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-3",
+      "-2",
+      "-1",
+      "1",
+      "2"
+    ],
+    "cevap": "-2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1 - 1/25ˣ ifadesini iki kare farkı özdeşliğiyle çarpanlarına ayıralım: 1 - 1/25ˣ = (1 - 1/5ˣ) · (1 + 1/5ˣ).\n2) Bu ifadeyi (1 + 1/5ˣ) ile böldüğümüzde ortak çarpan sadeleşir ve denklem 1 - 1/5ˣ = -24 haline gelir.\n3) Denklemi çözelim: 1 + 24 = 1/5ˣ => 1/5ˣ = 25 => 5⁻ˣ = 5².\n4) Tabanlar eşit olduğundan -x = 2 => x = -2 bulunur.\n5) Doğru seçenek B şıkkı olan -2'dir."
+  },
+  {
+    "id": "mat_08_3d_034",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "2ᵃ = 3^(a + 1)\nolduğuna göre, (9/4)^(a + 1) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/2",
+      "1/3",
+      "1/4",
+      "1/6",
+      "1/9"
+    ],
+    "cevap": "1/4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İstenen ifadeyi düzenleyelim: (9/4)^(a + 1) = (3² / 2²)^(a + 1) = (3^(a + 1))² / (2^(a + 1))².\n2) Soruda 3^(a + 1) = 2ᵃ olarak verilmiştir. Pay kısmında yerine yazalım:\n   (2ᵃ)² / (2^(a + 1))² = 2^(2a) / 2^(2a + 2).\n3) Tabanlar aynı olduğu için bölmede üsler çıkarılır: 2^(2a - (2a + 2)) = 2⁻² = 1/4 bulunur.\n4) Doğru seçenek C şıkkı olan 1/4'tür."
+  },
+  {
+    "id": "mat_08_3d_035",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Zor",
+    "soru": "3^(27^(732x - 1)) = 27^(3^(2194x))\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5",
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitliğin her iki tarafındaki 27 tabanlarını 3³ şeklinde yazalım.\n2) Sol taraf: 3^(27^(732x - 1)) = 3^((3³)^(732x - 1)) = 3^(3^(3 · (732x - 1))) = 3^(3^(2196x - 3)).\n3) Sağ taraf: 27^(3^(2194x)) = (3³)^(3^(2194x)) = 3^(3¹ · 3^(2194x)) = 3^(3^(2194x + 1)).\n4) En alttaki tabanlar (3) ve bir sonraki tabanlar (3) eşit olduğundan en üstteki üsleri eşitleyelim:\n   2196x - 3 = 2194x + 1 => 2x = 4 => x = 2 bulunur.\n5) Doğru seçenek D şıkkı olan 2'dir."
+  },
+  {
+    "id": "mat_08_3d_036",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "2ᵃ · 3ᵃ · 4ᵃ = (3! · x)ᵃ\n\nolduğuna göre, x aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitliğin sol tarafındaki üslü ifadelerin üsleri aynı (a) olduğu için tabanları çarpabiliriz:\n2ᵃ · 3ᵃ · 4ᵃ = (2 · 3 · 4)ᵃ = 24ᵃ\n2) Sağ tarafta 3! = 3 · 2 · 1 = 6 olduğundan ifade (6 · x)ᵃ olur.\n3) Denklem 24ᵃ = (6 · x)ᵃ haline gelir. Tabanları eşitlediğimizde (a ≠ 0 iken) 24 = 6 · x elde edilir.\n4) Her iki tarafı 6'ya bölersek x = 24 / 6 = 4 olabilir. (Doğru seçenek: D)"
+  },
+  {
+    "id": "mat_08_3d_037",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "aᵇ · aᶜ = aᵇ⁺ᶜ\naᵇ : aᶜ = aᵇ⁻ᶜ\n\nAşağıdaki kutuların içine 8, 32, 4³, 2¹², 2¹³, 128, 2⁸ ve 2¹⁵ sayıları, her kutuya farklı bir sayı gelecek şekilde yerleştirildiğinde tüm eşitlikler sağlanmaktadır.\n\n□ : □ = 2\n□ : □ = 2\n□ : □ = 2\n□ · □ = A\n\nBuna göre, A kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2¹⁰",
+      "2¹⁵",
+      "2¹⁸",
+      "2²¹",
+      "2²⁴"
+    ],
+    "cevap": "2¹⁸",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen 8 sayının tamamını 2'nin kuvveti biçiminde yazalım:\n8 = 2³, 32 = 2⁵, 4³ = (2²)³ = 2⁶, 2¹², 2¹³, 128 = 2⁷, 2⁸, 2¹⁵.\n2) İlk üç eşitlik □ : □ = 2 = 2¹ biçimindedir. Tabanları 2 olan iki sayının bölümünün 2¹ çıkması için üslerinin farkı 1 olmalıdır.\n3) Elimizdeki sayıların üsleri: 3, 5, 6, 7, 8, 12, 13, 15.\n4) Üsleri ardışık (farkı 1) olan sayıları eşleştirelim:\n- 13 - 12 = 1 olduğundan 2¹³ : 2¹² = 2\n- Kalan 5, 6, 7, 8 üslerinden iki çift oluşturabiliriz: 2⁶ : 2⁵ = 2 ve 2⁸ : 2⁷ = 2.\n5) Üsleri 3 ve 15 olan 2³ ile 2¹⁵ sayılarının aralarında farkı 1 olan başka bir sayı yoktur; bu nedenle son eşitlikteki çarpma işlemine bu iki sayı gelmelidir:\nA = 2³ · 2¹⁵ = 2³⁺¹⁵ = 2¹⁸ bulunur. (Doğru seçenek: C)"
+  },
+  {
+    "id": "mat_08_3d_038",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(0,2)ˣ = 125\n\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-4",
+      "-3",
+      "-2",
+      "-1",
+      "2"
+    ],
+    "cevap": "-3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ondalıklı sayıyı kesre çevirelim: 0,2 = 2/10 = 1/5 = 5⁻¹.\n2) 125 sayısını da 5 tabanında yazalım: 125 = 5³.\n3) Denklemde yerine koyalım:\n(5⁻¹)ˣ = 5³\n5⁻ˣ = 5³\n4) Tabanlar eşit olduğu için üsler de eşittir: -x = 3, buradan x = -3 bulunur. (Doğru seçenek: B)"
+  },
+  {
+    "id": "mat_08_3d_039",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "7²⁻ˣ > (1/7)²ˣ⁻¹⁰\n\neşitsizliğini sağlayan en küçük x tam sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitsizliğin sağ tarafındaki 1/7 tabanını 7⁻¹ olarak yazalım:\n(1/7)²ˣ⁻¹⁰ = (7⁻¹)²ˣ⁻¹⁰ = 7⁻²ˣ⁺¹⁰\n2) Eşitsizlik 7²⁻ˣ > 7⁻²ˣ⁺¹⁰ biçimine gelir.\n3) Taban 7 > 1 olduğu için eşitsizlik üslere geçerken yön değiştirmez:\n2 - x > -2x + 10\n4) Terimleri düzenleyelim:\n2x - x > 10 - 2\nx > 8\n5) 8'den büyük en küçük tam sayı 9'dur. (Doğru seçenek: D)"
+  },
+  {
+    "id": "mat_08_3d_040",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(35ˣ + 35ˣ + 35ˣ)/(6 · 7ˣ) = 0,02\n\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-3",
+      "-2",
+      "-1",
+      "2",
+      "3"
+    ],
+    "cevap": "-2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Payda 3 tane 35ˣ toplandığı için pay = 3 · 35ˣ olur. 35ˣ = 5ˣ · 7ˣ biçiminde ayrılabilir.\n2) Sağ taraftaki 0,02 sayısını kesir olarak yazalım: 0,02 = 2/100 = 1/50.\n3) Kesri sadeleştirelim:\n(3 · 5ˣ · 7ˣ) / (6 · 7ˣ) = 1/50\n7ˣ'ler sadeleşir ve 3/6 = 1/2 olur:\n5ˣ / 2 = 1/50\n4) İçler dışlar çarpımı veya sadeleştirme ile:\n5ˣ = 2/50 = 1/25 = 5⁻²\n5) Buradan x = -2 bulunur. (Doğru seçenek: B)"
+  },
+  {
+    "id": "mat_08_3d_041",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "12ˣ⁺¹ = 3ˣ⁺²\n\nolduğuna göre, 3 · 2¹⁻²ˣ ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "12",
+      "10",
+      "8",
+      "6",
+      "4"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitlikte 12 = 4 · 3 = 2² · 3 biçiminde yazalım:\n(2² · 3)ˣ⁺¹ = 3ˣ⁺²\n2²ˣ⁺² · 3ˣ⁺¹ = 3 · 3ˣ⁺¹\n2) Her iki taraftaki 3ˣ⁺¹ ifadeleri sadeleşir (3ˣ⁺¹ ≠ 0):\n2²ˣ⁺² = 3\n3) İstenen ifadeyi düzenleyelim:\n3 · 2¹⁻²ˣ\nYukarıda bulduğumuz 3 = 2²ˣ⁺² değerini yerine yazalım:\n2²ˣ⁺² · 2¹⁻²ˣ = 2²ˣ⁺²⁺¹⁻²ˣ = 2³ = 8 bulunur. (Doğru seçenek: C)"
+  },
+  {
+    "id": "mat_08_3d_042",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Üslü sayı olarak ifade edilmiş hallerinden en az birinde tabanı ile kuvvetinin toplamı asal sayı olan sayılara kuvvetli sayı denir.\n\nÖrneğin; 81 sayısı 3⁴ biçiminde yazılabildiğinden ve 3 + 4 = 7 asal sayı olduğundan 81 kuvvetli sayıdır.\n\nBuna göre, aşağıdaki sayılardan hangisi kuvvetli sayı değildir?",
+    "gorsel": null,
+    "siklar": [
+      "25",
+      "32",
+      "36",
+      "64",
+      "125"
+    ],
+    "cevap": "125",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nSeçeneklerdeki sayıların üslü gösterimlerini ve taban + kuvvet toplamlarını inceleyelim:\n1) 25 = 5² → 5 + 2 = 7 (asal sayıdır, kuvvetli sayıdır).\n2) 32 = 2⁵ → 2 + 5 = 7 (asal sayıdır, kuvvetli sayıdır).\n3) 36 = 36¹ biçiminde de yazılabilir → 36 + 1 = 37 (asal sayıdır, kuvvetli sayıdır).\n4) 64 = 4³ biçiminde de yazılabilir → 4 + 3 = 7 (asal sayıdır, kuvvetli sayıdır).\n5) 125 sayısı üslü olarak yalnızca 5³ (5 + 3 = 8, asal değil) ve 125¹ (125 + 1 = 126, asal değil) biçimlerinde yazılabilir. Hiçbir üslü gösteriminde taban ile kuvvetin toplamı asal sayı olmadığından 125 kuvvetli sayı değildir. (Doğru seçenek: E)"
+  },
+  {
+    "id": "mat_08_3d_043",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "(1/3) · (1/9) · (1/27) · (1/81) · ... · (1/9⁵) = (x²)⁷ / x³\n\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/243",
+      "1/81",
+      "1/27",
+      "1/3",
+      "1"
+    ],
+    "cevap": "1/243",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitliğin sol tarafındaki tüm kesirleri 3 tabanında yazalım:\n1/3 = 3⁻¹, 1/9 = 3⁻², 1/27 = 3⁻³, 1/81 = 3⁻⁴, ..., 1/9⁵ = 1/(3²)⁵ = 3⁻¹⁰.\n2) Çarpma işleminde tabanlar aynı olduğu için üsler toplanır:\n-(1 + 2 + 3 + ... + 10) = -(10 · 11)/2 = -55.\nYani sol taraf 3⁻⁵⁵ olur.\n3) Sağ tarafı düzenleyelim:\n(x²)⁷ / x³ = x¹⁴ / x³ = x¹⁴⁻³ = x¹¹.\n4) Denklem x¹¹ = 3⁻⁵⁵ haline gelir. Sağ tarafı üssü 11 olacak şekilde yazalım:\nx¹¹ = (3⁻⁵)¹¹\n5) Üs (11) tek sayı olduğundan tabanlar doğrudan eşittir:\nx = 3⁻⁵ = 1/243. (Doğru seçenek: A)"
+  },
+  {
+    "id": "mat_08_3d_044",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "m ve n birer tam sayıdır.\n\n5ᵐ⁺ⁿ⁻⁸ = 2ᵐ⁻ⁿ⁺²\n\nolduğuna göre, m · n çarpımının sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "10",
+      "12",
+      "15",
+      "20"
+    ],
+    "cevap": "15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) m ve n tam sayı olduğundan (m + n - 8) ve (m - n + 2) üsleri de birer tam sayıdır.\n2) 5 ve 2 aralarında asal sayılar olduğu için, 5ᵃ = 2ᵇ eşitliği yalnızca her iki üssün de 0 olmasıyla sağlanır (5⁰ = 2⁰ = 1).\n3) Üsleri 0'a eşitleyelim:\nm + n - 8 = 0  =>  m + n = 8\nm - n + 2 = 0  =>  m - n = -2\n4) Bu iki denklemi taraf tarafa toplayalım:\n2m = 6  =>  m = 3.\n5) m + n = 8 denkleminde m = 3 yazarsak n = 5 bulunur.\n6) Buna göre m · n = 3 · 5 = 15'tir. (Doğru seçenek: D)"
+  },
+  {
+    "id": "mat_08_3d_045",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "a = 2⁶⁸\nb = 3⁵¹\nc = 5³⁴\n\nolduğuna göre, aşağıdaki sıralamalardan hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "c < a < b",
+      "c < b < a",
+      "b < a < c",
+      "b < c < a",
+      "a < c < b"
+    ],
+    "cevap": "a < c < b",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Üsleri eşitlemek için 68, 51 ve 34 sayılarının en büyük ortak bölenini bulalım: EBOB(68, 51, 34) = 17.\n2) Sayıları üsleri 17 olacak şekilde düzenleyelim:\na = 2⁶⁸ = (2⁴)¹⁷ = 16¹⁷\nb = 3⁵¹ = (3³)¹⁷ = 27¹⁷\nc = 5³⁴ = (5²)¹⁷ = 25¹⁷\n3) Üsler pozitif ve eşit (17) olduğundan tabanı küçük olan sayı daha küçüktür:\n16 < 25 < 27  =>  16¹⁷ < 25¹⁷ < 27¹⁷\n4) Buradan doğru sıralama a < c < b olur. (Doğru seçenek: E)"
+  },
+  {
+    "id": "mat_08_3d_046",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Zor",
+    "soru": "2ᵐ = 3ⁿ = 5ᵃ = x\n1/m + 1/n + 1/a = 1/2\n\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2700",
+      "2400",
+      "1440",
+      "900",
+      "729"
+    ],
+    "cevap": "900",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitliklerden her bir tabanı x cinsinden yazalım (m, n, a ≠ 0):\n2ᵐ = x  =>  2 = x^(1/m)\n3ⁿ = x  =>  3 = x^(1/n)\n5ᵃ = x  =>  5 = x^(1/a)\n2) Bu üç eşitliği taraf tarafa çarpalım:\n2 · 3 · 5 = x^(1/m) · x^(1/n) · x^(1/a)\n30 = x^(1/m + 1/n + 1/a)\n3) Soruda 1/m + 1/n + 1/a = 1/2 verildiği için yerine yazalım:\n30 = x^(1/2)\n4) Her iki tarafın karesini alırsak:\nx = 30² = 900 bulunur. (Doğru seçenek: D)"
+  },
+  {
+    "id": "mat_08_3d_047",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(3ⁿ)⁵ · (9ⁿ) = 3¹⁴\nolduğuna göre, n kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "7"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Üssün üssü kuralını uygulayalım: (3ⁿ)⁵ = 3⁵ⁿ olur.\n2) 9 sayısını 3² şeklinde yazalım: 9ⁿ = (3²)ⁿ = 3²ⁿ olur.\n3) Tabanları aynı olan üslü sayıların çarpımında üsler toplanır: 3⁵ⁿ · 3²ⁿ = 3⁵ⁿ⁺²ⁿ = 3⁷ⁿ.\n4) Eşitlikten 3⁷ⁿ = 3¹⁴ elde edilir. Tabanlar eşit olduğu için üsler de eşittir: 7n = 14 ⇒ n = 2 bulunur. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_08_3d_048",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(0,0004 · 10¹⁰ + 0,06 · 10⁸) / (0,001 · 10⁻⁴)\nişleminin sonucu aşağıdakilerden hangisine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "-1",
+      "1",
+      "10¹⁰",
+      "10¹⁴",
+      "2 · 10¹⁴"
+    ],
+    "cevap": "10¹⁴",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaki ondalıklı sayıları 10'un kuvveti olarak düzenleyelim:\n   0,0004 · 10¹⁰ = 4 · 10⁻⁴ · 10¹⁰ = 4 · 10⁶\n   0,06 · 10⁸ = 6 · 10⁻² · 10⁸ = 6 · 10⁶\n2) Payı toplayalım: 4 · 10⁶ + 6 · 10⁶ = 10 · 10⁶ = 10⁷.\n3) Paydayı düzenleyelim: 0,001 · 10⁻⁴ = 10⁻³ · 10⁻⁴ = 10⁻⁷.\n4) Bölme işlemini yapalım: 10⁷ / 10⁻⁷ = 10⁷⁻⁽⁻⁷⁾ = 10¹⁴ bulunur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_08_3d_049",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(3⁻¹⁰¹ + 3⁻¹⁰²) / (9⁻⁵¹ - 3⁻¹⁰³)\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "4",
+      "6",
+      "12"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydadaki 9⁻⁵¹ ifadesini 3 tabanında yazalım: 9⁻⁵¹ = (3²)⁻⁵¹ = 3⁻¹⁰².\n2) Pay ve paydadaki tüm terimleri en küçük üs olan 3⁻¹⁰³ parantezine alalım:\n   3⁻¹⁰¹ = 3² · 3⁻¹⁰³ = 9 · 3⁻¹⁰³\n   3⁻¹⁰² = 3¹ · 3⁻¹⁰³ = 3 · 3⁻¹⁰³\n3) Payı hesaplayalım: 9 · 3⁻¹⁰³ + 3 · 3⁻¹⁰³ = 12 · 3⁻¹⁰³.\n4) Paydayı hesaplayalım: 3 · 3⁻¹⁰³ - 3⁻¹⁰³ = 2 · 3⁻¹⁰³.\n5) Oranlayalım: (12 · 3⁻¹⁰³) / (2 · 3⁻¹⁰³) = 12 / 2 = 6 bulunur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_08_3d_050",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "(x²)³ · (-x⁴)² + (x²)³ · (-x⁴)² + ... + (x²)³ · (-x⁴)²\nYukarıda verilen işlemde x - 1 tane + (toplama) işlemi kullanıldığına göre, işlemin sonucu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "x¹⁰",
+      "x¹²",
+      "x¹⁴",
+      "x¹⁵",
+      "x¹⁶"
+    ],
+    "cevap": "x¹⁵",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce toplanan her bir terimi sadeleştirelim:\n   (x²)³ = x⁶ ve (-x⁴)² = x⁸ (çift kuvvet negatif işareti pozitif yapar).\n   Terim = x⁶ · x⁸ = x¹⁴ olur.\n2) İşlemde x - 1 tane toplama (+) işareti kullanıldığına göre, toplanan terim sayısı (x - 1) + 1 = x tanedir.\n3) x tane x¹⁴ ifadesinin toplamı x · x¹⁴ = x¹⁺¹⁴ = x¹⁵ olur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_08_3d_051",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "(3ᵃ - 1)(3ᵃ + 1)(9ᵃ + 1) = 8\nolduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/2",
+      "3/2",
+      "5/2",
+      "2/3",
+      "4/3"
+    ],
+    "cevap": "1/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk iki çarpan iki kare farkı özdeşliğidir: (3ᵃ - 1)(3ᵃ + 1) = (3ᵃ)² - 1² = 9ᵃ - 1.\n2) Bulduğumuz sonucu üçüncü çarpanla çarpalım (yine iki kare farkı): (9ᵃ - 1)(9ᵃ + 1) = (9ᵃ)² - 1 = 81ᵃ - 1.\n3) Eşitliği kuralım: 81ᵃ - 1 = 8 ⇒ 81ᵃ = 9.\n4) 81 = 9² olduğundan (9²)ᵃ = 9¹ ⇒ 9²ᵃ = 9¹ ⇒ 2a = 1 ⇒ a = 1/2 bulunur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_08_3d_052",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "2ˣ⁺² + 1/(2¹⁻ˣ) = 72\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İfadeleri 2ˣ cinsinden yazalım:\n   2ˣ⁺² = 2² · 2ˣ = 4 · 2ˣ\n   1 / (2¹⁻ˣ) = 2⁻⁽¹⁻ˣ⁾ = 2ˣ⁻¹ = 2ˣ / 2\n2) Denklemi düzenleyelim: 4 · 2ˣ + (1/2) · 2ˣ = 72.\n3) 2ˣ parantezine alalım: (4 + 1/2) · 2ˣ = 72 ⇒ (9/2) · 2ˣ = 72.\n4) Her iki tarafı 2/9 ile çarpalım: 2ˣ = 72 · 2 / 9 = 16.\n5) 16 = 2⁴ olduğundan 2ˣ = 2⁴ ⇒ x = 4 bulunur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_08_3d_053",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "a = 2¹⁰ + 2⁻¹⁰\nb = 2¹⁰ - 2⁻¹⁰\nolduğuna göre, a² - b² kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki kare farkı özdeşliğini kullanalım: a² - b² = (a - b)(a + b).\n2) a - b farkını bulalım:\n   a - b = (2¹⁰ + 2⁻¹⁰) - (2¹⁰ - 2⁻¹⁰) = 2 · 2⁻¹⁰ = 2⁻⁹.\n3) a + b toplamını bulalım:\n   a + b = (2¹⁰ + 2⁻¹⁰) + (2¹⁰ - 2⁻¹⁰) = 2 · 2¹⁰ = 2¹¹.\n4) Çarpımı hesaplayalım: a² - b² = 2⁻⁹ · 2¹¹ = 2² = 4 bulunur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_08_3d_054",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "(0,00051 / (17 · 10⁻⁵))³ˣ⁻¹ = ((0,012 · 10³) / (3/4)⁻¹)ˣ⁺²\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "5",
+      "6",
+      "8",
+      "10"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sol tarafın tabanını sadeleştirelim:\n   0,00051 / (17 · 10⁻⁵) = (51 · 10⁻⁵) / (17 · 10⁻⁵) = 51 / 17 = 3.\n   Sol taraf 3³ˣ⁻¹ olur.\n2) Sağ tarafın tabanını sadeleştirelim:\n   Pay: 0,012 · 10³ = 12.\n   Payda: (3/4)⁻¹ = 4/3.\n   Taban: 12 / (4/3) = 12 · (3/4) = 9 = 3².\n   Sağ taraf (3²)ˣ⁺² = 3²ˣ⁺⁴ olur.\n3) Tabanlar eşit olduğu için üsleri eşitleyelim: 3x - 1 = 2x + 4 ⇒ x = 5 bulunur. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_08_3d_055",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "1'den 10'a kadar olan doğal sayılar ile numaralanmış 10 kutu içerisinde her birinin kütlesi 8³ gram olan özdeş bilyeler bulunmaktadır.\nKutularda bulunan bilye sayısı kendisinden bir önceki kutuda bulunan bilye sayısının 16 katına eşittir.\n10 numaralı kutuda bulunan bilye sayısı 32⁸ olduğuna göre, 5 numaralı kutuda bulunan bilyelerin toplam ağırlığı kaç gramdır?",
+    "gorsel": null,
+    "siklar": [
+      "2³⁰",
+      "2²⁹",
+      "2²⁸",
+      "2²⁷",
+      "2²⁶"
+    ],
+    "cevap": "2²⁹",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her bir kutudaki bilye sayısı bir öncekinin 16 = 2⁴ katıdır.\n2) 10 numaralı kutudaki bilye sayısı 32⁸ = (2⁵)⁸ = 2⁴⁰ tanedir.\n3) 5 numaralı kutudan 10 numaralı kutuya 5 adım olduğu için 5 numaralı kutudaki bilye sayısı 2⁴⁰ / (2⁴)⁵ = 2⁴⁰ / 2²⁰ = 2²⁰ tanedir.\n4) Bir bilyenin kütlesi 8³ = (2³)³ = 2⁹ gramdır.\n5) 5 numaralı kutudaki bilyelerin toplam ağırlığı = 2²⁰ · 2⁹ = 2²⁹ gram bulunur. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_08_3d_056",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "10ˣ = m\n8ˣ = n\nolduğuna göre, (16² · 250)ˣ ifadesinin m ve n cinsinden değeri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "n² · m²",
+      "m³ · n",
+      "m · n³",
+      "m³ · n²",
+      "m² · n³"
+    ],
+    "cevap": "m³ · n²",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen ifadeyi asal çarpanlarına ayıralım:\n   16² = (2⁴)² = 2⁸\n   250 = 2 · 125 = 2 · 5³\n   16² · 250 = 2⁸ · 2 · 5³ = 2⁹ · 5³\n2) Bu çarpımı 10ˣ ve 8ˣ oluşturacak şekilde gruplayalım:\n   2⁹ · 5³ = 2⁶ · 2³ · 5³ = (2³)² · (2 · 5)³ = 8² · 10³.\n3) İfadenin x. kuvvetini alalım:\n   (16² · 250)ˣ = (8² · 10³)ˣ = (8ˣ)² · (10ˣ)³.\n4) 10ˣ = m ve 8ˣ = n yerine yazılırsa n² · m³ = m³ · n² elde edilir. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_08_3d_057",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "1 + 80 · 82 · (9⁴ + 1) = 81ˣ\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 80 · 82 çarpımını 81 üzerinden iki kare farkı olarak yazalım:\n   80 · 82 = (81 - 1)(81 + 1) = 81² - 1.\n2) 81 = 9² olduğundan 81² - 1 = (9²)² - 1 = 9⁴ - 1 olur.\n3) Eşitliğin sol tarafında yerine yazalım:\n   1 + (9⁴ - 1)(9⁴ + 1) = 1 + (9⁸ - 1) = 9⁸.\n4) 9⁸ ifadesini 81 tabanında yazalım: 9⁸ = (9²)⁴ = 81⁴.\n5) 81⁴ = 81ˣ eşitliğinden x = 4 bulunur. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_001",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "-3² + (-2)³ + (-5)⁰ - 1⁻¹ işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-17",
+      "-16",
+      "-8",
+      "-3",
+      "1"
+    ],
+    "cevap": "-17",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Parantezsiz üs ifadesinde üs yalnızca tabana uygulanır: -3² = -(3²) = -9.\n2) Negatif sayının tek kuvveti negatiftir: (-2)³ = -8.\n3) Sıfır hariç her sayının sıfırıncı kuvveti 1'dir: (-5)⁰ = 1.\n4) 1'in her kuvveti 1'dir: 1⁻¹ = 1.\n5) İşlemi birleştirelim: -9 + (-8) + 1 - 1 = -17 bulunur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_002",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(3⁵ · 27⁴) / 9² işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3⁸",
+      "3¹¹",
+      "3¹³",
+      "3¹⁸",
+      "3²¹"
+    ],
+    "cevap": "3¹³",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tüm sayıları 3 tabanında yazalım: 27 = 3³ ve 9 = 3².\n2) Pay kısmı: 3⁵ · 27⁴ = 3⁵ · (3³)⁴ = 3⁵ · 3¹² = 3¹⁷.\n3) Payda kısmı: 9² = (3²)² = 3⁴.\n4) Bölme işlemini yapalım: 3¹⁷ / 3⁴ = 3¹⁷⁻⁴ = 3¹³ bulunur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_003",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "x = 2 ve y = -1 olmak üzere, xˣ⁻ʸ + yˣ ifadesinin eşiti kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "6",
+      "8",
+      "9",
+      "10"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen x = 2 ve y = -1 değerlerini ifadede yerine yazalım: 2²⁻⁽⁻¹⁾ + (-1)².\n2) Üsteki ifadeyi hesaplayalım: 2 - (-1) = 2 + 1 = 3. Böylece ilk terim 2³ = 8 olur.\n3) İkinci terimde negatif sayının çift kuvveti pozitiftir: (-1)² = 1.\n4) Toplam: 8 + 1 = 9 bulunur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_004",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(a)⁻³ · (-a)⁴ · a⁻² · (-a²)³ işleminin sonucu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-a³",
+      "-a⁵",
+      "a³",
+      "a⁵",
+      "a⁸"
+    ],
+    "cevap": "-a⁵",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çarpımdaki her terimin işaretini ve üssünü ayrı ayrı belirleyelim.\n2) (a)⁻³ = a⁻³.\n3) (-a)⁴: Çift kuvvet işareti pozitif yapar, yani (-a)⁴ = a⁴.\n4) (-a²)³: Tek kuvvet işareti korur, yani (-a²)³ = -a⁶.\n5) Tüm terimleri çarpalım: a⁻³ · a⁴ · a⁻² · (-a⁶) = -a⁻³⁺⁴⁻²⁺⁶ = -a⁵ bulunur. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_005",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "((4/9)⁻² · (4)³) / (1/9)⁻¹ işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "8",
+      "9",
+      "16",
+      "18",
+      "36"
+    ],
+    "cevap": "36",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Negatif üs kesri ters çevirir: (4/9)⁻² = (9/4)² = 9² / 4².\n2) Pay kısmını sadeleştirelim: (9² / 4²) · 4³ = 9² · 4³⁻² = 9² · 4 = 81 · 4 = 324.\n3) Payda kısmı: (1/9)⁻¹ = 9.\n4) Bölme işlemini yapalım: 324 / 9 = 36 (veya 9² · 4 / 9 = 9 · 4 = 36) bulunur. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_006",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "(4⁵ - 2⁹) / (4⁷ - 2¹⁰) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/30",
+      "1/15",
+      "1/3",
+      "3",
+      "5"
+    ],
+    "cevap": "1/30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tüm terimleri 2 tabanında yazalım: 4⁵ = (2²)⁵ = 2¹⁰ ve 4⁷ = (2²)⁷ = 2¹⁴.\n2) Payı ortak çarpan parantezine alalım: 2¹⁰ - 2⁹ = 2⁹ · (2 - 1) = 2⁹.\n3) Paydayı ortak çarpan parantezine alalım: 2¹⁴ - 2¹⁰ = 2¹⁰ · (2⁴ - 1) = 2¹⁰ · (16 - 1) = 2¹⁰ · 15.\n4) Oranı sadeleştirelim: 2⁹ / (2¹⁰ · 15) = 1 / (2 · 15) = 1/30 bulunur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_007",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "2ˣ = a ve 3ˣ = b olduğuna göre, 144ˣ ifadesi a ve b cinsinden aşağıdakilerden hangisine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "a³ · b²",
+      "a⁴ · b²",
+      "a² · b⁴",
+      "a² · b³",
+      "a⁴ · b⁴"
+    ],
+    "cevap": "a⁴ · b²",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 144 sayısını asal çarpanlarına ayıralım: 144 = 16 · 9 = 2⁴ · 3².\n2) İstenen ifadeyi düzenleyelim: 144ˣ = (2⁴ · 3²)ˣ = (2ˣ)⁴ · (3ˣ)².\n3) Verilen 2ˣ = a ve 3ˣ = b eşitliklerini yerine koyalım: a⁴ · b² bulunur. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_008",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "1 / (1 + 3ˣ) = A olduğuna göre, 1 / (1 + 3⁻ˣ) ifadesinin A cinsinden değeri nedir?",
+    "gorsel": null,
+    "siklar": [
+      "1/A",
+      "A - 1",
+      "1 - A",
+      "A + 1",
+      "2 + A"
+    ],
+    "cevap": "1 - A",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İstenen ifadenin paydasını düzenleyelim: 3⁻ˣ = 1 / 3ˣ olduğundan,\n   1 / (1 + 3⁻ˣ) = 1 / (1 + 1/3ˣ) = 3ˣ / (3ˣ + 1).\n2) Verilen ifade ile istenen ifadeyi toplayalım:\n   1 / (1 + 3ˣ) + 3ˣ / (1 + 3ˣ) = (1 + 3ˣ) / (1 + 3ˣ) = 1.\n3) Buradan A + 1 / (1 + 3⁻ˣ) = 1 olur ve istenen ifade 1 - A olarak bulunur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_009",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "I. K ve M tam sayıları için Kᴹ = 64 ise 6 tane (K, M) ikilisi vardır.\nII. 9ˣ⁻¹ = 3ˣ⁺⁵ ise x = 7'dir.\nIII. x ve y tam sayı olmak üzere, 5ˣ⁺⁴ = 6ʸ⁻³ ise x · y = 12 dir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. öncül: K ve M tam sayıları için Kᴹ = 64 eşitliğini sağlayan ikililer (64, 1), (8, 2), (-8, 2), (4, 3), (2, 6) ve (-2, 6) olmak üzere 6 tanedir. I. ifade doğrudur.\n2) II. öncül: 9ˣ⁻¹ = (3²)ˣ⁻¹ = 3²ˣ⁻² = 3ˣ⁺⁵ ise tabanlar aynı olduğundan 2x - 2 = x + 5 olur; buradan x = 7 bulunur. II. ifade doğrudur.\n3) III. öncül: x ve y tam sayı iken 5ˣ⁺⁴ = 6ʸ⁻³ eşitliği ancak her iki üssün 0 olmasıyla sağlanır (çünkü 5 ve 6 aralarında asaldır). Buradan x + 4 = 0 ⇒ x = -4 ve y - 3 = 0 ⇒ y = 3 olur. Çarpımları x · y = (-4) · 3 = -12 ≠ 12 olduğundan III. ifade yanlıştır.\n4) Dolayısıyla doğru ifadeler I ve II'dir. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_010",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "3ˣ - M = 0 olduğuna göre, 9ˣ⁺¹ ifadesinin M türünden değeri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "9 + M",
+      "9M",
+      "9M²",
+      "M/9",
+      "9/M"
+    ],
+    "cevap": "9M²",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen 3ˣ - M = 0 eşitliğinden 3ˣ = M elde edilir.\n2) İstenen ifadeyi 3 tabanında parçalayalım: 9ˣ⁺¹ = 9ˣ · 9¹ = (3²)ˣ · 9 = (3ˣ)² · 9.\n3) 3ˣ = M değerini yerine yazalım: M² · 9 = 9M² bulunur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_011",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "2ᵃ = 3 olduğuna göre, 8ᵃ + 4ᵃ⁺¹ ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "40",
+      "48",
+      "52",
+      "56",
+      "63"
+    ],
+    "cevap": "63",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İfadeyi 2ᵃ cinsinden yazalım:\n   8ᵃ = (2³)ᵃ = (2ᵃ)³ = 3³ = 27.\n2) İkinci terimi düzenleyelim:\n   4ᵃ⁺¹ = 4ᵃ · 4 = (2²)ᵃ · 4 = (2ᵃ)² · 4 = 3² · 4 = 9 · 4 = 36.\n3) İki değeri toplayalım: 27 + 36 = 63 bulunur. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_012",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "5ᵃ = 47, 3ᵇ = 30, 2ᶜ = 33 olduğuna göre a, b ve c'nin doğru sıralanışı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "a < b < c",
+      "b < c < a",
+      "c < a < b",
+      "b < a < c",
+      "a < c < b"
+    ],
+    "cevap": "a < b < c",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her bir üslü sayının hangi ardışık tam sayılar arasında olduğunu bulalım:\n2) 5² = 25 < 47 < 125 = 5³ olduğundan 2 < a < 3 olur.\n3) 3³ = 27 < 30 < 81 = 3⁴ olduğundan 3 < b < 4 olur.\n4) 2⁵ = 32 < 33 < 64 = 2⁶ olduğundan 5 < c < 6 olur.\n5) Bu aralıklara göre doğru sıralama a < b < c şeklindedir. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_013",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "(a - 5)²⁰ = (2a + 4)²⁰ olduğuna göre, a'nın alabileceği değerler çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-3",
+      "-1",
+      "1",
+      "3",
+      "6"
+    ],
+    "cevap": "-3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Üsler eşit ve çift (20) olduğu için tabanlar ya birbirine eşittir ya da birbirinin zıt işaretlisidir.\n2) 1. durum: a - 5 = 2a + 4 ⇒ a = -9.\n3) 2. durum: a - 5 = -(2a + 4) ⇒ a - 5 = -2a - 4 ⇒ 3a = 1 ⇒ a = 1/3.\n4) a'nın alabileceği değerlerin çarpımı: (-9) · (1/3) = -3 bulunur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_014",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "★ = 2⁻³ ve ▲ = -4⁰ olduğuna göre, (★ + ▲) / ★ işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "4",
+      "-5",
+      "-7",
+      "-8"
+    ],
+    "cevap": "-7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen değerleri hesaplayalım: ★ = 2⁻³ = 1/2³ = 1/8 olur.\n2) ▲ = -4⁰ ifadesinde parantez olmadığı için üs yalnızca 4'e aittir: ▲ = -(4⁰) = -1 olur.\n3) İstenen işlemde yerlerine yazalım: (★ + ▲) / ★ = (1/8 + (-1)) / (1/8) = (-7/8) / (1/8).\n4) Bölme işlemini yaparsak: (-7/8) · (8/1) = -7 bulunur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_08_orj_015",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "x ve y sıfırdan farklı gerçel sayılardır.\n• x⁻¹ sayısının en az 4 katı bir doğal sayıdır.\n• y⁻² sayısının en az 9 katı bir doğal sayıdır.\nBuna göre, xʸ sayısının en küçük değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "64",
+      "32",
+      "16",
+      "1/32",
+      "1/64"
+    ],
+    "cevap": "1/64",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x⁻¹ = 1/x sayısının en az 4 katı bir doğal sayıysa, 4 · (1/x) = 4/x bir doğal sayı olmalı ve 1, 2, 3 katları doğal sayı olmamalıdır. x < 0 olsaydı pozitif katları negatif olacağından doğal sayı olmazdı; dolayısıyla x > 0 olmalıdır. x'in alabileceği en büyük değer 4/x = 1 ⇒ x = 4 olur (1/4'ün 1, 2, 3 katları doğal sayı değildir; 4 katı 1'dir).\n2) y⁻² = 1/y² sayısının en az 9 katı bir doğal sayıysa, 9/y² bir doğal sayı olmalı ve 1'den 8'e kadar olan katları doğal sayı olmamalıdır. Buradan y² ≤ 9 olur; y² = 9 için y = 3 veya y = -3 olabilir.\n3) xʸ değerini en küçük yapmak için x > 0 iken üssü negatif ve en küçük yani y = -3, tabanı ise olabildiğince büyük yani x = 4 seçeriz.\n4) Bu durumda xʸ = 4⁻³ = 1/4³ = 1/64 elde edilir. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "mat_08_orj_016",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "15ˣ⁺¹ = 5ˣ⁺² olduğuna göre, 3⁻ˣ ifadesi kaça eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "5/3",
+      "1/3",
+      "1/5",
+      "3/5",
+      "2/5"
+    ],
+    "cevap": "3/5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 15ˣ⁺¹ ifadesini asal çarpanlarına ayıralım: 15ˣ⁺¹ = (3 · 5)ˣ⁺¹ = 3ˣ⁺¹ · 5ˣ⁺¹.\n2) Verilen eşitlikte yerine yazalım: 3ˣ⁺¹ · 5ˣ⁺¹ = 5ˣ⁺².\n3) Her iki tarafı 5ˣ⁺¹ ile bölelim (5ˣ⁺¹ ≠ 0): 3ˣ⁺¹ = 5ˣ⁺² / 5ˣ⁺¹ = 5ˣ⁺²⁻ˣ⁻¹ = 5¹ = 5.\n4) 3ˣ⁺¹ = 3ˣ · 3 = 5 olduğundan 3ˣ = 5/3 bulunur.\n5) Bizden istenen 3⁻ˣ = 1 / 3ˣ = 1 / (5/3) = 3/5 olur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_08_orj_017",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "4ˣ + 4ˣ + 4ˣ + 4ˣ = 8⁵ + 8⁵ olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5",
+      "6",
+      "7",
+      "17/2",
+      "20/3"
+    ],
+    "cevap": "7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sol tarafta 4 tane 4ˣ toplanmıştır: 4ˣ + 4ˣ + 4ˣ + 4ˣ = 4 · 4ˣ = 4ˣ⁺¹.\n2) Sağ tarafta 2 tane 8⁵ toplanmıştır: 8⁵ + 8⁵ = 2 · 8⁵.\n3) Her iki tarafı 2 tabanında yazalım:\n   4ˣ⁺¹ = (2²)ˣ⁺¹ = 2²ˣ⁺²\n   2 · 8⁵ = 2¹ · (2³)⁵ = 2¹ · 2¹⁵ = 2¹⁶\n4) 2²ˣ⁺² = 2¹⁶ eşitliğinde tabanlar aynı olduğu için üsler de eşittir: 2x + 2 = 16 ⇒ 2x = 14 ⇒ x = 7 bulunur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_08_orj_018",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "Belli aralıklarla toplantı yapan bir şirketin 3. toplantısı ile 11. toplantısı arasından 4⁷ gün geçmiştir.\nBuna göre, şirketin 2. toplantısı ile 130. toplantısı arasından kaç gün geçer?",
+    "gorsel": null,
+    "siklar": [
+      "2¹⁶",
+      "2¹⁸",
+      "2²⁰",
+      "2²²",
+      "2²⁴"
+    ],
+    "cevap": "2¹⁸",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 3. toplantı ile 11. toplantı arasında 11 - 3 = 8 toplantı aralığı vardır.\n2) Bu 8 aralıkta toplam 4⁷ = (2²)⁷ = 2¹⁴ gün geçmiştir.\n3) Buna göre ardışık iki toplantı arasındaki süre: 2¹⁴ / 8 = 2¹⁴ / 2³ = 2¹¹ gündür.\n4) 2. toplantı ile 130. toplantı arasında 130 - 2 = 128 = 2⁷ toplantı aralığı vardır.\n5) Toplam geçen gün sayısı: 2⁷ · 2¹¹ = 2¹⁸ gün olur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_08_orj_019",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(3x - 2)¹⁷ - (5x + 3)¹⁷ = 0 denkleminin çözüm kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "{-2/5}",
+      "{-1/3, 2/3}",
+      "{2/3}",
+      "{-5/2}",
+      "{-5/3, 13/3}"
+    ],
+    "cevap": "{-5/2}",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) -(5x + 3)¹⁷ ifadesini eşitliğin sağ tarafına atalım: (3x - 2)¹⁷ = (5x + 3)¹⁷.\n2) Üs olan 17 tek bir tam sayı olduğundan, tabanlar birbirine eşit olmak zorundadır:\n   3x - 2 = 5x + 3\n3) Bilinenleri bir tarafa, bilinmeyenleri diğer tarafa toplayalım:\n   -2 - 3 = 5x - 3x ⇒ -5 = 2x ⇒ x = -5/2.\n4) Çözüm kümesi {-5/2} olur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_08_orj_020",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "9¹¹ + 5 · 9¹⁰ toplamının 3/14'ü kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "9¹²",
+      "3¹⁸",
+      "3¹⁹",
+      "27⁷",
+      "9⁹"
+    ],
+    "cevap": "27⁷",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplamı 9¹⁰ ortak parantezine alalım:\n   9¹¹ + 5 · 9¹⁰ = 9¹⁰ · 9 + 5 · 9¹⁰ = 9¹⁰ · (9 + 5) = 14 · 9¹⁰.\n2) Bu toplamın 3/14'ünü hesaplayalım:\n   (14 · 9¹⁰) · (3/14) = 3 · 9¹⁰.\n3) 9 = 3² olduğundan: 3 · (3²)¹⁰ = 3¹ · 3²⁰ = 3²¹.\n4) Şıklara uygun biçimde 27 = 3³ olarak yazarsak: 3²¹ = (3³)⁷ = 27⁷ elde edilir. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_08_orj_021",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki ■, ▲ ve ★ sembollerinin yerine 4⁷, 32³ ve 128² sayıları yerleştirilerek verilen eşitlik sağlanmaktadır.\n■ + ▲ = ★\nBuna göre, (▲ · ■) / ★ işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "★/2",
+      "▲/4",
+      "■/8",
+      "★/4",
+      "▲/8"
+    ],
+    "cevap": "★/4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen sayıları 2 tabanında yazalım:\n   4⁷ = (2²)⁷ = 2¹⁴\n   32³ = (2⁵)³ = 2¹⁵\n   128² = (2⁷)² = 2¹⁴\n2) ■ + ▲ = ★ eşitliğinin sağlanması için 2¹⁴ + 2¹⁴ = 2 · 2¹⁴ = 2¹⁵ olmalıdır. Dolayısıyla ■ = 2¹⁴, ▲ = 2¹⁴ ve ★ = 2¹⁵ olur.\n3) İstenen ifadeyi hesaplayalım:\n   (▲ · ■) / ★ = (2¹⁴ · 2¹⁴) / 2¹⁵ = 2²⁸ / 2¹⁵ = 2¹³.\n4) Şıklardan ★ = 2¹⁵ olduğuna göre ★/4 = 2¹⁵ / 2² = 2¹³ eşitliği sağlanır. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_08_orj_022",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "m(n) = m · m · m · ... · m (n tane, n ∈ ℕ⁺)\nm[n] = m + m + m + ... + m (n tane)\nolarak tanımlanıyor.\n-2(3) + x[5] = 4[3] olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanımlara göre m(n), m sayısının n kez çarpımıdır (yani mⁿ); m[n] ise m sayısının n kez toplamıdır (yani n · m).\n2) İfadeleri tek tek hesaplayalım:\n   -2(3) = -(2 · 2 · 2) = -8\n   x[5] = x + x + x + x + x = 5x\n   4[3] = 4 + 4 + 4 = 12\n3) Verilen denklemde yerlerine yazalım:\n   -8 + 5x = 12 ⇒ 5x = 20 ⇒ x = 4 bulunur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_08_orj_023",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "8 katlı bir apartmanın her katında 4 daire vardır. Her dairede ise 4 kişi yaşamaktadır.\nApartmanın aylık toplam aidat gideri 4⁶ TL olduğuna göre, ortak gideri karşılamak için kişi başı aylık aidat ücreti kaç TL olmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "2⁴",
+      "2⁵",
+      "2⁶",
+      "2⁷",
+      "2⁸"
+    ],
+    "cevap": "2⁵",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Apartmandaki toplam daire sayısı: 8 · 4 = 2³ · 2² = 2⁵ dairedir.\n2) Her dairede 4 kişi yaşadığına göre apartmandaki toplam kişi sayısı: 2⁵ · 4 = 2⁵ · 2² = 2⁷ kişidir.\n3) Aylık toplam aidat gideri 4⁶ = (2²)⁶ = 2¹² TL'dir.\n4) Kişi başı aylık aidat ücreti = Toplam gider / Kişi sayısı = 2¹² / 2⁷ = 2¹²⁻⁷ = 2⁵ TL olur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_08_orj_024",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(2/3)ᵐ⁺⁵ = (9/4)ᵐ⁻¹ olduğuna göre, m değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-1",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "cevap": "-1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sağ taraftaki 9/4 tabanını 2/3 tabanına çevirelim: 9/4 = (3/2)² = (2/3)⁻².\n2) Denklemde yerine yazalım:\n   (2/3)ᵐ⁺⁵ = ((2/3)⁻²)ᵐ⁻¹ = (2/3)⁻²ᵐ⁺²\n3) Tabanlar eşit (2/3) olduğu için üsler de eşit olmalıdır:\n   m + 5 = -2m + 2\n4) Denklemi çözelim: 3m = -3 ⇒ m = -1 bulunur. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "mat_08_orj_025",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "m ve n sıfırdan farklı gerçel sayılar ve 5ᵐ = 3ⁿ olduğuna göre, 27^(n/m) ifadesinin sayısal değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "15",
+      "25",
+      "45",
+      "75",
+      "125"
+    ],
+    "cevap": "125",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 5ᵐ = 3ⁿ eşitliğinde her iki tarafın (1/m). kuvvetini alalım (m ≠ 0):\n   (5ᵐ)^(1/m) = (3ⁿ)^(1/m) ⇒ 5 = 3^(n/m).\n2) İstenen ifadeyi 3 tabanında düzenleyelim:\n   27^(n/m) = (3³)^(n/m) = (3^(n/m))³.\n3) Bulduğumuz 3^(n/m) = 5 değerini yerine yazalım:\n   5³ = 125 elde edilir. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "mat_08_orj_026",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(3¹¹ + 3¹³)/(3¹³ + 3¹²) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3/4",
+      "1/2",
+      "1/3",
+      "5/6",
+      "2"
+    ],
+    "cevap": "5/6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaki ifadeyi ortak çarpan olan 3¹¹ parantezine alalım: 3¹¹ + 3¹³ = 3¹¹ · (1 + 3²) = 3¹¹ · (1 + 9) = 10 · 3¹¹.\n2) Paydadaki ifadeyi ortak çarpan olan 3¹² parantezine alalım: 3¹³ + 3¹² = 3¹² · (3 + 1) = 4 · 3¹².\n3) Oranı yazıp sadeleştirelim: (10 · 3¹¹) / (4 · 3¹²) = 10 / (4 · 3) = 10 / 12 = 5/6.\n4) Doğru seçenek 5/6 (D) olur."
+  },
+  {
+    "id": "mat_08_orj_027",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "Birbirini çeviren A ve B çarklarından A çarkında 68 diş, B çarkında ise 17 diş vardır. Buna göre, A çarkı 8⁶ kez döndüğünde B çarkı kaç kez döner?",
+    "gorsel": null,
+    "siklar": [
+      "2²⁰",
+      "4⁹",
+      "2¹⁷",
+      "2¹⁵",
+      "4⁴"
+    ],
+    "cevap": "2²⁰",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Birbirini çeviren dişli çarklarda diş sayısı ile tur (dönme) sayısı ters orantılıdır.\n2) B çarkının tur sayısına n dersek: (A diş sayısı) · (A tur sayısı) = (B diş sayısı) · (B tur sayısı).\n3) Verilenleri yerine yazalım: 68 · 8⁶ = 17 · n.\n4) Her iki tarafı 17'ye bölelim: n = (68 / 17) · 8⁶ = 4 · 8⁶.\n5) Tabanları 2 cinsinden yazalım: 4 = 2² ve 8⁶ = (2³)⁶ = 2¹⁸.\n6) Buradan n = 2² · 2¹⁸ = 2²⁺¹⁸ = 2²⁰ bulunur.\n7) Doğru seçenek 2²⁰ (A) olur."
+  },
+  {
+    "id": "mat_08_orj_028",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "x sayısı kare içindeyken A_[x] = (-x)ᴬ ve x sayısı daire içindeyken A_(x) = (-xᴬ) olarak tanımlanıyor. Buna göre, 2_(5) - 3_[2] + (-6)_[1] ifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-18",
+      "-16",
+      "-14",
+      "12",
+      "14"
+    ],
+    "cevap": "-16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Daire tanımına göre A_(x) = (-xᴬ) olduğundan 2_(5) = (-5²) = -25 olur (kuvvet yalnızca 5'in üzerindedir, eksi işareti dışarıdadır).\n2) Kare tanımına göre A_[x] = (-x)ᴬ olduğundan 3_[2] = (-2)³ = -8 olur.\n3) Benzer şekilde (-6)_[1] = (-1)⁻⁶ = 1 / (-1)⁶ = 1 / 1 = 1 olur.\n4) İşlemi yerine yazalım: 2_(5) - 3_[2] + (-6)_[1] = -25 - (-8) + 1 = -25 + 8 + 1 = -16.\n5) Doğru seçenek -16 (B) olur."
+  },
+  {
+    "id": "mat_08_orj_029",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "xˣ = 2²⁴ olduğuna göre, x - 6ˣ⁻⁶ ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "-2",
+      "-16",
+      "-24",
+      "-28"
+    ],
+    "cevap": "-28",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) xˣ = 2²⁴ eşitliğinde sağ tarafı tabanı ve üssü eşit olacak şekilde düzenleyelim: 2²⁴ = (2³)⁸ = 8⁸.\n2) xˣ = 8⁸ olduğundan x = 8 bulunur.\n3) İstenen ifadede x = 8 yazalım: x - 6ˣ⁻⁶ = 8 - 6⁸⁻⁶ = 8 - 6².\n4) İşlemi tamamlayalım: 8 - 36 = -28.\n5) Doğru seçenek -28 (E) olur."
+  },
+  {
+    "id": "mat_08_orj_030",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "(3/5)ˣ = m⁻¹ olmak üzere (5ˣ + 5ˣ + 5ˣ)/(3ˣ + 3ˣ + 3ˣ + 3ˣ) ifadesinin m türünden değeri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "3m/4",
+      "4m/3",
+      "3/(4m)",
+      "4/(3m)",
+      "2/(3m)"
+    ],
+    "cevap": "3m/4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen (3/5)ˣ = m⁻¹ = 1/m eşitliğinden her iki tarafın çarpmaya göre tersini alırsak (5/3)ˣ = m elde edilir.\n2) İstenen kesri sadeleştirelim: payda 3 tane 5ˣ, paydada 4 tane 3ˣ vardır.\n3) Kesir = (3 · 5ˣ) / (4 · 3ˣ) = (3/4) · (5/3)ˣ.\n4) (5/3)ˣ = m değerini yerine yazalım: (3/4) · m = 3m/4.\n5) Doğru seçenek 3m/4 (A) olur."
+  },
+  {
+    "id": "mat_08_orj_031",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "4ˣ⁻¹ - 8²ˣ⁺¹ > 0 olduğuna göre, x'in bulunduğu aralık aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(-∞, -5/4)",
+      "(-∞, -3/2)",
+      "(2, ∞)",
+      "(3/2, ∞)",
+      "(5/2, ∞)"
+    ],
+    "cevap": "(-∞, -5/4)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitsizliği düzenleyelim: 4ˣ⁻¹ > 8²ˣ⁺¹.\n2) İki tarafı da 2 tabanında yazalım: (2²)ˣ⁻¹ > (2³)²ˣ⁺¹, yani 2²ˣ⁻² > 2⁶ˣ⁺³.\n3) Taban 2 > 1 olduğu için üsler arasındaki eşitsizlik yön değiştirmez: 2x - 2 > 6x + 3.\n4) Bilinenleri bir tarafa, bilinmeyenleri diğer tarafa toplayalım: -2 - 3 > 6x - 2x, yani -5 > 4x.\n5) Her iki tarafı 4'e bölelim: x < -5/4.\n6) Bu koşulu sağlayan aralık (-∞, -5/4) olur.\n7) Doğru seçenek (-∞, -5/4) (A) olur."
+  },
+  {
+    "id": "mat_08_orj_032",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "Üslü sayılar konusunu anlatan Murat Öğretmen, öğrencilerine x_y = y · y · ... · y (x tane) olacak şekilde modelleniyor. Buna göre, (x₆ + 3ˣ)/(2ˣ + x₁) = 81 ise (x - 1)ₓ ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "8₂",
+      "4₃",
+      "6₂",
+      "2₆",
+      "3₂"
+    ],
+    "cevap": "6₂",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Modellemeye göre x_y = y · y · ... · y (x tane) = yˣ anlamına gelir.\n2) Buna göre x₆ = 6ˣ ve x₁ = 1ˣ = 1 olur.\n3) Verilen denklemde yerine yazalım: (6ˣ + 3ˣ) / (2ˣ + 1) = 81.\n4) Payı 3ˣ parantezine alalım: 6ˣ + 3ˣ = (2 · 3)ˣ + 3ˣ = 2ˣ · 3ˣ + 3ˣ = 3ˣ · (2ˣ + 1).\n5) (2ˣ + 1) çarpanları sadeleşir: 3ˣ = 81 = 3⁴, buradan x = 4 bulunur.\n6) Bizden istenen (x - 1)ₓ ifadesinde x = 4 yazalım: 3₄ = 4³ = 64.\n7) Seçenekleri hesaplayalım: 8₂ = 2⁸ = 256, 4₃ = 3⁴ = 81, 6₂ = 2⁶ = 64, 2₆ = 6² = 36, 3₂ = 2³ = 8.\n8) 64 değerine eşit olan 6₂ (C) doğru seçenektir."
+  },
+  {
+    "id": "mat_08_orj_033",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "A, B ve C marka takım elbiselerin farklı sayıdaki fiyatları aşağıdaki gibidir:\n- A marka: 4⁵ adet için 2²² TL\n- B marka: 8³ adet için 4¹⁰ TL\n- C marka: 2¹⁰ adet için 8⁷ TL\nBuna göre A, B ve C marka birer takım elbise fiyatlarının doğru sıralanışı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "B = C < A",
+      "B < C < A",
+      "A < B < C",
+      "A = C < B",
+      "A = B < C"
+    ],
+    "cevap": "B = C < A",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her markanın 1 adet takım elbise fiyatını toplam fiyatı adede bölerek bulalım ve tüm değerleri 2 tabanında yazalım.\n2) A markası için birim fiyat: 2²² / 4⁵ = 2²² / (2²)⁵ = 2²² / 2¹⁰ = 2¹² TL.\n3) B markası için birim fiyat: 4¹⁰ / 8³ = (2²)¹⁰ / (2³)³ = 2²⁰ / 2⁹ = 2¹¹ TL.\n4) C markası için birim fiyat: 8⁷ / 2¹⁰ = (2³)⁷ / 2¹⁰ = 2²¹ / 2¹⁰ = 2¹¹ TL.\n5) Değerleri karşılaştıralım: 2¹¹ = 2¹¹ < 2¹², yani B = C < A olur.\n6) Doğru seçenek B = C < A (A) olur."
+  },
+  {
+    "id": "mat_08_orj_034",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "64 tane sınıfı olan bir okulun her sınıfında eşit sayıda öğrenci vardır. Yardım kampanyasında okuldaki her öğrenciden 4⁵ kr bağış alınmış ve toplam 4¹⁰ kr toplanmıştır. Buna göre, okuldaki bir sınıfta kaç öğrenci vardır?",
+    "gorsel": null,
+    "siklar": [
+      "8",
+      "16",
+      "24",
+      "32",
+      "36"
+    ],
+    "cevap": "16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Okuldaki bir sınıfta bulunan öğrenci sayısına n diyelim.\n2) 64 = 2⁶ sınıf olduğu için okuldaki toplam öğrenci sayısı 2⁶ · n olur.\n3) Her öğrenciden 4⁵ = (2²)⁵ = 2¹⁰ kr bağış alındığına göre toplam bağış: (2⁶ · n) · 2¹⁰ = n · 2¹⁶ kr.\n4) Toplanan toplam bağış 4¹⁰ = (2²)¹⁰ = 2²⁰ kr olarak verilmiştir.\n5) Eşitliği kuralım: n · 2¹⁶ = 2²⁰.\n6) Buradan n = 2²⁰ / 2¹⁶ = 2⁴ = 16 bulunur.\n7) Doğru seçenek 16 (B) olur."
+  },
+  {
+    "id": "mat_08_orj_035",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "Bir mağazanın alışveriş sonrası iki günlük net kâr miktarları aşağıdaki gibidir:\n- 1. gün günlük net kârı: 2¹¹ TL\n- 2. gün günlük net kârı: 6 · 2¹⁰ TL\nBuna göre, mağazanın günlük net kâr ortalaması kaç TL'dir?",
+    "gorsel": null,
+    "siklar": [
+      "3 · 2¹¹",
+      "3 · 2⁹",
+      "2¹²",
+      "2¹¹",
+      "2⁹"
+    ],
+    "cevap": "2¹²",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki günlük net kâr ortalamasını bulmak için iki günün kâr toplamını 2'ye bölelim: (2¹¹ + 6 · 2¹⁰) / 2.\n2) Payı 2¹⁰ ortak çarpan parantezine alalım: 2¹¹ + 6 · 2¹⁰ = 2 · 2¹⁰ + 6 · 2¹⁰ = (2 + 6) · 2¹⁰ = 8 · 2¹⁰.\n3) Ortalamayı hesaplayalım: (8 · 2¹⁰) / 2 = 4 · 2¹⁰ = 2² · 2¹⁰ = 2¹² TL.\n4) Doğru seçenek 2¹² (C) olur."
+  },
+  {
+    "id": "mat_08_orj_036",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Kolay",
+    "soru": "5ˣ⁺¹ + 5ˣ + 5ˣ⁻¹ = 155 olduğuna göre, xˣ⁻¹ kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "8",
+      "9",
+      "64"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 5ˣ⁺¹ + 5ˣ + 5ˣ⁻¹ = 155 ifadesini en küçük üslü terim olan 5ˣ⁻¹ parantezine alalım: 5ˣ⁻¹ · (5² + 5¹ + 1) = 155.\n2) Parantez içini hesaplayalım: 25 + 5 + 1 = 31. Buradan 5ˣ⁻¹ · 31 = 155 elde edilir.\n3) Her iki tarafı 31'e bölelim: 5ˣ⁻¹ = 155 / 31 = 5 = 5¹.\n4) Tabanlar eşit olduğu için üsler de eşittir: x - 1 = 1, buradan x = 2 bulunur.\n5) İstenen ifadede x = 2 yazalım: xˣ⁻¹ = 2²⁻¹ = 2¹ = 2."
+  },
+  {
+    "id": "mat_08_orj_037",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "2ᵃ⁻² = x ve 3ᵃ⁺¹ = y olduğuna göre, 12ᵃ⁻¹ ifadesinin x ve y türünden değeri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(4x²y)/9",
+      "(2xy²)/3",
+      "(3x²y)/4",
+      "(4xy²)/3",
+      "(3xy²)/4"
+    ],
+    "cevap": "(4x²y)/9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 2ᵃ⁻² = x eşitliğinden 2ᵃ / 2² = x, yani 2ᵃ = 4x elde edilir.\n2) 3ᵃ⁺¹ = y eşitliğinden 3ᵃ · 3 = y, yani 3ᵃ = y/3 elde edilir.\n3) İstenen 12ᵃ⁻¹ ifadesini parçalayalım: 12ᵃ⁻¹ = 12ᵃ / 12 = (4ᵃ · 3ᵃ) / 12 = ((2ᵃ)² · 3ᵃ) / 12.\n4) Bulduğumuz 2ᵃ = 4x ve 3ᵃ = y/3 değerlerini yerine yazalım: ((4x)² · (y/3)) / 12 = (16x² · y/3) / 12 = (16x²y) / 36.\n5) Pay ve paydayı 4 ile sadeleştirdiğimizde sonuç (4x²y)/9 bulunur."
+  },
+  {
+    "id": "mat_08_orj_038",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Doğrusal bir yol boyunca ve eşit aralıklarla yapılmış bir metro hattının 45 farklı istasyonu vardır. Bu metro hattının 7. istasyonu ile 39. istasyonu arasındaki mesafe 4⁸ metre olduğuna göre, 5. istasyonu ile 13. istasyonu arasındaki mesafe kaç metredir?",
+    "gorsel": null,
+    "siklar": [
+      "2¹⁵",
+      "2¹⁴",
+      "2¹³",
+      "2¹²",
+      "2¹¹"
+    ],
+    "cevap": "2¹⁴",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İstasyonlar eşit aralıklarla yapıldığına göre ardışık iki istasyon arasındaki mesafeye d diyelim.\n2) 7. istasyon ile 39. istasyon arasında 39 - 7 = 32 tane aralık vardır. Bu mesafe 32 · d = 4⁸ metre verilmiştir.\n3) Sayıları 2 tabanında yazalım: 32 = 2⁵ ve 4⁸ = (2²)⁸ = 2¹⁶. Buradan 2⁵ · d = 2¹⁶ olur.\n4) İki istasyon arası bir aralığın uzunluğu d = 2¹⁶ / 2⁵ = 2¹¹ metre bulunur.\n5) 5. istasyon ile 13. istasyon arasında 13 - 5 = 8 tane aralık vardır.\n6) İstenen mesafe 8 · d = 2³ · 2¹¹ = 2¹⁴ metre olarak bulunur."
+  },
+  {
+    "id": "mat_08_orj_039",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "1/(3ˣ) + (3ˣ)/(9ˣ⁺¹) + 1/(3ˣ⁻²) = 91/3 olduğuna göre, x değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-2",
+      "-1",
+      "0",
+      "1",
+      "2"
+    ],
+    "cevap": "-1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tüm terimleri 3 tabanında düzenleyelim:\n   - 1/(3ˣ) = 3⁻ˣ\n   - (3ˣ)/(9ˣ⁺¹) = 3ˣ / (3²)ˣ⁺¹ = 3ˣ / 3²ˣ⁺² = 3⁻ˣ⁻²\n   - 1/(3ˣ⁻²) = 3⁻ˣ⁺²\n2) Denklem 3⁻ˣ + 3⁻ˣ⁻² + 3⁻ˣ⁺² = 91/3 hâline gelir.\n3) Sol tarafı 3⁻ˣ parantezine alalım: 3⁻ˣ · (1 + 3⁻² + 3²) = 91/3.\n4) Parantez içini hesaplayalım: 1 + 1/9 + 9 = 10 + 1/9 = 91/9.\n5) Buradan 3⁻ˣ · (91/9) = 91/3 elde edilir. Her iki tarafı 91/9'a bölersek 3⁻ˣ = (91/3) · (9/91) = 3¹ olur.\n6) Tabanlar eşit olduğundan -x = 1, yani x = -1 bulunur."
+  },
+  {
+    "id": "mat_08_orj_040",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Zor",
+    "soru": "3ᵐ⁻¹ + 3²⁻ⁿ = 15 ve 3ⁿ⁻² + 3¹⁻ᵐ = 5/3 olduğuna göre, m - n farkı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-1",
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk denklemdeki terimlere a = 3ᵐ⁻¹ ve b = 3²⁻ⁿ diyelim. Bu durumda ilk denklem a + b = 15 olur.\n2) İkinci denklemdeki terimler ilk denklemdekilerin çarpmaya göre tersidir: 3ⁿ⁻² = 3⁻(²⁻ⁿ) = 1/b ve 3¹⁻ᵐ = 3⁻(ᵐ⁻¹) = 1/a.\n3) İkinci denklemi yazalım: 1/b + 1/a = 5/3. Payda eşitlersek (a + b)/(a · b) = 5/3 elde edilir.\n4) a + b = 15 değerini yerine yazalım: 15 / (a · b) = 5/3. Buradan 5 · (a · b) = 45 ve a · b = 9 bulunur.\n5) a ve b yerine üslü ifadeleri yazalım: 3ᵐ⁻¹ · 3²⁻ⁿ = 9, yani 3ᵐ⁻ⁿ⁺¹ = 3².\n6) Tabanlar eşit olduğu için üsleri eşitleyelim: m - n + 1 = 2, buradan m - n = 1 bulunur."
+  },
+  {
+    "id": "mat_08_orj_041",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "Orta",
+    "soru": "a² < a olmak üzere, a³ˣ⁻⁵ - aˣ⁺¹ < 0 olduğuna göre, x hangi aralıkta bulunur?",
+    "gorsel": null,
+    "siklar": [
+      "x < 3",
+      "x < -2",
+      "x > 2",
+      "x > 7/2",
+      "x > 3"
+    ],
+    "cevap": "x > 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a² < a eşitsizliğini düzenleyelim: a² - a < 0, yani a(a - 1) < 0 olur. Bu eşitsizlik 0 < a < 1 aralığında sağlanır.\n2) İkinci eşitsizlikten a³ˣ⁻⁵ - aˣ⁺¹ < 0, yani a³ˣ⁻⁵ < aˣ⁺¹ elde edilir.\n3) Taban 0 < a < 1 aralığında (basit kesir) olduğu için üs büyüdükçe ifadenin değeri küçülür. Bu nedenle üsler karşılaştırılırken eşitsizlik yön değiştirir.\n4) Buradan 3x - 5 > x + 1 yazılır.\n5) Eşitsizliği çözelim: 3x - x > 1 + 5, yani 2x > 6 ve x > 3 bulunur."
+  },
+  {
+    "id": "mat_08_orj_042",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir bakteri türü her gün bir önceki günün 26 katı kadar çoğalıyor. 9. günün sonunda 9¹² tane bakteri olduğuna göre, 6. günün sonunda toplam kaç tane bakteri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "3²¹",
+      "3¹⁹",
+      "3¹⁵",
+      "3¹³",
+      "3¹¹"
+    ],
+    "cevap": "3¹⁵",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir miktarın \"26 katı kadar çoğalması\", mevcut miktarın üzerine kendi 26 katının eklenmesi demektir: x + 26x = 27x. Yani bakteri sayısı her gün bir önceki günün 27 katına (3³ katına) çıkmaktadır.\n2) 6. günün sonundaki bakteri sayısına B dersek, her gün 3³ ile çarpılacağından:\n   - 7. günün sonunda: B · 3³\n   - 8. günün sonunda: B · 3⁶\n   - 9. günün sonunda: B · 3⁹ tane bakteri bulunur.\n3) 9. günün sonunda 9¹² bakteri olduğu verilmiştir: 9¹² = (3²)¹² = 3²⁴.\n4) B · 3⁹ = 3²⁴ eşitliğinden B = 3²⁴ / 3⁹ = 3¹⁵ bulunur."
+  },
+  {
+    "id": "mat_08_orj_043",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Farklı ağırlıklara sahip oltaların uçlarına ağırlık olması için takılan beş kurşunun ağırlıkları 2²⁴ mg, 49² mg, 5⁸ mg, 3¹² mg ve 16³ mg'dır. Bu kurşunları bir rafa soldan sağa doğru en hafiften en ağır olana doğru olacak şekilde sıraladığımızda soldan 4. sırada bulunacak kurşunun ağırlığı kaç miligram olur?",
+    "gorsel": null,
+    "siklar": [
+      "2²⁴",
+      "49²",
+      "5⁸",
+      "3¹²",
+      "16³"
+    ],
+    "cevap": "3¹²",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen ağırlıkları karşılaştırabilmek için her birinin üssünü 4 olacak şekilde düzenleyelim:\n   - 2²⁴ = (2⁶)⁴ = 64⁴\n   - 49² = (7²)² = 7⁴\n   - 5⁸ = (5²)⁴ = 25⁴\n   - 3¹² = (3³)⁴ = 27⁴\n   - 16³ = (2⁴)³ = 2¹² = (2³)⁴ = 8⁴\n2) Üsler eşit (4) ve tabanlar pozitif olduğu için tabanı küçük olan daha hafiftir. Küçükten büyüğe sıralama:\n   7⁴ < 8⁴ < 25⁴ < 27⁴ < 64⁴\n3) Orijinal ifadelerle sıralama:\n   49² < 16³ < 5⁸ < 3¹² < 2²⁴\n4) Soldan (en hafiften) 4. sırada bulunacak kurşunun ağırlığı 3¹² miligram olur."
+  },
+  {
+    "id": "mat_08_orj_044",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Eşit uzunlukta olan tellerin sarılı olduğu gümüş ve bakır tel bobinlerinden gümüş telin uzunluğu 16ᵐ⁻² metre, bakır telin uzunluğu 8ⁿ⁺¹ metredir. Bakır teller hiç artmayacak şekilde 2ᵐ⁻¹ metrelik eşit parçalara, gümüş teller de hiç artmayacak şekilde 4ⁿ⁻¹ metrelik eşit parçalara ayrıldığında iki bobinden de eşit sayıda parça elde edildiğine göre, m + n toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki telin uzunluğu eşit olduğuna göre 16ᵐ⁻² = 8ⁿ⁺¹ yazılır.\n2) Tabanları 2 yapalım: (2⁴)ᵐ⁻² = (2³)ⁿ⁺¹ yani 2⁴ᵐ⁻⁸ = 2³ⁿ⁺³. Buradan 4m - 8 = 3n + 3, yani 4m - 3n = 11 elde edilir.\n3) Eşit uzunluktaki iki telden eşit sayıda parça elde edildiğine göre, ayrılan birer parçanın uzunlukları da eşit olmalıdır: 2ᵐ⁻¹ = 4ⁿ⁻¹.\n4) Tabanları 2 yapalım: 2ᵐ⁻¹ = (2²)ⁿ⁻¹ = 2²ⁿ⁻². Buradan m - 1 = 2n - 2, yani m = 2n - 1 bulunur.\n5) m = 2n - 1 ifadesini ilk denklemde yerine yazalım: 4(2n - 1) - 3n = 11 → 8n - 4 - 3n = 11 → 5n = 15 → n = 3.\n6) m = 2(3) - 1 = 5 bulunur. İstenen toplam m + n = 5 + 3 = 8 olur."
+  },
+  {
+    "id": "mat_08_orj_045",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "9ˣ uzunluğundaki bir tahta parçası 3 eşit parçaya, 3ʸ uzunluğundaki bir tahta parçası ise 9 eşit parçaya bölündüğünde tüm parçalar birbirine eşit oluyor. Buna göre, (4ˣ⁺¹)/(2ʸ) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 9ˣ uzunluğundaki tahta 3 eşit parçaya bölündüğünde bir parçanın uzunluğu 9ˣ / 3 olur.\n2) 3ʸ uzunluğundaki tahta 9 eşit parçaya bölündüğünde bir parçanın uzunluğu 3ʸ / 9 olur.\n3) Tüm parçalar birbirine eşit olduğuna göre 9ˣ / 3 = 3ʸ / 9 yazılır.\n4) Tabanları 3 yapalım: (3²)ˣ / 3¹ = 3ʸ / 3² → 3²ˣ⁻¹ = 3ʸ⁻².\n5) Tabanlar eşit olduğu için üsleri eşitleyelim: 2x - 1 = y - 2, buradan 2x - y = -1 elde edilir.\n6) İstenen ifadeyi 2 tabanında düzenleyelim: (4ˣ⁺¹)/(2ʸ) = (2²)ˣ⁺¹ / 2ʸ = 2²ˣ⁺² / 2ʸ = 2²ˣ⁻ʸ⁺².\n7) Bulduğumuz 2x - y = -1 değerini yerine yazalım: 2⁻¹⁺² = 2¹ = 2."
+  },
+  {
+    "id": "mat_08_orj_046",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "18ᵃ⁺¹ = 15ᵃ⁺² olduğuna göre, (1,2)ᵃ ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "15/4",
+      "10/3",
+      "25/2",
+      "15/8",
+      "10/9"
+    ],
+    "cevap": "25/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitlikte tabanları ve üsleri ayrıştıralım: 18ᵃ⁺¹ = 18ᵃ · 18 ve 15ᵃ⁺² = 15ᵃ · 15².\n2) Eşitliği 18ᵃ · 18 = 15ᵃ · 225 şeklinde yazıp a kuvvetli terimleri bir tarafta toplayalım: (18/15)ᵃ = 225/18.\n3) 18/15 kesrini sadeleştirelim: 18/15 = 6/5 = 1,2.\n4) 225/18 kesrini 9 ile sadeleştirelim: 225/18 = 25/2.\n5) Dolayısıyla (1,2)ᵃ = 25/2 bulunur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_047",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir kenar uzunluğu a birim olan küpün hacmi a³ birimküptür.\nBir kenar uzunluğu tam sayı olan bir küpün hacmi aşağıdakilerden hangisi olamaz?",
+    "gorsel": null,
+    "siklar": [
+      "8⁴",
+      "7⁶",
+      "5¹⁵",
+      "27⁸",
+      "36¹⁰"
+    ],
+    "cevap": "36¹⁰",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kenar uzunluğu a tam sayısı olan bir küpün hacmi a³ olduğundan, şıklardaki sayıların bir tam sayının küpü (kuvvetlerinin 3'ün katı) olup olmadığını incelemeliyiz.\n2) A) 8⁴ = (2³)⁴ = 2¹² = (2⁴)³ = 16³ (olabilir).\n3) B) 7⁶ = (7²)³ = 49³ (olabilir).\n4) C) 5¹⁵ = (5⁵)³ (olabilir).\n5) D) 27⁸ = (3³)⁸ = 3²⁴ = (3⁸)³ (olabilir).\n6) E) 36¹⁰ = (6²)¹⁰ = 6²⁰ = 2²⁰ · 3²⁰ olur. 20 sayısı 3'ün katı olmadığı için 36¹⁰ bir tam sayının küpü şeklinde yazılamaz. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_048",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "• Uzunluğu 2¹¹ br olan A mumu saatte 8 br,\n• Uzunluğu 2⁹ br olan B mumu saatte 2 br erimektedir.\nBuna göre, aynı anda yakılan A ve B mumlarının boyları kaç saat sonra eşit olur?",
+    "gorsel": null,
+    "siklar": [
+      "2⁸",
+      "2⁷",
+      "2⁶",
+      "2⁵",
+      "2⁴"
+    ],
+    "cevap": "2⁸",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mumlar aynı anda yakıldıktan t saat sonra boyları eşit olsun.\n2) t saat sonra A mumunun kalan boyu 2¹¹ - 8t, B mumunun kalan boyu 2⁹ - 2t birim olur.\n3) Boyları eşitleyelim: 2¹¹ - 8t = 2⁹ - 2t.\n4) Bilinenleri bir tarafa, t'li terimleri diğer tarafa alalım: 2¹¹ - 2⁹ = 8t - 2t.\n5) Sol tarafı 2⁹ parantezine alalım: 2⁹ · (2² - 1) = 6t => 2⁹ · 3 = 6t.\n6) Her iki tarafı 6'ya bölelim: t = (3 · 2⁹) / 6 = 2⁹ / 2 = 2⁸ saat bulunur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_049",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a bir gerçek sayı ve 1 ≤ |a| < 10 olmak üzere, a · 10ⁿ ifadesine bilimsel gösterim denir.\n\n0,3 ℓ madeni yağ, 12 milyon ℓ suyu kirletmektedir. Bir madenî yağ atık işletmesi bir ayda 5500 ℓ atık madenî yağı geri dönüşüme katıyor.\n\nBuna göre, bu işletmenin bir yılda kirlenmesini önlediği suyun ℓ cinsinden bilimsel gösterimi aşağıdakilerden hangisidir? (1 ay 30 gün sayılacaktır.)",
+    "gorsel": null,
+    "siklar": [
+      "2,64 · 10¹⁰",
+      "2,64 · 10¹²",
+      "3,42 · 10¹⁰",
+      "2,24 · 10¹",
+      "2,24 · 10¹²"
+    ],
+    "cevap": "2,64 · 10¹²",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 0,3 ℓ madeni yağ 12 milyon ℓ (12 · 10⁶ ℓ) suyu kirletiyorsa, 1 ℓ madeni yağın kirlettiği su miktarı: (12 · 10⁶) / 0,3 = 40 · 10⁶ = 4 · 10⁷ ℓ olur.\n2) İşletme 1 ayda 5500 ℓ yağ geri dönüştürdüğüne göre, 1 yılda (12 ayda; 1 yıl = 12 · 30 = 360 gün) geri dönüştürdüğü toplam yağ miktarı: 12 · 5500 = 66000 = 6,6 · 10⁴ ℓ olur.\n3) Bu miktar yağın kirlenmesini önlediği su miktarı: (6,6 · 10⁴) · (4 · 10⁷) = 26,4 · 10¹¹ ℓ olur.\n4) Bilimsel gösterim için katsayıyı 1 ≤ |a| < 10 aralığına getirelim: 26,4 · 10¹¹ = 2,64 · 10¹² ℓ bulunur. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_050",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "x bir pozitif tamsayı olmak üzere,\nxˣ şeklinde yazılabilen sayılara P-üslü sayı denir.\nBuna göre, aşağıdakilerden hangisi P-üslü sayı değildir?",
+    "gorsel": null,
+    "siklar": [
+      "4¹²",
+      "256",
+      "4³²",
+      "16⁴⁰",
+      "8²⁰"
+    ],
+    "cevap": "8²⁰",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Şıklardaki her ifadeyi tabanı ve üssü eşit olacak biçimde (xˣ) yazmaya çalışalım:\n2) A) 4¹² = (2²)¹² = 2²⁴ = (2³)⁸ = 8⁸ (P-üslü sayıdır).\n3) B) 256 = 2⁸ = (2²)⁴ = 4⁴ (P-üslü sayıdır).\n4) C) 4³² = (2²)³² = 2⁶⁴ = (2⁴)¹⁶ = 16¹⁶ (P-üslü sayıdır).\n5) D) 16⁴⁰ = (2⁴)⁴⁰ = 2¹⁶⁰ = (2⁵)³² = 32³² (P-üslü sayıdır).\n6) E) 8²⁰ = (2³)²⁰ = 2⁶⁰. Bu sayı xˣ şeklinde yazılabilseydi x = 2ᵏ olmalıydı; buradan (2ᵏ)^(2ᵏ) = 2^(k · 2ᵏ) = 2⁶⁰ => k · 2ᵏ = 60 olurdu. Pozitif tam sayılar için k = 3 iken 3 · 8 = 24, k = 4 iken 4 · 16 = 64 elde edilir ve 60'a eşit olan bir tam sayı k yoktur. Dolayısıyla 8²⁰ P-üslü sayı değildir. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_051",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a, b ve c birer negatif tam sayı\nK = 823 · 10ᵃ\nL = 82,3 · 10ᵇ\nM = 0,823 · 10ᶜ\nolmak üzere, K < M < L olduğuna göre, aşağıdakilerden hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "c - a < 1",
+      "b - c > 3",
+      "b - a < 1",
+      "c - a > 3",
+      "c - b > 2"
+    ],
+    "cevap": "c - a > 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) K, L ve M sayılarının katsayılarını aynı sayı (örneğin 823) yapacak şekilde 10'un kuvvetlerini düzenleyelim:\n   • K = 823 · 10ᵃ\n   • L = 82,3 · 10ᵇ = 823 · 10ᵇ⁻¹\n   • M = 0,823 · 10ᶜ = 823 · 10ᶜ⁻³\n2) K < M < L sıralaması ve katsayıların pozitif ve eşit (823) olması nedeniyle 10'un kuvvetleri de aynı sıraya sahip olmalıdır:\n   a < c - 3 < b - 1\n3) İlk eşitsizlik olan a < c - 3 ifadesinden -3'ü ve a'yı düzenlersek: c - a > 3 elde edilir.\n4) Bu ifade D seçeneğinde doğrudan verilmiştir (diğer seçenekler: A kesin yanlış, B ve E belirsiz/yanlış, C kesin yanlıştır). Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_052",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "((3ᵐ - 4)/(5 + 10·5⁻ᵐ)) : ((2⁻²·3ᵐ - 1)/(5ᵐ + 2)) = 100 olduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk kesrin paydasını düzenleyelim: 5 + 10·5⁻ᵐ = 5 + 10/5ᵐ = (5·5ᵐ + 10)/5ᵐ = 5(5ᵐ + 2)/5ᵐ.\n2) İlk kesir böylece (3ᵐ - 4) · 5ᵐ / [5(5ᵐ + 2)] = 5ᵐ⁻¹·(3ᵐ - 4) / (5ᵐ + 2) olur.\n3) İkinci kesrin payını düzenleyelim: 2⁻²·3ᵐ - 1 = (1/4)·3ᵐ - 1 = (3ᵐ - 4)/4.\n4) Bölme işlemini birinciyi aynen yazıp ikinciyi ters çevirerek çarpma şeklinde yazalım:\n[5ᵐ⁻¹·(3ᵐ - 4) / (5ᵐ + 2)] · [4(5ᵐ + 2) / (3ᵐ - 4)] = 100.\n5) (3ᵐ - 4) ve (5ᵐ + 2) çarpanları sadeleşir (3ᵐ ≠ 4):\n4·5ᵐ⁻¹ = 100 => 5ᵐ⁻¹ = 25 = 5².\n6) Buradan m - 1 = 2 => m = 3 bulunur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_053",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Yarıçapı 4⁵ milimetre olan küre şeklindeki tenis toplarından, genişliği 8⁶ milimetre olan kutunun içine yan yana en fazla kaç tane yerleştirilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "16",
+      "32",
+      "64",
+      "128",
+      "256"
+    ],
+    "cevap": "128",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tenis topunun yarıçapı r = 4⁵ mm = (2²)⁵ = 2¹⁰ mm'dir.\n2) Bir topun yan yana kaplayacağı genişlik çapı kadardır: 2r = 2 · 2¹⁰ = 2¹¹ mm.\n3) Kutunun genişliği 8⁶ mm = (2³)⁶ = 2¹⁸ mm'dir.\n4) Yan yana yerleştirilebilecek en fazla top sayısı: 2¹⁸ / 2¹¹ = 2⁷ = 128 tane olur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_054",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "2 farklı potaya atış yapan Rızaberk'in her isabetli atıştan I. potadan 4⁵ puan, II. potadan ise 8⁴ puan almaktadır.\nHer iki potaya da belirli sayıda atış yapan Rızaberk, I. potaya 24 isabetli atış yaparak en son toplam 2¹⁶ puan kazandığına göre, II. potaya kaç tane isabetli atış yapmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "cevap": "10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. potadan her isabetli atış için alınan puan: 4⁵ = (2²)⁵ = 2¹⁰.\n2) II. potadan her isabetli atış için alınan puan: 8⁴ = (2³)⁴ = 2¹².\n3) Rızaberk I. potaya 24 isabetli atış yaptığına göre I. potadan kazandığı puan: 24 · 2¹⁰ = 3·2³·2¹⁰ = 3·2¹³ = 6·2¹².\n4) II. potaya x tane isabetli atış yapmış olsun. Toplam puan 2¹⁶ = 16·2¹² olduğundan:\n6·2¹² + x·2¹² = 16·2¹².\n5) Her iki tarafı 2¹²'ye bölersek 6 + x = 16 => x = 10 bulunur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_055",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Yasin'in evinde bulunan kombinin çalıştırılma sıcaklıklarına bağlı olarak bir saatte tükettiği doğal gaz miktarları aşağıda verilmiştir:\n• 24°C: 0,5 m³/saat\n• 22°C: 0,25 m³/saat\n• 20°C: 0,125 m³/saat\n\nYasin evinde 64 gün boyunca bir günün 2/3'lik kısmında kombisini 22°C, 1/6'lık kısmında kombisini 24°C de, kalan sürenin yarısında kombisini 20°C çalıştırırken diğer yarısında kombisini çalıştırmamaktadır.\nBuna göre, 64 gün boyunca Yasin'in kombisi toplam kaç m³ doğalgaz tüketir?",
+    "gorsel": null,
+    "siklar": [
+      "2⁴·5²",
+      "2⁶·5",
+      "2⁶·5⁴",
+      "2⁶·5⁶",
+      "2²·5⁴"
+    ],
+    "cevap": "2⁴·5²",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir gün 24 saattir. 1 günde kombinin çalışma sürelerini ve tüketimlerini hesaplayalım:\n- 22°C'de: 24 · (2/3) = 16 saat çalışır. Tüketim = 16 · 0,25 = 16 · (1/4) = 4 m³.\n- 24°C'de: 24 · (1/6) = 4 saat çalışır. Tüketim = 4 · 0,5 = 4 · (1/2) = 2 m³.\n- Kalan süre: 24 - (16 + 4) = 4 saattir. Bunun yarısı olan 2 saat boyunca 20°C'de çalışır, diğer 2 saat çalışmaz.\n- 20°C'de tüketim = 2 · 0,125 = 2 · (1/8) = 1/4 m³.\n2) 1 günlük toplam tüketim: 4 + 2 + 1/4 = 6 + 1/4 = 25/4 m³.\n3) 64 günde toplam tüketim: 64 · (25/4) = 16 · 25 = 2⁴·5² m³ olur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_056",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir fotokopici alacağı ücreti TL cinsinden hesaplarken fotokopi için harcanan kâğıt sayısı ile 2⁻³ ü çarpmaktadır.\n8⁵ sayfalık bir notun fotokopisini her bir kâğıdın iki yüzüne de ayrı ayrı ikişer sayfalık not gelecek şekilde çektirecek olan Oğuzhan bu notların tamamı için kaç TL ücret ödemelidir?",
+    "gorsel": null,
+    "siklar": [
+      "2⁸",
+      "2⁹",
+      "2¹⁰",
+      "2¹¹",
+      "2¹²"
+    ],
+    "cevap": "2¹⁰",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplam sayfa sayısı 8⁵ = (2³)⁵ = 2¹⁵ sayfadır.\n2) Her bir kâğıdın iki yüzüne de ayrı ayrı ikişer sayfalık not basıldığı için bir kâğıtta toplam 2 + 2 = 4 = 2² sayfalık not yer alır.\n3) Bu işlem için harcanan toplam kâğıt sayısı: 2¹⁵ / 2² = 2¹³ kâğıttır.\n4) Fotokopici ücreti kâğıt sayısı ile 2⁻³'ü çarparak hesapladığından toplam ücret: 2¹³ · 2⁻³ = 2¹⁰ TL olur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_057",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir kenar uzunluğu 2b br olan yeşil renkli küpün içi bir kenar uzunluğu a br olan turuncu renkli küplerin 27 tanesi ile tamamen doldurulmaktadır.\nBuna göre, 8^(a/b) + 25^(b/a) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "104",
+      "107",
+      "124",
+      "129",
+      "132"
+    ],
+    "cevap": "129",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yeşil renkli küpün hacmi (2b)³ = 8b³ br³, turuncu renkli küpün hacmi a³ br³ tür.\n2) Büyük küp 27 tane küçük küp ile tamamen doldurulduğundan hacimler eşitliği yazılır:\n8b³ = 27a³ => (2b)³ = (3a)³ => 2b = 3a.\n3) Buradan a/b = 2/3 ve b/a = 3/2 bulunur.\n4) İstenen ifadede yerine yazalım:\n8^(a/b) + 25^(b/a) = 8^(2/3) + 25^(3/2) = (2³)^(2/3) + (5²)^(3/2) = 2² + 5³ = 4 + 125 = 129. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_058",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "A havuzu I numaralı musluk ile, B havuzu II numaralı musluk ile dolmaktadır.\n• B havuzunun hacmi A havuzunun hacminin 4 katıdır.\n• II numaralı musluğun akış hızı I numaralı musluğun akış hızının 2 katıdır.\n• B havuzunun hacmi 8⁴ br'dir.\nII numaralı musluk B havuzunu 2⁸ dakikada doldurduğuna göre, I numaralı musluk A havuzunu kaç dakikada doldurur?",
+    "gorsel": null,
+    "siklar": [
+      "16",
+      "32",
+      "64",
+      "128",
+      "256"
+    ],
+    "cevap": "128",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) B havuzunun hacmi: V_B = 8⁴ = (2³)⁴ = 2¹² br'dir.\n2) B havuzunun hacmi A havuzunun hacminin 4 katı olduğundan: V_A = 2¹² / 4 = 2¹² / 2² = 2¹⁰ br'dir.\n3) II numaralı musluk B havuzunu 2⁸ dakikada doldurduğuna göre akış hızı: v_II = 2¹² / 2⁸ = 2⁴ br/dk'dır.\n4) II numaralı musluğun akış hızı I numaralı musluğun akış hızının 2 katı olduğundan: v_I = 2⁴ / 2 = 2³ br/dk'dır.\n5) I numaralı musluğun A havuzunu doldurma süresi: t = V_A / v_I = 2¹⁰ / 2³ = 2⁷ = 128 dakikadır. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_08_orj_059",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Öğretmen öğrencilerine \"Sıfırdan farklı a, b ve c gerçel sayıları için\n(aᵇ)ᶜ = (cᵃ)ᵇ\neşitliği daima sağlanır mı?\"\nsorusunu yöneltiyor. Öğrencilerinden birinin cevabı \"Hayır bu eşitlik daima sağlanmaz.\" diyerek aşağıdaki örneği vermiştir.\n\nÖrneğin;\na = x, b = y ve c = z için bu eşitliğin sağlanmadığı görülebilir.\n\nBuna göre, öğrencinin verdiği örnekteki x, y ve z değerleri\nI. x = 2, y = 4, z = 6\nII. x = 4, y = 8, z = 2\nIII. x = 16, y = 2, z = 4\nifadelerindeki öncüllerden hangileri olamaz?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Öğrencinin verdiği (x, y, z) örneğinin geçerli olabilmesi için a = x, b = y ve c = z yazıldığında (aᵇ)ᶜ = (cᵃ)ᵇ eşitliğinin sağlanmaması gerekir. Eşitliğin sağlandığı öncüller öğrencinin örneği olamaz.\n2) I. öncül için x = 2, y = 4, z = 6:\n   Sol taraf: (2⁴)⁶ = 2²⁴\n   Sağ taraf: (6²)⁴ = 6⁸ = 2⁸ · 3⁸\n   2²⁴ ≠ 2⁸ · 3⁸ olduğundan eşitlik sağlanmaz. Bu nedenle I. öncül verilebilir.\n3) II. öncül için x = 4, y = 8, z = 2:\n   Sol taraf: (4⁸)² = 4¹⁶ = (2²)¹⁶ = 2³²\n   Sağ taraf: (2⁴)⁸ = 2³²\n   2³² = 2³² olduğundan eşitlik sağlanır! Dolayısıyla bu değerler eşitliğin sağlanmadığına örnek olarak verilemez.\n4) III. öncül için x = 16, y = 2, z = 4:\n   Sol taraf: (16²)⁴ = 16⁸ = (2⁴)⁸ = 2³²\n   Sağ taraf: (4¹⁶)² = 4³² = (2²)³² = 2⁶⁴\n   2³² ≠ 2⁶⁴ olduğundan eşitlik sağlanmaz. Bu nedenle III. öncül verilebilir.\n5) Sonuç olarak yalnızca II. öncüldeki değerler öğrencinin verdiği örnek olamaz. Doğru cevap: Yalnız II."
+  },
+  {
+    "id": "mat_08_orj_060",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "(4⁶ · (-2³)²) / (-4)⁵ işleminin sonucu kaçtır?\n\nYukarıdaki sorunun çözümünü,\nI. ((2²)⁶ · (-2)⁶) / (-2²)⁵\nII. (2¹² · 2⁶) / (-2)¹⁰\nIII. 2^(12 + 6) / 2¹⁰\nIV. 2¹⁸ / 2¹⁰ = 2^(18 - 10) = 2⁸\nişlem adımları ile yapan bir öğrencinin çözümü ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "İlk hatayı I. adımda yapmıştır.",
+      "İlk hatayı II. adımda yapmıştır.",
+      "İlk hatayı III. adımda yapmıştır.",
+      "İlk hatayı IV. adımda yapmıştır.",
+      "Hata yapmadan soruyu çözmüştür."
+    ],
+    "cevap": "İlk hatayı II. adımda yapmıştır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen ifade: (4⁶ · (-2³)²) / (-4)⁵.\n2) I. adımı kontrol edelim:\n   - 4⁶ = (2²)⁶ doğrudur.\n   - (-2³)² = (-8)² = 64 ve (-2)⁶ = 64 olduğundan (-2³)² = (-2)⁶ eşitliği doğrudur.\n   - (-4)⁵ = (-2²)⁵ ifadesinde 2² = 4 olduğundan -4 = -2² olur ve (-4)⁵ = (-2²)⁵ doğrudur.\n   Yani I. adımda hata yoktur.\n3) II. adımı kontrol edelim:\n   - Pay kısmı: (2²)⁶ · (-2)⁶ = 2¹² · 2⁶ doğrudur.\n   - Payda kısmı: (-2²)⁵ ifadesi (-2)¹⁰ olarak yazılmıştır. Ancak (-2²)⁵ = (-4)⁵ = -2¹⁰ (negatif) iken (-2)¹⁰ = +2¹⁰ (pozitif) olur. Parantez içindeki eksi işaretinin üssün etki alanına hatalı şekilde dahil edilmesi sonucu işaret yanlışı yapılmıştır.\n4) Dolayısıyla öğrenci ilk hatayı II. adımda yapmıştır. Doğru cevap: İlk hatayı II. adımda yapmıştır."
+  },
+  {
+    "id": "mat_08_orj_061",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "x, y ve z gerçel sayıları için\nx^(y + x) = 4\nx^(y + z) = 18\nx^(x + z) = 36\neşitlikleri veriliyor.\n\nBuna göre, x, y ve z'nin doğru sıralanışı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "x < y < z",
+      "x < z < y",
+      "y < x < z",
+      "y < z < x",
+      "z < x < y"
+    ],
+    "cevap": "y < x < z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitlikler:\n   x^(y + x) = 4\n   x^(y + z) = 18\n   x^(x + z) = 36\n2) İlk olarak x tabanının 1'den büyük olduğunu gösterelim. Birinci ve üçüncü eşitliği çarpıp ikinciye bölelim:\n   (x^(y + x) · x^(x + z)) / x^(y + z) = (4 · 36) / 18\n   x^(2x) = 8\n   Eğer 0 < x ≤ 1 olsaydı x^(2x) ≤ 1 olurdu (negatif x değerleri için ise reel üslü ifadeler bu denklemde x^(2x) = 8 eşitliğini sağlamaz). Dolayısıyla x > 1 olmalıdır.\n3) x > 1 olduğundan f(t) = x^t fonksiyonu artandır; yani tabanlar eşitken sonucu büyük olan ifadenin üssü de büyüktür:\n   4 < 18 < 36\n   x^(y + x) < x^(y + z) < x^(x + z)\n4) Üsleri sıralayalım:\n   y + x < y + z < x + z\n   - y + x < y + z eşitsizliğinden x < z bulunur.\n   - y + z < x + z eşitsizliğinden y < x bulunur.\n5) İki eşitsizliği birleştirirsek y < x < z elde edilir. Doğru cevap: y < x < z."
+  },
+  {
+    "id": "mat_08_orj_062",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "8. Üslü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "x = 3ᵃ\ny = 3^(a²)\nz = 3^(a³)\nolduğuna göre,\n3^((a - 1) · a · (a + 3))\nifadesinin x, y ve z türünden eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(x · z²) / y³",
+      "(x² · y³) / z",
+      "(x² · y) / z",
+      "(z · y²) / x³",
+      "(x³ · z) / y²"
+    ],
+    "cevap": "(z · y²) / x³",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sorulan ifadenin üssünü açalım:\n   (a - 1) · a · (a + 3) = a · (a² + 3a - a - 3) = a · (a² + 2a - 3) = a³ + 2a² - 3a\n2) İfadeyi üslü sayı kurallarıyla parçalayalım:\n   3^(a³ + 2a² - 3a) = (3^(a³) · 3^(2a²)) / 3^(3a) = (3^(a³) · (3^(a²))²) / (3ᵃ)³\n3) Verilen x = 3ᵃ, y = 3^(a²) ve z = 3^(a³) değerlerini yerine yazalım:\n   (z · y²) / x³\n4) Dolayısıyla ifadenin x, y ve z türünden eşiti (z · y²) / x³ olur. Doğru cevap: (z · y²) / x³."
+  }
+]

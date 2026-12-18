@@ -1,0 +1,1668 @@
+[
+  {
+    "id": "bio_u3_dr_k01",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Canlıların sınıflandırılmasında kullanılan basamaklar küçükten büyüğe (türden aleme) doğru sıralandığında aşağıdakilerden hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Tür - Cins - Familya - Takım - Sınıf - Şube - Alem",
+      "Alem - Şube - Sınıf - Takım - Familya - Cins - Tür",
+      "Tür - Familya - Cins - Takım - Sınıf - Şube - Alem",
+      "Tür - Cins - Takım - Familya - Şube - Sınıf - Alem",
+      "Cins - Tür - Familya - Takım - Sınıf - Şube - Alem"
+    ],
+    "cevap": "Tür - Cins - Familya - Takım - Sınıf - Şube - Alem",
+    "aciklama": "🧬 Hafıza Tekniği:\n'Türkiye Cumhuriyeti Futbol Takımı Sahada Şut Attı'\nTür (T) -> Cins (C) -> Familya (F) -> Takım (T) -> Sınıf (S) -> Şube (Ş) -> Alem (A)."
+  },
+  {
+    "id": "bio_u3_dr_k02",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Aristo'nun yaptığı yapay (ampirik) sınıflandırma ile Linnaeus'un yaptığı doğal (filogenetik) sınıflandırmada kullanılan kriterler hangisinde doğru eşleştirilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "Ampirik: Analog organ ve yaşama ortamı / Filogenetik: Homolog organ ve anatomik benzerlik",
+      "Ampirik: DNA benzerliği / Filogenetik: Dış görünüş",
+      "Ampirik: Homolog organ / Filogenetik: Analog organ",
+      "Ampirik: Hücresel yapı / Filogenetik: Yaşama alanı",
+      "Ampirik: Protein benzerliği / Filogenetik: Beslenme şekli"
+    ],
+    "cevap": "Ampirik: Analog organ ve yaşama ortamı / Filogenetik: Homolog organ ve anatomik benzerlik",
+    "aciklama": "🧬 Sıfırdan Temel Biyoloji:\n• Ampirik (Yapay): Aristo dış görünüşe, canlının yaşadığı yere (karada/suda) ve görevleri aynı ama kökenleri farklı olan ANALOG organlara (kuş kanadı - sinek kanadı) bakmıştır.\n• Filogenetik (Doğal): Kökenleri aynı olan HOMOLOG organlara, DNA, protein ve anatomik akrabalıklara bakar."
+  },
+  {
+    "id": "bio_u3_dr_k03",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "İkili adlandırma (binominal nomenklatür) sistemine göre bir türün bilimsel adındaki ilk kelime ve ikinci kelime neyi ifade eder?",
+    "gorsel": null,
+    "siklar": [
+      "İlk kelime Cins adıdır, ikinci kelime tanımlayıcı sıfattır.",
+      "İlk kelime Tür adıdır, ikinci kelime Alem adıdır.",
+      "İlk kelime Familya adıdır, ikinci kelime Cins adıdır.",
+      "İlk kelime Şube adıdır, ikinci kelime Takım adıdır.",
+      "Her iki kelime de türün yaşadığı coğrafi bölgeyi belirtir."
+    ],
+    "cevap": "İlk kelime Cins adıdır, ikinci kelime tanımlayıcı sıfattır.",
+    "aciklama": "🧬 Biyolog Notu:\nÖrnek: Pinus nigra (Karaçam)\n• Pinus = Cins adıdır (Büyük harfle başlar, akrabalığı gösterir).\n• nigra = Tanımlayıcı sıfattır (Kara/siyah demektir, tek başına akrabalık göstermez).\n• İkisi birlikte (Pinus nigra) = TÜR ADIDIR!"
+  },
+  {
+    "id": "bio_u3_dr_k04",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Biyolojide 'Tür' kavramının en belirleyici ve vazgeçilmez bilimsel tanımı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Çiftleştiklerinde verimli (kısır olmayan) döller verebilen bireyler topluluğudur.",
+      "Aynı coğrafi bölgede birlikte yaşayan canlılardır.",
+      "Kromozom sayıları birbirine eşit olan tüm canlılardır.",
+      "Dış görünüşleri ve vücut büyüklükleri aynı olan bireylerdir.",
+      "Aynı besinlerle beslenen ve aynı habitatta yaşayan canlılardır."
+    ],
+    "cevap": "Çiftleştiklerinde verimli (kısır olmayan) döller verebilen bireyler topluluğudur.",
+    "aciklama": "⭐ ÖSYM Klasiği:\nAt ile eşek çiftleştiğinde katır doğar; ancak katır kısırdır (verimli döl veremez). Bu yüzden at ve eşek AYNI TÜR DEĞİLDİR! Aynı tür olmanın kesin şartı yavrularının da yavru yapabilmesidir (verimli döl)."
+  },
+  {
+    "id": "bio_u3_dr_k05",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Canlılar dünyasındaki 6 alemden hangilerinde yer alan tüm canlılar PROKARYOT hücre yapısına sahiptir?",
+    "gorsel": null,
+    "siklar": [
+      "Bakteriler ve Arkeler",
+      "Bakteriler ve Protistler",
+      "Arkeler ve Mantarlar",
+      "Yalnızca Bakteriler",
+      "Protistler ve Mantarlar"
+    ],
+    "cevap": "Bakteriler ve Arkeler",
+    "aciklama": "🧬 Temel Kural:\nCanlılar dünyasında SADECE İKİ ALEM prokaryottur: BAKTERİLER ve ARKELER. Geriye kalan diğer 4 alem (Protista, Mantarlar, Bitkiler, Hayvanlar) ökaryot hücre yapısına sahiptir."
+  },
+  {
+    "id": "bio_u3_dr_k06",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Bakterilerde bulunan aşağıdaki hücresel yapılardan hangisi istisnasız TÜM bakteri türlerinde ortak olarak BULUNMAZ?",
+    "gorsel": null,
+    "siklar": [
+      "Kapsül",
+      "Ribozom",
+      "Hücre zarı",
+      "Peptidoglikan çeper",
+      "Sitoplazma"
+    ],
+    "cevap": "Kapsül",
+    "aciklama": "🧬 Biyolog Notu:\n• Tüm bakterilerde hücre zarı, çeper (peptidoglikan), ribozom, sitoplazma ve halkasal DNA bulunur.\n• KAPSÜL ise yalnızca bazı hastalık yapıcı (patojen) bakterilerde bulunur, hepsinde yoktur!"
+  },
+  {
+    "id": "bio_u3_dr_k07",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Bakterilerin olumsuz çevre şartlarında (aşırı sıcaklık, kuraklık, kimyasal madde) hayatta kalabilmek için metabolizmasını minimuma indirip DNA'sını koruyucu bir kılıfla sarması olayına ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "Endospor",
+      "Konjugasyon",
+      "Fagositoz",
+      "Tomurcuklanma",
+      "Partenogenez"
+    ],
+    "cevap": "Endospor",
+    "aciklama": "⭐ ÖSYM Tuzağı:\nEndospor bir ÜREME DEĞİLDİR! Birey sayısı artmaz, 1 bakteri 1 endospora dönüşür. Bu bir 'hayatta kalma / korunma' mekanizmasıdır."
+  },
+  {
+    "id": "bio_u3_dr_k08",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Arkeler alemini bakterilerden ayıran en belirgin hücresel ve biyokimyasal fark aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Hücre duvarlarının psödopeptidoglikan olması ve DNA'larında histon proteini bulunması",
+      "Çekirdek zarı taşımaları",
+      "Mitokondrilerinde oksijenli solunum yapmaları",
+      "Çok hücreli olmaları",
+      "Kloroplast ile fotosentez yapmaları"
+    ],
+    "cevap": "Hücre duvarlarının psödopeptidoglikan olması ve DNA'larında histon proteini bulunması",
+    "aciklama": "🧬 Biyolog Notu:\nArkeler de bakteriler gibi prokaryottur (çekirdekleri yoktur). Ancak hücre duvarları bakteriden farklı olarak psödopeptidoglikandır (yalancı peptidoglikan) ve DNA'ları ökaryotlar gibi histon proteinlerine sarılıdır."
+  },
+  {
+    "id": "bio_u3_dr_k09",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki canlı alemlerinden hangisi ökaryot yapılı olup hem tek hücreli (amip, öglena) hem de çok hücreli (algler) türleri bünyesinde barındırır?",
+    "gorsel": null,
+    "siklar": [
+      "Protista",
+      "Bakteriler",
+      "Arkeler",
+      "Hayvanlar",
+      "Bitkiler"
+    ],
+    "cevap": "Protista",
+    "aciklama": "🧬 Protista Alemi:\nProtista 'çöplük alem' olarak da bilinir. Bitki, hayvan veya mantara tam uymayan ökaryotlar buradadır. Amip, paramesyum ve öglena tek hücrelidir; deniz yosunları (algler) ise tek veya çok hücreli olabilir."
+  },
+  {
+    "id": "bio_u3_dr_k10",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Işık varlığında kloroplastıyla fotosentez yaparak ototrof, karanlıkta ise dışarıdan hazır organik besin alarak heterotrof beslenen kamçılı protista hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Öglena",
+      "Amip",
+      "Paramesyum",
+      "Plazmodyum",
+      "Cıvık mantar"
+    ],
+    "cevap": "Öglena",
+    "aciklama": "🧬 Öglena'nın Özelliği:\nÖglena hem ototrof hem heterotrof beslenen canlıların en klasik örneğidir. Göz lekesi (stigma) ile ışığı algılar ve kamçısıyla ışığa yüzerek fotosentez yapar. Işık yoksa hazır beslenir."
+  },
+  {
+    "id": "bio_u3_dr_k11",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Mantarlar alemi (Fungi) ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Tamamı heterotroftur, asla fotosentez yapamazlar.",
+      "Tamamı tek hücrelidir.",
+      "Hücre çeperleri selüloz yapılıdır.",
+      "Glikozun fazlasını nişasta olarak depolarlar.",
+      "Aktif hareket etmek için sil ve kamçı kullanırlar."
+    ],
+    "cevap": "Tamamı heterotroftur, asla fotosentez yapamazlar.",
+    "aciklama": "⭐ Sık Yapılan Büyük Hata:\nMantarlar bitki değildir! Kloroplastları yoktur, asla fotosentez yapamazlar, hepsi HETEROTROFTUR. Glikozu hayvanlar gibi glikojen olarak depolarlar ve çeperleri kitindir."
+  },
+  {
+    "id": "bio_u3_dr_k12",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Hamurun mayalanmasını ve etil alkol fermantasyonu yaparak ekmeğin kabarmasını sağlayan tek hücreli mantar türü hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Maya mantarı (Bira mayası)",
+      "Şapkalı mantar",
+      "Küf mantarı",
+      "Pas mantarı",
+      "Parazit mantar"
+    ],
+    "cevap": "Maya mantarı (Bira mayası)",
+    "aciklama": "🧬 Biyolog Notu:\nMaya mantarları (Saccharomyces cerevisiae) tek hücreli mantarlardır. Oksijensiz solunumla (etil alkol fermantasyonu) CO2 gazı açığa çıkararak ekmek hamurunu kabartırlar."
+  },
+  {
+    "id": "bio_u3_dr_k13",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Bitkiler aleminin tohumsuz ve iletim demetsiz en ilkel grubu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Kara yosunları",
+      "Eğrelti otları",
+      "Çam ağacı",
+      "Buğday",
+      "Gül"
+    ],
+    "cevap": "Kara yosunları",
+    "aciklama": "🧬 Bitki Evrimi:\n• Damarsız Tohumsuz (En ilkel): Kara yosunları (iletim demeti yoktur, madde difüzyonla taşınır).\n• Damarlı Tohumsuz: Eğrelti otları (iletim demeti var, tohum yok).\n• Tohumlular: Açık tohumlular (çam) ve Kapalı tohumlular (çiçekli bitkiler)."
+  },
+  {
+    "id": "bio_u3_dr_k14",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Çam, köknar, sedir ve ladin gibi açık tohumlu (kozalaklı) bitkiler için hangisi SÖYLENEMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "Gerçek anlamda çiçek ve meyve oluştururlar.",
+      "Genellikle yaprakları iğnemsi olup herdem yeşildirler.",
+      "Tohumları kozalak pulları üzerinde açıkta bulunur.",
+      "Çok yıllık ve odunsu gövdeye sahiptirler.",
+      "Rüzgarla tozlaşma yaparlar."
+    ],
+    "cevap": "Gerçek anlamda çiçek ve meyve oluştururlar.",
+    "aciklama": "⭐ ÖSYM Tuzağı:\nAçık tohumluların gerçek çiçeği ve meyvesi YOKTUR! Meyve yalnızca KAPALI TOHUMLULARA (çiçekli bitkilere) özgüdür. Çam kozalağı meyve değildir!"
+  },
+  {
+    "id": "bio_u3_dr_k15",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Hayvanlar aleminin genel özellikleri ile ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Bazı türlerinde selüloz yapılı hücre çeperi bulunur.",
+      "Tamamı çok hücreli ve heterotroftur.",
+      "Glikozun fazlasını glikojen olarak depolarlar.",
+      "Büyüme ve gelişmeleri sınırlıdır.",
+      "Hücrelerinde kloroplast bulunmaz."
+    ],
+    "cevap": "Bazı türlerinde selüloz yapılı hücre çeperi bulunur.",
+    "aciklama": "🧬 Temel Kural:\nHiçbir hayvan hücresinde hücre çeperi (duvarı) bulunmaz! Selüloz çeper bitkilere ve bazı alglere özgüdür."
+  },
+  {
+    "id": "bio_u3_dr_k16",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Omurgalı hayvanlar ile omurgasız hayvanlar karşılaştırıldığında omurgalılara ait en temel ayırt edici özellik hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Sinir şeridinin sırt bölgesinde yer alması ve kemik/kıkırdak iç iskelet bulunması",
+      "Eşeyli üreme yapabilmeleri",
+      "Çok hücreli olmaları",
+      "Oksijenli solunum yapmaları",
+      "Boşaltım yapabilmeleri"
+    ],
+    "cevap": "Sinir şeridinin sırt bölgesinde yer alması ve kemik/kıkırdak iç iskelet bulunması",
+    "aciklama": "🧬 Biyolog Notu:\n• Omurgasızların sinir şeridi KARIN bölgesindedir.\n• Omurgalıların (balık, kurbağa, sürüngen, kuş, memeli) sinir şeridi ise SIRT bölgesindedir ve omurga kemikleriyle korunur."
+  },
+  {
+    "id": "bio_u3_dr_k17",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Balıkların dolaşım ve solunum sistemi ile ilgili hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Kalplerinde sadece kirli kan bulunur ve solungaç solunumu yaparlar.",
+      "Kalpleri 4 odacıklıdır ve sıcakkanlıdırlar.",
+      "Vücutlarında kirli kan dolaşır.",
+      "Akciğer solunumu yaparlar.",
+      "İç döllenme ve iç gelişme ile yavrularını doğururlar."
+    ],
+    "cevap": "Kalplerinde sadece kirli kan bulunur ve solungaç solunumu yaparlar.",
+    "aciklama": "🧬 Balık Kalbi:\nBalıkların kalbi 2 odacıklıdır (1 kulakçık, 1 karıncık). Kalplerinde DAİMA KİRLİ KAN bulunur. Kalpten çıkan kirli kan solungaca gider, temizlendikten sonra kalbe dönmeden doğrudan vücuda dağılır."
+  },
+  {
+    "id": "bio_u3_dr_k18",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Larva döneminde suda yaşayıp solungaç solunumu yapan, erginleştiğinde ise karaya çıkıp akciğer ve nemli deri solunumu yapan sınıf hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "İki yaşamlılar (Kurbağalar / Amfibiler)",
+      "Sürüngenler",
+      "Balıklar",
+      "Kuşlar",
+      "Memeliler"
+    ],
+    "cevap": "İki yaşamlılar (Kurbağalar / Amfibiler)",
+    "aciklama": "🧬 Başkalaşım (Metamorfoz):\nKurbağalar hem suda hem karada yaşadıkları için 'Amphibia' (çift yaşamlı) adını alırlar. İribaşken balık gibi solungaçla, erginleşince akciğer ve deriyle solunum yaparlar."
+  },
+  {
+    "id": "bio_u3_dr_k19",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Vücutları keratin pullarla kaplı olan, yumurtalarını karaya bırakan ve kalplerinde yarım perde bulunan omurgalı sınıfı hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Sürüngenler",
+      "Balıklar",
+      "Kuşlar",
+      "Kurbağalar",
+      "Memeliler"
+    ],
+    "cevap": "Sürüngenler",
+    "aciklama": "🧬 Sürüngen Özellikleri:\nYılan, kertenkele ve kaplumbağaların vücudu su kaybını önleyen sert pullarla kaplıdır. Kalplerinde karıncıkta yarım perde bulunur. Soğukkanlıdırlar."
+  },
+  {
+    "id": "bio_u3_dr_k20",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Vücut örtüsü olarak TÜY bulundurma özelliği canlılar dünyasında YALNIZCA hangi canlı grubuna aittir?",
+    "gorsel": null,
+    "siklar": [
+      "Kuşlar",
+      "Memeliler",
+      "Sürüngenler",
+      "Yarasalar",
+      "Balıklar"
+    ],
+    "cevap": "Kuşlar",
+    "aciklama": "⭐ En Çok Karıştırılan Ayrım:\n• TÜY sadece KUŞLARDA bulunur!\n• KIL ise sadece MEMELİLERDE bulunur!\n(Kedi, köpek ve insandaki yapılar kıldır, tüy değildir)."
+  },
+  {
+    "id": "bio_u3_dr_k21",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi YALNIZCA memeliler sınıfına özgü (karakteristik) bir özelliktir?",
+    "gorsel": null,
+    "siklar": [
+      "Akciğerlerinde alveol bulundurma ve yavrusunu sütle besleme",
+      "Akciğer solunumu yapma",
+      "Sıcakkanlı (sabit vücut ısılı) olma",
+      "Kalbinin 4 odacıklı olması",
+      "İç döllenme yapma"
+    ],
+    "cevap": "Akciğerlerinde alveol bulundurma ve yavrusunu sütle besleme",
+    "aciklama": "🧬 Memelilerin 5 İmzası:\n1. Alveollü akciğer\n2. Süt bezleri / meme\n3. Deride kıl bulunması\n4. Kaslı diyafram\n5. Olgun alyuvarların çekirdeksiz olması\n(4 odacıklı kalp ve sıcakkanlılık kuşlarda da vardır!)."
+  },
+  {
+    "id": "bio_u3_dr_k22",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Yunus ve balina ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Memeliler sınıfına aittirler, akciğer solunumu yaparlar ve yavrularını sütle beslerler.",
+      "Balıklar sınıfına aittirler ve solungaç solunumu yaparlar.",
+      "Soğukkanlı olup kalpleri 2 odacıklıdır.",
+      "Yumurtlayarak dış gelişme gösterirler.",
+      "Vücutları pullarla örtülüdür."
+    ],
+    "cevap": "Memeliler sınıfına aittirler, akciğer solunumu yaparlar ve yavrularını sütle beslerler.",
+    "aciklama": "⭐ ÖSYM Tuzağı:\nBalina ve yunus suda yüzseler de BALIK DEĞİLDİR! Doğuran, süt veren, akciğerle hava soluyan sıcakkanlı MEMELİLERDİR."
+  },
+  {
+    "id": "bio_u3_dr_k23",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Virüsler ile ilgili aşağıdaki bilgilerden hangisi YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Hem DNA hem de RNA'yı aynı anda taşırlar.",
+      "Hücresel bir yapıya (organel ve sitoplazmaya) sahip değillerdir.",
+      "Zorunlu hücre içi parazitidirler.",
+      "Antibiyotik kullanımından etkilenmezler.",
+      "Hücre dışında kristalleşerek cansız gibi davranırlar."
+    ],
+    "cevap": "Hem DNA hem de RNA'yı aynı anda taşırlar.",
+    "aciklama": "🧬 Virüs Genomu Kuralı:\nHiçbir virüste DNA ve RNA aynı anda BULUNMAZ! Bir virüs ya DNA virüsüdür (örneğin hepatit B, bakteriyofaj) ya da RNA virüsüdür (örneğin grip, HIV, korona)."
+  },
+  {
+    "id": "bio_u3_dr_k24",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Grip veya nezle gibi viral enfeksiyon geçiren bir kişiye hekimlerin antibiyotik yazmamasının temel biyolojik sebebi nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Antibiyotiklerin hücresel enzim ve çeperi hedef alması, virüslerin ise hücresel yapıya sahip olmaması",
+      "Antibiyotiklerin virüsleri daha hızlı çoğaltması",
+      "Virüslerin antibiyotikleri besin olarak tüketmesi",
+      "Antibiyotiklerin sadece mantarları yok etmesi",
+      "Virüslerin hücre dışına çıkamaması"
+    ],
+    "cevap": "Antibiyotiklerin hücresel enzim ve çeperi hedef alması, virüslerin ise hücresel yapıya sahip olmaması",
+    "aciklama": "🧬 Sağlık & Biyoloji Bilinci:\nAntibiyotikler bakteri hücre çeperini veya bakteri ribozomunu bozar. Virüsün ne çeperi ne ribozomu ne de kendi metabolik enzimi vardır; bu yüzden antibiyotikler virüslere ASLA etki etmez."
+  },
+  {
+    "id": "bio_u3_dr_k25",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Kökenleri aynı fakat yaptıkları görevler farklı olabilen organlara (örneğin insan kolu ve yarasa kanadı) ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "Homolog organ",
+      "Analog organ",
+      "Kalıtsal organ",
+      "Körelmiş organ",
+      "Vestigial organ"
+    ],
+    "cevap": "Homolog organ",
+    "aciklama": "🧬 Biyolog Notu:\n• Homolog Organ: İç anatomisi ve embriyonik kökeni aynıdır (insan kolu, balina yüzgeci, atın ön bacağı, yarasa kanadı). Doğal sınıflandırmada esas alınır.\n• Analog Organ: Sadece görevi aynıdır, kökeni farklıdır (kuş kanadı - sinek kanadı)."
+  },
+  {
+    "id": "bio_u3_dr_k26",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Eklem bacaklılar şubesine ait olan böceklerin vücut yapısı ve dolaşımı ile ilgili hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Açık dolaşıma sahiptirler ve trake boruları ile solunum yaparlar.",
+      "Kapalı dolaşıma sahiptirler ve kanları oksijen taşır.",
+      "İç iskeletleri kalsiyum karbonattan oluşur.",
+      "Boşaltım ürünü olarak bol suyla amonyak atarlar.",
+      "Dolaşım sıvılarında hemoglobin bulunur."
+    ],
+    "cevap": "Açık dolaşıma sahiptirler ve trake boruları ile solunum yaparlar.",
+    "aciklama": "🧬 Böceklerin Özelliği:\nBöceklerde kılcal damar yoktur, kan sinüslere dökülür (Açık dolaşım). Solunum gazlarını kan taşımaz; vücuda dallanan trake hava boruları doğrudan hücrelere oksijen götürür. Kanlarında hemoglobin yoktur."
+  },
+  {
+    "id": "bio_u3_dr_k27",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Omurgalı hayvanlardan hangileri VÜCUT SICAKLIĞI ÇEVREYE BAĞLI OLMAYAN (sıcakkanlı / endoterm) canlılardır?",
+    "gorsel": null,
+    "siklar": [
+      "Kuşlar ve Memeliler",
+      "Sürüngenler ve Kuşlar",
+      "Balıklar ve Kurbağalar",
+      "Yalnızca Memeliler",
+      "Kurbağalar ve Kuşlar"
+    ],
+    "cevap": "Kuşlar ve Memeliler",
+    "aciklama": "🧬 Vücut Isısı Ayrımı:\nOmurgalıların sadece 2 sınıfı sıcakkanlıdır (Sabit vücut ısılı): KUŞLAR ve MEMELİLER. Balık, kurbağa ve sürüngenler ise soğukkanlıdır (kış uykusuna yatarlar)."
+  },
+  {
+    "id": "bio_u3_dr_k28",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki canlılardan hangisinde hücre çeperinin ana maddesi KİTİN polisakkaritidir?",
+    "gorsel": null,
+    "siklar": [
+      "Şapkalı mantar",
+      "Papatya (Bitki)",
+      "Koli basili (Bakteri)",
+      "Metanojen (Arke)",
+      "Amip (Protista)"
+    ],
+    "cevap": "Şapkalı mantar",
+    "aciklama": "🧬 Çeper Tipleri:\n• Mantarlar -> KİTİN\n• Bitkiler -> SELÜLOZ\n• Bakteriler -> PEPTİDOGLİKAN\n• Arkeler -> PSÖDOPEPTİDOGLİKAN\n• Amiplerde çeper yoktur."
+  },
+  {
+    "id": "bio_u3_dr_o01",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Sınıflandırma basamaklarında TÜRDEN ALEME doğru gidildikçe meydana gelen değişimlerle ilgili hangisi YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Kromozom sayısı kesinlikle artar.",
+      "Birey sayısı artar.",
+      "Ortak gen ve protein benzerliği azalır.",
+      "Canlılar arasındaki çeşitlilik artar.",
+      "Genel özellikler artarken özel özellikler azalır."
+    ],
+    "cevap": "Kromozom sayısı kesinlikle artar.",
+    "aciklama": "⭐ ÖSYM Tuzağı:\nSınıflandırma basamaklarında yukarı veya aşağı gidildikçe kromozom sayısı hakkında hiçbir kural söylenemez! (Örn: Eğrelti otu 500 kromozom, insan 46 kromozomdur. Kromozom sayısı gelişmişlik veya basamakla ilgili değildir)."
+  },
+  {
+    "id": "bio_u3_dr_o02",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "İki farklı canlının AYNI TAKIMDA yer aldığı bilindiğine göre, bu canlılar aşağıdaki basamakların hangisinde KESİNLİKLE birlikte bulunurlar?",
+    "gorsel": null,
+    "siklar": [
+      "Sınıf",
+      "Familya",
+      "Cins",
+      "Tür",
+      "Alt tür"
+    ],
+    "cevap": "Sınıf",
+    "aciklama": "🧬 Sınıflandırma Mantığı:\nBasamaklar: Tür - Cins - Familya - Takım - Sınıf - Şube - Alem.\nİki canlı Takımda birleştiyse, Takımın ÜSTÜNDEKİ basamaklarda (Sınıf, Şube, Alem) KESİNLİKLE BİRLİKTEDİRLER! Ancak altındaki basamaklarda (Familya, Cins) ayrılabilirler."
+  },
+  {
+    "id": "bio_u3_dr_o03",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Bakterilerde gerçekleşen konjugasyon olayı ile ilgili;\nI. İki bakteri arasında pilus köprüsüyle plazmit aktarılır.\nII. Birey sayısı artmadığı için bir üreme çeşidi değildir.\nIII. Bakteriler arasında antibiyotik direncinin yayılmasını sağlar.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I ve III",
+      "Yalnız I",
+      "Yalnız II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Konjugasyon Analizi:\nÜç öncül de doğrudur!\n• Bakterilerde mayoz ve döllenme yoktur; konjugasyon tek yönlü plazmit gen aktarımıdır.\n• Sayı artmaz (üreme değildir), çeşitlilik ve direnç artar."
+  },
+  {
+    "id": "bio_u3_dr_o04",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Kükürt bakterilerinin yaptığı fotosentez tepkimesi:\nCO2 + 2H2S → Glikoz + 2S + H2O şeklindedir.\nBuna göre kükürt bakterilerinin bitki fotosentezinden en önemli farkı nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Hidrojen kaynağı olarak H2O yerine H2S kullanmaları ve ortama oksijen yerine kükürt gazı vermeleri",
+      "Klorofil taşımamaları",
+      "Karanlık ortamda fotosentez yapmaları",
+      "Glikoz yerine amino asit üretmeleri",
+      "Karbon kaynağı olarak metan gazı kullanmaları"
+    ],
+    "cevap": "Hidrojen kaynağı olarak H2O yerine H2S kullanmaları ve ortama oksijen yerine kükürt gazı vermeleri",
+    "aciklama": "🧬 Fotosentez Farkları:\nTüm fotosentezlerde karbon kaynağı CO2'dir. Ancak bitkiler H kaynağı olarak H2O kullanıp ortama O2 verirken; kükürt bakterileri H2S kullanıp ortama kükürt (S) verir."
+  },
+  {
+    "id": "bio_u3_dr_o05",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "İnorganik maddeleri (amonyak, demir, kükürt) oksitleyerek elde ettiği kimyasal enerjiyle besin sentezleyen kemosentetik bir canlı için hangisi KESİNLİKLE SÖYLENİR?",
+    "gorsel": null,
+    "siklar": [
+      "Prokaryot hücre yapısına sahip bir bakteri veya arkedir.",
+      "Gündüzleri kloroplastları ile ışık soğurur.",
+      "Çok hücreli bir mantardır.",
+      "Oksijensiz solunum yapar.",
+      "Parazit beslenen bir omurgasızdır."
+    ],
+    "cevap": "Prokaryot hücre yapısına sahip bir bakteri veya arkedir.",
+    "aciklama": "⭐ Altın Kural:\nKemosentez YALNIZCA PROKARYOT CANLILAR (bazı bakteri ve arkeler) tarafından yapılır! Hiçbir ökaryot canlı (bitki, hayvan, mantar, protista) kemosentez yapamaz."
+  },
+  {
+    "id": "bio_u3_dr_o06",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Cıvık mantarların gerçek mantarlar aleminde değil de Protista aleminde sınıflandırılmasının temel sebebi nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Hücre çeperlerinin bulunmaması ve amipsi hareket göstermeleri",
+      "Ototrof olarak fotosentez yapmaları",
+      "Prokaryot hücre yapısına sahip olmaları",
+      "Sporla ürememeleri",
+      "Mitokondri taşımamaları"
+    ],
+    "cevap": "Hücre çeperlerinin bulunmaması ve amipsi hareket göstermeleri",
+    "aciklama": "🧬 Biyolog Notu:\nGerçek mantarların kitin çeperi vardır ve sabittirler. Cıvık mantarlarda ise hücre çeperi yoktur; sitoplazmik yalancı ayaklarla amip gibi hareket ederler. Bu yüzden Protista alemine dahil edilmişlerdir."
+  },
+  {
+    "id": "bio_u3_dr_o07",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Mantar hiflerinin birleşerek oluşturduğu miselyum yapıları mantara hangi avantajı sağlar?",
+    "gorsel": null,
+    "siklar": [
+      "Geniş yüzey alanı oluşturarak dış ortamdaki organik besinlerin enzimlerle sindirilip emilmesini sağlar.",
+      "Güneş ışığını soğurarak fotosentez verimini artırır.",
+      "Hücre bölünmesinde iğ ipliklerini organize eder.",
+      "Mantarın aktif yer değiştirmesini sağlar.",
+      "DNA replikasyonunu hızlandırır."
+    ],
+    "cevap": "Geniş yüzey alanı oluşturarak dış ortamdaki organik besinlerin enzimlerle sindirilip emilmesini sağlar.",
+    "aciklama": "🧬 Mantar Anatomisi:\nMantarlar lifli 'hif'lerden oluşur. Hifler dallanarak 'miselyum' ağını kurar. Miselyum toprağa enzim salgılar ve sindirilen monomerleri sünger gibi emer."
+  },
+  {
+    "id": "bio_u3_dr_o08",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Bir liken birliğinde mantar ile fotosentetik alg (su yosunu) arasındaki karşılıklı ilişki nasıldır?",
+    "gorsel": null,
+    "siklar": [
+      "Mantar alge su ve mineral sağlar; alg ise mantara fotosentezle ürettiği organik besin ve oksijeni verir.",
+      "Mantar algin hücrelerini sindirerek parazit beslenir.",
+      "Alg mantarın kitin çeperini eriterek beslenir.",
+      "Her iki canlı da kemosentez yapar.",
+      "Biri fayda görürken diğeri hiç etkilenmez (kommensalizm)."
+    ],
+    "cevap": "Mantar alge su ve mineral sağlar; alg ise mantara fotosentezle ürettiği organik besin ve oksijeni verir.",
+    "aciklama": "🧬 Klasik Mutualizm:\nLiken birliği iki canlının tek vücut gibi yaşadığı mutualist (kazan-kazan) bir ilişkidir. Mantar koruma, su ve CO2 verir; alg ise besin ve O2 sağlar."
+  },
+  {
+    "id": "bio_u3_dr_o09",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Açık tohumlu (çam vb.) ve kapalı tohumlu (elma vb.) bitkiler karşılaştırıldığında aşağıdakilerden hangisi YALNIZCA kapalı tohumlu bitkilerde görülür?",
+    "gorsel": null,
+    "siklar": [
+      "Tohumun bir meyve yaprağı (yumurtalık) içinde kapalı olarak gelişmesi",
+      "Kambiyum ile enine kalınlaşma yapabilme",
+      "Tohum oluşturarak eşeyli üreme",
+      "Ksilem ve floem iletim demetlerine sahip olma",
+      "Kloroplast ile fotosentez yapma"
+    ],
+    "cevap": "Tohumun bir meyve yaprağı (yumurtalık) içinde kapalı olarak gelişmesi",
+    "aciklama": "🧬 Bitki Sınıflandırması:\nKapalı tohumlu bitkilerin tohumu meyve (ovaryum) içinde saklıdır; açık tohumlularda ise tohum kozalak pulları üzerinde açıktadır, gerçek meyve yoktur."
+  },
+  {
+    "id": "bio_u3_dr_o10",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Toprak solucanı (Halkalı solucan) ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Kapalı kan dolaşımına sahiptir ve nemli derisiyle gaz alışverişi yapar.",
+      "Açık dolaşıma sahiptir ve trake solunumu yapar.",
+      "Vücudu segmentsiz ve tek parçadır.",
+      "Ayrı eşeylidir, hermafroditlik görülmez.",
+      "Boşaltım organı olarak alev hücreleri taşır."
+    ],
+    "cevap": "Kapalı kan dolaşımına sahiptir ve nemli derisiyle gaz alışverişi yapar.",
+    "aciklama": "🧬 Omurgasız İstisnası:\nToprak solucanı omurgasız olmasına rağmen KAPALI DOLAŞIMA sahiptir (kan damar dışına çıkmaz). Solunumu nemli deriyle yapar."
+  },
+  {
+    "id": "bio_u3_dr_o11",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Kuşların akciğerlerine bağlı hava keselerinin bulunması kuşa hangi fizyolojik avantajı SAĞLAMAZ?",
+    "gorsel": null,
+    "siklar": [
+      "Vücut sıcaklığını çevre sıcaklığına eşitleyip kış uykusuna yatmayı",
+      "Uçarken vücut yoğunluğunu hafifletmeyi",
+      "Hem nefes alırken hem nefes verirken akciğerlerden temiz hava geçmesini sağlamayı",
+      "Uzun uçuşlarda vücut ısısının dengelenmesine yardımcı olmayı",
+      "Oksijen kullanım verimini maksimuma çıkarmayı"
+    ],
+    "cevap": "Vücut sıcaklığını çevre sıcaklığına eşitleyip kış uykusuna yatmayı",
+    "aciklama": "🧬 Kuşların Uçma Motoru:\nKuşlar sıcakkanlıdır, asla vücut ısısını çevreye eşitlemez ve kış uykusuna yatmazlar! Hava keseleri çift yönlü hava akımı sağlayarak havada kalmayı ve bol oksijen almayı sağlar."
+  },
+  {
+    "id": "bio_u3_dr_o12",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki omurgalı hayvanlardan hangisi yavrusunu yumurtlayarak dünyaya getiren bir MEMELİDİR?",
+    "gorsel": null,
+    "siklar": [
+      "Ornitorenk (Gagalı memeli)",
+      "Yarasa",
+      "Penguen",
+      "Yunus",
+      "Kanguru"
+    ],
+    "cevap": "Ornitorenk (Gagalı memeli)",
+    "aciklama": "⭐ ÖSYM'nin En Sevdiği Canlı:\nOrnitorenk ve karıncayiyen yumurtlar! Ancak çıkan yavrularını meme bezlerinden çıkan sütle besledikleri için KUŞ veya SÜRÜNGEN DEĞİL, MEMELİDİR."
+  },
+  {
+    "id": "bio_u3_dr_o13",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Bir bakteriyofajın (bakteri virüsü) bir bakteriyi enfekte edip çoğalması sırasında bakterinin aşağıdaki moleküllerinden hangisi TÜKETİLMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "Bakterinin DNA'sı",
+      "Bakterinin amino asitleri",
+      "Bakterinin ATP'si",
+      "Bakterinin nükleotidleri",
+      "Bakterinin ribozomları"
+    ],
+    "cevap": "Bakterinin ribozomları",
+    "aciklama": "🧬 Mantık Adımları:\nVirüs bakterinin ATP'sini, nükleotidlerini ve amino asitlerini yapı taşı olarak TÜKETİR. Ancak ribozom bir organeldir, tüketilen bir hammadde değildir; virüs proteinleri üretmek için ribozomu fabrika gibi 'kullanır'."
+  },
+  {
+    "id": "bio_u3_dr_o14",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Parazit yaşayan tenya ve kıl kurdu gibi canlıların sindirim sistemlerinin gelişmemiş olmasının temel sebebi nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Konağın sindirdiği hazır monomer besinlerin bulunduğu bağırsakta yaşamaları",
+      "Kloroplastları ile fotosentez yapmaları",
+      "Hücre çeperlerinin besin girişini engellemesi",
+      "Ağız açıklıklarının bulunmaması",
+      "Oksijensiz solunum yapmaları"
+    ],
+    "cevap": "Konağın sindirdiği hazır monomer besinlerin bulunduğu bağırsakta yaşamaları",
+    "aciklama": "🧬 Parazit Adaptasyonu:\nTenya konağın ince bağırsağında yaşar. Konak zaten besinleri glikoz ve amino aside kadar sindirmiştir. Tenya monomerleri tüm vücut yüzeyiyle difüzyonla emer, bu yüzden mide ve bağırsağa ihtiyacı kalmamıştır."
+  },
+  {
+    "id": "bio_u3_dr_o15",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Metanojenik arkeler oksijensiz ortamda karbondioksiti hidrojenle birleştirerek metan gazı (CH4) üretirler. Bu arkelerin doğal yaşam alanları arasında hangisi YER ALMAZ?",
+    "gorsel": null,
+    "siklar": [
+      "Oksijeni bol havalandırılmış akarsu yüzeyleri",
+      "Otçul memelilerin (inek, koyun) işkembesi",
+      "Bataklık tabanları",
+      "Şehir çöplüklerinin derinlikleri",
+      "Kanalizasyon ve atık su arıtma tesisleri"
+    ],
+    "cevap": "Oksijeni bol havalandırılmış akarsu yüzeyleri",
+    "aciklama": "🧬 Metanojenlerin Sırrı:\nMetanojenler ZORUNLU ANAEROBTUR! Oksijen onlar için zehirdir, oksijenli ortamda ölürler. Bu yüzden bataklık dibi, çöp derinlikleri ve otçul hayvan işkembesi gibi oksijensiz yerlerde yaşarlar."
+  },
+  {
+    "id": "bio_u3_dr_o16",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Gelişmiş bitkilerde su ve minerallerin tek yönlü (kökten yaprağa) taşınmasını sağlayan ksilem (odun borusu) hücrelerinin en önemli yapısal özelliği nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Hücrelerinin olgunlaştığında çekirdek ve sitoplazmalarını kaybederek cansızlaşması",
+      "İçerisinde kalburlu borular ve arkadaş hücreleri bulundurması",
+      "Maddeleri çift yönlü taşıması",
+      "Taşıma sırasında yoğun ATP harcaması",
+      "Hücre zarlarının tam geçirgen olması"
+    ],
+    "cevap": "Hücrelerinin olgunlaştığında çekirdek ve sitoplazmalarını kaybederek cansızlaşması",
+    "aciklama": "🧬 Ksilem vs Floem:\n• Ksilem (Odun borusu): CANSIZDIR, çeperlerinde lignin birikir, tek yönlü (kökten yaprağa) pasif su taşır (ATP harcanmaz).\n• Floem (Soymuk borusu): CANLIDIR, organik besinleri çift yönlü taşır."
+  },
+  {
+    "id": "bio_u3_dr_o17",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki hayvan sınıflarından hangisinde kalpte temiz ve kirli kan karışarak vücuda KARIŞIK KAN pompalanır?",
+    "gorsel": null,
+    "siklar": [
+      "Kurbağalar ve Sürüngenler",
+      "Kuşlar ve Memeliler",
+      "Yalnızca Memeliler",
+      "Balıklar",
+      "Yalnızca Kuşlar"
+    ],
+    "cevap": "Kurbağalar ve Sürüngenler",
+    "aciklama": "🧬 Dolaşım Sistemi:\n• Kurbağalarda karıncık tek odacıktır, temiz ve kirli kan karışır.\n• Sürüngenlerde karıncıkta yarım perde vardır, temiz ve kirli kan kısmen karışır.\n• Kuş ve memelilerde ise kalp 4 odacıklıdır, temiz ve kirli kan ASLA karışmaz."
+  },
+  {
+    "id": "bio_u3_dr_o18",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Omurgalı hayvanların azotlu boşaltım atıkları (amonyak, üre, ürik asit) su kaybını önleme ve zehirlilik derecesine göre nasıl sıralanır?",
+    "gorsel": null,
+    "siklar": [
+      "Zehirlilik: Amonyak > Üre > Ürik asit / Su kaybı ihtiyacı: Amonyak > Üre > Ürik asit",
+      "Zehirlilik: Ürik asit > Üre > Amonyak / Su kaybı ihtiyacı: Ürik asit > Üre > Amonyak",
+      "Zehirlilik: Üre > Amonyak > Ürik asit / Su kaybı ihtiyacı: Amonyak > Ürik asit > Üre",
+      "Zehirlilik: Amonyak > Ürik asit > Üre / Su kaybı ihtiyacı: Üre > Amonyak > Ürik asit",
+      "Zehirlilik ve atılan su miktarı her üç maddede tamamen eşittir."
+    ],
+    "cevap": "Zehirlilik: Amonyak > Üre > Ürik asit / Su kaybı ihtiyacı: Amonyak > Üre > Ürik asit",
+    "aciklama": "🧬 Boşaltım Mantığı:\n• En zehirli: Amonyak (bol suyla atılır, balıklar atar).\n• Orta zehirli: Üre (orta suyla atılır, memeli ve kurbağalar atar).\n• En az zehirli ve en az su harcatan: Ürik asit (kristal şeklinde az suyla atılır, kuş ve sürüngenler atar)."
+  },
+  {
+    "id": "bio_u3_dr_o19",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Derisi dikenliler (Deniz yıldızı, deniz kestanesi) omurgasız hayvanlar şubesinde yer almasına rağmen onları diğer omurgasızlardan ayıran en önemli yapısal özellik nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Kalker plakçıklardan oluşan bir İÇ İSKELETE sahip olmaları",
+      "Kapalı kan dolaşımına sahip olmaları",
+      "Akciğer solunumu yapmaları",
+      "Sıcakkanlı olmaları",
+      "Uçabilme yeteneğine sahip olmaları"
+    ],
+    "cevap": "Kalker plakçıklardan oluşan bir İÇ İSKELETE sahip olmaları",
+    "aciklama": "🧬 İstisnalar Biyolojisi:\nOmurgasızların çoğunda dış iskelet (kitin) veya hidrostatik iskelet vardır. Ancak derisi dikenlilerde mezoderm kökenli kalker dikensi İÇ İSKELET bulunur."
+  },
+  {
+    "id": "bio_u3_dr_o20",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Bir bakteri türünün belirli bir antibiyotiğe karşı direnç kazanmasında aşağıdaki olaylardan hangisi etkili OLMAZ?",
+    "gorsel": null,
+    "siklar": [
+      "Bakterinin olumsuz koşulda endospor oluşturması",
+      "Direnç genini taşıyan bir plazmitin konjugasyonla aktarılması",
+      "Bakteri DNA'sında meydana gelen mutasyonlar",
+      "Ortamdaki serbest direnç DNA'sının hücre içine alınması (transformasyon)",
+      "Bakteriyofaj aracılığıyla direnç geninin taşınması (transdüksiyon)"
+    ],
+    "cevap": "Bakterinin olumsuz koşulda endospor oluşturması",
+    "aciklama": "⭐ ÖSYM Tuzağı:\nEndospor bir korunma halidir, yeni bir gen kazandırmaz! Genetik çeşitlilik ve direnç; konjugasyon, transformasyon, transdüksiyon ve mutasyon ile kazanılır."
+  },
+  {
+    "id": "bio_u3_dr_o21",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Sıtma hastalığına neden olan tek hücreli Plazmodyum paraziti ile ilgili hangisi YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Kamçılarıyla aktif hareket ederek kanda hızla yüzer.",
+      "Protista aleminin Sporlular grubunda yer alır.",
+      "Anofel cinsi dişi sivrisinekler tarafından insana bulaştırılır.",
+      "İnsan alyuvar hücrelerinin içine girip çoğalarak alyuvarları parçalar.",
+      "Hayat döngüsünde eşeyli ve eşeysiz üremenin birbirini takip ettiği döl değişimi (metagenez) görülür."
+    ],
+    "cevap": "Kamçılarıyla aktif hareket ederek kanda hızla yüzer.",
+    "aciklama": "🧬 Sporluların Özelliği:\nPlazmodyum SPORLULAR grubundadır. Sporluların sil, kamçı veya yalancı ayak gibi aktif hareket organelleri YOKTUR! Vücut sıvılarında pasif taşınırlar."
+  },
+  {
+    "id": "bio_u3_dr_o22",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Kapalı tohumlu bitkilerden tek çenekli (monokotil) bitkiler ile çift çenekli (dikotil) bitkiler karşılaştırıldığında aşağıdakilerden hangisi TEK ÇENEKLİ bitkilere aittir?",
+    "gorsel": null,
+    "siklar": [
+      "Yapraklarında paralel damarlanma ve gövdede dağınık iletim demetleri bulunması",
+      "Kazık kök sistemine sahip olma",
+      "Gövdede kambiyum halkası bulundurma",
+      "Yapraklarında ağsı damarlanma görülmesi",
+      "Çok yıllık odunsu ağaç formunda olma"
+    ],
+    "cevap": "Yapraklarında paralel damarlanma ve gövdede dağınık iletim demetleri bulunması",
+    "aciklama": "🧬 Tek Çenekli vs Çift Çenekli:\n• Tek Çenekli (Mısır, buğday, lale): Saçak kök, paralel damar, kambiyum YOK, iletim demetleri dağınık.\n• Çift Çenekli (Fasulye, gül, meşe): Kazık kök, ağsı damar, kambiyum VAR, iletim demetleri düzenli."
+  },
+  {
+    "id": "bio_u3_dr_o23",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Bakterilerin biyoteknolojik yöntemlerle insülin hormonu üretmesinde kullanılan temel hücresel yapı hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Plazmit DNA",
+      "Kapsül",
+      "Pilus",
+      "Ribozom alt birimleri",
+      "Mezozom"
+    ],
+    "cevap": "Plazmit DNA",
+    "aciklama": "🧬 Genetik Mühendisliği:\nBakterilerin ana kromozomundan bağımsız halkasal küçük DNA parçalarına PLAZMİT denir. İnsan insülin geni plazmite eklenerek bakteriye aktarılır (rekombinant DNA) ve bakteri insülin üretir."
+  },
+  {
+    "id": "bio_u3_dr_o24",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Omurgalı hayvanlarda iç döllenme ve dış gelişme gösteren iki sınıf aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Sürüngenler ve Kuşlar",
+      "Balıklar ve Kurbağalar",
+      "Memeliler ve Kuşlar",
+      "Kurbağalar ve Sürüngenler",
+      "Balıklar ve Memeliler"
+    ],
+    "cevap": "Sürüngenler ve Kuşlar",
+    "aciklama": "🧬 Döllenme Tipleri:\n• Sürüngen ve Kuşlar: Döllenme dişi vücudunda olur (İç döllenme), ardından yumurtayı dışarı bırakırlar ve yavru yumurtada gelişir (Dış gelişme).\n• Balık ve Kurbağalar: Dış döllenme - dış gelişme.\n• Memeliler: İç döllenme - iç gelişme."
+  },
+  {
+    "id": "bio_u3_dr_o25",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Memelilerin akciğerlerinde bulunan alveol keseciklerinin temel adaptasyon amacı nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Solunum yüzey alanını yüzlerce kat genişleterek gaz difüzyonunu hızlandırmak",
+      "Akciğerlerin su kaybetmesini sağlamak",
+      "Vücut sıcaklığını düşürmek",
+      "Kanda akyuvar sayısını artırmak",
+      "Kalbin kirli kan pompalamasını kolaylaştırmak"
+    ],
+    "cevap": "Solunum yüzey alanını yüzlerce kat genişleterek gaz difüzyonunu hızlandırmak",
+    "aciklama": "🧬 Alveolün Rolü:\nAlveoller üzüm salkımı benzeri mikroskobik hava kesecikleridir. İnsan akciğerinde yaklaşık 100 metrekarelik bir solunum yüzeyi oluşturarak bol O2 emilimini sağlar."
+  },
+  {
+    "id": "bio_u3_dr_o26",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Virüslerin genetik yapısında meydana gelen mutasyonların RNA virüslerinde (Grip, HIV vb.) DNA virüslerine göre çok daha sık görülmesinin temel sebebi nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Tek iplikli RNA'da hata onarım mekanizmasının bulunmaması",
+      "RNA'nın protein kılıf taşımaması",
+      "RNA virüslerinin antibiyotiklere dirençli olması",
+      "RNA'da timin bazının bulunması",
+      "RNA virüslerinin ökaryot hücrelerde çoğalması"
+    ],
+    "cevap": "Tek iplikli RNA'da hata onarım mekanizmasının bulunmaması",
+    "aciklama": "🧬 Mutasyon Hızı:\nÇift iplikli DNA'da bir iplikte hata olursa karşısındaki iplik kalıp alınarak DNA polimeraz tarafından onarılır. Tek iplikli RNA'da ise karşılık iplik ve prova okuma (hata düzeltme) enzimi olmadığı için mutasyonlar kalıcı olur."
+  },
+  {
+    "id": "bio_u3_dr_o27",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Toprakta yaşayan azot bağlayıcı Rhizobium bakterileri ile baklagiller (fasulye, bezelye) arasındaki ilişki hangi ortak yaşam şekline örnektir?",
+    "gorsel": null,
+    "siklar": [
+      "Mutualizm (+ / +)",
+      "Kommensalizm (+ / 0)",
+      "Parazitizm (+ / -)",
+      "Amensalizm (0 / -)",
+      "Rekabet (- / -)"
+    ],
+    "cevap": "Mutualizm (+ / +)",
+    "aciklama": "🧬 Ekolojik Birlik:\nRhizobium bakterileri baklagil köklerinde nodül oluşturur. Bakteri havanın azotunu bağlayıp bitkiye verir; bitki de bakteriye organik besin verir. Her iki taraf da faydalandığı için MUTUALİZMDİR (+/+)."
+  },
+  {
+    "id": "bio_u3_dr_o28",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Orta",
+    "soru": "Bir canlının embriyonik gelişim evresinde sınıflandırma basamaklarına ait özellikler hangi sırayla ortaya çıkar?",
+    "gorsel": null,
+    "siklar": [
+      "Şube → Sınıf → Takım → Familya → Cins → Tür",
+      "Tür → Cins → Familya → Takım → Sınıf → Şube",
+      "Alem → Tür → Cins → Takım → Familya → Şube",
+      "Cins → Tür → Familya → Takım → Şube → Sınıf",
+      "Embriyonik gelişimde tüm özellikler aynı anda ortaya çıkar."
+    ],
+    "cevap": "Şube → Sınıf → Takım → Familya → Cins → Tür",
+    "aciklama": "⭐ ÖSYM Kuralı:\nEmbriyoda önce en GENEL özellikler (Şube: sırt ipliği/omurga), en son ise en ÖZEL özellikler (Tür: parmak izi, tüy deseni) ortaya çıkar."
+  },
+  {
+    "id": "bio_u3_dr_z01",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "İki farklı canlı türünün akrabalık derecesini belirlemek için laboratuvarda DNA hibridizasyonu testi yapılmıştır. Bu testte ayrılan tek iplikli DNA'ların birbirine bağlanma yüzdesi ve hibrit DNA'nın ayrılma sıcaklığı ölçülmüştür. Bu yöntemle ilgili hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "İki türün tek iplikleri arasında ne kadar çok hidrojen bağı kurulursa ayrılma sıcaklığı o kadar yüksek olur ve akrabalık o kadar yakındır.",
+      "Ayrılma sıcaklığı düşük olan türler kesinlikle aynı cinse aittir.",
+      "DNA hibridizasyonu yalnızca bitki türlerinin akrabalığında kullanılır.",
+      "Akraba olan türlerin nükleotid çeşitleri birbirinden farklıdır.",
+      "Bu yöntem homolog organ benzerliğinden daha az güvenilirdir."
+    ],
+    "cevap": "İki türün tek iplikleri arasında ne kadar çok hidrojen bağı kurulursa ayrılma sıcaklığı o kadar yüksek olur ve akrabalık o kadar yakındır.",
+    "aciklama": "🧬 Moleküler Filogeni:\nDNA zincirleri ne kadar çok uyuşursa (komplementer baz eşleşmesi A=T, G≡C), o kadar çok hidrojen bağı oluşur. Çok bağ içeren DNA'yı eritmek için daha yüksek sıcaklık gerekir. Yüksek ayrılma sıcaklığı = Yakın akrabalık!"
+  },
+  {
+    "id": "bio_u3_dr_z02",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "Timsahların kalbi 4 odacıklı olmasına rağmen timsah suya daldığında temiz ve kirli kanın birbirine karışarak vücuda gönderilmesini sağlayan anatomik yapı hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Panizza kanalı",
+      "Triküspit kapakçık",
+      "Botal kanalı",
+      "Mitral kapakçık",
+      "Yarımay kapakçığı"
+    ],
+    "cevap": "Panizza kanalı",
+    "aciklama": "🧬 Timsah Kalbi İstisnası:\nTimsahlarda karıncık tam perdelidir (4 odacıklıdır). Ancak sağ ve sol aort arasında 'Panizza Kanalı' bulunur. Timsah su altına daldığında bu kanal açılır ve kan karışarak vücuda gider (metabolizmayı yavaşlatır)."
+  },
+  {
+    "id": "bio_u3_dr_z03",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "Kuşların ve memelilerin kalpleri 4 odacıklı ve sıcakkanlı olmalarına rağmen alyuvar yapıları karşılaştırıldığında aralarındaki temel fark nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Kuşların olgun alyuvarları çekirdekli ve organellidir; memelilerin olgun alyuvarları çekirdeksizdir.",
+      "Memelilerin alyuvarlarında hemoglobin bulunmaz.",
+      "Kuşların alyuvarları kanda oksijen taşımaz.",
+      "Kuşların alyuvarları bölünerek çoğalabilir.",
+      "Memelilerin alyuvarları mitokondrileriyle oksijen tüketir."
+    ],
+    "cevap": "Kuşların olgun alyuvarları çekirdekli ve organellidir; memelilerin olgun alyuvarları çekirdeksizdir.",
+    "aciklama": "⭐ ÖSYM Seviyesi Detay:\nKuş, sürüngen, kurbağa ve balıkların alyuvarları ÇEKİRDEKLİDİR. Yalnızca MEMELİLERİN olgun alyuvarları çekirdek ve organellerini kaybederek daha çok hemoglobin taşır."
+  },
+  {
+    "id": "bio_u3_dr_z04",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "Hershey ve Chase'in 1952 yılında bakteriyofajlar ile yaptığı tarihi deneyde radyoaktif izotoplar kullanılmıştır. Bu deneyde DNA radyoaktif fosfor (32P), protein kılıf ise radyoaktif kükürt (35S) ile işaretlenmiştir. Deney sonucunda bakterinin içine yalnızca 32P'nin girdiği, 35S'in dışarıda kaldığı kanıtlanmıştır. Bu deneyin bilim dünyasına kazandırdığı kesin sonuç nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Kalıtım maddesinin (genetik bilginin) proteinler değil DNA molekülü olduğu",
+      "Virüslerin hücre çeperine sahip olduğu",
+      "Bakterilerin fotosentez yapabildiği",
+      "Protein kılıfın DNA'dan daha ağır olduğu",
+      "Virüslerin antibiyotikle yok edilebileceği"
+    ],
+    "cevap": "Kalıtım maddesinin (genetik bilginin) proteinler değil DNA molekülü olduğu",
+    "aciklama": "🧬 Genetiğin Kilometre Taşı:\nDNA'da fosfor (P) vardır ama kükürt (S) yoktur. Proteinde kükürt vardır ama fosfor yoktur. Hücre içine sadece fosfor girdiğine göre virüsün çoğalma emrini veren kalıtım maddesi DNA'dır!"
+  },
+  {
+    "id": "bio_u3_dr_z05",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "Arkelerin hücre zarı lipitlerinin ekstrem sıcaklıklarda (100°C üzerinde) erimemesini ve aşırı asidik ortamlarda parçalanmamasını sağlayan kimyasal bağ ve yapı nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Gliserole dallanmış hidrokarbonların ETER bağlarıyla bağlanması",
+      "Fosfat moleküllerinin ester bağlarıyla bağlanması",
+      "Zarda yoğun miktarda selüloz bulunması",
+      "Zar proteinlerinin peptit bağlarının kopmaması",
+      "Zarın çift katlı değil dört katlı olması"
+    ],
+    "cevap": "Gliserole dallanmış hidrokarbonların ETER bağlarıyla bağlanması",
+    "aciklama": "🧬 Moleküler Arke Biyolojisi:\nBakteri ve ökaryotlarda yağ asitleri gliserole ESTER bağıyla bağlıdır ve düz zincirlidir. Arkelerde ise dallanmış hidrokarbonlar ETER bağlarıyla bağlıdır; bu sayede kaynar su kaynaklarında ve asitte zar bütünlüğünü korurlar."
+  },
+  {
+    "id": "bio_u3_dr_z06",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "Bir omurgasız hayvan türü olan denizanası ve hidranın (Sölenterler) vücut planı incelendiğinde aşağıdaki özelliklerden hangisi GÖZLENMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "Baş bölgesinde yoğunlaşmış merkezi bir beyin yapısı",
+      "Vücutlarında tek bir açıklığın hem ağız hem anüs görevi görmesi",
+      "Yakıcı kapsüller (knidosit / nematosist) ile avlarını felç etmeleri",
+      "Radyal (ışınsal) simetriye sahip olmaları",
+      "Ağsı (difüz) sinir sistemine sahip olmaları"
+    ],
+    "cevap": "Baş bölgesinde yoğunlaşmış merkezi bir beyin yapısı",
+    "aciklama": "🧬 Sölenter Anatomisi:\nSölenterlerde beyin veya merkezileşmiş sinir kordonu YOKTUR! Ağsı (dağınık) sinir sistemi vardır; uyarı tüm vücuda dalga dalga yayılır."
+  },
+  {
+    "id": "bio_u3_dr_z07",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "Kuduz virüsünün yalnızca beyin ve omurilik hücrelerini, Hepatit virüsünün ise yalnızca karaciğer hücrelerini enfekte edebilmesinin temel moleküler sebebi nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Virüsün protein kılıfındaki glikoproteinlerin konak hücre zarındaki özgül reseptörlerle anahtar-kilit uyumu yapması",
+      "Virüsün hücre içine aktif taşımayla alınması",
+      "Hedef organların sıcaklığının daha yüksek olması",
+      "Virüslerin fagositoz yapabilmesi",
+      "Karaciğer ve beyin hücrelerinde çekirdek bulunmaması"
+    ],
+    "cevap": "Virüsün protein kılıfındaki glikoproteinlerin konak hücre zarındaki özgül reseptörlerle anahtar-kilit uyumu yapması",
+    "aciklama": "🧬 Doku Özgüllüğü:\nVirüsler rastgele her hücreye giremez. Virüsün kapsit proteinleri ile hücre zarının glikoprotein reseptörleri birebir uyuşmak zorundadır (hücreye özgüllük kuralı)."
+  },
+  {
+    "id": "bio_u3_dr_z08",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "Kapalı tohumlu bitkilerde çifte döllenme (double fertilization) sonucunda oluşan tohumun besi dokusu (endosperm) kaç kromozomludur?",
+    "gorsel": null,
+    "siklar": [
+      "3n (Triploit)",
+      "2n (Diploit)",
+      "n (Haploit)",
+      "4n (Tetraploit)",
+      "5n"
+    ],
+    "cevap": "3n (Triploit)",
+    "aciklama": "⭐ ÖSYM Genetik Kuralı:\nKapalı tohumlularda 1 sperm (n) + 1 yumurta (n) = Embriyo (2n).\nDiğer 1 sperm (n) + 2 polar çekirdek (2n) = Endosperm (3n).\n(Açık tohumlu çamlarda ise besi doku döllenmeden önce oluştuğu için n kromozomludur)."
+  },
+  {
+    "id": "bio_u3_dr_z09",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "Bir hayvan hücresinde sinir kordonunun embriyonik gelişim sırasında mezoderm kökenli bir iç iskelet olan 'notokord' (sırt ipliği) tarafından desteklenmesi bu canlının hangi şubede olduğunu KESİNLİKLE kanıtlar?",
+    "gorsel": null,
+    "siklar": [
+      "Kordalılar (Kordata / Omurgalılar)",
+      "Eklem bacaklılar",
+      "Yumuşakçalar",
+      "Halkalı solucanlar",
+      "Sölenterler"
+    ],
+    "cevap": "Kordalılar (Kordata / Omurgalılar)",
+    "aciklama": "🧬 Kordalıların Tanımı:\nEmbriyonik dönemde sırt ipliği (notokord), solungaç yarıkları ve sırt sinir kordonu taşıyan tüm canlılar KORDALILAR (Chordata) şubesine aittir."
+  },
+  {
+    "id": "bio_u3_dr_z10",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "Böceklerin boşaltım organı olan Malpighi tüpleri vücut sıvısındaki atıkları doğrudan nereye boşaltır?",
+    "gorsel": null,
+    "siklar": [
+      "Son bağırsağa",
+      "Kalbe",
+      "Deri yüzeyine",
+      "Trake borularına",
+      "Ağız boşluğuna"
+    ],
+    "cevap": "Son bağırsağa",
+    "aciklama": "🧬 Böcek Fizyolojisi:\nMalpighi tüpleri hemolenfteki ürik asiti ve tuzu süzer ve son bağırsağa akıtır. Bağırsakta su ve tuz geri emilir, ürik asit kuru kristal halinde dışkıyla birlikte atılır."
+  },
+  {
+    "id": "bio_u3_dr_z11",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "Nükleik asit içermeyen, sadece yanlış katlanmış bulaşıcı bir proteinden ibaret olan ve 'Deli Dana' hastalığına yol açan patojen yapı hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Prion",
+      "Viroid",
+      "Bakteriyofaj",
+      "Plazmit",
+      "Endospor"
+    ],
+    "cevap": "Prion",
+    "aciklama": "🧬 Prionlar:\nPrionlar virüs bile değildir; DNA veya RNA taşımazlar! Normal beyin proteinlerinin hatalı katlanması sonucu oluşan ve temas ettiği diğer proteinleri de bozan bulaşıcı protein parçacıklarıdır."
+  },
+  {
+    "id": "bio_u3_dr_z12",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "Bitkilerde iletim demetlerinin yapısında bulunan soymuk borularında (floem) organik besinlerin taşınmasını açıklayan kuram hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Basınç - Akış Teorisi",
+      "Kohezyon - Gerilim Teorisi",
+      "Kök Basıncı Kuramı",
+      "Aktif Boşaltım Teorisi",
+      "Kılcallık Hipotezi"
+    ],
+    "cevap": "Basınç - Akış Teorisi",
+    "aciklama": "🧬 Biyolog Notu:\n• Floemde organik besin taşınması: Münch'ün BASINÇ-AKIŞ TEORİSİ ile açıklanır (kaynaktan havuza turgor basıncı farkıyla akar).\n• Ksilemde su taşınması ise KOHEZYON-GERİLİM teorisiyle açıklanır."
+  },
+  {
+    "id": "bio_u3_dr_z13",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "Kıkırdaklı balıklar (Köpek balığı ve vatoz) ile kemikli balıklar (Alabalık, hamsi) karşılaştırıldığında kıkırdaklı balıklara özgü olan özellik hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Hava keselerinin (yüzme kesesi) bulunmaması ve sürekli yüzmek zorunda olmaları",
+      "Solungaç solunumu yapmaları",
+      "Kalplerinde kirli kan bulunması",
+      "Soğukkanlı olmaları",
+      "Heterotrof beslenmeleri"
+    ],
+    "cevap": "Hava keselerinin (yüzme kesesi) bulunmaması ve sürekli yüzmek zorunda olmaları",
+    "aciklama": "🧬 Köpek Balığı Anatomisi:\nKemikli balıklarda batıp çıkmayı sağlayan gaz dolu YÜZME KESESİ vardır. Köpek balıklarında ise yüzme kesesi ve solungaç kapağı (operkulum) yoktur; batmamak ve solungaçlarından su geçirmek için durmaksızın yüzmek zorundadırlar."
+  },
+  {
+    "id": "bio_u3_dr_z14",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "Alglerin (su yosunları) kloroplast taşıyıp fotosentez yapmalarına rağmen Bitkiler alemine değil de Protista alemine dahil edilmesinin temel gerekçesi nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Gerçek kök, gövde, yaprak ve iletim demetlerinin bulunmaması (tallus yapısında olmaları)",
+      "Hücre çeperlerinin bulunmaması",
+      "Glikojen depolamaları",
+      "Oksijenli solunum yapamamaları",
+      "Prokaryot hücre yapısına sahip olmaları"
+    ],
+    "cevap": "Gerçek kök, gövde, yaprak ve iletim demetlerinin bulunmaması (tallus yapısında olmaları)",
+    "aciklama": "🧬 Alglerin Durumu:\nAlgler kloroplast taşır ve selüloz çepere sahiptir. Ancak bitkiler gibi dokulaşma göstermezler; gerçek kök, gövde, yaprak ve damarları yoktur. Gövdeleri farklılaşmamış hücre topluluğu (tallus) halindedir."
+  },
+  {
+    "id": "bio_u3_dr_z15",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "Bir virüsün liyotik döngü yerine konak hücre DNA'sına kendi DNA'sını entegre ederek hücre bölünmesiyle birlikte sessizce çoğaldığı döngüye ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "Lizogenik döngü",
+      "Litik döngü",
+      "Fermantasyon döngüsü",
+      "Transformasyon",
+      "Transdüksiyon"
+    ],
+    "cevap": "Lizogenik döngü",
+    "aciklama": "🧬 Virüs Döngüleri:\n• Litik Döngü: Virüs hemen çoğalır ve bakteriyi patlatır (hücre ölür).\n• Lizogenik Döngü: Virüs DNA'sı bakteri kromozomuna yapışır (profaj olur) ve bakteri çoğaldıkça sessizce yavru hücrelere aktarılır."
+  },
+  {
+    "id": "bio_u3_dr_z16",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "Omurgalı hayvanlarda aort damarının kalpten çıktıktan sonra kıvrılma yönü incelendiğinde kuşlar ve memeliler arasındaki fark hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "Kuşlarda aort sağa kıvrılır, memelilerde aort sola kıvrılır.",
+      "Kuşlarda aort sola kıvrılır, memelilerde sağa kıvrılır.",
+      "Her iki grupta da aort ikiye çatallanarak sağa ve sola eşit gider.",
+      "Kuşlarda aort damarı bulunmaz.",
+      "Memelilerde aort akciğere kirli kan taşır."
+    ],
+    "cevap": "Kuşlarda aort sağa kıvrılır, memelilerde aort sola kıvrılır.",
+    "aciklama": "⭐ Biyoloji Olimpiyatı & İleri Düzey Bilgi:\nKuşlarda sol karıncıktan çıkan ana atardamar olan Aort SAĞA doğru yay çizer; Memelilerde ise Aort SOLA doğru yay çizer."
+  },
+  {
+    "id": "bio_u3_dr_z17",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "Aşağıdaki organizmalardan hangisi eşeyli üreme sırasında karşılıklı sperm değişimi yapan (kendini döllemeyen) bir hermafrodittir?",
+    "gorsel": null,
+    "siklar": [
+      "Toprak solucanı",
+      "Tenya",
+      "Karasinek",
+      "Kurbağa",
+      "Yılan"
+    ],
+    "cevap": "Toprak solucanı",
+    "aciklama": "🧬 Çapraz Döllenme:\nTenya kendi kendini dölleyebilir. Ancak toprak solucanı hermafrodit olmasına rağmen iki birey yan yana gelir ve karşılıklı sperm takası yapar (çapraz döllenme). Bu adaptasyon genetik çeşitliliği korur."
+  },
+  {
+    "id": "bio_u3_dr_z18",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "PCR (Polimeraz Zincir Reaksiyonu) testlerinde DNA'yı çoğaltmak için kullanılan 95°C sıcaklığa dayanıklı Taq DNA polimeraz enzimi hangi canlı grubundan izole edilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "Termofilik arkeler (Thermus aquaticus)",
+      "Maya mantarları",
+      "Memeli hücreleri",
+      "Algler",
+      "Virüsler"
+    ],
+    "cevap": "Termofilik arkeler (Thermus aquaticus)",
+    "aciklama": "🧬 Biyoteknoloji & Nobel:\nİnsan enzimleri 40°C üzerinde bozulur. PCR cihazı ise DNA ipliklerini ayırmak için 95°C'ye çıkar. Bu sıcaklıkta çalışan tek enzim kaplıcalarda yaşayan termofilik arkelere aittir."
+  },
+  {
+    "id": "bio_u3_dr_z19",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "Aşağıdaki canlılardan hangisinde kapalı kan dolaşımı görülmesine rağmen hemoglobin solunum pigmenti alyuvarın içinde değil kanın plazma sıvısında serbest olarak bulunur?",
+    "gorsel": null,
+    "siklar": [
+      "Toprak solucanı",
+      "İnsan",
+      "Serçe",
+      "Alabalık",
+      "Kurbağa"
+    ],
+    "cevap": "Toprak solucanı",
+    "aciklama": "🧬 İlginç Biyoloji:\nOmurgalıların (insan, kuş, kurbağa vb.) hemoglobin pigmenti ALYUVAR hücresi içindedir. Toprak solucanında ise kapalı dolaşım vardır ancak hemoglobin doğrudan kan plazmasında serbest çözünmüştür."
+  },
+  {
+    "id": "bio_u3_dr_z20",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "Bakteriyofajların konak bakteri hücre duvarını delmek için kuyruk kısmında taşıdığı özel enzim aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Lizozim",
+      "Amilaz",
+      "DNA polimeraz",
+      "Katalaz",
+      "Lipaz"
+    ],
+    "cevap": "Lizozim",
+    "aciklama": "🧬 Virüs Enzimi İstisnası:\nVirüslerin genel metabolik enzimi yoktur. Ancak bakteriyofajların kuyruk ucunda peptidoglikan çeperi eritmek için LİZOZİM hidroliz enzimi bulunur."
+  },
+  {
+    "id": "bio_u3_dr_z21",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "Bir bitki hücresinde fotosentez sonucu üretilen glikozun floem iletim borularına yüklenmesi sürecinde hangisi gerçekleşir?",
+    "gorsel": null,
+    "siklar": [
+      "Arkadaş hücreleri aracılığıyla ATP harcanarak aktif taşıma ile yükleme yapılır.",
+      "Glikoz sadece basit difüzyonla geçer.",
+      "Yükleme sırasında ksilem boruları kullanılır.",
+      "Floem hücreleri parçalanarak glikoz dışarı salınır.",
+      "Glikoz zardan koful oluşturularak fagositozla alınır."
+    ],
+    "cevap": "Arkadaş hücreleri aracılığıyla ATP harcanarak aktif taşıma ile yükleme yapılır.",
+    "aciklama": "🧬 Floem Yüklemesi:\nFotosentez yapan yaprak hücresinden çıkan sükroz, floemin 'Arkadaş Hücreleri' tarafından ATP harcanarak kalburlu borulara aktif taşımayla yüklenir."
+  },
+  {
+    "id": "bio_u3_dr_z22",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "Zor",
+    "soru": "Hayvanlar aleminde dokulaşmanın (gerçek doku ve organ sistemlerinin) görülmediği en ilkel omurgasız grup hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Süngerler (Porifera)",
+      "Sölenterler",
+      "Yassı solucanlar",
+      "Yumuşakçalar",
+      "Eklem bacaklılar"
+    ],
+    "cevap": "Süngerler (Porifera)",
+    "aciklama": "🧬 Hayvan Evrimi:\nSüngerler en ilkel hayvanlardır. Gerçek kas, sinir, sindirim dokuları yoktur; özelleşmiş hücre toplulukları (yaka hücreleri / koanositler) halindedirler."
+  },
+  {
+    "id": "bio_u3_dr_osym01",
+    "kaynak": "ÖSYM Çıkmış & Benzeri",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıda bilimsel adları verilen canlı türleri incelenmiştir:\n1. Pinus nigra\n2. Morus nigra\n3. Pinus brutia\n4. Populus nigra\nBu canlılarla ilgili aşağıdaki yargılardan hangisi KESİNLİKLE DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "1 ve 3 numaralı canlılar aynı cinse aittir ve akrabalıkları diğerlerine göre daha yakındır.",
+      "1, 2 ve 4 numaralı canlılar aynı türe aittir.",
+      "2 ve 4 numaralı canlılar çiftleştiklerinde verimli döl verirler.",
+      "İkinci kelimeleri (nigra) aynı olduğu için hepsi aynı familyadadır.",
+      "3 ve 4 numaralı bitkilerin kromozom sayıları kesinlikle aynıdır."
+    ],
+    "cevap": "1 ve 3 numaralı canlılar aynı cinse aittir ve akrabalıkları diğerlerine göre daha yakındır.",
+    "aciklama": "⭐ ÖSYM'nin En Çok Sorduğu Klasik Kural:\nİkili adlandırmada İLK KELİME CİNS adıdır. 1 (Pinus nigra) ve 3 (Pinus brutia) aynı Cinse (Pinus) aittir, dolayısıyla aynı familya, takım, sınıf, şube ve alemde bulunurlar ve yakın akrabadırlar! İkinci kelime olan 'nigra' (kara) sadece tanımlayıcı sıfattır, akrabalık göstermez."
+  },
+  {
+    "id": "bio_u3_dr_osym02",
+    "kaynak": "ÖSYM Çıkmış & Benzeri",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir biyoloji öğretmeni tahtaya canlılar alemlerinin bazı ayırt edici özelliklerini yazmıştır:\n• K alemi: Peptidoglikan çeperli, tek hücreli prokaryotlar\n• L alemi: Psödopeptidoglikan çeperli, ekstrem koşullarda yaşayan prokaryotlar\n• M alemi: Hücre çeperi kitin olan, glikojen depolayan heterotroflar\n• N alemi: Hücre çeperi selüloz olan, nişasta depolayan ototroflar\nBuna göre K, L, M ve N alemleri sırasıyla hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "K: Bakteriler, L: Arkeler, M: Mantarlar, N: Bitkiler",
+      "K: Arkeler, L: Bakteriler, M: Protistler, N: Bitkiler",
+      "K: Bakteriler, L: Arkeler, M: Hayvanlar, N: Bitkiler",
+      "K: Mantarlar, L: Bakteriler, M: Bitkiler, N: Hayvanlar",
+      "K: Bakteriler, L: Protistler, M: Mantarlar, N: Bitkiler"
+    ],
+    "cevap": "K: Bakteriler, L: Arkeler, M: Mantarlar, N: Bitkiler",
+    "aciklama": "🧬 Tablo Eşleştirmesi:\n• K (Peptidoglikan) -> Bakteriler\n• L (Psödopeptidoglikan) -> Arkeler\n• M (Kitin + Glikojen) -> Mantarlar\n• N (Selüloz + Nişasta) -> Bitkiler"
+  },
+  {
+    "id": "bio_u3_dr_osym03",
+    "kaynak": "ÖSYM Çıkmış & Benzeri",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Omurgalılar şubesinde yer alan X ve Y canlılarının çevre sıcaklığına bağlı vücut sıcaklığı grafiği incelenmiştir:\n• X canlısının vücut sıcaklığı çevre sıcaklığı değiştikçe sabit kalmaktadır.\n• Y canlısının vücut sıcaklığı çevre sıcaklığı arttıkça artmaktadır.\nBuna göre X ve Y canlıları hangi sınıflara ait olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "X: Kuş veya Memeli / Y: Balık, Kurbağa veya Sürüngen",
+      "X: Yalnızca Balık / Y: Kuş veya Memeli",
+      "X: Sürüngen / Y: Memeli",
+      "X: Kurbağa / Y: Kuş",
+      "X: Yalnızca Sürüngen / Y: Yalnızca Balık"
+    ],
+    "cevap": "X: Kuş veya Memeli / Y: Balık, Kurbağa veya Sürüngen",
+    "aciklama": "⭐ ÖSYM Sıcakkanlı / Soğukkanlı Grafiği:\n• X sıcakkanlıdır (Sabit vücut ısılı): Yalnızca KUŞLAR ve MEMELİLER.\n• Y soğukkanlıdır (Değişken vücut ısılı): BALIKLAR, KURBAĞALAR ve SÜRÜNGENLER."
+  },
+  {
+    "id": "bio_u3_dr_osym04",
+    "kaynak": "ÖSYM Çıkmış & Benzeri",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir araştırmacı kültür kabındaki bakteri popülasyonuna dört farklı antibiyotik diski (A, B, C ve D) koymuştur. 24 saat sonra antibiyotik diskleri etrafında bakterilerin üreyemediği boşlukların (inhibisyon zonu) çapları ölçülmüştür:\n• A diski çevresi: 25 mm boşluk\n• B diski çevresi: 12 mm boşluk\n• C diski çevresi: 0 mm boşluk (bakteriler diskin üzerine kadar üremiş)\n• D diski çevresi: 18 mm boşluk\nBu deney sonuçlarına göre aşağıdaki yorumlardan hangisi YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Bakteri popülasyonu C antibiyotiğine karşı tamamen duyarlıdır ve A antibiyotiğine karşı dirençlidir.",
+      "Bakterinin en dirençli olduğu antibiyotik C antibiyotiğidir.",
+      "Bakteriyi öldürmede en etkili olan antibiyotik A antibiyotiğidir.",
+      "D antibiyotiği B antibiyotiğine göre daha geniş bir etki alanına sahiptir.",
+      "C antibiyotiği bu bakteriyel enfeksiyonun tedavisinde kullanılamaz."
+    ],
+    "cevap": "Bakteri popülasyonu C antibiyotiğine karşı tamamen duyarlıdır ve A antibiyotiğine karşı dirençlidir.",
+    "aciklama": "⭐ ÖSYM Deney Analizi:\nBoşluk çapı ne kadar BÜYÜKSE antibiyotik o kadar etkilidir (A en etkilidir). C antibiyotiği etrafında hiç boşluk oluşmamışsa bakteri o antibiyotikten hiç etkilenmemiştir, yani C'ye DİRENÇLİDİR!"
+  },
+  {
+    "id": "bio_u3_dr_osym05",
+    "kaynak": "ÖSYM Çıkmış & Benzeri",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Kuşlar ve memeliler sınıfı karşılaştırıldığında aşağıdakilerden hangisi her iki grup için ORTAK bir özellik DEĞİLDİR?",
+    "gorsel": null,
+    "siklar": [
+      "Akciğerlerinde gaz değişimini sağlayan alveollerin bulunması",
+      "Kalplerinin 4 odacıklı olması",
+      "Vücut sıcaklıklarının çevreye bağlı olmayıp sabit olması",
+      "İç döllenme görülmesi",
+      "Büyük ve küçük kan dolaşımına sahip olma"
+    ],
+    "cevap": "Akciğerlerinde gaz değişimini sağlayan alveollerin bulunması",
+    "aciklama": "⭐ ÖSYM'nin En Sevdiği Ayrım:\nALVEOL yalnızca ve yalnızca MEMELİLERE ÖZGÜDÜR! Kuşların akciğerlerinde hava keseleri ve parabronşlar bulunur, alveol bulunmaz."
+  },
+  {
+    "id": "bio_u3_dr_osym06",
+    "kaynak": "ÖSYM Çıkmış & Benzeri",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir bitkinin kozalak oluşturduğu, tohumlarının kozalak pulları üzerinde açıkta yer aldığı ve yapraklarının kışın dökülmeyen iğne yapraklar olduğu tespit edilmiştir. Bu bitki için hangisi KESİNLİKLE DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Açık tohumlular grubuna ait çok yıllık odunsu bir bitkidir.",
+      "Tohumlarını meyve içerisinde korur.",
+      "Otsu tek yıllık bir bitkidir.",
+      "İletim demetleri bulunmaz.",
+      "Üremesinde çiçeğin taç yaprakları görev alır."
+    ],
+    "cevap": "Açık tohumlular grubuna ait çok yıllık odunsu bir bitkidir.",
+    "aciklama": "🧬 Bitki Tanıma:\nKozalaklı, iğne yapraklı ve herdem yeşil bitkiler (çam, ladin, sedir) AÇIK TOHUMLULARDIR. Açık tohumluların tamamı çok yıllık ve odunsudur, otsu formu yoktur."
+  },
+  {
+    "id": "bio_u3_dr_osym07",
+    "kaynak": "ÖSYM Çıkmış & Benzeri",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Mantarlar ile hayvanlar alemi arasındaki evrimsel ve biyokimyasal benzerlikler araştırıldığında aşağıdakilerden hangisi mantarların bitkilerden çok hayvanlara benzediğini KANITLAR?",
+    "gorsel": null,
+    "siklar": [
+      "Fazla glikozu glikojen olarak depolamaları ve heterotrof beslenmeleri",
+      "Hücre çeperine sahip olmaları",
+      "Sporla üremeleri",
+      "Toprağa bağlı sabit yaşamaları",
+      "Kemosentez yapabilmeleri"
+    ],
+    "cevap": "Fazla glikozu glikojen olarak depolamaları ve heterotrof beslenmeleri",
+    "aciklama": "⭐ ÖSYM Biyokimya Sorusu:\nMantarlar kloroplast taşımaz, besinlerini dışarıdan hazır alırlar (heterotrof) ve glikozun fazlasını GLİKOJEN olarak depolarlar. Bu yönleriyle bitkilere değil hayvanlara benzerler!"
+  },
+  {
+    "id": "bio_u3_dr_osym08",
+    "kaynak": "ÖSYM Çıkmış & Benzeri",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir virüsün konak hücre içinde çoğalma süreci şematize edilmiştir. Bu süreçte konak hücrede zamana bağlı olarak;\nI. Serbest nükleotit miktarı azalır.\nII. Serbest amino asit miktarı azalır.\nIII. Hücre içi ATP miktarı azalır.\nIV. Hücredeki ribozom sayısı azalır.\ndeğişimlerinden hangileri GERÇEKLEŞMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız IV",
+      "I ve II",
+      "III ve IV",
+      "I, II ve III",
+      "I ve III"
+    ],
+    "cevap": "Yalnız IV",
+    "aciklama": "🧬 Virüs Çoğalmasında Tükenenler:\nVirüs konak hücrenin nükleotidlerini (kendi DNA/RNA'sı için), amino asitlerini (protein kılıfı için) ve ATP'sini (enerji için) tüketir. Ancak ribozom harcanan bir hammadde DEĞİLDİR; ribozom proteini üreten fabrikadır, sayısı azalmaz."
+  },
+  {
+    "id": "bio_u3_dr_osym09",
+    "kaynak": "ÖSYM Çıkmış & Benzeri",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdaki canlılardan hangisinde vücut boşluğunda açık dolaşım görülmesine rağmen gaz taşınması kan yoluyla değil trake sistemiyle gerçekleşir?",
+    "gorsel": null,
+    "siklar": [
+      "Çekirge (Böcek)",
+      "Toprak solucanı",
+      "Ahtapot",
+      "Kurbağa",
+      "Kertenkele"
+    ],
+    "cevap": "Çekirge (Böcek)",
+    "aciklama": "🧬 Trake ve Açık Dolaşım:\nBöceklerde (çekirge, arı, karınca) açık dolaşım vardır. Kanlarında hemoglobin veya solunum pigmenti yoktur. Oksijen ve karbondioksiti kan değil, vücudun içine dallanan trake boruları taşır."
+  },
+  {
+    "id": "bio_u3_dr_osym10",
+    "kaynak": "ÖSYM Çıkmış & Benzeri",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Filogenetik sınıflandırmada kullanılan homolog organlara ilişkin;\nI. İnsanın kolu\nII. Balinanın yüzgeci\nIII. Yarasanın kanadı\nIV. Sineğin kanadı\nverilen yapılardan hangileri birbiriyle HOMOLOGDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve IV",
+      "II ve IV",
+      "III ve IV",
+      "I, II, III ve IV"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Homolog Organ Eşleştirmesi:\nİnsan kolu, balina yüzgeci ve yarasa kanadı memeli iskelet planından köken alır (kemik yapıları ve embriyolojik kökenleri aynıdır -> Homolog). Sineğin kanadı ise bir böcektir, kemik dokusu yoktur; kuş veya yarasa kanadıyla ANALOGDUR."
+  },
+  {
+    "id": "bio_u3_dr_osym11",
+    "kaynak": "ÖSYM Çıkmış & Benzeri",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir hayvanın kalbinin 4 odacıklı olduğu, vücudunda kılların bulunduğu ve yavrusunu doğurarak sütle beslediği gözlenmiştir. Bu hayvanla ilgili hangisi KESİNLİKLE DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Diyaframı çizgili kas yapısındadır ve olgun alyuvarları çekirdeksizdir.",
+      "Yumurtlayarak dış gelişme gösterir.",
+      "Solunumunu hava keseleriyle yapar.",
+      "Soğukkanlı bir canlıdır.",
+      "Boşaltım maddesi olarak sadece amonyak atar."
+    ],
+    "cevap": "Diyaframı çizgili kas yapısındadır ve olgun alyuvarları çekirdeksizdir.",
+    "aciklama": "🧬 Memeli Karakteristikleri:\nKıl ve süt bezi varsa canlı KESİNLİKLE MEMELİDİR! Memelilerin diyaframı çizgili kas yapısındadır ve olgun alyuvarları çekirdeksizdir."
+  },
+  {
+    "id": "bio_u3_dr_osym12",
+    "kaynak": "ÖSYM Çıkmış & Benzeri",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Karasal yaşama uyum sağlamış omurgalılardan sürüngenler ve kuşların su kaybını en aza indirmek için idrarlarında attıkları temel azotlu boşaltım atığı hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Ürik asit",
+      "Amonyak",
+      "Üre",
+      "Kreatin",
+      "Amino asit"
+    ],
+    "cevap": "Ürik asit",
+    "aciklama": "⭐ ÖSYM Boşaltım Klasiği:\nKuşlar ve sürüngenler kurak ortamlarda su kaybetmemek ve yumurta içinde zehirlenmemek için azotu suda az çözünen ve kristalleşen ÜRİK ASİT şeklinde atarlar."
+  },
+  {
+    "id": "bio_u3_dr_osym13",
+    "kaynak": "ÖSYM Çıkmış & Benzeri",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Virüslerin cansız besi ortamında (örneğin glikoz, amino asit ve vitamin içeren çözeltilerde) hiçbir şekilde ÇOĞALAMAMASININ temel sebebi nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Kendi ATP'sini üretecek solunum enzimlerine ve protein sentezleyecek ribozomlara sahip olmamaları",
+      "Hücre zarlarının glikozu içeri alamaması",
+      "Karanlık ortamda fotosentez yapamamaları",
+      "Nükleik asitlerinin bulunmaması",
+      "Besi ortamının pH'sinin virüse uygun olmaması"
+    ],
+    "cevap": "Kendi ATP'sini üretecek solunum enzimlerine ve protein sentezleyecek ribozomlara sahip olmamaları",
+    "aciklama": "🧬 Zorunlu Hücre İçi Parazitliği:\nVirüs hazır besini alıp işleyemez; çünkü ne besini yakacak enzimi ne de proteini üretecek ribozomu vardır. Mutlaka canlı bir hücrenin içine girip onun organellerini kullanmak zorundadır."
+  },
+  {
+    "id": "bio_u3_dr_osym14",
+    "kaynak": "ÖSYM Çıkmış & Benzeri",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdaki canlı alemleri ve hücre duvarlarının (çeper) kimyasal yapıları eşleştirmelerinden hangisi YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Hayvanlar → Kitin",
+      "Bakteriler → Peptidoglikan",
+      "Arkeler → Psödopeptidoglikan",
+      "Bitkiler → Selüloz",
+      "Mantarlar → Kitin"
+    ],
+    "cevap": "Hayvanlar → Kitin",
+    "aciklama": "⭐ Dikkat:\nHayvan hücrelerinde hücre çeperi/duvarı ASLA BULUNMAZ! Eklem bacaklıların dış iskeletinde kitin vardır ancak o hücre çeperi değil, vücudun dış zırhıdır."
+  },
+  {
+    "id": "bio_u3_dr_osym15",
+    "kaynak": "ÖSYM Çıkmış & Benzeri",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bakterilerde görülen konjugasyon ile paramesyumda (terliksi hayvan) görülen konjugasyon arasındaki EN TEMEL FARK nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Bakterilerde plazmit aktarımı tek yönlüdür; paramesyumda ise çekirdek aktarımı karşılıklı (çift yönlü) gerçekleşir.",
+      "Bakterilerde konjugasyon sonucu 4 yeni birey oluşur.",
+      "Paramesyumda konjugasyon sırasında plazmit aktarılır.",
+      "Bakteriler konjugasyonda mayoz bölünme geçirir.",
+      "Paramesyum konjugasyonu genetik çeşitlilik sağlamaz."
+    ],
+    "cevap": "Bakterilerde plazmit aktarımı tek yönlüdür; paramesyumda ise çekirdek aktarımı karşılıklı (çift yönlü) gerçekleşir.",
+    "aciklama": "🧬 Konjugasyon Karşılaştırması:\n• Bakteride F+ bakterisinden F- bakterisine tek yönlü plazmit köprüsü kurulur.\n• Paramesyumda ise iki hücre sitoplazmik köprü kurar, mayozla oluşan mikronükleusları KARŞILIKLI değiş tokuş ederler."
+  },
+  {
+    "id": "bio_u3_dr_osym16",
+    "kaynak": "ÖSYM Çıkmış & Benzeri",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Kapalı tohumlu bir elma ağacı ile açık tohumlu bir karaçam ağacı karşılaştırıldığında aşağıdakilerden hangisi her iki bitkide de ORTAKTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Tohum oluşturarak neslini devam ettirme",
+      "Kozalak yaprakları üzerinde tohum taşıma",
+      "Meyve oluşturarak tohumu koruma",
+      "Geniş ayalı yaprak dökme",
+      "Tek çenekli tohum yapısına sahip olma"
+    ],
+    "cevap": "Tohum oluşturarak neslini devam ettirme",
+    "aciklama": "🧬 Ortak Tohum Özelliği:\nHem çam hem elma TOHUMLU BİTKİLER (Spermatophyta) grubundadır. Her ikisi de eşeyli üremede tohum oluşturur. Meyve sadece kapalı tohumluda, kozalak ise sadece açık tohumluda vardır."
+  },
+  {
+    "id": "bio_u3_dr_osym17",
+    "kaynak": "ÖSYM Çıkmış & Benzeri",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir biyolog mikroskopta incelediği bir canlının;\n• Kloroplast organeline sahip olduğunu,\n• Çok hücreli olduğunu,\n• Ancak gerçek kök, gövde ve iletim demetlerinin BULUNMADIĞINI\ntespit etmiştir. Bu canlı hangi grupta yer alır?",
+    "gorsel": null,
+    "siklar": [
+      "Protista alemi (Çok hücreli yeşil alg)",
+      "Bitkiler alemi (Kara yosunu)",
+      "Mantarlar alemi",
+      "Bakteriler alemi",
+      "Açık tohumlular"
+    ],
+    "cevap": "Protista alemi (Çok hücreli yeşil alg)",
+    "aciklama": "🧬 Kökü Damarı Olmayan Fotosentetik:\nGerçek kök, gövde, yaprak ve damarı olmayan fotosentetik çok hücreliler ALGLERDİR (Protista alemi). Kara yosunu bitkidir (tallus benzeri olsa da embriyo koruması vardır), algler ise protistadır."
+  },
+  {
+    "id": "bio_u3_dr_osym18",
+    "kaynak": "ÖSYM Çıkmış & Benzeri",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir petri kabında çoğalmakta olan heterotrof bir bakteri türünün bulunduğu ortama azot atomları işaretlenmiş (15N) amino asitler eklenmiştir. Bir süre sonra bu bakteride işaretli azota;\nI. Hücre çeperindeki peptidoglikan yapısında,\nII. Ribozom organelindeki proteinlerde,\nIII. Plazmit DNA'sındaki azotlu organik bazlarda\nhangilerinde rastlanması BEKLENİR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "Yalnız I"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "⭐ ÖSYM Radyoaktif Takip:\nAmino asitler peptidoglikanın peptit köprülerine katılır (I), ribozom proteinlerinin yapısına katılır (II) ve azotlu baz sentezinde kullanılarak DNA'ya katılır (III). Üçünde de rastlanır!"
+  },
+  {
+    "id": "bio_u3_dr_osym19",
+    "kaynak": "ÖSYM Çıkmış & Benzeri",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdaki omurgalı hayvanlardan hangisinin kalbinde DÖRT ODACIK bulunmasına rağmen vücudunda soğuk kan (değişken ısılı kan) dolaşır?",
+    "gorsel": null,
+    "siklar": [
+      "Timsah",
+      "Serçe",
+      "Yarasa",
+      "Yunus",
+      "Penguen"
+    ],
+    "cevap": "Timsah",
+    "aciklama": "🧬 İstisna Analizi:\nSerçe, yarasa, yunus ve penguen sıcakkanlıdır (Sabit vücut ısılı). Timsah ise SÜRÜNGENDİR! Kalbi 4 odacıklı olmasına rağmen panizza kanalında kan karıştığı için SOĞUKKANLIDIR (vücut sıcaklığı çevreye göre değişir)."
+  },
+  {
+    "id": "bio_u3_dr_osym20",
+    "kaynak": "ÖSYM Çıkmış & Benzeri",
+    "konu": "3. Canlılar Dünyası ve Sınıflandırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Canlılar dünyasındaki filogenetik akrabalıklar incelendiğinde Arkeler aleminin Bakterilerden ziyade Ökaryotlara (Bitki, Mantar, Hayvan) daha yakın akraba olduğunu gösteren EN GÜÇLÜ KANIT nedir?",
+    "gorsel": null,
+    "siklar": [
+      "DNA'larının histon proteinlerine sarılı olması ve protein sentezi mekanizmasının ökaryotlara benzemesi",
+      "Tek hücreli olmaları",
+      "Kloroplast taşımaları",
+      "Metan gazı üretmeleri",
+      "Hücre zarlarında çift katlı lipit bulunması"
+    ],
+    "cevap": "DNA'larının histon proteinlerine sarılı olması ve protein sentezi mekanizmasının ökaryotlara benzemesi",
+    "aciklama": "⭐ Modern Biyolojinin En Büyük Keşfi:\nArkelerin DNA'sı tıpkı ökaryotlar gibi histon proteinlerine sarılıdır ve transkripsiyon/translasyon enzimleri ökaryotlarla hemen hemen aynıdır. Bu yüzden Woese'nin 3 domain sisteminde arkeler ökaryotlara daha yakın bir dalda yer alır."
+  }
+]

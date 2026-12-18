@@ -1,0 +1,2144 @@
+[
+  {
+    "id": "mat_09_k_01",
+    "kaynak": "YKS TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "√72 + √50 - √98 işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4√2",
+      "5√2",
+      "3√2",
+      "2√2",
+      "6√2"
+    ],
+    "cevap": "4√2",
+    "aciklama": "💡 Kökten Dışarı Çıkarma Taktiği:\nTam kare çarpanları dışarı çıkaralım:\n1) √72 = √(36 × 2) = 6√2\n2) √50 = √(25 × 2) = 5√2\n3) √98 = √(49 × 2) = 7√2\n4) Katsayıları toplayıp çıkaralım:\n   6√2 + 5√2 - 7√2 = (6 + 5 - 7)√2 = 4√2 bulunur."
+  },
+  {
+    "id": "mat_09_o_01",
+    "kaynak": "YKS TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "1 / (√3 - √2) - 1 / (√3 + √2) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2√2",
+      "2√3",
+      "√2",
+      "√3",
+      "4"
+    ],
+    "cevap": "2√2",
+    "aciklama": "💡 Eşlenik ile Çarpma Kuralı:\nPaydada (√a - √b) varsa eşleniği (√a + √b)'dir. Çarpılınca a - b olur!\n1) Birinci kesri (√3 + √2) ile çarpalım:\n   (√3 + √2) / (3 - 2) = √3 + √2\n2) İkinci kesri (√3 - √2) ile çarpalım:\n   (√3 - √2) / (3 - 2) = √3 - √2\n3) Çıkaralım:\n   (√3 + √2) - (√3 - √2) = √3 + √2 - √3 + √2 = 2√2 bulunur."
+  },
+  {
+    "id": "mat_09_z_01",
+    "kaynak": "YKS TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Zor",
+    "soru": "√(7 + 2√10) - √(7 - 2√10) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2√2",
+      "2√5",
+      "√5",
+      "√2",
+      "4"
+    ],
+    "cevap": "2√2",
+    "aciklama": "💡 Özel Kök Kuralı: √(a ± 2√b)\nÇarpımları b'yi, toplamları a'yı veren iki sayı m ve n olsun (m > n):\n√(a ± 2√b) = √m ± √n\n1) Çarpımları 10, toplamları 7 olan sayılar: 5 ve 2'dir (5 × 2 = 10, 5 + 2 = 7)\n2) O halde:\n   √(7 + 2√10) = √5 + √2\n   √(7 - 2√10) = √5 - √2\n3) Çıkaralım:\n   (√5 + √2) - (√5 - √2) = √5 + √2 - √5 + √2 = 2√2 bulunur."
+  },
+  {
+    "id": "mat_09_osym_01",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir marangoz bir masanın enini ölçtüğünde masanın eninin 3 metre ile 4 metre arasında olduğunu görüyor. Buna göre, masanın eni metre cinsinden aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "√11",
+      "√7",
+      "√17",
+      "√20",
+      "√8"
+    ],
+    "cevap": "√11",
+    "aciklama": "⭐ ÖSYM Sayı Doğrusunda Kök Tahmini:\n1) Masanın eni L olsun: 3 < L < 4\n2) Kök içerisine alırsak:\n   3 = √9\n   4 = √16\n3) O halde masanın eni √9 ile √16 arasında bir sayı olmalıdır: √9 < L < √16\n4) Şıklara bakalım:\n   • √7 (9'dan küçük)\n   • √11 (9 ile 16 arasında!)\n   • √17 ve √20 (16'dan büyük)\n   Doğru cevap √11'dir."
+  },
+  {
+    "id": "mat_09_k_02",
+    "kaynak": "YKS TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "√75 - √27 + √12 işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2√3",
+      "3√3",
+      "4√3",
+      "5√3",
+      "6√3"
+    ],
+    "cevap": "4√3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kök içindeki sayıları tam kare çarpanlarına ayıralım:\n   • √75 = √(25 × 3) = 5√3\n   • √27 = √(9 × 3) = 3√3\n   • √12 = √(4 × 3) = 2√3\n2) İşlemi yapalım:\n   5√3 - 3√3 + 2√3 = (5 - 3 + 2)√3 = 4√3 bulunur."
+  },
+  {
+    "id": "mat_09_o_02",
+    "kaynak": "YKS TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "6 / (√5 - √2) işleminin sonucu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "2(√5 + √2)",
+      "3(√5 + √2)",
+      "√5 + √2",
+      "2(√5 - √2)",
+      "6(√5 + √2)"
+    ],
+    "cevap": "2(√5 + √2)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydada köklü çıkarma varsa eşlenik olan (√5 + √2) ile pay ve paydayı genişletiriz:\n2) Pay: 6 × (√5 + √2)\n3) Payda: (√5 - √2)(√5 + √2) = (√5)² - (√2)² = 5 - 2 = 3\n4) Kesir: [6(√5 + √2)] / 3 = 2(√5 + √2) bulunur."
+  },
+  {
+    "id": "mat_09_z_02",
+    "kaynak": "YKS TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Zor",
+    "soru": "a = √3, b = ∛4, c = ⁶√25 sayıları arasındaki doğru sıralama aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "a < b < c",
+      "b < a < c",
+      "a = c < b",
+      "b < c < a",
+      "c < a < b"
+    ],
+    "cevap": "b < c < a",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) c = ⁶√25 = ⁶√(5²) = 5^(2/6) = 5^(1/3) = ∛5.\n2) b = ∛4.\n3) a = √3 = 3^(1/2) = ⁶√(3³) = ⁶√27.\n4) b = ∛4 = 4^(1/3) = ⁶√(4²) = ⁶√16.\n5) c = ⁶√25.\n6) Sıralayalım: ⁶√16 < ⁶√25 < ⁶√27 → b < c < a sıralaması elde edilir."
+  },
+  {
+    "id": "mat_09_osym_02",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Sayı doğrusu üzerinde √40 sayısına en yakın tam sayı A, √80 sayısına en yakın tam sayı B olduğuna göre, A + B toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "13",
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "cevap": "15",
+    "aciklama": "⭐ ÖSYM Tarzı Yaklaşık Değer Kurgusu:\n1) √40 sayısının aralığı: √36 (6) ile √49 (7) arasındadır.\n   40 sayısı 36'ya 4 birim, 49'a 9 birim uzaklıktadır. 36'ya daha yakın olduğu için en yakın tam sayı A = 6'dır.\n2) √80 sayısının aralığı: √64 (8) ile √81 (9) arasındadır.\n   80 sayısı 81'e sadece 1 birim uzaklıktadır! Dolayısıyla en yakın tam sayı B = 9'dur.\n3) Toplam: A + B = 6 + 9 = 15 bulunur."
+  },
+  {
+    "id": "mat_09_3d_01",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "[ √((-3)²) · ³√((-4)³) ] / [ ⁴√((-2)⁴) · √4 ]\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-6",
+      "-3",
+      "-2",
+      "2",
+      "3"
+    ],
+    "cevap": "-3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kök derecesi kurallarını uygulayalım:\n   • Çift dereceli kökler MUTLAK DEĞER olarak çıkar: ⁿ√(xⁿ) = |x|\n     √((-3)²) = |-3| = 3\n     ⁴√((-2)⁴) = |-2| = 2\n   • Tek dereceli kökler AYNEN çıkar: ⁿ√(xⁿ) = x\n     ³√((-4)³) = -4\n   • √4 = 2\n2) İşlemde yerine koyalım:\n   [ 3 · (-4) ] / [ 2 · 2 ] = -12 / 4 = -3 bulunur."
+  },
+  {
+    "id": "mat_09_3d_02",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "√(0,4 · 5 - 14/9)\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/4",
+      "1/3",
+      "1/2",
+      "2/3",
+      "1"
+    ],
+    "cevap": "2/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kök içindeki çarpmayı yapalım:\n   0,4 · 5 = 2\n2) Çıkarma işlemini yapalım:\n   2 - 14/9 = (2 · 9 - 14) / 9 = (18 - 14) / 9 = 4/9\n3) Karekökünü alalım:\n   √(4/9) = √4 / √9 = 2/3 bulunur."
+  },
+  {
+    "id": "mat_09_3d_03",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "√((3 - √7)²) + ³√((√7 - 2)³) - ⁵√(-7⁵)\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-9",
+      "-8",
+      "-6",
+      "8",
+      "9"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çift dereceli terim mutlak değerle çıkar:\n   √((3 - √7)²) = |3 - √7|\n   3 = √9 olduğundan √9 > √7 yani 3 - √7 > 0 (pozitiftir).\n   O halde |3 - √7| = 3 - √7 olarak çıkar.\n2) Tek dereceli kökler aynen çıkar:\n   • ³√((√7 - 2)³) = √7 - 2\n   • ⁵√(-7⁵) = -7. Önünde eksi olduğundan: -(-7) = +7\n3) İfadeleri toplayalım:\n   (3 - √7) + (√7 - 2) + 7 = 3 - 2 + 7 = 8 bulunur."
+  },
+  {
+    "id": "mat_09_3d_04",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "⁷√(4⁶ + 4⁶ + 4⁶ + 4⁶)\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "⁷√2",
+      "2",
+      "4",
+      "⁷√16",
+      "8"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kökün içindeki toplamı çarpma olarak yazalım:\n   4⁶ + 4⁶ + 4⁶ + 4⁶ = 4 · 4⁶\n2) Tabanlar aynı olduğundan üsler toplanır:\n   4¹ · 4⁶ = 4⁷\n3) Şimdi 7. dereceden kökünü alalım:\n   ⁷√(4⁷) = 4^(7/7) = 4¹ = 4 bulunur."
+  },
+  {
+    "id": "mat_09_3d_05",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "√(1/16 - 1/25) : (√9 / 10)\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/2",
+      "1/3",
+      "1/6",
+      "2/3",
+      "3/2"
+    ],
+    "cevap": "1/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kök içindeki kesirleri çıkaralım (paydaları 400'de eşitleyelim):\n   1/16 - 1/25 = (25 - 16) / 400 = 9 / 400\n2) Karekökünü alalım:\n   √(9 / 400) = √9 / √400 = 3 / 20\n3) İkinci ifadeyi hesaplayalım:\n   √9 / 10 = 3 / 10\n4) Bölmeyi yapalım:\n   (3 / 20) : (3 / 10) = (3 / 20) · (10 / 3) = 10 / 20 = 1/2 bulunur."
+  },
+  {
+    "id": "mat_09_3d_06",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "ab ve ba iki basamaklı doğal sayılardır.\nBuna göre,\n√(ab + ba)\nifadesini rasyonel sayı yapan kaç farklı ab iki basamaklı sayısı vardır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Basamak çözümlemesi yapalım:\n   ab + ba = (10a + b) + (10b + a) = 11a + 11b = 11(a + b)\n2) İfademiz √(11(a + b)) olur. Bunun kök dışına tam (rasyonel) çıkabilmesi için:\n   11(a + b) tam kare olmalıdır. Dolayısıyla (a + b) = 11 · k² olmalıdır.\n3) a ve b birer rakam (ve iki basamaklı sayılar olduklarından 1 ≤ a, b ≤ 9) olduğundan:\n   a + b en fazla 9 + 9 = 18 olabilir.\n   Buradan k = 1 için a + b = 11 olmak zorundadır.\n4) Toplamı 11 olan (a, b) rakam ikilileri:\n   (2, 9), (3, 8), (4, 7), (5, 6), (6, 5), (7, 4), (8, 3), (9, 2)\n5) Toplam 8 farklı ab sayısı yazılabilir."
+  },
+  {
+    "id": "mat_09_3d_07",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Zor",
+    "soru": "A ve x birer gerçek sayıdır.\nA = 4x + ⁴√(2x - 7) + √(14 - 4x)\n\nolduğuna göre, A kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "10",
+      "12",
+      "14",
+      "21"
+    ],
+    "cevap": "14",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çift dereceli köklerin tanımlı olabilmesi için kök içlerinin ≥ 0 olması gerekir:\n   • 2x - 7 ≥ 0  =>  2x ≥ 7  =>  x ≥ 7/2\n   • 14 - 4x ≥ 0 =>  4x ≤ 14 =>  x ≤ 7/2\n2) x hem ≥ 7/2 hem de ≤ 7/2 olabileceğinden tek seçenek x = 7/2'dir!\n3) x = 7/2 değerini denklemde yerine yazalım:\n   • ⁴√(2·(7/2) - 7) = ⁴√0 = 0\n   • √(14 - 4·(7/2)) = √0 = 0\n4) A = 4x + 0 + 0 = 4 · (7/2) = 14 bulunur."
+  },
+  {
+    "id": "mat_09_3d_08",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a, b ve c pozitif bölen sayısı 3 olan farklı sayma sayılarıdır.\nBuna göre,\n√a + √b + √c\n\ntoplamının sonucu EN AZ kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "13",
+      "12",
+      "11",
+      "10",
+      "9"
+    ],
+    "cevap": "10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) ÖSYM Mantığı: Bir sayının pozitif bölen sayısının 3 olması, o sayının bir ASAL SAYININ KARESİ (p²) olduğu anlamına gelir! (Çünkü p² nin bölenleri sadece 1, p ve p² olmak üzere 3 tanedir).\n2) Toplamın en az olması için en küçük asal sayıları seçelim:\n   • 2² = 4  => a = 4\n   • 3² = 9  => b = 9\n   • 5² = 25 => c = 25\n3) Kareköklerini alıp toplayalım:\n   √4 + √9 + √25 = 2 + 3 + 5 = 10 bulunur."
+  },
+  {
+    "id": "mat_09_ori_01",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "√50 - √32 + √18\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3√2",
+      "4√2",
+      "5√2",
+      "6√2",
+      "7√2"
+    ],
+    "cevap": "4√2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sayıları a√b biçiminde yazalım:\n   • √50 = √(25 · 2) = 5√2\n   • √32 = √(16 · 2) = 4√2\n   • √18 = √(9 · 2) = 3√2\n2) Katsayıları toplayıp çıkaralım:\n   5√2 - 4√2 + 3√2 = (5 - 4 + 3)√2 = 4√2 bulunur."
+  },
+  {
+    "id": "mat_09_ori_02",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "1 / (√3 - √2) - 1 / (√3 + √2)\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "√2",
+      "2√2",
+      "√3",
+      "2√3",
+      "2"
+    ],
+    "cevap": "2√2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaları eşlenikleriyle çarparak rasyonel yapalım:\n   • 1. kesri (√3 + √2) ile çarpalım:\n     (√3 + √2) / ((√3)² - (√2)²) = (√3 + √2) / (3 - 2) = √3 + √2\n   • 2. kesri (√3 - √2) ile çarpalım:\n     (√3 - √2) / ((√3)² - (√2)²) = (√3 - √2) / 1 = √3 - √2\n2) İki ifadeyi birbirinden çıkaralım (eksiye dikkat!):\n   (√3 + √2) - (√3 - √2) = √3 + √2 - √3 + √2 = 2√2 bulunur."
+  },
+  {
+    "id": "mat_09_ori_03",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Zor",
+    "soru": "√(7 + 2√10) - √(7 - 2√10)\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2√2",
+      "2√5",
+      "√10",
+      "4",
+      "2"
+    ],
+    "cevap": "2√2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Özel kök kuralı: √(a ± 2√b) biçimindeki ifadelerde çarpımları b, toplamları a olan iki sayı (m ve n, m > n) aranır.\n   10 = 5 · 2  ve  7 = 5 + 2\n2) Bu durumda:\n   • √(7 + 2√10) = √5 + √2\n   • √(7 - 2√10) = √5 - √2\n3) İfadeleri birbirinden çıkaralım:\n   (√5 + √2) - (√5 - √2) = √5 + √2 - √5 + √2 = 2√2 bulunur."
+  },
+  {
+    "id": "mat_09_ori_04",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a = 2√3,  b = 3√2,  c = 4\n\nsayılarının küçükten büyüğe doğru sıralanışı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "a < b < c",
+      "a < c < b",
+      "c < a < b",
+      "b < a < c",
+      "c < b < a"
+    ],
+    "cevap": "a < c < b",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Köklü sayılarda sıralama yaparken katsayıları kök içine alıp karelerini karşılaştırırız:\n   • a = 2√3 = √(2² · 3) = √(4 · 3) = √12\n   • b = 3√2 = √(3² · 2) = √(9 · 2) = √18\n   • c = 4 = √16\n2) Kök içindeki sayıları sıralayalım:\n   12 < 16 < 18\n3) Buradan:\n   √12 < √16 < √18  =>  a < c < b bulunur."
+  },
+  {
+    "id": "mat_09_3d_009",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(√((-3)²) · ∛((-4)³)) / (⁴√((-2)⁴) · √4)\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-6",
+      "-3",
+      "-2",
+      "2",
+      "3"
+    ],
+    "cevap": "-3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çift dereceli köklerde kök içi kare veya dördüncü kuvvet olduğunda dışarı mutlak değer olarak çıkar:\n   • √((-3)²) = |-3| = 3\n   • ⁴√((-2)⁴) = |-2| = 2\n   • √4 = 2\n2) Tek dereceli köklerde sayı işaretiyle birlikte doğrudan dışarı çıkar:\n   • ∛((-4)³) = -4\n3) Değerleri yerine yazıp işlemi tamamlayalım:\n   • (3 · (-4)) / (2 · 2) = -12 / 4 = -3 bulunur."
+  },
+  {
+    "id": "mat_09_3d_010",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "√((3 - √7)²) + ∛((√7 - 2)³) - ⁵√(-7⁵)\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-9",
+      "-8",
+      "-6",
+      "8",
+      "9"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk terim çift dereceli kök olduğu için mutlak değerle çıkar:\n   • √((3 - √7)²) = |3 - √7|\n   • 3 = √9 > √7 olduğu için 3 - √7 > 0 olur ve dışarı 3 - √7 olarak çıkar.\n2) İkinci terim tek dereceli (3. derece) kök olduğu için olduğu gibi çıkar:\n   • ∛((√7 - 2)³) = √7 - 2\n3) Üçüncü terim tek dereceli (5. derece) kök olduğu için işaretiyle çıkar (-7⁵ = (-7)⁵):\n   • ⁵√(-7⁵) = -7\n4) Tüm terimleri yerine yazalım:\n   • (3 - √7) + (√7 - 2) - (-7) = 3 - √7 + √7 - 2 + 7 = 8 bulunur."
+  },
+  {
+    "id": "mat_09_3d_011",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "√(333² + 444²) : √(37 : (0,1 / 3,7))\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "24",
+      "21",
+      "18",
+      "15",
+      "10"
+    ],
+    "cevap": "15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk köklü ifadeyi 111² ortak parantezine alalım:\n   • 333² + 444² = (3 · 111)² + (4 · 111)² = 111² · (3² + 4²) = 111² · 25 = 111² · 5² = 555²\n   • √(333² + 444²) = 555\n2) İkinci köklü ifadeyi düzenleyelim:\n   • 37 : (0,1 / 3,7) = 37 · (3,7 / 0,1) = 37 · 37 = 37²\n   • √(37²) = 37\n3) Bölme işlemini yapalım (555 = 15 · 37):\n   • 555 : 37 = 15 bulunur."
+  },
+  {
+    "id": "mat_09_3d_012",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "(√(7 - 2√9) + √(11 - 5√4))³ = x⁹\n\nolduğuna göre, x aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "∛2",
+      "√2",
+      "∛3",
+      "⁹√2"
+    ],
+    "cevap": "∛2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İçteki karekökleri hesaplayalım:\n   • √9 = 3 ⇒ √(7 - 2 · 3) = √(7 - 6) = √1 = 1\n   • √4 = 2 ⇒ √(11 - 5 · 2) = √(11 - 10) = √1 = 1\n2) Eşitlikte yerine yazalım:\n   • (1 + 1)³ = x⁹\n   • 2³ = x⁹\n3) Her iki tarafın üssünü 3'e bölelim (küpkök alalım):\n   • 2 = x³ ⇒ x = ∛2 bulunur."
+  },
+  {
+    "id": "mat_09_3d_013",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "a, b ve c asal; n, m ve t sayma sayılarıdır.\n• a = ⁿ√27\n• b = ᵐ√625\n• c = ᵗ√32\n\nolduğuna göre, a/n + b/t + m/c ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen ifadeleri üslü biçimde yazalım (a, b, c asal ve n, m, t pozitif tam sayılardır):\n   • a = ⁿ√27 = ⁿ√(3³) = 3^(3/n) ⇒ a'nın asal olması için 3/n = 1 olmalıdır. Buradan n = 3 ve a = 3 bulunur.\n   • b = ᵐ√625 = ᵐ√(5⁴) = 5^(4/m) ⇒ b'nin asal olması için 4/m = 1 olmalıdır. Buradan m = 4 ve b = 5 bulunur.\n   • c = ᵗ√32 = ᵗ√(2⁵) = 2^(5/t) ⇒ c'nin asal olması için 5/t = 1 olmalıdır. Buradan t = 5 ve c = 2 bulunur.\n2) Bulduğumuz değerleri istenen ifadede yerine yazalım:\n   • a/n + b/t + m/c = 3/3 + 5/5 + 4/2 = 1 + 1 + 2 = 4 bulunur."
+  },
+  {
+    "id": "mat_09_3d_014",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "¹⁰√(∛(x - 1) - 2) + √(y - 2x) = 0\n\nolduğuna göre, y kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "20",
+      "18",
+      "16",
+      "14",
+      "12"
+    ],
+    "cevap": "18",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki terim de çift dereceli (10. ve 2. derece) kök olduğu için her ikisi de ≥ 0'dır. Toplamları 0 olduğuna göre her iki kökün içi de 0 olmalıdır:\n   • ∛(x - 1) - 2 = 0 ⇒ ∛(x - 1) = 2 ⇒ x - 1 = 2³ = 8 ⇒ x = 9\n   • y - 2x = 0 ⇒ y = 2x\n2) x = 9 değerini yerine yazalım:\n   • y = 2 · 9 = 18 bulunur."
+  },
+  {
+    "id": "mat_09_3d_015",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Zor",
+    "soru": "a bir gerçek sayıdır.\n√(a - 7) ve √(a + 64)\n\nsayıları birer tam sayı olduğuna göre, bu tam sayılardan biri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "33",
+      "35",
+      "37",
+      "38",
+      "40"
+    ],
+    "cevap": "35",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) √(a - 7) = x ve √(a + 64) = y diyelim (x ve y negatif olmayan tam sayılardır).\n2) Her iki eşitliğin karesini alalım:\n   • a - 7 = x²\n   • a + 64 = y²\n3) İkinci denklemden birinci denklemi çıkaralım:\n   • y² - x² = (a + 64) - (a - 7) = 71\n   • (y - x)(y + x) = 71\n4) 71 asal sayı olduğu için y - x = 1 ve y + x = 71 olmalıdır.\n5) Bu iki denklemi taraf tarafa toplarsak:\n   • 2y = 72 ⇒ y = 36 ve x = 35 bulunur.\n6) Bu tam sayılardan şıklarda yer alan değer 35'tir."
+  },
+  {
+    "id": "mat_09_3d_016",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "∛(-1) / √(1 - 15/16) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-8",
+      "-6",
+      "-4",
+      "-2",
+      "-1/2"
+    ],
+    "cevap": "-4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Pay kısmındaki küp kökü hesaplayalım: (-1)³ = -1 olduğu için ∛(-1) = -1'dir.\n2) Payda kısmındaki karekökün içindeki işlemi yapalım: 1 - 15/16 = (16 - 15)/16 = 1/16 olur.\n3) √(1/16) = 1/4 olarak dışarı çıkar.\n4) Bölme işlemini yapalım: (-1) / (1/4) = -1 · 4 = -4 bulunur. (Doğru cevap: C)"
+  },
+  {
+    "id": "mat_09_3d_017",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "[√2 + 4/√2] · (√2)^(-1) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "8"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Köşeli parantez içindeki 4/√2 kesrini eşleniği ile genişletelim: 4/√2 = (4 · √2) / (√2 · √2) = 4√2 / 2 = 2√2.\n2) Parantez içi: √2 + 2√2 = 3√2 olur.\n3) Üslü ifadeyi düzenleyelim: (√2)^(-1) = 1/√2'dir.\n4) Çarpma işlemini yapalım: 3√2 · (1/√2) = 3 bulunur. (Doğru cevap: C)"
+  },
+  {
+    "id": "mat_09_3d_018",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "Hangi sayının karekökünün 3 katının 3√12 eksiği, √108 sayısına eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "24",
+      "36",
+      "45",
+      "48",
+      "54"
+    ],
+    "cevap": "48",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aranan sayıya x diyelim. Verilen cümleyi denklem olarak yazalım: 3√x - 3√12 = √108.\n2) Köklü sayıları a√b biçiminde düzenleyelim:\n   - √12 = √(4 · 3) = 2√3 olduğundan 3√12 = 3 · 2√3 = 6√3 olur.\n   - √108 = √(36 · 3) = 6√3 olur.\n3) Denklemde yerine yazalım: 3√x - 6√3 = 6√3 => 3√x = 12√3.\n4) Her iki tarafı 3'e bölelim: √x = 4√3.\n5) Her iki tarafın karesini alalım: x = (4√3)² = 16 · 3 = 48 bulunur. (Doğru cevap: D)"
+  },
+  {
+    "id": "mat_09_3d_019",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "(√7 · √0,07) / (√0,16 + √0,009 · √10) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/4",
+      "1/3",
+      "1/2",
+      "1",
+      "2"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaki çarpımı tek kök içinde yazalım: √7 · √0,07 = √(7 · 7/100) = √(49/100) = 7/10 = 0,7.\n2) Paydadaki köklü sayıları hesaplayalım:\n   - √0,16 = √(16/100) = 4/10 = 0,4.\n   - √0,009 · √10 = √(9/1000 · 10) = √(9/100) = 3/10 = 0,3.\n3) Paydanın toplamını bulalım: 0,4 + 0,3 = 0,7.\n4) Payı paydaya bölelim: 0,7 / 0,7 = 1 bulunur. (Doğru cevap: D)"
+  },
+  {
+    "id": "mat_09_3d_020",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "2√18 - 9 · √(1 - 7/9) - 2/√2 işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "√2",
+      "2√2",
+      "3√2",
+      "4√2",
+      "5√2"
+    ],
+    "cevap": "2√2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk terimi düzenleyelim: √18 = √(9 · 2) = 3√2 olduğundan 2√18 = 2 · 3√2 = 6√2 olur.\n2) İkinci terimi hesaplayalım: 1 - 7/9 = 2/9 olduğu için 9 · √(2/9) = 9 · (√2 / 3) = 3√2 olur.\n3) Üçüncü terimi rasyonel yapalım: 2/√2 = (2√2)/2 = √2 olur.\n4) İşlemi tamamlayalım: 6√2 - 3√2 - √2 = (6 - 3 - 1)√2 = 2√2 bulunur. (Doğru cevap: B)"
+  },
+  {
+    "id": "mat_09_3d_021",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "(∛250 + ∛432) / ∛(1,9̄) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "13",
+      "12",
+      "11",
+      "10",
+      "8"
+    ],
+    "cevap": "11",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaki küp kökleri a∛b şeklinde yazalım:\n   - ∛250 = ∛(125 · 2) = 5∛2\n   - ∛432 = ∛(216 · 2) = 6∛2\n2) Payın toplamını bulalım: 5∛2 + 6∛2 = 11∛2.\n3) Paydadaki devirli ondalık sayıyı kesre çevirelim: 1,9̄ = (19 - 1)/9 = 18/9 = 2. Dolayısıyla payda ∛2 olur.\n4) Bölme işlemini yapalım: (11∛2) / ∛2 = 11 bulunur. (Doğru cevap: C)"
+  },
+  {
+    "id": "mat_09_3d_022",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "● sembolü toplama (+), çıkarma (-), çarpma (×) ve bölme (:) işlemlerinden bir tanesini temsil etmek üzere,\n√12 ● √3 ,\n√36 ● √4\nişlemlerinin her ikisinin sonucu da birer tam sayıdır.\nBuna göre,\n(12 ● 3) + (6 ● 1)\nişleminin sonucunun alabileceği değerlerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "54",
+      "52",
+      "48",
+      "46",
+      "42"
+    ],
+    "cevap": "52",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) √12 = 2√3, √36 = 6 ve √4 = 2 olduğu için verilen dört işlemden (+, -, ×, :) hangilerinin her iki ifadeyi de tam sayı yaptığına bakalım:\n   - Toplama (+): 2√3 + √3 = 3√3 (tam sayı değil).\n   - Çıkarma (-): 2√3 - √3 = √3 (tam sayı değil).\n   - Çarpma (×): √12 × √3 = √36 = 6 (tam sayı) ve √36 × √4 = 6 × 2 = 12 (tam sayı). Uygundur.\n   - Bölme (:): √12 : √3 = √4 = 2 (tam sayı) ve √36 : √4 = 6 : 2 = 3 (tam sayı). Uygundur.\n2) ● sembolü çarpma (×) olduğunda: (12 × 3) + (6 × 1) = 36 + 6 = 42.\n3) ● sembolü bölme (:) olduğunda: (12 : 3) + (6 : 1) = 4 + 6 = 10.\n4) Alabileceği değerlerin toplamı: 42 + 10 = 52 bulunur. (Doğru cevap: B)"
+  },
+  {
+    "id": "mat_09_3d_023",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "x · √0,09 + ∛0,001 = √0,49 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ondalıklı köklü sayıları rasyonel olarak yazalım:\n   - √0,09 = √(9/100) = 3/10 = 0,3\n   - ∛0,001 = ∛(1/1000) = 1/10 = 0,1\n   - √0,49 = √(49/100) = 7/10 = 0,7\n2) Denklemde yerine koyalım: 0,3x + 0,1 = 0,7.\n3) 0,3x = 0,7 - 0,1 = 0,6 olur.\n4) Her iki tarafı 0,3'e bölelim: x = 0,6 / 0,3 = 2 bulunur. (Doğru cevap: B)"
+  },
+  {
+    "id": "mat_09_3d_024",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "(√48 + √x) / (√12 - √3) = (√10 - 1) · (√10 + 1) olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "15",
+      "24",
+      "48",
+      "75",
+      "96"
+    ],
+    "cevap": "75",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitliğin sağ tarafındaki iki kare farkını hesaplayalım: (√10 - 1) · (√10 + 1) = (√10)² - 1² = 10 - 1 = 9.\n2) Sol tarafın paydasını düzenleyelim: √12 - √3 = 2√3 - √3 = √3.\n3) Sol tarafın payını düzenleyelim: √48 + √x = 4√3 + √x.\n4) Denklemi yazalım: (4√3 + √x) / √3 = 9.\n5) İçler dışlar çarpımı yapalım: 4√3 + √x = 9√3 => √x = 5√3.\n6) Her iki tarafın karesini alalım: x = (5√3)² = 25 · 3 = 75 bulunur. (Doğru cevap: D)"
+  },
+  {
+    "id": "mat_09_3d_025",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "Numaralandırılmış 5 kutu içerisinde sırasıyla:\n1. kutuda √8 · ∛(-1)\n2. kutuda -6√2\n3. kutuda √50\n4. kutuda -2√8\n5. kutuda 2√72\nsayıları bulunmaktadır.\nVerilen kutular içerisinde bulunan sayıların toplamının sıfır olabilmesi için hangi numaralı kutu toplama alınmamalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her kutudaki sayıyı a√2 biçiminde yazalım:\n   - 1. kutu: √8 · ∛(-1) = 2√2 · (-1) = -2√2\n   - 2. kutu: -6√2\n   - 3. kutu: √50 = 5√2\n   - 4. kutu: -2√8 = -2 · 2√2 = -4√2\n   - 5. kutu: 2√72 = 2 · 6√2 = 12√2\n2) Beş kutudaki sayıların toplamını bulalım: (-2 - 6 + 5 - 4 + 12)√2 = 5√2.\n3) Toplamın sıfır (0) olabilmesi için bu toplamdan 5√2 çıkarılmalıdır; yani 3 numaralı kutu (√50 = 5√2) toplama alınmamalıdır. (Doğru cevap: C)"
+  },
+  {
+    "id": "mat_09_3d_026",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "x = 4⁶ olduğuna göre,\n(⁴√x + ⁵√(2x²)) / ⁶√x\nifadesinin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "7",
+      "8",
+      "10",
+      "12"
+    ],
+    "cevap": "10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x = 4⁶ sayısını 2 tabanında yazalım: x = (2²)⁶ = 2¹².\n2) İfadedeki her bir köklü terimi ayrı ayrı hesaplayalım:\n   - ⁴√x = ⁴√(2¹²) = 2^(12/4) = 2³ = 8\n   - ⁵√(2x²) = ⁵√(2 · (2¹²)²) = ⁵√(2 · 2²⁴) = ⁵√(2²⁵) = 2^(25/5) = 2⁵ = 32\n   - ⁶√x = ⁶√(2¹²) = 2^(12/6) = 2² = 4\n3) Değerleri kesirde yerine koyalım: (8 + 32) / 4 = 40 / 4 = 10 bulunur. (Doğru cevap: D)"
+  },
+  {
+    "id": "mat_09_3d_027",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Kırmızı renkli bir karenin etrafında bulunan 4 beyaz kare içerisine ardışık ilk 4 çift sayma sayısının küp kökleri yazılacaktır.\nBeyaz karelerde bulunan sayıların çarpımı, kırmızı renkli kare içerisindeki a∛b sayısına eşittir.\na ve b negatif tam sayılar olduğuna göre, a en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-6",
+      "-4",
+      "-3",
+      "-2",
+      "-1"
+    ],
+    "cevap": "-4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ardışık ilk 4 çift sayma sayısı 2, 4, 6 ve 8'dir. Bunların küp kökleri ∛2, ∛4, ∛6 ve ∛8 olur.\n2) Beyaz karelerdeki bu dört sayının çarpımını bulalım:\n   ∛2 · ∛4 · ∛6 · ∛8 = ∛(2 · 4 · 6 · 8) = ∛384 = ∛(64 · 6) = 4∛6.\n3) Bu çarpım a∛b sayısına eşit ve a, b negatif tam sayılar olduğundan 4∛6 = (-4) · ∛(-6) şeklinde yazılabilir (çünkü ∛(-6) = -∛6 ve (-4) · (-∛6) = 4∛6'dır).\n4) a³ · b = 384 eşitliğinde 384 = 2⁷ · 3 = 64 · 6 olduğundan, 384'ü tam bölen en büyük tam küp 64 = 4³'tür. Negatif olarak |a| en fazla 4 olabileceğinden a en az -4 değerini alır. (Doğru cevap: B)"
+  },
+  {
+    "id": "mat_09_3d_028",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Hamza, İran'da eski matematikçilerin herhangi bir pozitif tam sayının karekökünü a bir pozitif tam sayı, r bir pozitif gerçek sayı olmak üzere\nK = a² + r   (a² > r)\n√K = √(a² + r) ≅ a + r/(2a + 1)\nşeklinde hesapladıklarını öğrenmiştir.\nBuna göre, Hamza bu formülü kullanarak √21 sayısının yaklaşık değerini kaç olarak bulur?",
+    "gorsel": null,
+    "siklar": [
+      "37/9",
+      "38/9",
+      "13/3",
+      "41/9",
+      "14/3"
+    ],
+    "cevap": "41/9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) √21 sayısı için K = 21 alınır. K = a² + r eşitliğinde a pozitif tam sayı, r pozitif gerçek sayı ve a² > r koşulu sağlanmalıdır.\n2) Uygun a değerini seçelim:\n   - a = 3 için a² = 9 ve r = 21 - 9 = 12 olur; ancak a² > r (9 > 12) sağlanmaz.\n   - a = 4 için a² = 16 ve r = 21 - 16 = 5 olur; a² > r (16 > 5) sağlanır.\n   - a = 5 için a² = 25 > 21 olduğundan r pozitif olmaz.\n3) Formülde a = 4 ve r = 5 yazalım:\n   √21 ≅ 4 + 5/(2 · 4 + 1) = 4 + 5/9 = (36 + 5)/9 = 41/9 bulunur. (Doğru cevap: D)"
+  },
+  {
+    "id": "mat_09_3d_029",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "∛4 · 2^(7/3)\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Küpkök içindeki 4 sayısını 2'nin kuvveti olarak yazalım: 4 = 2² olduğundan ∛4 = ∛(2²) = 2^(2/3) olur.\n2) İfadede yerine koyup üslü sayılarda çarpma kuralını (tabanlar aynıysa üsler toplanır) uygulayalım:\n2^(2/3) · 2^(7/3) = 2^((2 + 7)/3) = 2^(9/3) = 2³.\n3) 2³ = 8 olarak bulunur. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_030",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(√135 - √60)²\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "12",
+      "15",
+      "16",
+      "18",
+      "20"
+    ],
+    "cevap": "15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kök içindeki sayıları tam kare çarpanlarına ayıralım:\n√135 = √(9 · 15) = 3√15\n√60 = √(4 · 15) = 2√15\n2) Parantez içindeki çıkarma işlemini yapalım:\n3√15 - 2√15 = √15\n3) Bulduğumuz sonucun karesini alalım:\n(√15)² = 15 olur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_031",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "√10 / √((0,9)⁻¹) - (⁵√128) / (⁵√4)\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/3",
+      "1/2",
+      "1",
+      "2",
+      "3"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk kesrin paydasını düzenleyelim: 0,9 = 9/10 olduğundan (0,9)⁻¹ = 10/9 olur.\n2) Paydadaki kareköklü ifadeyi hesaplayalım: √(10/9) = √10 / 3.\n3) İlk kesri bölelim: √10 / (√10 / 3) = √10 · (3 / √10) = 3.\n4) İkinci kesri aynı dereceli kök altında birleştirelim:\n(⁵√128) / (⁵√4) = ⁵√(128 / 4) = ⁵√32 = ⁵√(2⁵) = 2.\n5) İşlemi tamamlayalım: 3 - 2 = 1 bulunur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_032",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "Bir sayının kendisine uğur getirdiğini düşünen Aziz, uğurlu sayısı ile ilgili aşağıdaki cümleyi kuruyor.\n\n\"Benim uğurlu sayım, karekökü ve küpkökü birer tam sayı olan iki basamaklı doğal sayıdır.\"\n\nBuna göre, Aziz'in uğurlu sayısının rakamları toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "cevap": "10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir doğal sayının hem karekökünün hem de küpkökünün tam sayı olabilmesi için bu sayının bir tam sayının 6. kuvveti (EKOK(2, 3) = 6) olması gerekir.\n2) Pozitif tam sayıların 6. kuvvetlerini inceleyelim:\n- 1⁶ = 1 (iki basamaklı değil)\n- 2⁶ = 64 (iki basamaklı; √64 = 8 ve ∛64 = 4 tam sayıdır)\n- 3⁶ = 729 (iki basamaklı değil)\n3) Dolayısıyla Aziz'in uğurlu sayısı 64'tür.\n4) Rakamları toplamı: 6 + 4 = 10 bulunur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_033",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "⁵√(2⁵ˣ) = √0,5\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-2",
+      "-1",
+      "-1/2",
+      "1/2",
+      "2"
+    ],
+    "cevap": "-1/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitliğin sol tarafındaki 5. dereceden kökü sadeleştirelim:\n⁵√(2⁵ˣ) = 2^(5x / 5) = 2ˣ.\n2) Sağ taraftaki ondalık sayıyı kesir ve üslü biçimde yazalım:\n0,5 = 1/2 = 2⁻¹ olduğundan √0,5 = √(2⁻¹) = 2^(-1/2) olur.\n3) Tabanlar eşit olduğu için üsleri eşitleyelim:\n2ˣ = 2^(-1/2) ise x = -1/2 bulunur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_034",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "⁶√x · ∛2 = 2\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "8",
+      "12",
+      "16",
+      "18",
+      "32"
+    ],
+    "cevap": "16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kök derecelerinden kurtulmak için eşitliğin her iki tarafının 6. kuvvetini alalım (x ≥ 0):\n(⁶√x · ∛2)⁶ = 2⁶\n2) Sol tarafı düzenleyelim: (⁶√x)⁶ = x ve (∛2)⁶ = 2^(6/3) = 2² = 4 olur.\n3) Denklem x · 4 = 64 haline gelir.\n4) Her iki tarafı 4'e bölersek x = 16 bulunur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_035",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "a = √10 - 1 olduğuna göre,\n((a - 2) · (a + 4)) / (a² + 2√10)\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/11",
+      "1/9",
+      "1/8",
+      "9",
+      "11"
+    ],
+    "cevap": "1/11",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen a = √10 - 1 eşitliğinde -1'i karşıya atalım: a + 1 = √10.\n2) Her iki tarafın karesini alalım: (a + 1)² = 10 => a² + 2a + 1 = 10 => a² + 2a = 9 olur.\n3) Sorudaki payı açalım: (a - 2) · (a + 4) = a² + 2a - 8. Burada a² + 2a = 9 yazarsak pay = 9 - 8 = 1 bulunur.\n4) Paydayı hesaplamak için a² değerini bulalım:\na² = (√10 - 1)² = 10 - 2√10 + 1 = 11 - 2√10.\n5) Paydada yerine yazalım: a² + 2√10 = (11 - 2√10) + 2√10 = 11.\n6) Sonuç 1/11 olarak bulunur. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_036",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "∛(6 + 2√8) · ⁶√(6 + 2√8)\nişleminin sonucu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "1 + √2",
+      "2 + √2",
+      "2 - √2",
+      "3 - √2",
+      "3 + √2"
+    ],
+    "cevap": "2 + √2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kök içindeki tabanlar aynı (6 + 2√8) olduğu için ifadeleri üslü biçimde yazıp üsleri toplayalım:\n(6 + 2√8)^(1/3) · (6 + 2√8)^(1/6) = (6 + 2√8)^(1/3 + 1/6) = (6 + 2√8)^(3/6) = (6 + 2√8)^(1/2) = √(6 + 2√8).\n2) √(a + 2√b) kuralını uygulayalım: Çarpımları 8, toplamları 6 olan iki sayı 4 ve 2'dir (4 · 2 = 8 ve 4 + 2 = 6).\n3) Buna göre √(6 + 2√8) = √4 + √2 = 2 + √2 olarak bulunur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_037",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "√2 · a = √7 - 1\n√3 · b = √7 + 1\nolduğuna göre a · b çarpımının sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "√2",
+      "√3",
+      "√6",
+      "3"
+    ],
+    "cevap": "√6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen iki eşitliği taraf tarafa çarpalım:\n(√2 · a) · (√3 · b) = (√7 - 1) · (√7 + 1)\n2) Sol tarafta √2 · √3 = √6 olduğundan ifade √6 · a · b olur.\n3) Sağ tarafta iki kare farkı özdeşliğini kullanalım:\n(√7 - 1)(√7 + 1) = (√7)² - 1² = 7 - 1 = 6.\n4) √6 · a · b = 6 eşitliğinden her iki tarafı √6'ya bölelim:\na · b = 6 / √6 = (6√6) / 6 = √6 bulunur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_038",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Kendisinin ve rakamları çarpımının karekökü tam sayı olan pozitif tam sayılara double köklü sayı denir.\n\nÖrneğin; 49 sayısında √49 = 7 ve √(4 · 9) = √36 = 6 olduğundan 49 sayısı double köklü sayıdır.\n\nÜç basamaklı 1ab sayısı double köklü sayı olduğuna göre, a + b toplamı kaç olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Üç basamaklı 1ab sayısının karekökünün tam sayı olması için 1ab sayısının 100 ile 199 arasında bir tam kare sayı olması gerekir.\n2) Bu aralıktaki tam kare sayıları ve rakamları çarpımlarını inceleyelim:\n- 10² = 100 için a = 0, b = 0 => √(1 · 0 · 0) = 0 (tam sayıdır, ancak a + b = 0 şıklarda yoktur).\n- 11² = 121 için a = 2, b = 1 => √(1 · 2 · 1) = √2 (tam sayı değil).\n- 12² = 144 için a = 4, b = 4 => √(1 · 4 · 4) = √16 = 4 (tam sayıdır!).\n- 13² = 169 için a = 6, b = 9 => √(1 · 6 · 9) = √54 (tam sayı değil).\n- 14² = 196 için a = 9, b = 6 => √(1 · 9 · 6) = √54 (tam sayı değil).\n3) Şartı sağlayan ve şıklarda yer alan sayı 144 olduğundan a = 4 ve b = 4'tür.\n4) a + b = 4 + 4 = 8 olabilir. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_039",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "(3 + √8)³ · (√2 - 1)⁶\nçarpımının sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-2",
+      "-1",
+      "1",
+      "2",
+      "3"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 3 + √8 ifadesini tam kare olarak yazalım: √8 = 2√2 olduğundan 3 + 2√2 = (√2 + 1)² olur.\n2) Bunu ilk çarpanda yerine koyalım:\n(3 + √8)³ = ((√2 + 1)²)³ = (√2 + 1)⁶.\n3) Şimdi üsleri eşit olan iki ifadeyi aynı parantezde çarpalım:\n(√2 + 1)⁶ · (√2 - 1)⁶ = ((√2 + 1) · (√2 - 1))⁶.\n4) Parantez içinde iki kare farkı uygulayalım:\n(√2)² - 1² = 2 - 1 = 1.\n5) Sonuç 1⁶ = 1 olarak bulunur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_040",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "√(x² + 2) + √(x² - 4) = A\nolduğuna göre,\n√(x² + 2) - √(x² - 4)\nifadesinin A cinsinden değeri nedir?",
+    "gorsel": null,
+    "siklar": [
+      "2/A",
+      "A",
+      "A/2",
+      "A/6",
+      "6/A"
+    ],
+    "cevap": "6/A",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İstenen ifadeye B diyelim: √(x² + 2) - √(x² - 4) = B.\n2) Verilen √(x² + 2) + √(x² - 4) = A eşitliği ile bu ifadeyi taraf tarafa çarpalım:\nA · B = (√(x² + 2) + √(x² - 4)) · (√(x² + 2) - √(x² - 4)).\n3) Sağ tarafta iki kare farkı özdeşliğini kullanalım:\nA · B = (x² + 2) - (x² - 4) = x² + 2 - x² + 4 = 6.\n4) A · B = 6 eşitliğinden B = 6/A olarak bulunur. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_041",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Zor",
+    "soru": "ⁿ√4 = ᵐ√8\nᵐ√27 = ᵇ√81\nolduğuna göre, b + m + n toplamının değeri en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk eşitliği üslü biçimde yazalım: ⁿ√4 = ᵐ√8 => 2^(2/n) = 2^(3/m) => 2/n = 3/m => n/m = 2/3.\n2) İkinci eşitliği üslü biçimde yazalım: ᵐ√27 = ᵇ√81 => 3^(3/m) = 3^(4/b) => 3/m = 4/b => m/b = 3/4.\n3) Kök dereceleri (n, m, b) en az 2 olan tam sayılar olmalıdır. Oranları birleştirirsek n = 2k, m = 3k ve b = 4k (k pozitif tam sayı) olur.\n4) Toplamın en az olması için k = 1 seçilir. Bu durumda n = 2, m = 3 ve b = 4 değerleri bulunur (hepsi ≥ 2 şartını sağlar).\n5) b + m + n = 4 + 3 + 2 = 9 olur. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_042",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Zor",
+    "soru": "n bir sayma sayısı olmak üzere,\nⁿ⁺²√(7ⁿ⁺²⁶)\nifadesi bir tam sayıdır.\n\nBuna göre, n kaç farklı değer alabilir?",
+    "gorsel": null,
+    "siklar": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Köklü ifadeyi üslü biçimde yazalım: ⁿ⁺²√(7ⁿ⁺²⁶) = 7^((n + 26)/(n + 2)).\n2) Taban 7 asal sayı ve n bir sayma sayısı (n ≥ 1) olduğundan bu ifadenin bir tam sayı olması için (n + 26)/(n + 2) üssünün bir tam sayı olması gerekir.\n3) Kesri parçalayalım:\n(n + 26)/(n + 2) = (n + 2 + 24)/(n + 2) = 1 + 24/(n + 2).\n4) İfadenin tam sayı olması için n + 2 ifadesi 24'ü tam bölmelidir.\n5) n sayma sayısı (n ≥ 1) olduğundan n + 2 ≥ 3 olmalıdır. 24'ün 3'ten büyük veya eşit pozitif bölenleri: 3, 4, 6, 8, 12 ve 24'tür.\n6) Bunlara karşılık gelen n değerleri sırasıyla 1, 2, 4, 6, 10 ve 22 olmak üzere toplam 6 tanedir. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_043",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "√(√(√27)) = 3ˣ olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/12",
+      "1/9",
+      "3/8",
+      "1/8",
+      "1/3"
+    ],
+    "cevap": "3/8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İç içe üç tane karekök (derecesi 2 olan kök) bulunduğu için kök derecelerini çarparız: 2 · 2 · 2 = 8. Böylece ifade ⁸√27 = 3ˣ olur.\n2) 27 sayısını 3 tabanında yazalım: 27 = 3³.\n3) Köklü ifadeyi üslü biçime çevirelim: ⁸√(3³) = 3^(3/8).\n4) 3^(3/8) = 3ˣ eşitliğinde tabanlar aynı olduğu için üsler eşittir: x = 3/8 bulunur.\nDoğru cevap: 3/8 (C)"
+  },
+  {
+    "id": "mat_09_3d_044",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "√(2√(2√2)) ifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "⁸√2",
+      "⁸√(2³)",
+      "⁸√(2⁷)",
+      "⁶√2",
+      "⁶√(2⁵)"
+    ],
+    "cevap": "⁸√(2⁷)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İçten dışa doğru kökleri birleştirelim. En içteki iki kök için dışarıdaki 2 sayısını içeriye karesini alarak (2²) sokarız: √(2√2) = √(√(2² · 2)) = ⁴√(2³).\n2) Şimdi dışarıdaki 2 sayısını dördüncü dereceden kökün içine 2⁴ olarak sokalım: √(2 · ⁴√(2³)) = √(⁴√(2⁴ · 2³)) = √(⁴√(2⁷)).\n3) Kök derecelerini çarpalım: 2 · 4 = 8. Böylece ifade ⁸√(2⁷) olur.\nDoğru cevap: ⁸√(2⁷) (C)"
+  },
+  {
+    "id": "mat_09_3d_045",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "2/(√5 - √3) - 5/√5 işleminin sonucu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "√3",
+      "√5",
+      "√5 + √3",
+      "√5 - √3",
+      "3"
+    ],
+    "cevap": "√3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk kesrin paydasını eşleniği olan (√5 + √3) ile genişletelim:\n   2/(√5 - √3) = 2(√5 + √3)/((√5 - √3)(√5 + √3)) = 2(√5 + √3)/(5 - 3) = 2(√5 + √3)/2 = √5 + √3.\n2) İkinci kesrin paydasını √5 ile genişletelim:\n   5/√5 = (5√5)/5 = √5.\n3) İşlemi tamamlayalım: (√5 + √3) - √5 = √3 bulunur.\nDoğru cevap: √3 (A)"
+  },
+  {
+    "id": "mat_09_3d_046",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "√(3 + √3 + √(4 + 2√3)) işleminin sonucu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "√3",
+      "√3 - 1",
+      "1 + √3",
+      "1 + √2",
+      "2 + √3"
+    ],
+    "cevap": "1 + √3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) En içteki √(4 + 2√3) ifadesini inceleyelim. Çarpımları 3, toplamları 4 olan iki sayı 3 ve 1'dir. Bu nedenle √(4 + 2√3) = √3 + √1 = √3 + 1 olur.\n2) Bulduğumuz sonucu büyük kökün içinde yerine yazalım:\n   √(3 + √3 + √3 + 1) = √(4 + 2√3).\n3) Tekrar aynı ifadeyi elde ettiğimiz için √(4 + 2√3) = √3 + 1 = 1 + √3 bulunur.\nDoğru cevap: 1 + √3 (C)"
+  },
+  {
+    "id": "mat_09_3d_047",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "√(2·∛2) = ∛x olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "4",
+      "8",
+      "16",
+      "64"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sol taraftaki 2 sayısını küpkökün içine 2³ olarak alalım: √(2·∛2) = √(∛(2³ · 2)) = √(∛(2⁴)).\n2) Kök derecelerini çarpalım (2 · 3 = 6): ⁶√(2⁴).\n3) Kök derecesi ile üssü 2 ile sadeleştirelim: ⁶√(2⁴) = ∛(2²) = ∛4.\n4) ∛4 = ∛x olduğundan x = 4 bulunur.\nDoğru cevap: 4 (B)"
+  },
+  {
+    "id": "mat_09_3d_048",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "√(8 + 2√7) · (√7 - 1) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "√7",
+      "2√7",
+      "6",
+      "4√7"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) √(8 + 2√7) ifadesinde çarpımları 7, toplamları 8 olan iki sayı 7 ve 1'dir. Dolayısıyla √(8 + 2√7) = √7 + √1 = √7 + 1 olur.\n2) İfadeyi yerine yazıp iki kare farkından yararlanalım:\n   (√7 + 1) · (√7 - 1) = (√7)² - 1² = 7 - 1 = 6 bulunur.\nDoğru cevap: 6 (D)"
+  },
+  {
+    "id": "mat_09_3d_049",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "√2 + 1/(√2 + 1/√2) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "(4√2)/3",
+      "√2",
+      "(2√2)/3",
+      "√2/3",
+      "√2/4"
+    ],
+    "cevap": "(4√2)/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kesrin paydasındaki işlemi yapalım: √2 + 1/√2 = (√2·√2 + 1)/√2 = (2 + 1)/√2 = 3/√2.\n2) 1 sayısını bu kesre bölelim: 1 / (3/√2) = √2/3.\n3) Son olarak √2 ile toplayalım: √2 + √2/3 = (3√2 + √2)/3 = (4√2)/3 bulunur.\nDoğru cevap: (4√2)/3 (A)"
+  },
+  {
+    "id": "mat_09_3d_050",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "√(8 + 4√3) ifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "√6 + √2",
+      "√6 - √2",
+      "√3 + 2",
+      "√3 - 2",
+      "2 - √6"
+    ],
+    "cevap": "√6 + √2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İfadeyi √(a + 2√b) kalıbına benzetmek için 4√3 = 2 · 2√3 = 2√(2² · 3) = 2√12 şeklinde yazalım.\n2) İfade √(8 + 2√12) olur.\n3) Çarpımları 12, toplamları 8 olan iki sayı 6 ve 2'dir.\n4) Dolayısıyla √(8 + 2√12) = √6 + √2 bulunur.\nDoğru cevap: √6 + √2 (A)"
+  },
+  {
+    "id": "mat_09_3d_051",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "a = 2√5, b = 3√2, c = 6√(2/3) olduğuna göre, aşağıdaki sıralamalardan hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "a < b < c",
+      "b < a < c",
+      "c < a < b",
+      "b < c < a",
+      "c < b < a"
+    ],
+    "cevap": "b < a < c",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sayıları karşılaştırabilmek için katsayıları karekökün içine alalım:\n   a = 2√5 = √(2² · 5) = √20\n   b = 3√2 = √(3² · 2) = √18\n   c = 6√(2/3) = √(6² · (2/3)) = √(36 · 2 / 3) = √24\n2) Kök içindeki sayıları sıralayalım: 18 < 20 < 24.\n3) Buna göre √18 < √20 < √24, yani b < a < c olur.\nDoğru cevap: b < a < c (B)"
+  },
+  {
+    "id": "mat_09_3d_052",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "m = √2, b = ⁴√3, n = ∛5 olduğuna göre, aşağıdaki sıralamalardan hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "m < n < b",
+      "b < m < n",
+      "n < m < b",
+      "b < n < m",
+      "n < b < m"
+    ],
+    "cevap": "b < m < n",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kök derecelerini EKOK(2, 4, 3) = 12'de eşitleyelim:\n   m = √2 = ¹²√(2⁶) = ¹²√64\n   b = ⁴√3 = ¹²√(3³) = ¹²√27\n   n = ∛5 = ¹²√(5⁴) = ¹²√625\n2) Kök dereceleri aynı olduğu için kök içindeki sayıları sıralayalım: 27 < 64 < 625.\n3) Buradan ¹²√27 < ¹²√64 < ¹²√625, yani b < m < n bulunur.\nDoğru cevap: b < m < n (B)"
+  },
+  {
+    "id": "mat_09_3d_053",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "1/√(3 - 2√2) + 1/√(3 + 2√2) işleminin sonucu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-2√2",
+      "-2",
+      "1",
+      "2",
+      "2√2"
+    ],
+    "cevap": "2√2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydalardaki iç içe kökleri düzenleyelim. Çarpımları 2, toplamları 3 olan sayılar 2 ve 1 olduğundan:\n   √(3 - 2√2) = √2 - 1 ve √(3 + 2√2) = √2 + 1 olur.\n2) İfade 1/(√2 - 1) + 1/(√2 + 1) haline gelir.\n3) Paydaları eşlenikleri ile çarpalım:\n   1/(√2 - 1) = (√2 + 1)/(2 - 1) = √2 + 1\n   1/(√2 + 1) = (√2 - 1)/(2 - 1) = √2 - 1\n4) İki terimi toplayalım: (√2 + 1) + (√2 - 1) = 2√2 bulunur.\nDoğru cevap: 2√2 (E)"
+  },
+  {
+    "id": "mat_09_3d_054",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Zor",
+    "soru": "a ve b tam sayı, c gerçek sayı olmak üzere, a · b · c = 23 olduğuna göre, ᵃ√(32·ᵇ√8) = 2ᶜ denklemini sağlayan b değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "9"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 32 = 2⁵ ve 8 = 2³ olarak yazalım: ᵃ√(2⁵ · ᵇ√(2³)) = 2ᶜ.\n2) 2⁵ sayısını ᵇ dereceli kökün içine 2^(5b) olarak alalım: ᵃ√(ᵇ√(2^(5b) · 2³)) = ᵃ·ᵇ√(2^(5b + 3)).\n3) Köklü ifadeyi üslü biçime çevirelim: 2^((5b + 3)/(a · b)) = 2ᶜ.\n4) Tabanlar 2 olduğu için üsler eşittir: (5b + 3)/(a · b) = c => 5b + 3 = a · b · c.\n5) Soruda a · b · c = 23 verildiği için 5b + 3 = 23 => 5b = 20 => b = 4 bulunur.\nDoğru cevap: 4 (C)"
+  },
+  {
+    "id": "mat_09_3d_055",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Zor",
+    "soru": "(4 - √15)^(3x - 4) · (4 + √15)^(x + 4) = 1 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (4 - √15) ile (4 + √15) birbirinin eşleniğidir. Çarpımlarını hesaplayalım:\n   (4 - √15) · (4 + √15) = 4² - (√15)² = 16 - 15 = 1.\n2) Bu nedenle 4 - √15 = (4 + √15)⁻¹ yazabiliriz.\n3) Denklemde yerine koyalım:\n   ((4 + √15)⁻¹)^(3x - 4) · (4 + √15)^(x + 4) = 1\n   (4 + √15)^(-3x + 4) · (4 + √15)^(x + 4) = 1\n   (4 + √15)^(-2x + 8) = 1.\n4) Taban 1'den farklı ve pozitif olduğu için sonucun 1 olması adına üs 0 olmalıdır:\n   -2x + 8 = 0 => 2x = 8 => x = 4 bulunur.\nDoğru cevap: 4 (C)"
+  },
+  {
+    "id": "mat_09_3d_056",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "√(x - 1) = 7 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "8",
+      "24",
+      "40",
+      "49",
+      "50"
+    ],
+    "cevap": "50",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) √(x - 1) = 7 eşitliğinde kökten kurtulmak için her iki tarafın karesini alalım: (√(x - 1))² = 7².\n2) Buradan x - 1 = 49 elde edilir.\n3) -1'i eşitliğin diğer tarafına +1 olarak geçirirsek x = 49 + 1 = 50 bulunur. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_057",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "∛x · √0,16 = 0,8 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce √0,16 ifadesini hesaplayalım: √0,16 = √(16/100) = 4/10 = 0,4 olur.\n2) Denklemde yerine yazalım: ∛x · 0,4 = 0,8.\n3) Her iki tarafı 0,4'e bölersek ∛x = 0,8 / 0,4 = 2 bulunur.\n4) Küp kökten kurtulmak için her iki tarafın küpünü alalım: x = 2³ = 8 elde edilir. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_058",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "∛(3 + 6√(x + 1)) = 3 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "10",
+      "12",
+      "14",
+      "15",
+      "16"
+    ],
+    "cevap": "15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) En dıştaki küp kökten kurtulmak için eşitliğin her iki tarafının küpünü alalım: 3 + 6√(x + 1) = 3³ = 27.\n2) 3'ü karşıya atarsak 6√(x + 1) = 27 - 3 = 24 olur.\n3) Her iki tarafı 6'ya bölersek √(x + 1) = 4 elde edilir.\n4) Karekökten kurtulmak için her iki tarafın karesini alalım: x + 1 = 4² = 16.\n5) Buradan x = 16 - 1 = 15 bulunur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_059",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "Bir basit sarkacın tam bir salınımı için geçen süreye sarkacın periyodu denir.\nt: Periyod\nℓ: Sarkacın uzunluğu (metre)\ng: yer çekimi sabiti (g ≅ 9,8 m/sn)\nolmak üzere, t = 2π√(ℓ/g) dir.\nBuna göre, periyodu 20π saniye olan bir basit sarkacın boyu kaç metredir?",
+    "gorsel": null,
+    "siklar": [
+      "46",
+      "98",
+      "980",
+      "1960",
+      "9800"
+    ],
+    "cevap": "980",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen formülde t = 20π ve g = 9,8 değerlerini yerine yazalım: 20π = 2π · √(ℓ / 9,8).\n2) Eşitliğin her iki tarafını 2π ile sadeleştirelim: 10 = √(ℓ / 9,8).\n3) Karekökten kurtulmak için her iki tarafın karesini alalım: 10² = ℓ / 9,8, yani 100 = ℓ / 9,8.\n4) İçler dışlar çarpımı yaparsak ℓ = 100 · 9,8 = 980 metre bulunur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_060",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "1 + 2 + 3 + ... + 10 + ∛(2x - 6) = 55 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce 1'den 10'a kadar olan ardışık doğal sayıların toplamını Gauss formülüyle bulalım: (10 · 11) / 2 = 55.\n2) Bulduğumuz toplamı denklemde yerine yazalım: 55 + ∛(2x - 6) = 55.\n3) Her iki taraftan 55 çıkarırsak ∛(2x - 6) = 0 olur.\n4) Küp kökün sonucu 0 ise kök içi de 0 olmalıdır: 2x - 6 = 0 => 2x = 6 => x = 3 bulunur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_061",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "1/(√2 - 1) + x = √18 + 2 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2√2",
+      "1 + 2√2",
+      "1 - √2",
+      "1 + √2",
+      "1 - 2√2"
+    ],
+    "cevap": "1 + 2√2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1/(√2 - 1) kesrinin paydasını rasyonel yapmak için pay ve paydayı eşleniği olan (√2 + 1) ile çarpalım: (√2 + 1) / ((√2)² - 1²) = (√2 + 1) / (2 - 1) = √2 + 1.\n2) √18 ifadesini kök dışına çıkaralım: √18 = √(9 · 2) = 3√2.\n3) Denklemi yeniden yazalım: √2 + 1 + x = 3√2 + 2.\n4) x'i yalnız bırakırsak x = (3√2 + 2) - (√2 + 1) = 2√2 + 1 = 1 + 2√2 bulunur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_062",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "√0,4 · √10 · √x + √0,9 · √1000 = √((1/16)⁻¹) · 10 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "10",
+      "15",
+      "20",
+      "25",
+      "30"
+    ],
+    "cevap": "25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk çarpımı tek kök içinde birleştirelim: √0,4 · √10 = √(0,4 · 10) = √4 = 2.\n2) İkinci çarpımı tek kök içinde birleştirelim: √0,9 · √1000 = √(0,9 · 1000) = √900 = 30.\n3) Sağ tarafta (1/16)⁻¹ = 16 olduğundan √((1/16)⁻¹) · 10 = √16 · 10 = 4 · 10 = 40 olur.\n4) Denklemi düzenleyelim: 2 · √x + 30 = 40 => 2√x = 10 => √x = 5.\n5) Her iki tarafın karesini alırsak x = 5² = 25 bulunur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_063",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "k bir pozitif tam sayı olmak üzere,\n[k] = √(2k + 1 - 2√(k² + k))\nifadesi tanımlanıyor.\nBuna göre, [1] + [2] + [3] + ... + [8] toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanımlanan [k] = √(2k + 1 - 2√(k² + k)) ifadesini düzenleyelim. Burada 2k + 1 = (k + 1) + k ve k² + k = (k + 1) · k şeklinde yazılabilir.\n2) Özel köklü ifade kuralından (k + 1 > k > 0 olmak üzere): √((k + 1) + k - 2√((k + 1) · k)) = √(k + 1) - √k elde edilir.\n3) Buna göre istenen toplamı yazalım:\n   [1] = √2 - √1\n   [2] = √3 - √2\n   [3] = √4 - √3\n   ...\n   [8] = √9 - √8\n4) Terimleri taraf tarafa topladığımızda ara terimler birbirini götürür (teleskopik toplam): [1] + [2] + ... + [8] = √9 - √1 = 3 - 1 = 2 bulunur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_064",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "(x - 1)/(√x + 1) = 2 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "3",
+      "4",
+      "9",
+      "16"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaki x - 1 ifadesini (√x)² - 1² biçiminde iki kare farkı olarak çarpanlarına ayıralım: x - 1 = (√x - 1)(√x + 1).\n2) Kesri yeniden yazalım (√x + 1 ≠ 0 olduğundan sadeleştirme yapılabilir): ((√x - 1)(√x + 1)) / (√x + 1) = √x - 1.\n3) Denklem √x - 1 = 2 haline gelir.\n4) Buradan √x = 3 ve her iki tarafın karesini alırsak x = 9 bulunur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_065",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "a = ∛3 ve b = ⁶√7 olmak üzere, a⁶ + b⁶ = 8ᶜ denklemini sağlayan c değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5/3",
+      "5/2",
+      "2",
+      "4/3",
+      "1"
+    ],
+    "cevap": "4/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a = ∛3 olduğuna göre a⁶ = (∛3)⁶ = (3^(1/3))⁶ = 3² = 9 olur.\n2) b = ⁶√7 olduğuna göre b⁶ = (⁶√7)⁶ = 7 olur.\n3) Bu değerleri a⁶ + b⁶ = 8ᶜ denkleminde yerine yazalım: 9 + 7 = 8ᶜ => 16 = 8ᶜ.\n4) Her iki tarafı 2 tabanında yazalım: 2⁴ = (2³)ᶜ = 2^(3c).\n5) Tabanlar eşit olduğu için üsler de eşittir: 3c = 4 => c = 4/3 bulunur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_066",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "⁵√(x³) = a olduğuna göre ⁶√(a¹⁰) ifadesinin x cinsinden eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "|x|",
+      "√x",
+      "∛x",
+      "x²",
+      "x³"
+    ],
+    "cevap": "|x|",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) ⁵√(x³) = a eşitliğinde her iki tarafın 5. kuvvetini alalım: a⁵ = x³.\n2) Her iki tarafın karesini alırsak a¹⁰ = (a⁵)² = (x³)² = x⁶ elde edilir.\n3) İstenen ifadede a¹⁰ yerine x⁶ yazalım: ⁶√(a¹⁰) = ⁶√(x⁶).\n4) Kök derecesi 6 (çift sayı) olduğu için x'in işaretinden bağımsız olarak kök dışına mutlak değerle çıkar: ⁶√(x⁶) = |x|. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_067",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "√(1 + 1/x) + √(4 + 4/x) + √(9 + 9/x) = 12 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/4",
+      "1/3",
+      "1/2",
+      "2",
+      "3"
+    ],
+    "cevap": "1/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her bir kök içindeki ifadeyi ortak çarpan parantezine alalım:\n   - √(1 + 1/x)\n   - √(4 + 4/x) = √(4 · (1 + 1/x)) = 2√(1 + 1/x)\n   - √(9 + 9/x) = √(9 · (1 + 1/x)) = 3√(1 + 1/x)\n2) Denklemi toplayarak düzenleyelim: (1 + 2 + 3)√(1 + 1/x) = 12 => 6√(1 + 1/x) = 12.\n3) Her iki tarafı 6'ya bölersek √(1 + 1/x) = 2 olur.\n4) Her iki tarafın karesini alalım: 1 + 1/x = 4 => 1/x = 3 => x = 1/3 bulunur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_068",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "3/(1 + √(x + 1)) + 3/(1 - √(x + 1)) = 2/(x + 1) olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-1/8",
+      "-1/4",
+      "-3/4",
+      "-1/2",
+      "1/4"
+    ],
+    "cevap": "-3/4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sol taraftaki iki kesrin paydasını eşitleyelim. Paydalar (1 + √(x + 1)) ve (1 - √(x + 1)) birbirinin eşleniği olduğundan ortak payda: 1² - (√(x + 1))² = 1 - (x + 1) = -x olur.\n2) Payı hesaplayalım: 3(1 - √(x + 1)) + 3(1 + √(x + 1)) = 3 - 3√(x + 1) + 3 + 3√(x + 1) = 6.\n3) Böylece denklem 6 / (-x) = 2 / (x + 1) şeklini alır.\n4) İçler dışlar çarpımı yapalım: 6(x + 1) = -2x => 6x + 6 = -2x => 8x = -6 => x = -6/8 = -3/4 bulunur.\n5) Kontrol: x = -3/4 için x + 1 = 1/4 > 0 ve paydalar sıfırdan farklı olduğu için kök denklemi sağlar. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_069",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Zor",
+    "soru": "a ve b birer tam sayıdır.\nx/a = 2 - 3√7\ny/b = 4 + 2√7\nolmak üzere x + y bir pozitif tam sayıdır.\nBuna göre, x + y toplamı en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "21",
+      "18",
+      "16",
+      "14",
+      "12"
+    ],
+    "cevap": "16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitliklerden x ve y'yi çekelim:\n   x = a(2 - 3√7) = 2a - 3a√7\n   y = b(4 + 2√7) = 4b + 2b√7\n2) İki ifadeyi taraf tarafa toplayalım: x + y = (2a + 4b) + (-3a + 2b)√7.\n3) a, b ve x + y birer tam sayı olduğu için irrasyonel olan √7'li terimin katsayısı 0 olmalıdır: -3a + 2b = 0 => 3a = 2b.\n4) a ve b tam sayı olduğundan k bir tam sayı olmak üzere a = 2k ve b = 3k yazabiliriz.\n5) Bulduğumuz değerleri x + y = 2a + 4b ifadesinde yerine koyalım: x + y = 2(2k) + 4(3k) = 4k + 12k = 16k.\n6) x + y pozitif bir tam sayı olduğundan k ≥ 1 olmalıdır. En küçük değer için k = 1 alınır ve x + y = 16 bulunur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_09_3d_070",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Zor",
+    "soru": "√(√x + 4) - √x = -2 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "5",
+      "9",
+      "16",
+      "25"
+    ],
+    "cevap": "25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denklemi √(√x + 4) = √x - 2 biçiminde düzenleyelim.\n2) √x = t (t ≥ 0) dönüşümü yapalım. Karekökün sonucu negatif olamayacağı için t - 2 ≥ 0, yani t ≥ 2 olmalıdır.\n3) Denklem √(t + 4) = t - 2 olur. Her iki tarafın karesini alalım: t + 4 = (t - 2)² = t² - 4t + 4.\n4) Terimleri bir tarafa toplarsak t² - 5t = 0 => t(t - 5) = 0 bulunur.\n5) t ≥ 2 koşulu nedeniyle t = 0 elenir ve t = 5 alınır.\n6) √x = 5 olduğuna göre her iki tarafın karesini alırsak x = 25 bulunur. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "mat_09_orj_001",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "√((-2)²) + ∛(-27) - ⁴√16 işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-3",
+      "2",
+      "0",
+      "1",
+      "5"
+    ],
+    "cevap": "-3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çift dereceli kökten negatif sayının karesi mutlak değer içinde çıkar: √((-2)²) = |-2| = 2.\n2) Tek dereceli küpkökte negatif sayı doğrudan kök dışına çıkar: ∛(-27) = ∛((-3)³) = -3.\n3) Dördüncü dereceden kök: ⁴√16 = ⁴√(2⁴) = 2.\n4) Değerleri yerine yazalım: 2 + (-3) - 2 = -3.\nDoğru cevap: -3."
+  },
+  {
+    "id": "mat_09_orj_002",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "√48 sayısı aşağıdakilerden hangisi ile çarpılırsa sonuç rasyonel sayı olur?",
+    "gorsel": null,
+    "siklar": [
+      "√2",
+      "√3",
+      "√6",
+      "√18",
+      "√24"
+    ],
+    "cevap": "√3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) √48 sayısını a√b biçiminde yazalım: √48 = √(16 · 3) = 4√3.\n2) Bir köklü sayının rasyonel sayı olması için kök içindeki irrasyonel kısım olan √3 ile çarpılması gerekir.\n3) Şıkları inceleyelim: (4√3) · √3 = 4 · 3 = 12 (rasyonel sayı).\n4) Diğer şıklardaki √2, √6, √18 = 3√2, √24 = 2√6 sayılarıyla çarpıldığında kök içinde sırasıyla √6, √18, √6, √18 gibi irrasyonel ifadeler kalır.\nDoğru cevap: √3."
+  },
+  {
+    "id": "mat_09_orj_003",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "√(2/5) · √20 işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "√10",
+      "√8",
+      "√6",
+      "2",
+      "√2"
+    ],
+    "cevap": "√8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Dereceleri aynı olan kareköklü sayılar tek kök içinde çarpılabilir: √(2/5) · √20 = √((2/5) · 20).\n2) Kök içindeki işlemi yapalım: (2 · 20)/5 = 40/5 = 8.\n3) Sonuç: √8.\nDoğru cevap: √8."
+  },
+  {
+    "id": "mat_09_orj_004",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "∛25 = 125ˣ olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/9",
+      "2/3",
+      "3/2",
+      "2/9",
+      "1/3"
+    ],
+    "cevap": "2/9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitliğin iki tarafını da 5 tabanında üslü sayı olarak yazalım.\n2) Sol taraf: ∛25 = ∛(5²) = 5^(2/3).\n3) Sağ taraf: 125ˣ = (5³)ˣ = 5^(3x).\n4) Tabanlar eşit olduğu için üsler eşitlenir: 2/3 = 3x.\n5) Her iki tarafı 3'e bölersek x = 2/9 bulunur.\nDoğru cevap: 2/9."
+  },
+  {
+    "id": "mat_09_orj_005",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(√0,16 + √1,44) / √0,64 işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3/2",
+      "2",
+      "5/2",
+      "3",
+      "7/2"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ondalıklı sayıları kesir olarak yazıp karekök dışına çıkaralım:\n   - √0,16 = √(16/100) = 4/10 = 0,4\n   - √1,44 = √(144/100) = 12/10 = 1,2\n   - √0,64 = √(64/100) = 8/10 = 0,8\n2) İşlemi yerine yazalım: (0,4 + 1,2) / 0,8 = 1,6 / 0,8 = 2.\nDoğru cevap: 2."
+  },
+  {
+    "id": "mat_09_orj_006",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "√(∛4) = 2ˣ olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/3",
+      "1/6",
+      "2/3",
+      "3/2",
+      "4/3"
+    ],
+    "cevap": "1/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İç içe köklerde kök dereceleri çarpılır: √(∛4) = ^(2·3)√4 = ⁶√4.\n2) 4 sayısını 2² olarak yazalım: ⁶√(2²) = 2^(2/6) = 2^(1/3).\n3) 2^(1/3) = 2ˣ eşitliğinden x = 1/3 bulunur.\nDoğru cevap: 1/3."
+  },
+  {
+    "id": "mat_09_orj_007",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "2/(√5 - 1) - 2/(√5 + 1) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-1",
+      "-2√5",
+      "-2",
+      "1",
+      "2√5"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaları eşlenikleri ile çarpalım (veya doğrudan payda eşitleyelim):\n   - İlk kesri (√5 + 1) ile, ikinci kesri (√5 - 1) ile genişletelim.\n2) Ortak payda: (√5 - 1) · (√5 + 1) = (√5)² - 1² = 5 - 1 = 4.\n3) Pay kısmı: 2 · (√5 + 1) - 2 · (√5 - 1) = 2√5 + 2 - 2√5 + 2 = 4.\n4) Sonuç: 4 / 4 = 1.\nDoğru cevap: 1."
+  },
+  {
+    "id": "mat_09_orj_008",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "x > 0 olmak üzere, √x = a olduğuna göre, √(25x) + √(36x) - √(4x) işleminin sonucu aşağıdakilerden hangisine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "3a",
+      "5a",
+      "6a",
+      "7a",
+      "9a"
+    ],
+    "cevap": "9a",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x > 0 olduğundan tam kare çarpanları kök dışına çıkarabiliriz:\n   - √(25x) = √25 · √x = 5√x\n   - √(36x) = √36 · √x = 6√x\n   - √(4x) = √4 · √x = 2√x\n2) Verilen √x = a değerini yerine yazalım:\n   5a + 6a - 2a = 9a.\nDoğru cevap: 9a."
+  },
+  {
+    "id": "mat_09_orj_009",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "a > 0 > b olmak üzere, √((a - b)²) - ∛((-b)³) + ⁴√(a⁴) işleminin sonucu aşağıdakilerden hangisine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "-2b",
+      "0",
+      "-2a",
+      "2a - 2b",
+      "2a"
+    ],
+    "cevap": "2a",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitsizliğe göre a > 0 ve b < 0'dır.\n2) İlk terim çift dereceli kök olduğundan mutlak değerle çıkar: √((a - b)²) = |a - b|. a > b olduğu için a - b > 0'dır, yani |a - b| = a - b.\n3) İkinci terim tek dereceli kök olduğundan doğrudan çıkar: ∛((-b)³) = -b.\n4) Üçüncü terim çift dereceli kök olduğundan mutlak değerle çıkar: ⁴√(a⁴) = |a|. a > 0 olduğu için |a| = a.\n5) İşlemi birleştirelim: (a - b) - (-b) + a = a - b + b + a = 2a.\nDoğru cevap: 2a."
+  },
+  {
+    "id": "mat_09_orj_010",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "∛(3 + √x) = 2 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "21",
+      "25",
+      "36",
+      "64"
+    ],
+    "cevap": "25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Küpkökten kurtulmak için eşitliğin her iki tarafının küpünü alalım:\n   (∛(3 + √x))³ = 2³\n   3 + √x = 8\n2) √x = 8 - 3 = 5.\n3) Her iki tarafın karesini alalım: x = 5² = 25.\nDoğru cevap: 25."
+  },
+  {
+    "id": "mat_09_orj_011",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "(12^(1/2) · √18) / 6^(1/2) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "6",
+      "2√6",
+      "3√3",
+      "12"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1/2. kuvvet karekök anlamına gelir: 12^(1/2) = √12 ve 6^(1/2) = √6.\n2) İfadeyi tek karekök içinde birleştirelim: (√12 · √18) / √6 = √((12 · 18) / 6).\n3) Sadeleştirme yapalım: 12 / 6 = 2.\n4) Kök içi: 2 · 18 = 36.\n5) √36 = 6.\nDoğru cevap: 6."
+  },
+  {
+    "id": "mat_09_orj_012",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "√(2√(2√2)) / ⁸√8 işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "∛4",
+      "√2",
+      "⁸√2",
+      "1",
+      "∛2"
+    ],
+    "cevap": "√2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Pay kısmındaki iç içe kökleri üslü ifade olarak açalım (en içten dışa):\n   - En içteki: 2 · √2 = 2¹ · 2^(1/2) = 2^(3/2).\n   - İkinci kök: √(2^(3/2)) = 2^(3/4).\n   - En dıştaki 2 ile çarpalım: 2 · 2^(3/4) = 2^(7/4).\n   - En dıştaki kök: √(2^(7/4)) = 2^(7/8).\n2) Paydayı üslü yazalım: ⁸√8 = ⁸√(2³) = 2^(3/8).\n3) Bölme işlemini yapalım: 2^(7/8) / 2^(3/8) = 2^(7/8 - 3/8) = 2^(4/8) = 2^(1/2) = √2.\nDoğru cevap: √2."
+  },
+  {
+    "id": "mat_09_orj_013",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "m = ∛3, n = ⁴√5 ve p = √2 olduğuna göre m, n ve p'nin doğru sıralanışı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "p < n < m",
+      "n < p < m",
+      "m < n < p",
+      "p < m < n",
+      "n < m < p"
+    ],
+    "cevap": "p < m < n",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sıralama yapabilmek için kök derecelerini eşitleyelim. 3, 4 ve 2'nin en küçük ortak katı 12'dir.\n2) Kök derecelerini 12 yapalım:\n   - m = ∛3 = ^(3·4)√(3⁴) = ¹²√81\n   - n = ⁴√5 = ^(4·3)√(5³) = ¹²√125\n   - p = √2 = ^(2·6)√(2⁶) = ¹²√64\n3) Kök içindeki pozitif sayıları sıralayalım: 64 < 81 < 125.\n4) Dolayısıyla doğru sıralama: p < m < n.\nDoğru cevap: p < m < n."
+  },
+  {
+    "id": "mat_09_orj_014",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(∛12 · ∛18) / 3 işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "∛3",
+      "∛2",
+      "2",
+      "3",
+      "∛6"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaki aynı dereceli küpkökleri tek kök içinde çarpalım: ∛12 · ∛18 = ∛(12 · 18) = ∛216.\n2) 216 = 6³ olduğundan ∛216 = 6 olur.\n3) Paydaya bölelim: 6 / 3 = 2.\nDoğru cevap: 2."
+  },
+  {
+    "id": "mat_09_orj_015",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "√(x - 6) + √(6 - x) + 4x = A\nA bir gerçel sayı olduğuna göre, √(A + 1) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "√10",
+      "2√3",
+      "4",
+      "2√6",
+      "5"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Karekök (çift dereceli kök) içindeki ifadelerin gerçel sayı olabilmesi için kök içleri negatif olmamalıdır.\n2) Bu nedenle x - 6 ≥ 0 ve 6 - x ≥ 0 olmalıdır. Buradan x ≥ 6 ve x ≤ 6 elde edilir, yani x = 6 olur.\n3) x = 6 değerini eşitlikte yerine yazalım: √(6 - 6) + √(6 - 6) + 4 · 6 = A ⇒ 0 + 0 + 24 = A ⇒ A = 24 bulunur.\n4) İstenen ifade: √(A + 1) = √(24 + 1) = √25 = 5 olur.\nDoğru cevap: 5"
+  },
+  {
+    "id": "mat_09_orj_016",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "(√0,4 + √1,6) / √2,5 işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4/5",
+      "6/5",
+      "8/5",
+      "2",
+      "2 1/5"
+    ],
+    "cevap": "6/5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ondalık sayıları kesir olarak yazalım: 0,4 = 4/10, 1,6 = 16/10 ve 2,5 = 25/10.\n2) Kareköklerini alalım:\n   • √0,4 = √(4/10) = 2/√10\n   • √1,6 = √(16/10) = 4/√10\n   • √2,5 = √(25/10) = 5/√10\n3) İfadeyi yerine koyup hesaplayalım:\n   (2/√10 + 4/√10) / (5/√10) = (6/√10) / (5/√10) = 6/5 bulunur.\nDoğru cevap: 6/5"
+  },
+  {
+    "id": "mat_09_orj_017",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "I. (√15 / √3) : √5\nII. √(6/7) : (√24 / √14)\nIII. (√108 - √48) - √12\nYukarıdaki ifadelerden hangilerinin sonucu doğal sayıdır?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+    ],
+    "cevap": "I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. ifadeyi hesaplayalım: (√15 / √3) : √5 = √(15/3) : √5 = √5 : √5 = 1. 1 bir doğal sayıdır.\n2) II. ifadeyi hesaplayalım: √(6/7) : (√24 / √14) = √(6/7) · (√14 / √24) = √((6 · 14) / (7 · 24)) = √(2/4) = √(1/2) = 1/√2. Bu sayı bir doğal sayı değildir.\n3) III. ifadeyi hesaplayalım: √108 = √(36 · 3) = 6√3, √48 = √(16 · 3) = 4√3 ve √12 = √(4 · 3) = 2√3 olur.\n   Buna göre (6√3 - 4√3) - 2√3 = 2√3 - 2√3 = 0 bulunur. 0 bir doğal sayıdır.\n4) Dolayısıyla I ve III numaralı ifadelerin sonucu doğal sayıdır.\nDoğru cevap: I ve III"
+  },
+  {
+    "id": "mat_09_orj_018",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "(⁶√2 · ³√2 · √2) / 2 işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/2",
+      "1",
+      "⁶√2",
+      "⁶√4",
+      "2·⁶√2"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kök derecelerini 6'da eşitleyelim:\n   • ⁶√2\n   • ³√2 = ⁶√(2²) = ⁶√4\n   • √2 = ⁶√(2³) = ⁶√8\n2) Paydaki ifadeleri çarpalım:\n   ⁶√2 · ⁶√4 · ⁶√8 = ⁶√(2 · 4 · 8) = ⁶√64 = ⁶√(2⁶) = 2\n3) Sonucu paydadaki 2'ye bölelim: 2 / 2 = 1 bulunur.\nDoğru cevap: 1"
+  },
+  {
+    "id": "mat_09_orj_019",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Kolay",
+    "soru": "∛0,008 + ⁴√0,0016 işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/10",
+      "1/5",
+      "2/5",
+      "4/5",
+      "1"
+    ],
+    "cevap": "2/5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ondalık sayıları kesir olarak yazalım: 0,008 = 8/1000 = 2³/10³ ve 0,0016 = 16/10000 = 2⁴/10⁴.\n2) Kök dışına çıkaralım:\n   • ∛0,008 = ∛(2³/10³) = 2/10 = 1/5\n   • ⁴√0,0016 = ⁴√(2⁴/10⁴) = 2/10 = 1/5\n3) İki değeri toplayalım: 1/5 + 1/5 = 2/5 bulunur.\nDoğru cevap: 2/5"
+  },
+  {
+    "id": "mat_09_orj_020",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "√2 = x ve √3 = y olduğuna göre, √0,18 sayısının x ve y cinsinden değeri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "x²y²/5",
+      "xy²/10",
+      "x³y/5",
+      "xy/10",
+      "x²y³/10"
+    ],
+    "cevap": "xy²/10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) √0,18 ifadesini kesirli yazalım: √0,18 = √(18/100) = √18 / √100 = √18 / 10.\n2) 18 sayısını asal çarpanlarına ayıralım: 18 = 2 · 3².\n3) Buna göre √18 = √2 · √(3²) = √2 · (√3)² olur.\n4) Verilen √2 = x ve √3 = y değerlerini yerine yazalım: √18 = x · y².\n5) İstenen değer: xy²/10 bulunur.\nDoğru cevap: xy²/10"
+  },
+  {
+    "id": "mat_09_orj_021",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "∛(3ˣ⁺¹) = ⁵√(9ˣ⁻¹)\nolduğuna göre, x ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-4",
+      "-2",
+      "4",
+      "7",
+      "11"
+    ],
+    "cevap": "11",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 9 sayısını 3² olarak yazalım: 9ˣ⁻¹ = (3²)ˣ⁻¹ = 3²ˣ⁻².\n2) Köklerden kurtulmak için eşitliğin her iki tarafının 15. kuvvetini alalım:\n   (∛(3ˣ⁺¹))¹⁵ = (⁵√(3²ˣ⁻²))¹⁵\n   (3ˣ⁺¹)⁵ = (3²ˣ⁻²)³\n3) Üsleri çarpalım:\n   3⁵ˣ⁺⁵ = 3⁶ˣ⁻⁶\n4) Tabanlar eşit (ve 1'den farklı) olduğu için üsler de eşit olmalıdır:\n   5x + 5 = 6x - 6\n   5 + 6 = 6x - 5x ⇒ x = 11 bulunur.\nDoğru cevap: 11"
+  },
+  {
+    "id": "mat_09_orj_022",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "√(7 - |x + 1|) gerçel sayı olduğuna göre, x ifadesinin değeri hangi aralıktadır?",
+    "gorsel": null,
+    "siklar": [
+      "(-5, 3)",
+      "[-5, 7]",
+      "[-8, 6]",
+      "[-9, 7]",
+      "[-4, 8]"
+    ],
+    "cevap": "[-8, 6]",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Karekök (çift dereceli kök) içindeki ifadenin gerçel sayı belirtmesi için kök içi 0'dan büyük veya 0'a eşit olmalıdır:\n   7 - |x + 1| ≥ 0\n2) Mutlak değerli ifadeyi yalnız bırakalım:\n   |x + 1| ≤ 7\n3) Mutlak değer eşitsizliğini açalım:\n   -7 ≤ x + 1 ≤ 7\n4) Her taraftan 1 çıkaralım:\n   -7 - 1 ≤ x ≤ 7 - 1\n   -8 ≤ x ≤ 6\n5) Bu aralık [-8, 6] kapalı aralığıdır.\nDoğru cevap: [-8, 6]"
+  },
+  {
+    "id": "mat_09_orj_023",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "√720 metre uzunluğundaki bir çubuğun yarısı, her biri 2√5 metre uzunluğunda olacak şekilde kaç tane parçaya ayrılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çubuğun toplam uzunluğu √720 metredir. 720 = 144 · 5 olduğu için √720 = √(144 · 5) = 12√5 metre olur.\n2) Çubuğun yarısının uzunluğu: (12√5) / 2 = 6√5 metredir.\n3) Bu yarım parça, her biri 2√5 metre uzunluğunda eş parçalara ayrılacağından parça sayısı: (6√5) / (2√5) = 3 bulunur.\n4) Doğru cevap B seçeneğidir (3)."
+  },
+  {
+    "id": "mat_09_orj_024",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "27ˣ = m² olduğuna göre, 9ˣ ifadesinin m türünden eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "m³√m",
+      "m√m",
+      "m∛m",
+      "m²∛m",
+      "m³∛m"
+    ],
+    "cevap": "m∛m",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitlikte 27 = 3³ olduğundan 27ˣ = (3³)ˣ = 3^(3x) = m² yazabiliriz.\n2) Her iki tarafın (1/3). kuvvetini (küpkökünü) alırsak: 3ˣ = m^(2/3) elde edilir.\n3) İstenen ifade 9ˣ = (3²)ˣ = (3ˣ)² dir. Bulduğumuz 3ˣ değerini yerine yazalım: (m^(2/3))² = m^(4/3).\n4) m^(4/3) = m^(1 + 1/3) = m · m^(1/3) = m∛m olur.\n5) Doğru cevap C seçeneğidir (m∛m)."
+  },
+  {
+    "id": "mat_09_orj_025",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "I. (-2)^(3/4)\nII. (-8)^(2/3)\nIII. (-9)^(3/2)\nifadelerinden hangileri bir gerçel sayıdır?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I ve III"
+    ],
+    "cevap": "Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. ifade: (-2)^(3/4) = ⁴√((-2)³) = ⁴√(-8). Kök derecesi çift (4) ve kök içi negatif (-8) olduğu için bu ifade bir gerçel sayı değildir.\n2) II. ifade: (-8)^(2/3) = ³√((-8)²) = ³√64 = 4 (veya (³√(-8))² = (-2)² = 4). Kök derecesi tek (3) olduğu için bu ifade bir gerçel sayıdır.\n3) III. ifade: (-9)^(3/2) = √((-9)³) = √(-729). Kök derecesi çift (2) ve kök içi negatif (-729) olduğu için bu ifade bir gerçel sayı değildir.\n4) Dolayısıyla yalnızca II bir gerçel sayıdır. Doğru cevap B seçeneğidir (Yalnız II)."
+  },
+  {
+    "id": "mat_09_orj_026",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir öğrenci köklü sayılarda toplama işlemini √A + √B = √(A + B) şeklinde yanlış öğreniyor. Öğrenci, öğrenmiş olduğu bu yanlış bilgiyi kullanarak\n√1 + √2 + √3 + ...... + √m\nyukarıdaki işlemin sonucunu 3√5 olarak buluyor.\nBuna göre, √m değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "√5",
+      "3",
+      "2√3",
+      "4",
+      "2√5"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Öğrencinin kullandığı yanlış kurala göre tüm köklerin içindeki sayılar tek bir karekök içinde toplanır:\n√1 + √2 + √3 + ... + √m = √(1 + 2 + 3 + ... + m)\n2) 1'den m'ye kadar olan ardışık doğal sayıların toplamı m · (m + 1) / 2 formülü ile bulunur.\n3) Öğrenci sonucu 3√5 = √(9 · 5) = √45 olarak bulduğuna göre:\n√(m · (m + 1) / 2) = √45 olur.\n4) Kök içlerini eşitlersek: m · (m + 1) / 2 = 45 => m · (m + 1) = 90.\n5) Ardışık iki pozitif tam sayının çarpımı 90 olduğundan 9 · 10 = 90 eşitliğinden m = 9 bulunur.\n6) Bizden √m istendiği için √9 = 3 elde edilir. Doğru cevap B seçeneğidir (3)."
+  },
+  {
+    "id": "mat_09_orj_027",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "m ve n birer pozitif gerçel sayıdır.\n25ᵐ = 8ⁿ olduğuna göre, 4^(n/m) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5√5",
+      "5∛5",
+      "√15",
+      "2∛25",
+      "5∛25"
+    ],
+    "cevap": "5∛5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 25 = 5² ve 8 = 2³ olduğundan verilen eşitliği 5^(2m) = 2^(3n) şeklinde yazabiliriz.\n2) Her iki tarafın (1/m). kuvvetini alırsak: 5² = 2^(3n/m), yani (2^(n/m))³ = 25 elde edilir.\n3) Buradan 2^(n/m) = ∛25 bulunur.\n4) İstenen 4^(n/m) ifadesi (2²)^(n/m) = (2^(n/m))² şeklindedir.\n5) Değeri yerine yazarsak: (∛25)² = ∛(25²) = ∛625 = ∛(125 · 5) = 5∛5 elde edilir.\n6) Doğru cevap B seçeneğidir (5∛5)."
+  },
+  {
+    "id": "mat_09_orj_028",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir iplik fabrikası ayakkabı bağcığı yapmak üzere 6√3 metre uzunluğunda ipler üretmiştir. Bu iplerden 30√2 santimetre uzunluğunda bağcıklar oluşturulacaktır.\nBuna göre, 6√3 metre uzunluğundaki bir ipten en fazla kaç tane bağcık yapılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "18",
+      "19",
+      "23",
+      "24",
+      "26"
+    ],
+    "cevap": "24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce birimleri aynı yapalım: 1 metre = 100 santimetre olduğundan 6√3 metre = 600√3 santimetredir.\n2) Bir bağcığın uzunluğu 30√2 santimetre olduğuna göre yapılabilecek maksimum bağcık sayısı, (600√3) / (30√2) oranının tam kısmına eşittir.\n3) Oranı sadeleştirelim: (600√3) / (30√2) = 20 · (√3 / √2) = √(400 · 3 / 2) = √600.\n4) √600 sayısının hangi ardışık iki tam sayı arasında olduğunu bulalım: 24² = 576 ve 25² = 625 olduğundan 24 < √600 < 25 olur.\n5) Dolayısıyla 600√3 cm uzunluğundaki ipten tam olarak en fazla 24 tane bağcık yapılabilir. Doğru cevap D seçeneğidir (24)."
+  },
+  {
+    "id": "mat_09_orj_029",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a pozitif gerçel sayı olmak üzere, Hakan köklü sayılar konusunu yanlış anlayarak ⁿ√a ifadesini a/n şeklinde hesaplamaktadır.\nHakan √(x + 1) ifadesinin değerini gerçek değerinden 60 fazla bulduğuna göre, x değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "80",
+      "99",
+      "120",
+      "143",
+      "161"
+    ],
+    "cevap": "143",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) √(x + 1) ifadesi 2. dereceden köktür (n = 2).\n2) Hakan bu ifadeyi yanlış anlayarak (x + 1)/2 olarak hesaplamıştır.\n3) Yanlış bulduğu değer gerçek değerinden 60 fazla olduğuna göre: (x + 1)/2 - √(x + 1) = 60.\n4) Değişken değiştirelim: √(x + 1) = t (t > 0) dersek x + 1 = t² olur.\n5) Denklem t²/2 - t = 60 haline gelir. Her iki tarafı 2 ile çarpalım: t² - 2t = 120 => t² - 2t - 120 = 0.\n6) Çarpanlarına ayıralım: (t - 12)(t + 10) = 0. t > 0 olduğu için t = 12 bulunur.\n7) √(x + 1) = 12 => x + 1 = 144 => x = 143 elde edilir. Doğru cevap D seçeneğidir (143)."
+  },
+  {
+    "id": "mat_09_orj_030",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "√(3 · ∛5) = √3 · ∛x olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "15",
+      "3√5",
+      "5√3",
+      "√5",
+      "25"
+    ],
+    "cevap": "√5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sol taraftaki iç içe köklü ifadeyi ayıralım: √(3 · ∛5) = √3 · √(∛5) = √3 · ⁶√5.\n2) Verilen eşitlikte yerine yazalım: √3 · ⁶√5 = √3 · ∛x.\n3) Eşitliğin her iki tarafını √3 ile sadeleştirelim: ⁶√5 = ∛x.\n4) Her iki tarafın 6. kuvvetini alırsak: 5 = x².\n5) ∛x = ⁶√5 > 0 olduğundan x pozitif bir sayıdır. Dolayısıyla x = √5 bulunur. Doğru cevap D seçeneğidir (√5)."
+  },
+  {
+    "id": "mat_09_orj_031",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir uzun atlama şampiyonasında yarışmaya katılan atletlerin yarışmaya devam edebilmeleri için elemeyi geçmeleri gerekmektedir. Yarışmacıların elemeyi geçebilmeleri için sıçrayış çizgisinden en az 2√5 birim uzağa atlamaları gerekmektedir.\n\nBu şampiyonaya katılan 8 atletin sıçrayış çizgisinden kaç birim uzaklığa atladıkları aşağıda verilmiştir.\n• 2√3 br\n• 3√2 br\n• 6 br\n• 4√2 br\n• 4 br\n• 3√3 br\n• 5√2 br\n• √17 br\n\nBuna göre, bu 8 atletten kaç tanesi elemeyi geçerek şampiyonaya devam edebilir?",
+    "gorsel": null,
+    "siklar": [
+      "8",
+      "7",
+      "6",
+      "5",
+      "4"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Elemeyi geçebilmek için gereken en az sıçrayış mesafesi 2√5 birimdir. Karşılaştırmayı kolaylaştırmak için bu ifadeyi karekök içine alalım: 2√5 = √(2² · 5) = √20 birim.\n2) 8 atletin atladığı mesafeleri tek tek karekök içine alarak √20 ile karşılaştıralım:\n- 2√3 = √(4 · 3) = √12 < √20 (Elemeyi geçemez)\n- 3√2 = √(9 · 2) = √18 < √20 (Elemeyi geçemez)\n- 6 = √36 ≥ √20 (Elemeyi geçer)\n- 4√2 = √(16 · 2) = √32 ≥ √20 (Elemeyi geçer)\n- 4 = √16 < √20 (Elemeyi geçemez)\n- 3√3 = √(9 · 3) = √27 ≥ √20 (Elemeyi geçer)\n- 5√2 = √(25 · 2) = √50 ≥ √20 (Elemeyi geçer)\n- √17 < √20 (Elemeyi geçemez)\n3) Sonuç olarak 6 br, 4√2 br, 3√3 br ve 5√2 br atlayan toplam 4 atlet elemeyi geçerek şampiyonaya devam edebilir. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "mat_09_orj_032",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıda bir balık türünün farklı boyutlarına verilen adların olduğu tablo verilmiştir.\n\nBalık Boyu (x) | Balık Adı\n15 ≤ x < 18 | Çinekop\n18 ≤ x < 28 | Sarı kanat\n28 ≤ x < 35 | Lüfer\n35 ≤ x < 50 | Kofana\n50 ≤ x | Sırtıkara\n\nBuna göre, bu türde boyu 20√2 cm olan balık adı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Çinekop",
+      "Sarıkanat",
+      "Lüfer",
+      "Kofana",
+      "Sırtıkara"
+    ],
+    "cevap": "Lüfer",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Balığın boyu olan 20√2 cm değerini hangi tam sayı aralığında olduğunu görmek için karekök içine alalım:\nx = 20√2 = √(20² · 2) = √(400 · 2) = √800 cm.\n2) Tablodaki sınır değerlerinin karelerini alarak √800 ile karşılaştıralım:\n- 28² = 784 ⇒ 28 = √784\n- 35² = 1225 ⇒ 35 = √1225\n3) 784 ≤ 800 < 1225 olduğundan √784 ≤ √800 < √1225, yani 28 ≤ 20√2 < 35 olur.\n4) Tabloya göre boyu 28 ≤ x < 35 aralığında olan balığın adı Lüfer'dir. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_09_orj_033",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "Orta",
+    "soru": "Bir kenarı a birim olan karenin alanı 12 birimkare ve bir kenarı b birim olan karenin alanı 48 birimkare olduğuna göre, bir kenarı a + b birim olan karenin alanı kaç birimkaredir?",
+    "gorsel": null,
+    "siklar": [
+      "60",
+      "72",
+      "96",
+      "108",
+      "120"
+    ],
+    "cevap": "108",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir kenarı a birim olan karenin alanı 12 birimkare olduğundan a² = 12 olur. Uzunluk pozitif olduğu için a = √12 = √(4 · 3) = 2√3 birimdir.\n2) Bir kenarı b birim olan karenin alanı 48 birimkare olduğundan b² = 48 olur. Uzunluk pozitif olduğu için b = √48 = √(16 · 3) = 4√3 birimdir.\n3) Buna göre yeni karenin bir kenar uzunluğu:\na + b = 2√3 + 4√3 = 6√3 birim bulunur.\n4) Bir kenarı 6√3 birim olan karenin alanı:\n(6√3)² = 6² · (√3)² = 36 · 3 = 108 birimkare olur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_09_orj_034",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Okul görevlisi √1440 litrelik meyve suyunu okuldaki öğrencilerin bir kısmına artmayacak şekilde dağıtmak için aşağıda hacmi verilen bardaklardan hangisini kullanamaz?\n(Bardaklar tam olarak doldurulacaktır.)",
+    "gorsel": null,
+    "siklar": [
+      "√10 lt",
+      "√40 lt",
+      "3√10 lt",
+      "√30 lt",
+      "4√10 lt"
+    ],
+    "cevap": "√30 lt",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplam meyve suyu miktarını kök dışına çıkararak düzenleyelim:\n√1440 = √(144 · 10) = 12√10 litre.\n2) Meyve suyunun artmayacak şekilde tam dolu bardaklarla dağıtılabilmesi için toplam miktarın bardak hacmine tam bölünmesi (bölümün bir pozitif tam sayı olması) gerekir.\n3) Şıklardaki bardak hacimlerini tek tek deneyelim:\n- A) 12√10 / √10 = 12 (Tam sayı, kullanılabilir)\n- B) √40 = 2√10 ⇒ 12√10 / (2√10) = 6 (Tam sayı, kullanılabilir)\n- C) 12√10 / (3√10) = 4 (Tam sayı, kullanılabilir)\n- D) √30 = √3 · √10 ⇒ 12√10 / (√3 · √10) = 12 / √3 = 4√3 (Tam sayı değil, kullanılamaz)\n- E) 12√10 / (4√10) = 3 (Tam sayı, kullanılabilir)\n4) Bölüm tam sayı çıkmadığı için √30 lt hacmindeki bardak kullanılamaz. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "mat_09_orj_035",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Afet Hanım eni 5 m ve boyu 6 m olan evinin salonuna düzgün bir şekilde dikdörtgen şeklindeki aşağıdaki halılardan hangisini seremez?",
+    "gorsel": null,
+    "siklar": [
+      "2√6 m × √35 m",
+      "4√2 m × √35 m",
+      "2√6 m × 4√2 m",
+      "3√2 m × 2√7 m",
+      "2√5 m × 4√2 m"
+    ],
+    "cevap": "4√2 m × √35 m",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Salonun kenar uzunlukları 5 m = √25 m ve 6 m = √36 m'dir.\n2) Dikdörtgen şeklindeki bir halının bu salona kenarlara paralel (düzgün) biçimde serilebilmesi için kısa kenarının en fazla 5 m (√25 m), uzun kenarının ise en fazla 6 m (√36 m) olması gerekir.\n3) Seçeneklerdeki halı boyutlarını köklü sayı olarak karşılaştıralım:\n- 2√6 m × √35 m → √24 m < √25 m ve √35 m < √36 m (Serilebilir).\n- 4√2 m × √35 m → √32 m > √25 m ve √35 m > √25 m. Bu halının her iki kenarı da 5 m'den büyüktür; dolayısıyla hangi yönde çevrilirse çevrilsin eni 5 m olan salona sığmaz (Serilemez).\n- 2√6 m × 4√2 m → √24 m < √25 m ve √32 m < √36 m (Serilebilir).\n- 3√2 m × 2√7 m → √18 m < √25 m ve √28 m < √36 m (Serilebilir).\n- 2√5 m × 4√2 m → √20 m < √25 m ve √32 m < √36 m (Serilebilir).\n4) Doğru cevap 4√2 m × √35 m (B) seçeneğidir."
+  },
+  {
+    "id": "mat_09_orj_036",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "((3 - √15) · (√5 + √3)) / ((√5 - √2) · (2 + √10)) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-√6/3",
+      "-√10/2",
+      "√6/2",
+      "√10/3",
+      "√6"
+    ],
+    "cevap": "-√6/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Pay kısmındaki 3 - √15 ifadesini ortak çarpan parantezine alalım:\n   3 - √15 = √3 · (√3 - √5) = -√3 · (√5 - √3)\n2) Payı tekrar yazıp iki kare farkı özdeşliğini kullanalım:\n   -√3 · (√5 - √3) · (√5 + √3) = -√3 · (5 - 3) = -2√3\n3) Payda kısmındaki 2 + √10 ifadesini √2 parantezine alalım:\n   2 + √10 = √2 · (√2 + √5) = √2 · (√5 + √2)\n4) Paydayı tekrar yazıp iki kare farkı özdeşliğini kullanalım:\n   (√5 - √2) · √2 · (√5 + √2) = √2 · (5 - 2) = 3√2\n5) Kesri düzenleyip paydayı rasyonel yapalım:\n   (-2√3) / (3√2) = (-2√3 · √2) / (3√2 · √2) = (-2√6) / 6 = -√6/3\n6) Doğru cevap -√6/3 (A) seçeneğidir."
+  },
+  {
+    "id": "mat_09_orj_037",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "x√3 - 2 = x olduğuna göre, x - 1 ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2√3",
+      "√3 - 2",
+      "√3 - 1",
+      "√3",
+      "√3 + 1"
+    ],
+    "cevap": "√3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen denklemde x'li terimleri bir tarafta toplayalım:\n   x√3 - 2 = x\n   x√3 - x = 2\n2) Sol tarafı x ortak parantezine alalım:\n   x · (√3 - 1) = 2\n3) Her iki tarafı (√3 - 1) ile bölelim:\n   x = 2 / (√3 - 1)\n4) Paydayı eşleniği olan (√3 + 1) ile genişletelim:\n   x = (2 · (√3 + 1)) / ((√3 - 1) · (√3 + 1)) = (2 · (√3 + 1)) / (3 - 1) = (2 · (√3 + 1)) / 2 = √3 + 1\n5) Soruda istenen x - 1 değerini hesaplayalım:\n   x - 1 = (√3 + 1) - 1 = √3\n6) Doğru cevap √3 (D) seçeneğidir."
+  },
+  {
+    "id": "mat_09_orj_038",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Yukarıda dikdörtgen şeklinde bir masa ve masanın yanında ince çubuklar verilmiştir. Dikdörtgen masanın kenar uzunlukları 3 birim ve 4 birimdir. I, II, III ve IV numaralı çubukların uzunlukları sırasıyla 2√6, 3√3, 2√7 ve 3√5 birimdir.\n\nYukarıdaki çubuklardan hangileri masa yüzeyinin dışına taşmadan tamamı iç kısmında kalabilir?\n(Çubukların kalınlıkları ihmal edilecektir.)",
+    "gorsel": null,
+    "siklar": [
+      "I ve II",
+      "I ve III",
+      "II ve IV",
+      "Yalnız I",
+      "Yalnız III"
+    ],
+    "cevap": "Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Dikdörtgen şeklindeki bir masanın yüzeyinin dışına taşmadan içine yerleştirilebilecek en uzun ince çubuk, dikdörtgenin köşegeni boyunca uzanan çubuktur.\n2) Kenar uzunlukları 3 birim ve 4 birim olan dikdörtgenin köşegen uzunluğu Pisagor bağıntısı ile √(3² + 4²) = √(9 + 16) = √25 = 5 birim olarak bulunur.\n3) Çubukların uzunluklarını √25 ile karşılaştırmak için katsayıları kök içine alalım:\n   - I. çubuk: 2√6 = √(2² · 6) = √24 birim\n   - II. çubuk: 3√3 = √(3² · 3) = √27 birim\n   - III. çubuk: 2√7 = √(2² · 7) = √28 birim\n   - IV. çubuk: 3√5 = √(3² · 5) = √45 birim\n4) Çubuğun masa yüzeyinin dışına taşmaması için uzunluğunun en fazla √25 birim olması gerekir.\n5) Verilen uzunluklar içinde yalnızca √24 < √25 şartını sağlayan I numaralı çubuk masanın iç kısmında kalabilir. Doğru cevap \"Yalnız I\" (D seçeneği) olur."
+  },
+  {
+    "id": "mat_09_orj_039",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "K = (5^(2/3) - 1)/(5⁰ + 5^(1/2) + 5^(1/3) + 5^(1/6)) olduğuna göre, K + 2 ifadesi aşağıdakilerden hangisine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "∛5",
+      "∛5 + 1",
+      "⁶√5 + 1",
+      "⁶√5 - 1",
+      "√5"
+    ],
+    "cevap": "⁶√5 + 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydadaki tüm üslerin paydasını eşitleyelim ve değişken değiştirelim: x = 5^(1/6) = ⁶√5 olsun.\n2) Bu durumda 5^(2/3) = 5^(4/6) = x⁴, 5⁰ = 1, 5^(1/2) = 5^(3/6) = x³, 5^(1/3) = 5^(2/6) = x² ve 5^(1/6) = x olur.\n3) İfade K = (x⁴ - 1)/(1 + x³ + x² + x) şekline dönüşür.\n4) Payı iki kare farkıyla çarpanlarına ayıralım: x⁴ - 1 = (x² - 1)(x² + 1) = (x - 1)(x + 1)(x² + 1).\n5) Paydayı gruplandırarak çarpanlarına ayıralım: x³ + x² + x + 1 = x²(x + 1) + (x + 1) = (x + 1)(x² + 1).\n6) Pay ve paydadaki (x + 1)(x² + 1) çarpanlarını sadeleştirelim (x > 0 olduğundan sıfır değildir): K = x - 1 = ⁶√5 - 1 bulunur.\n7) Bizden K + 2 istendiği için K + 2 = (⁶√5 - 1) + 2 = ⁶√5 + 1 elde edilir (Doğru cevap: C)."
+  },
+  {
+    "id": "mat_09_orj_040",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "(√8 + √32)/√m ifadesi bir tamsayı olduğuna göre, m'nin alabileceği tamsayı değerlerinin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "50",
+      "60",
+      "80",
+      "90",
+      "100"
+    ],
+    "cevap": "100",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaki köklü ifadeleri düzenleyelim: √8 = √(4 · 2) = 2√2 ve √32 = √(16 · 2) = 4√2 olur.\n2) Payı toplayalım: √8 + √32 = 2√2 + 4√2 = 6√2.\n3) İfade (6√2)/√m = √(72/m) haline gelir.\n4) Bu ifadenin bir tamsayı olabilmesi için paydadaki √m'nin tanımlı ve sıfırdan farklı olması gerekir; dolayısıyla m > 0 olmalıdır. Ayrıca (6√2)/√m = k (k pozitif bir tamsayı) dersek her iki tarafın karesini aldığımızda 72/m = k², yani m · k² = 72 elde edilir.\n5) 72 = 2³ · 3² sayısını bölen pozitif k² tam kare ifadeleri şunlardır:\n   - k = 1 için k² = 1 ⇒ m = 72/1 = 72\n   - k = 2 için k² = 4 ⇒ m = 72/4 = 18\n   - k = 3 için k² = 9 ⇒ m = 72/9 = 8\n   - k = 6 için k² = 36 ⇒ m = 72/36 = 2\n6) m'nin alabileceği tamsayı değerlerinin toplamı: 72 + 18 + 8 + 2 = 100 bulunur (Doğru cevap: E)."
+  },
+  {
+    "id": "mat_09_orj_041",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a³ · b = 48 ve a · b² = 36 olmak üzere, √(a · ∛b) · ∛(b · √a) işleminin sonucu aşağıdakilerden hangisine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "√6",
+      "√12",
+      "√18",
+      "√30",
+      "√48"
+    ],
+    "cevap": "√12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitliklerde a · b² = 36 > 0 ve b² > 0 olduğundan a > 0; a³ · b = 48 > 0 olduğundan b > 0 olur.\n2) İç içe kökleri üslü ifade olarak yazalım:\n   - √(a · ∛b) = (a · b^(1/3))^(1/2) = a^(1/2) · b^(1/6)\n   - ∛(b · √a) = (b · a^(1/2))^(1/3) = b^(1/3) · a^(1/6)\n3) İki ifadeyi çarpalım ve aynı tabanlı terimlerin üslerini toplayalım:\n   a^(1/2 + 1/6) · b^(1/6 + 1/3) = a^(4/6) · b^(3/6) = (a⁴ · b³)^(1/6).\n4) Verilen a³ · b = 48 ve a · b² = 36 eşitliklerini taraf tarafa çarpalım:\n   (a³ · b) · (a · b²) = a⁴ · b³ = 48 · 36.\n5) Sayıları asal çarpanlarına ayıralım: 48 = 2⁴ · 3 ve 36 = 2² · 3² olduğundan 48 · 36 = 2⁶ · 3³ bulunur.\n6) Elde ettiğimiz değeri 6. dereceden kök içine yazalım:\n   (a⁴ · b³)^(1/6) = (2⁶ · 3³)^(1/6) = 2^(6/6) · 3^(3/6) = 2 · 3^(1/2) = 2√3 = √(2² · 3) = √12 bulunur (Doğru cevap: B)."
+  },
+  {
+    "id": "mat_09_orj_042",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "m ve n pozitif tamsayılardır.\n√45 + √m = √n\nm < 60 olduğuna göre, m'nin alabileceği değerler toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "90",
+      "80",
+      "70",
+      "65",
+      "60"
+    ],
+    "cevap": "70",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) √45 ifadesini a√b şeklinde yazalım: √45 = √(9 · 5) = 3√5.\n2) Denklem 3√5 + √m = √n hâline gelir. m ve n pozitif tam sayılar olduğu için √m ve √n ifadeleri √5 ile aynı köklü türe (k√5) sahip olmalıdır.\n3) Bunu doğrulamak için iki tarafın karesini alırsak: 45 + m + 2√(45m) = n ⇒ 45 + m + 6√(5m) = n olur. m ve n tam sayı olduğundan √(5m) ifadesi bir tam sayı olmalıdır; dolayısıyla m = 5k² (k pozitif tam sayı) biçimindedir.\n4) Bu durumda √m = k√5 ve √n = (k + 3)√5 ⇒ n = 5(k + 3)² olur.\n5) m < 60 şartını kullanalım: 5k² < 60 ⇒ k² < 12.\n6) k pozitif tam sayı olduğundan k ∈ {1, 2, 3} değerlerini alabilir:\n   - k = 1 için m = 5 · 1² = 5 (n = 80)\n   - k = 2 için m = 5 · 2² = 20 (n = 125)\n   - k = 3 için m = 5 · 3² = 45 (n = 180)\n7) m'nin alabileceği değerler toplamı: 5 + 20 + 45 = 70 olur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_09_orj_043",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a pozitif tam sayı olmak üzere;\n\n1, 2, 3, 4, ..., a, a+1, ... sayılarına \"ardışık tam sayılar\" √a, 2√a, 3√a, 4√a, ... şeklinde yazılabilen sayılara \"kökardışık sayılar\" denir.\n\nBuna göre,\nI. √75 ile √108 sayıları kökardışık iki sayı şeklinde yazılabilir.\nII. 6√5 ile 2√80 sayıları kökardışık iki sayı şeklinde yazılabilir.\nIII. √32 ile √x sayıları kökardışık iki sayı şeklinde yazılabilir ise x'in alabileceği değerler toplamı 68'dir.\n\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanıma göre, bir a pozitif tam sayısı için kökardışık sayılar dizisi √a, 2√a, 3√a, 4√a, ... şeklindedir. İki sayının kökardışık iki sayı olabilmesi için aynı a pozitif tam sayısı için k√a ve (k + 1)√a biçiminde yazılabilmeleri gerekir.\n2) I. öncülü inceleyelim:\n   √75 = √(25 · 3) = 5√3 ve √108 = √(36 · 3) = 6√3.\n   a = 3 pozitif tam sayısı için bu sayılar 5√3 ve 6√3 olarak ardışık terimlerdir. Dolayısıyla I doğrudur.\n3) II. öncülü inceleyelim:\n   6√5 ve 2√80 = 2 · √(16 · 5) = 8√5.\n   Her iki terimi 2√5 = √20 cinsinden yazarsak: 6√5 = 3 · (2√5) = 3√20 ve 8√5 = 4 · (2√5) = 4√20 olur.\n   a = 20 pozitif tam sayısı için bu sayılar 3√20 ve 4√20 olarak kökardışık iki sayıdır. Dolayısıyla II doğrudur.\n4) III. öncülü inceleyelim:\n   √32 = 4√2 = 2√8 = 1√32 biçimlerinde yazılabilir:\n   - a = 2 için √32 = 4√2 olduğundan kökardışık komşuları 3√2 = √18 ve 5√2 = √50 olur (x = 18 veya x = 50).\n   - a = 8 için √32 = 2√8 olduğundan kökardışık komşuları 1√8 = √8 ve 3√8 = √72 olur (x = 8 veya x = 72).\n   - a = 32 için √32 = 1√32 olduğundan kökardışık komşusu 2√32 = √128 olur (x = 128).\n   x'in alabileceği değerler toplamı 8 + 18 + 50 + 72 + 128 = 276 ≠ 68 olduğundan III yanlıştır.\n5) Yalnızca I ve II doğrudur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_09_orj_044",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "9. Köklü Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "abc üç basamaklı sayısında her rakamın yerine bu rakamın karekökünden büyük olan en küçük doğal sayı yazılarak kodlama işlemi yapılıyor.\n\nÖrneğin\n• 36 sayısının kodu, √3 → 2 ve √6 → 3 olduğundan 23'tür.\n• 573 sayısının kodu ise 332'dir.\n\nBuna göre, 3ab üç basamaklı sayısının kodu 223 olacak şekilde kaç farklı 3ab sayısı yazılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "12",
+      "14",
+      "15",
+      "16",
+      "18"
+    ],
+    "cevap": "15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kodlama kuralına göre bir d rakamının kodu, √d değerinden büyük olan en küçük doğal sayıdır.\n2) 3ab üç basamaklı sayısının kodunun 223 olması için:\n   - Yüzler basamağı 3: √3 ≈ 1,73 olduğundan √3'ten büyük en küçük doğal sayı 2'dir (ilk basamağın kodu 2 olarak sağlanır).\n   - Onlar basamağı a: Kodu 2 olmalıdır. Bir rakamın karekökünden büyük en küçük doğal sayının 2 olması için 1 ≤ √a < 2 olmalıdır (√0 = 0 olduğundan 0'ın kodu 1'dir; √4 = 2 olduğundan 4'ün kodu 3'tür). Bu eşitsizliği sağlayan rakamlar: 1 ≤ a < 4 ⇒ a ∈ {1, 2, 3} olmak üzere 3 farklı değer vardır.\n   - Birler basamağı b: Kodu 3 olmalıdır. Bunun için 2 ≤ √b < 3 olmalıdır (√9 = 3 olduğundan 9'un kodu 4'tür). Bu eşitsizliği sağlayan rakamlar: 4 ≤ b < 9 ⇒ b ∈ {4, 5, 6, 7, 8} olmak üzere 5 farklı değer vardır.\n3) Rakamların farklı olması şartı verilmediğinden, yazılabilecek farklı 3ab üç basamaklı sayılarının sayısı: 3 · 5 = 15 olur. Doğru cevap C seçeneğidir."
+  }
+]

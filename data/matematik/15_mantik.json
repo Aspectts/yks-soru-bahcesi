@@ -1,0 +1,767 @@
+[
+  {
+    "id": "mat_15_3d_001",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Kolay",
+    "soru": "I. 3 + 5 < 1\nII. –3 sayısının 2 sayısına uzaklığı 5 birimdir.\nIII. Bu çocuk, çok güzel.\n\nifadelerinden hangileri önermedir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Doğru ya da yanlış kesin bir hüküm bildiren ifadelere önerme denir.\n2) I. ifade (3 + 5 < 1 → 8 < 1) yanlış fakat kesin bir hüküm bildirdiği için önermedir (doğruluk değeri 0).\n3) II. ifade (|2 – (–3)| = 5) doğru ve kesin bir hüküm bildirdiği için önermedir (doğruluk değeri 1).\n4) III. ifade (\"Bu çocuk, çok güzel.\") kişiden kişiye değişen öznel bir yargı olduğundan önerme değildir.\n5) Dolayısıyla I ve II önermedir."
+  },
+  {
+    "id": "mat_15_3d_002",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Kolay",
+    "soru": "(x = 2) ⇒ (x² = 4)\n\nönermesinin karşıt tersi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (x = 2) ⇒ (x² ≠ 4)",
+      "B) (x ≠ 2) ⇒ (x² = 4)",
+      "C) (x ≠ 2) ⇒ (x² ≠ 4)",
+      "D) (x² ≠ 4) ⇒ (x ≠ 2)",
+      "E) (x² = 4) ⇒ (x = 2)"
+    ],
+    "cevap": "D) (x² ≠ 4) ⇒ (x ≠ 2)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) p ⇒ q koşullu önermesinin karşıt tersi q' ⇒ p' önermesidir.\n2) Burada p: (x = 2) ve q: (x² = 4) şeklindedir.\n3) Değillerini alalım: p': (x ≠ 2) ve q': (x² ≠ 4).\n4) Bu durumda karşıt tersi (x² ≠ 4) ⇒ (x ≠ 2) olur."
+  },
+  {
+    "id": "mat_15_3d_003",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Kolay",
+    "soru": "I. p' ∨ p ≡ 1\nII. p' ∧ p ≡ 0\nIII. p ⇒ p ≡ 1\n\ndenkliklerinin kaç tanesi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. p ile p' daima zıt doğruluk değerleri aldığından biri mutlaka 1'dir; dolayısıyla p' ∨ p ≡ 1 doğrudur.\n2) II. p ile p' den biri mutlaka 0 olacağından p' ∧ p ≡ 0 doğrudur.\n3) III. p ⇒ p ≡ p' ∨ p ≡ 1 olduğundan III. ifade de doğrudur.\n4) Üçü de doğrudur."
+  },
+  {
+    "id": "mat_15_3d_004",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Kolay",
+    "soru": "(p ⊻ p') ⊻ (p' ⊻ 0)\n\nönermesinin en sade hâli aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 0",
+      "C) p",
+      "D) p'",
+      "E) Hiçbiri"
+    ],
+    "cevap": "C) p",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) \"Ya da\" (⊻) bağlacında iki önermenin doğruluk değeri farklıysa sonuç 1, aynıysa sonuç 0 olur.\n2) p ile p' farklı doğruluk değerlerine sahip olduğu için p ⊻ p' ≡ 1'dir.\n3) p' ⊻ 0 ifadesinde p' = 1 ise 1 ⊻ 0 ≡ 1, p' = 0 ise 0 ⊻ 0 ≡ 0 olur; yani p' ⊻ 0 ≡ p' bulunur.\n4) İfade 1 ⊻ p' hâline gelir. 1 ⊻ p' ifadesi p' = 0 iken 1, p' = 1 iken 0 olduğundan (p')' ≡ p'ye denktir."
+  },
+  {
+    "id": "mat_15_3d_005",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Kolay",
+    "soru": "p(x) : \"∀x ∈ ℤ, x + 1 ≤ 0\"\n\nönermesinin olumsuzu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) ∃x ∈ ℤ, x + 1 ≤ 0",
+      "B) ∃x ∈ ℤ, x + 1 > 0",
+      "C) ∃x ∈ ℤ, x + 1 ≥ 0",
+      "D) ∀x ∈ ℤ, x + 1 ≤ 0",
+      "E) ∀x ∈ ℤ, x + 1 > 0"
+    ],
+    "cevap": "B) ∃x ∈ ℤ, x + 1 > 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Evrensel niceleyici ∀'nin değili varlıksal niceleyici ∃'dir.\n2) x + 1 ≤ 0 eşitsizliğinin değili x + 1 > 0 olur.\n3) Dolayısıyla p(x) önermesinin olumsuzu \"∃x ∈ ℤ, x + 1 > 0\"dır."
+  },
+  {
+    "id": "mat_15_3d_006",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "p : \"a ∈ A\"\nq : \"b ∈ B\"\nr : \"c ∈ C\"\n\nönermeleri veriliyor.\nBuna göre,\nA = B ∪ C\neşitliği aşağıdaki bileşik önermelerden hangisine denktir?",
+    "gorsel": null,
+    "siklar": [
+      "A) p ≡ q ∧ r",
+      "B) p ⇒ (q ∨ r)",
+      "C) p ⇒ (q ∧ r)",
+      "D) p ⇔ (q ∨ r)",
+      "E) p ≡ q ∨ r"
+    ],
+    "cevap": "D) p ⇔ (q ∨ r)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki kümenin eşitliği, bir elemanın A'da bulunmasının ancak ve ancak B veya C'de bulunmasına bağlı olması demektir.\n2) Birleşim işlemi (∪) mantıkta \"veya\" (∨) bağlacına, küme eşitliği (=) ise \"ancak ve ancak\" (⇔) iki yönlü koşullu önermesine karşılık gelir.\n3) İstenen ifade bir bileşik önerme olduğundan doğru gösterim p ⇔ (q ∨ r) olur."
+  },
+  {
+    "id": "mat_15_3d_007",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "p, q ve r önermeleri için\n(p ⇒ r) ⇒ q\nönermesinin doğruluk değeri \"0\" dır.\n\nBuna göre,\nI. p ⇒ q\nII. q ⇒ p\nIII. r ⇒ p\nönermelerinden hangileri her zaman doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (p ⇒ r) ⇒ q ≡ 0 ise koşullu önerme gereği (p ⇒ r) ≡ 1 ve q ≡ 0 olmalıdır.\n2) I. p ⇒ q: q ≡ 0 olduğundan p ≡ 1 ve r ≡ 1 seçildiğinde p ⇒ r ≡ 1 sağlanır ama p ⇒ q ≡ 1 ⇒ 0 ≡ 0 olur. Her zaman doğru değildir.\n3) II. q ⇒ p: q ≡ 0 olduğundan 0 ⇒ p ≡ 1'dir. p ne olursa olsun her zaman doğrudur.\n4) III. r ⇒ p: p ≡ 0 ve r ≡ 1 seçildiğinde p ⇒ r ≡ 0 ⇒ 1 ≡ 1 sağlanır ancak r ⇒ p ≡ 1 ⇒ 0 ≡ 0 olur. Her zaman doğru değildir.\n5) Bu nedenle yalnızca II her zaman doğrudur."
+  },
+  {
+    "id": "mat_15_3d_008",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Kolay",
+    "soru": "(p' ∨ 0) ⇒ (p ∧ 1)\n\nbileşik önermesi\nI. p\nII. 1\nIII. p'\nönermelerinden hangilerine her zaman denktir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) p' ∨ 0 ≡ p' olur.\n2) p ∧ 1 ≡ p olur.\n3) Yerine yazarsak: p' ⇒ p ≡ (p')' ∨ p ≡ p ∨ p ≡ p elde edilir.\n4) Dolayısıyla önerme her zaman yalnızca I (p) önermesine denktir."
+  },
+  {
+    "id": "mat_15_3d_009",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Kolay",
+    "soru": "p(x) : \"x ∈ ℕ, –1 ≤ x – 1 < 7\"\n\naçık önermesinin doğruluk kümesinin eleman sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 6",
+      "C) 7",
+      "D) 8",
+      "E) 9"
+    ],
+    "cevap": "D) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) –1 ≤ x – 1 < 7 eşitsizliğinin her tarafına 1 ekleyelim: 0 ≤ x < 8.\n2) x ∈ ℕ (doğal sayılar kümesi 0'dan başlar) koşulunu sağlayan değerler: {0, 1, 2, 3, 4, 5, 6, 7}.\n3) Doğruluk kümesinin eleman sayısı 8'dir."
+  },
+  {
+    "id": "mat_15_3d_010",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Kolay",
+    "soru": "0 ⇔ p' ≡ 1\n1 ⇔ r ≡ 0\n\nolduğuna göre,\nI. p ∨ r\nII. p ∧ r'\nIII. r ⊻ p\nönermelerinden hangilerinin doğruluk değeri \"1\" dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 0 ⇔ p' ≡ 1 olması için iki taraf da aynı olmalıdır; yani p' ≡ 0 ve buradan p ≡ 1 bulunur.\n2) 1 ⇔ r ≡ 0 olması için iki taraf farklı olmalıdır; yani r ≡ 0 bulunur.\n3) Bulduğumuz p ≡ 1 ve r ≡ 0 değerlerini yerine yazalım:\n   - I. p ∨ r ≡ 1 ∨ 0 ≡ 1\n   - II. p ∧ r' ≡ 1 ∧ 1 ≡ 1\n   - III. r ⊻ p ≡ 0 ⊻ 1 ≡ 1\n4) Üç önermenin de doğruluk değeri 1'dir."
+  },
+  {
+    "id": "mat_15_3d_011",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "p' ∨ (q ∧ p)\n\nönermesinin olumsuzu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) p ∧ q",
+      "B) q ⇒ p",
+      "C) p' ⇒ q",
+      "D) p ⇒ q",
+      "E) p ∧ q'"
+    ],
+    "cevap": "E) p ∧ q'",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce dağılma özelliğini kullanarak önermeyi sadeleştirelim:\n   p' ∨ (q ∧ p) ≡ (p' ∨ q) ∧ (p' ∨ p) ≡ (p' ∨ q) ∧ 1 ≡ p' ∨ q.\n2) Şimdi elde edilen önermenin olumsuzunu (değilini) alalım:\n   (p' ∨ q)' ≡ (p')' ∧ q' ≡ p ∧ q'."
+  },
+  {
+    "id": "mat_15_3d_012",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "p ⇔ q\n\nkoşullu önermesinin değili aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (p ∧ q') ∨ (p' ∧ q')",
+      "B) (p ∨ q) ∧ (q' ∨ p')",
+      "C) (p' ∨ q) ∧ (p' ∨ q')",
+      "D) (p' ∨ q) ∧ (p ∨ q')",
+      "E) (p ∧ q') ∨ (p' ∧ q)"
+    ],
+    "cevap": "E) (p ∧ q') ∨ (p' ∧ q)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) p ⇔ q ≡ (p ⇒ q) ∧ (q ⇒ p) ≡ (p' ∨ q) ∧ (q' ∨ p) şeklindedir.\n2) De Morgan kuralları ile değilini alalım:\n   [(p' ∨ q) ∧ (q' ∨ p)]' ≡ (p' ∨ q)' ∨ (q' ∨ p)' ≡ (p ∧ q') ∨ (q ∧ p') ≡ (p ∧ q') ∨ (p' ∧ q)."
+  },
+  {
+    "id": "mat_15_3d_013",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "(p' ∧ q) ∨ (p' ⇒ q)'\n\nönermesi aşağıdakilerden hangisine denktir?",
+    "gorsel": null,
+    "siklar": [
+      "A) p'",
+      "B) 1",
+      "C) 0",
+      "D) q",
+      "E) q' ∨ p"
+    ],
+    "cevap": "A) p'",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) p' ⇒ q ≡ (p')' ∨ q ≡ p ∨ q olur.\n2) Bunun değili: (p' ⇒ q)' ≡ (p ∨ q)' ≡ p' ∧ q'.\n3) İfadede yerine yazıp ortak paranteze (dağılma özelliği) alalım:\n   (p' ∧ q) ∨ (p' ∧ q') ≡ p' ∧ (q ∨ q') ≡ p' ∧ 1 ≡ p'."
+  },
+  {
+    "id": "mat_15_3d_014",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "p : \"Salda Gölü, Burdur'dadır.\"\nq : \"Burdur, Akdeniz Bölgesi'ndedir.\"\n\nolduğuna göre,\n[(p ∨ q)' ∧ q]' ∧ p'\nbileşik önermesi aşağıdakilerden hangisine denktir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Salda Gölü, Burdur'dadır.",
+      "B) Salda Gölü, Burdur'dadır ve Akdeniz Bölgesi'ndedir.",
+      "C) Burdur, Akdeniz Bölgesi'ndedir.",
+      "D) Salda Gölü, Burdur'da değildir.",
+      "E) Burdur, Akdeniz Bölgesi'ndedir ancak Salda Gölü Burdur'da değildir."
+    ],
+    "cevap": "D) Salda Gölü, Burdur'da değildir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce köşeli parantezin içini sadeleştirelim:\n   (p ∨ q)' ∧ q ≡ (p' ∧ q') ∧ q ≡ p' ∧ (q' ∧ q) ≡ p' ∧ 0 ≡ 0.\n2) Köşeli parantezin dışındaki değili alalım: 0' ≡ 1.\n3) İfade 1 ∧ p' ≡ p' olur.\n4) p: \"Salda Gölü, Burdur'dadır.\" olduğundan p': \"Salda Gölü, Burdur'da değildir.\" olur."
+  },
+  {
+    "id": "mat_15_3d_015",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "I. (p' ⇒ q) ∨ p'\nII. (p ∧ p ∧ p) ⇔ (p' ∨ p' ∨ p')\nIII. (p ⇒ q)' ∨ p'\n\nönermelerinden hangileri totolojidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Totoloji, bileşenlerinin tüm doğruluk değerleri için daima 1 olan önermedir.\n2) I. (p' ⇒ q) ∨ p' ≡ (p ∨ q) ∨ p' ≡ (p ∨ p') ∨ q ≡ 1 ∨ q ≡ 1. Her zaman 1 olduğundan totolojidir.\n3) II. (p ∧ p ∧ p) ⇔ (p' ∨ p' ∨ p') ≡ p ⇔ p' ≡ 0. Her zaman 0 olduğundan çelişkidir (totoloji değildir).\n4) III. (p ⇒ q)' ∨ p' ≡ (p' ∨ q)' ∨ p' ≡ (p ∧ q') ∨ p' ≡ (p ∨ p') ∧ (q' ∨ p') ≡ 1 ∧ (p' ∨ q') ≡ p' ∨ q'. Örneğin p ≡ 1 ve q ≡ 1 iken sonuç 0 olur; totoloji değildir.\n5) Dolayısıyla yalnızca I totolojidir."
+  },
+  {
+    "id": "mat_15_3d_016",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Kolay",
+    "soru": "I. p ⇔ p' ≡ 0\nII. p' ∨ p' ≡ p'\nIII. p ⇒ 1 ≡ p\ndenkliklerinden hangileri her zaman doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. ifade (p ⇔ p'): p ile p' her zaman zıt doğruluk değerlerine sahiptir (biri 1 iken diğeri 0'dır). Ancak ve ancak (⇔) bağlacında iki taraf farklı olduğunda sonuç her zaman 0 olur. Yani p ⇔ p' ≡ 0 daima doğrudur.\n2) II. ifade (p' ∨ p'): Veya (∨) bağlacının tek kuvvet özelliği gereği bir önermenin kendisiyle veya bağlacı altındaki sonucu yine kendisine eşittir. Yani p' ∨ p' ≡ p' daima doğrudur.\n3) III. ifade (p ⇒ 1): İse (⇒) bağlacında sağ taraf 1 olduğunda sol taraf 1 de olsa (1 ⇒ 1 ≡ 1), 0 da olsa (0 ⇒ 1 ≡ 1) sonuç daima 1'dir. Dolayısıyla p ⇒ 1 ≡ 1 olur, p'ye denk değildir (p ≡ 0 iken 0 ⇒ 1 ≡ 1 ≠ 0).\n4) Bu nedenle yalnızca I ve II her zaman doğrudur."
+  },
+  {
+    "id": "mat_15_3d_017",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Kolay",
+    "soru": "(p ∨ q')' ∧ r'\nönermesinin doğruluk değeri 1 olduğuna göre; p, q ve r önermelerinin doğruluk değerleri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) p = 1, q = 1, r = 1",
+      "B) p = 1, q = 1, r = 0",
+      "C) p = 1, q = 0, r = 0",
+      "D) p = 0, q = 1, r = 1",
+      "E) p = 0, q = 1, r = 0"
+    ],
+    "cevap": "E) p = 0, q = 1, r = 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (p ∨ q')' ∧ r' ≡ 1 olarak verilmiştir. Ve (∧) bağlacının sonucunun 1 olması için her iki bileşenin de 1 olması gerekir:\n   (p ∨ q')' ≡ 1 ve r' ≡ 1\n2) r' ≡ 1 olduğundan r ≡ 0 bulunur.\n3) (p ∨ q')' ≡ 1 ise değili alınmadan önceki ifade 0 olmalıdır: p ∨ q' ≡ 0.\n4) Veya (∨) bağlacının sonucunun 0 olması için her iki bileşen de 0 olmalıdır: p ≡ 0 ve q' ≡ 0.\n5) q' ≡ 0 olduğundan q ≡ 1 bulunur.\n6) Sonuç olarak p = 0, q = 1, r = 0 elde edilir."
+  },
+  {
+    "id": "mat_15_3d_018",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen denkliklerin hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1 ∧ 0 ≡ 0",
+      "B) (0 ∧ 1) ∨ 0 ≡ 0",
+      "C) (1 ∧ 1) ⇔ 1 ≡ 1",
+      "D) (1 ∧ 0)' ⇒ 0 ≡ 0",
+      "E) (1 ⇔ 0)' ⊻ 1 ≡ 1"
+    ],
+    "cevap": "E) (1 ⇔ 0)' ⊻ 1 ≡ 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A şıkkı: 1 ∧ 0 ≡ 0 (Doğru)\n2) B şıkkı: (0 ∧ 1) ∨ 0 ≡ 0 ∨ 0 ≡ 0 (Doğru)\n3) C şıkkı: (1 ∧ 1) ⇔ 1 ≡ 1 ⇔ 1 ≡ 1 (Doğru)\n4) D şıkkı: (1 ∧ 0)' ⇒ 0 ≡ 0' ⇒ 0 ≡ 1 ⇒ 0 ≡ 0 (Doğru)\n5) E şıkkı: 1 ⇔ 0 ≡ 0'dır. Değili alınırsa (1 ⇔ 0)' ≡ 0' ≡ 1 olur. Buradan 1 ⊻ 1 ≡ 0 elde edilir (Ya da bağlacında aynı değerlerin sonucu 0'dır). Dolayısıyla sonuç 1 değil 0 olmalıdır; E şıkkı yanlıştır."
+  },
+  {
+    "id": "mat_15_3d_019",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "((p ∧ q')')' bileşik önermesi [(p ⇒ q) ⇒ r] ⇒ 1 bileşik önermesine denktir.\nBuna göre,\nI. p ≡ 1\nII. q ≡ 0\nIII. p ≡ 0\nifadelerinden hangileri her zaman doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) Yalnız III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk önermeyi sadeleştirelim: Bir önermenin değilinin değili kendisine eşit olduğundan ((p ∧ q')')' ≡ p ∧ q' olur.\n2) İkinci önermeyi inceleyelim: [(p ⇒ q) ⇒ r] ⇒ 1 ifadesinde ise (⇒) bağlacının sağ tarafı 1 olduğu için sol taraf ne olursa olsun sonuç daima 1'dir.\n3) İki önerme denk olduğundan p ∧ q' ≡ 1 olmalıdır.\n4) Ve (∧) bağlacında sonucun 1 olması için p ≡ 1 ve q' ≡ 1 (yani q ≡ 0) olmalıdır.\n5) Buna göre I (p ≡ 1) ve II (q ≡ 0) her zaman doğrudur, III yanlıştır."
+  },
+  {
+    "id": "mat_15_3d_020",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "p : \"⁴√((-2)⁴) + 2 = 0\"\nq : \"İki basamaklı en büyük asal sayı 97'dir.\"\nr : \"Doğrusal olmayan üç nokta bir üçgen belirtir.\"\nönermeleri veriliyor.\n• p [Sarı Kutu] q\n• p [Yeşil Kutu] r'\n• r [Turuncu Kutu] p\nifadelerindeki renkli kutuların içerisine (Sarı, Yeşil, Turuncu sırasıyla) ise (⇒), ancak ve ancak (⇔), ya da (⊻) bağlaçları hangi sırayla yerleştirilirse üç önermenin doğruluk değeri 1 olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) ⇒, ⊻, ⇔",
+      "B) ⇒, ⇔, ⊻",
+      "C) ⊻, ⇔, ⇒",
+      "D) ⇔, ⇒, ⊻",
+      "E) ⊻, ⇒, ⇔"
+    ],
+    "cevap": "B) ⇒, ⇔, ⊻",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Öncelikle p, q ve r önermelerinin doğruluk değerlerini bulalım:\n   - p: ⁴√((-2)⁴) = |-2| = 2'dir. 2 + 2 = 4 ≠ 0 olduğundan p ≡ 0.\n   - q: İki basamaklı en büyük asal sayı gerçekten 97'dir; q ≡ 1.\n   - r: Doğrusal olmayan üç nokta bir üçgen belirtir; r ≡ 1 (dolayısıyla r' ≡ 0).\n2) Kutulara yerleşecek bağlaçları belirleyelim:\n   - Turuncu Kutu: r [Turuncu] p ≡ 1 [Turuncu] 0 ≡ 1 olmalı. İse (1 ⇒ 0 ≡ 0) ve ancak ve ancak (1 ⇔ 0 ≡ 0) burada 0 verir; yalnızca ya da (1 ⊻ 0 ≡ 1) sonucu 1 yapar. O hâlde Turuncu Kutu kesinlikle ⊻ olmalıdır.\n   - Yeşil Kutu: p [Yeşil] r' ≡ 0 [Yeşil] 0 ≡ 1 olmalı. ⊻ kullanıldığına göre 0 ⇔ 0 ≡ 1 veya 0 ⇒ 0 ≡ 1 olabilir.\n   - Sarı Kutu: p [Sarı] q ≡ 0 [Sarı] 1 ≡ 1 olmalı. 0 ⇔ 1 ≡ 0 olduğundan ⇔ buraya gelemez; ⊻ de Turuncu Kutuya gittiği için Sarı Kutuya yalnızca ⇒ (0 ⇒ 1 ≡ 1) gelebilir.\n3) Sarı = ⇒, Turuncu = ⊻ olduğuna göre Yeşil Kutuya kalan bağlaç ⇔ olur (0 ⇔ 0 ≡ 1).\n4) Sıralama ⇒, ⇔, ⊻ şeklindedir."
+  },
+  {
+    "id": "mat_15_3d_021",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "p : \"x - 6 < 0, x ∈ ℤ\"\nq : \"2x + 7 > 3, x ∈ ℤ\"\nr : \"x + 2 = 6\"\nönermeleri veriliyor.\np ⇒ (q ⇒ r)\nönermesinin doğruluk değeri \"0\" olduğuna göre x'in alabileceği kaç farklı değer vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 5",
+      "C) 6",
+      "D) 7",
+      "E) 8"
+    ],
+    "cevap": "C) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) p ⇒ (q ⇒ r) ≡ 0 olduğuna göre, ise bağlacının kuralı gereği sol taraf 1, sağ taraf 0 olmalıdır:\n   p ≡ 1 ve (q ⇒ r) ≡ 0\n2) (q ⇒ r) ≡ 0 olduğundan yine sol taraf 1, sağ taraf 0 olmalıdır:\n   q ≡ 1 ve r ≡ 0\n3) Şimdi x tam sayısı için bu üç koşulu yazalım:\n   - p ≡ 1: x - 6 < 0 ⇒ x < 6\n   - q ≡ 1: 2x + 7 > 3 ⇒ 2x > -4 ⇒ x > -2\n   - r ≡ 0: x + 2 ≠ 6 ⇒ x ≠ 4\n4) -2 < x < 6 aralığındaki x ≠ 4 tam sayıları: -1, 0, 1, 2, 3, 5.\n5) Toplam 6 farklı x değeri vardır."
+  },
+  {
+    "id": "mat_15_3d_022",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "p ve q önermeleri için\n(p' ⇒ q) ⊻ (p' ∧ q')\nbileşik önermesi aşağıdakilerden hangisine denktir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0",
+      "B) 1",
+      "C) p",
+      "D) q",
+      "E) p'"
+    ],
+    "cevap": "B) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İse bağlacını veya cinsinden yazalım (a ⇒ b ≡ a' ∨ b):\n   p' ⇒ q ≡ (p')' ∨ q ≡ p ∨ q\n2) Sağdaki ifadeyi De Morgan kuralıyla düzenleyelim:\n   p' ∧ q' ≡ (p ∨ q)'\n3) Yerine yazarsak bileşik önerme şuna dönüşür:\n   (p ∨ q) ⊻ (p ∨ q)'\n4) s = p ∨ q dersek ifade s ⊻ s' biçimindedir. Ya da (⊻) bağlacında bir önerme ile değili daima zıt değerler aldığından sonuç her zaman 1'dir."
+  },
+  {
+    "id": "mat_15_3d_023",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "(p ∧ q') □ (p ⇒ q)'\nBileşik önermesinin doğruluk değerinin 1 olması için boş kareye (□),\nI. ⇒\nII. ⊻\nIII. ⇔\nbağlaçlarından hangileri yazılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sağdaki (p ⇒ q)' ifadesini sadeleştirelim:\n   p ⇒ q ≡ p' ∨ q olduğundan, De Morgan kuralıyla\n   (p ⇒ q)' ≡ (p' ∨ q)' ≡ p ∧ q' bulunur.\n2) Bu durumda sol taraf da (p ∧ q'), sağ taraf da (p ∧ q') olur. Yani a = p ∧ q' dersek ifade a □ a şeklindedir.\n3) Her üç bağlacı a □ a üzerinde deneyelim:\n   - I. a ⇒ a: İki taraf aynı olduğunda (1 ⇒ 1 ≡ 1, 0 ⇒ 0 ≡ 1) sonuç daima 1'dir. Yazılabilir.\n   - II. a ⊻ a: İki taraf aynı olduğunda (1 ⊻ 1 ≡ 0, 0 ⊻ 0 ≡ 0) sonuç daima 0'dır. Yazılamaz.\n   - III. a ⇔ a: İki taraf aynı olduğunda (1 ⇔ 1 ≡ 1, 0 ⇔ 0 ≡ 1) sonuç daima 1'dir. Yazılabilir.\n4) Dolayısıyla I ve III yazılabilir."
+  },
+  {
+    "id": "mat_15_3d_024",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "İkisi yanlış, biri doğru tartma yapan p, q ve r tartıları verilmiştir.\nÖzge bu üç tartıda tartıldığında,\np : 21 kg\nq : 23 kg\nr : 25 kg\nölçümleri elde ediliyor.\nBuna göre, aşağıdaki önermelerden hangisinin sonucu kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) (p ⊻ q) ∧ r",
+      "B) (p ⊻ q) ∨ r",
+      "C) p ∧ r",
+      "D) p ⇒ r",
+      "E) p ⇔ r"
+    ],
+    "cevap": "B) (p ⊻ q) ∨ r",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tartılardan ikisi yanlış (0), biri doğru (1) tartmaktadır. Yani p, q, r önermelerinden tam olarak biri 1, diğer ikisi 0'dır. Olası durumlar: (1, 0, 0), (0, 1, 0), (0, 0, 1).\n2) Tüm şıkları bu üç durum için inceleyelim:\n   - A) (p ⊻ q) ∧ r: (1, 0, 0) durumunda (1 ⊻ 0) ∧ 0 = 0 olur.\n   - B) (p ⊻ q) ∨ r:\n     • r = 1 ise (0, 0, 1) durumunda (0 ⊻ 0) ∨ 1 = 1'dir.\n     • r = 0 ise p ve q'dan biri 1, diğeri 0 olacağından p ⊻ q = 1 olur ve 1 ∨ 0 = 1 elde edilir.\n     Dolayısıyla (p ⊻ q) ∨ r her üç durumda da kesinlikle 1'dir.\n   - C) p ∧ r: En az biri 0 olacağından her zaman 0'dır.\n   - D) p ⇒ r: (1, 0, 0) durumunda 1 ⇒ 0 = 0 olur.\n   - E) p ⇔ r: (1, 0, 0) durumunda 1 ⇔ 0 = 0 olur.\n3) Kesinlikle doğru olan önerme (p ⊻ q) ∨ r'dir."
+  },
+  {
+    "id": "mat_15_3d_025",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "(p ⊻ q) ⇒ (p ⇔ r)\nbileşik önermesinin karşıt tersinin doğruluk değeri \"0\" dır.\nBuna göre, p, q ve r'nin doğruluk değerleri sırasıyla aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1, 1, 1",
+      "B) 1, 1, 0",
+      "C) 0, 0, 0",
+      "D) 0, 1, 0",
+      "E) 0, 1, 1"
+    ],
+    "cevap": "E) 0, 1, 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir koşullu önerme ile karşıt tersi birbirine denktir: (a ⇒ b) ≡ (b' ⇒ a').\n2) Karşıt tersinin doğruluk değeri 0 ise önermenin kendisinin de doğruluk değeri 0'dır:\n   (p ⊻ q) ⇒ (p ⇔ r) ≡ 0\n3) İse bağlacının 0 olması için sol taraf 1, sağ taraf 0 olmalıdır:\n   p ⊻ q ≡ 1 ve p ⇔ r ≡ 0\n4) p ⊻ q ≡ 1 olduğundan p ile q farklı doğruluk değerlerine sahiptir (p ≠ q).\n5) p ⇔ r ≡ 0 olduğundan p ile r de farklı doğruluk değerlerine sahiptir (p ≠ r).\n6) Yani q ve r aynı, p ise onlardan farklı olmalıdır:\n   - p = 1 ise q = 0, r = 0 olur (şıklarda yok).\n   - p = 0 ise q = 1, r = 1 olur (E şıkkı)."
+  },
+  {
+    "id": "mat_15_3d_026",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir öğretmen ile öğrencisi arasında geçen mesajlaşma aşağıda verilmiştir:\nAyşe: Hocam gerektirme ne demektir?\nÖzgür Hoca: p ⇒ q önermesinin doğruluk değeri 1 olduğunda bu şartlı önermeye gerektirme denir.\nAyşe: Peki hocam\nI. p ⇒ (p' ∨ p)\nII. \"Ayşe Ankara'da ise Ayşe Türkiye'dedir.\"\nIII. (p ∧ q') ⇒ q'\nbunlardan hangileri gerektirmedir?\nBuna göre, Özgür Hoca'nın doğru cevabı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Gerektirme, doğruluk değeri daima 1 olan koşullu önermedir.\n2) I. ifade: p' ∨ p ≡ 1 olduğundan p ⇒ (p' ∨ p) ≡ p ⇒ 1 ≡ 1 olur. Daima 1 olduğu için gerektirmedir.\n3) II. ifade: \"Ayşe Ankara'da ise Ayşe Türkiye'dedir.\" Ankara Türkiye'nin bir ili olduğu için Ayşe Ankara'daysa (1) mutlaka Türkiye'dedir (1); Ankara'da değilse (0) zaten 0 ⇒ 1 ≡ 1 ve 0 ⇒ 0 ≡ 1 olur. Yani 1 ⇒ 0 durumu mümkün olmadığından doğruluk değeri daima 1'dir, gerektirmedir.\n4) III. ifade: (p ∧ q') ⇒ q' önermesini açalım:\n   (p ∧ q')' ∨ q' ≡ (p' ∨ q) ∨ q' ≡ p' ∨ (q ∨ q') ≡ p' ∨ 1 ≡ 1.\n   Daima 1 olduğu için bu da bir gerektirmedir.\n5) Dolayısıyla I, II ve III'ün tamamı gerektirmedir."
+  },
+  {
+    "id": "mat_15_3d_027",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Zor",
+    "soru": "(p' ∨ r) ⇒ (p ⊻ q)\nbileşik önermesiyle ilgili;\nI. Karşıt tersi kendisine denktir.\nII. p ≡ 0 için doğruluk değeri 1'dir.\nIII. p ≡ q' için doğruluk değeri 1'dir.\nifadelerinden hangileri daima doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. ifade: Herhangi bir a ⇒ b koşullu önermesinin karşıt tersi b' ⇒ a' olup her zaman kendisine denktir. Bu nedenle I daima doğrudur.\n2) II. ifade: p ≡ 0 yazalım:\n   (0' ∨ r) ⇒ (0 ⊻ q) ≡ (1 ∨ r) ⇒ q ≡ 1 ⇒ q ≡ q.\n   Sonuç q'ya bağlıdır; q ≡ 0 iken doğruluk değeri 0 olur. Yani daima 1 değildir, II yanlıştır.\n3) III. ifade: p ≡ q' yazalım:\n   Sağ taraf p ⊻ q ≡ q' ⊻ q ≡ 1 olur.\n   İse bağlacının sağ tarafı 1 olduğundan (p' ∨ r) ⇒ 1 ≡ 1 daima sağlanır. Yani III daima doğrudur.\n4) Sonuç olarak I ve III daima doğrudur."
+  },
+  {
+    "id": "mat_15_3d_028",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Kolay",
+    "soru": "p' ⇒ (q ∨ r)\nönermesinin karşıt tersi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) q ∨ r ⇒ p",
+      "B) q ∨ r ⇒ p'",
+      "C) p ⇒ q' ∧ r'",
+      "D) p' ⇒ q' ∧ r'",
+      "E) (q' ∧ r') ⇒ p"
+    ],
+    "cevap": "E) (q' ∧ r') ⇒ p",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir A ⇒ B koşullu önermesinin karşıt tersi B' ⇒ A' biçimindedir.\n2) Verilen önermede A = p' ve B = (q ∨ r) olarak alınır.\n3) De Morgan kuralına göre B' = (q ∨ r)' ≡ q' ∧ r' olur.\n4) A' = (p')' ≡ p olduğundan karşıt ters önerme (q' ∧ r') ⇒ p bulunur."
+  },
+  {
+    "id": "mat_15_3d_029",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Kolay",
+    "soru": "(p ⇒ p) ⇔ q\nönermesi aşağıdakilerden hangisine denktir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 0",
+      "C) q",
+      "D) p",
+      "E) q' ∨ p"
+    ],
+    "cevap": "C) q",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) p ⇒ p ≡ p' ∨ p ≡ 1 olduğundan ilk parantez her zaman 1'e denktir.\n2) Buna göre bileşik önerme 1 ⇔ q biçimine dönüşür.\n3) q = 1 iken 1 ⇔ 1 ≡ 1, q = 0 iken 1 ⇔ 0 ≡ 0 olduğundan 1 ⇔ q ≡ q bulunur."
+  },
+  {
+    "id": "mat_15_3d_030",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Kolay",
+    "soru": "p' ∨ (q ⇒ r)\nbileşik önermesi p' ⇔ p bileşik önermesine denk olduğuna göre p, q ve r önermelerinin doğruluk değerleri sırasıyla aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1, 1, 1",
+      "B) 0, 0, 0",
+      "C) 1, 0, 1",
+      "D) 1, 0, 0",
+      "E) 1, 1, 0"
+    ],
+    "cevap": "E) 1, 1, 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) p ve p' her zaman zıt doğruluk değerlerine sahip olduğundan p' ⇔ p ≡ 0 olur.\n2) Dolayısıyla p' ∨ (q ⇒ r) ≡ 0 olmalıdır. Veya (∨) bağlacının 0 olması için her iki bileşenin de 0 olması gerekir.\n3) p' ≡ 0 olduğundan p ≡ 1 bulunur.\n4) q ⇒ r ≡ 0 olduğundan q ≡ 1 ve r ≡ 0 bulunur. Sırasıyla değerler 1, 1, 0 olur."
+  },
+  {
+    "id": "mat_15_3d_031",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Kolay",
+    "soru": "[(p ⇒ p) ⊻ (p' ⇒ p')] ⇒ q\nönermesi aşağıdakilerden hangisine denktir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0",
+      "B) 1",
+      "C) p",
+      "D) p'",
+      "E) q"
+    ],
+    "cevap": "B) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her önerme kendisini gerektirdiğinden p ⇒ p ≡ 1 ve p' ⇒ p' ≡ 1 olur.\n2) Ya da (⊻) bağlacında iki bileşen aynı iken sonuç 0 olur: 1 ⊻ 1 ≡ 0.\n3) Böylece ifade 0 ⇒ q biçimine dönüşür ve 0 ile başlayan her koşullu önerme 1'e denktir."
+  },
+  {
+    "id": "mat_15_3d_032",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "A, B ve C birer küme olmak üzere\n\"(A ⊆ B ve A ⊆ C) ise (B ⊆ C) dir.\"\nönermesi veriliyor.\nAşağıdakilerden hangisi, bu önermenin yanlış olduğunu gösteren bir örnektir?",
+    "gorsel": null,
+    "siklar": [
+      "A) A = { }, B = {2}, C = {2}",
+      "B) A = {3}, B = {3, 4}, C = {4}",
+      "C) A = { }, B = {5}, C = {5, 6}",
+      "D) A = {5}, B = {6}, C = {5, 7}",
+      "E) A = {4}, B = {4, 5}, C = {4, 6}"
+    ],
+    "cevap": "E) A = {4}, B = {4, 5}, C = {4, 6}",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir ise (⇒) önermesinin yanlış (0) olması için hipotezin doğru (1), hükmün yanlış (0) olması gerekir.\n2) Yani A ⊆ B ve A ⊆ C doğru olmalı, ancak B ⊆ C yanlış olmalıdır.\n3) E şıkkında A = {4}, B = {4, 5} ve C = {4, 6} için A ⊆ B ve A ⊆ C sağlanır (doğrudur); ancak 5 ∈ B iken 5 ∉ C olduğundan B ⊆ C yanlıştır.\n4) Bu nedenle E şıkkı verilen önermenin yanlış olduğunu gösteren bir karşı örnektir."
+  },
+  {
+    "id": "mat_15_3d_033",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "a bir tam sayı olmak üzere\np(x) : \"x ∈ ℝ, ax - 4 ≤ a\"\naçık önermesinin doğruluk kümesinin elemanlarından biri 3 olduğuna göre, a en fazla kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -2",
+      "B) -1",
+      "C) 1",
+      "D) 2",
+      "E) 3"
+    ],
+    "cevap": "D) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 3 sayısı doğruluk kümesinin bir elemanı olduğundan p(3) önermesi doğrudur.\n2) Eşitsizlikte x yerine 3 yazalım: a · 3 - 4 ≤ a.\n3) Bilinenleri bir tarafa, bilinmeyenleri diğer tarafa alalım: 3a - a ≤ 4 ⇒ 2a ≤ 4 ⇒ a ≤ 2.\n4) a bir tam sayı olduğundan alabileceği en büyük değer 2'dir."
+  },
+  {
+    "id": "mat_15_3d_034",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "p : a = 0\nq : ∛a + ∛b = 0\nr : √a · √b = 0\nönermeleri veriliyor.\nBuna göre, aşağıdaki koşullu önermelerden hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) r ⇒ p",
+      "B) p ⇒ r",
+      "C) q ⇒ p",
+      "D) p ⇒ q",
+      "E) q ⇒ r"
+    ],
+    "cevap": "B) p ⇒ r",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) p ⇒ r önermesini inceleyelim: p doğruysa a = 0'dır. Bu durumda √a = √0 = 0 olur ve çarpım √a · √b = 0 · √b = 0 olarak sağlanır (r doğrudur).\n2) Diğer şıkları eleyelim: r ⇒ p için a = 1, b = 0 alındığında r doğru ama p yanlıştır.\n3) q ⇒ p için a = 1, b = -1 alındığında q doğru ama p yanlıştır.\n4) p ⇒ q için a = 0, b = 1 alındığında p doğru ama q yanlıştır.\n5) q ⇒ r için a = 1, b = -1 alındığında q doğru iken √(-1) reel sayı olmadığından r sağlanmaz. Doğru seçenek B'dir."
+  },
+  {
+    "id": "mat_15_3d_035",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "Sayı doğrusu üzerinden seçilen bir nokta ile ilgili p, q ve r önermeleri aşağıdaki gibi tanımlanıyor:\np : \"5 sayısından büyüktür.\"\nq : \"11 sayısından küçüktür.\"\nr : \"24 sayısından büyüktür.\"\nq' ⇒ (p' ∨ r) bileşik önermesinin değilinin doğruluk değeri 1'dir.\nBuna göre, seçilen noktanın alabileceği değerlerden kaç tanesi asal sayıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "E) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen bileşik önermenin değilinin doğruluk değeri 1 ise kendisinin doğruluk değeri 0'dır: q' ⇒ (p' ∨ r) ≡ 0.\n2) İse (⇒) bağlacının 0 olması için q' ≡ 1 ve (p' ∨ r) ≡ 0 olmalıdır.\n3) q' ≡ 1 ⇒ q ≡ 0 olduğundan seçilen sayı 11'den küçük değildir, yani x ≥ 11.\n4) p' ∨ r ≡ 0 ⇒ p' ≡ 0 (yani p ≡ 1 ⇒ x > 5) ve r ≡ 0 (yani x ≤ 24) olur.\n5) Koşulları birleştirirsek 11 ≤ x ≤ 24 elde edilir. Bu aralıktaki asal sayılar 11, 13, 17, 19 ve 23 olmak üzere toplam 5 tanedir."
+  },
+  {
+    "id": "mat_15_3d_036",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "p : \"∀ x ∈ ℝ için 2ˣ + 3ˣ = 5ˣ dir.\"\nq : \"∀ x ∈ ℝ için 7ˣ - 5ˣ = 2ˣ dir.\"\nr : \"∀ x ∈ ℝ için 3ˣ · 2ˣ = 6ˣ dir.\"\nönermeleri veriliyor.\nBuna göre, aşağıdaki bileşik önermelerden hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) p ∧ (r ∨ q)",
+      "B) (p ∨ q) ∧ r",
+      "C) r ⇒ (p ∧ q)",
+      "D) p ∨ (r ⇒ q)",
+      "E) p ⇒ (q ∧ r)"
+    ],
+    "cevap": "E) p ⇒ (q ∧ r)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) p önermesi için x = 2 alındığında 2² + 3² = 4 + 9 = 13 ≠ 5² = 25 olduğundan p ≡ 0'dır.\n2) q önermesi için x = 2 alındığında 7² - 5² = 49 - 25 = 24 ≠ 2² = 4 olduğundan q ≡ 0'dır.\n3) r önermesi tüm x ∈ ℝ için 3ˣ · 2ˣ = (3 · 2)ˣ = 6ˣ eşitliği sağlandığından r ≡ 1'dir.\n4) Şıkları inceleyelim: A) 0 ∧ (1 ∨ 0) ≡ 0, B) (0 ∨ 0) ∧ 1 ≡ 0, C) 1 ⇒ (0 ∧ 0) ≡ 0, D) 0 ∨ (1 ⇒ 0) ≡ 0, E) 0 ⇒ (0 ∧ 1) ≡ 0 ⇒ 0 ≡ 1.\n5) Doğru olan bileşik önerme E şıkkıdır."
+  },
+  {
+    "id": "mat_15_3d_037",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Kolay",
+    "soru": "p' ∧ 1 ≡ 1\np ∧ q' ≡ q'\nq ∧ r ≡ 0\nolduğuna göre; p, q ve r önermelerinin doğruluk değerleri sırasıyla aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0, 1, 0",
+      "B) 1, 0, 1",
+      "C) 0, 0, 0",
+      "D) 1, 1, 0",
+      "E) 1, 1, 1"
+    ],
+    "cevap": "A) 0, 1, 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk denklikte p' ∧ 1 ≡ 1 olduğundan p' ≡ 1, dolayısıyla p ≡ 0 olur.\n2) İkinci denklikte p ≡ 0 değerini yerine yazarsak 0 ∧ q' ≡ q' ⇒ 0 ≡ q' elde edilir. Buradan q' ≡ 0 ve q ≡ 1 bulunur.\n3) Üçüncü denklikte q ≡ 1 değerini yerine yazarsak 1 ∧ r ≡ 0 ⇒ r ≡ 0 bulunur.\n4) Buna göre (p, q, r) sırasıyla (0, 1, 0) olur."
+  },
+  {
+    "id": "mat_15_3d_038",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Kolay",
+    "soru": "(p ∧ 0)' ∧ (0 ∨ q)'\nbileşik önermesi aşağıdakilerden hangisine denktir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 0",
+      "C) p'",
+      "D) q'",
+      "E) p ∧ q'"
+    ],
+    "cevap": "D) q'",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ve (∧) bağlacında 0 yutan eleman olduğundan p ∧ 0 ≡ 0 olur. Bunun değili (p ∧ 0)' ≡ 0' ≡ 1'dir.\n2) Veya (∨) bağlacında 0 etkisiz eleman olduğundan 0 ∨ q ≡ q olur. Bunun değili (0 ∨ q)' ≡ q' şeklindedir.\n3) İki parçayı birleştirirsek 1 ∧ q' ≡ q' elde edilir."
+  },
+  {
+    "id": "mat_15_3d_039",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "(p' ⇒ q)' ∨ (q' ⇒ q)\nönermesi aşağıdakilerden hangisine denktir?",
+    "gorsel": null,
+    "siklar": [
+      "A) q",
+      "B) p'",
+      "C) p ∨ q'",
+      "D) p",
+      "E) p ⇒ q"
+    ],
+    "cevap": "E) p ⇒ q",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Koşullu önermede a ⇒ b ≡ a' ∨ b kuralını uygulayalım: p' ⇒ q ≡ (p')' ∨ q ≡ p ∨ q olur.\n2) De Morgan kuralıyla bunun değili (p' ⇒ q)' ≡ (p ∨ q)' ≡ p' ∧ q' bulunur.\n3) İkinci parantezde q' ⇒ q ≡ (q')' ∨ q ≡ q ∨ q ≡ q elde edilir.\n4) İfadeyi birleştirip dağılma özelliği uygularsak (p' ∧ q') ∨ q ≡ (p' ∨ q) ∧ (q' ∨ q) ≡ (p' ∨ q) ∧ 1 ≡ p' ∨ q olur.\n5) Son olarak p' ∨ q ≡ p ⇒ q denkliği elde edilir."
+  },
+  {
+    "id": "mat_15_3d_040",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "p: f(x) = 3x - 1\nq: g(x) = x + 2\nr: (f∘g)(x) = 3x + 5\nönermelerine göre aşağıdaki önermelerden hangisinin doğruluk değeri 1'dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) p ⇒ q",
+      "B) p ⇒ r",
+      "C) r ⇒ (p ∨ q)",
+      "D) (r ∧ q) ⇒ p",
+      "E) r ⇔ (p ⊻ q)"
+    ],
+    "cevap": "D) (r ∧ q) ⇒ p",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) D seçeneğindeki (r ∧ q) ⇒ p önermesinin yanlış (0) olması için r ∧ q ≡ 1 ve p ≡ 0 olmalıdır.\n2) r ≡ 1 ve q ≡ 1 olduğunda (f∘g)(x) = f(g(x)) = 3x + 5 ve g(x) = x + 2 olur. Buradan f(x + 2) = 3x + 5 elde edilir.\n3) x + 2 = t yazılırsa x = t - 2 olur; yerine konduğunda f(t) = 3(t - 2) + 5 = 3t - 1, yani f(x) = 3x - 1 bulunur. Bu da p ≡ 1 olmasını zorunlu kılar.\n4) Dolayısıyla (r ∧ q) ⇒ p önermesi hiçbir zaman 1 ⇒ 0 olamayacağından doğruluk değeri daima 1'dir.\n5) Diğer seçenekler f ve g fonksiyonlarının farklı seçimleriyle 0 olabilir (örneğin f(x) = x + 5 ve g(x) = 3x seçilirse r ≡ 1 iken p ≡ 0, q ≡ 0 olur ve C seçeneği 0 çıkar; p ≡ 1, q ≡ 1 iken r ≡ 1 olup E seçeneği 1 ⇔ 0 ≡ 0 çıkar)."
+  },
+  {
+    "id": "mat_15_3d_041",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki önermelerden hangisi\n(p ∨ r) ⇒ (q ∧ r)\nönermesine denktir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (p' ∨ r') ⇒ (q' ∧ r')",
+      "B) (p' ∧ r') ⇒ (q' ∨ r')",
+      "C) (q ∧ r) ⇒ (p ∨ r)",
+      "D) (q' ∨ r') ⇒ (p' ∧ r')",
+      "E) (q' ∨ r') ⇒ (p' ∨ r')"
+    ],
+    "cevap": "D) (q' ∨ r') ⇒ (p' ∧ r')",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir A ⇒ B koşullu önermesi karşıt tersi olan B' ⇒ A' önermesine denktir.\n2) Burada A = p ∨ r ve B = q ∧ r'dir.\n3) De Morgan kurallarıyla B' = (q ∧ r)' ≡ q' ∨ r' ve A' = (p ∨ r)' ≡ p' ∧ r' olur.\n4) Dolayısıyla verilen önerme (q' ∨ r') ⇒ (p' ∧ r') önermesine denktir."
+  },
+  {
+    "id": "mat_15_3d_042",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "Bir masada; biri kırmızı, biri mavi ve biri sarı renkli olmak üzere toplam üç bilye bulunmaktadır. Bu bilyeler A, B ve C torbalarına her bir torbada bir bilye olacak şekilde konuluyor ve\np : \"A torbasında kırmızı bilye yoktur.\"\nq : \"B torbasında mavi bilye vardır.\"\nr : \"C torbasında sarı bilye yoktur.\"\nönermeleri veriliyor.\np ⇒ (q ∨ r)\nönermesi yanlış olduğuna göre; A, B ve C torbalarında bulunan bilyelerin renkleri sırasıyla aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kırmızı - Mavi - Sarı",
+      "B) Mavi - Kırmızı - Sarı",
+      "C) Mavi - Sarı - Kırmızı",
+      "D) Sarı - Kırmızı - Mavi",
+      "E) Sarı - Mavi - Kırmızı"
+    ],
+    "cevap": "B) Mavi - Kırmızı - Sarı",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) p ⇒ (q ∨ r) ≡ 0 ise p ≡ 1 ve (q ∨ r) ≡ 0 olmalıdır. Buradan q ≡ 0 ve r ≡ 0 elde edilir.\n2) r ≡ 0 olduğundan \"C torbasında sarı bilye yoktur.\" ifadesi yanlıştır; yani C torbasında sarı bilye vardır.\n3) p ≡ 1 olduğundan \"A torbasında kırmızı bilye yoktur.\" ifadesi doğrudur. Sarı bilye C'de olduğuna göre A torbasında mavi bilye olmalıdır.\n4) q ≡ 0 olması da \"B torbasında mavi bilye vardır.\" ifadesini yanlış kılar ve geriye kalan kırmızı bilyenin B torbasında olduğunu doğrular.\n5) Sırasıyla (A, B, C) torbalarındaki bilyeler Mavi - Kırmızı - Sarı olur."
+  },
+  {
+    "id": "mat_15_3d_043",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "m ve n negatif tam sayılar olmak üzere,\np : m = -1\nq : n = -1\nönermeleri veriliyor.\nBuna göre,\nI. m + n = 0\nII. m · n = 1\nIII. m + n = -2\nönermelerinden hangileri p ∧ q önermesine denktir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) p ∧ q önermesi ancak ve ancak m = -1 ve n = -1 iken doğru (1) olur.\n2) m ve n negatif tam sayılar olduğundan m ≤ -1 ve n ≤ -1'dir.\n3) I. öncülde m + n ≤ -2 olduğundan m + n = 0 ifadesi her zaman yanlıştır (0); p ∧ q'ya denk değildir.\n4) II. öncülde negatif iki tam sayının çarpımının 1 olması ancak ikisinin de -1 olmasıyla mümkündür (m = -1 ve n = -1 ⇔ m · n = 1). Dolayısıyla p ∧ q'ya denktir.\n5) III. öncülde m ≤ -1 ve n ≤ -1 koşulu altında toplamın -2 olması ancak m = -1 ve n = -1 olmasıyla mümkündür. Dolayısıyla p ∧ q'ya denktir."
+  },
+  {
+    "id": "mat_15_3d_044",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "Orta",
+    "soru": "Engin, Deniz, Can ve Kerem isimli dört öğrencinin paltolarının renkleri sarı, kırmızı, mavi ve yeşil renklerdedir. Paltolarının her biri farklı renktedir.\np : \"Deniz'in paltosu kırmızı renktir.\"\nq : \"Can'ın paltosu yeşil renktir.\"\nr : \"Kerem'in paltosu sarı renktir.\"\nönermeleri için,\n(p ∧ q) ⇒ r\nbileşik önermesinin doğruluk değeri 0 dır.\nBuna göre, Engin'in paltosunun rengi için,\nI. Sarı\nII. Mavi\nIII. Yeşil\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (p ∧ q) ⇒ r ≡ 0 olduğundan p ∧ q ≡ 1 ve r ≡ 0 olmalıdır.\n2) p ∧ q ≡ 1 ise p ≡ 1 ve q ≡ 1'dir. Buna göre Deniz'in paltosu kırmızı, Can'ın paltosu yeşildir.\n3) r ≡ 0 olduğundan Kerem'in paltosu sarı değildir.\n4) Geriye kalan renkler sarı ve mavi olduğuna ve Kerem sarı giymediğine göre Kerem'in paltosu mavidir.\n5) Bu durumda Engin'in paltosu kesinlikle sarı renktir; yani yalnız I doğrudur."
+  },
+  {
+    "id": "mat_15_3d_045",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "15. Mantık",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "5 katlı bir pansiyonda her katta bir oda vardır. Ali, Ayşe ve Oya 3 ayrı oda tutmuştur. Tuttukları odalarla ilgili oluşturulan üç önerme aşağıda verilmiştir:\np : \"Ali'nin tuttuğu oda, Ayşe'nin tuttuğu odadan daha yüksektedir.\"\nq : \"Oya'nın tuttuğu oda, Ayşe'nin tuttuğu odadan daha yüksektedir.\"\nr : \"Ali'nin tuttuğu oda, Oya'nın tuttuğu odadan daha yüksektedir.\"\nBuna göre, seçme işleminin,\n(p ∧ q) ∧ r ≡ 1\ndenkliğini sağlıyor olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/2",
+      "B) 1/3",
+      "C) 1/4",
+      "D) 1/5",
+      "E) 1/6"
+    ],
+    "cevap": "E) 1/6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (p ∧ q) ∧ r ≡ 1 denkliğinin sağlanması için p ≡ 1, q ≡ 1 ve r ≡ 1 olmalıdır.\n2) Bu durum Ali'nin odasının Oya'dan, Oya'nın odasının da Ayşe'den yüksekte olmasını (Ali > Oya > Ayşe) gerektirir.\n3) Seçilen herhangi 3 farklı kat için Ali, Ayşe ve Oya bu 3 kata 3! = 6 farklı sıralamayla yerleşebilir.\n4) Bu 6 sıralamadan yalnızca 1 tanesi (Ali > Oya > Ayşe) istenen şartı sağladığından olasılık 1/6 olur."
+  }
+]

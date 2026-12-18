@@ -1,0 +1,2144 @@
+[
+  {
+    "id": "kim_01_orb_001",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Simya ile ilgili olarak,\nI. Teorik temellere dayalı çalışmalar içerir.\nII. Deneysel çalışmalar sonucunda elde edilen bilgileri sistematik olarak kaydeder.\nIII. Sınama–yanılma yoluyla madde hakkındaki ilk deneyimleri kazandırmıştır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Simya (alşimi), modern anlamda bir bilim dalı değildir; teorik temellere dayanmaz (I yanlış).\n2) Simyacılar elde ettikleri bilgileri sistematik biçimde kaydetmemiş ve paylaşmamıştır; sistematik bilgi birikimi kimya biliminin özelliğidir (II yanlış).\n3) Simyacılar doğadaki maddeleri sınama–yanılma yoluyla tanımaya çalışmış ve kimya bilimine temel olacak ilk deneyimleri kazandırmıştır (III doğru).\nDoğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_01_orb_002",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Simyacılar yaptıkları çalışmalar sonucunda,\nI. İmbik, huni, cam balon gibi basit laboratuvar malzemelerinin geliştirilmesi\nII. Mürekkep, barut, göz taşı gibi birçok kimyasal maddenin keşfi\nIII. Boya, seramik ve esans üretimi\nIV. Kavurma, süzme, çöktürme gibi temel deneysel yöntemlerin keşfi\nyukarıda verilenlerden hangileri ile kimya bilimine katkı sağlamışlardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) III ve IV",
+      "C) I, II ve III",
+      "D) II, III ve IV",
+      "E) I, II, III ve IV"
+    ],
+    "cevap": "E) I, II, III ve IV",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Simyacılar deneylerinde kullanmak üzere imbik, huni ve cam balon gibi pek çok temel laboratuvar aracı geliştirmiştir (I doğru).\n2) Günümüzde de bilinen mürekkep, barut, göz taşı (CuSO₄·5H₂O) gibi birçok maddeyi keşfetmişlerdir (II doğru).\n3) Günlük ihtiyaçlar ve süslenme için boya, seramik ve esans (parfüm) üretmişlerdir (III doğru).\n4) Kavurma, süzme, çöktürme ve damıtma gibi temel ayırma ve saflaştırma yöntemlerini bularak kimyaya aktarmışlardır (IV doğru).\nDoğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_01_orb_003",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "I. Hava, su, ateş, toprak dört elementtir.\nII. Bilinen yöntemler ile daha basit maddelere ayrıştırılamayan saf maddelere element denir.\nIII. Tek tür atomdan oluşan saf maddelere element denir.\nAntik çağda, Rönesans döneminde ve Modern kimya döneminde element için yapılan tanımların eşleştirilmesi hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Antik Çağ: I, Rönesans Dönemi: II, Modern Kimya Dönemi: III",
+      "B) Antik Çağ: I, Rönesans Dönemi: III, Modern Kimya Dönemi: II",
+      "C) Antik Çağ: II, Rönesans Dönemi: I, Modern Kimya Dönemi: III",
+      "D) Antik Çağ: II, Rönesans Dönemi: III, Modern Kimya Dönemi: I",
+      "E) Antik Çağ: III, Rönesans Dönemi: II, Modern Kimya Dönemi: I"
+    ],
+    "cevap": "A) Antik Çağ: I, Rönesans Dönemi: II, Modern Kimya Dönemi: III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Antik Çağ'da (Empedokles ve Aristo) tüm maddelerin hava, su, ateş ve toprak olmak üzere dört temel elementten oluştuğu kabul edilmiştir (I).\n2) Rönesans Dönemi'nde Robert Boyle, bilinen yöntemlerle daha basit maddelere ayrıştırılamayan saf maddeleri element olarak tanımlamıştır (II).\n3) Modern Kimya Dönemi'nde ise atom teorisinin gelişmesiyle element, tek tür atomdan oluşan saf madde olarak tanımlanır (III).\nDoğru eşleştirme Antik Çağ: I, Rönesans Dönemi: II, Modern Kimya Dönemi: III olduğundan cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_01_orb_004",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Antik çağlardaki insanlar ihtiyaçlarını karşılayabilmek için aşağıdakilerden hangisine başvurmamıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yiyecekleri pişirmek için ateşi kullanmışlardır.",
+      "B) Hayvan derilerini işleyerek kıyafet yapmışlardır.",
+      "C) Zeytinyağı ve soda karışımını temizlik amacıyla kullanmışlardır.",
+      "D) Bitkilerin kök ve yapraklarını boya amaçlı kullanmışlardır.",
+      "E) İlaçları sentetik olarak laboratuvarda üretmişlerdir."
+    ],
+    "cevap": "E) İlaçları sentetik olarak laboratuvarda üretmişlerdir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Antik çağlarda insanlar ateşi kullanarak yemek pişirmiş, hayvan derilerini işleyerek giysi yapmış, bitkisel yağlarla soda/kül karıştırarak sabun benzeri temizlik maddeleri elde etmiş ve bitki köklerinden doğal boyalar üretmiştir (A, B, C ve D doğru).\n2) Ancak antik çağlarda modern laboratuvarlar ve sentetik kimya teknikleri yoktu; insanlar hastalıkları doğal karışımlarla tedavi etmeye çalışıyordu. İlaçların laboratuvarda sentetik üretimi modern kimya dönemine aittir.\nDoğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_01_orb_005",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Kimya bilimi ile diğer bilimlerin etkileşimi sonucunda yeni bilim dalları ortaya çıkmıştır.\nAşağıdakilerden hangisi bunlardan biri değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Petrokimya",
+      "B) Nükleer Kimya",
+      "C) Organik Kimya",
+      "D) Jeokimya",
+      "E) Adli Kimya"
+    ],
+    "cevap": "C) Organik Kimya",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kimyanın jeoloji, fizik, tıp/hukuk gibi diğer alanlarla etkileşimi sonucu jeokimya, petrokimya, nükleer kimya ve adli kimya gibi disiplinlerarası alanlar doğmuştur.\n2) Organik kimya ise başka bir bilim dalıyla etkileşim sonucu ortaya çıkan bir alan değil, doğrudan kimyanın kendi ana alt disiplinlerinden (organik, anorganik, analitik, fizikokimya, biyokimya vb.) biridir.\nDoğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_01_orb_006",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Simya, bilim olarak kabul edilmese de birçok bilim dalının oluşması ve gelişmesinde rol oynamıştır.\nI. Kimya\nII. Eczacılık\nIII. Tıp\nIV. Metalurji\nYukarıda verilen bilim dallarından hangilerinin ortaya çıkmasına ve gelişimine simyanın katkısı olmuştur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) II ve III",
+      "D) I, III ve IV",
+      "E) I, II, III ve IV"
+    ],
+    "cevap": "E) I, II, III ve IV",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Simyacılar maddeleri dönüştürmeye ve ölümsüzlük iksirini bulmaya çalışırken hem kimyanın hem de hastalıkları iyileştirmeye yönelik çalışmalarıyla tıp ve eczacılığın gelişimine büyük katkı sağlamışlardır (I, II ve III doğru).\n2) Değersiz metalleri altına çevirme ve metalleri işleme çabaları sırasında alaşımlar elde ederek metalurji (metal bilimi) alanının gelişmesini sağlamışlardır (IV doğru).\nDoğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_01_orb_007",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "17. yy. da Alman simyacı Johann Joachim Becher yanma olayını açıklamak için \"Filojiston\" teorisini geliştirmiştir.\nBu teoriye göre,\nI. Yanıcı maddeler, yanıcı olmayan bir kısım da içerir.\nII. Maddenin yanıcı kısmına filojiston adı verilir.\nIII. Yanma sonucu açığa çıkan filojiston havaya karışır.\nIV. Doğadaki tüm maddeler yanar.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) II ve III",
+      "C) I ve IV",
+      "D) I, II ve III",
+      "E) I, III ve IV"
+    ],
+    "cevap": "D) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Filojiston (ateş ruhu) teorisine göre yanıcı maddeler iki kısımdan oluşur: yanıcı olan 'filojiston' kısmı ve yanmadan geriye kalan yanıcı olmayan kısım (I ve II doğru).\n2) Madde yandığında içindeki filojiston dışarı çıkarak havaya karışır (III doğru).\n3) Teori doğadaki tüm maddelerin yandığını savunmaz; kül veya taş gibi yanmayan maddeler filojiston içermeyen ya da filojistonunu kaybetmiş maddeler olarak görülür (IV yanlış).\nDoğru cevap D şıkkıdır."
+  },
+  {
+    "id": "kim_01_orb_008",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "I. Sistematik bilgi birikimi kullanılmaması\nII. Teorik temellerinin olmaması\nIII. Yalnızca sınama–yanılma yöntemine dayalı olması\nIV. Deneysel sonuçların, teorik çalışmalar ile desteklenmesi\nYukarıdakilerden hangileri simyanın bir bilim dalı olarak kabul edilmemesinin nedenlerindendir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) II ve III",
+      "C) I, II ve IV",
+      "D) II, III ve IV",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir uğraşın bilim sayılabilmesi için teorik temellere dayanması, kontrollü deneyler yapması ve sistematik bilgi birikimi oluşturması gerekir.\n2) Simyada sistematik bilgi birikimi olmaması, teorik temellerin bulunmaması ve çalışmaların yalnızca sınama–yanılma yöntemine dayanması onu bilim olmaktan çıkarır (I, II ve III doğru).\n3) Deneysel sonuçların teorik çalışmalarla desteklenmesi ise simyanın değil, modern kimya biliminin bir özelliğidir (IV yanlış).\nDoğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_01_orb_009",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Kimya bilimi, incelediği konulara göre başlıca altı alt alana ayrılır.\n\nBuna göre aşağıdakilerden hangisi bu alt alanlardan biri değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Biyokimya",
+      "B) Analitik Kimya",
+      "C) Eczacılık",
+      "D) Organik Kimya",
+      "E) Fizikokimya"
+    ],
+    "cevap": "C) Eczacılık",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kimya biliminin başlıca alt disiplinleri (alt alanları); Organik Kimya, Anorganik Kimya, Analitik Kimya, Biyokimya, Fizikokimya ve Polimer Kimyasıdır.\n2) Biyokimya, Analitik Kimya, Organik Kimya ve Fizikokimya kimyanın temel alt alanları arasında yer alır.\n3) Eczacılık ise kimyanın bir alt disiplini değil, kimya bilimi ile ilişkili başlıca meslek ve çalışma alanlarından biridir."
+  },
+  {
+    "id": "kim_01_orb_010",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Kimya biliminin bir alt disiplini ile ilgili,\n• Organik olmayan bileşiklerin özelliklerini inceler.\n• Metaller, ametaller, cam, çimento gibi malzemeler ile çalışır.\nbilgileri veriliyor.\n\nBuna göre kimyanın bu alt disiplini aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Analitik Kimya",
+      "B) Organik Kimya",
+      "C) Biyokimya",
+      "D) Fizikokimya",
+      "E) Anorganik Kimya"
+    ],
+    "cevap": "E) Anorganik Kimya",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Organik olmayan (karbon-hidrojen temelli olmayan asit, baz, tuz, su, mineral vb.) bileşiklerin özelliklerini inceleyen alt disiplin Anorganik Kimya'dır.\n2) Metaller, ametaller, cam ve çimento gibi yapı malzemeleriyle ilgili çalışmalar da Anorganik Kimya kapsamında yapılır.\n3) Bu nedenle doğru cevap Anorganik Kimya'dır."
+  },
+  {
+    "id": "kim_01_orb_011",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Kimya bilimi ile ilgili,\nI. Maddelerin yapısal özelliklerini inceler.\nII. Maddede meydana gelen değişimleri inceler.\nIII. Ortaya çıkması çok uzun bir sürecin sonucunda olmuştur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kimya; maddelerin yapısını, özelliklerini, birbiriyle etkileşimini ve geçirdiği değişimleri inceleyen bilim dalıdır. Bu nedenle I ve II. yargılar doğrudur.\n2) Kimya bilimi bir anda ortaya çıkmamıştır; simya döneminden başlayarak yüzyıllar süren birikim ve bilimsel yöntemlerin gelişimi sonucunda oluşmuştur. Bu nedenle III. yargı da doğrudur.\n3) Tüm yargılar doğru olduğu için cevap I, II ve III'tür."
+  },
+  {
+    "id": "kim_01_orb_012",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen iş alanlarından hangisi kimyacıların çalışma alanına girmez?",
+    "gorsel": null,
+    "siklar": [
+      "A) İlaç üretimi",
+      "B) Gübre sanayi",
+      "C) Petrokimya sanayi",
+      "D) Bilgisayar yazılımı",
+      "E) Boya sanayi"
+    ],
+    "cevap": "D) Bilgisayar yazılımı",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlaç üretimi, gübre sanayi, petrokimya sanayi ve boya sanayi doğrudan kimyasal maddelerin üretimi ve analizine dayandığı için kimyacıların başlıca çalışma alanlarıdır.\n2) Bilgisayar yazılımı ise bilişim ve yazılım mühendisliğinin alanıdır; kimyacıların çalışma alanına girmez.\n3) Bu nedenle doğru cevap Bilgisayar yazılımı'dır."
+  },
+  {
+    "id": "kim_01_orb_013",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Maddeleri tanıma, ayırma ve bileşenlerinin nitel ve nicel analizleri ile ilgilenen kimyanın alt disiplini aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Analitik Kimya",
+      "B) Anorganik Kimya",
+      "C) Fizikokimya",
+      "D) Biyokimya",
+      "E) Organik Kimya"
+    ],
+    "cevap": "A) Analitik Kimya",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir maddenin içinde hangi bileşenlerin bulunduğunu belirlemeye 'nitel analiz', bu bileşenlerin miktarlarını ölçmeye ise 'nicel analiz' denir.\n2) Maddeleri tanıma, bileşenlerine ayırma ve nitel-nicel analizlerini yapma işlemlerini inceleyen kimya alt disiplini Analitik Kimya'dır.\n3) Bu yüzden doğru cevap Analitik Kimya'dır."
+  },
+  {
+    "id": "kim_01_orb_014",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Petrokimya ile ilgili,\nI. Petrol ve doğal gazdan elde edilen ürünleri inceler.\nII. Cam, seramik porselen gibi maddelerin üretimiyle ilgilenir.\nIII. Kimya sektörünün büyük bir bölümünün ham madde ihtiyacını karşılar.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Petrokimya; petrol ve doğal gazdan yakıtlar, plastikler ve çeşitli kimyasal ham maddeler üreten endüstri alanıdır. Bu nedenle I ve III. yargılar doğrudur.\n2) Cam, seramik ve porselen gibi malzemelerin üretimi petrokimyanın değil, anorganik kimya ve silikat endüstrisinin ilgi alanına girer. Bu yüzden II. yargı yanlıştır.\n3) Yanlış olan yargı sorulduğundan doğru cevap Yalnız II'dir."
+  },
+  {
+    "id": "kim_01_orb_015",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "2015 yılında, Kimya dalında Nobel ödülünü kazanan ilk Türk bilim insanı Prof. Dr. Aziz Sancar'dır. Prof. Dr. Aziz Sancar Nobel ödülünü “Hücrelerin hasar gören DNA'larını nasıl onardığını ve genetik bilgisini koruduğunu haritalandıran” araştırmaları sayesinde kazanmıştır.\nProf. Dr. Aziz Sancar kimyanın hangi disiplininde araştırmalarını yapmaktadır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Organik kimya",
+      "B) Anorganik kimya",
+      "C) Biyokimya",
+      "D) Fizikokimya",
+      "E) Analitik kimya"
+    ],
+    "cevap": "C) Biyokimya",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Biyokimya; canlı organizmaların (hücre, doku vb.) yapısında bulunan kimyasal maddeleri ve canlılarda gerçekleşen kimyasal olayları inceleyen kimya disiplinidir.\n2) Soruda DNA onarımı ve genetik bilginin korunması gibi doğrudan canlı hücreye ait süreçlerden bahsedilmektedir.\n3) Bu nedenle Prof. Dr. Aziz Sancar'ın araştırmaları Biyokimya alanına girer."
+  },
+  {
+    "id": "kim_01_orb_016",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Sülfat (SO₄²⁻) çeşme sularında bulunan bir iyondur. Çeşme suyunda yüksek oranda sülfat bulunması insan sağlığı açısından sakıncalıdır. Türk Standartları Enstitüsü verilerine göre 1 litre çeşme suyunda en fazla 250 mg sülfat iyonu bulunmalıdır. Su kalite kontrol laboratuvarında çalışan bir kimyager şehir şebeke suyundan her gün belirli aralıklarla su örnekleri alarak içerdiği sülfat iyonunun analizini yapmaktadır.\nLaboratuvarda çalışan kimyagerin yaptığı sülfat (SO₄²⁻) iyonu analizi kimyanın hangi ana bilim dalıyla ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Anorganik kimya",
+      "B) Fizikokimya",
+      "C) Biyokimya",
+      "D) Organik kimya",
+      "E) Analitik kimya"
+    ],
+    "cevap": "E) Analitik kimya",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Analitik kimya; bir maddenin veya karışımın bileşenlerini (ne olduğunu) ve bu bileşenlerin miktarlarını (ne kadar olduğunu) belirleyen kimya disiplinidir.\n2) Su örneğinde sülfat (SO₄²⁻) iyonunun varlığını ve miktarının 250 mg sınırını aşıp aşmadığını ölçmek bir kimyasal analiz işlemidir.\n3) Bu yüzden yapılan çalışma Analitik kimya ana bilim dalıyla ilgilidir."
+  },
+  {
+    "id": "kim_01_orb_017",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Analitik kimyada, sıklıkla kullanılan analiz işlemleri ile maddenin yapısal özellikleri ve bileşenleri incelenir.\nBuna göre analiz türleriyle ilgili,\nI. Nitel (kalitatif) analiz: Bir maddenin hangi bileşenlerden oluştuğunu araştırır.\nII. Nicel (kantitatif) analiz: Bileşenlerin her birinin miktarlarını hesaplar.\nIII. Volumetrik analiz: Kütle ölçümüne dayalı incelemeler yapar.\nyukarıdaki açıklamalardan hangileri hatalı olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Nitel (kalitatif) analiz, örnekte hangi maddelerin bulunduğunu belirler (I doğru).\n2) Nicel (kantitatif) analiz, örnekteki bileşenlerin miktarını ya da oranını ölçer (II doğru).\n3) Volumetrik analiz (volüm = hacim), kütle değil hacim ölçümüne dayalıdır; kütle ölçümüne dayalı analiz ise gravimetrik analizdir (III hatalı).\n4) Hatalı olan sorulduğu için cevap Yalnız III'tür."
+  },
+  {
+    "id": "kim_01_orb_018",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Kimya konularının çeşitliliği, çokluğu ve çok farklı bileşik sınıflarının olması, bu bilim dalının zaman içerisinde alt ana disiplinlere (ana bilim dalı) ve alt disiplinlere ayrılmasına sebep olmuştur.\nBuna göre;\nI. Gıda kimyası\nII. Petrokimya\nIII. İlaç kimyası\nyukarıdaki alt disiplinlerden hangileri organik kimya ana bilim dalının alt disiplinlerindendir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Organik kimya, karbon temelli bileşiklerin yapısını, özelliklerini ve tepkimelerini inceler.\n2) Besin maddeleri (karbonhidrat, yağ, protein vb.), petrol ve türevleri (hidrokarbonlar) ile ilaçların etken maddeleri büyük oranda organik bileşiklerden oluşur.\n3) Bu nedenle gıda kimyası, petrokimya ve ilaç kimyası organik kimya ana bilim dalının alt disiplinleri arasında yer alır."
+  },
+  {
+    "id": "kim_01_orb_019",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Polimerlerin oluşumunu, kullanım alanlarını, fiziksel ve kimyasal özelliklerini inceleyen kimya disiplinine polimer kimyası denir.\nAşağıdaki maddelerden hangisi polimer kimyasının çalışma alanına girmez?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kauçuk",
+      "B) PVC",
+      "C) Teflon",
+      "D) Metal",
+      "E) Naylon"
+    ],
+    "cevap": "D) Metal",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Polimerler, monomer adı verilen çok sayıda küçük birimin birbirine bağlanmasıyla oluşan büyük zincirli moleküllerdir.\n2) Kauçuk, PVC (polivinil klorür), teflon ve naylon günlük hayatta sık kullanılan birer polimer maddedir.\n3) Metaller ise elementel veya alaşım yapılı inorganik maddelerdir, polimer değildir; bu yüzden polimer kimyasının çalışma alanına girmez."
+  },
+  {
+    "id": "kim_01_orb_020",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Günlük hayatta kullandığımız birçok ürün petrolün ayrıştırılması sonucunda elde edilir.\nI. Gaz yağı\nII. Makine motor yağı\nIII. Zaç yağı\nYukarıdakilerden hangileri petrokimyasal ürünlerden değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ham petrolün damıtılmasıyla LPG, benzin, gaz yağı, motorin ve makine motor yağları gibi petrokimyasal ürünler elde edilir (I ve II petrokimyasal üründür).\n2) Zaç yağı ise sülfürik asidin (H₂SO₄) yaygın adıdır; petrolden değil anorganik kimya süreçleriyle üretilen bir asittir.\n3) Bu nedenle petrokimyasal ürün olmayan Yalnız III'tür."
+  },
+  {
+    "id": "kim_01_orb_021",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen çalışma alanlarından hangisi metalurji mühendisliğine ait değildir? (Malzeme Türü - Örnek)",
+    "gorsel": null,
+    "siklar": [
+      "A) Elektronik malzemeler - diyotlar, transistörler, kapasitörler",
+      "B) Teknik seramik malzemeler - hafif zırh malzemeleri, yalıtım malzemeleri",
+      "C) Zirai malzemeler - gübre, tohum, sulama",
+      "D) Nanomalzemeler - nanoparçacıklar, nanoteller, nanotüpler",
+      "E) Demir ve demir dışı alaşımlar - alüminyum, titanyum, magnezyum"
+    ],
+    "cevap": "C) Zirai malzemeler - gübre, tohum, sulama",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Metalurji ve malzeme mühendisliği; metaller, alaşımlar, teknik seramikler, yarı iletken elektronik malzemeler ve nanomalzemelerin üretimi ve geliştirilmesiyle ilgilenir.\n2) Gübre, tohum ve sulama ise tarım (ziraat) alanının konularıdır; metalurji mühendisliğinin çalışma alanına girmez.\n3) Bu nedenle doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_01_orb_022",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki meslek ve çalışma alanı eşleştirmelerinden hangisi hatalıdır? (Meslek - Çalışma Alanı)",
+    "gorsel": null,
+    "siklar": [
+      "A) Kimyager - Yeni kimyasal ürünlerin geliştirilmesi",
+      "B) Eczacı - İlaç üretimi ve temin edilmesi",
+      "C) Kimya öğretmeni - Arge (araştırma geliştirme)",
+      "D) Metalürji mühendisliği - Demir ve çelik üretimi",
+      "E) Kimya mühendisi - Kimyasal maddelerin üretim yöntemlerinin geliştirilmesi"
+    ],
+    "cevap": "C) Kimya öğretmeni - Arge (araştırma geliştirme)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kimyagerler ve kimya mühendisleri laboratuvar ve sanayide Ar-Ge (araştırma-geliştirme) ve üretim süreçlerinde görev alır.\n2) Eczacılar ilaç üretimi/temini ile, metalürji mühendisleri ise metal ve alaşım (demir-çelik gibi) üretimiyle ilgilenir.\n3) Kimya öğretmeninin temel çalışma alanı ise eğitim-öğretim faaliyetleridir; Ar-Ge başlıca çalışma alanı değildir. Bu yüzden C eşleştirmesi hatalıdır."
+  },
+  {
+    "id": "kim_01_orb_023",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi bir eczacının çalışma alanlarından biri olamaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Doktorlar tarafından düzenlenen reçetelerde yer alan hazır ilaçları hastalara sunar.",
+      "B) Laboratuvarda ilaçların analizi ve ilaçların geliştirilmesi ile ilgili araştırmalar yapar.",
+      "C) Yeni ilaçların geliştirilmesi için laboratuvarda araştırma çalışmaları yapar.",
+      "D) Hastaların durumuna göre ilaç önerilerinde bulunur.",
+      "E) Tıbbi veya diğer amaçlar için kullanılan maddeleri hazırlar ve kurallarına göre dağıtımını yapar."
+    ],
+    "cevap": "D) Hastaların durumuna göre ilaç önerilerinde bulunur.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eczacılar; ilaçların hazırlanması, analizi, geliştirilmesi ve doktorun yazdığı reçeteye uygun şekilde hastaya sunulması süreçlerinden sorumludur.\n2) Hastalığı teşhis etmek ve hastanın durumuna göre ilaç önerip reçete etmek yalnızca doktorların (hekimlerin) yetki ve sorumluluğundadır.\n3) Bu nedenle D seçeneği bir eczacının çalışma alanı olamaz."
+  },
+  {
+    "id": "kim_01_orb_024",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Sodyum elementi ile ilgili,\nI. Sembolü S'dir.\nII. Tek atomlu (monoatomik) yapıdadır.\nIII. Saf maddedir.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. öncül yanlıştır: Sodyum elementinin sembolü Latince 'Natrium' adından gelen Na'dır. S sembolü ise kükürt (Sulfur) elementine aittir.\n2) II. öncül doğrudur: Sodyum bir metaldir ve metaller doğada tek atomlu (monoatomik) yapıda bulunur.\n3) III. öncül doğrudur: Bütün elementler tek cins atomdan oluşan saf (arı) maddelerdir.\n4) Soru yanlış olanı sorduğu için cevap Yalnız I olur."
+  },
+  {
+    "id": "kim_01_orb_025",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Elementlere ait aşağıdaki sembol ve ad eşleştirmelerinden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) He - Helyum",
+      "B) K - Kalsiyum",
+      "C) Mg - Magnezyum",
+      "D) Na - Sodyum",
+      "E) Ba - Baryum"
+    ],
+    "cevap": "B) K - Kalsiyum",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Element sembolleri elementlerin Latince adlarından türetilir.\n2) He (Helyum), Mg (Magnezyum), Na (Natrium - Sodyum) ve Ba (Baryum) eşleştirmeleri doğrudur.\n3) Ancak K sembolü Latince 'Kalium' olan Potasyum elementine aittir. Kalsiyum elementinin sembolü ise Ca'dır.\n4) Bu nedenle yanlış eşleştirme B şıkkındadır."
+  },
+  {
+    "id": "kim_01_orb_026",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Günümüzde kullanılan element sembolleri ile ilgili,\nI. Elementlerin Latince adları esas alınarak oluşturulmuştur.\nII. J. J. Berzelius tarafından geliştirilmiştir.\nIII. Yalnızca bir harften oluşmaktadır.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. ifade doğrudur: Günümüzdeki element sembolleri elementlerin Latince adlarının ilk harfi veya ilk harfi ile birlikte başka bir harfi alınarak oluşturulur.\n2) II. ifade doğrudur: Modern harf sembol sistemini 1818 yılında İsveçli kimyager Jöns Jakob Berzelius geliştirmiştir.\n3) III. ifade yanlıştır: Element sembolleri bir harften (H, C, O gibi) oluşabileceği gibi ilk harfi büyük, ikinci harfi küçük olmak üzere iki harften de (He, Na, Fe gibi) oluşabilir.\n4) Dolayısıyla doğru ifadeler I ve II'dir."
+  },
+  {
+    "id": "kim_01_orb_027",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Elementlerle ilgili aşağıda verilen ifadelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Belirli koşullarda, sabit erime ve kaynama noktaları vardır.",
+      "B) Fiziksel ve kimyasal yöntemlerle daha basit maddelere ayrıştırılamazlar.",
+      "C) Atomik ya da moleküler yapıda bulunabilirler.",
+      "D) İki veya daha fazla tür atomdan oluşurlar.",
+      "E) Saf maddelerdir."
+    ],
+    "cevap": "D) İki veya daha fazla tür atomdan oluşurlar.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Elementler tek cins (aynı tür) atomlardan oluşan saf maddelerdir. Saf madde oldukları için belirli basınçta sabit erime ve kaynama noktalarına sahiptirler.\n2) Kimyasal veya fiziksel yöntemlerle daha basit maddelere ayrıştırılamazlar.\n3) Doğada tek atomlu (He, Fe gibi atomik) ya da aynı tür atomların birleşmesiyle oluşan (H₂, O₂, S₈ gibi moleküler) yapıda bulunabilirler.\n4) 'İki veya daha fazla tür atomdan oluşma' özelliği elementlere değil, bileşiklere aittir. Bu yüzden D şıkkı yanlıştır."
+  },
+  {
+    "id": "kim_01_orb_028",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Bileşikler ile ilgili;\nI. Saf maddelerdir.\nII. Farklı elementlerin belirli oranlarda birleşmesi ile oluşurlar.\nIII. Fiziksel yöntemlerle daha basit maddelere ayrışabilirler.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. ifade doğrudur: Bileşikler (elementler gibi) saf ve homojen (hal değişimi hariç) maddelerdir.\n2) II. ifade doğrudur: En az iki farklı tür elementin belirli kütle oranlarında kimyasal bağlarla birleşmesi sonucu bileşikler oluşur.\n3) III. ifade yanlıştır: Bileşikler süzme, damıtma gibi fiziksel yöntemlerle bileşenlerine ayrılamaz; yalnızca elektroliz veya ısıtma gibi kimyasal yöntemlerle ayrıştırılabilir.\n4) Doğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_01_orb_029",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "I. He\nII. H₂\nIII. NO₂\nYukarıda verilen maddelerin sınıflandırılması hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I: Element, II: Bileşik, III: Bileşik",
+      "B) I: Element, II: Element, III: Bileşik",
+      "C) I: Element, II: Bileşik, III: Element",
+      "D) I: Bileşik, II: Element, III: Bileşik",
+      "E) I: Bileşik, II: Element, III: Element"
+    ],
+    "cevap": "B) I: Element, II: Element, III: Bileşik",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tek tür atom içeren maddeler element, en az iki farklı tür atom içeren saf maddeler bileşiktir.\n2) I (He): Sadece helyum atomlarından oluştuğu için atomik yapılı bir elementtir.\n3) II (H₂): İki tane aynı cins (hidrojen) atomdan oluştuğu için moleküler yapılı bir elementtir.\n4) III (NO₂): Azot (N) ve oksijen (O) olmak üzere iki farklı elementin birleşmesiyle oluştuğu için bileşiktir.\n5) Sıralama Element, Element, Bileşik şeklinde olmalıdır."
+  },
+  {
+    "id": "kim_01_orb_030",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "I. Sembollerle gösterilirler.\nII. Yapılarında tek cins atom bulunur.\nIII. Aynı şartlarda belirli erime ve kaynama noktaları vardır.\nYukarıda verilen özelliklerden hangileri element ve bileşikler için ortaktır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. özellik ortak değildir: Elementler sembollerle (Na, Fe), bileşikler ise formüllerle (H₂O, NaCl) gösterilir.\n2) II. özellik ortak değildir: Elementlerde tek cins atom bulunurken, bileşiklerde en az iki farklı cins atom bulunur.\n3) III. özellik ortaktır: Hem elementler hem de bileşikler saf (arı) madde olduğu için aynı dış basınç ve şartlarda belirli, sabit erime ve kaynama noktalarına sahiptirler.\n4) Dolayısıyla ortak olan özellik Yalnız III'tür."
+  },
+  {
+    "id": "kim_01_orb_031",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "CaCO₃ katısı ısıtıldığında parçalanarak CaO katısı ve CO₂ gazlarına ayrışır.\nBuna göre, aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) CaCO₃ kireç taşıdır.",
+      "B) CaO sönmemiş kireçtir.",
+      "C) CaCO₃ bileşiği kimyasal değişime uğramıştır.",
+      "D) CaCO₃ ısıtıldığında elementlerine ayrışmıştır.",
+      "E) CO₂ gazı farklı tür elementlerden oluşmuştur."
+    ],
+    "cevap": "D) CaCO₃ ısıtıldığında elementlerine ayrışmıştır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A ve B doğrudur: CaCO₃ bileşiğinin yaygın adı kireç taşı, CaO bileşiğinin yaygın adı ise sönmemiş kireçtir.\n2) C doğrudur: Bir bileşiğin ısı etkisiyle daha basit maddelere parçalanması kimyasal bir değişimdir.\n3) E doğrudur: CO₂ gazı karbon (C) ve oksijen (O) olmak üzere iki farklı tür elementten oluşan bir bileşiktir.\n4) D yanlıştır: CaCO₃ ısıtıldığında kalsiyum, karbon ve oksijen elementlerine değil; kendisinden daha basit iki bileşik olan CaO ve CO₂'ye ayrışmıştır."
+  },
+  {
+    "id": "kim_01_orb_032",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Bazı bileşikler için element adlarını içermeyen geleneksel (yaygın) adları kullanılır.\nAşağıdaki maddelerden hangisinin geleneksel adı yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) H₂O - Su",
+      "B) NaOH - Sud kostik",
+      "C) NaCl - Sofra tuzu",
+      "D) HCOOH - Sirke asidi",
+      "E) HNO₃ - Kezzap"
+    ],
+    "cevap": "D) HCOOH - Sirke asidi",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yaygın adları verilen bileşikleri kontrol edelim:\n   - H₂O: Su (Doğru)\n   - NaOH: Sud kostik (Doğru)\n   - NaCl: Sofra tuzu / Yemek tuzu (Doğru)\n   - HNO₃: Kezzap (Doğru)\n2) HCOOH formik asittir ve yaygın adı 'karınca asidi'dir.\n3) 'Sirke asidi' (asetik asit) olarak bilinen bileşiğin formülü ise CH₃COOH şeklindedir.\n4) Bu nedenle D şıkkındaki eşleştirme yanlıştır."
+  },
+  {
+    "id": "kim_01_orb_033",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "I. Moleküler yapıdadırlar.\nII. Homojendirler.\nIII. Kimyasal yöntemlerle daha küçük maddelere ayrışabilirler.\n\nYargılarından hangileri bileşikler için her zaman doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bileşiklerin tamamı moleküler yapıda değildir; örneğin sofra tuzu (NaCl) gibi iyonik bileşikler molekül değil, iyonik kristal örgü yapısındadır. Bu nedenle I. yargı her zaman doğru değildir.\n2) Bileşikler saf maddelerdir ve tek fazdayken homojendirler; ancak hal değişimi (erime, kaynama vb.) sırasında iki faz bir arada bulunduğu için heterojen görünüm sergileyebilirler. Bu yüzden II. yargı da her zaman doğru değildir.\n3) Bileşikler en az iki farklı tür atomun kimyasal bağlarla birleşmesiyle oluşur ve kimyasal yöntemlerle (elektroliz, ısıtma gibi) kendilerini oluşturan daha küçük maddelere ayrışabilirler. Bu nedenle III. yargı her zaman doğrudur."
+  },
+  {
+    "id": "kim_01_orb_034",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Son yıllarda dünyada antibiyotiklerin kontrolsüz bir şekilde kullanımı sonucu insanlarda antibiyotik direnci artmıştır. Bu nedenle bakterilerin yol açtığı hastalıklara karşı yeni antibiyotiklerin geliştirilmesine yönelik çalışmalar devam etmektedir. Bilim insanları yaptıkları çalışmalar sonucunda arıların midesindeki bir laktik asit türünün MRSA cinsi hastalıklara yol açan bir bakteriye karşı etkili olduğunu keşfetmiştir.\n\nYapılan bu çalışma hangi kimya alanı ile yakından ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Polimer kimyası",
+      "B) İnorganik kimya",
+      "C) Biyokimya",
+      "D) Endüstriyel kimya",
+      "E) Analitik kimya"
+    ],
+    "cevap": "C) Biyokimya",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Biyokimya; canlı organizmaların (insan, hayvan, bitki, bakteri vb.) yapısında bulunan kimyasal maddeleri ve canlılarda gerçekleşen kimyasal süreçleri inceleyen kimya alt disiplinidir.\n2) Soruda arıların midesinde bulunan bir laktik asit türünün bakterilere karşı etkisi ve insanlardaki antibiyotik direncine karşı ilaç geliştirilmesi anlatılmaktadır; yani doğrudan canlılar ve biyolojik moleküller arasındaki kimyasal etkileşimler incelenmektedir.\n3) Diğer seçenekler ise plastik/kauçuk gibi büyük molekülleri (polimer kimyası), anorganik bileşikleri (inorganik kimya), sanayi üretimini (endüstriyel kimya) ve madde bileşiminin belirlenmesini (analitik kimya) inceler. Bu nedenle doğru cevap Biyokimya olur."
+  },
+  {
+    "id": "kim_01_orb_035",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Mg(katı) + H₂SO₄(suda) → MgSO₄(suda) + H₂(gaz)\n\nAristonun element kavramına göre yukarıdaki tepkimede yer alan maddelerle ilgili,\nI. Mg toprak elementidir.\nII. H₂ hava elementidir.\nIII. H₂SO₄ element değildir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aristo'nun dört element kuramına göre evrendeki tüm maddeler toprak, su, hava ve ateş olmak üzere 4 temel elementten oluşur ve maddeler fiziksel hallerine göre bu elementlerle eşleştirilir (katılar toprak, sıvılar/çözeltiler su, gazlar hava).\n2) Tepkimede Mg katı halde olduğu için Aristo'ya göre toprak elementidir (I. yargı doğrudur). H₂ ise gaz halde olduğu için hava elementidir (II. yargı doğrudur).\n3) H₂SO₄(suda) sulu/sıvı halde bulunduğundan Aristo'nun element anlayışına göre \"su\" elementi olarak sınıflandırılır; bu nedenle \"element değildir\" ifadesi Aristo'ya göre yanlıştır (III. yargı yanlış, yalnızca modern kimyaya göre bileşiktir)."
+  },
+  {
+    "id": "kim_01_orb_036",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "• Yapısında 4 farklı türde atom içerir.\n• Bir molekülünde 8 tane atom vardır.\n• Yaygın adı göz taşıdır.\n• Poliatomik bir elementtir.\n\nYukarıda verilen özellikler ile aşağıdaki maddeler eşleştirildiğinde hangi madde dışarıda kalır?",
+    "gorsel": null,
+    "siklar": [
+      "A) CuSO₄",
+      "B) NH₃",
+      "C) CH₃COOH",
+      "D) NaHCO₃",
+      "E) S₈"
+    ],
+    "cevap": "B) NH₃",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) \"Yapısında 4 farklı türde atom içerir\" özelliği NaHCO₃ ile eşleşir (Na, H, C ve O olmak üzere 4 farklı atom içerir).\n2) \"Bir molekülünde 8 tane atom vardır\" özelliği asetik asit (CH₃COOH) ile eşleşir (2 C + 4 H + 2 O = 8 atom).\n3) \"Yaygın adı göz taşıdır\" özelliği bakır(II) sülfat (CuSO₄) ile eşleşir. \"Poliatomik bir elementtir\" özelliği ise 8 kükürt atomunun birleşmesiyle oluşan S₈ molekülü ile eşleşir.\n4) Geriye kalan NH₃ (amonyak) 2 farklı türde atom (N ve H) içerir, bir molekülünde 4 atom bulunur ve bir bileşiktir; bu nedenle verilen özelliklerden hiçbiriyle eşleşmez."
+  },
+  {
+    "id": "kim_01_orb_037",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Metal — Kullanım Alanı\nI. Kurşun — Barometre, termometre ve floresan lambalarda\nII. Magnezyum — Çimento ve kireç üretimi\nIII. Demir — Çelik üretimi\n\nYukarıda verilen metal ve kullanım alanı eşleştirilmelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. eşleştirmede verilen barometre, termometre ve floresan lambalarda kullanılan metal kurşun (Pb) değil, oda sıcaklığında sıvı olan cıvadır (Hg). Kurşun daha çok akü ve radyasyon kalkanı yapımında kullanılır.\n2) II. eşleştirmede verilen çimento ve kireç üretiminde kullanılan temel metal magnezyum (Mg) değil, kalsiyumdur (Ca).\n3) III. eşleştirmede verilen demir (Fe), yüksek dayanımı nedeniyle karbonla alaşımlandırılarak çelik üretiminde kullanılan ana metaldir. Bu nedenle yalnızca III doğrudur."
+  },
+  {
+    "id": "kim_01_orb_038",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Moleküler yapıda olduğu bilinen saf X maddesi ile ilgili,\nI. Homojendir.\nII. Elementtir.\nIII. Bileşiktir.\nyargılarından hangilerinin doğruluğu kesin değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Saf maddeler (elementler ve bileşikler) genellikle homojendir; ancak hal değişimi sırasında (örneğin buz + su gibi katı ve sıvının bir arada bulunduğu anda) heterojen görünümde olabilirler. Bu nedenle I. yargı kesin değildir.\n2) Moleküler yapıda olan saf madde O₂ veya P₄ gibi bir element molekülü olabileceği gibi H₂O veya CO₂ gibi kovalent bağlı bir bileşik molekülü de olabilir.\n3) Bu yüzden maddenin kesinlikle element (II) ya da kesinlikle bileşik (III) olduğu söylenemez. Üç yargının da doğruluğu kesin değildir."
+  },
+  {
+    "id": "kim_01_orb_039",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Saf kireç taşının homojen olması,\nI. Yapısında tek cins molekül bulunması\nII. Farklı cins atomlar içermesi\nIII. Her yerinde aynı özelliği göstermesi\nyargılarından hangileri ile açıklanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Homojenlik, bir maddenin tek bir görünümde olması ve her yerinde aynı fiziksel ve kimyasal özellikleri göstermesi demektir. Bu nedenle III. yargı homojenliği doğrudan açıklar.\n2) Kireç taşı (CaCO₃) iyonik yapılı bir bileşiktir; moleküler yapıda değildir, dolayısıyla I. yargı yanlıştır.\n3) Farklı cins atomlar içermesi (II) maddenin bileşik olduğunu gösterir; tek başına homojen olmasını açıklamaz."
+  },
+  {
+    "id": "kim_01_orb_040",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "I. Ağır metallerin (civa, kadmiyum, kurşun vb.) endüstriyel atık sularından uzaklaştırılması.\nII. Tarım alanlarında toprak verimini artırmak için azot, fosfor ve potasyum gibi temel besinlerle toprağın zenginleştirilmesi.\nIII. İlaçların laboratuvarda sentezi ya da doğadan elde edilişi.\nYukarıda verilen çalışma alanlarından hangileri kimya ile ilişkilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Atık sulardan ağır metallerin ayrıştırılması ve su arıtımı çevre kimyası ve analitik kimyanın doğrudan çalışma alanıdır (I doğru).\n2) Toprağa azot, fosfor ve potasyum içeren yapay veya doğal gübrelerin uygulanması gübre endüstrisi ve tarım kimyası ile ilgilidir (II doğru).\n3) İlaç etken maddelerinin sentezi ve saflaştırılması ilaç (farmasötik) kimyasının temel uğraşıdır (III doğru).\n4) Bu nedenle verilen çalışmaların tamamı kimya bilimi ile ilişkilidir."
+  },
+  {
+    "id": "kim_01_orb_041",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Saf madde olduğu bilinen X, Y ve Z maddeleriyle ilgili,\n• X, tek cins atom içeren bir moleküldür.\n• Y, tek tür molekül içeren bir maddedir.\n• Z'nin en küçük yapı taşı atomdur.\nbilgileri veriliyor.\nBuna göre X, Y ve Z maddeleri aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) X: Cl₂, Y: CaO, Z: He",
+      "B) X: Na, Y: H₂O, Z: H₂",
+      "C) X: O₃, Y: HCl, Z: KOH",
+      "D) X: S₈, Y: P₄, Z: K",
+      "E) X: P₄, Y: Na₂O, Z: K"
+    ],
+    "cevap": "D) X: S₈, Y: P₄, Z: K",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) X tek cins atom içeren bir molekül (element molekülü) olmalıdır: Cl₂, O₃, S₈ ve P₄ olabilir; Na atomik yapılı olduğu için B şıkkı elenir.\n2) Y tek tür molekül içerdiğine göre moleküler yapılı bir element veya kovalent bileşik olmalıdır: CaO ve Na₂O iyonik bileşiktir (molekül içermez, birim hücrelerden oluşur), bu nedenle A ve E şıkları elenir.\n3) Z'nin en küçük yapı taşı atomdur; yani Z atomik yapılı bir element olmalıdır: KOH bir bileşik olduğu için C şıkkı elenir. K (potasyum) atomik yapılı metalik bir elementtir.\n4) Tüm koşulları sağlayan seçenek D şıkkıdır (X: S₈, Y: P₄, Z: K)."
+  },
+  {
+    "id": "kim_01_orb_042",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "İyonik bağlı bileşikler suda iyonlarına ayrışarak çözünür.\nBuna göre, MgSO₄ ve KCl tuzları ile hazırlanan sulu çözeltide aşağıdaki iyonlardan hangisi bulunmaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Magnezyum",
+      "B) Kalsiyum",
+      "C) Potasyum",
+      "D) Sülfat",
+      "E) Klorür"
+    ],
+    "cevap": "B) Kalsiyum",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) MgSO₄ tuzu suda çözündüğünde Mg²⁺ (magnezyum) katyonu ve SO₄²⁻ (sülfat) anyonu oluşturur.\n2) KCl tuzu suda çözündüğünde K⁺ (potasyum) katyonu ve Cl⁻ (klorür) anyonu oluşturur.\n3) Çözeltide magnezyum, potasyum, sülfat ve klorür iyonları bulunur; ancak kalsiyum (Ca²⁺) iyonu bu tuzların yapısında olmadığı için çözeltide bulunmaz."
+  },
+  {
+    "id": "kim_01_orb_043",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Fosil yakıtların yanması ya da volkanik olaylar sonucunda atmosfere çeşitli gazlar salınır.\nI. CO\nII. CO₂\nIII. NO₂\nIV. SO₂\nAtmosfere salınan yukarıdaki gazlardan hangileri insan sağlığına ciddi zararlar verir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve III",
+      "C) II ve III",
+      "D) II ve IV",
+      "E) I, III ve IV"
+    ],
+    "cevap": "E) I, III ve IV",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) CO (karbonmonoksit) çok zehirli bir gazdır; kandaki hemoglobine bağlanarak dokulara oksijen taşınmasını engeller ve ölüme yol açabilir (I zararlı).\n2) CO₂ (karbondioksit) atmosferin doğal bileşenlerindendir ve küresel ısınmaya (sera etkisine) neden olur; normal düzeylerde doğrudan zehirli etki göstermez (II elenir).\n3) NO₂ (azot dioksit) ve SO₂ (kükürt dioksit) keskin kokulu, zehirli ve tahriş edici gazlardır; solunum yolu hastalıklarına ve asit yağmurlarına neden olurlar (III ve IV zararlı).\n4) Doğru cevap I, III ve IV'tür."
+  },
+  {
+    "id": "kim_01_orb_044",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Bir kimyasal madde için,\n• Patlayıcı, yanıcı ve yakıcı değildir.\n• Hafif ya da şiddetli zehir etkisi vardır.\nbilgileri veriliyor.\nBuna göre, bu madde ile çalışırken,\nI. Yüz, göz ve cilde temas etmemesine dikkat edilmelidir.\nII. Gözlük ve eldiven kullanmak gerekmez.\nIII. Çeker ocak içerisinde çalışmak gerekir.\nönlemlerinden hangileri alınmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen özellikler toksik (zehirli) bir maddeyi tanımlar. Toksik maddeler soluma, yutma veya deri yoluyla vücuda girerek zehirlenmeye yol açabilir.\n2) Bu nedenle yüz, göz ve cilde temas etmemesine özen gösterilmeli (I doğru) ve buharlarının solunmaması için çeker ocak içinde çalışılmalıdır (III doğru).\n3) Gözlük ve eldiven gibi kişisel koruyucu donanımlar mutlaka kullanılmalıdır; bu yüzden II. ifade yanlıştır."
+  },
+  {
+    "id": "kim_01_orb_045",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Bileşiklerle ilgili;\nI. Saf maddelerdir.\nII. Fiziksel yöntemlerle bileşenlerine ayrılabilir.\nIII. En az iki farklı türde atom içerirler.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bileşikler, elementler gibi saf (arı) maddelerdir (I doğru).\n2) Bileşikler en az iki farklı türde element atomunun belirli oranlarda kimyasal bağlarla birleşmesiyle oluşur (III doğru).\n3) Bileşikler süzme, damıtma gibi fiziksel yöntemlerle değil; yalnızca elektroliz veya ısıtma gibi kimyasal yöntemlerle bileşenlerine ayrılabilir. Bu nedenle II. yargı yanlıştır."
+  },
+  {
+    "id": "kim_01_orb_046",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Antik çağda yaşamış ve bugünkü kimya biliminin ortaya çıkmasına katkı sağlamış simyacıların amaçları arasında,\nI. Değersiz madenleri altına çevirmek.\nII. Ölümsüzlük iksirini bulmak.\nIII. Elementleri keşfederek periyodik bir sistem oluşturmak.\nyukarıda verilenlerden hangileri yer alır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Simya (alşimi), modern kimya öncesinde insanların doğayı tanımaya ve ihtiyaçlarını karşılamaya çalıştığı deneme-yanılma dönemidir.\n2) Simyacıların en temel iki hayali vardı: değersiz madenleri altına dönüştürmek (felsefe taşı arayışı) ve ölümsüzlük iksirini (ab-ı hayat) bulmak. Bu nedenle I ve II doğrudur.\n3) Elementleri atom numaralarına göre sıralayıp periyodik sistem oluşturmak ise teorik ve deneysel temellere dayanan modern kimya döneminin (Mendeleyev ve Moseley gibi bilim insanlarının) çalışmasıdır; III yanlıştır."
+  },
+  {
+    "id": "kim_01_orb_047",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Simya ile ilgili aşağıda verilenlerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sistematik bilgi birikimi yoktur.",
+      "B) Teorik temellere dayalı çalışmalar içermez.",
+      "C) Bir bilim dalıdır.",
+      "D) Yalnızca sınama-yanılma yöntemi kullanır.",
+      "E) Günümüz kimya bilimine katkı sağlamıştır."
+    ],
+    "cevap": "C) Bir bilim dalıdır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir uğraşın bilim dalı sayılabilmesi için teorik temellere, kontrollü deneylere ve sistematik bilgi birikimine dayanması gerekir.\n2) Simyada bu özellikler yoktur; çalışmalar yalnızca sınama-yanılma (deneme-yanılma) yöntemine dayanır. Bu yüzden A, B ve D ifadeleri doğrudur.\n3) Simyacılar tesadüfen de olsa cam, barut, asitler ve damıtma gibi pek çok madde ve yöntem bularak modern kimyaya katkı sağlamıştır (E doğru).\n4) Dolayısıyla simya bir bilim dalı değildir; C seçeneği yanlıştır."
+  },
+  {
+    "id": "kim_01_orb_048",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki görüşlerden hangisi antik çağ filozofu Aristo'ya ait olamaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Ateş, hava, su ve toprak olmak üzere dört temel element bulunur.",
+      "B) Doğadaki her şey dört temel elementin farklı şekillerde ve oranlarda birleşmesi ile oluşur.",
+      "C) Soğuk ve kuru olan element topraktır.",
+      "D) Ateş elementi, kuru ve sıcaktır.",
+      "E) Maddelerin özellikleri yalnızca deneysel yolla açıklanabilir."
+    ],
+    "cevap": "E) Maddelerin özellikleri yalnızca deneysel yolla açıklanabilir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aristo, maddenin yapısını deney yaparak değil, felsefi akıl yürütme ve gözlem yoluyla açıklamaya çalışmıştır.\n2) Aristo'ya göre doğadaki her şey ateş (sıcak-kuru), hava (sıcak-ıslak), su (soğuk-ıslak) ve toprak (soğuk-kuru) olmak üzere dört temel elementin farklı oranlarda birleşmesinden oluşur. Bu yüzden A, B, C ve D seçenekleri Aristo'nun görüşüdür.\n3) Maddelerin özelliklerinin deneysel yöntemlerle açıklanması modern bilim ve kimya anlayışına aittir; Aristo'ya ait olamaz."
+  },
+  {
+    "id": "kim_01_orb_049",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "MS 800'lerde yaşamış bir simyacı kurumuş bir göl yatağından bir kaya parçası çıkarıyor.\nI. İlk olarak bu kayayı parçalayıp değirmende öğütüyor.\nII. Toz haldeki karışımı suya atıyor.\nIII. Suda çözünmeyen katıyı süzerek ayırıyor.\nIV. Suyu buharlaştırarak beyaz renkli bir katı elde ediyor.\nV. Bu beyaz katıyı eritip, sıvıyı elektroliz ediyor.\nYukarıda anlatılan işlemlerden hangilerini bir simyacının yapmış olması mümkün değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız V",
+      "B) Yalnız III",
+      "C) II ve IV",
+      "D) IV ve V",
+      "E) I ve V"
+    ],
+    "cevap": "A) Yalnız V",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Simyacılar fiziksel ayırma ve saflaştırma yöntemlerini (öğütme, suda çözme, süzme, buharlaştırma, kristallendirme, damıtma) yaygın olarak kullanmışlardır. Dolayısıyla I, II, III ve IV numaralı işlemler simya döneminde yapılabilirdi.\n2) Elektroliz ise bir maddenin elektrik akımı yardımıyla bileşenlerine ayrıştırılmasıdır. Elektrik enerjisi ve elektroliz yöntemi modern kimya çağında geliştirilmiştir.\n3) Bu nedenle MS 800'lerde yaşayan bir simyacının V. işlemi (elektroliz) yapması mümkün değildir."
+  },
+  {
+    "id": "kim_01_orb_050",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Tarih boyunca insanoğlu hayatını sürdürebilmek ve daha iyi hale getirebilmek için çalışmış, bunu yaparken de birçok yeni madde bulmuştur.\nAşağıda verilen maddelerden hangisi eski çağ insanlarının sınama-yanılma yoluyla keşfettiği bu maddelerden biri değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Zaç yağı",
+      "B) Kezzap",
+      "C) Plastik",
+      "D) Kıbrıs taşı",
+      "E) Şap"
+    ],
+    "cevap": "C) Plastik",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eski çağlarda ve simya döneminde insanlar zaç yağı (H₂SO₄), kezzap (HNO₃), kıbrıs taşı (FeSO₄) ve şap gibi maddeleri sınama-yanılma yoluyla keşfetmiş ve günlük yaşamda kullanmışlardır.\n2) Plastik ise petrolden elde edilen yapay bir polimerdir ve ancak 19.-20. yüzyılda modern kimya ve polimer biliminin gelişmesiyle üretilebilmiştir.\n3) Bu nedenle plastik, eski çağ insanlarının keşfettiği maddelerden biri değildir."
+  },
+  {
+    "id": "kim_01_orb_051",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Günümüzde kimya laboratuvarlarında sıkça kullanılan damıtma sisteminin çok benzeri olan imbik, simya döneminde kullanılmaktaydı.\nSimya döneminde keşfedilen imbik,\nI. Bitkilerden esans eldesi\nII. Çeşitli maddelerden zaç yağı, kezzap, tuz ruhu gibi asitlerin eldesi\nIII. Ham petrolden gaz yağı eldesi\nyukarıdakilerden hangilerinin elde edilmesi amacıyla kullanılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İmbik, sıvıları buharlaştırıp yoğunlaştırarak ayırmaya yarayan ilkel bir damıtma düzeneğidir ve özellikle Cabir bin Hayyan gibi simyacılar tarafından geliştirilmiştir.\n2) Simyacılar imbiği bitkilerden güzel kokulu esanslar (parfüm/yağ) elde etmek ve zaç yağı (H₂SO₄), kezzap (HNO₃), tuz ruhu (HCl) gibi asitleri üretmek için kullanmışlardır (I ve II doğru).\n3) Ham petrolden gaz yağı eldesi ise petrol endüstrisi ve modern ayrımsal damıtma kuleleriyle (19. yüzyıl sonrası) ortaya çıkmıştır (III yanlış)."
+  },
+  {
+    "id": "kim_01_orb_052",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Eski çağlarda insanların uğraşları sonucunda ortaya çıkan birçok kazanım, günümüz bilim dünyasına ışık tutmuştur.\nBuna göre,\nI. Bitkilerden bazı bileşenlerin ayrılıp elde edilmesi,\nII. Madenlerin işlenmesi,\nIII. Metalleri kullanarak bazı alaşımların eldesi,\nuğraşlarından hangilerinin simyadan kimya bilimine aktarılanlar arasında olduğu söylenebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Simyacılar bitkilerden ilaç, boya ve esans gibi bileşenleri özütleme ve damıtma gibi yöntemlerle ayırmayı öğrenmişlerdir (I doğru).\n2) Eski çağlarda demir, bakır, kalay gibi madenler cevherlerinden elde edilip işlenmiştir (II doğru).\n3) Bakır ve kalayı karıştırarak tunç (bronz) gibi alaşımlar üretmek de eski çağlardan günümüz metalürji ve kimya bilimine aktarılan önemli kazanımlardandır (III doğru).\n4) Bu nedenle her üç uğraş da simyadan kimyaya aktarılan birikimler arasındadır."
+  },
+  {
+    "id": "kim_01_orb_053",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Aristo'nun ortaya koyduğu dört temel element kavramıyla ilgili,\nI. Toprak, ateş, hava ve su dört temel elementtir.\nII. Düşünceye dayalı olarak ortaya çıkmıştır.\nIII. Günümüzde de geçerliliğini korumaktadır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aristo'ya göre doğadaki bütün maddeler dört temel elementten oluşur: toprak, ateş, hava ve su (I doğru).\n2) Bu kuram deney ve ölçüme değil, tamamen felsefi düşünce ve akıl yürütmeye dayanır (II doğru).\n3) Günümüzde modern kimya bu kuramı kabul etmez; su bir bileşiktir (H₂O), hava bir karışımdır, toprak karışım yapısındadır, ateş ise bir enerji/yanma olayıdır. Gerçek elementler periyodik tabloda yer alır (III yanlış)."
+  },
+  {
+    "id": "kim_01_orb_054",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Simyanın, teorik temelleri olmayan deneme-yanılmaya dayanan çalışmalardan oluşması bir bilim olarak kabul edilmemesinin temel sebebidir. Ancak simyacıların çalışmalarında kullandığı bazı metotlar günümüzde halen kullanılmaktadır.\nBuna göre,\nI. Damıtma\nII. Elektroliz\nIII. Kristallendirme\ntekniklerinden hangileri simyanın, kimya bilimine katkısı olarak düşünülebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Damıtma (imbik yardımıyla sıvıların kaynama noktası farkından ayrılması) ve kristallendirme (çözeltiden katının çöktürülerek saflaştırılması) simyacılar tarafından kullanılan ve günümüz kimyasına aktarılan tekniklerdir. Bu nedenle I ve III doğrudur.\n2) Elektroliz ise elektrik akımı gerektirir ve simya döneminden çok sonra, modern kimya çağında geliştirilmiştir. Bu nedenle II yanlıştır."
+  },
+  {
+    "id": "kim_01_orb_055",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Elementler için, \"Bilinen yöntemlerle kendinden daha basit maddelere ayrıştırılamayan her saf madde elementtir.\" tanımını yaparak, \"dört element\" teorisini yıkan bilim insanı aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) A. L. Lavoisier",
+      "B) R. Boyle",
+      "C) J. J. Becher",
+      "D) J. Priestley",
+      "E) C. W Scheele"
+    ],
+    "cevap": "B) R. Boyle",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Robert Boyle, 1661 yılında yayımladığı \"Kuşkucu Kimyager\" (The Sceptical Chymist) adlı eserinde ilk kez modern element kavramına giden tanımı yapmıştır.\n2) Boyle, bilinen yöntemlerle kendinden daha basit maddelere ayrıştırılamayan her saf maddeyi element olarak tanımlayarak Aristo'nun binlerce yıl süren dört element (ateş, hava, su, toprak) teorisini yıkmıştır.\n3) Lavoisier ise daha sonra kütlenin korunumu yasasını bulmuş ve oksijenin yanmadaki rolünü açıklamıştır. Dolayısıyla doğru cevap R. Boyle'dır."
+  },
+  {
+    "id": "kim_01_orb_056",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Simyadan kimya bilimine geçiş;\nI. Robert Boyle'ın element tanımını yapması\nII. Lavoisier'in Kütlenin Korunumu Yasası'nı açıklaması\nIII. Aristo'nun Dört Element Kuramı'nı geliştirmesi\nyukarıdaki olaylardan hangileri ile gerçekleşmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Simyadan modern kimyaya geçiş, deneysel ölçümlere ve bilimsel tanımlara dayanılmasıyla gerçekleşmiştir.\n2) Robert Boyle'ın element tanımını yapması (I) ve Antoine Lavoisier'in teraziyi sistematik biçimde kullanarak Kütlenin Korunumu Yasası'nı açıklaması (II) modern kimyanın başlangıcını sağlayan temel olaylardır.\n3) Aristo'nun Dört Element Kuramı (III) ise antik çağda ortaya atılmış olup simya döneminin temelini oluşturur, modern kimyaya geçişi değil simya dönemini temsil eder."
+  },
+  {
+    "id": "kim_01_ayd_001",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Simya döneminde elde edilen bilgi birikimi ile;\nI. Deriden giysi yapımı\nII. Plastik yapımı\nIII. Kağıt üretimi\nyukarıdakilerden hangileri gerçekleştirilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Simya döneminde insanlar günlük ihtiyaçlarını karşılamak amacıyla deneme-yanılma yoluyla hayvan derilerini işleyerek giysi (I) ve bitkisel liflerden kağıt (III) üretmişlerdir. Plastik yapımı (II) ise petrol türevlerinden polimer sentezi gerektirdiği için modern kimya döneminde ortaya çıkmıştır."
+  },
+  {
+    "id": "kim_01_ayd_002",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Simyacılar;\nI. Tıp\nII. Nano teknoloji\nIII. Biyoloji\nIV. Jeoloji\nV. Metalurji\nbilim dallarından hangisi ile uğraşmamıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I",
+      "B) II",
+      "C) III",
+      "D) IV",
+      "E) V"
+    ],
+    "cevap": "B) II",
+    "aciklama": "Simyacılar ölümsüzlük iksiri bulma ve değersiz metalleri altına çevirme arayışları sırasında tıp, biyoloji, jeoloji ve metalurji gibi alanlarla ilgilenmişlerdir. Nano teknoloji ise atom ve molekül boyutunda üretim yapan modern bir bilim ve teknoloji dalı olduğundan simyacılar bu alanla uğraşmamıştır."
+  },
+  {
+    "id": "kim_01_ayd_003",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "I. Kuyumcu\nII. Doktor\nIII. Grafiker\nYukarıdaki meslek sahiplerinden hangileri simyacıların çalışmalarından yararlanmaktadır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Simyacıların altın ve diğer madenleri işleme, alaşım yapma konusundaki bulgularından kuyumcular (I); hastalıkları tedavi etmek için bitkilerden elde ettikleri özüt ve ilaç çalışmalarından ise doktorlar (II) yararlanır. Grafikerlik (III) ise modern tasarım ve bilgisayar teknolojilerine dayalı bir meslektir."
+  },
+  {
+    "id": "kim_01_ayd_004",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "I. Kontrollü deneyler yapma\nII. Sistematik bilgi birikimi sağlama\nIII. Nicel ölçümler yapma\nYukarıda verilen özelliklerden hangileri kimyayı simyadan ayıran özelliklerdendir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Simya deneme-yanılma yöntemine dayanırken modern kimya bilimsel yöntemlerle çalışır. Kontrollü deneyler yapma (I), sistematik bilgi birikimi sağlama (II) ve kütle/hacim gibi nicel ölçümler yapma (III) kimyayı simyadan ayıran temel bilimsel özelliklerdir."
+  },
+  {
+    "id": "kim_01_ayd_005",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi simyanın bir bilim dalı olarak kabul edilmemesinin nedenlerinden biridir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Hastalıkları tedavi etme",
+      "B) Metalleri saflaştırmaya çalışma",
+      "C) Değersiz metalleri altına çevirmeye çalışma",
+      "D) Düzenli bir bilgi birikimi içermeme",
+      "E) Yıldızları gözlemleme"
+    ],
+    "cevap": "D) Düzenli bir bilgi birikimi içermeme",
+    "aciklama": "Bir çalışmanın bilim dalı sayılabilmesi için teorik temellere dayanması, kontrollü deneyler içermesi ve sistematik (düzenli) bir bilgi birikimi oluşturması gerekir. Simya deneme-yanılma yoluyla ilerlediği ve düzenli bir bilgi birikimi içermediği için bilim dalı kabul edilmez."
+  },
+  {
+    "id": "kim_01_ayd_006",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Simyacılar;\nI. Bileşiklerin formüllerini\nII. Bazı fiziksel ayırma yöntemlerini\nIII. Metal, ametal ve yarı metal tanımlarını\nbilgilerinden hangilerini bulmuşlardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Simyacılar deney ve gözlem araçları geliştirerek damıtma, süzme, kristallendirme gibi bazı fiziksel ayırma yöntemlerini (II) bulmuşlardır. Ancak bileşiklerin formülleri (I) ile elementlerin metal, ametal ve yarı metal sınıflandırması (III) modern kimya döneminde ortaya çıkmıştır."
+  },
+  {
+    "id": "kim_01_ayd_007",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Simyacıların bulduğu bazı yöntemler günümüzde halen kullanılmaktadır.\nBuna göre;\nI. Damıtma\nII. Mayalama\nIII. Kavurma\nyöntemlerinden hangilerini simyacılar bulmuştur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) II ve III",
+      "C) I ve III",
+      "D) I ve II",
+      "E) Yalnız III"
+    ],
+    "cevap": "A) I, II ve III",
+    "aciklama": "Simyacılar sıvıları kaynama noktası farkıyla ayırmak için damıtma (I), gıda ve içecek üretiminde mayalama (II) ve cevherlerden metal elde etmede kavurma (III) yöntemlerini bulup kullanmışlardır. Bu yöntemlerin üçü de günümüzde hala kullanılmaktadır."
+  },
+  {
+    "id": "kim_01_ayd_008",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "I. Metallerin karıştırılması ile yeni alaşım türlerinin oluşturulması\nII. Hayvan derilerinin işlenerek kullanılabilir hale getirilmesi\nIII. Çeşitli akü türlerinin hazırlanması\nYukarıda verilen olaylardan hangileri Simya döneminde gerçekleştirilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Simya döneminde metaller eritilip karıştırılarak bronz gibi yeni alaşımlar (I) üretilmiş ve hayvan derileri işlenerek (tabaklanarak) kullanılabilir hale getirilmiştir (II). Çeşitli akü türlerinin hazırlanması (III) ise elektrik ve elektrokimya bilgisi gerektirdiğinden modern kimya dönemine aittir."
+  },
+  {
+    "id": "kim_01_ayd_009",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "• Boyar maddelerin keşfi\n• Termometre kullanımı\n• Kristallendirme yöntemi\n• Esans üretimi\n• Çamaşır suyu üretimi\nYukarıdaki bilgilerden kaç tanesi simyanın kimya bilimine yaptığı katkılardandır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "Verilen bilgilerden boyar maddelerin keşfi, kristallendirme yöntemi ve esans üretimi olmak üzere 3 tanesi simyanın kimya bilimine yaptığı katkılardandır. Termometre kullanımı (nicel sıcaklık ölçümü) ve çamaşır suyu üretimi ise modern kimya dönemine aittir."
+  },
+  {
+    "id": "kim_01_ayd_010",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen maddelerden hangisi eski çağ simyacılarının kullandığı maddelerden birisi değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sud kostik",
+      "B) Şap",
+      "C) Kükürt",
+      "D) İzopropil alkol",
+      "E) Tuz"
+    ],
+    "cevap": "D) İzopropil alkol",
+    "aciklama": "Sud kostik (NaOH), şap, kükürt ve yemek tuzu (NaCl) eski çağ simyacılarının tanıdığı ve çeşitli işlemlerde kullandığı maddelerdendir. İzopropil alkol ise modern organik kimya yöntemleriyle sentezlenen bir bileşiktir."
+  },
+  {
+    "id": "kim_01_ayd_011",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Simyacılar döneminde birçok kimyasal madde keşfedilmiştir. Bu maddelerin neredeyse tamamı günümüzde de kullanılmaktadır.\nBuna göre, aşağıda verilen maddelerden hangisi simya döneminde keşfedilmemiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kireç taşı",
+      "B) Asetik asit",
+      "C) Hidroklorik asit",
+      "D) Orlon",
+      "E) Şap"
+    ],
+    "cevap": "D) Orlon",
+    "aciklama": "Kireç taşı (CaCO₃), asetik asit (sirke asidi), hidroklorik asit (tuz ruhu) ve şap simya döneminde keşfedilip kullanılan maddelerdir. Orlon ise akrilik liflerden oluşan sentetik bir polimerdir ve modern kimya döneminde üretilmiştir."
+  },
+  {
+    "id": "kim_01_ayd_012",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Antik çağda yaşamış bir simyacı;\nI. Kristallendirme\nII. Ekstraksiyon\nIII. Kromatografi\nyöntemlerinden hangilerini kullanmış olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Antik çağdaki simyacılar katıları çözünürlük farkıyla saflaştırmak için kristallendirme (I) ve bitkilerden özüt elde etmek için ekstraksiyon/özütleme (II) yöntemlerini kullanmışlardır. Kromatografi (III) ise 20. yüzyılda geliştirilmiş modern bir analitik ayırma yöntemidir."
+  },
+  {
+    "id": "kim_01_ayd_013",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Berzelius, elementleri belirli bir sistem içerisinde sembolleştirerek günümüzde de geçerli olan sembolleri kullanmıştır.\nBuna göre;\nI. Her element bir ya da iki harften oluşan bir sembol ile gösterilir.\nII. Genellikle elementlerin Latince ya da İngilizce adının ilk harfi kullanılır.\nIII. Bileşik oluşumu sonucunda elementin sembolünde değişiklikler olur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Berzelius sistemine göre her element ilk harfi büyük, varsa ikinci harfi küçük olmak üzere bir ya da iki harfli bir sembolle gösterilir (I doğru). Semboller genellikle elementin Latince veya İngilizce adının ilk harfinden oluşturulur (II doğru). Elementler bileşik oluşturduğunda sembolleri değişmez, yalnızca formülde yan yana yazılırlar (III yanlış)."
+  },
+  {
+    "id": "kim_01_ayd_014",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Simyacılarla ilgili;\nI. Kullandıkları simgeleri maddelerin fiziksel özelliklerine göre belirlemişlerdir.\nII. Madenleri işleyerek çeşitli alaşımlar elde etmişlerdir.\nIII. Çalışmalarını saklayabilmek için kullandıkları elementleri simgelerle göstermişlerdir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Simyacılar maddeleri temsil eden simgeleri doğadan ve maddelerin fiziksel özelliklerinden esinlenerek belirlemiş (I), madenleri işleyerek çeşitli alaşımlar elde etmiş (II) ve bilgilerini başkalarından gizli tutup saklayabilmek için elementleri özel simgelerle göstermişlerdir (III)."
+  },
+  {
+    "id": "kim_01_ayd_015",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "I. Miletli Thales, dünyadaki her şeyin sudan meydana geldiğini iddia etmiştir.\nII. Trakyalı Democritus, maddelerin bölünemeyen yapı taşları olduğunu öne sürmüştür.\nIII. Makedonyalı Aristo, bütün maddelerin dört elementten oluştuğunu söylemiştir.\nYukarıda bazı filozoflar ve düşünceleri yer almaktadır.\nBuna göre, yukarıdaki filozoflardan hangilerinin görüşleri doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Miletli Thales her şeyin temel maddesinin su olduğunu ileri sürmüştür (I doğru). Democritus maddenin bölünemeyen en küçük parçacıklarına \"atomos\" (atom) adını vermiştir (II doğru). Aristo ise tüm maddelerin toprak, su, hava ve ateş olmak üzere dört elementten oluştuğunu savunmuştur (III doğru)."
+  },
+  {
+    "id": "kim_01_ayd_016",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "I. Hipotez kurma\nII. Kontrollü deney yapma\nIII. Rastgele tepkimeler gerçekleştirme\n\nYukarıdakilerden hangileri bir simyacının yapması beklenmeyen davranışlardandır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Simya (alşimi), deneme-yanılma yoluyla çalışan ve sistematik bilimsel yöntemlere dayanmayan bir uğraş alanıdır. Simyacılar rastgele tepkimeler gerçekleştirirler (III); ancak bilimsel yöntem basamakları olan hipotez kurma (I) ve kontrollü deney yapma (II) simyacıların değil, modern kimyacıların davranışlarıdır. Bu nedenle I ve II beklenmeyen davranışlardır."
+  },
+  {
+    "id": "kim_01_ayd_017",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "I. Hastalıkların tedavisi için bitkiler kullanılmıştır.\nII. Gıdaların bozulmaması için yemek tuzu kullanılmıştır.\nIII. İmbik ve fırın gibi aletlerden faydalanılmıştır.\n\nYukarıda verilen bilgilerden hangileri simya dönemi için doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Simya döneminde insanlar günlük ihtiyaçlarını karşılamak için çeşitli yöntemler geliştirmiştir. Hastalıkların tedavisinde şifalı bitkiler kullanılmış (I), yiyeceklerin bozulmasını önlemek amacıyla yemek tuzu ile tuzlama yapılmış (II) ve maddeleri ısıtmak ya da damıtmak için imbik ve fırın gibi araçlardan faydalanılmıştır (III). Üç bilgi de doğrudur."
+  },
+  {
+    "id": "kim_01_ayd_018",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Sarı renkli ve siyah renkli iki maddeyi karıştırarak ısıtan bir simyacı olayın sonunda mavi bir maddenin oluştuğunu görmüştür.\n\nBuna göre, bu simyacının;\nI. Bu olay ilahi bir durum sonucu oluşmuştur.\nII. Sarı ve siyah renkli maddelerin kütlelerinin toplamı mavi maddenin kütlesine eşittir.\nIII. Olay sonunda kimyasal bir değişim gerçekleşmiştir.\n\nyorumlarından hangilerini yapması beklenmez?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) Yalnız II",
+      "C) Yalnız I",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "Simyacılar olayları mistik ve ilahi nedenlere bağlayabilirlerdi; bu yüzden I. yorumu yapmaları beklenebilir. Ancak kütlenin korunumu yasası (II) modern kimya döneminde Antoine Lavoisier tarafından keşfedilmiştir ve \"kimyasal değişim\" kavramı (III) bilimsel kimya bilgisi gerektirir. Dolayısıyla bir simyacının II ve III numaralı yorumları yapması beklenmez."
+  },
+  {
+    "id": "kim_01_ayd_019",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Aristo'nun dört temel element söylemini çürüten ve \"Bilinen hiçbir yöntemle kendinden daha basit maddelere ayrıştırılamayan her saf madde elementtir.\" tanımını geliştiren bilim adamı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Antoine Lavoisier",
+      "B) Robert Boyle",
+      "C) John Dalton",
+      "D) Albert Einstein",
+      "E) Joseph Proust"
+    ],
+    "cevap": "B) Robert Boyle",
+    "aciklama": "Eski çağlarda Aristo'nun \"toprak, hava, su, ateş\" şeklindeki dört element görüşü uzun süre kabul görmüştür. 17. yüzyılda Robert Boyle, \"Kuşkucu Kimyager\" adlı eserinde bu görüşü çürütmüş ve \"bilinen hiçbir yöntemle kendinden daha basit maddelere ayrıştırılamayan her saf madde elementtir\" diyerek modern element tanımına en yakın tanımı yapmıştır."
+  },
+  {
+    "id": "kim_01_ayd_020",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "I. Dalton: Modern anlamdaki ilk atom teorisini öne sürmüştür.\nII. Boyle: Günümüzdekine en yakın element tanımını yapmıştır.\nIII. Proust: Kütlenin Korunumu Yasasını bulmuştur.\n\nYukarıda bazı bilim insanlarının kimyaya yaptıkları katkılar verilmiştir.\nBuna göre, bilim insanlarından hangilerinin yaptığı katkılar doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "John Dalton modern anlamdaki ilk bilimsel atom teorisini öne sürmüştür (I doğru). Robert Boyle günümüzdekine en yakın element tanımını yapmıştır (II doğru). Joseph Proust ise Kütlenin Korunumu Yasasını değil, Sabit Oranlar Yasasını bulmuştur; Kütlenin Korunumu Yasası Antoine Lavoisier'e aittir (III yanlış). Doğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_01_ayd_021",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Günümüzde kullanılan bazı yöntemler simyacılar tarafından bulunmuştur.\n\nBuna göre;\nI. Kristallendirme\nII. Galvanizleme\nIII. Süzme\n\nyöntemlerinden hangileri simyacılar tarafından bulunmuştur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Simyacılar maddeleri saflaştırmak ve ayırmak için kristallendirme (I), süzme (III), damıtma ve özütleme gibi birçok fiziksel yöntemi geliştirip kullanmışlardır. Galvanizleme (II) ise metalleri korozyondan korumak için uygulanan modern bir kaplama yöntemidir ve simya döneminde bulunmamıştır."
+  },
+  {
+    "id": "kim_01_ayd_022",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "I. Bitki yaprakları ve köklerden boya eldesi\nII. Cam üretimi ve işlemesi\nIII. Tuz ile yiyeceklerin saklanması\n\nYukarıdaki yöntemlerden hangileri simyacılar tarafından bulunmuştur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Simya döneminde insanlar doğadaki bitki yaprakları ve köklerinden boyalar elde etmiş (I), kum ve çeşitli maddeleri eriterek cam üretip işlemiş (II) ve yiyecekleri uzun süre saklamak için tuzlama yöntemini (III) geliştirmişlerdir. Verilen üç yöntem de simyacılar tarafından bulunmuştur."
+  },
+  {
+    "id": "kim_01_ayd_023",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen maddelerden hangisi eski çağlarda bulunmamıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Demir",
+      "B) Mürekkep",
+      "C) Kağıt",
+      "D) Barut",
+      "E) Plütonyum"
+    ],
+    "cevap": "E) Plütonyum",
+    "aciklama": "Demir, mürekkep, kağıt ve barut eski çağlarda (simya döneminde) keşfedilip kullanılan maddelerdir. Plütonyum ise atom numarası 94 olan yapay ve radyoaktif bir elementtir; 20. yüzyılda nükleer çalışmalar sonucunda keşfedildiği için eski çağlarda bulunmamıştır."
+  },
+  {
+    "id": "kim_01_ayd_024",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Aristo, bütün maddelerin dört temel elementten oluştuğu düşüncesini söylemiştir.\n\nBuna göre;\nI. Bu görüş için çeşitli deney ve gözlemler yapmıştır.\nII. Bütün maddeler bu dört temel elementin değişik oranlarda birleşmesi ile oluşur.\nIII. Aristo'nun bu düşüncesi kimya biliminin temelini oluşturur.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız II",
+    "aciklama": "Aristo'nun dört element düşüncesi deney ve gözleme değil, felsefi akıl yürütmeye dayanır (I yanlış). Aristo tüm maddelerin toprak, hava, su ve ateş elementlerinin farklı oranlarda birleşmesiyle oluştuğunu savunmuştur (II doğru). Bu düşünce bilimsel kanıtlara dayanmadığı için modern kimya biliminin temelini oluşturmaz ve sonradan çürütülmüştür (III yanlış)."
+  },
+  {
+    "id": "kim_01_ayd_025",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "I. Bakır elementini altına çevirmeye çalışır.\nII. Çalışmalarını düzenli olarak yayınlar.\nIII. Bağışıklık sistemini baskılayan unsurları araştırır.\n\nYukarıdakilerden hangilerinin bir simyacının davranışı olması beklenir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Simyacıların temel amaçlarından biri bakır gibi değersiz metalleri altına dönüştürmektir (I beklenir). Simyacılar bilgilerini gizli tuttuğu için çalışmalarını düzenli olarak bilimsel yayın haline getirmezdi (II beklenmez). Bağışıklık sistemi gibi kavramlar ise modern tıp ve biyokimyanın konusudur (III beklenmez)."
+  },
+  {
+    "id": "kim_01_ayd_026",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Simyacılarla ilgili;\nI. Her zaman gerçekçi yaklaşımlarda bulunmuşlardır.\nII. Dokunduğu her nesneyi altına dönüştüren bir taş yapmaya çalışmışlardır.\nIII. İçildiğinde sonsuz hayat veren bir su bulmaya çalışmışlardır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Simyacılar çalışmalarında gerçekçi ve bilimsel temeller yerine sıkça hayali ve mistik yaklaşımlara yer vermişlerdir (I yanlış). İki temel amaçları dokunduğu metalleri altına dönüştüren \"felsefe taşı\"nı bulmak (II doğru) ve içildiğinde sonsuz yaşam veren \"ölümsüzlük iksiri\"ni (ab-ı hayat) keşfetmektir (III doğru)."
+  },
+  {
+    "id": "kim_01_ayd_027",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Aristo, bütün maddelerin dört ana element olan, \"toprak, hava, su ve ateş\" ten oluştuklarını söylemiştir. Bu ana elementlerin de her birinin iki özelliği olduğunu belirtmiştir.\n\nBuna göre, su ve ateş elementlerinin özellikleri aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Su: Islak - Ilık | Ateş: Yakıcı - Sıcak",
+      "B) Su: Islak - Akıcı | Ateş: Uçucu - Kuru",
+      "C) Su: Islak - Akıcı | Ateş: Sıcak - Yakıcı",
+      "D) Su: Soğuk - Buhar | Ateş: Kuru - Uçucu",
+      "E) Su: Islak - Soğuk | Ateş: Sıcak - Kuru"
+    ],
+    "cevap": "E) Su: Islak - Soğuk | Ateş: Sıcak - Kuru",
+    "aciklama": "Aristo'nun dört element modelinde her element iki temel özellikle eşleştirilir: Su elementi \"ıslak ve soğuk\", ateş elementi \"sıcak ve kuru\", hava elementi \"sıcak ve ıslak\", toprak elementi ise \"soğuk ve kuru\" özelliktedir. Bu nedenle doğru eşleştirme Su: Islak - Soğuk, Ateş: Sıcak - Kuru şeklindedir."
+  },
+  {
+    "id": "kim_01_ayd_028",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Bazı bitki türleri eski dönemlerde tedavi amaçlı kullanılmıştır.\n• Maydonoz\n• Safran\n• Isırgan otu\n• Nane\n• Adaçayı\n\nBuna göre, yukarıda verilen bitki türlerinden kaç tanesi tedavi amaçlı kullanılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "E) 5",
+    "aciklama": "Eski çağlarda ve simya döneminde insanlar hastalıkları iyileştirmek amacıyla doğadaki bitkilerden yararlanmıştır. Verilen maydanoz, safran, ısırgan otu, nane ve adaçayı bitkilerinin 5'i de eski dönemlerde tedavi amaçlı kullanılmış şifalı bitkilerdendir."
+  },
+  {
+    "id": "kim_01_ayd_029",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Laboratuvar güvenliği ile ilgili;\nI. Normal şartlar dışında, bir işleyişin normal sürecini engelleyen ve insana, çevreye, mala zarar veren veya verebilecek olan her türlü beklenmedik duruma yaralanma denir.\nII. Kimyasal maddelerin deriye temas etmesi sonucu oluşan yaralara kimyasal yanık denir.\nIII. İçinde gözlemler, testler ve analiz gibi deneysel çalışmaların yürütüldüğü donanımlı yerlere sınıf denir.\nverilen ifadelerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "I. ifadede tanımlanan durum \"yaralanma\" değil \"kaza\"dır; normal işleyişi bozan ve zarar verebilecek beklenmedik olaylara iş/laboratuvar kazası denir, dolayısıyla I yanlıştır. II. ifade doğrudur; asit, baz gibi yakıcı/aşındırıcı kimyasalların deriyle teması sonucu oluşan doku hasarına kimyasal yanık adı verilir. III. ifadede tanımlanan deneysel çalışmaların yapıldığı donanımlı yer \"sınıf\" değil \"laboratuvar\"dır, bu yüzden III yanlıştır. Doğru ifade yalnızca II'dir."
+  },
+  {
+    "id": "kim_01_ayd_030",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Tehlikeli maddeler ile ilgili;\nI. Canlı dokuyu tahriş eden maddelere \"korozif maddeler\" denir.\nII. Oksitleyici maddeler ve yanıcı maddeler aynı yerde saklanabilir.\nIII. NH₃ zehirli gazlar sınıfında yer alır.\nverilen ifadelerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "I. ifade doğrudur; canlı dokuları tahriş eden ve aşındıran maddelere korozif (aşındırıcı) maddeler denir. II. ifade yanlıştır; oksitleyici (yakıcı) maddeler yanıcı maddelerle temas ettiğinde yangın veya patlama riski doğuracağı için birbirinden ayrı yerlerde saklanmalıdır. III. ifade doğrudur; amonyak (NH₃) keskin kokulu, solunması tehlikeli ve zehirli (toksik) gazlar sınıfında yer alır. Bu nedenle I ve III doğrudur."
+  },
+  {
+    "id": "kim_01_ayd_031",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Laboratuvarlar ile ilgili;\nI. Yoğun olarak teorik eğitim yapılan yerlerdir.\nII. Deneyleri öğretmenin yaptığı öğrencilerin izlediği yerlerdir.\nIII. Her bireyin dikkatli ve sorumluluk sahibi olması gereken yerlerdir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "I. ifade yanlıştır; laboratuvarlar yoğun olarak teorik ders işlenen yerler değil, deney, gözlem ve analiz gibi uygulamalı çalışmaların yapıldığı yerlerdir. II. ifade yanlıştır; laboratuvarda öğrenciler yalnızca izleyici değildir, güvenlik kurallarına uyarak deneylere aktif biçimde katılırlar. III. ifade doğrudur; laboratuvarlarda tehlikeli kimyasallar ve hassas malzemeler bulunduğu için her bireyin dikkatli ve sorumluluk sahibi olması gerekir. Doğru yargı yalnız III'tür."
+  },
+  {
+    "id": "kim_01_ayd_032",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "I. Yanıcı sıvılar\nII. Oksitleyiciler\nIII. Patlayıcılar\nIV. Radyoaktif maddeler\nV. Gıda boyaları\nVerilen madde türlerinden hangisi tehlikeli madde değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I",
+      "B) II",
+      "C) III",
+      "D) IV",
+      "E) V"
+    ],
+    "cevap": "E) V",
+    "aciklama": "Yanıcı sıvılar, oksitleyiciler (yakıcı maddeler), patlayıcılar ve radyoaktif maddeler güvenlik açısından tehlikeli madde sınıfları arasında yer alır ve özel önlemlerle saklanmalıdır. Gıda boyaları ise gıda ürünlerini renklendirmek amacıyla kullanılan, tüketilebilir katkı maddeleridir ve tehlikeli madde sınıfında değerlendirilmez. Bu nedenle cevap V'tir."
+  },
+  {
+    "id": "kim_01_ayd_033",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Laboratuvar güvenliği ile ilgili;\nI. Kimyasal bir madde ile çalışmadan önce etiketi kontrol edilmelidir.\nII. Atık maddeler lavaboya dökülmelidir.\nIII. Kimyasal maddelerin bulunduğu şişelerin ağzı kapalı tutulmalıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) II ve III",
+      "C) I ve III",
+      "D) I ve II",
+      "E) Yalnız I"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "I. ifade doğrudur; kullanılacak kimyasalın adını, derişimini ve tehlike/uyarı işaretlerini bilmek için çalışmadan önce mutlaka şişe etiketi kontrol edilmelidir. II. ifade yanlıştır; kimyasal atıklar lavaboya dökülürse çevre kirliliğine, borularda aşınmaya veya zehirli gaz çıkışına yol açabilir, bu yüzden uygun atık kaplarında toplanmalıdır. III. ifade doğrudur; kimyasalların buharlaşmasını, dökülmesini ve havayla temas edip bozulmasını önlemek için şişelerin ağzı kapalı tutulmalıdır. Doğru yargılar I ve III'tür."
+  },
+  {
+    "id": "kim_01_ayd_034",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Laboratuvarda deney yapan bir öğrenci önlüğünü giymiş ve eldiven takmıştır. Deneyinden daha hızlı sonucu alabilmek için bol miktarda kimyasal kullanmıştır.\nBuna göre, öğrencinin davranışları ile ilgili;\nI. Eldiven takmak\nII. Önlük giymek\nIII. Kimyasalları bol miktarda kullanmak\nifadelerinden hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "Laboratuvarda çalışırken eldiven takmak ve önlük giymek kişisel koruyucu donanım kullanmak anlamına gelir; bu davranışlar doğru ve zorunludur. Ancak kimyasalları gereğinden fazla (bol miktarda) kullanmak hem malzeme israfına yol açar hem de kontrolsüz, şiddetli tepkimelere sebep olarak laboratuvar güvenliğini tehlikeye atar. Bu nedenle yanlış olan davranış yalnız III'tür."
+  },
+  {
+    "id": "kim_01_ayd_035",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "I. Laboratuvarda yapılan bazı deneylerde önlük ve eldiven kullanılmayabilir.\nII. Bazı deneylerde kimyasalların tadına bakılabilir.\nIII. Bazı deneylerde gözlük kullanılmayabilir.\nLaboratuvar güvenliği ile ilgili yukarıda verilen ifadelerden hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Laboratuvar güvenliği kuralları gereği deney yaparken vücudu ve elleri korumak için her zaman önlük ve eldiven, gözleri sıçrama ve buharlardan korumak için de koruyucu gözlük kullanılmalıdır; bu nedenle I ve III. ifadeler yanlıştır. Ayrıca laboratuvardaki hiçbir kimyasal maddenin tadına kesinlikle bakılmamalıdır, zira zehirlenme veya kimyasal yanık riski taşır; bu yüzden II. ifade de yanlıştır. Üç ifadenin tamamı yanlıştır."
+  },
+  {
+    "id": "kim_01_ayd_036",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "I. Koruyucu gözlük kullanmak\nII. Deforme olmuş kapları kullanmamak\nIII. Çalışma bankosunu temiz tutmak\n\nYukarıda verilenlerden hangileri laboratuvarda alınması gereken güvenlik önlemlerindendir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Kimya laboratuvarında çalışırken olası kazaları önlemek için temel güvenlik kurallarına uyulmalıdır. Gözleri kimyasal sıçramalardan korumak için koruyucu gözlük kullanmak (I), çatlak veya deforme olmuş kapların kırılıp kimyasalları dökmesini önlemek için bunları kullanmamak (II) ve çalışma alanını düzenli ve temiz tutarak istenmeyen tepkimeleri ya da kazaları engellemek (III) alınması gereken güvenlik önlemlerindendir. Bu nedenle doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_01_ayd_037",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "I. Kutu içinde sayısı azalan ilaçlar tek bir kutuda toplanmalıdır.\nII. Deney sonunda artan maddeler lavaboya dökülmelidir.\nIII. Deneylerde, bir madde kullanıldıktan hemen sonra şişesinin kapağı kapatılmalıdır.\n\nYukarıda verilen güvenlik önlemlerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "Laboratuvar ve günlük kimyasal güvenliği açısından farklı maddelerin ya da ilaçların tek bir kutuda toplanması karışıklığa ve tehlikeli durumlara yol açacağı için yanlıştır (I yanlış). Deney sonunda artan kimyasal maddeler çevreye zarar verebileceği veya tesisatla tepkimeye girebileceği için lavaboya dökülmemeli, uygun atık kaplarında toplanmalıdır (II yanlış). Kullanılan kimyasal şişelerinin kapağının hemen kapatılması ise maddenin dökülmesini, buharlaşmasını ve kirlenmesini önleyen doğru bir güvenlik önlemidir (III doğru). Bu nedenle doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_01_ayd_038",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "I. Yangın söndürme tüpleri\nII. Çeker ocak\nIII. Duş ve göz yıkama banyosu\n\nYukarıdakilerden hangileri kimya laboratuvarlarında güvenlik amaçlı olarak bulundurulmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Kimya laboratuvarlarında olası acil durumlara ve tehlikeli kimyasallara karşı temel güvenlik donanımları bulunmalıdır. Çıkabilecek yangınlara müdahale etmek için yangın söndürme tüpleri (I), zehirli veya uçucu gazlarla çalışırken buharı ortamdan uzaklaştırmak için çeker ocak (II) ve cilde ya da göze kimyasal sıçraması durumunda hızlı yıkama yapabilmek için acil duş ve göz yıkama banyosu (III) bulundurulmalıdır. Bu nedenle doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_01_ayd_039",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "I. Katı halde elektrik akımını iletebilme\nII. Tek atomlu halde bulunabilme\nIII. Kendi aralarında alaşım oluşturma\n\nYukarıda verilen özelliklerden hangileri sadece metallere özgüdür?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "cevap": "Yalnız III",
+    "aciklama": "Metaller katı halde elektrik akımını iletir, doğada tek atomlu bulunabilir ve kendi aralarında alaşım oluşturabilir. Ancak katı halde elektrik iletkenliği ametal olan grafitte de görülür (I sadece metallere özgü değildir). Tek atomlu halde bulunma özelliği ise soygazlarda da vardır (II sadece metallere özgü değildir). Kendi aralarında alaşım oluşturma ise yalnızca metallere özgü bir özelliktir. Doğru cevap Yalnız III'tür."
+  },
+  {
+    "id": "kim_01_ayd_040",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "X + Y → Z\n\nYukarıdaki kimyasal tepkime ile ilgili;\nI. Z bileşiktir.\nII. X ve Y birer elementtir.\nIII. Z nin belirli bir formülü vardır.\n\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve III",
+      "II ve III"
+    ],
+    "cevap": "I ve III",
+    "aciklama": "X + Y → Z tepkimesinde iki farklı madde kimyasal tepkimeye girerek tek bir yeni madde (Z) oluşturmaktadır. Farklı maddelerin birleşmesiyle oluşan tek ürün mutlaka birden fazla tür atom içeren bir bileşiktir (I kesinlikle doğrudur) ve her bileşik gibi belirli bir kimyasal formülü vardır (III kesinlikle doğrudur). X ve Y ise element olabileceği gibi (örneğin H₂ + Cl₂ → 2HCl) bileşik de olabilir (örneğin CaO + CO₂ → CaCO₃); bu nedenle II kesin değildir. Doğru cevap I ve III'tür."
+  },
+  {
+    "id": "kim_01_ayd_041",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Bir maddenin;\nI. Yandığında sadece CO₂ oluşturması\nII. Aynı cins molekül içermesi\nIII. Belirli oranlarda birleşmesi\n\nözelliklerinden hangileri bu maddenin bileşik olduğunu kesinlikle kanıtlar?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız III",
+    "aciklama": "Bir maddenin yandığında sadece CO₂ oluşturması (I) o maddenin karbon elementi de olabileceğini gösterdiğinden bileşik olduğunu kesin kanıtlamaz. Aynı cins molekül içermesi (II) O₂ veya N₂ gibi moleküler elementler için de geçerlidir, kesin kanıtlamaz. Elementlerin belirli kütle oranlarında birleşmesi (III) ise Sabit Oranlar Kanunu gereği bileşiklere özgü bir özelliktir ve maddenin bileşik olduğunu kanıtlar. Doğru cevap Yalnız III'tür."
+  },
+  {
+    "id": "kim_01_ayd_042",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "X: O₃ (g)\nY: H₂O (k)\nZ: C₆H₁₂O₆ (suda)\n\nYukarıda verilen maddeler için;\nI. Homojendirler.\nII. Aynı cins molekül içerirler.\nIII. Belirli koşullarda sabit bir yoğunlukları vardır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız I",
+    "aciklama": "X (O₃ gazı) moleküler bir element, Y (H₂O katısı) bir bileşik, Z (C₆H₁₂O₆ sulu çözeltisi) ise homojen bir karışımdır. Saf maddeler ve çözeltiler homojen olduğu için I doğrudur. Z bir çözelti olduğundan hem su hem de şeker molekülleri içerir; yani aynı cins molekül içermez (II yanlıştır). Karışımların yoğunluğu karışımdaki madde oranına göre değiştiği için Z'nin belirli koşullarda sabit bir yoğunluğu yoktur (III yanlıştır). Doğru cevap Yalnız I'dir."
+  },
+  {
+    "id": "kim_01_ayd_043",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "I. Tek cins molekül içerirler.\nII. Kaynama süresince sıcaklık sabit kalır.\nIII. Yoğunluğu her yerinde aynı değildir.\n\nYukarıdaki özelliklerden hangileri C₂H₅OH için doğru, şekerli su için yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "C₂H₅OH (etil alkol) saf bir bileşik, şekerli su ise homojen bir karışımdır. Saf madde olduğu için C₂H₅OH tek cins molekül içerir ve sabit basınçta kaynarken sıcaklığı sabit kalır; şekerli su ise karışım olduğundan birden fazla cins molekül içerir ve kaynama süresince sıcaklığı sabit kalmaz (I ve II C₂H₅OH için doğru, şekerli su için yanlıştır). Her ikisi de homojen olduğundan yoğunlukları her yerinde aynıdır; bu nedenle III ikisi için de yanlıştır. Doğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_01_ayd_044",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Tür – Örnek\nI. Element – Tunç, çinko\nII. Bileşik – Naftalin, glikoz\nIII. Karışım – Kolonya, çelik\n\nYukarıdaki tür - örnek çiftlerinden hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız I",
+    "aciklama": "Çinko (Zn) bir elementtir; ancak tunç bakır ve kalaydan oluşan bir alaşım (karışım) olduğundan element değildir, bu nedenle I yanlıştır. Naftalin (C₁₀H₈) ve glikoz (C₆H₁₂O₆) birer bileşiktir (II doğru). Kolonya ve çelik birer homojen karışımdır (III doğru). Yanlış olan yalnız I'dir."
+  },
+  {
+    "id": "kim_01_ayd_045",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "I. Ca metali\nII. CaCl₂ katısı\nIII. CaCl₂ çözeltisi\n\nYukarıda verilen maddeler için aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "I ve II saf madde, III karışımdır.",
+      "I ve III elektriği iletir, II iletmez.",
+      "I tek cins, II ve III birden fazla cins atom içerir.",
+      "Kaynama noktaları I in sabit, II ve III ün sabit değildir.",
+      "Elektrik akımını I elektron hareketi, III iyon hareketi ile iletir."
+    ],
+    "cevap": "Kaynama noktaları I in sabit, II ve III ün sabit değildir.",
+    "aciklama": "I (Ca metali) element, II (CaCl₂ katısı) bileşik, III (CaCl₂ çözeltisi) ise karışımdır. Element ve bileşikler saf madde olduklarından belirli basınçta kaynama noktaları sabittir. Yani I'in de II'nin de kaynama noktası sabittir; sadece karışım olan III'ün kaynama noktası sabit değildir. Bu nedenle D seçeneğindeki ifade yanlıştır. Diğer seçeneklerde verilen saf madde/karışım, iletkenlik, atom çeşidi ve iletim mekanizması bilgileri doğrudur."
+  },
+  {
+    "id": "kim_01_ayd_046",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Madde – Sınıf\nI. Cıva - su – Emülsiyon\nII. Kan – Kolloit\nIII. Bronz – Element\nIV. Ayran – Çözelti\n\nYukarıdaki tür - örnek çiftlerinden hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "I ve II",
+      "II ve III",
+      "III ve IV",
+      "I, II ve III",
+      "I, II, III ve IV"
+    ],
+    "cevap": "III ve IV",
+    "aciklama": "Cıva-su birbiri içinde çözünmeyen iki sıvı olduğu için emülsiyon (I doğru), kan ise asılı tanecikler içeren kolloit bir karışımdır (II doğru). Bronz bir element değil, bakır-kalay alaşımı yani bir karışımdır (III yanlış). Ayran ise çözelti değil, katı-sıvı heterojen karışım yani süspansiyondur (IV yanlış). Yanlış olan çiftler III ve IV'tür."
+  },
+  {
+    "id": "kim_01_ayd_047",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "I. Şekerli su\nII. Pirinç\nIII. Sülfürik asit\n\nYukarıdaki maddelerden hangilerinin belirli bir formülü vardır?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "cevap": "Yalnız III",
+    "aciklama": "Karışımların belirli bir kimyasal formülü yoktur; yalnızca bileşiklerin belirli bir formülü vardır. Şekerli su (çözelti) ve pirinç (bakır-çinko alaşımı) birer karışım olduğu için formülleri yoktur. Sülfürik asit (H₂SO₄) ise saf bir bileşik olduğundan belirli bir formülü vardır. Doğru cevap Yalnız III'tür."
+  },
+  {
+    "id": "kim_01_ayd_048",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "X, Y ve Z maddeleri ile ilgili aşağıdaki bilgiler veriliyor.\n• X, kimyasal yöntemlerle kendisini oluşturan maddelere ayrıştırılabilen saf bir katıdır.\n• Y, elektriği iyi ileten bir sıvıdır.\n• Z, belirli kimyasal sembolle gösterilen bir katıdır.\n\nX, Y ve Z maddeleri için;\nI. X, bileşiktir.\nII. Y, metaldir.\nIII. Z, saf maddedir.\n\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I ve III"
+    ],
+    "cevap": "I ve III",
+    "aciklama": "Kimyasal yöntemlerle kendisini oluşturan maddelere ayrıştırılabilen saf madde bileşiktir; bu nedenle X kesinlikle bileşiktir (I doğru). Elektriği iyi ileten bir sıvı cıva gibi sıvı bir metal olabileceği gibi tuzlu su, asit çözeltisi veya erimiş iyonik bileşik de olabilir; dolayısıyla Y'nin metal olduğu kesin değildir (II kesin değil). Belirli kimyasal sembolle gösterilen maddeler elementtir ve tüm elementler saf maddedir; bu nedenle Z kesinlikle saf maddedir (III doğru). Doğru cevap I ve III'tür."
+  },
+  {
+    "id": "kim_01_ayd_049",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "X maddesi için;\n• Farklı tür atomlar içeriyor.\n• Homojendir.\nbilgileri veriliyor.\n\nBuna göre, X maddesi aşağıdakilerden hangisi olamaz?",
+    "gorsel": null,
+    "siklar": [
+      "Metil alkol",
+      "Yemek tuzu",
+      "Şekerli su",
+      "Ozon gazı",
+      "18 ayar altın"
+    ],
+    "cevap": "Ozon gazı",
+    "aciklama": "Metil alkol (CH₃OH) ve yemek tuzu (NaCl) bileşik, şekerli su (çözelti) ve 18 ayar altın (alaşım) ise homojen karışımdır; bu dört madde de farklı tür atomlar içerir ve homojendir. Ozon gazı (O₃) ise bir element molekülüdür ve yalnızca tek tür (oksijen) atomu içerir. Bu nedenle X maddesi ozon gazı olamaz. Doğru cevap Ozon gazı'dır."
+  },
+  {
+    "id": "kim_01_ayd_050",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki maddeler sınıflandırılırken, her üç maddede de benzer özelliklere dikkat edilmiştir.\n\nBuna göre, hangisinde bu özelliğe uyulmamıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Su, şeker, benzen",
+      "Çinko, gümüş, altın",
+      "Kumlu su, ayran, süt",
+      "Hava, çelik, yağlı su",
+      "Lehim, kolonya, 22 ayar altın"
+    ],
+    "cevap": "Hava, çelik, yağlı su",
+    "aciklama": "A seçeneğindeki maddelerin üçü de bileşiktir. B seçeneğindeki maddelerin üçü de metal elementidir. C seçeneğindeki maddelerin üçü de heterojen karışımdır. E seçeneğindeki maddelerin üçü de homojen karışımdır. D seçeneğinde ise hava ve çelik homojen karışım iken yağlı su heterojen karışımdır; dolayısıyla benzer özelliğe uyulmamıştır. Doğru cevap Hava, çelik, yağlı su seçeneğidir."
+  },
+  {
+    "id": "kim_01_ayd_051",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Elementler ile ilgili;\nI. Yapılarında tek tür atom bulunur.\nII. Serbest halde atomik olarak bulunurlar.\nIII. Hepsi doğada saf olarak bulunurlar.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Elementler aynı cins (tek tür) atomlardan oluşan saf maddelerdir; bu nedenle I. yargı kesinlikle doğrudur. Ancak elementler serbest halde atomik (Fe, He gibi) bulunabildikleri gibi moleküler (H₂, O₂, O₃ gibi) halde de bulunabilirler, bu yüzden II. yargı kesin değildir. Ayrıca aktif metaller gibi birçok element doğada saf halde değil, bileşikleri halinde bulunur; III. yargı da yanlıştır. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "kim_01_ayd_052",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Element ve bileşik oldukları bilinen iki farklı maddenin birbirlerinden ayrılabilmeleri için;\nI. Atom türü sayısı\nII. Saf madde olup olmadıkları\nIII. Molekül halinde bulunmaları\nözelliklerinden hangilerinin tek başına bilinmesi yeterlidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Elementler tek tür atomdan oluşurken, bileşikler en az iki farklı tür atomun birleşmesiyle oluşur. Dolayısıyla atom türü sayısının 1 olması maddenin element, 1'den fazla olması ise bileşik olduğunu tek başına kanıtlar (I doğru). Hem elementler hem de bileşikler saf maddedir (II ayırt edici değildir). Ayrıca moleküler elementler (O₂, N₂ gibi) de moleküler bileşikler (H₂O, CO₂ gibi) de vardır (III ayırt edici değildir). Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "kim_01_ayd_053",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Metal, ametal ve soygaz oldukları bilinen üç farklı element için;\nX: Oda koşullarında sıvı haldedir.\nZ: Bileşiklerinde sadece (+) değerlik alabiliyor.\nbilgileri veriliyor.\nBuna göre; X, Y, Z elementlerinin türü aşağıdakilerin hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) X: Metal, Y: Soygaz, Z: Ametal",
+      "B) X: Metal, Y: Ametal, Z: Soygaz",
+      "C) X: Soygaz, Y: Ametal, Z: Metal",
+      "D) X: Ametal, Y: Soygaz, Z: Metal",
+      "E) X: Soygaz, Y: Metal, Z: Ametal"
+    ],
+    "cevap": "D) X: Ametal, Y: Soygaz, Z: Metal",
+    "aciklama": "Metaller bileşiklerinde yalnızca pozitif (+) değerlik alabilirler; ametaller hem (+) hem (-) değerlik alabilir, soygazlar ise kararlı yapıları nedeniyle genellikle bileşik oluşturmazlar. Bu nedenle Z kesinlikle metaldir. Üç element farklı sınıflarda olduğuna ve X oda koşullarında sıvı halde bulunduğuna göre X metal (cıva) olamaz; oda koşullarında sıvı olan tek ametal brom (Br₂) olduğundan X ametaldir. Geriye kalan Y ise soygaz olur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_01_ayd_054",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Metallerle ilgili;\nI. Elektron verme istekleri çok azdır.\nII. Bileşiklerinde yalnızca (+) değerlik alırlar.\nIII. Erime noktaları genellikle yüksektir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Metaller elektron vermeye çok yatkın elementlerdir; bu yüzden elektron verme istekleri çok az değil, aksine fazladır (I yanlış). Elektron verdikleri için bileşiklerinde yalnızca pozitif (+) değerlik alırlar (II doğru). Güçlü metalik bağlar nedeniyle metallerin (cıva hariç oda koşullarında katıdırlar) erime noktaları genellikle yüksektir (III doğru). Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_01_ayd_055",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Beyaz renkli saf X maddesi ile kırmızı renkli saf Y maddesi ısıtıldıklarında tek tür taneciklerden oluşan mavi renkli Z maddesi oluşmaktadır.\nBuna göre;\nI. X, elementtir.\nII. Y, bileşiktir.\nIII. Z, karışımdır.\nyargılarından hangileri doğru olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "X ve Y saf maddeleri ısıtıldığında tek tür taneciklerden oluşan yeni özellikte (mavi renkli) bir Z maddesi meydana gelmektedir. Tek tür tanecik içeren maddeler saf maddelerdir (element veya bileşik); karışımlar ise farklı tür tanecikler içerir. İki saf maddenin kimyasal tepkimesiyle oluşan Z bir bileşiktir, bu yüzden Z karışım olamaz (III yanlış). Tepkimeye giren saf X ve Y maddeleri ise element de bileşik de olabilirler; dolayısıyla I ve II doğru olabilir. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "kim_01_ayd_056",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bileşikler, farklı türde atom içeren ancak aynı tür moleküllerden oluşan maddelerdir.\nBuna göre;\nI. CO\nII. C\nIII. O₂\nmaddelerinden hangileri bileşiktir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Bileşik olabilmek için maddenin en az iki farklı tür atom içermesi ve aynı tür birimlerden (molekül veya iyonik birim) oluşması gerekir. I. CO (karbon monoksit) C ve O olmak üzere iki farklı tür atomdan oluşan moleküler bir bileşiktir. II. C (karbon) ve III. O₂ (oksijen gazı) yalnızca tek tür atom içerdikleri için elementtir. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "kim_01_ayd_057",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "CaCO₃(k) + ısı → CaO(k) + X(g)\nKalsiyum karbonat bileşiği (kireç taşı) ısıtıldığında bileşenlerine ayrılmaktadır.\nBuna göre, aşağıda verilen değerlendirmelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) CaO katısı ve X gazı üründür.",
+      "B) CaCO₃, tepkimeye giren (reaktif) dir.",
+      "C) X, iki atomlu kovalent bir bileşiktir.",
+      "D) Reaksiyon, kimyasal bir değişimdir.",
+      "E) CaO katısı, sönmemiş kireç olarak bilinir."
+    ],
+    "cevap": "C) X, iki atomlu kovalent bir bileşiktir.",
+    "aciklama": "Kimyasal tepkimelerde atom türü ve sayısı korunur. CaCO₃(k) + ısı → CaO(k) + X(g) denkleminde eksik kalan atomlar 1 C ve 2 O olduğundan X gazı CO₂ (karbondioksit) bileşiğidir. CO₂ toplamda 1 + 2 = 3 atomlu kovalent bir bileşiktir, iki atomlu değildir; bu nedenle C seçeneği yanlıştır. Diğer seçenekler doğrudur: CaCO₃ giren (reaktif), CaO (sönmemiş kireç) ve CO₂ ise üründür ve ayrışma tepkimesi kimyasal bir değişimdir. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_01_ayd_058",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Saf katılar için;\nI. Tek cins tanecik içerirler.\nII. 1 atm basınçta sabit sıcaklıkta erirler.\nIII. Kimyasal yollarla bileşenlerine ayrılırlar.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Saf maddeler element ve bileşiklerdir. Bütün saf katılar tek cins tanecik içerir (I kesinlikle doğru) ve sabit basınçta (1 atm) hal değişimi süresince belirli ve sabit bir sıcaklıkta erirler (II kesinlikle doğru). Ancak yalnızca bileşikler kimyasal yollarla bileşenlerine ayrılabilir; elementler kimyasal yollarla daha basit maddelere ayrılamazlar (III kesin değildir). Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_01_ayd_059",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aynı tür moleküllerden oluşan bir madde için;\nI. Sabit koşullarda erime noktası sabittir.\nII. Elementtir.\nIII. Isıtılarak bileşenlerine ayrılır.\nyargılarından hangilerinin doğruluğu kesin değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Aynı tür moleküllerden oluşan bir madde saf bir maddedir; ancak moleküler yapılı bir element (örneğin O₂, N₂) de olabilir, moleküler bir bileşik (örneğin H₂O, CO₂) de olabilir. Saf madde olduğu için sabit koşullarda erime noktası kesinlikle sabittir (I kesin). Fakat maddenin element olup olmadığı (II) ve ısıtılarak bileşenlerine ayrılıp ayrılamayacağı (III) kesin değildir; çünkü elementse ısıtılarak bileşenlerine ayrılamaz. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_01_ayd_060",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "X: Tek tür atomlardan oluşmuştur.\nY: Kaynama sırasında sıcaklığı artmaktadır.\nZ: Farklı tür atomlardan oluşmuştur.\nElement, bileşik ve karışım oldukları bilinen X, Y ve Z maddelerinin doğru eşleştirilmesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) X: Element, Y: Bileşik, Z: Karışım",
+      "B) X: Bileşik, Y: Element, Z: Karışım",
+      "C) X: Karışım, Y: Bileşik, Z: Element",
+      "D) X: Bileşik, Y: Karışım, Z: Element",
+      "E) X: Element, Y: Karışım, Z: Bileşik"
+    ],
+    "cevap": "E) X: Element, Y: Karışım, Z: Bileşik",
+    "aciklama": "Tek tür atomlardan oluşan saf maddeler elementtir; dolayısıyla X elementtir. Saf maddelerin kaynama sırasında sıcaklıkları sabit kalırken, karışımların (örneğin doymamış tuzlu su) kaynama sırasında sıcaklığı artabilir; bu nedenle Y karışımdır. Geriye kalan Z ise farklı tür atomların kimyasal bağlarla birleşmesiyle oluşan bileşiktir. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_01_ayd_061",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "A katısının bileşenleri arasında belirli bir oran bulunmaktadır.\nB homojen sıvısı bir miktar ısıtıldığında dibinde katı bir madde toplanmaktadır.\nC maddesi bir gazdır.\nA, B ve C maddeleri oda koşullarında bulunduğuna göre;\nI. C nin özkütlesi en küçüktür.\nII. A, homojen bir maddedir.\nIII. B, bir çözeltidir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "A katısının bileşenleri arasında belirli bir sabit oran bulunması A'nın bir bileşik olduğunu gösterir; bileşikler saf madde olduğu için homojendir (II doğru). B homojen sıvısı ısıtılıp buharlaştırıldığında dibinde katı madde kalması, B'nin katı-sıvı homojen bir karışım yani çözelti olduğunu gösterir (III doğru). Oda koşullarında A katı, B sıvı, C ise gaz olduğuna göre aynı koşullarda gaz halindeki C'nin özkütlesi katı ve sıvıya göre en küçüktür (I doğru). Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_01_ayd_062",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aynı tür atomlardan oluşan saf maddelere \"element\" denir.\nBu tanıma göre, aşağıda verilen maddelerden hangisi element değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kalay",
+      "B) Bakır",
+      "C) Demir",
+      "D) Flor",
+      "E) Çelik"
+    ],
+    "cevap": "E) Çelik",
+    "aciklama": "Kalay (Sn), bakır (Cu), demir (Fe) ve flor (F) tek tür atomdan oluşan birer elementtir. Çelik ise başta demir (Fe) ve karbon (C) olmak üzere farklı elementlerin belirli bir oran olmaksızın bir araya getirilmesiyle oluşturulan bir alaşımdır (homojen karışım); bu nedenle element değildir. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_01_ayd_063",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Elementler sembolle gösterilirken bileşikler formülle gösterilir.\nBuna göre, aşağıdakilerden hangisi bir sembol ya da formülle gösterilmez?",
+    "gorsel": null,
+    "siklar": [
+      "A) Nikel",
+      "B) Antimon",
+      "C) Çelik",
+      "D) Su",
+      "E) Yemek tuzu"
+    ],
+    "cevap": "C) Çelik",
+    "aciklama": "Saf maddeler element ve bileşik olmak üzere ikiye ayrılır; elementler sembollerle, bileşikler ise formüllerle gösterilir. Karışımlar ise saf madde olmadıkları için belirli bir sembol ya da formüle sahip değildir. Seçeneklere baktığımızda Nikel (Ni) ve Antimon (Sb) element olduğu için sembolle; Su (H₂O) ve Yemek tuzu (NaCl) bileşik olduğu için formülle gösterilir. Çelik ise demir ve karbon gibi maddelerin eritilip karıştırılmasıyla elde edilen bir alaşımdır (homojen karışım). Karışım olduğu için sembol ya da formülle gösterilmez."
+  },
+  {
+    "id": "kim_01_ayd_064",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "I. Hava\nII. Çelik\nIII. Grafit\nIV. Kolonya\nV. Şeker\n\nYukarıdaki maddelerden hangileri saf maddedir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) II ve III",
+      "C) I ve IV",
+      "D) III ve V",
+      "E) II, III ve V"
+    ],
+    "cevap": "D) III ve V",
+    "aciklama": "Tek tür tanecikten (aynı cins atom veya aynı cins molekül/iyon biriminden) oluşan maddelere saf madde denir; elementler ve bileşikler saf maddelerdir, karışımlar ise saf değildir. Maddeleri tek tek inceleyelim:\n• Hava: Azot, oksijen gibi gazlardan oluşan bir karışımdır (saf değil).\n• Çelik: Metal ve ametalden oluşan bir alaşımdır, yani karışımdır (saf değil).\n• Grafit: Karbon (C) elementinin doğal yapılarından biridir, element olduğu için saf maddedir.\n• Kolonya: Etil alkol ve sudan oluşan bir karışımdır (saf değil).\n• Şeker: Karbon, hidrojen ve oksijen atomlarının kimyasal bağla birleşmesiyle oluşan bir bileşiktir (örneğin sakkaroz C₁₂H₂₂O₁₁), yani saf maddedir.\nBu nedenle saf maddeler III ve V'tir."
+  },
+  {
+    "id": "kim_01_ayd_065",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "En az iki tür atomdan oluşan saf maddelere “bileşik” denir.\nBuna göre, aşağıda verilen maddelerden hangisi bileşiktir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Oksijen",
+      "B) Sofra tuzu",
+      "C) Bronz",
+      "D) Hava",
+      "E) Çinko"
+    ],
+    "cevap": "B) Sofra tuzu",
+    "aciklama": "Bileşik olabilmek için maddenin hem saf olması hem de en az iki farklı cins atom içermesi gerekir. Seçenekleri inceleyelim:\n• Oksijen (O₂) ve Çinko (Zn): Tek tür atomdan oluştukları için elementtir.\n• Bronz (bakır-kalay alaşımı) ve Hava (gaz karışımı): Birden fazla maddenin fiziksel olarak bir araya gelmesiyle oluşmuş karışımlardır, saf madde değildir.\n• Sofra tuzu (sodyum klorür, NaCl): Sodyum ve klor atomlarının belirli oranda kimyasal bağla birleşmesiyle oluşan saf bir maddedir, yani bileşiktir."
+  },
+  {
+    "id": "kim_01_ayd_066",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "I. Co\nII. CO\nIII. Kalay\nIV. Tunç\nV. Hava\n\nVerilen maddelerden kaç tanesi saf maddedir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "Elementler ve bileşikler saf maddedir; karışımlar saf madde değildir. Verilenleri inceleyelim:\n• I. Co: İlk harfi büyük ikinci harfi küçük yazıldığı için kobalt elementinin sembolüdür (saf madde).\n• II. CO: İki harfi de büyük yazıldığı için karbon ve oksijen elementlerinden oluşan karbonmonoksit bileşiğinin formülüdür (saf madde).\n• III. Kalay: Sembolü Sn olan bir elementtir (saf madde).\n• IV. Tunç: Bakır ve kalaydan oluşan bir alaşımdır, yani karışımdır (saf değil).\n• V. Hava: Çeşitli gazların oluşturduğu homojen bir karışımdır (saf değil).\nBuna göre I, II ve III olmak üzere 3 tanesi saf maddedir."
+  },
+  {
+    "id": "kim_01_ayd_067",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "• X maddesi ayrımsal damıtma yöntemi ile bileşenlerine ayrılmaktadır.\n• Y maddesini oluşturan elementler sabit kütle oranında birleşmişlerdir.\n\nX ve Y maddeleri ile ilgili aşağıda verilen örnek çiftlerinden hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) X: Şekerli su, Y: Co",
+      "B) X: Buzlu su, Y: CO₂",
+      "C) X: Kolonya, Y: Çelik",
+      "D) X: Alkol, Y: NH₃",
+      "E) X: Kolonya, Y: CO"
+    ],
+    "cevap": "E) X: Kolonya, Y: CO",
+    "aciklama": "İlk bilgiye göre X maddesi ayrımsal damıtma ile ayrıştırılıyor. Ayrımsal damıtma, birbiri içinde çözünen sıvı-sıvı homojen karışımları kaynama noktası farkıyla ayırmak için kullanılır. Seçeneklerde buna uygun örnek alkol ve sudan oluşan kolonyadır (Şekerli su katı-sıvı karışımı olduğu için basit damıtma ile ayrılır; buzlu su tek maddenin farklı halleridir; alkol ise saf madde olduğu için fiziksel yöntemlerle ayrılmaz). İkinci bilgiye göre Y maddesi elementlerin sabit kütle oranında birleşmesiyle oluşmuştur; bu da bileşiklerin temel özelliğidir. Co (kobalt) element, Çelik alaşım (karışım), CO (karbonmonoksit) ise bileşiktir. Dolayısıyla X kolonya, Y ise CO olmalıdır."
+  },
+  {
+    "id": "kim_01_ayd_068",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdaki özelliklerden hangisi sodyum elementinin kimyasal özelliğidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Suyla etkileşerek kuvvetli bir baz ve hidrojen gazı oluşturması",
+      "B) Oda koşullarında katı halde bulunması",
+      "C) Katı ve sıvı halde elektrik akımını iletmesi",
+      "D) Gümüşümsü beyaz renkli olması",
+      "E) Yumuşak ve kaygan bir metal olması"
+    ],
+    "cevap": "A) Suyla etkileşerek kuvvetli bir baz ve hidrojen gazı oluşturması",
+    "aciklama": "Bir maddenin dış görünüşü, fiziksel hali, rengi, sertliği veya elektrik iletkenliği gibi iç yapısını değiştirmeden gözlemlenebilen özellikleri fiziksel özelliktir. Maddenin başka maddelerle tepkimeye girerek yeni maddelere dönüşme eğilimini gösteren özellikler ise kimyasal özelliktir. Sodyumun oda koşullarında katı olması, elektriği iletmesi, gümüşümsü beyaz renkli ve yumuşak olması fiziksel özellikleridir. Suyla etkileşerek kuvvetli bir baz (NaOH) ve hidrojen gazı (H₂) oluşturması ise kimyasal bir tepkimeyi ifade ettiği için kimyasal özelliğidir."
+  },
+  {
+    "id": "kim_01_ayd_069",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "• Hastalıkların tanısı, tedavisi ve önlenmesi amacı ile kullanılır.\n• Bitkilerin büyümesi için kullanılan yapay veya doğal maddelerdir.\n• Eşyaları ve yapıları dış etkilerden korumak ve süslemek amacı ile kullanılır.\n• Hayvansal veya bitkisel liflerden yapılan, giyim ve dekorasyon ürünleridir.\n\nKimya biliminin içinde olduğu bazı endüstri dalları ve ürünleri yukarıda verilmiştir.\nBuna göre, aşağıdakilerden hangisinin tanımı verilmemiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Petrokimya",
+      "B) İlaç",
+      "C) Tekstil",
+      "D) Gübre",
+      "E) Boya"
+    ],
+    "cevap": "A) Petrokimya",
+    "aciklama": "Verilen tanımları kimya endüstrisi alanlarıyla eşleştirelim:\n• Hastalıkların tanısı, tedavisi ve önlenmesi amacıyla kullanılan ürünler: İlaç (B)\n• Bitkilerin büyümesi için kullanılan yapay veya doğal maddeler: Gübre (D)\n• Eşyaları ve yapıları dış etkilerden korumak ve süslemek amacıyla kullanılan ürünler: Boya (E)\n• Hayvansal veya bitkisel liflerden yapılan giyim ve dekorasyon ürünleri: Tekstil (C)\nPetrokimya ise petrol ve doğalgazdan plastik, yakıt ve çeşitli kimyasal maddelerin elde edildiği endüstri dalıdır ve yukarıda tanımı verilmemiştir."
+  },
+  {
+    "id": "kim_01_ayd_070",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "• X, belirli kaynama noktası olan bir sıvı\n• Y, aynı cins atomlardan oluşan bir katı\n• Z, aynı cins molekül, farklı cins atomlardan oluşan bir gazdır.\n\nBuna göre, bu maddeler için;\nI. X saf madde, Y element, Z bileşik\nII. X element, Y bileşik, Z karışım\nIII. X bileşik, Y element, Z bileşik\n\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Verilen özellikleri tek tek yorumlayalım:\n• X: Sabit basınçta belirli bir kaynama noktası olan sıvılar saf maddedir. Ancak X bir element (örneğin oda koşullarında sıvı olan cıva veya brom) ya da bir bileşik (örneğin su) olabilir. Bu yüzden X'in saf madde olduğu kesin, fakat element veya bileşik olduğu kesin değildir (III kesin değil).\n• Y: Aynı cins atomlardan oluşan saf madde kesinlikle elementtir (II yanlış).\n• Z: Aynı cins moleküllerden oluşması saf madde olduğunu, moleküllerinin farklı cins atomlar içermesi ise kesinlikle bileşik olduğunu gösterir.\nSonuç olarak yalnızca I. yargı kesinlikle doğrudur."
+  }
+]

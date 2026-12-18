@@ -1,0 +1,2093 @@
+[
+  {
+    "id": "mat_10_k_01",
+    "kaynak": "YKS TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "a - b = 6 ve a × b = 16 olduğuna göre, a² + b² toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "68",
+      "64",
+      "52",
+      "48",
+      "72"
+    ],
+    "cevap": "68",
+    "aciklama": "💡 Tam Kare Özdeşliği:\n(a - b)² = a² - 2ab + b²\n1) Her iki tarafın karesini alalım:\n   6² = a² - 2ab + b²\n   36 = a² + b² - 2(16)\n2) -32'yi karşıya atalım:\n   36 + 32 = a² + b²\n   a² + b² = 68 bulunur."
+  },
+  {
+    "id": "mat_10_o_01",
+    "kaynak": "YKS TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "(2025² - 2023²) / 4048 işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "1",
+      "4",
+      "2024",
+      "4048"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 İki Kare Farkı Özdeşliği: x² - y² = (x - y)(x + y)\nBüyük sayıları çarpmak yerine özdeşliği kullanalım:\n1) Pay kısmı: 2025² - 2023² = (2025 - 2023) × (2025 + 2023)\n   = 2 × 4048\n2) Paydaya bölelim:\n   (2 × 4048) / 4048 = 2 bulunur."
+  },
+  {
+    "id": "mat_10_z_01",
+    "kaynak": "YKS TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Zor",
+    "soru": "x + 1/x = 4 olduğuna göre, x² + 1/x² ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "14",
+      "16",
+      "18",
+      "12",
+      "15"
+    ],
+    "cevap": "14",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitliğin her iki tarafının karesini alalım:\n   (x + 1/x)² = 4²\n2) Sol tarafın açılımı:\n   x² + 2 × x × (1/x) + (1/x)² = 16\n3) x ile 1/x çarpımı 1 eder, ortadaki terim sadece 2 kalır:\n   x² + 2 + 1/x² = 16\n4) 2'yi sağa atalım:\n   x² + 1/x² = 16 - 2 = 14 bulunur."
+  },
+  {
+    "id": "mat_10_osym_01",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir kenar uzunluğu 'a' birim olan kare şeklindeki bir kumaşın köşelerinden, bir kenar uzunluğu 'b' birim olan 4 adet eş kare kumaş parçası kesilip atılıyor. Kalan kumaşın alanını veren cebirsel ifadenin çarpanlara ayrılmış hali aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(a - 2b)(a + 2b)",
+      "(a - 4b)(a + 4b)",
+      "(a - b)(a + b)",
+      "(a - 2b)²",
+      "a² - 2b²"
+    ],
+    "cevap": "(a - 2b)(a + 2b)",
+    "aciklama": "⭐ ÖSYM Geometrik Cebir Sorusu:\n1) Başlangıçtaki büyük karenin alanı: a²\n2) Kesilen her bir küçük karenin alanı: b²\n3) 4 adet kesildiği için kesilen toplam alan: 4b² = (2b)²\n4) Kalan kumaşın alanı: a² - 4b²\n5) İki kare farkından çarpanlara ayıralım:\n   a² - (2b)² = (a - 2b)(a + 2b) bulunur."
+  },
+  {
+    "id": "mat_10_k_02",
+    "kaynak": "YKS TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "x + y = 6 ve x × y = 5 olduğuna göre,\nx² + y² toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "24",
+      "26",
+      "28",
+      "31",
+      "36"
+    ],
+    "cevap": "26",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tam kare özdeşliğini hatırlayalım:\n   (x + y)² = x² + 2xy + y²\n2) Verilenleri yerine yazalım:\n   (6)² = x² + y² + 2(5)\n   36 = x² + y² + 10\n3) 10'u karşıya eksi olarak atalım:\n   x² + y² = 36 - 10 = 26 bulunur."
+  },
+  {
+    "id": "mat_10_o_02",
+    "kaynak": "YKS TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "(x² - 9) / (x² - 2x - 3) ifadesinin en sade biçimi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(x - 3)/(x + 1)",
+      "(x + 3)/(x + 1)",
+      "(x + 3)/(x - 1)",
+      "(x - 3)/(x - 1)",
+      "1"
+    ],
+    "cevap": "(x + 3)/(x + 1)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Pay: İki kare farkı: x² - 9 = x² - 3² = (x - 3)(x + 3)\n2) Payda: Çarpanlara ayıralım: x² - 2x - 3\n   Çarpımları -3, toplamları -2 olan iki sayı: -3 ve +1'dir.\n   x² - 2x - 3 = (x - 3)(x + 1)\n3) Kesirde ortak terimleri sadeleştirelim:\n   [(x - 3)(x + 3)] / [(x - 3)(x + 1)] = (x + 3) / (x + 1) bulunur."
+  },
+  {
+    "id": "mat_10_z_02",
+    "kaynak": "YKS TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Zor",
+    "soru": "a - 1/a = 4 olduğuna göre, a² + 1/a² ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "14",
+      "16",
+      "18",
+      "20",
+      "22"
+    ],
+    "cevap": "18",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitliğin her iki tarafının karesini alalım:\n   (a - 1/a)² = 4²\n2) Tam kare açılımı: Birincinin karesi - 2(Birinci × İkinci) + İkincinin karesi:\n   a² - 2(a × 1/a) + (1/a)² = 16\n3) a × 1/a = 1 olduğundan ortadaki terim -2 olur:\n   a² - 2 + 1/a² = 16\n4) -2'yi karşıya artı olarak geçirelim:\n   a² + 1/a² = 16 + 2 = 18 bulunur."
+  },
+  {
+    "id": "mat_10_osym_02",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir kenar uzunluğu x cm olan kare şeklindeki bir kartonun dört köşesinden bir kenar uzunluğu y cm olan dört özdeş kare kesilip atılıyor.\nKalan parçanın alanını veren cebirsel ifade aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(x - 2y)(x + 2y)",
+      "(x - y)(x + y)",
+      "(x - 4y)(x + 4y)",
+      "(x - 2y)²",
+      "x² - 2y²"
+    ],
+    "cevap": "(x - 2y)(x + 2y)",
+    "aciklama": "⭐ ÖSYM Tarzı Geometrik Modelleme:\n1) Büyük karenin başlangıçtaki alanı: x × x = x² cm²'dir.\n2) Köşelerden kesilen bir küçük karenin alanı: y × y = y² cm²'dir.\n3) 4 köşe olduğuna göre kesilip atılan toplam alan: 4 × y² = 4y² cm²'dir.\n4) Kalan alan: x² - 4y²\n5) İki kare farkı özdeşliği uygulayalım:\n   x² - (2y)² = (x - 2y)(x + 2y) bulunur."
+  },
+  {
+    "id": "mat_10_3d_01",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "(271 · 127 - 131 · 127) / 140\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "117",
+      "121",
+      "127",
+      "136",
+      "141"
+    ],
+    "cevap": "127",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Pay kısmında ortak çarpan 127'dir. 127 parantezine alalım:\n   127 · (271 - 131)\n2) Parantez içindeki çıkarma işlemini yapalım:\n   271 - 131 = 140\n3) Kesri sadeleştirelim:\n   (127 · 140) / 140 = 127 bulunur."
+  },
+  {
+    "id": "mat_10_3d_02",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "x + 1/x = 3 olduğuna göre,\nx² + 1/x²\n\nifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "7",
+      "9",
+      "11",
+      "13"
+    ],
+    "cevap": "7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen x + 1/x = 3 eşitliğinin her iki tarafının karesini alalım:\n   (x + 1/x)² = 3²\n2) Tam kare açılımını uygulayalım (a + b)² = a² + 2ab + b²:\n   x² + 2 · x · (1/x) + (1/x)² = 9\n3) Çarpımları 1 olduğundan:\n   x² + 2 + 1/x² = 9\n   x² + 1/x² = 9 - 2 = 7 bulunur."
+  },
+  {
+    "id": "mat_10_3d_03",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "x + y = 6\nx + z = 2\n\nolduğuna göre, x² + xy + xz + yz ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "18",
+      "15",
+      "12",
+      "10",
+      "8"
+    ],
+    "cevap": "12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İfadeyi gruplandırarak ortak paranteze alalım:\n   (x² + xy) + (xz + yz)\n   = x(x + y) + z(x + y)\n2) Şimdi ortak çarpan (x + y) parantezine alalım:\n   = (x + y)(x + z)\n3) Verilen değerleri yerine yazalım:\n   = 6 · 2 = 12 bulunur."
+  },
+  {
+    "id": "mat_10_3d_04",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "x = ³√3 - 1 olduğuna göre,\nx³ + 3x² + 3x + 1\n\nifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İfadeyi tanıyalım: Binom açılımından,\n   x³ + 3x² + 3x + 1 = (x + 1)³ açılımıdır.\n2) x = ³√3 - 1 verildiğine göre, -1'i sola atalım:\n   x + 1 = ³√3\n3) İfadenin küpünü alalım:\n   (x + 1)³ = (³√3)³ = 3 bulunur."
+  },
+  {
+    "id": "mat_10_3d_05",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "(x² - 2x)/(x - 2) + (y² + 2y)/(y + 2) = 4\n\nolduğuna göre, (x - y)² + 4xy ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "8",
+      "9",
+      "12",
+      "16"
+    ],
+    "cevap": "16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kesirleri sadeleştirelim:\n   • x(x - 2) / (x - 2) = x\n   • y(y + 2) / (y + 2) = y\n   Böylece: x + y = 4 bulunur.\n2) Sorulan ifadeyi açalım ve toparlayalım:\n   (x - y)² + 4xy = (x² - 2xy + y²) + 4xy = x² + 2xy + y²\n3) Bu ifade tam kare açılımıdır:\n   = (x + y)²\n4) x + y = 4 olduğundan: 4² = 16 bulunur."
+  },
+  {
+    "id": "mat_10_3d_06",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "x² - ax + 4\n\nifadesinin bir TAM KARE olmasını sağlayan a sayısı aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "-8",
+      "-6",
+      "-4",
+      "-2",
+      "6"
+    ],
+    "cevap": "-4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir ifadenin tam kare olması için (x ± k)² şeklinde olmalıdır.\n   4 = 2² olduğuna göre:\n   • (x + 2)² = x² + 4x + 4  =>  -a = 4  =>  a = -4\n   • (x - 2)² = x² - 4x + 4  =>  -a = -4 =>  a = 4\n2) Şıklarda -4 seçeneği mevcuttur."
+  },
+  {
+    "id": "mat_10_3d_07",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Zor",
+    "soru": "a + b = 2\n2^a - 2^b = 5\n\nolduğuna göre, 4^a + 4^b ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "27",
+      "29",
+      "33",
+      "35",
+      "37"
+    ],
+    "cevap": "33",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 2^a - 2^b = 5 eşitliğinin her iki tarafının karesini alalım:\n   (2^a - 2^b)² = 5²\n   (2^a)² - 2 · 2^a · 2^b + (2^b)² = 25\n2) 4^a + 4^b - 2 · 2^(a + b) = 25\n3) a + b = 2 olarak verilmiştir. O halde 2^(a + b) = 2² = 4'tür:\n   4^a + 4^b - 2 · 4 = 25\n   4^a + 4^b - 8 = 25\n   4^a + 4^b = 33 bulunur."
+  },
+  {
+    "id": "mat_10_3d_08",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Zor",
+    "soru": "x² - 4y + 4y² - 8x + 17 = 0\n\nolduğuna göre, x · y çarpımının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İfadeyi tam kareler toplamı biçiminde gruplayalım:\n   • x'li terimler: x² - 8x  -> Tam kare olması için 16 gerekir: (x - 4)² = x² - 8x + 16\n   • y'li terimler: 4y² - 4y -> Tam kare olması için 1 gerekir: (2y - 1)² = 4y² - 4y + 1\n2) Sabit terim 17 = 16 + 1 şeklinde tam ayrılır:\n   (x - 4)² + (2y - 1)² = 0\n3) İki tam karenin toplamı 0 ise içleri ayrı ayrı 0 olmalıdır:\n   • x - 4 = 0 => x = 4\n   • 2y - 1 = 0 => y = 1/2\n4) x · y = 4 · (1/2) = 2 bulunur."
+  },
+  {
+    "id": "mat_10_ori_01",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "a² - b² = 21\na - b = 3\n\nolduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki kare farkı özdeşliği: a² - b² = (a - b)(a + b)\n2) Verilenleri yerine yazalım:\n   21 = 3 · (a + b)\n   a + b = 7\n3) Elimizdeki iki denklemi alt alta toplayalım:\n   a - b = 3\n   a + b = 7\n   ----------\n   2a = 10  =>  a = 5 bulunur."
+  },
+  {
+    "id": "mat_10_ori_02",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "(x² - 9) / (x² + 5x + 6)\n\nifadesinin en sade hâli aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(x - 3)/(x + 2)",
+      "(x + 3)/(x + 2)",
+      "(x - 3)/(x - 2)",
+      "(x + 3)/(x - 2)",
+      "x - 3"
+    ],
+    "cevap": "(x - 3)/(x + 2)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Payı çarpanlarına ayıralım (İki kare farkı):\n   x² - 9 = x² - 3² = (x - 3)(x + 3)\n2) Paydayı çarpanlarına ayıralım (Çarpımları 6, toplamları 5 olan sayılar 2 ve 3):\n   x² + 5x + 6 = (x + 2)(x + 3)\n3) Kesri sadeleştirelim (Ortak (x + 3) çarpanları gider):\n   (x - 3)(x + 3) / [(x + 2)(x + 3)] = (x - 3) / (x + 2) bulunur."
+  },
+  {
+    "id": "mat_10_ori_03",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "x - 1/x = 4 olduğuna göre,\nx + 1/x\n\nifadesinin pozitif değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2√3",
+      "√17",
+      "3√2",
+      "2√5",
+      "√22"
+    ],
+    "cevap": "2√5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki kare özdeşliği bağıntısı:\n   (x + 1/x)² = (x - 1/x)² + 4\n2) x - 1/x = 4 değerini yerine yazalım:\n   (x + 1/x)² = 4² + 4 = 16 + 4 = 20\n3) Pozitif değer istendiği için karekök alalım:\n   x + 1/x = √20 = √(4 · 5) = 2√5 bulunur."
+  },
+  {
+    "id": "mat_10_ori_04",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Zor",
+    "soru": "x² - 3x + 1 = 0 olduğuna göre,\nx² + 1/x²\n\nifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "cevap": "7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Denklemdeki her terimi x'e bölelim (x ≠ 0 olduğu açıktır):\n   (x² / x) - (3x / x) + (1 / x) = 0\n   x - 3 + 1/x = 0\n   x + 1/x = 3\n2) Her iki tarafın karesini alalım:\n   (x + 1/x)² = 3²\n   x² + 2 + 1/x² = 9\n   x² + 1/x² = 7 bulunur."
+  },
+  {
+    "id": "mat_10_3d_009",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "x + y = 6 ve x + z = 2 olduğuna göre, x² + xy + xz + yz ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "18",
+      "15",
+      "12",
+      "10",
+      "8"
+    ],
+    "cevap": "12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İfadeyi ikişerli gruplandırarak ortak çarpan parantezine alalım:\nx² + xy + xz + yz = x(x + y) + z(x + y)\n2) Oluşan ifadeyi tekrar (x + y) ortak parantezine alalım:\nx(x + y) + z(x + y) = (x + y)(x + z)\n3) Soruda verilen x + y = 6 ve x + z = 2 değerlerini yerine yazalım:\n(x + y)(x + z) = 6 · 2 = 12\nDoğru cevap 12'dir."
+  },
+  {
+    "id": "mat_10_3d_010",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "(M · N - M²) / (M - N) : M³ / M² ifadesinin en sade hâli aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-N",
+      "-1",
+      "N - M",
+      "M - N",
+      "M"
+    ],
+    "cevap": "-1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk kesrin payını M ortak çarpan parantezine alalım:\nM · N - M² = M(N - M) = -M(M - N)\n2) İlk kesri sadeleştirelim (M ≠ N):\n(-M(M - N)) / (M - N) = -M\n3) İkinci kesri sadeleştirelim (M ≠ 0):\nM³ / M² = M\n4) Bölme işlemini yapalım:\n(-M) : M = -1\nDoğru cevap -1'dir."
+  },
+  {
+    "id": "mat_10_3d_011",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "x = ∛3 - 1 olduğuna göre, x³ + 3x² + 3x + 1 ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Değeri sorulan x³ + 3x² + 3x + 1 ifadesinin (x + 1)³ küp açılımı olduğunu fark edelim:\nx³ + 3x² + 3x + 1 = (x + 1)³\n2) Verilen x = ∛3 - 1 eşitliğinde -1'i sol tarafa atalım:\nx + 1 = ∛3\n3) Bulduğumuz x + 1 değerini ifadede yerine yazalım:\n(x + 1)³ = (∛3)³ = 3\nDoğru cevap 3'tür."
+  },
+  {
+    "id": "mat_10_3d_012",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "(√x - 1)(√x + 1) = -9/10 olduğuna göre, (1 - 1/x²) : (1 - 1/x) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/10",
+      "11/10",
+      "123/10",
+      "10",
+      "11"
+    ],
+    "cevap": "11",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitlikte iki kare farkı özdeşliğini kullanalım:\n(√x - 1)(√x + 1) = (√x)² - 1² = x - 1\n2) Eşitlikten x değerini bulalım:\nx - 1 = -9/10 => x = 1 - 9/10 = 1/10\n3) Değeri sorulan ifadeyi iki kare farkı yardımıyla sadeleştirelim:\n(1 - 1/x²) : (1 - 1/x) = ((1 - 1/x)(1 + 1/x)) / (1 - 1/x) = 1 + 1/x\n4) x = 1/10 değerini yerine yazalım:\n1 + 1/(1/10) = 1 + 10 = 11\nDoğru cevap 11'dir."
+  },
+  {
+    "id": "mat_10_3d_013",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "a + b = 2 ve 2ᵃ - 2ᵇ = 5 olduğuna göre, 4ᵃ + 4ᵇ ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "27",
+      "29",
+      "33",
+      "35",
+      "37"
+    ],
+    "cevap": "33",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 2ᵃ - 2ᵇ = 5 eşitliğinin her iki tarafının karesini alalım:\n(2ᵃ - 2ᵇ)² = 5²\n(2ᵃ)² - 2 · 2ᵃ · 2ᵇ + (2ᵇ)² = 25\n4ᵃ - 2 · 2ᵃ⁺ᵇ + 4ᵇ = 25\n2) Verilen a + b = 2 değerini üs kısmında yerine yazalım:\n4ᵃ + 4ᵇ - 2 · 2² = 25\n4ᵃ + 4ᵇ - 8 = 25\n3) -8 sayısını eşitliğin sağ tarafına geçirelim:\n4ᵃ + 4ᵇ = 25 + 8 = 33\nDoğru cevap 33'tür."
+  },
+  {
+    "id": "mat_10_3d_014",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "U/(U - 1) · U - 1 : (U - 1) işleminin sonucu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "U",
+      "1/(U - 1)",
+      "U - 1",
+      "U + 1",
+      "1/U"
+    ],
+    "cevap": "U + 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İşlem önceliğine göre önce çarpma ve bölme işlemlerini yapalım:\n(U / (U - 1)) · U - 1 : (U - 1) = U² / (U - 1) - 1 / (U - 1)\n2) Paydaları eşit olan kesirleri tek paydada birleştirelim:\n(U² - 1) / (U - 1)\n3) Payı iki kare farkı özdeşliği ile çarpanlarına ayırıp sadeleştirelim (U ≠ 1):\n((U - 1)(U + 1)) / (U - 1) = U + 1\nDoğru cevap U + 1'dir."
+  },
+  {
+    "id": "mat_10_3d_015",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Zor",
+    "soru": "Ardışık n tane tam sayının çarpımı, 1'den n'ye kadar (n dahil) olan tüm doğal sayılar ile tam bölünür. Buna göre, m bir tam sayı olmak üzere, m⁴ - 2m + 2m³ - m² ifadesi aşağıdaki sayılardan hangisine daima tam bölünür?",
+    "gorsel": null,
+    "siklar": [
+      "9",
+      "12",
+      "15",
+      "18",
+      "21"
+    ],
+    "cevap": "12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İfadeyi m ortak çarpan parantezine alalım:\nm⁴ + 2m³ - m² - 2m = m(m³ + 2m² - m - 2)\n2) Parantez içindeki ifadeyi ikişerli gruplandırıp çarpanlarına ayıralım:\nm³ + 2m² - m - 2 = m²(m + 2) - 1(m + 2) = (m + 2)(m² - 1)\n3) m² - 1 ifadesini iki kare farkı ile açarak tüm çarpanları küçükten büyüğe sıralayalım:\nm(m + 2)(m - 1)(m + 1) = (m - 1) · m · (m + 1) · (m + 2)\n4) Bu ifade ardışık 4 tam sayının çarpımıdır. Verilen kurala göre ardışık 4 tam sayının çarpımı 1, 2, 3 ve 4 sayılarının tamamına, yani en az 4! = 24 sayısına daima tam bölünür.\n5) Şıklardan 24'ü tam bölen sayı yalnızca 12 olduğundan ifade 12'ye daima tam bölünür.\nDoğru cevap 12'dir."
+  },
+  {
+    "id": "mat_10_3d_016",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Zor",
+    "soru": "1. Adım: 3² + 1\n2. Adım: 4² + 2\n3. Adım: 5² + 3\n...\nYukarıda verilen kurallı sayı dizisinde 98. adımda oluşan sayının, 101. adımda oluşan sayıya oranı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "33/35",
+      "32/33",
+      "31/32",
+      "34/35",
+      "29/27"
+    ],
+    "cevap": "33/35",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Adımlara göre sayı dizisinin kuralını belirleyelim:\n1. Adım: 3² + 1 = (1 + 2)² + 1\n2. Adım: 4² + 2 = (2 + 2)² + 2\n3. Adım: 5² + 3 = (3 + 2)² + 3\nBuradan n. adımda oluşan sayının (n + 2)² + n olduğu görülür.\n2) Genel terimi açıp çarpanlarına ayıralım:\n(n + 2)² + n = n² + 4n + 4 + n = n² + 5n + 4 = (n + 1)(n + 4)\n3) 98. ve 101. adımlarda oluşan sayıları bu formülle yazalım:\n98. adım (n = 98): (98 + 1)(98 + 4) = 99 · 102\n101. adım (n = 101): (101 + 1)(101 + 4) = 102 · 105\n4) İki sayının oranını alıp sadeleştirelim:\n(99 · 102) / (102 · 105) = 99 / 105 = 33 / 35\nDoğru cevap 33/35'tir."
+  },
+  {
+    "id": "mat_10_3d_017",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "((x + 2)·(x² + x - 6))/(x² + 3x + 2) : (x + 3)/(x + 1) işleminin sonucu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "x + 1",
+      "x - 1",
+      "x - 2",
+      "x + 2",
+      "x - 3"
+    ],
+    "cevap": "x - 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Pay ve paydadaki ikinci dereceden ifadeleri çarpanlarına ayıralım:\n   • x² + x - 6 = (x + 3)·(x - 2)  (çarpımları -6, toplamları +1 olan sayılar +3 ve -2'dir)\n   • x² + 3x + 2 = (x + 2)·(x + 1)  (çarpımları +2, toplamları +3 olan sayılar +2 ve +1'dir)\n2) Bölme işlemini, ikinci kesri ters çevirip çarparak yazalım:\n   [(x + 2)·(x + 3)·(x - 2) / ((x + 2)·(x + 1))] · [(x + 1)/(x + 3)]\n3) Pay ve paydadaki ortak çarpanları sadeleştirelim: (x + 2), (x + 1) ve (x + 3) terimleri birbirini götürür.\n4) Geriye yalnızca x - 2 kalır. Doğru yanıt C seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_018",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "((3x - 5y)² - (3x + 5y)²)/(6xy) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-30",
+      "-24",
+      "-10",
+      "10",
+      "30"
+    ],
+    "cevap": "-10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaki ifade iki kare farkı biçimindedir: a² - b² = (a - b)·(a + b). Burada a = 3x - 5y ve b = 3x + 5y alalım.\n2) Farklarını bulalım: (3x - 5y) - (3x + 5y) = 3x - 5y - 3x - 5y = -10y.\n3) Toplamlarını bulalım: (3x - 5y) + (3x + 5y) = 6x.\n4) Payı çarpım olarak yazıp paydaya bölelim:\n   (-10y · 6x) / (6xy) = -60xy / (6xy) = -10.\nDoğru yanıt C seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_019",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "((1/a) - a)/((1 - a)/a) ifadesinin en sade hâli aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-a",
+      "-a + 1",
+      "a - 1",
+      "a + 1",
+      "a"
+    ],
+    "cevap": "a + 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Üstteki ifadede payda eşitleyelim: (1/a) - a = (1 - a²)/a.\n2) 1 - a² ifadesini iki kare farkı ile açalım: (1 - a)·(1 + a)/a.\n3) Alttaki kesri ters çevirip çarpalım:\n   [((1 - a)·(1 + a))/a] · [a/(1 - a)]\n4) Pay ve paydadaki a ve (1 - a) çarpanları sadeleşir.\n5) Geriye 1 + a, yani a + 1 kalır. Doğru yanıt D seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_020",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "N + 1 = 23³ olduğuna göre, N aşağıdakilerden hangisine tam bölünebilir?",
+    "gorsel": null,
+    "siklar": [
+      "12",
+      "11",
+      "10",
+      "9",
+      "8"
+    ],
+    "cevap": "11",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitlikte 1'i karşıya atarak N'yi yalnız bırakalım: N = 23³ - 1 = 23³ - 1³.\n2) İki küp farkı özdeşliğini (a³ - b³ = (a - b)·(a² + ab + b²)) uygulayalım:\n   N = (23 - 1)·(23² + 23·1 + 1²) = 22·(529 + 23 + 1) = 22 · 553.\n3) Çarpanları asal çarpanlarına ayıralım: 22 = 2 · 11 ve 553 = 7 · 79.\n4) Dolayısıyla N = 2 · 7 · 11 · 79 olur. Şıklar incelendiğinde N sayısı yalnızca 11'e tam bölünebilir. Doğru yanıt B seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_021",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "x² + y² + z² = 13 ve x - y - z = 5 olduğuna göre, yz - xy - xz ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x - y - z = 5 eşitliğinin her iki tarafının karesini alalım:\n   (x - y - z)² = 5²\n2) Üç terimli tam kare açılımını kullanalım:\n   x² + y² + z² + 2·(-xy - xz + yz) = 25\n3) Soruda verilen x² + y² + z² = 13 değerini yerine yazalım:\n   13 + 2·(yz - xy - xz) = 25\n4) 13'ü karşıya atıp ikiye bölelim:\n   2·(yz - xy - xz) = 12  =>  yz - xy - xz = 6.\nDoğru yanıt C seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_022",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "x² - y² - 4y - 4 ifadesinin çarpanlarından biri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "x - y",
+      "x + y",
+      "x - y + 2",
+      "x + y + 2",
+      "x - y - 1"
+    ],
+    "cevap": "x + y + 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Son üç terimi eksi parantezine alalım:\n   x² - (y² + 4y + 4)\n2) Parantez içindeki ifade tam karedir: y² + 4y + 4 = (y + 2)².\n3) İfade x² - (y + 2)² biçimine dönüşür. İki kare farkı özdeşliğini uygulayalım:\n   [x - (y + 2)]·[x + (y + 2)] = (x - y - 2)·(x + y + 2)\n4) Şıklarda bu çarpanlardan x + y + 2 bulunmaktadır. Doğru yanıt D seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_023",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "x - 10√x = 2 olduğuna göre, x + 4/x ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "110",
+      "107",
+      "105",
+      "104",
+      "102"
+    ],
+    "cevap": "104",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x - 10√x = 2 denkleminde x = 0 olamayacağından (0 = 2 çelişkisi oluşur), eşitliğin her iki tarafını √x ile bölelim:\n   x/√x - 10 = 2/√x  =>  √x - 10 = 2/√x\n2) İstenen x + 4/x ifadesine ulaşmak için √x - 2/√x = 10 şeklinde düzenleyip her iki tarafın karesini alalım:\n   (√x - 2/√x)² = 10²\n3) Kare açılımını yapalım:\n   (√x)² - 2·√x·(2/√x) + (2/√x)² = 100\n   x - 4 + 4/x = 100\n4) -4'ü sağ tarafa atalım: x + 4/x = 104.\nDoğru yanıt D seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_024",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi, m⁴ - 5m² + 4 ifadesinin çarpanlarından biri değildir?",
+    "gorsel": null,
+    "siklar": [
+      "m - 1",
+      "m + 1",
+      "2 - m",
+      "m + 2",
+      "m - 3"
+    ],
+    "cevap": "m - 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) m² = t değişken değiştirmesi yaparsak ifade t² - 5t + 4 olur.\n2) Çarpımları +4, toplamları -5 olan sayılar -1 ve -4'tür: (t - 1)·(t - 4).\n3) t yerine tekrar m² yazalım: (m² - 1)·(m² - 4).\n4) Her iki parantezi iki kare farkı ile açalım:\n   (m - 1)·(m + 1)·(m - 2)·(m + 2).\n5) 2 - m = -(m - 2) olduğundan 2 - m de bir çarpandır; ancak m - 3 çarpanlardan biri değildir. Doğru yanıt E seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_025",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "(x² - 2Tx + 12)/(x - 2) sadeleşebilen bir kesir olduğuna göre, T kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kesrin sadeleşebilmesi için paydadaki (x - 2) çarpanının payın da bir çarpanı olması gerekir.\n2) Bu durumda paydaki x² - 2Tx + 12 polinomunun kökü x = 2 olmalıdır (x = 2 için pay sıfır olur).\n3) x = 2 değerini payda yerine yazalım:\n   2² - 2T·2 + 12 = 0\n   4 - 4T + 12 = 0\n   16 = 4T  =>  T = 4.\n4) Sağlama: x² - 8x + 12 = (x - 2)·(x - 6) olup (x - 2) ile sadeleşir. Doğru yanıt D seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_026",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "m¹⁰ - m⁸ + m² - 1 ifadesinin çarpanlarından biri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "m + 4",
+      "-m",
+      "m² + 1",
+      "-m - 1",
+      "m + 2"
+    ],
+    "cevap": "-m - 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İfadeyi ikişerli gruplandıralım:\n   (m¹⁰ - m⁸) + (m² - 1) = m⁸·(m² - 1) + 1·(m² - 1)\n2) Ortak (m² - 1) parantezine alalım:\n   (m² - 1)·(m⁸ + 1)\n3) m² - 1 ifadesini iki kare farkı ile açalım:\n   (m - 1)·(m + 1)·(m⁸ + 1)\n4) (m + 1) çarpanı, -1·(-m - 1) şeklinde yazılabildiğinden -m - 1 de ifadenin çarpanlarından biridir (işaret farkı çarpan olma özelliğini bozmaz). Doğru yanıt D seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_027",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Zor",
+    "soru": "x - y = 73/x ve y - x = 71/y olduğuna göre, x - y ifadesinin pozitif değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "16",
+      "15",
+      "12",
+      "11",
+      "10"
+    ],
+    "cevap": "12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk denklemde içler dışlar çarpımı yapalım: x·(x - y) = 73.\n2) İkinci denklemde içler dışlar çarpımı yapalım: y·(y - x) = 71. Bu ifadeyi y·(x - y) = -71 biçiminde yazabiliriz.\n3) Birinci denklemden ikinci denklemi taraf tarafa çıkaralım:\n   x·(x - y) - y·(x - y) = 73 - (-71)\n4) Sol tarafı (x - y) ortak parantezine alalım:\n   (x - y)·(x - y) = 144  =>  (x - y)² = 144.\n5) x - y ifadesinin pozitif değeri istendiği için x - y = 12 bulunur. Doğru yanıt C seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_028",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Zor",
+    "soru": "x ve y tam sayılar ve a ∈ {2012, 2013, 2014, 2015, 2016} olmak üzere, x² - y² = a denkleminin çözüm kümesini boş küme yapan kaç farklı a değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² - y² = (x - y)·(x + y) = a eşitliğinde x ve y tam sayı olduğundan, (x - y) ile (x + y) çarpanlarının farkı (x + y) - (x - y) = 2y daima çifttir. Yani bu iki çarpan ya ikisi de tektir ya da ikisi de çifttir.\n2) İkisi de tekse çarpımları olan a tek sayı olur (her tek sayı 2k + 1 = (k + 1)² - k² biçiminde yazılabilir). Dolayısıyla 2013 ve 2015 için çözüm vardır.\n3) İkisi de çiftse çarpımları olan a sayısı 4'ün katı olur (her 4k sayısı (k + 1)² - (k - 1)² biçiminde yazılabilir). 2012 ve 2016 sayıları 4'e tam bölündüğü için çözüm vardır.\n4) Ancak 4 ile bölümünden 2 kalanını veren çift sayılar iki tam sayının karesi farkı olarak yazılamaz. Kümede 2014 = 4·503 + 2 olduğundan yalnızca a = 2014 için çözüm kümesi boş küme olur.\n5) Dolayısıyla 1 farklı a değeri vardır. Doğru yanıt A seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_029",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Zor",
+    "soru": "(n² + 8n + 15)/(n² + 10n + 24) ifadesinin sadeleşmesini sağlayan n değerlerinden biri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "2317",
+      "2421",
+      "2518",
+      "2791",
+      "2872"
+    ],
+    "cevap": "2421",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Pay ve paydayı çarpanlarına ayıralım:\n   (n² + 8n + 15) / (n² + 10n + 24) = [(n + 3)·(n + 5)] / [(n + 4)·(n + 6)]\n2) Bu kesrin sadeleşebilmesi için paydaki çarpanlardan biri ile paydadaki çarpanlardan birinin 1'den büyük bir ortak böleni olmalıdır.\n3) Ardışık tam sayılar aralarında asal olduğu için (n + 3, n + 4), (n + 5, n + 4) ve (n + 5, n + 6) ikililerinin EBOB'u daima 1'dir.\n4) Geriye yalnızca (n + 3) ile (n + 6) kalır. Aralarındaki fark (n + 6) - (n + 3) = 3 olduğundan ortak bölenleri ancak 3 olabilir. Bunun için n + 3 ve n + 6 sayıları 3'e tam bölünmelidir; yani n sayısı 3'ün katı olmalıdır.\n5) Şıklardaki sayıların rakamları toplamına bakalım:\n   • 2317 -> 2 + 3 + 1 + 7 = 13 (3'e bölünmez)\n   • 2421 -> 2 + 4 + 2 + 1 = 9 (3'e tam bölünür)\n   • 2518 -> 2 + 5 + 1 + 8 = 16 (3'e bölünmez)\n   • 2791 -> 2 + 7 + 9 + 1 = 19 (3'e bölünmez)\n   • 2872 -> 2 + 8 + 7 + 2 = 19 (3'e bölünmez)\nDoğru yanıt B seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_030",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "(x² - 3x + 2)/(x² - 4) ifadesinin sadeleşmiş biçimi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(x - 1)/(x + 2)",
+      "(x - 1)/(x - 2)",
+      "(x - 2)/(x - 1)",
+      "(x + 1)/(x - 2)",
+      "(x + 3)/(x - 1)"
+    ],
+    "cevap": "(x - 1)/(x + 2)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaki ifadeyi çarpanlarına ayıralım: x² - 3x + 2 ifadesinde çarpımları +2, toplamları -3 olan sayılar -1 ve -2'dir. Dolayısıyla pay (x - 1)(x - 2) olur.\n2) Paydadaki x² - 4 ifadesini iki kare farkıyla açalım: x² - 2² = (x - 2)(x + 2).\n3) Ortak çarpan olan (x - 2) sadeleştirilirse ifade (x - 1)/(x + 2) olarak bulunur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_031",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "(4ˣ - 1)/(2ˣ + 1) = 15 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaki 4ˣ - 1 ifadesini (2ˣ)² - 1² şeklinde yazıp iki kare farkıyla çarpanlarına ayıralım: (2ˣ - 1)(2ˣ + 1).\n2) Paydadaki (2ˣ + 1) ile sadeleştirme yapalım: ((2ˣ - 1)(2ˣ + 1))/(2ˣ + 1) = 2ˣ - 1.\n3) Elde edilen ifadeyi 15'e eşitleyelim: 2ˣ - 1 = 15 buradan 2ˣ = 16 = 2⁴ bulunur.\n4) Üsler eşitlendiğinde x = 4 elde edilir. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_032",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "☆△ ve □○ iki basamaklı doğal sayılar olmak üzere, (□○) × (□○) işlemini yapan bir öğrenci, sonucu (☆△)² + 6 × (☆△) + ? olarak buluyor. Buna göre ? sembolü yerine yazılması gereken sayı aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "6",
+      "9",
+      "12",
+      "16"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki basamaklı doğal sayılara x = ☆△ ve y = □○ diyelim (10 ≤ x, y ≤ 99).\n2) Öğrencinin yaptığı işlem y² = x² + 6x + ? eşitliğini vermektedir.\n3) x² + 6x ifadesini tam kareye tamamlamak için 9 eklersek (x + 3)² = x² + 6x + 9 olur.\n4) Eşitliği y² - (x + 3)² = ? - 9 şeklinde yazarsak (y - x - 3)(y + x + 3) = ? - 9 elde edilir.\n5) x ve y iki basamaklı doğal sayılar olduğundan y + x + 3 ≥ 23'tür. Seçeneklerden 4, 6, 12, 16 alındığında ? - 9 sırasıyla -5, -3, 3, 7 olur ki 23'ten büyük bir sayı bu sayıları bölemez.\n6) ? = 9 seçildiğinde y = x + 3 için eşitlik sağlanır. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_033",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "(√15 + √5 - √3 - 1)/(√5 - 1) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "√3",
+      "√5 + 1",
+      "√3 - 1",
+      "√3 + 1",
+      "√5 - 1"
+    ],
+    "cevap": "√3 + 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaki terimleri gruplayalım: (√15 - √3) + (√5 - 1).\n2) İlk iki terimi √3 ortak parantezine alalım: √3(√5 - 1) + 1(√5 - 1).\n3) Şimdi (√5 - 1) ortak parantezine alalım: (√5 - 1)(√3 + 1).\n4) Paydadaki (√5 - 1) ile sadeleştirdiğimizde sonuç √3 + 1 olur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_034",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "(x² - x - 6)/((1 + 2/x) · (3/x - 1)) ifadesinin sadeleşmiş biçimi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-2x²",
+      "-x²",
+      "x²",
+      "2x²",
+      "x + 3"
+    ],
+    "cevap": "-x²",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaki x² - x - 6 ifadesini çarpanlarına ayıralım: (x - 3)(x + 2).\n2) Paydadaki parantez içindeki işlemleri yapalım: (1 + 2/x) = (x + 2)/x ve (3/x - 1) = (3 - x)/x.\n3) Paydanın çarpımı ((x + 2)(3 - x))/x² olur.\n4) Payı paydaya bölelim: ((x - 3)(x + 2)) · x² / ((x + 2)(3 - x)).\n5) (x + 2) çarpanları sadeleşir ve (x - 3)/(3 - x) = -1 olduğundan sonuç -x² bulunur. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_035",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "((x + 1)³ + 1)/(x³ - 1) = 4 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Payı iki küp toplamı özdeşliği a³ + b³ = (a + b)(a² - ab + b²) ile açalım (a = x + 1, b = 1):\n((x + 1) + 1)((x + 1)² - (x + 1) + 1) = (x + 2)(x² + 2x + 1 - x - 1 + 1) = (x + 2)(x² + x + 1).\n2) Paydayı iki küp farkı özdeşliğiyle açalım: x³ - 1 = (x - 1)(x² + x + 1).\n3) (x² + x + 1) çarpanları sadeleşir ve (x + 2)/(x - 1) = 4 kalır.\n4) İçler dışlar çarpımı yapalım: x + 2 = 4x - 4 buradan 3x = 6 ve x = 2 bulunur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_036",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "(a - 1/b + b - 1/a)/(1/a + 1/b) ifadesinin en sade hâli aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "ab - 1",
+      "ab + 1",
+      "ab",
+      "1 - ab",
+      "1 - b"
+    ],
+    "cevap": "ab - 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Payı düzenleyelim: (a + b) - (1/a + 1/b) = (a + b) - (a + b)/(ab).\n2) Payı (a + b) ortak parantezine alalım: (a + b)(1 - 1/(ab)) = (a + b)((ab - 1)/(ab)).\n3) Paydayı düzenleyelim: 1/a + 1/b = (a + b)/(ab).\n4) Payı paydaya böldüğümüzde (a + b)/(ab) ifadesi sadeleşir ve geriye ab - 1 kalır. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_037",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "((x³ - y³)/((x + y)² - xy)) : ((x² + 3xy - 4y²)/(4y + x)) ifadesinin sadeleşmiş hâli aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "x - y",
+      "x + y",
+      "1",
+      "-1",
+      "x - 2y"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk kesrin payını küp farkı ile açalım: x³ - y³ = (x - y)(x² + xy + y²).\n2) İlk kesrin paydasını açalım: (x + y)² - xy = x² + 2xy + y² - xy = x² + xy + y².\n3) Böylece ilk kesir (x - y)(x² + xy + y²)/(x² + xy + y²) = x - y olur.\n4) İkinci kesrin payını çarpanlarına ayıralım: x² + 3xy - 4y² = (x + 4y)(x - y).\n5) İkinci kesrin paydası 4y + x = x + 4y olduğundan ikinci kesir de (x + 4y)(x - y)/(x + 4y) = x - y olur.\n6) Bölme işlemini yapalım: (x - y) : (x - y) = 1. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_038",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "a ve b gerçek sayılar olmak üzere, a³ - 3a²b = 3 ve b³ - 3ab² = 11 olduğuna göre, a - b farkı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "2",
+      "1",
+      "-2",
+      "-3"
+    ],
+    "cevap": "-2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk denklemden ikinci denklemi taraf tarafa çıkaralım: (a³ - 3a²b) - (b³ - 3ab²) = 3 - 11.\n2) İfadeyi düzenleyelim: a³ - 3a²b + 3ab² - b³ = -8.\n3) Sol taraf (a - b)³ özdeşliğidir. Dolayısıyla (a - b)³ = -8 = (-2)³ olur.\n4) a ve b gerçek sayılar olduğundan a - b = -2 bulunur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_039",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir tiyatro oyunundan alınan tam bilet sayısı ve tiyatroya ödenen toplam bilet ücreti cebirsel ifadeler ile aşağıdaki gibi gösterilmiştir:\n• 1. Adım — Ödenen Toplam Bilet Ücreti (TL): 2x² + 11x + 12, Alınan Bilet Sayısı: x + 4\n• 2. Adım — Ödenen Toplam Bilet Ücreti (TL): [?], Alınan Bilet Sayısı: 3x + 1\nBuna göre tabloda [?] ile gösterilen yeşil bölgede aşağıdakilerden hangisi olmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "2x² + 6x + 5",
+      "4x² + 3x + 1",
+      "6x² + 8x + 2",
+      "6x² + 11x + 3",
+      "6x² + 8x + 4"
+    ],
+    "cevap": "6x² + 11x + 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1. Adım'daki toplam ücreti çarpanlarına ayıralım: 2x² + 11x + 12 = (2x + 3)(x + 4).\n2) Bir tam biletin ücretini bulmak için toplam ücreti alınan bilet sayısına bölelim: ((2x + 3)(x + 4))/(x + 4) = (2x + 3) TL.\n3) 2. Adım'da alınan bilet sayısı 3x + 1 olduğundan ödenen toplam bilet ücreti (2x + 3)(3x + 1) olmalıdır.\n4) Çarpımı açalım: 2x·3x + 2x·1 + 3·3x + 3·1 = 6x² + 2x + 9x + 3 = 6x² + 11x + 3. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_040",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "a - b = 4 ve a · b = 2 olduğuna göre, a + b toplamının pozitif değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "4",
+      "2√5",
+      "√21",
+      "2√6"
+    ],
+    "cevap": "2√6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (a + b)² = (a - b)² + 4ab özdeşliğini kullanalım.\n2) Verilen değerleri yerine yazalım: (a + b)² = 4² + 4·2 = 16 + 8 = 24.\n3) a + b toplamının pozitif değeri istendiği için karekökünü alalım: a + b = √24 = √(4·6) = 2√6. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_041",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "(1 - 1/x) · (1/x² + 1/x + 1) = -7 olduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/3",
+      "1/2",
+      "1",
+      "3/2",
+      "2"
+    ],
+    "cevap": "1/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki küp farkı özdeşliğini hatırlayalım: (u - v)(u² + uv + v²) = u³ - v³.\n2) Verilen ifadede u = 1 ve v = 1/x alırsak (1 - 1/x)(1 + 1/x + 1/x²) = 1³ - (1/x)³ = 1 - 1/x³ olur.\n3) Denklemi çözelim: 1 - 1/x³ = -7 buradan 1/x³ = 8 bulunur.\n4) Ters çevirirsek x³ = 1/8 = (1/2)³ olduğundan x = 1/2 elde edilir. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_042",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Zor",
+    "soru": "x² - x - 1 = 0 olduğuna göre, (x³ + 2x + 11)/(x² + 2) ifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-4",
+      "-3",
+      "-2",
+      "3",
+      "4"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² - x - 1 = 0 denkleminden x² = x + 1 eşitliğini elde edelim.\n2) Her iki tarafı x ile çarparak x³ ifadesini küçültelim: x³ = x² + x. Burada x² yerine x + 1 yazarsak x³ = (x + 1) + x = 2x + 1 olur.\n3) Kesrin payında x³ yerine 2x + 1 yazalım: x³ + 2x + 11 = (2x + 1) + 2x + 11 = 4x + 12 = 4(x + 3).\n4) Paydada x² yerine x + 1 yazalım: x² + 2 = (x + 1) + 2 = x + 3.\n5) Sadeleştirme yaptığımızda 4(x + 3)/(x + 3) = 4 bulunur. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_043",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Zor",
+    "soru": "n bir sayma sayısı olmak üzere, EBOB(n³ + 27, n² - 9) = 10 olduğuna göre, n kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "7",
+      "8",
+      "9",
+      "12"
+    ],
+    "cevap": "7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki ifadeyi çarpanlarına ayıralım: n³ + 27 = (n + 3)(n² - 3n + 9) ve n² - 9 = (n + 3)(n - 3).\n2) EBOB((n + 3)(n² - 3n + 9), (n + 3)(n - 3)) = (n + 3) · EBOB(n² - 3n + 9, n - 3) = 10 olur.\n3) Polinom bölmesi veya özdeşlik yardımıyla n² - 3n + 9 = n(n - 3) + 9 yazılabilir. Buradan EBOB(n² - 3n + 9, n - 3) = EBOB(9, n - 3) elde edilir ve bu değer 9'un pozitif bölenlerinden biri (1, 3 veya 9) olabilir.\n4) EBOB sonucu 10 olduğu ve 10 sayısı 3 ile bölünemediği için EBOB(9, n - 3) = 1 olmalıdır.\n5) Dolayısıyla n + 3 = 10 ve buradan n = 7 bulunur. (Kontrol: 7³ + 27 = 370 ve 7² - 9 = 40; EBOB(370, 40) = 10.) Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_044",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Zor",
+    "soru": "a ve b birer pozitif tam sayıdır. 5¹⁶ - 1 = a · 2ᵇ olduğuna göre, b en fazla kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 5¹⁶ - 1 ifadesini ardışık olarak iki kare farkı özdeşliği ile çarpanlarına ayıralım:\n5¹⁶ - 1 = (5⁸ - 1)(5⁸ + 1)\n= (5⁴ - 1)(5⁴ + 1)(5⁸ + 1)\n= (5² - 1)(5² + 1)(5⁴ + 1)(5⁸ + 1).\n2) Her bir çarpandaki 2 asal çarpanının kuvvetini bulalım:\n• 5² - 1 = 24 = 2³ · 3 (3 adet 2 çarpanı)\n• 5² + 1 = 26 = 2¹ · 13 (1 adet 2 çarpanı)\n• 5⁴ + 1 = 626 = 2¹ · 313 (1 adet 2 çarpanı)\n• 5⁸ + 1: 5 ≡ 1 (mod 4) olduğundan 5⁸ + 1 ≡ 1 + 1 = 2 (mod 4) olur, yani 4 ile bölünemez, yalnızca 1 adet 2 çarpanı içerir.\n3) Toplam 2 çarpanı sayısı b en fazla 3 + 1 + 1 + 1 = 6 olur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_045",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Zor",
+    "soru": "n bir rakam olmak üzere, 2²⁰ + 2¹⁴ + 2ⁿ bir tam sayının karesine eşittir. Buna göre, n kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen 2²⁰ + 2¹⁴ + 2ⁿ toplamını (x + y)² = x² + 2xy + y² tam kare özdeşliğine benzetelim.\n2) 2²⁰ = (2¹⁰)² olduğundan x = 2¹⁰ alalım.\n3) Ortadaki terim 2¹⁴ = 2 · x · y = 2 · 2¹⁰ · y = 2¹¹ · y eşitliğinden y = 2¹⁴ / 2¹¹ = 2³ bulunur.\n4) Üçüncü terim y² = (2³)² = 2⁶ olacağından 2ⁿ = 2⁶ ve n = 6 elde edilir. (Kontrol: (2¹⁰ + 2³)² = 2²⁰ + 2¹⁴ + 2⁶.)\n5) n = 6 bir rakam olduğundan koşulu sağlar. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_046",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi,\n(a - b)² · (c - a) + (a - c)² · (a - b)\nifadesinin çarpanlarından biridir?",
+    "gorsel": null,
+    "siklar": [
+      "a + b",
+      "a + c",
+      "b - c",
+      "a - b + c",
+      "b + c"
+    ],
+    "cevap": "b - c",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (a - c)² = (c - a)² olduğundan ifadeyi ortak çarpan parantezine alabiliriz:\n   (a - b)² · (c - a) + (c - a)² · (a - b)\n2) Ortak çarpan olan (a - b) · (c - a) parantezine alalım:\n   = (a - b) · (c - a) · [(a - b) + (c - a)]\n3) Köşeli parantez içini düzenleyelim:\n   (a - b) + (c - a) = c - b = -(b - c)\n4) Buna göre ifade:\n   = -(a - b) · (c - a) · (b - c) = (a - b) · (a - c) · (b - c) olur.\n5) Şıklar incelendiğinde (b - c) ifadesinin çarpanlardan biri olduğu görülür. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_047",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "3⁸ - 1\nsayısının negatif tam bölen sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "48",
+      "42",
+      "36",
+      "24",
+      "18"
+    ],
+    "cevap": "24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki kare farkı özdeşliğini art arda uygulayarak sayıyı asal çarpanlarına ayıralım:\n   3⁸ - 1 = (3⁴ - 1) · (3⁴ + 1)\n          = (3² - 1) · (3² + 1) · (3⁴ + 1)\n2) Parantez içlerindeki değerleri hesaplayalım:\n   3² - 1 = 9 - 1 = 8 = 2³\n   3² + 1 = 9 + 1 = 10 = 2 · 5\n   3⁴ + 1 = 81 + 1 = 82 = 2 · 41\n3) Hepsini çarpalım:\n   3⁸ - 1 = 2³ · (2 · 5) · (2 · 41) = 2⁵ · 5¹ · 41¹\n4) Bir tam sayının negatif tam bölen sayısı, pozitif tam bölen sayısına eşittir. Üsleri 1 artırıp çarpalım:\n   (5 + 1) · (1 + 1) · (1 + 1) = 6 · 2 · 2 = 24\n5) Dolayısıyla negatif tam bölen sayısı 24'tür. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_048",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "(a²b - a² - 4b + 4) / (ab - a + 2b - 2)\nifadesinin sadeleştirilmiş biçimi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "a - 1",
+      "a + 1",
+      "a - 2",
+      "a + 2",
+      "a + 3"
+    ],
+    "cevap": "a - 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaki ifadeyi gruplandırarak çarpanlarına ayıralım:\n   a²b - a² - 4b + 4 = a²(b - 1) - 4(b - 1) = (b - 1)(a² - 4)\n   İki kare farkından a² - 4 = (a - 2)(a + 2) olduğundan pay:\n   (b - 1)(a - 2)(a + 2) olur.\n2) Paydadaki ifadeyi gruplandırarak çarpanlarına ayıralım:\n   ab - a + 2b - 2 = a(b - 1) + 2(b - 1) = (b - 1)(a + 2)\n3) Pay ve paydayı oranlayıp ortak çarpanları sadeleştirelim (b ≠ 1 ve a ≠ -2):\n   [(b - 1)(a - 2)(a + 2)] / [(b - 1)(a + 2)] = a - 2\n4) İfadenin sadeleştirilmiş biçimi a - 2'dir. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_049",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "a³ - b³ = 36\na - b = 3\nolduğuna göre, a · b çarpımının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/2",
+      "1",
+      "3/2",
+      "2",
+      "3"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki küp farkı özdeşliğini (a - b)³ cinsinden yazalım:\n   (a - b)³ = a³ - b³ - 3 · a · b · (a - b)\n2) Verilen değerleri (a - b = 3 ve a³ - b³ = 36) yerine koyalım:\n   3³ = 36 - 3 · a · b · 3\n   27 = 36 - 9 · a · b\n3) Denklemi a · b için çözelim:\n   9 · a · b = 36 - 27\n   9 · a · b = 9\n   a · b = 1\n4) Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_050",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "2ˣ + 1/2ˣ = 3\nolduğuna göre, 8ˣ + 1/8ˣ ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "24",
+      "21",
+      "20",
+      "18",
+      "15"
+    ],
+    "cevap": "18",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İşlemi kolaylaştırmak için 2ˣ = k diyelim. Bu durumda k + 1/k = 3 olur.\n2) İstenen ifade 8ˣ + 1/8ˣ = (2ˣ)³ + 1/(2ˣ)³ = k³ + 1/k³ şeklindedir.\n3) Toplamın küpü özdeşliğini kullanalım:\n   (k + 1/k)³ = k³ + 1/k³ + 3 · k · (1/k) · (k + 1/k)\n4) k + 1/k = 3 değerini yerine yazalım:\n   3³ = k³ + 1/k³ + 3 · 1 · 3\n   27 = k³ + 1/k³ + 9\n5) Buradan k³ + 1/k³ = 27 - 9 = 18 bulunur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_051",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "((6x² - 13x + 6) / (4x² - 4x - 3)) : ((3x² + 10x - 8) / (2x² + 9x + 4))\nifadesinin en sade hâli aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(3x - 2)/(x + 4)",
+      "(x + 4)/(3x - 2)",
+      "(2x + 1)/(3x - 2)",
+      "(2x - 3)/(x + 4)",
+      "1"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tüm ikinci dereceden ifadeleri çarpanlarına ayıralım:\n   • 6x² - 13x + 6 = (3x - 2)(2x - 3)\n   • 4x² - 4x - 3 = (2x - 3)(2x + 1)\n   • 3x² + 10x - 8 = (3x - 2)(x + 4)\n   • 2x² + 9x + 4 = (2x + 1)(x + 4)\n2) Bölme işlemini ikinci kesri ters çevirip çarparak yazalım:\n   [((3x - 2)(2x - 3)) / ((2x - 3)(2x + 1))] · [((2x + 1)(x + 4)) / ((3x - 2)(x + 4))]\n3) Pay ve paydadaki tüm ortak çarpanlar olan (3x - 2), (2x - 3), (2x + 1) ve (x + 4) ifadeleri birbirini sadeleştirir.\n4) Sadeleştirme sonucunda ifade 1'e eşit olur. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_052",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "Aşağıdakilerden hangisi\n(x² - 2x)² - 2(x² - 2x) - 3\nifadesinin çarpanlarından biri değildir?",
+    "gorsel": null,
+    "siklar": [
+      "x - 3",
+      "x + 1",
+      "x - 1",
+      "1 - x",
+      "x - 2"
+    ],
+    "cevap": "x - 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Değişken değiştirme uygulayalım: x² - 2x = u diyelim.\n2) İfade u² - 2u - 3 hâline gelir. Bunu çarpanlarına ayıralım:\n   u² - 2u - 3 = (u - 3)(u + 1)\n3) u yerine tekrar x² - 2x yazalım:\n   = (x² - 2x - 3)(x² - 2x + 1)\n4) Her iki çarpanı da kendi içinde ayıralım:\n   • x² - 2x - 3 = (x - 3)(x + 1)\n   • x² - 2x + 1 = (x - 1)² = (x - 1)(x - 1) = (1 - x)²\n5) Bu durumda (x - 3), (x + 1), (x - 1) ve (1 - x) verilen ifadenin çarpanlarıdır. Ancak (x - 2) çarpanlardan biri değildir. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_053",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "((27ᵃ + 1) / (27ᵃ - 1)) : ((9ᵃ - 3ᵃ + 1) / (3²ᵃ + 3ᵃ + 1)) = 14/13\nolduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İşlemi kolaylaştırmak için 3ᵃ = x diyelim. Bu durumda 27ᵃ = x³, 9ᵃ = x² ve 3²ᵃ = x² olur.\n2) İfadeyi x cinsinden yazıp bölme işlemini ters çevirip çarpma olarak düzenleyelim:\n   [(x³ + 1) / (x³ - 1)] · [(x² + x + 1) / (x² - x + 1)] = 14/13\n3) Küp toplamı ve küp farkı özdeşliklerini uygulayalım:\n   • x³ + 1 = (x + 1)(x² - x + 1)\n   • x³ - 1 = (x - 1)(x² + x + 1)\n4) Yerine yazıp sadeleştirelim:\n   [((x + 1)(x² - x + 1)) / ((x - 1)(x² + x + 1))] · [(x² + x + 1) / (x² - x + 1)] = (x + 1) / (x - 1)\n5) Eşitliği çözelim:\n   (x + 1) / (x - 1) = 14 / 13\n   13x + 13 = 14x - 14\n   x = 27\n6) 3ᵃ = x = 27 = 3³ olduğundan a = 3 bulunur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_054",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "3^(x² - y²) = 9^(x² + xy - 2)\nolduğuna göre, (x + y)⁴ ifadesinin eşiti kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "16"
+    ],
+    "cevap": "16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sağ taraftaki tabanı 3 cinsinden yazalım: 9 = 3² olduğundan,\n   3^(x² - y²) = (3²)^(x² + xy - 2) = 3^(2x² + 2xy - 4)\n2) Tabanlar eşit olduğu için üsler de eşittir:\n   x² - y² = 2x² + 2xy - 4\n3) Terimleri düzenleyip x² + 2xy + y² tam kare ifadesini oluşturalım:\n   4 = 2x² - x² + 2xy + y²\n   4 = x² + 2xy + y²\n   (x + y)² = 4\n4) İstenen ifade (x + y)⁴ = [(x + y)²]² olduğundan:\n   (x + y)⁴ = 4² = 16 bulunur. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_055",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "t³ - 10 = 0\nolduğuna göre,\n2 / (t² + 2t + 4)\nifadesinin t türünden eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "t",
+      "t - 1",
+      "t + 2",
+      "t - 2",
+      "t + 3"
+    ],
+    "cevap": "t - 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitlikten t³ = 10 olduğu görülür.\n2) Paydadaki t² + 2t + 4 ifadesi, t³ - 8 = t³ - 2³ açılımındaki ikinci çarpandır:\n   t³ - 8 = (t - 2)(t² + 2t + 4)\n3) t³ = 10 olduğuna göre paydaki 2 sayısını t³ - 8 olarak yazabiliriz:\n   2 = 10 - 8 = t³ - 8\n4) Bunu verilen kesirde yerine koyup sadeleştirelim (t² + 2t + 4 = (t + 1)² + 3 > 0 olduğu için 0 olmaz):\n   2 / (t² + 2t + 4) = (t³ - 8) / (t² + 2t + 4) = [(t - 2)(t² + 2t + 4)] / (t² + 2t + 4) = t - 2\n5) Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_056",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "a³ + a + 2\nifadesinin çarpanlarından biri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "a² + a + 2",
+      "a - 1",
+      "a - 2",
+      "a + 2",
+      "a² - a + 2"
+    ],
+    "cevap": "a² - a + 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a³ + a + 2 ifadesindeki 2 sayısını 1 + 1 şeklinde parçalayarak küp toplamı oluşturalım:\n   a³ + a + 2 = (a³ + 1) + (a + 1)\n2) İki küp toplamı özdeşliğinden a³ + 1 = (a + 1)(a² - a + 1) yazalım:\n   = (a + 1)(a² - a + 1) + (a + 1)\n3) Ortak çarpan olan (a + 1) parantezine alalım:\n   = (a + 1)(a² - a + 1 + 1)\n   = (a + 1)(a² - a + 2)\n4) Şıklar arasında çarpanlardan biri olan a² - a + 2 ifadesi yer almaktadır. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_057",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Zor",
+    "soru": "a ve b gerçel sayılardır.\na² - 4a = b² - 4b\na · b = -2\nolduğuna göre, a² + b² toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "12",
+      "16",
+      "18",
+      "20",
+      "24"
+    ],
+    "cevap": "20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk denklemdeki tüm terimleri bir tarafa toplayıp gruplandıralım:\n   a² - b² - 4a + 4b = 0\n   (a - b)(a + b) - 4(a - b) = 0\n   (a - b)(a + b - 4) = 0\n2) Bu çarpımın 0 olması için a = b veya a + b = 4 olmalıdır.\n   • Eğer a = b olsaydı a · b = a² = -2 olurdu; ancak bir gerçel sayının karesi negatif olamayacağından a = b durumu geçersizdir.\n   • Dolayısıyla a + b = 4 olmak zorundadır.\n3) (a + b)² = a² + b² + 2ab özdeşliğinde bilinenleri yerine yazalım:\n   4² = a² + b² + 2 · (-2)\n   16 = a² + b² - 4\n4) Buradan a² + b² = 20 bulunur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_10_3d_058",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Zor",
+    "soru": "x ve y gerçel sayılardır.\nx - y = 4\nx³ · y + y³ · x = 40\nolduğuna göre, x · y çarpımının sonucu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-10",
+      "-6",
+      "2",
+      "3",
+      "4"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci denklemi ortak çarpan parantezine alalım:\n   x³ · y + y³ · x = xy(x² + y²) = 40\n2) x - y = 4 eşitliğinin karesini alarak x² + y² ifadesini xy cinsinden yazalım:\n   (x - y)² = x² + y² - 2xy\n   16 = x² + y² - 2xy ⇒ x² + y² = 16 + 2xy\n3) Bunu ilk denklemde yerine koyalım ve xy = u diyelim:\n   u(16 + 2u) = 40\n   2u² + 16u - 40 = 0\n   u² + 8u - 20 = 0\n   (u + 10)(u - 2) = 0 ⇒ u = -10 veya u = 2\n4) x ve y gerçel sayılar olduğundan x² + y² ≥ 0 olmalıdır:\n   • Eğer xy = -10 olursa x² + y² = 16 + 2(-10) = -4 < 0 çıkar ki gerçel sayılar için imkânsızdır.\n   • Eğer xy = 2 olursa x² + y² = 16 + 2(2) = 20 > 0 olur ve gerçel x, y değerleri vardır.\n5) Bu nedenle x · y çarpımı 2'dir. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_10_orj_001",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "(a·b - b·c)/(c²·b - a·b·c) ifadesinin en sade hâli aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-b/c",
+      "-1/c",
+      "-c/b",
+      "1/b",
+      "b/c"
+    ],
+    "cevap": "-1/c",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaki terimlerde ortak çarpan b'dir: a·b - b·c = b·(a - c).\n2) Paydadaki terimlerde ortak çarpan b·c'dir: c²·b - a·b·c = b·c·(c - a).\n3) (c - a) = -(a - c) olduğu için paydayı -b·c·(a - c) şeklinde yazabiliriz.\n4) Pay ve paydadaki b·(a - c) çarpanlarını sadeleştirirsek sonuç -1/c bulunur."
+  },
+  {
+    "id": "mat_10_orj_002",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "a = b + 3 ve x = 4 - y olduğuna göre, ax - bx + ay - by ifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-1",
+      "1",
+      "7",
+      "12",
+      "14"
+    ],
+    "cevap": "12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitlikleri düzenleyelim: a = b + 3 => a - b = 3 ve x = 4 - y => x + y = 4.\n2) İfadeyi ikişerli gruplandırıp ortak çarpan parantezine alalım:\n   ax - bx + ay - by = x·(a - b) + y·(a - b) = (a - b)·(x + y).\n3) Bulduğumuz değerleri yerine yazalım: 3 · 4 = 12."
+  },
+  {
+    "id": "mat_10_orj_003",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "x = 1907 olduğuna göre, (x² - 9)/(6 - 2x) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-1910",
+      "-955",
+      "1904",
+      "1910",
+      "1915"
+    ],
+    "cevap": "-955",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaki x² - 9 ifadesini iki kare farkı özdeşliğiyle açalım: x² - 9 = (x - 3)·(x + 3).\n2) Paydadaki 6 - 2x ifadesini -2 parantezine alalım: 6 - 2x = -2·(x - 3).\n3) Sadeleştirme yapalım: [(x - 3)·(x + 3)] / [-2·(x - 3)] = -(x + 3)/2.\n4) x = 1907 değerini yerine yazalım: -(1907 + 3)/2 = -1910/2 = -955."
+  },
+  {
+    "id": "mat_10_orj_004",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "r ve j birer doğal sayıdır.\nj² = r² + 41 olduğuna göre, r değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "20",
+      "21",
+      "41",
+      "42"
+    ],
+    "cevap": "20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) j² = r² + 41 eşitliğinde r² terimini karşıya atalım: j² - r² = 41.\n2) İki kare farkından yararlanarak çarpanlarına ayıralım: (j - r)·(j + r) = 41.\n3) r ve j doğal sayı olduğundan j + r > 0 ve j - r ≤ j + r olur. 41 asal sayı olduğu için çarpanları 1 ve 41 olmalıdır:\n   j - r = 1\n   j + r = 41\n4) İkinci denklemden birinci denklemi çıkaralım: (j + r) - (j - r) = 41 - 1 => 2r = 40 => r = 20."
+  },
+  {
+    "id": "mat_10_orj_005",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "(m - n)² - (n - m)² işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "0",
+      "m",
+      "m - n",
+      "2m - n",
+      "2m - 2n"
+    ],
+    "cevap": "0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çift kuvvetlerde (a - b)² = (b - a)² özdeşliği geçerlidir, çünkü bir sayının ve zıt işaretlisinin karesi eşittir.\n2) Dolayısıyla (n - m)² = (m - n)² olur.\n3) Yerine yazdığımızda (m - n)² - (m - n)² = 0 elde edilir."
+  },
+  {
+    "id": "mat_10_orj_006",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "x = 2021 ve y = 2016 olduğuna göre, (x + y)² - 4xy ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2018²",
+      "2019",
+      "16",
+      "2019²",
+      "25"
+    ],
+    "cevap": "25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (x + y)² - 4xy ifadesini açıp düzenleyelim:\n   x² + 2xy + y² - 4xy = x² - 2xy + y² = (x - y)².\n2) Verilen değerleri yerine yazalım: x - y = 2021 - 2016 = 5.\n3) Sonuç: 5² = 25."
+  },
+  {
+    "id": "mat_10_orj_007",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "m - p = p - r = 6 olduğuna göre, m² + r² - 2p² ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "24",
+      "36",
+      "48",
+      "72",
+      "108"
+    ],
+    "cevap": "72",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İstenen ifadeyi iki kare farkı oluşturacak biçimde gruplayalım:\n   m² + r² - 2p² = (m² - p²) + (r² - p²) = (m - p)·(m + p) + (r - p)·(r + p).\n2) m - p = 6 ve p - r = 6 (yani r - p = -6) değerlerini yerine yazalım:\n   6·(m + p) - 6·(r + p) = 6·(m + p - r - p) = 6·(m - r).\n3) m - p = 6 ve p - r = 6 eşitliklerini taraf tarafa toplarsak m - r = 12 bulunur.\n4) Sonuç: 6 · 12 = 72."
+  },
+  {
+    "id": "mat_10_orj_008",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "a - b = 32 ve √a + √b = 8 olduğuna göre, a değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "16",
+      "25",
+      "36",
+      "49",
+      "64"
+    ],
+    "cevap": "36",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a - b ifadesini iki kare farkı olarak yazalım: a - b = (√a)² - (√b)² = (√a - √b)·(√a + √b).\n2) Verilen değerleri yerine yazalım: (√a - √b) · 8 = 32 => √a - √b = 4.\n3) √a + √b = 8 ve √a - √b = 4 denklemlerini taraf tarafa toplayalım:\n   2√a = 12 => √a = 6.\n4) Her iki tarafın karesini alırsak a = 36 bulunur."
+  },
+  {
+    "id": "mat_10_orj_009",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "r = 3⁸ + 1 olduğuna göre, [(3⁴ - 1)·(3⁴ + 1)]/(3¹⁶ - 1) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/r",
+      "2r",
+      "1 - r",
+      "2/r",
+      "3r"
+    ],
+    "cevap": "1/r",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaki çarpımı iki kare farkı özdeşliğiyle sadeleştirelim:\n   (3⁴ - 1)·(3⁴ + 1) = (3⁴)² - 1² = 3⁸ - 1.\n2) Paydadaki 3¹⁶ - 1 ifadesini de iki kare farkıyla açalım:\n   3¹⁶ - 1 = (3⁸)² - 1² = (3⁸ - 1)·(3⁸ + 1).\n3) Pay ve paydadaki (3⁸ - 1) çarpanlarını sadeleştirelim:\n   (3⁸ - 1)/[(3⁸ - 1)·(3⁸ + 1)] = 1/(3⁸ + 1).\n4) r = 3⁸ + 1 olduğundan işlemin sonucu 1/r olur."
+  },
+  {
+    "id": "mat_10_orj_010",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "2x + y = 7 ve x · y = 5 eşitlikleri veriliyor.\nBuna göre, 4x² + y² toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "24",
+      "29",
+      "35",
+      "49",
+      "74"
+    ],
+    "cevap": "29",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 2x + y = 7 eşitliğinde her iki tarafın karesini alalım:\n   (2x + y)² = 7² => 4x² + 4xy + y² = 49.\n2) Verilen x · y = 5 değerini yerine yazalım:\n   4x² + 4·5 + y² = 49 => 4x² + y² + 20 = 49.\n3) Buradan 4x² + y² = 49 - 20 = 29 bulunur."
+  },
+  {
+    "id": "mat_10_orj_011",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "m · n = 2 ve 1/m² + 1/n² = 4 eşitlikleri veriliyor.\nBuna göre, (m - n)² ifadesinin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "48",
+      "24",
+      "16",
+      "12",
+      "4"
+    ],
+    "cevap": "12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1/m² + 1/n² = 4 ifadesinde payda eşitleyelim:\n   (m² + n²)/(m²·n²) = 4 => (m² + n²)/(m·n)² = 4.\n2) m · n = 2 olduğundan (m² + n²)/2² = 4 => m² + n² = 16 bulunur.\n3) İstenen ifadeyi açalım: (m - n)² = m² - 2mn + n².\n4) Bulduğumuz değerleri yerine yazalım: 16 - 2·2 = 16 - 4 = 12."
+  },
+  {
+    "id": "mat_10_orj_012",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "√(4/9 + 1/4 - 2/3) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-1/6",
+      "-1/12",
+      "1/16",
+      "1/12",
+      "1/6"
+    ],
+    "cevap": "1/6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kök içindeki ifadeyi tam kare özdeşliği biçiminde inceleyelim:\n   4/9 = (2/3)², 1/4 = (1/2)² ve 2·(2/3)·(1/2) = 2/3.\n2) Dolayısıyla kök içi (2/3 - 1/2)² ifadesine eşittir.\n3) Parantez içini hesaplayalım: 2/3 - 1/2 = (4 - 3)/6 = 1/6.\n4) Kök dışına pozitif olarak çıkar: √[(1/6)²] = 1/6.\n   (Alternatif olarak payda eşitleyerek √(16/36 + 9/36 - 24/36) = √(1/36) = 1/6 bulunur.)"
+  },
+  {
+    "id": "mat_10_orj_013",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "x + 2/x = 5 olduğuna göre, x² + 4/x² toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "25",
+      "21",
+      "19",
+      "16",
+      "12"
+    ],
+    "cevap": "21",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x + 2/x = 5 eşitliğinin her iki tarafının karesini alalım:\n   (x + 2/x)² = 5².\n2) Parantez kareyi açalım:\n   x² + 2 · x · (2/x) + (2/x)² = 25 => x² + 4 + 4/x² = 25.\n3) Buradan x² + 4/x² = 25 - 4 = 21 bulunur."
+  },
+  {
+    "id": "mat_10_orj_014",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "a² · (a + 3b) = 13 ve b² · (3a + b) = 14 olduğuna göre, a + b toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen çarpımları açarak yazalım:\n   a³ + 3a²b = 13\n   3ab² + b³ = 14\n2) İki denklemi taraf tarafa toplayalım:\n   a³ + 3a²b + 3ab² + b³ = 13 + 14 = 27.\n3) Sol taraf (a + b)³ açılımıdır:\n   (a + b)³ = 27 = 3³.\n4) Buradan a + b = 3 bulunur."
+  },
+  {
+    "id": "mat_10_orj_015",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "x = ∛5 - 1 olduğuna göre, x³ + 3x² + 3x + 1 ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İstenen x³ + 3x² + 3x + 1 ifadesi (x + 1)³ küp açılımıdır.\n2) Verilen x = ∛5 - 1 eşitliğinde -1'i karşıya atarsak x + 1 = ∛5 olur.\n3) Her iki tarafın küpünü alalım: (x + 1)³ = (∛5)³ = 5."
+  },
+  {
+    "id": "mat_10_orj_016",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "a = 1/a + 3 olduğuna göre, a³ - 1/a³ ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "18",
+      "21",
+      "24",
+      "30",
+      "36"
+    ],
+    "cevap": "36",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitliği düzenleyelim: a = 1/a + 3 => a - 1/a = 3.\n2) Küp farkı özdeşliğini kullanalım:\n   a³ - 1/a³ = (a - 1/a)³ + 3 · a · (1/a) · (a - 1/a).\n3) a - 1/a = 3 ve a · (1/a) = 1 değerlerini yerine yazalım:\n   a³ - 1/a³ = 3³ + 3 · 1 · 3 = 27 + 9 = 36."
+  },
+  {
+    "id": "mat_10_orj_017",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "x - 1/x = 4 olduğuna göre, x + 1/x ifadesinin alabileceği değerler toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-2√5",
+      "2√5",
+      "0",
+      "-4",
+      "4"
+    ],
+    "cevap": "0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitlikte her iki tarafın karesini alalım: (x - 1/x)² = 4² → x² - 2 + 1/x² = 16 → x² + 1/x² = 18 olur.\n2) İstenen ifadenin karesini yazalım: (x + 1/x)² = x² + 2 + 1/x² = 18 + 2 = 20 bulunur.\n3) Buna göre x + 1/x = 2√5 veya x + 1/x = -2√5 olabilir.\n4) Alabileceği değerler toplamı 2√5 + (-2√5) = 0 olur. Doğru cevap: C (0)."
+  },
+  {
+    "id": "mat_10_orj_018",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "x² + 16/x² = 44 eşitliği veriliyor.\nBuna göre, x - 4/x ifadesinin pozitif değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İstenen ifadenin karesini açalım: (x - 4/x)² = x² - 2 · x · (4/x) + 16/x² = x² + 16/x² - 8.\n2) Soruda verilen x² + 16/x² = 44 eşitliğini yerine yazalım: (x - 4/x)² = 44 - 8 = 36 olur.\n3) Her iki tarafın karekökünü aldığımızda x - 4/x = 6 veya x - 4/x = -6 bulunur.\n4) İfadenin pozitif değeri istendiği için cevap 6'dır. Doğru cevap: D (6)."
+  },
+  {
+    "id": "mat_10_orj_019",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "x² - 7x + 2 = 0 olduğuna göre, x² + 4/x² toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "49",
+      "45",
+      "42",
+      "36",
+      "30"
+    ],
+    "cevap": "45",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x = 0 değeri denklemi sağlamadığı için (0 - 0 + 2 ≠ 0) x ≠ 0'dır. Denklemin tüm terimlerini x'e bölelim: x - 7 + 2/x = 0 → x + 2/x = 7 elde edilir.\n2) Her iki tarafın karesini alalım: (x + 2/x)² = 7² → x² + 2 · x · (2/x) + 4/x² = 49.\n3) Buradan x² + 4 + 4/x² = 49 → x² + 4/x² = 49 - 4 = 45 bulunur. Doğru cevap: B (45)."
+  },
+  {
+    "id": "mat_10_orj_020",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "x + y = 3 ve x · y = 1 olduğuna göre, x⁴ + y⁴ toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "3",
+      "9",
+      "47",
+      "81"
+    ],
+    "cevap": "47",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce x² + y² değerini bulalım: x² + y² = (x + y)² - 2xy = 3² - 2 · 1 = 9 - 2 = 7 olur.\n2) Şimdi x⁴ + y⁴ ifadesini tam kare özdeşliği ile yazalım: x⁴ + y⁴ = (x² + y²)² - 2x²y² = (x² + y²)² - 2(xy)².\n3) Bulduğumuz değerleri yerine koyalım: 7² - 2 · 1² = 49 - 2 = 47 bulunur. Doğru cevap: D (47)."
+  },
+  {
+    "id": "mat_10_orj_021",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "(x² - xy - 24)/(x² + 3x - 4) ifadesi sadeleşebilir olduğuna göre, y'nin alabileceği değerler toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-5",
+      "-3",
+      "-23",
+      "-21",
+      "2"
+    ],
+    "cevap": "-21",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydadaki ifadeyi çarpanlarına ayıralım: x² + 3x - 4 = (x + 4)(x - 1).\n2) Kesrin sadeleşebilir olması için paydaki P(x) = x² - xy - 24 polinomunun (x + 4) veya (x - 1) çarpanlarından en az birine tam bölünmesi gerekir.\n3) x + 4 = 0 → x = -4 için P(-4) = 0 olmalıdır: (-4)² - (-4)y - 24 = 0 → 16 + 4y - 24 = 0 → 4y = 8 → y = 2 bulunur.\n4) x - 1 = 0 → x = 1 için P(1) = 0 olmalıdır: 1² - 1 · y - 24 = 0 → 1 - y - 24 = 0 → y = -23 bulunur.\n5) y'nin alabileceği değerler toplamı 2 + (-23) = -21 olur. Doğru cevap: D (-21)."
+  },
+  {
+    "id": "mat_10_orj_022",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Zor",
+    "soru": "p ve r birer tam sayı olmak üzere,\n(x² - rx + 6)/(x² - p)\nifadesi sadeleşebilir bir kesir olduğuna göre, p'nin kaç farklı değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kesrin sadeleşebilmesi için x² - rx + 6 ile x² - p ifadelerinin ortak bir çarpanı olmalıdır.\n2) Durum 1 (Pay ve payda aynı ikinci dereceden polinom olabilir): x² - rx + 6 = x² - p olması için r = 0 ve -p = 6 → p = -6 olmalıdır. Bu durumda kesir (x² + 6)/(x² + 6) = 1 şeklinde sadeleşir.\n3) Durum 2 (Ortak doğrusal çarpan (x - k) bulunması): Pay ve payda tam katsayılı olduğundan ortak kök k rasyonel olamazsa pay ve payda özdeş olur (Durum 1). Dolayısıyla k tam sayı olmalıdır ve x² - rx + 6 = 0 denkleminin tam sayı kökleri 6'nın bölenleridir: k ∈ {±1, ±2, ±3, ±6}.\n4) k kökü x² - p = 0 denklemini de sağlamalıdır, yani p = k² olur:\n   - k = ±1 için p = 1 (r = ±7)\n   - k = ±2 için p = 4 (r = ±5)\n   - k = ±3 için p = 9 (r = ±5)\n   - k = ±6 için p = 36 (r = ±7)\n5) Sonuç olarak p'nin alabileceği değerler {-6, 1, 4, 9, 36} olmak üzere 5 tanedir. Doğru cevap: E (5)."
+  },
+  {
+    "id": "mat_10_orj_023",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "(205² + 203²) - (204² + 202²) ifadesinin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "814",
+      "806",
+      "792",
+      "768",
+      "748"
+    ],
+    "cevap": "814",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İfadeyi iki kare farkı oluşturacak şekilde yeniden düzenleyelim:\n   (205² + 203²) - (204² + 202²) = (205² - 204²) + (203² - 202²).\n2) İki kare farkı özdeşliğini (a² - b² = (a - b)(a + b)) her iki paranteze uygulayalım:\n   (205 - 204)(205 + 204) + (203 - 202)(203 + 202) = 1 · 409 + 1 · 405.\n3) Toplama işlemini yapalım: 409 + 405 = 814 bulunur. Doğru cevap: A (814)."
+  },
+  {
+    "id": "mat_10_orj_024",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "a + b - c = 7 ve a² + b² + c² = 23 olduğuna göre, ab - ac - bc kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "12",
+      "13",
+      "15",
+      "17",
+      "18"
+    ],
+    "cevap": "13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a + b - c = 7 eşitliğinde her iki tarafın karesini alalım:\n   (a + b - c)² = a² + b² + c² + 2(ab - ac - bc) = 49.\n2) Soruda verilen a² + b² + c² = 23 değerini yerine yazalım:\n   23 + 2(ab - ac - bc) = 49.\n3) Denklemde bilinmeyeni yalnız bırakalım:\n   2(ab - ac - bc) = 49 - 23 = 26 → ab - ac - bc = 13 bulunur. Doğru cevap: B (13)."
+  },
+  {
+    "id": "mat_10_orj_025",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "a ve b gerçel sayı olmak üzere,\na² + b² - 12a + 4b + 42\nifadesinin alabileceği en küçük değer kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-2",
+      "2",
+      "4",
+      "40",
+      "42"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İfadeyi a ve b değişkenlerine göre tam kareye tamamlayalım:\n   a² - 12a + b² + 4b + 42 = (a² - 12a + 36) + (b² + 4b + 4) + 2.\n2) Parantez içindeki ifadeleri tam kare olarak yazalım:\n   (a - 6)² + (b + 2)² + 2.\n3) a ve b gerçel sayılar olduğundan (a - 6)² ≥ 0 ve (b + 2)² ≥ 0'dır.\n4) En küçük değer a = 6 ve b = -2 alındığında 0 + 0 + 2 = 2 olarak elde edilir. Doğru cevap: B (2)."
+  },
+  {
+    "id": "mat_10_orj_026",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Kolay",
+    "soru": "m pozitif gerçel sayı olmak üzere,\nm - 4√m = 5\nolduğuna göre, √m ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-1",
+      "1",
+      "2",
+      "4",
+      "5"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) √m = t değişken değiştirmesi yapalım. m pozitif gerçel sayı olduğu için t > 0 ve m = t² olur.\n2) Denklemi t cinsinden yazalım: t² - 4t = 5 → t² - 4t - 5 = 0.\n3) İfadeyi çarpanlarına ayıralım: (t - 5)(t + 1) = 0 → t = 5 veya t = -1 bulunur.\n4) √m > 0 olduğundan √m = 5 olur. Doğru cevap: E (5)."
+  },
+  {
+    "id": "mat_10_orj_027",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "x⁴ - 3x² + 1 ifadesinin çarpanlarından biri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "x² - x",
+      "x² - x + 2",
+      "x² - x - 1",
+      "x² - 1",
+      "x² - x + 3"
+    ],
+    "cevap": "x² - x - 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İfadeyi iki kare farkı biçimine getirmek için -3x² terimini -2x² - x² şeklinde ayıralım:\n   x⁴ - 3x² + 1 = (x⁴ - 2x² + 1) - x².\n2) İlk üç terim (x² - 1)² tam karesidir:\n   (x² - 1)² - x².\n3) İki kare farkı özdeşliğini uygulayalım:\n   (x² - 1 - x)(x² - 1 + x) = (x² - x - 1)(x² + x - 1).\n4) Şıklarda verilen çarpan x² - x - 1'dir. Doğru cevap: C (x² - x - 1)."
+  },
+  {
+    "id": "mat_10_orj_028",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "9a² - 4b² + 12b - 9 ifadesinin çarpanlarından biri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "2a - 3b + 3",
+      "a - 2b + 3",
+      "3a - b + 1",
+      "3a - 2b + 3",
+      "2a - 3b - 3"
+    ],
+    "cevap": "3a - 2b + 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Son üç terimi eksi parantezine alalım:\n   9a² - 4b² + 12b - 9 = 9a² - (4b² - 12b + 9).\n2) Parantez içindeki ifade (2b - 3)² tam karesidir, 9a² ise (3a)²'dir:\n   (3a)² - (2b - 3)².\n3) İki kare farkı özdeşliğini uygulayalım:\n   [3a - (2b - 3)] · [3a + (2b - 3)] = (3a - 2b + 3)(3a + 2b - 3).\n4) Şıklarda bulunan çarpan 3a - 2b + 3'tür. Doğru cevap: D (3a - 2b + 3)."
+  },
+  {
+    "id": "mat_10_orj_029",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "x ≥ -1 olmak üzere,\n\n√(x¹⁰ + 2x⁵ + 1)\n\nifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "x¹⁰ + 1",
+      "x⁵ + 1",
+      "x¹⁰",
+      "x⁵",
+      "x⁵ - 1"
+    ],
+    "cevap": "x⁵ + 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kök içindeki x¹⁰ + 2x⁵ + 1 ifadesini inceleyelim. x¹⁰ = (x⁵)² olduğundan bu ifade tam kare açılımıdır:\nx¹⁰ + 2x⁵ + 1 = (x⁵ + 1)²\n2) İfadeyi kök içine yazalım:\n√((x⁵ + 1)²) = |x⁵ + 1|\n3) Soruda x ≥ -1 verildiği için her iki tarafın 5. kuvvetini alırsak x⁵ ≥ (-1)⁵ = -1 olur. Buradan x⁵ + 1 ≥ 0 bulunur.\n4) Mutlak değerin içi 0 veya pozitif olduğundan dışarı aynen çıkar:\n|x⁵ + 1| = x⁵ + 1\nDoğru cevap: x⁵ + 1 (B)"
+  },
+  {
+    "id": "mat_10_orj_030",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "(√7 - √5 + 2)/(√7 + √5 + 1)\n\nifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "√7 - √5",
+      "√2 - 1",
+      "√5 - √3",
+      "√7 - 1",
+      "√7 + √5"
+    ],
+    "cevap": "√7 - √5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaki 2 sayısını iki kare farkı oluşturacak şekilde 7 - 5 = (√7)² - (√5)² olarak yazalım:\n2 = (√7 - √5)·(√7 + √5)\n2) Bu eşitliği payda yerine koyup (√7 - √5) ortak parantezine alalım:\nPay = (√7 - √5) + (√7 - √5)·(√7 + √5)\n= (√7 - √5)·(1 + √7 + √5)\n= (√7 - √5)·(√7 + √5 + 1)\n3) Paydaki ve paydadaki (√7 + √5 + 1) çarpanlarını sadeleştirelim:\n[(√7 - √5)·(√7 + √5 + 1)] / (√7 + √5 + 1) = √7 - √5\nDoğru cevap: √7 - √5 (A)"
+  },
+  {
+    "id": "mat_10_orj_031",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "(15ˣ + 5ˣ + 3ˣ + 1)/(9ˣ - 1)\n\nifadesinin en sade hali aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(5ˣ + 1)/(3ˣ - 1)",
+      "(5ˣ - 1)/(3ˣ + 1)",
+      "5ˣ/(3ˣ - 1)",
+      "(5ˣ - 1)/3ˣ",
+      "(5ˣ - 3ˣ)/(3ˣ + 1)"
+    ],
+    "cevap": "(5ˣ + 1)/(3ˣ - 1)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydaki 15ˣ ifadesini 5ˣ·3ˣ olarak yazıp gruplandırarak çarpanlarına ayıralım:\n15ˣ + 5ˣ + 3ˣ + 1 = 5ˣ·3ˣ + 5ˣ + 3ˣ + 1\n= 5ˣ·(3ˣ + 1) + 1·(3ˣ + 1)\n= (5ˣ + 1)·(3ˣ + 1)\n2) Paydadaki 9ˣ - 1 ifadesini iki kare farkı olarak yazalım:\n9ˣ - 1 = (3ˣ)² - 1² = (3ˣ - 1)·(3ˣ + 1)\n3) Pay ve paydadaki (3ˣ + 1) çarpanları sadeleşir (3ˣ + 1 > 0):\n[(5ˣ + 1)·(3ˣ + 1)] / [(3ˣ - 1)·(3ˣ + 1)] = (5ˣ + 1)/(3ˣ - 1)\nDoğru cevap: (5ˣ + 1)/(3ˣ - 1) (A)"
+  },
+  {
+    "id": "mat_10_orj_032",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "x + 2/(x + 1) = 4\n\nolduğuna göre, x² + 2x + 4/(x + 1)² ifadesinin eşiti kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "14",
+      "16",
+      "18",
+      "20",
+      "24"
+    ],
+    "cevap": "20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen x + 2/(x + 1) = 4 eşitliğinin her iki tarafına 1 ekleyerek kesrin paydasıyla aynı ifadeyi oluşturalım:\n(x + 1) + 2/(x + 1) = 4 + 1 = 5\n2) Elde edilen eşitliğin her iki tarafının karesini alalım:\n[(x + 1) + 2/(x + 1)]² = 5²\n(x + 1)² + 2·(x + 1)·[2/(x + 1)] + [2/(x + 1)]² = 25\n3) Ortadaki terimde (x + 1) sadeleşir ve (x + 1)² açılır:\nx² + 2x + 1 + 4 + 4/(x + 1)² = 25\nx² + 2x + 5 + 4/(x + 1)² = 25\n4) 5'i karşıya atalım:\nx² + 2x + 4/(x + 1)² = 25 - 5 = 20\nDoğru cevap: 20 (D)"
+  },
+  {
+    "id": "mat_10_orj_033",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "[(a²ⁿ - b²ⁿ)/(aⁿ + bⁿ)] : [1 - bⁿ/aⁿ]\n\nifadesinin en sade hâli aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "aⁿ",
+      "bⁿ",
+      "a²ⁿ",
+      "1",
+      "aⁿ - bⁿ"
+    ],
+    "cevap": "aⁿ",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk köşeli parantezin içindeki payı iki kare farkı ile çarpanlarına ayıralım:\na²ⁿ - b²ⁿ = (aⁿ)² - (bⁿ)² = (aⁿ - bⁿ)·(aⁿ + bⁿ)\nBöylece ilk parantez:\n[(aⁿ - bⁿ)·(aⁿ + bⁿ)]/(aⁿ + bⁿ) = aⁿ - bⁿ olur.\n2) İkinci köşeli parantezin içinde payda eşitleyelim:\n1 - bⁿ/aⁿ = (aⁿ - bⁿ)/aⁿ\n3) Bölme işlemini ters çevirip çarpma olarak yazalım:\n(aⁿ - bⁿ) : [(aⁿ - bⁿ)/aⁿ] = (aⁿ - bⁿ) · [aⁿ/(aⁿ - bⁿ)] = aⁿ\nDoğru cevap: aⁿ (A)"
+  },
+  {
+    "id": "mat_10_orj_034",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "m pozitif tam sayı olmak üzere,\n\nn/m + m² = m\n\nolduğuna göre, aşağıdakilerden hangisi n'nin bir çarpanıdır?",
+    "gorsel": null,
+    "siklar": [
+      "1 + m",
+      "1/m",
+      "m² - 1",
+      "m - 1",
+      "-1/m"
+    ],
+    "cevap": "m - 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitlikte n'yi yalnız bırakalım:\nn/m + m² = m\nn/m = m - m²\n2) Her iki tarafı m ile çarpalım:\nn = m·(m - m²) = m²·(1 - m) = -m²·(m - 1)\n3) m pozitif tam sayı olduğundan n = (-m²)·(m - 1) biçiminde yazılır; dolayısıyla (m - 1) ifadesi n'nin bir çarpanıdır.\nDoğru cevap: m - 1 (D)"
+  },
+  {
+    "id": "mat_10_orj_035",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "x > y olmak üzere, Zafer Bey deposu boş olan yeni aldığı aracına x² ℓ benzin alıyor.\n\nAracın 1 km'de ortalama harcadığı benzin miktarı şehir içinde y ℓ, şehir dışında A ℓ'dir.\n\nZafer Bey, aldığı benzin ile şehir içinde y km gittikten sonra kalan benzin ile şehir dışında (x + y) km gidebildiğine göre, A aşağıdakilerden hangisine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "x·y",
+      "x",
+      "x - y",
+      "x + y",
+      "y"
+    ],
+    "cevap": "x - y",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aracın başlangıçtaki benzini x² ℓ'dir.\n2) Şehir içinde 1 km'de y ℓ benzin harcadığından, y km gittiğinde harcadığı benzin y·y = y² ℓ olur.\n3) Şehir içi yolculuktan sonra kalan benzin miktarı:\nx² - y² ℓ\n4) Kalan bu benzin ile şehir dışında 1 km'de A ℓ benzin harcayarak (x + y) km gittiğine göre:\n(x + y)·A = x² - y²\n5) Sağ tarafı iki kare farkı olarak açalım:\n(x + y)·A = (x - y)·(x + y)\n6) x > y > 0 olduğundan (x + y) ≠ 0'dır. Her iki tarafı (x + y)'ye bölersek:\nA = x - y\nDoğru cevap: x - y (C)"
+  },
+  {
+    "id": "mat_10_orj_036",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "x ve y bir dikdörtgenin birim cinsinden ardışık kenar uzunluklarını göstermektedir.\n\nx ve y arasında y²/(y - x) + x²/(x - y) = 16 bağıntısı vardır.\n\nBuna göre, dikdörtgenin çevresi kaç birimdir?",
+    "gorsel": null,
+    "siklar": [
+      "16",
+      "24",
+      "32",
+      "36",
+      "48"
+    ],
+    "cevap": "32",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen bağıntıda ikinci kesrin paydasını (y - x) yapmak için işaretini değiştirelim:\nx²/(x - y) = -x²/(y - x)\n2) Bağıntıyı ortak paydada yazalım:\ny²/(y - x) - x²/(y - x) = (y² - x²)/(y - x) = 16\n3) Payı iki kare farkı ile çarpanlarına ayıralım:\n[(y - x)·(y + x)]/(y - x) = 16\nBuradan y + x = 16 bulunur (tanımlılık gereği y - x ≠ 0).\n4) Kenar uzunlukları x ve y olan dikdörtgenin çevresi:\nÇevre = 2·(x + y) = 2·16 = 32 birimdir.\nDoğru cevap: 32 (C)"
+  },
+  {
+    "id": "mat_10_orj_037",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "[(mⁿ⁺¹ - mᵖ⁺¹)/(m²ⁿ⁻¹ - m²ᵖ⁻¹)] · (mⁿ + mᵖ)\n\nifadesinin m = 2 için değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kesrin payını m ortak parantezine alalım:\nmⁿ⁺¹ - mᵖ⁺¹ = m·(mⁿ - mᵖ)\n2) Kesrin paydasını m⁻¹ ortak parantezine alalım:\nm²ⁿ⁻¹ - m²ᵖ⁻¹ = m⁻¹·(m²ⁿ - m²ᵖ)\n3) Paydadaki (m²ⁿ - m²ᵖ) ifadesini iki kare farkı ile açalım:\nm²ⁿ - m²ᵖ = (mⁿ - mᵖ)·(mⁿ + mᵖ)\n4) Hepsini ifadede yerine yazalım:\n[(m·(mⁿ - mᵖ)) / (m⁻¹·(mⁿ - mᵖ)·(mⁿ + mᵖ))] · (mⁿ + mᵖ)\n5) Pay ve paydadaki (mⁿ - mᵖ) ile (mⁿ + mᵖ) çarpanları sadeleşir:\nm / m⁻¹ = m¹⁻⁽⁻¹⁾ = m²\n6) m = 2 için ifadenin değeri:\n2² = 4\nDoğru cevap: 4 (C)"
+  },
+  {
+    "id": "mat_10_orj_038",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "x³ - 2x + 4 ifadesinin çarpanlarından biri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "x² - 2x + 2",
+      "x + 1",
+      "x² - 2x",
+      "x² - 2x + 4",
+      "x² - 3x + 1"
+    ],
+    "cevap": "x² - 2x + 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x³ - 2x + 4 ifadesine 8 ekleyip 8 çıkaralım ya da +8 = 4 + 4 şeklinde düzenleyelim:\nx³ - 2x + 4 = (x³ + 8) - 2x - 4\n2) İlk kısmı küpler toplamı (x³ + 2³) ile çarpanlarına ayıralım, ikinci kısmı -2 parantezine alalım:\n= (x + 2)·(x² - 2x + 4) - 2·(x + 2)\n3) Ortak olan (x + 2) parantezine alalım:\n= (x + 2)·(x² - 2x + 4 - 2)\n= (x + 2)·(x² - 2x + 2)\n4) Şıklarda verilen çarpan x² - 2x + 2'dir.\nDoğru cevap: x² - 2x + 2 (A)"
+  },
+  {
+    "id": "mat_10_orj_039",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "3/(x² + x - 2) = A/(x - 1) + B/(x + 2)\n\nolduğuna göre, B değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-1",
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "cevap": "-1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Soldaki kesrin paydasını çarpanlarına ayıralım:\nx² + x - 2 = (x - 1)·(x + 2)\n2) Sağdaki kesirlerin paydalarını eşitleyelim:\n3/[(x - 1)·(x + 2)] = [A·(x + 2) + B·(x - 1)]/[(x - 1)·(x + 2)]\n3) Paydalar eşit olduğundan payları eşitleyelim:\n3 = A·(x + 2) + B·(x - 1)\n4) B'yi bulmak için A'nın katsayısını sıfırlayan x = -2 değerini yerine yazalım:\n3 = A·(-2 + 2) + B·(-2 - 1)\n3 = 0 - 3B\nB = -1\nDoğru cevap: -1 (A)"
+  },
+  {
+    "id": "mat_10_orj_040",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "x² + ax + b ifadesinde b = m · n ve a = m + n oluyorsa ifadesinin çarpanlarına ayrılmış hâli (x + m)(x + n) olarak yazılır.\nBuna göre, çarpanlarına ayrılmış hâli (x - 4)(x + 2) olan ifadede, a ile b'nin yerlerini değiştiren bir öğrencinin, bulduğu ifadenin en küçük tam sayı değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-18",
+      "-2",
+      "-8",
+      "-14",
+      "-9"
+    ],
+    "cevap": "-18",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çarpanlarına ayrılmış hâli (x - 4)(x + 2) olan ifadeden m = -4 ve n = 2 olur.\n2) Buna göre a = m + n = -4 + 2 = -2 ve b = m · n = (-4) · 2 = -8 olarak bulunur. (İfade x² - 2x - 8 şeklindedir.)\n3) Öğrenci a ile b'nin yerlerini değiştirdiğinde bulduğu yeni ifade:\nx² + bx + a = x² - 8x - 2 olur.\n4) Bu ifadenin en küçük değerini bulmak için tam kareye tamamlayalım:\nx² - 8x - 2 = (x² - 8x + 16) - 16 - 2 = (x - 4)² - 18.\n5) (x - 4)² ifadesi en az 0 olabileceğinden (x = 4 için), ifadenin alabileceği en küçük tam sayı değeri 0 - 18 = -18'dir.\nDoğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_10_orj_041",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "(x² - 3x)² - 2 · (x² - 3x) - 8 ifadesinin çarpanlarından birisi aşağıdakilerden hangisi değildir?",
+    "gorsel": null,
+    "siklar": [
+      "x - 4",
+      "x - 3",
+      "x - 2",
+      "x - 1",
+      "x + 1"
+    ],
+    "cevap": "x - 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İfadeyi sadeleştirmek için t = x² - 3x değişken değiştirmesi yapalım.\n2) İfade t² - 2t - 8 hâline gelir. Çarpımları -8, toplamları -2 olan sayılar -4 ve +2 olduğundan:\nt² - 2t - 8 = (t - 4)(t + 2) şeklinde çarpanlarına ayrılır.\n3) t yerine tekrar x² - 3x yazalım:\n(x² - 3x - 4)(x² - 3x + 2)\n4) Her iki parantezi kendi içinde çarpanlarına ayıralım:\n- x² - 3x - 4 = (x - 4)(x + 1)\n- x² - 3x + 2 = (x - 2)(x - 1)\n5) Tüm çarpanlar (x - 4)(x + 1)(x - 2)(x - 1) şeklindedir. Şıklar incelendiğinde (x - 3) bu ifadenin bir çarpanı değildir.\nDoğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_10_orj_042",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "(x⁻² + y⁻²) / (x⁻¹ + y⁻¹) : (1 + x² · y⁻²) / (1 + x · y⁻¹)\nifadesinin sadeleşmiş hâli aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "x",
+      "y",
+      "1/y",
+      "1/x"
+    ],
+    "cevap": "1/x",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk kesri negatif üsleri rasyonel yazarak düzenleyelim:\nPay: x⁻² + y⁻² = 1/x² + 1/y² = (y² + x²)/(x²y²)\nPayda: x⁻¹ + y⁻¹ = 1/x + 1/y = (y + x)/(xy)\nİlk kesir = [(x² + y²)/(x²y²)] · [xy/(x + y)] = (x² + y²)/(xy(x + y)) olur.\n2) İkinci kesri düzenleyelim:\nPay: 1 + x² · y⁻² = 1 + x²/y² = (y² + x²)/y²\nPayda: 1 + x · y⁻¹ = 1 + x/y = (y + x)/y\nİkinci kesir = [(x² + y²)/y²] · [y/(x + y)] = (x² + y²)/(y(x + y)) olur.\n3) Birinci kesri ikinci kesre bölelim (ikinciyi ters çevirip çarpalım):\n[(x² + y²)/(xy(x + y))] · [(y(x + y))/(x² + y²)]\n4) Ortak olan (x² + y²), (x + y) ve y terimleri sadeleşir ve geriye 1/x kalır.\nDoğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_10_orj_043",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "Orta",
+    "soru": "a² · x² - (3 · a + p) · x + 1\nifadesinin bir tam kare olması için p aşağıdakilerden hangisine eşit olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "a",
+      "-2a",
+      "2a",
+      "3a",
+      "-5a"
+    ],
+    "cevap": "-5a",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a²x² - (3a + p)x + 1 ifadesinin bir tam kare olabilmesi için (ax - 1)² veya (ax + 1)² şeklinde yazılabilmesi gerekir.\n2) Bu tam karelerin açılımları:\n- (ax - 1)² = a²x² - 2ax + 1\n- (ax + 1)² = a²x² + 2ax + 1\n3) Verilen ifadede x teriminin katsayısı -(3a + p) olduğundan iki durum vardır:\n- 1. durum: -(3a + p) = -2a => 3a + p = 2a => p = -a\n- 2. durum: -(3a + p) = 2a => 3a + p = -2a => p = -5a\n4) Şıklarda -5a değeri (E seçeneği) yer almaktadır.\nDoğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_10_orj_044",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "x > y olmak üzere, katılan kişi sayısına bağlı olarak kişi başına ödenecek ücretin değiştiği bir düğün salonuna x kişinin gelmesi planlanmıştır.\n• Eğer y kişi eksik gelirse kişi başı x TL\n• Eğer y kişi fazla gelirse kişi başı y TL\nYukarıda farklı ödeme durumları gösterilmiştir ve her iki durumda da ödenecek ücretin değişmediği görülmüştür.\nBuna göre, x/y - y/x ifadesi aşağıdakilerden hangisine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2x",
+      "2y",
+      "2",
+      "x - y"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Planlanan kişi sayısı x'tir.\n2) 1. durumda y kişi eksik gelirse gelen kişi sayısı (x - y) olur ve kişi başı x TL ödenir. Toplam ücret: (x - y) · x = x² - xy TL'dir.\n3) 2. durumda y kişi fazla gelirse gelen kişi sayısı (x + y) olur ve kişi başı y TL ödenir. Toplam ücret: (x + y) · y = xy + y² TL'dir.\n4) Her iki durumda da ödenecek toplam ücret değişmediğine göre:\nx² - xy = xy + y²\nx² - y² = 2xy\n5) Eşitliğin her iki tarafını xy'ye bölelim (x > y > 0 olduğundan xy ≠ 0):\n(x² - y²)/(xy) = 2\nx²/(xy) - y²/(xy) = 2\nx/y - y/x = 2 bulunur.\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_10_orj_045",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "K(▲, ■) =\n• 1/▲ - 1/■ , ▲ sesli harf ise\n• ■ - ▲ , ▲ sessiz harf ise\nolarak tanımlanıyor.\nBuna göre, K(b, a) / K(a, b) ifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-ab",
+      "a + b",
+      "1",
+      "a - b",
+      "ab"
+    ],
+    "cevap": "-ab",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanıma göre ilk bileşen olan ▲ sesli harf ise K(▲, ■) = 1/▲ - 1/■, sessiz harf ise K(▲, ■) = ■ - ▲ uygulanır.\n2) Paydaki K(b, a) ifadesinde ilk bileşen 'b' sessiz bir harftir. Bu yüzden ikinci kural uygulanır:\nK(b, a) = a - b\n3) Paydadaki K(a, b) ifadesinde ilk bileşen 'a' sesli bir harftir. Bu yüzden birinci kural uygulanır:\nK(a, b) = 1/a - 1/b = (b - a)/(ab)\n4) Şimdi oranı hesaplayalım:\nK(b, a) / K(a, b) = (a - b) / [(b - a)/(ab)] = (a - b) · [ab / (b - a)]\n5) (a - b) / (b - a) = -1 olduğundan sonuç -1 · ab = -ab bulunur.\nDoğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_10_orj_046",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "m bir doğal sayı olmak üzere,\nX[m] = Xᵐ - 1 ve X(m) = Xᵐ + Xᵐ⁻¹ + Xᵐ⁻² + ... + X + 1'dir.\nÖrneğin;\nX[7] = X⁷ - 1,\nX(5) = X⁵ + X⁴ + X³ + X² + X + 1'dir.\nBuna göre,\n(X[3] / X(2)) : (X[2] / X(1))\nifadesinin eşiti aşağıdakilerden hangisine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "X + 1",
+      "1",
+      "X - 1",
+      "-1",
+      "X"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen tanımlara göre ifadeleri tek tek yazalım:\n- X[3] = X³ - 1 = (X - 1)(X² + X + 1)\n- X(2) = X² + X + 1\n- X[2] = X² - 1 = (X - 1)(X + 1)\n- X(1) = X¹ + 1 = X + 1\n2) İki kesri ayrı ayrı sadeleştirelim:\n- X[3] / X(2) = [(X - 1)(X² + X + 1)] / (X² + X + 1) = X - 1\n- X[2] / X(1) = [(X - 1)(X + 1)] / (X + 1) = X - 1\n3) Sorudaki bölme işlemini yapalım:\n(X[3] / X(2)) : (X[2] / X(1)) = (X - 1) : (X - 1) = 1 bulunur.\nDoğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_10_orj_047",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a ve b sıfırdan ve birbirinden farklı iki gerçel sayıdır.\n\n((a²/b) - (b²/a)) : ((1/b) - (1/a))\n\nifadesinin sayısal değerinin hesaplanabilmesi için,\nI. (a + b) değerinin bilinmesi yeterlidir.\nII. (a - b) ile (a + b) değerlerinin bilinmesi yeterlidir.\nIII. (a³ + b³) değerinin bilinmesi yeterlidir.\n\nöncüllerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "II ve III",
+      "I ve II",
+      "I ve III"
+    ],
+    "cevap": "Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk olarak verilen ifadeyi payda eşitleyerek düzenleyelim:\n   ((a²/b) - (b²/a)) = (a³ - b³)/(a·b)\n   ((1/b) - (1/a)) = (a - b)/(a·b)\n2) İki ifadeyi birbirine bölelim (a ≠ 0, b ≠ 0 ve a ≠ b olduğu için sadeleştirme yapılabilir):\n   [(a³ - b³)/(a·b)] : [(a - b)/(a·b)] = (a³ - b³)/(a - b)\n3) Küp farkı özdeşliğini (a³ - b³ = (a - b)·(a² + a·b + b²)) kullanalım:\n   [(a - b)·(a² + a·b + b²)] / (a - b) = a² + a·b + b²\n4) Öncülleri inceleyelim:\n   - I. Öncül: a² + a·b + b² = (a + b)² - a·b olduğundan, sadece (a + b) bilinirse a·b bilinmediği için sayısal değer hesaplanamaz. (Yanlış)\n   - II. Öncül: Hem (a - b) hem de (a + b) bilinirse (a + b)² = a² + 2·a·b + b² ve (a - b)² = a² - 2·a·b + b² eşitliklerinden a² + b² ve a·b değerleri (veya doğrudan a ve b) ayrı ayrı bulunabilir. Dolayısıyla a² + a·b + b² kesinlikle hesaplanabilir. (Doğru)\n   - III. Öncül: a³ + b³ = (a + b)·(a² - a·b + b²) değerinin bilinmesi a² + a·b + b² değerini tek başına belirlemez. (Yanlış)\n5) Bu durumda yalnızca II. öncül doğrudur. Cevap: Yalnız II."
+  },
+  {
+    "id": "mat_10_orj_048",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "x - 6/√x = 37\n\nolduğuna göre, x - 6√x ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-1",
+      "1",
+      "6",
+      "36",
+      "37"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) √x ifadesi paydada bulunduğundan x > 0 ve √x > 0'dır. Değişken değiştirme yaparak √x = t diyelim; bu durumda x = t² olur.\n2) Verilen denklemi t cinsinden yazalım:\n   t² - 6/t = 37\n3) Denklemin her iki tarafını t ile çarpalım:\n   t³ - 6 = 37t  ⇒  t³ - 37t - 6 = 0\n4) İstenen ifade x - 6√x = t² - 6t olduğu için t³ - 37t - 6 ifadesini çarpanlarına ayıralım. t = -6 için (-6)³ - 37·(-6) - 6 = -216 + 222 - 6 = 0 olduğundan (t + 6) bir çarpandır:\n   t³ - 37t - 6 = (t³ + 6t²) - (6t² + 36t) - (t + 6)\n                = t²·(t + 6) - 6t·(t + 6) - 1·(t + 6)\n                = (t + 6)·(t² - 6t - 1) = 0\n5) t = √x > 0 olduğu için t + 6 > 0'dır ve sıfır olamaz. Bu nedenle:\n   t² - 6t - 1 = 0  ⇒  t² - 6t = 1\n6) t = √x ve t² = x olduğundan x - 6√x = 1 bulunur. Cevap: 1."
+  },
+  {
+    "id": "mat_10_orj_049",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "x + 1/x = 1\n\nolduğuna göre, x²⁰²¹ + 1/x²⁰²¹ ifadesinin değeri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-1",
+      "1",
+      "2",
+      "3",
+      "2021"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen x + 1/x = 1 denkleminin her iki tarafını x ile çarpalım (x ≠ 0):\n   x² + 1 = x  ⇒  x² - x + 1 = 0\n2) İki küp toplamı özdeşliğini elde etmek için bu denklemin her iki tarafını (x + 1) ile çarpalım:\n   (x + 1)·(x² - x + 1) = 0  ⇒  x³ + 1 = 0  ⇒  x³ = -1\n3) İstenen ifadedeki 2021 üssünü 3'ün katı cinsinden yazalım (2021 = 3·673 + 2):\n   x²⁰²¹ = (x³)⁶⁷³ · x² = (-1)⁶⁷³ · x² = -x²\n4) Bunu sorulan ifadede yerine koyalım:\n   x²⁰²¹ + 1/x²⁰²¹ = -x² + 1/(-x²) = -(x² + 1/x²)\n5) Şimdi x + 1/x = 1 eşitliğinin karesini alarak x² + 1/x² değerini bulalım:\n   (x + 1/x)² = 1²  ⇒  x² + 2·x·(1/x) + 1/x² = 1  ⇒  x² + 2 + 1/x² = 1  ⇒  x² + 1/x² = -1\n6) Bulduğumuz değeri yerine yazalım:\n   -(x² + 1/x²) = -(-1) = 1. Cevap: 1."
+  },
+  {
+    "id": "mat_10_orj_050",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "p bir asal sayı ve x ve y birer pozitif tam sayı olmak üzere,\n\nx² - y² = p ve x² + y² = 25\n\nolduğuna göre, x·y·p çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "60",
+      "72",
+      "84",
+      "96",
+      "100"
+    ],
+    "cevap": "84",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk eşitliği iki kare farkı özdeşliği ile çarpanlarına ayıralım:\n   x² - y² = (x - y)·(x + y) = p\n2) x ve y pozitif tam sayılar olduğundan (x + y) > 1 ve (x - y) bir tam sayıdır. p bir asal sayı olduğu için pozitif tam sayı bölenleri yalnızca 1 ve kendisidir (p). Büyük çarpan (x + y) olacağından:\n   x - y = 1\n   x + y = p\n3) x - y = 1 eşitliğinden x = y + 1 yazıp ikinci denklem olan x² + y² = 25'te yerine koyalım:\n   (y + 1)² + y² = 25\n   y² + 2y + 1 + y² = 25\n   2y² + 2y - 24 = 0  ⇒  y² + y - 12 = 0\n4) Denklemi çarpanlarına ayıralım:\n   (y + 4)·(y - 3) = 0\n   y pozitif tam sayı olduğu için y = 3 olur.\n5) Buradan x = y + 1 = 4 ve p = x + y = 4 + 3 = 7 (asal sayı, koşulu sağlar) bulunur.\n6) İstenen çarpım: x · y · p = 4 · 3 · 7 = 84. Cevap: 84."
+  },
+  {
+    "id": "mat_10_orj_051",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "2x - 1/(3x) = 4\n\nolduğuna göre, 9x² + 1/(4x²) ifadesinin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "10",
+      "19",
+      "36",
+      "39",
+      "81"
+    ],
+    "cevap": "39",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İstenen ifade 9x² + 1/(4x²) = (3x)² + (1/(2x))² şeklindedir. Yani terimlerin katsayıları 3 ve 1/2 olmalıdır.\n2) Verilen 2x - 1/(3x) = 4 denklemini (3x) ve (1/(2x)) terimlerini elde edecek şekilde 3/2 ile çarpalım:\n   (3/2)·(2x - 1/(3x)) = (3/2)·4\n   3x - 1/(2x) = 6\n3) Elde ettiğimiz yeni denklemin her iki tarafının karesini alalım:\n   (3x - 1/(2x))² = 6²\n   9x² - 2·(3x)·(1/(2x)) + 1/(4x²) = 36\n4) Ortadaki terimde x'ler ve 2'ler sadeleşir:\n   9x² - 3 + 1/(4x²) = 36\n5) -3'ü karşı tarafa atalım:\n   9x² + 1/(4x²) = 36 + 3 = 39. Cevap: 39."
+  },
+  {
+    "id": "mat_10_orj_052",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "x beşten büyük bir tam sayı olmak üzere, Orijinal markasına ait özdeş şekerlerle dolu olan iki farklı ebattaki şeker kutusu verilmiştir. 1. kutudaki x² + 7x + 12 tane şekerin tamamı ve 2. kutudaki x² - 9 tane şekerin tamamı bir torbaya konuyor.\n\nBu şekerler için,\nI. Hiç artmayacak şekilde 2x + 1 kişiye eşit şekilde dağıtılabilir.\nII. Hiç artmayacak şekilde x + 1 kişiye eşit şekilde dağıtılabilir.\nIII. Torbadan 3 şeker alındığında kalanların tamamı 2x + 7 kişiye eşit bir şekilde dağıtılabilir.\n\nifadelerinin hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Torbaya konan toplam şeker sayısını bulalım:\n   T = (x² + 7x + 12) + (x² - 9) = 2x² + 7x + 3\n2) Toplam şeker sayısını çarpanlarına ayıralım:\n   2x² + 7x + 3 = (2x + 1)·(x + 3)\n   (Kontrol: 2x·x + 2x·3 + 1·x + 1·3 = 2x² + 7x + 3)\n3) x > 5 ve x bir tam sayı olduğundan (2x + 1) ve (x + 3) pozitif tam sayılardır. Şimdi ifadeleri tek tek inceleyelim:\n   - I. İfade: Toplam şeker (2x + 1)·(x + 3) olduğundan, (2x + 1) kişiye bölündüğünde kişi başına tam olarak (x + 3) şeker düşer ve hiç artmaz. (Kesinlikle doğrudur)\n   - II. İfade: 2x² + 7x + 3 sayısını (x + 1)'e bölelim:\n     2x² + 7x + 3 = (x + 1)·(2x + 5) - 2\n     x > 5 için x + 1 > 6 olacağından 2 sayısı (x + 1)'e tam bölünemez; dolayısıyla 2x² + 7x + 3 ifadesi (x + 1)'e tam bölünmez. (Yanlıştır)\n   - III. İfade: Torbadan 3 şeker alındığında kalan şeker sayısı:\n     (2x² + 7x + 3) - 3 = 2x² + 7x = x·(2x + 7)\n     Kalan şekerler (2x + 7) kişiye bölündüğünde kişi başına tam olarak x şeker düşer ve hiç artmaz. (Kesinlikle doğrudur)\n4) Buna göre I ve III ifadeleri kesinlikle doğrudur. Cevap: I ve III."
+  },
+  {
+    "id": "mat_10_orj_053",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "10. Çarpanlara Ayırma",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bilgi:\na³ - b³ = (a - b)(a² + ab + b²)\na² - b² = (a - b)(a + b)\n\nx ≠ 0\n2x³ = 2x³\nx³ - x³ = x³ - x³\n(x - x)·(x² + x·x + x²) = x·(x² - x²)\n(x - x)·(3x²) = x·(x - x)·(x + x)\n(x - x)·3x² = x·(x - x)·2x  ((x - x) çarpanları sadeleştirilir)\n3x² = 2x²  (x² çarpanları sadeleştirilir)\n3 = 2\n\nYukarıda yapılan işlemler sonucunda 3 = 2 hatalı eşitliğine ulaşan bir öğrencinin hangi kazanımda eksik bir bilgisi vardır?",
+    "gorsel": null,
+    "siklar": [
+      "Cebirsel ifadelerde toplama - çıkarma",
+      "Gerçel sayılarda değişme özelliği",
+      "Cebirsel ifadelerde çarpma işlemi",
+      "Gerçel sayılarda bölme işlemi",
+      "Cebirsel ifadelerin çarpanlarına ayrılması"
+    ],
+    "cevap": "Gerçel sayılarda bölme işlemi",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen adımları sırayla inceleyelim: x ≠ 0 olmak üzere 2x³ = 2x³ eşitliğinin her iki yanından x³ çıkarılarak x³ - x³ = x³ - x³ yazılmıştır. Bu işlem doğrudur.\n2) Sol tarafta a³ - b³ = (a - b)(a² + ab + b²) özdeşliği kullanılarak (x - x)·(x² + x·x + x²) yazılmış; sağ tarafta x ortak parantezine alınıp a² - b² = (a - b)(a + b) özdeşliği uygulanarak x·(x - x)·(x + x) elde edilmiştir. Çarpanlara ayırma ve çarpma/toplama adımları doğrudur.\n3) Düzenleme sonucunda (x - x)·3x² = x·(x - x)·2x eşitliği elde edilir.\n4) Bir sonraki adımda öğrenci eşitliğin her iki yanındaki (x - x) çarpanlarını sadeleştirerek 3x² = 2x² sonucuna ulaşmıştır. Oysa x - x = 0'dır. Eşitliğin her iki tarafını (x - x) ile sadeleştirmek, her iki tarafı 0'a bölmek demektir.\n5) Gerçel sayılarda 0'a bölme işlemi tanımsızdır. (Son adımda x ≠ 0 verildiği için x²'ye bölme işlemi geçerlidir; hatanın kaynağı sıfır ile sadeleştirme yani bölme yapmaktır.)\n6) Dolayısıyla öğrencinin eksik bilgisi \"Gerçel sayılarda bölme işlemi\" kazanımındadır. Doğru cevap D seçeneğidir."
+  }
+]

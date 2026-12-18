@@ -1,0 +1,1804 @@
+[
+  {
+    "id": "mat_05_k_01",
+    "kaynak": "YKS TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "(3/4 - 1/2) ÷ (2/3 + 1/6) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3/10",
+      "1/4",
+      "5/6",
+      "1/2",
+      "2/5"
+    ],
+    "cevap": "3/10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Birinci parantez: 3/4 - 1/2\n   1/2'yi 2 ile genişletelim: 2/4\n   3/4 - 2/4 = 1/4\n2) İkinci parantez: 2/3 + 1/6\n   2/3'ü 2 ile genişletelim: 4/6\n   4/6 + 1/6 = 5/6\n3) Bölme işlemi: (1/4) ÷ (5/6)\n   Ters çevirip çarpalım: (1/4) × (6/5) = 6/20\n   2 ile sadeleştirelim: 3/10 bulunur."
+  },
+  {
+    "id": "mat_05_o_01",
+    "kaynak": "YKS TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "0,2 + (0,03 / 0,1) - 0,05 işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "0,45",
+      "0,5",
+      "0,48",
+      "0,35",
+      "0,55"
+    ],
+    "cevap": "0,45",
+    "aciklama": "💡 Ondalık Sayılarda Virgülden Kurtulma Taktiği:\n1) Ortadaki kesir: 0,03 / 0,1\n   Virgülü 2 basamak sağa kaydıralım (100 ile çarpalım):\n   3 / 10 = 0,3\n2) Şimdi işlemi toplayalım:\n   0,2 + 0,3 - 0,05\n   = 0,5 - 0,05 = 0,45 bulunur."
+  },
+  {
+    "id": "mat_05_z_01",
+    "kaynak": "YKS TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Zor",
+    "soru": "a, b ve c pozitif tam sayılardır.\n23 / 7 = a + [ 1 / (b + 1/c) ]\nolduğuna göre, a + b + c toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "8",
+      "7",
+      "9",
+      "6",
+      "10"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Adım Adım Kesir Parçalama:\n1) 23 / 7 kesrini tam sayılı kesre çevirelim:\n   23 ÷ 7 = 3 tam, kalan 2'dir.\n   23 / 7 = 3 + 2/7\n   Demek ki a = 3!\n2) Geriye 2/7 kaldı. Formülde bu kısım 1 / (...) şeklinde:\n   2/7 = 1 / (7/2)\n3) 7/2 kesrini tam sayılı yapalım:\n   7/2 = 3 + 1/2\n   Bu da b + 1/c şeklindedir!\n   O halde b = 3 ve c = 2 bulunur.\n4) Toplam: a + b + c = 3 + 3 + 2 = 8'dir."
+  },
+  {
+    "id": "mat_05_osym_01",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir su bardağının hacmi 250 ml'dir. Bu bardağın başlangıçta 3/5'i su ile doludur. Bardağa 40 ml daha su eklendiğinde bardağın kaçta kaçı DOLU olur?",
+    "gorsel": null,
+    "siklar": [
+      "19/25",
+      "18/25",
+      "4/5",
+      "21/25",
+      "3/4"
+    ],
+    "cevap": "19/25",
+    "aciklama": "⭐ ÖSYM Tarzı Günlük Hayat Problemi:\n1) Bardağın başlangıçtaki su miktarı:\n   250 × (3/5) = 50 × 3 = 150 ml su vardır.\n2) 40 ml daha su eklenirse:\n   150 + 40 = 190 ml su olur.\n3) Dolu olan kısmın bardağın tamamına oranı:\n   190 / 250\n   Sıfırları sadeleştirelim: 19/25'i dolu olur."
+  },
+  {
+    "id": "mat_05_k_02",
+    "kaynak": "YKS TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "(1 - 1/2) × (1 - 1/3) × (1 - 1/4) × ... × (1 - 1/20) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/19",
+      "1/20",
+      "2/21",
+      "1/40",
+      "1/10"
+    ],
+    "cevap": "1/20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Parantez içlerindeki çıkarma işlemlerini yapalım:\n   • 1 - 1/2 = 1/2\n   • 1 - 1/3 = 2/3\n   • 1 - 1/4 = 3/4\n   ...\n   • 1 - 1/20 = 19/20\n2) Çarpımı yazalım:\n   (1/2) × (2/3) × (3/4) × ... × (19/20)\n3) Çapraz sadeleşmeleri görelim: Birinci kesrin paydası ile ikinci kesrin payı birbirini götürür (2'ler, 3'ler, 4'ler, ..., 19'lar sadeleşir).\n4) Geriye yalnızca ilk kesrin payı (1) ve son kesrin paydası (20) kalır:\n   Sonuç = 1/20 bulunur."
+  },
+  {
+    "id": "mat_05_o_02",
+    "kaynak": "YKS TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "Merdivenli kesir işlemi:\n3 - [ 2 / (1 + 1/3) ] işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "3/2",
+      "2",
+      "5/2",
+      "7/3"
+    ],
+    "cevap": "3/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) En alttaki işlemden başlayalım: 1 + 1/3 = 3/3 + 1/3 = 4/3.\n2) Bölme işlemini yapalım: 2 / (4/3)\n   Birinci aynen kalır, ikinci ters çevrilip çarpılır:\n   2 × (3/4) = 6/4 = 3/2.\n3) Şimdi baştaki çıkarma işlemini yapalım:\n   3 - 3/2 = 6/2 - 3/2 = 3/2 bulunur."
+  },
+  {
+    "id": "mat_05_z_02",
+    "kaynak": "YKS TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Zor",
+    "soru": "x = 10/11, y = 100/101, z = 1000/1001 olduğuna göre, aşağıdaki sıralamalardan hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "x < y < z",
+      "z < y < x",
+      "y < x < z",
+      "x < z < y",
+      "z < x < y"
+    ],
+    "cevap": "x < y < z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kesirlerin pay ve paydaları arasındaki farka bakalım:\n   • 11 - 10 = 1\n   • 101 - 100 = 1\n   • 1001 - 1000 = 1\n   Tüm kesirlerde pay ile payda arasındaki fark 1'dir.\n2) Kural: Pay ve paydası arasındaki fark eşit olan POZİTİF BASİT KESİRLERDE, sayı değerleri büyüdükçe kesrin değeri de BÜYÜR (1'e yaklaşır).\n   (Örneğin 1/2 = 0.5 iken 2/3 = 0.66, 9/10 = 0.9'dur).\n3) O halde sayıları en büyük olan z en büyüktür:\n   x < y < z sıralaması doğrudur."
+  },
+  {
+    "id": "mat_05_osym_02",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir doğum günü pastası 8 eş dilime ayrılmıştır. Gülse bu pastadan 2 dilim yemiştir. Daha sonra kalan pastanın 1/3'ünü arkadaşı Melis yemiştir.\nBuna göre, pastadan geriye kalan kısım pastanın tamamının kaçta kaçıdır?",
+    "gorsel": null,
+    "siklar": [
+      "1/4",
+      "1/3",
+      "1/2",
+      "3/8",
+      "5/8"
+    ],
+    "cevap": "1/2",
+    "aciklama": "⭐ ÖSYM Tarzı Pasta Modellemesi:\n1) Pastanın tamamı 8 dilimdir.\n2) Gülse 2 dilim yiyince geriye kalan dilim sayısı:\n   8 - 2 = 6 dilim pasta kalır.\n3) Melis kalan pastanın (6 dilimin) 1/3'ünü yemiştir:\n   6 × (1/3) = 2 dilim de Melis yer.\n4) Geriye kalan toplam dilim:\n   6 - 2 = 4 dilim pasta kalır.\n5) Kalan dilimlerin tamamına oranı:\n   4 / 8 = 1/2 bulunur (Pastanın tam yarısı kalmıştır)."
+  },
+  {
+    "id": "mat_05_3d_01",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "1/5 + 1/10 - 1/15\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "7/30",
+      "1/5",
+      "1/6",
+      "2/15",
+      "1/16"
+    ],
+    "cevap": "7/30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kesirlerde toplama ve çıkarma için paydalar eşitlenir.\n   5, 10 ve 15 sayılarının EKOK'u 30'dur.\n2) Paydaları 30'da eşitleyelim:\n   • 1/5'i 6 ile genişletelim: 6/30\n   • 1/10'u 3 ile genişletelim: 3/30\n   • 1/15'i 2 ile genişletelim: 2/30\n3) İşlemi yapalım:\n   (6 + 3 - 2) / 30 = 7/30 bulunur."
+  },
+  {
+    "id": "mat_05_3d_02",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "(3 1/2 - 2 1/3) : (1/12)\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "12",
+      "14",
+      "16",
+      "21"
+    ],
+    "cevap": "14",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tam sayılı kesirleri bileşik kesre çevirelim:\n   • 3 1/2 = (3 · 2 + 1) / 2 = 7/2\n   • 2 1/3 = (2 · 3 + 1) / 3 = 7/3\n2) Parantez içindeki çıkarma işlemini yapalım (paydaları 6'da eşitleyelim):\n   7/2 - 7/3 = (21 - 14) / 6 = 7/6\n3) Bölme işlemini ters çevirip çarpma olarak yapalım:\n   (7/6) : (1/12) = (7/6) · (12/1) = 7 · 2 = 14 bulunur."
+  },
+  {
+    "id": "mat_05_3d_03",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "(0,16̅ + 0,66̅) / 0,5̅\n\n(Burada 6 ve 5 rakamları devirlidir)\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/2",
+      "1",
+      "3/2",
+      "2",
+      "5/2"
+    ],
+    "cevap": "3/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Devirli ondalık sayıları rasyonel sayıya çevirelim:\n   • 0,16̅ = (16 - 1) / 90 = 15/90 = 1/6\n   • 0,6̅ = 6/9 = 2/3 = 4/6\n   • 0,5̅ = 5/9\n2) Payı toplayalım:\n   1/6 + 4/6 = 5/6\n3) Bölmeyi gerçekleştirelim:\n   (5/6) / (5/9) = (5/6) · (9/5) = 9/6 = 3/2 bulunur."
+  },
+  {
+    "id": "mat_05_3d_04",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "Bir dikdörtgen 8 eş kareye bölünmüş ve bunlardan 5 tanesi boyanmıştır.\n\nBuna göre, boyalı bölgenin ondalık gösterimi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "0,325",
+      "0,375",
+      "0,425",
+      "0,525",
+      "0,625"
+    ],
+    "cevap": "0,625",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Boyalı alanın tüm alana oranı 5/8'dir.\n2) Bu kesri ondalık yapmak için paydayı 1000 yapacak şekilde 125 ile genişletelim:\n   (5 · 125) / (8 · 125) = 625 / 1000\n3) 625/1000 sayısı ondalık olarak 0,625 şeklinde yazılır."
+  },
+  {
+    "id": "mat_05_3d_05",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "a ve b pozitif tam sayılardır.\n168 / 60 = a / b\n\nolduğuna göre, a + b toplamı EN AZ kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "cevap": "19",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a + b toplamının en az olması için a/b kesrinin en sade biçimde olması gerekir.\n2) 168 ve 60 sayılarının EBOB'unu bulalım:\n   EBOB(168, 60) = 12'dir.\n3) Pay ve paydayı 12 ile sadeleştirelim:\n   168 / 12 = 14\n   60 / 12 = 5\n4) a/b = 14/5 olur (14 ve 5 aralarında asaldır).\n5) a = 14 ve b = 5 için: a + b = 14 + 5 = 19 bulunur."
+  },
+  {
+    "id": "mat_05_3d_06",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "a = 3/5,  b = 1/10,  c = 4/5 olduğuna göre,\nI. a + 4b = 1\nII. (a / b) + (4 / c) = 11\nIII. a + b + c = 1\n\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Öncül I:\n   a + 4b = 3/5 + 4·(1/10) = 3/5 + 2/5 = 5/5 = 1. (DOĞRU)\n2) Öncül II:\n   a / b = (3/5) / (1/10) = (3/5) · 10 = 6\n   4 / c = 4 / (4/5) = 4 · (5/4) = 5\n   Toplam: 6 + 5 = 11. (DOĞRU)\n3) Öncül III:\n   a + b + c = 3/5 + 1/10 + 4/5 = 7/5 + 1/10 = 14/10 + 1/10 = 15/10 = 1,5 ≠ 1. (YANLIŞ)\n4) Doğru öncüller I ve II'dir."
+  },
+  {
+    "id": "mat_05_3d_07",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "4/3 + 44/33 + 444/333 + ... + (90 basamaklı 44...4 / 33...3)\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "111",
+      "114",
+      "117",
+      "120",
+      "124"
+    ],
+    "cevap": "120",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kesirleri inceleyelim:\n   • 4/3\n   • 44/33 = (4 · 11) / (3 · 11) = 4/3\n   • 444/333 = (4 · 111) / (3 · 111) = 4/3\n   • ...\n   • n basamaklı kesirlerin hepsi 4/3'e eşittir!\n2) 1 basamaktan 90 basamağa kadar toplam 90 adet kesir vardır.\n3) Sonuç = 90 · (4/3) = 30 · 4 = 120 bulunur."
+  },
+  {
+    "id": "mat_05_3d_08",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Zor",
+    "soru": "[x + (3 / 0,01) + (1 / 0,02)] / (1 / 0,04) = 2\n\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-360",
+      "-320",
+      "-300",
+      "-240",
+      "-200"
+    ],
+    "cevap": "-300",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ondalık bölmeleri hesaplayalım:\n   • 3 / 0,01 = 3 / (1/100) = 300\n   • 1 / 0,02 = 1 / (2/100) = 100 / 2 = 50\n   • 1 / 0,04 = 1 / (4/100) = 100 / 4 = 25\n2) İfadeleri denklemde yerine yazalım:\n   (x + 300 + 50) / 25 = 2\n   (x + 350) / 25 = 2\n3) İçler dışlar çarpımı yapalım:\n   x + 350 = 50\n   x = 50 - 350 = -300 bulunur."
+  },
+  {
+    "id": "mat_05_ori_01",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "8 / (n + 3) ifadesi bir BİLEŞİK kesir olduğuna göre, n tam sayısının alabileceği en büyük ve en küçük değerlerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-7",
+      "-6",
+      "-3",
+      "2",
+      "5"
+    ],
+    "cevap": "-6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bileşik kesir kuralı: Payın mutlak değeri paydanın mutlak değerinden büyük veya eşittir (|Pay| ≥ |Payda|) ve payda 0 olamaz.\n   8 ≥ |n + 3|  =>  |n + 3| ≤ 8\n2) Mutlak değeri açalım:\n   -8 ≤ n + 3 ≤ 8\n   Her taraftan 3 çıkaralım:\n   -11 ≤ n ≤ 5 (ve n + 3 ≠ 0 => n ≠ -3)\n3) n'nin alabileceği:\n   • En büyük değer = 5\n   • En küçük değer = -11\n4) Toplam = 5 + (-11) = -6 bulunur."
+  },
+  {
+    "id": "mat_05_ori_02",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "0,26̅ / 0,8\n\n(Burada sadece 6 rakamı devirlidir)\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/6",
+      "2/3",
+      "1/4",
+      "1/3",
+      "2/5"
+    ],
+    "cevap": "1/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 0,26̅ devirli sayısını rasyonele çevirelim:\n   Kural: (Tüm sayı - devretmeyen kısım) / (devreden kadar 9, devretmeyen kadar 0)\n   0,26̅ = (26 - 2) / 90 = 24 / 90\n   6 ile sadeleştirelim: 24/90 = 4/15\n2) 0,8 sayısını rasyonele çevirelim:\n   0,8 = 8/10 = 4/5\n3) Bölme işlemini yapalım:\n   (4/15) / (4/5) = (4/15) · (5/4) = 5/15 = 1/3 bulunur."
+  },
+  {
+    "id": "mat_05_ori_03",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Zor",
+    "soru": "x pozitif tam sayıdır.\n(3x - 4) / (2x + 1) ifadesi BASİT kesir olduğuna göre, x'in alabileceği kaç farklı değer vardır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x pozitif tam sayı olduğundan (2x + 1) kesinlikle pozitiftir.\n2) Basit kesir tanımı gereğince: |Pay| < Payda\n   |3x - 4| < 2x + 1\n3) Mutlak değer eşitsizliğini çözelim:\n   -(2x + 1) < 3x - 4 < 2x + 1\n4) İki parçayı ayrı inceleyelim:\n   • Sol taraf: -2x - 1 < 3x - 4  =>  3 < 5x  =>  x > 3/5 = 0,6\n   • Sağ taraf: 3x - 4 < 2x + 1  =>  x < 5\n5) 0,6 < x < 5 aralığındaki pozitif tam sayılar:\n   x ∈ {1, 2, 3, 4} olmak üzere 4 farklı değer vardır."
+  },
+  {
+    "id": "mat_05_ori_04",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdaki rasyonel sayılardan hangisi EN KÜÇÜKTÜR?\nA) 17/18   B) 12/13   C) 14/15   D) 21/22   E) 13/14",
+    "gorsel": null,
+    "siklar": [
+      "17/18",
+      "12/13",
+      "14/15",
+      "21/22",
+      "13/14"
+    ],
+    "cevap": "12/13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kesirlerin pay ve paydaları arasındaki farklara bakalım:\n   • 18 - 17 = 1\n   • 13 - 12 = 1\n   • 15 - 14 = 1\n   • 22 - 21 = 1\n   • 14 - 13 = 1\n2) Önemli ÖSYM Kuralı:\n   Pay ile paydası arasındaki fark eşit olan pozitif BASİT kesirlerde, pay ve paydadaki sayılar büyüdükçe kesrin değeri 1'e yaklaşır (büyür); sayılar küçüldükçe kesrin değeri KÜÇÜLÜR.\n3) Sayıları en küçük olan kesir 12/13'tür.\n   Dolayısıyla en küçük kesir 12/13 bulunur."
+  },
+  {
+    "id": "mat_05_3d_009",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "(1/2) / (1/9) - 17/34 işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/2",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk kesirde bölme işlemini yapalım (payı aynen yazıp paydayı ters çevirip çarparız):\n   (1/2) / (1/9) = (1/2) · (9/1) = 9/2\n2) İkinci kesri sadeleştirelim:\n   17/34 = 1/2\n3) Çıkarma işlemini yapalım:\n   9/2 - 1/2 = 8/2 = 4.\n4) Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_05_3d_010",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "(3 tam 1/2 - 2 tam 1/3) : (1/12) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "12",
+      "14",
+      "16",
+      "21"
+    ],
+    "cevap": "14",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tam sayılı kesirleri bileşik kesre çevirelim:\n   3 tam 1/2 = (3·2 + 1)/2 = 7/2\n   2 tam 1/3 = (2·3 + 1)/3 = 7/3\n2) Parantez içindeki çıkarma işlemini payda eşitleyerek yapalım:\n   7/2 - 7/3 = 21/6 - 14/6 = 7/6\n3) Bölme işlemini yapalım:\n   (7/6) : (1/12) = (7/6) · (12/1) = 7 · 2 = 14.\n4) Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_05_3d_011",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "a, b ve c sıfırdan ve birbirinden farklı rakamlar olmak üzere, ondalık gösterimleri\nK = 0,ab\nL = 0,bc\nM = 0,ca\nbiçiminde olan üç sayı veriliyor.\n\nOndalık gösterimi verilen sayılarda sıralama konusunu yanlış öğrenen Alican, bu üç sayının sıralamasının, onda birler basamağı yerine yüzde birler basamağındaki değerin büyüklüğüne göre yapılacağını düşünerek K < L < M sıralamasını elde ediyor.\n\nBuna göre, bu sayıların doğru sıralaması aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "K < M < L",
+      "L < K < M",
+      "L < M < K",
+      "M < K < L",
+      "M < L < K"
+    ],
+    "cevap": "L < M < K",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Alican sıralamayı yüzde birler basamağındaki rakamlara göre yapmıştır. Sayıların yüzde birler basamakları:\n   K = 0,ab → b\n   L = 0,bc → c\n   M = 0,ca → a\n2) Alican K < L < M bulduğuna göre yüzde birler basamakları arasındaki ilişki b < c < a olur.\n3) Ondalık gösterimlerin doğru sıralaması onda birler basamağındaki değerlere göre yapılır. Sayıların onda birler basamakları:\n   K = 0,ab → a\n   L = 0,bc → b\n   M = 0,ca → c\n4) b < c < a olduğundan onda birler basamaklarına göre doğru sıralama L < M < K olur.\n5) Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_05_3d_012",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "(0,16̄ + 0,6̄6̄) / 0,5̄ işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/2",
+      "1",
+      "3/2",
+      "2",
+      "5/2"
+    ],
+    "cevap": "3/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Devirli ondalık sayıları rasyonel sayıya çevirelim:\n   0,16̄ = (16 - 1)/90 = 15/90 = 1/6\n   0,6̄6̄ = 66/99 = 2/3\n   0,5̄ = 5/9\n2) Paydaki toplama işlemini yapalım:\n   1/6 + 2/3 = 1/6 + 4/6 = 5/6\n3) Bölme işlemini yapalım:\n   (5/6) / (5/9) = (5/6) · (9/5) = 9/6 = 3/2.\n4) Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_05_3d_013",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Asya Hanım, 24 eş bölmeli puding kabına sıcak puding koyarak dolaba kaldıracaktır.\n\nAsya Hanım elindeki pudingi, bölmeleri tam dolduracak şekilde koyduğunda 15 bölme dolmaktadır.\n\nBuna göre, Asya Hanım kabın kaç bölmesini daha doldurursa kap üzerinde seçtiği bir bölmenin dolu olma olasılığı 3/4 olur?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 24 eş bölmeli kapta seçilen bir bölmenin dolu olma olasılığının 3/4 olması için dolu bölme sayısının:\n   24 · (3/4) = 18 olması gerekir.\n2) Başlangıçta 15 bölme dolu olduğuna göre doldurulması gereken ek bölme sayısı:\n   18 - 15 = 3'tür.\n3) Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_05_3d_014",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "4/3 + 44/33 + 444/333 + ... + (444...4)/(333...3) (son kesrin payı ve paydası 90 basamaklı)\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "111",
+      "114",
+      "117",
+      "120",
+      "124"
+    ],
+    "cevap": "120",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplamdaki her kesri inceleyelim:\n   4/3\n   44/33 = (4 · 11)/(3 · 11) = 4/3\n   444/333 = (4 · 111)/(3 · 111) = 4/3\n   ...\n   (444...4)/(333...3) = (4 · 111...1)/(3 · 111...1) = 4/3\n2) 1 basamaklıdan 90 basamaklıya kadar toplam 90 tane terim vardır ve her birinin değeri 4/3'tür.\n3) İşlemin sonucu:\n   90 · (4/3) = 30 · 4 = 120 olur.\n4) Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_05_3d_015",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "(x + 3/0,01 + 1/0,02) / (1/0,04) = 2\nolduğuna göre, x kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-360",
+      "-320",
+      "-300",
+      "-240",
+      "-200"
+    ],
+    "cevap": "-300",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ondalıklı kesirlerin değerlerini bulalım:\n   3/0,01 = 3/(1/100) = 300\n   1/0,02 = 1/(2/100) = 100/2 = 50\n   1/0,04 = 1/(4/100) = 100/4 = 25\n2) Denklemde yerine yazalım:\n   (x + 300 + 50) / 25 = 2\n   (x + 350) / 25 = 2\n3) İçler dışlar çarpımı yapalım:\n   x + 350 = 50\n   x = 50 - 350 = -300.\n4) Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_05_3d_016",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Duman ve Elif Sena'nın oynadığı bir oyunda kurallar şöyledir:\n• Duman ve Elif Sena, birer rasyonel sayıyı seçerek birbirlerine söylüyorlar.\n• Seçilen sayıların her ikisi de basit kesir ise \"Sayıların çarpımına sayıların birer fazlası ekleniyor.\"\n• Sayıların her ikisi de bileşik kesir ise \"Sayıların birer eksiği birbiri ile çarpılıyor.\"\n• Sayıların biri basit, diğeri bileşik kesir ise \"Büyük sayı küçük sayıya bölünüyor ve çıkan sonuçtan 2 çıkartılıp çarpmaya göre tersi alınıyor.\"\n\nBuna göre, Duman ve Elif Sena'nın söylediği sayılar 1/3 ve 3/2 olduğunda bulunan sonuç, -7/3 ve 1 tam 3/2 olduğundaki sonuçtan kaç fazladır?",
+    "gorsel": null,
+    "siklar": [
+      "1,2",
+      "2,4",
+      "3,6",
+      "4,8",
+      "5,4"
+    ],
+    "cevap": "5,4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk durumdaki sayılar: 1/3 (basit kesir) ve 3/2 (bileşik kesir).\n   Biri basit diğeri bileşik kesir olduğu için 3. kural uygulanır:\n   - Büyük sayı küçük sayıya bölünür: (3/2) / (1/3) = (3/2) · 3 = 9/2\n   - Çıkan sonuçtan 2 çıkartılır: 9/2 - 2 = 5/2\n   - Çarpmaya göre tersi alınır: 2/5 = 0,4\n2) İkinci durumdaki sayılar: -7/3 (mutlak değeri 7/3 > 1 olduğundan bileşik kesir) ve 1 tam 3/2 = 1 + 3/2 = 5/2 (bileşik kesir).\n   Her ikisi de bileşik kesir olduğu için 2. kural uygulanır:\n   - Sayıların birer eksiği birbiri ile çarpılır:\n     (-7/3 - 1) · (5/2 - 1) = (-10/3) · (3/2) = -5\n3) İlk sonucun ikinci sonuçtan farkı:\n   0,4 - (-5) = 0,4 + 5 = 5,4 olur.\n4) Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_05_3d_017",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "(4/(3/4)) sayısı ((4/3)/4) sayısının kaç katıdır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "4",
+      "6",
+      "12",
+      "16"
+    ],
+    "cevap": "16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk kesri hesaplayalım: 4 / (3/4) = 4 · (4/3) = 16/3.\n2) İkinci kesri hesaplayalım: (4/3) / 4 = (4/3) · (1/4) = 1/3.\n3) Birinci sayının ikinci sayının kaç katı olduğunu bulmak için birbirine bölelim: (16/3) / (1/3) = (16/3) · (3/1) = 16.\n4) Doğru cevap 16'dır."
+  },
+  {
+    "id": "mat_05_3d_018",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "(1,69)/(1,3) + (2,56)/(1,6) - (1,21)/(1,1)\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1,2",
+      "1,4",
+      "1,8",
+      "1,9",
+      "2"
+    ],
+    "cevap": "1,8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her bir kesrin pay ve paydasını 10 veya 100 ile genişleterek virgüllerden kurtulalım:\n   - (1,69)/(1,3) = 169/130 = 13/10 = 1,3\n   - (2,56)/(1,6) = 256/160 = 16/10 = 1,6\n   - (1,21)/(1,1) = 121/110 = 11/10 = 1,1\n2) İşlemi yerine yazalım: 1,3 + 1,6 - 1,1 = 2,9 - 1,1 = 1,8.\n3) Doğru cevap 1,8'dir."
+  },
+  {
+    "id": "mat_05_3d_019",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki ifadede ①, ②, ③ ve ④ nolu daireler birer rasyonel sayıyı temsil etmektedir.\n① + ②/(③ - ④)\nBuna göre 1, 2, 3 ve 4 nolu daireler yerine sırasıyla aşağıdakilerden hangileri yazılırsa kesrin sonucu 3 olur?",
+    "gorsel": null,
+    "siklar": [
+      "1/3, 1/2, 1, 1/2",
+      "1, 1/4, 1/2, 1/4",
+      "1, 1/3, 1/2, 1/3",
+      "1/3, 1, 2, 1/2",
+      "1/4, 1/2, 1, 1/3"
+    ],
+    "cevap": "1, 1/3, 1/2, 1/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen ifade ① + ②/(③ - ④) şeklindedir. Şıklardaki değerleri deneyelim:\n   - A) 1/3 + (1/2)/(1 - 1/2) = 1/3 + (1/2)/(1/2) = 1/3 + 1 = 4/3 ≠ 3\n   - B) 1 + (1/4)/(1/2 - 1/4) = 1 + (1/4)/(1/4) = 1 + 1 = 2 ≠ 3\n   - C) 1 + (1/3)/(1/2 - 1/3) = 1 + (1/3)/(1/6) = 1 + (1/3)·6 = 1 + 2 = 3\n   - D) 1/3 + 1/(2 - 1/2) = 1/3 + 1/(3/2) = 1/3 + 2/3 = 1 ≠ 3\n   - E) 1/4 + (1/2)/(1 - 1/3) = 1/4 + (1/2)/(2/3) = 1/4 + 3/4 = 1 ≠ 3\n2) Sonucu 3 yapan değerler 1, 1/3, 1/2, 1/3 sırasıdır."
+  },
+  {
+    "id": "mat_05_3d_020",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "a ve b birer pozitif tam sayıdır.\n(0,3̅)·a = (0,8̅8̅8̅)·b\nolduğuna göre, a + b toplamı en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "cevap": "11",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Devirli ondalık sayıları rasyonel sayıya çevirelim:\n   - 0,3̅ = 3/9 = 1/3\n   - 0,8̅8̅8̅ = 888/999 = 8/9\n2) Denklemde yerine yazalım: (1/3)·a = (8/9)·b\n3) Her iki tarafı 9 ile çarpalım: 3a = 8b\n4) a ve b aralarında asal olan 3 ve 8'in katları olacağından pozitif tam sayı olarak en küçük değerleri a = 8 ve b = 3'tür.\n5) Toplamları en az a + b = 8 + 3 = 11 olur."
+  },
+  {
+    "id": "mat_05_3d_021",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "A = 1 - 1/2\nB = 2 + 2/3\nC = 2 - 1/3\nolduğuna göre, (A + B)/(B - C) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "19/6",
+      "10/3",
+      "7/2",
+      "11/3",
+      "23/6"
+    ],
+    "cevap": "19/6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A, B ve C değerlerini ayrı ayrı hesaplayalım:\n   - A = 1 - 1/2 = 1/2\n   - B = 2 + 2/3 = 8/3\n   - C = 2 - 1/3 = 5/3\n2) Pay ve paydayı bulalım:\n   - A + B = 1/2 + 8/3 = 3/6 + 16/6 = 19/6\n   - B - C = 8/3 - 5/3 = 3/3 = 1\n3) İstenen oran: (A + B)/(B - C) = (19/6)/1 = 19/6 bulunur."
+  },
+  {
+    "id": "mat_05_3d_022",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "1, 2, 3, 4, ..., 15\ndoğal sayılarından kaç tanesi için\n√(x + 2)\nifadesi bir rasyonel sayıdır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x değeri 1, 2, 3, ..., 15 doğal sayılarından seçileceğine göre x + 2 değeri 3 ile 17 arasında tam sayılar alır (3 ≤ x + 2 ≤ 17).\n2) √(x + 2) ifadesinin rasyonel sayı olabilmesi için kök içindeki x + 2 doğal sayısının bir tam kare olması gerekir.\n3) 3 ile 17 arasındaki tam kare sayılar 4, 9 ve 16'dır:\n   - x + 2 = 4 ise x = 2 (√4 = 2)\n   - x + 2 = 9 ise x = 7 (√9 = 3)\n   - x + 2 = 16 ise x = 14 (√16 = 4)\n4) Toplam 3 tane x değeri vardır."
+  },
+  {
+    "id": "mat_05_3d_023",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "Bir kalem açacağında kol, bir tam tur döndürüldüğünde kalemin boyu her defasında 0,12 cm kısalmaktadır.\nBuna göre, boyu 16 cm olan bir kalemin boyunun 2,8 cm kalması için kol kaç tam tur döndürülmelidir?",
+    "gorsel": null,
+    "siklar": [
+      "90",
+      "100",
+      "110",
+      "120",
+      "130"
+    ],
+    "cevap": "110",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kalemin başlangıç boyu 16 cm, kalması istenen boyu 2,8 cm'dir.\n2) Kalemin kısalması gereken toplam uzunluk: 16 - 2,8 = 13,2 cm.\n3) Her 1 tam turda kalem 0,12 cm kısaldığına göre gereken tur sayısı:\n   13,2 / 0,12 = 1320 / 12 = 110 turdur."
+  },
+  {
+    "id": "mat_05_3d_024",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "x = 3,235̅, y = 3,23̅5̅ ve z = 3,2̅3̅5̅\nolduğuna göre, aşağıdaki sıralamalardan hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "x < y < z",
+      "x < z < y",
+      "y < x < z",
+      "y < z < x",
+      "z < y < x"
+    ],
+    "cevap": "z < y < x",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Devirli ondalık sayıların açılımlarını yazalım:\n   - x = 3,235555...\n   - y = 3,235353...\n   - z = 3,235235...\n2) İlk üç ondalık basamakları (2, 3 ve 5) aynı olduğu için virgülden sonraki 4. basamakları karşılaştıralım:\n   - x'in 4. basamağı 5,\n   - y'nin 4. basamağı 3,\n   - z'nin 4. basamağı 2'dir.\n3) 2 < 3 < 5 olduğundan doğru sıralama z < y < x şeklindedir."
+  },
+  {
+    "id": "mat_05_3d_025",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "Yan yana dizilmiş kutular içerisine birer sayı yazılıp kutular içerisindeki sayılar toplanıyor.\nKutular içerisine soldan sağa doğru sırasıyla 1/8 ve 1/4 sayıları 1/8, 1/4, 1/8, 1/4, ... biçiminde devamlı olarak yazıldığında kutulardaki sayıların toplamı 6 olmaktadır.\nBuna göre, kutu sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "16",
+      "18",
+      "24",
+      "32",
+      "48"
+    ],
+    "cevap": "32",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kutulara soldan sağa (1/8, 1/4) ikilileri biçiminde sayılar yazılıyor.\n2) Her bir ikilinin toplamı: 1/8 + 1/4 = 1/8 + 2/8 = 3/8 olur.\n3) Toplamları 6 olan bu dizide kaç tane (1/8, 1/4) ikilisi olduğunu bulalım:\n   6 / (3/8) = 6 · (8/3) = 16 ikili vardır. (Tek kalan kutu olsaydı 1/8 eklenecekti ancak 6 sayısı 3/8'in tam katıdır.)\n4) Her ikilide 2 kutu bulunduğuna göre toplam kutu sayısı 16 · 2 = 32 olur."
+  },
+  {
+    "id": "mat_05_3d_026",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "İçlerinde kırmızı ve sarı bilyelerin bulunduğu A, B, C, D ve E torbalarında eşit sayıda bilye vardır.\nA torbasının 5/16'sı,\nB torbasının 5/8'i,\nC torbasının 7/24'ü,\nD torbasının 19/48'i,\nE torbasının 13/16'sı kırmızı bilyedir.\nBuna göre, bu torbaların hangisinde sarı bilye sayısı en fazladır?",
+    "gorsel": null,
+    "siklar": [
+      "E",
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "cevap": "C",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tüm torbalarda eşit sayıda bilye bulunduğundan sarı bilye sayısının en fazla olması için kırmızı bilye oranının en az olması gerekir.\n2) Kırmızı bilye oranlarının paydalarını 48'de eşitleyelim:\n   - A: 5/16 = 15/48\n   - B: 5/8 = 30/48\n   - C: 7/24 = 14/48\n   - D: 19/48\n   - E: 13/16 = 39/48\n3) Kırmızı bilye oranı en küçük olan torba C (14/48) olduğundan, sarı bilye sayısı en fazla C torbasındadır (34/48)."
+  },
+  {
+    "id": "mat_05_3d_027",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "A = {1, 2, 3, 4, 5, 6, 7, 8, 9}\nkümesinin elemanları iki kesirli ifadedeki kutular içerisine (□/□ , □/□) her kutuya farklı bir rakam gelmek üzere yazılacaktır.\nSoldaki kesir basit, sağdaki kesir bileşik kesirdir.\nBuna göre, oluşacak iki kesrin toplamı en fazla kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "71/9",
+      "77/9",
+      "79/9",
+      "77/8",
+      "79/8"
+    ],
+    "cevap": "79/8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki kesrin toplamını en büyük yapmak için bileşik kesri (payı paydasından büyük veya eşit) mümkün olduğunca büyük seçmeliyiz. Farklı rakamlar kullanılacağı için en büyük bileşik kesir 9/1 = 9 olur.\n2) Kalan {2, 3, 4, 5, 6, 7, 8} rakamlarıyla oluşturulabilecek en büyük basit kesir (payı paydasından küçük), pay ile payda arasındaki farkı 1 ve paydası en büyük olan 7/8 kesridir (çünkü 7/8 = 1 - 1/8).\n3) İki kesrin toplamı en fazla: 7/8 + 9/1 = 7/8 + 72/8 = 79/8 olur."
+  },
+  {
+    "id": "mat_05_3d_028",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "((1/2 + 1/3) · 2/5) / ((1/4 - 1/5) · 5/2)\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "8/3",
+      "3/2",
+      "7/4",
+      "9/5",
+      "7/2"
+    ],
+    "cevap": "8/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce ana kesrin pay kısmındaki işlemi yapalım: (1/2 + 1/3) = (3/6 + 2/6) = 5/6 olur.\n2) Payı 2/5 ile çarpalım: (5/6) · (2/5) = 2/6 = 1/3 elde edilir.\n3) Şimdi ana kesrin payda kısmındaki işlemi yapalım: (1/4 - 1/5) = (5/20 - 4/20) = 1/20 olur.\n4) Paydayı 5/2 ile çarpalım: (1/20) · (5/2) = 5/40 = 1/8 elde edilir.\n5) Payı paydaya bölelim: (1/3) / (1/8) = (1/3) · (8/1) = 8/3 bulunur. Doğru cevap 8/3'tür."
+  },
+  {
+    "id": "mat_05_3d_029",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "125 · 10⁻³ + 15/8 + 2\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-1/8",
+      "-1/4",
+      "1/4",
+      "2",
+      "4"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 10⁻³ = 1/1000 olduğundan ilk terimi kesir olarak yazalım: 125 · (1/1000) = 125/1000 = 1/8.\n2) İfadedeki kesirleri toplayalım: 1/8 + 15/8 = 16/8 = 2.\n3) Kalan + 2 işlemini ekleyelim: 2 + 2 = 4 bulunur. Doğru cevap 4'tür."
+  },
+  {
+    "id": "mat_05_3d_030",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki sayılardan hangisi 3 sayısına en yakındır?",
+    "gorsel": null,
+    "siklar": [
+      "11/4",
+      "17/6",
+      "23/8",
+      "35/12",
+      "19/6"
+    ],
+    "cevap": "35/12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir sayının 3'e olan uzaklığı |3 - sayı| mutlak değeri ile bulunur.\n2) Her şıkkın 3 sayısına olan uzaklığını hesaplayalım:\n   • |3 - 11/4| = 1/4\n   • |3 - 17/6| = 1/6\n   • |3 - 23/8| = 1/8\n   • |3 - 35/12| = 1/12\n   • |3 - 19/6| = 1/6\n3) Payları 1 olan pozitif kesirlerde paydası en büyük olan kesir en küçüktür: 1/12 < 1/8 < 1/6 < 1/4.\n4) Uzaklığı en küçük (1/12) olan sayı 35/12 olduğundan 3'e en yakın sayı 35/12'dir."
+  },
+  {
+    "id": "mat_05_3d_031",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "Dört eş dilime ayrılmış 400 gram ağırlığındaki küçük pasta ve sekiz eş dilime ayrılmış 800 gram ağırlığındaki büyük pasta verilmiştir.\nBerk ve Özge bu iki pastayı eşit olarak paylaşacaktır.\nBerk küçük pastanın tamamını aldığına göre büyük pastanın kaçta kaçını almıştır?",
+    "gorsel": null,
+    "siklar": [
+      "1/2",
+      "1/3",
+      "1/4",
+      "1/5",
+      "1/6"
+    ],
+    "cevap": "1/4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki pastanın toplam ağırlığını bulalım: 400 + 800 = 1200 gram.\n2) Berk ve Özge pastaları eşit paylaşacağı için her birine 1200 / 2 = 600 gram pasta düşer.\n3) Berk 400 gramlık küçük pastanın tamamını aldığına göre büyük pastadan 600 - 400 = 200 gram almalıdır.\n4) 800 gramlık büyük pastadan 200 gram aldığı için büyük pastanın 200/800 = 1/4'ünü almıştır. Doğru cevap 1/4'tür."
+  },
+  {
+    "id": "mat_05_3d_032",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "(0,16)³ / (0,32)³ + ((0,2)³ - (0,1)³) / (0,2)³\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/8",
+      "1/6",
+      "1/4",
+      "1",
+      "2"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk terimi ortak üs parantezine alalım: (0,16)³ / (0,32)³ = (0,16 / 0,32)³ = (1/2)³ = 1/8.\n2) İkinci kesri paydadaki (0,2)³ terimine göre ayıralım: ((0,2)³ - (0,1)³) / (0,2)³ = (0,2)³ / (0,2)³ - (0,1)³ / (0,2)³ = 1 - (0,1 / 0,2)³.\n3) 0,1 / 0,2 = 1/2 olduğundan ikinci kesir 1 - (1/2)³ = 1 - 1/8 = 7/8 olur.\n4) İki sonucu toplayalım: 1/8 + 7/8 = 8/8 = 1 bulunur. Doğru cevap 1'dir."
+  },
+  {
+    "id": "mat_05_3d_033",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "a, b, c ve d birer gerçek sayı olmak üzere,\n• (a - 4)/(b + 5) hem tam sayı hem basit kesirdir.\n• c/(a - b) tanımsızdır.\n• (c - b)/(d - 3) belirsizdir.\nBuna göre, a + b + c + d toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "16",
+      "15",
+      "14",
+      "13",
+      "12"
+    ],
+    "cevap": "15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (a - 4)/(b + 5) ifadesi hem tam sayı hem basit kesirdir. Mutlak değeri 1'den küçük olan tek tam sayı 0 olduğu için bu kesrin değeri 0 olmalıdır. Dolayısıyla a - 4 = 0 ve buradan a = 4 bulunur.\n2) c/(a - b) ifadesi tanımsız olduğuna göre payda 0, pay ise 0'dan farklı olmalıdır. Buradan a - b = 0 => b = a = 4 elde edilir (bu değer b + 5 = 9 ≠ 0 şartını sağlar).\n3) (c - b)/(d - 3) ifadesi belirsiz olduğuna göre 0/0 biçimindedir. Bu durumda c - b = 0 => c = b = 4 (c ≠ 0 şartı da sağlanır) ve d - 3 = 0 => d = 3 bulunur.\n4) Toplam: a + b + c + d = 4 + 4 + 4 + 3 = 15 olur. Doğru cevap 15'tir."
+  },
+  {
+    "id": "mat_05_3d_034",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "(0,49̄ - 0,46̄) / (0,59̄ - 0,4)\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/2",
+      "1/3",
+      "1/4",
+      "1/5",
+      "1/6"
+    ],
+    "cevap": "1/6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Devirli ondalık sayıları rasyonel sayıya çevirelim:\n   • 0,49̄ = (49 - 4)/90 = 45/90 = 1/2\n   • 0,46̄ = (46 - 4)/90 = 42/90\n   • 0,59̄ = (59 - 5)/90 = 54/90 = 6/10 = 0,6\n2) Paydaki işlemi yapalım: 45/90 - 42/90 = 3/90 = 1/30.\n3) Paydadaki işlemi yapalım: 0,6 - 0,4 = 0,2 = 2/10 = 1/5.\n4) Payı paydaya bölelim: (1/30) / (1/5) = (1/30) · 5 = 5/30 = 1/6 bulunur. Doğru cevap 1/6'dır."
+  },
+  {
+    "id": "mat_05_3d_035",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "a bir pozitif gerçek sayıdır.\n17/4 - a\nişleminin sonucu pozitif bir tam sayıya eşit olduğuna göre, a sayısı en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "0,2",
+      "0,23",
+      "0,25",
+      "0,255",
+      "0,375"
+    ],
+    "cevap": "0,25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 17/4 kesrini ondalık sayıya çevirelim: 17/4 = 4,25.\n2) a pozitif gerçek sayı (a > 0) olduğundan 4,25 - a ifadesi 4,25'ten küçük olmalıdır.\n3) a sayısının en az olması için 4,25 - a farkının alabileceği en büyük pozitif tam sayı değerini alması gerekir. 4,25'ten küçük en büyük pozitif tam sayı 4'tür.\n4) 4,25 - a = 4 eşitliğinden a = 0,25 bulunur. Doğru cevap 0,25'tir."
+  },
+  {
+    "id": "mat_05_3d_036",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "a = (0,15 / 2,5) : 0,2\nb = 0,2 · 0,3 - 0,04\nc = (0,3 / 0,2) · (0,8 / 0,4)\nsayıları için doğru sıralama aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "a < b < c",
+      "a < c < b",
+      "b < a < c",
+      "b < c < a",
+      "c < a < b"
+    ],
+    "cevap": "b < a < c",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a sayısını hesaplayalım: 0,15 / 2,5 = 15 / 250 = 3 / 50. Bunu 0,2 = 2/10 = 1/5'e bölersek a = (3/50) · 5 = 3/10 = 0,3 olur.\n2) b sayısını hesaplayalım: b = 0,2 · 0,3 - 0,04 = 0,06 - 0,04 = 0,02.\n3) c sayısını hesaplayalım: 0,3 / 0,2 = 3/2 = 1,5 ve 0,8 / 0,4 = 8/4 = 2 olduğundan c = 1,5 · 2 = 3 olur.\n4) Değerleri küçükten büyüğe sıralayalım: 0,02 < 0,3 < 3, yani b < a < c elde edilir. Doğru cevap b < a < c'dir."
+  },
+  {
+    "id": "mat_05_3d_037",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "a ve b tam sayılardır.\n\na tam 2/b = 42/5\n\nolduğuna göre, a + b toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "13",
+      "16",
+      "19",
+      "20",
+      "22"
+    ],
+    "cevap": "13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bileşik kesir olan 42/5'i tam sayılı kesre çevirelim: 42'yi 5'e böldüğümüzde bölüm 8, kalan 2 olur.\n2) Dolayısıyla 42/5 = 8 tam 2/5 şeklinde yazılır.\n3) Eşitlikten a = 8 ve b = 5 bulunur.\n4) İstenen toplam: a + b = 8 + 5 = 13 olur. (Doğru cevap A)"
+  },
+  {
+    "id": "mat_05_3d_038",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "a = -3/8, b = -2/5, c = -4/7\n\nolduğuna göre, aşağıdaki sıralamalardan hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "a < b < c",
+      "a < c < b",
+      "b < c < a",
+      "c < b < a",
+      "c < a < b"
+    ],
+    "cevap": "c < b < a",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Negatif kesirleri karşılaştırmak için önce pozitif değerlerini (mutlak değerlerini) karşılaştıralım: 3/8, 2/5 ve 4/7.\n2) Paydaları 8, 5 ve 7'nin ortak katı olan 280'de eşitleyelim (ya da ondalık/pay eşitleme yapalım):\n   - 3/8 = 105/280\n   - 2/5 = 112/280\n   - 4/7 = 160/280\n3) Pozitif olarak 3/8 < 2/5 < 4/7 olduğu görülür.\n4) Sayılar negatif olduğundan eşitsizlik yön değiştirir: -4/7 < -2/5 < -3/8.\n5) Yani c < b < a olur. (Doğru cevap D)"
+  },
+  {
+    "id": "mat_05_3d_039",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "2,3̅ - 1 / (1 - 1 / (1 - 1/2))\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "7/3",
+      "8/3",
+      "3",
+      "10/3"
+    ],
+    "cevap": "10/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Devirli ondalıklı sayıyı rasyonel sayıya çevirelim: 2,3̅ = (23 - 2)/9 = 21/9 = 7/3.\n2) Merdivenli kesri en alttan başlayarak adım adım hesaplayalım:\n   - 1 - 1/2 = 1/2\n   - 1 / (1/2) = 2\n   - 1 - 2 = -1\n   - 1 / (-1) = -1\n3) Tüm ifadede yerine yazalım: 7/3 - (-1) = 7/3 + 1 = 10/3 bulunur. (Doğru cevap E)"
+  },
+  {
+    "id": "mat_05_3d_040",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "(1,2 · 10⁻³) / 0,003\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "0,04",
+      "0,03",
+      "0,4",
+      "0,3",
+      "4"
+    ],
+    "cevap": "0,4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydadaki 0,003 sayısını üslü biçimde yazalım: 0,003 = 3 · 10⁻³.\n2) İfadede yerine koyalım: (1,2 · 10⁻³) / (3 · 10⁻³).\n3) Pay ve paydadaki 10⁻³ çarpanları sadeleşir: 1,2 / 3 = 0,4 bulunur. (Doğru cevap C)"
+  },
+  {
+    "id": "mat_05_3d_041",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "Gerçek sayılarda tanımlı △(x) işlemi;\n- x rasyonel ise 1/x,\n- x rasyonel değilse x²\nolarak tanımlanıyor.\n\nBuna göre, △(√3) + △(√(1/4)) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk terimdeki √3 sayısı irrasyoneldir (rasyonel değildir). Tanıma göre x rasyonel değilse sonuç x² olur: △(√3) = (√3)² = 3.\n2) İkinci terimdeki √(1/4) = 1/2 sayısı rasyoneldir. Tanıma göre x rasyonel ise sonuç 1/x olur: △(1/2) = 1 / (1/2) = 2.\n3) İki sonucu toplayalım: 3 + 2 = 5 bulunur. (Doğru cevap E)"
+  },
+  {
+    "id": "mat_05_3d_042",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "(22 / 0,22) · (0,7 / 7) · (0,46 / 23)\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "0,1",
+      "0,2",
+      "0,3",
+      "0,4",
+      "0,5"
+    ],
+    "cevap": "0,2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her kesri virgüllerden kurtararak sadeleştirelim:\n   - 22 / 0,22 = 2200 / 22 = 100\n   - 0,7 / 7 = 7 / 70 = 1/10 = 0,1\n   - 0,46 / 23 = 46 / 2300 = 2/100 = 0,02\n2) Elde edilen değerleri çarpalım: 100 · (1/10) · (2/100) = 2/10 = 0,2 bulunur. (Doğru cevap B)"
+  },
+  {
+    "id": "mat_05_3d_043",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Ali ve Burcu'nun oynadığı bir oyunda kurallar şöyledir:\n• Ali, iki tane ondalıklı sayıyı Burcu'ya söylüyor.\n• Burcu, sayıları aşağıda verilen kurala göre uygun bir tam sayıya yuvarlayarak topluyor ve Ali'ye söylüyor.\n• Burcu, sayıları en yakın tam sayıya yuvarlarken sayının ondalıklı kısmına bakıyor ve bu sayı 0,5 ya da 0,5'ten küçükse sayıyı tam kısmın 2 fazlasına, 0,5'ten büyük ise sayıyı tam kısmın 1 eksiğine yuvarlıyor.\n\nBuna göre, Ali 39,675 ve 43,325 sayılarını söylerse Burcu'nun yuvarlama yaparak bulduğu toplam ile gerçek toplam arasındaki fark kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "0",
+      "0,5",
+      "1,5",
+      "2",
+      "2,5"
+    ],
+    "cevap": "0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce verilen iki sayının gerçek toplamını bulalım: 39,675 + 43,325 = 83,000 = 83.\n2) Şimdi Burcu'nun kuralına göre sayıları yuvarlayalım:\n   - 39,675 sayısının ondalıklı kısmı 0,675'tir. 0,675 > 0,5 olduğundan tam kısmın 1 eksiğine yuvarlanır: 39 - 1 = 38.\n   - 43,325 sayısının ondalıklı kısmı 0,325'tir. 0,325 ≤ 0,5 olduğundan tam kısmın 2 fazlasına yuvarlanır: 43 + 2 = 45.\n3) Burcu'nun yuvarlama yaparak bulduğu toplam: 38 + 45 = 83.\n4) Burcu'nun bulduğu toplam ile gerçek toplam arasındaki fark: 83 - 83 = 0 olur. (Doğru cevap A)"
+  },
+  {
+    "id": "mat_05_3d_044",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "Üst satırda soldan sağa a ve b, alt satırda soldan sağa c ve d sayılarının yazılı olduğu 2×2'lik daire düzeninde\n\n[a  b / c  d] = a · d - (b + c)²\n\neşitliği veriliyor.\n\nBuna göre, [0,02  3,9̅9̅ / 0,9̅9̅9̅  5 · 10³] işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "100",
+      "75",
+      "65",
+      "50",
+      "25"
+    ],
+    "cevap": "75",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İşlemdeki devirli ondalıklı sayıları rasyonel sayıya çevirelim:\n   - b = 3,9̅9̅ = 3 + 99/99 = 3 + 1 = 4\n   - c = 0,9̅9̅9̅ = 999/999 = 1\n2) Diğer değerler: a = 0,02 ve d = 5 · 10³ = 5000.\n3) Tanımlanan a · d - (b + c)² formülünde değerleri yerine yazalım:\n   - a · d = 0,02 · 5000 = (2/100) · 5000 = 100\n   - (b + c)² = (4 + 1)² = 5² = 25\n4) Sonuç: 100 - 25 = 75 bulunur. (Doğru cevap B)"
+  },
+  {
+    "id": "mat_05_3d_045",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Zor",
+    "soru": "a ve b pozitif tam sayılar olmak üzere a,b ondalık sayısından büyük olan en küçük tam sayı ile b,a ondalık sayısından küçük olan en büyük tam sayının toplamı 11'dir.\n\nBuna göre, a · b çarpımının en büyük değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "35",
+      "32",
+      "28",
+      "25",
+      "24"
+    ],
+    "cevap": "25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a ve b pozitif tam sayılar olmak üzere a,b ondalık sayısı a ile a + 1 arasındadır. Bu nedenle a,b sayısından büyük olan en küçük tam sayı (a + 1)'dir.\n2) Benzer şekilde b,a ondalık sayısı b ile b + 1 arasındadır. Bu nedenle b,a sayısından küçük olan en büyük tam sayı b'dir.\n3) Soruda verilen toplama göre (a + 1) + b = 11 ⇒ a + b = 10 olur.\n4) Toplamları 10 olan iki pozitif tam sayının (a ve b rakamlarının) çarpımının en büyük olması için sayılar birbirine en yakın (eşit) seçilmelidir: a = 5 ve b = 5.\n5) Bu durumda a · b çarpımının en büyük değeri 5 · 5 = 25 bulunur. (Doğru cevap D)"
+  },
+  {
+    "id": "mat_05_3d_046",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Zor",
+    "soru": "Sayı doğrusu üzerinde A merkezli, B yarıçaplı çemberin sayı doğrusunu kestiği noktaların çarpımı Ç(A, B) bağıntısı ile tanımlanıyor.\n\nBuna göre, Ç(0,13̅, 0,3̅) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "118/75",
+      "22/15",
+      "-7/75",
+      "-4/3",
+      "-94/75"
+    ],
+    "cevap": "-7/75",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Devirli ondalıklı sayıları rasyonel sayıya çevirelim:\n   - A = 0,13̅ = (13 - 1)/90 = 12/90 = 2/15\n   - B = 0,3̅ = 3/9 = 1/3 = 5/15\n2) Sayı doğrusu üzerinde A merkezli ve B yarıçaplı çember, sayı doğrusunu A noktasının B birim solunda ve B birim sağında keser. Yani kesim noktaları A - B ve A + B'dir.\n3) Kesim noktalarını hesaplayalım:\n   - A - B = 2/15 - 5/15 = -3/15 = -1/5\n   - A + B = 2/15 + 5/15 = 7/15\n4) Bu iki noktanın çarpımı: (-1/5) · (7/15) = -7/75 bulunur. (Doğru cevap C)"
+  },
+  {
+    "id": "mat_05_3d_047",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Zor",
+    "soru": "Belli bir kurala göre art arda dizilmiş olan kesirler\n\n1/84, 2/84, 3/84, ..., n/84\n\nolarak verilmiştir.\n\nBu kesirlerden sadece 5 tanesi sadeleşemeyen basit kesir olduğuna göre, n en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "cevap": "17",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydadaki 84 sayısını asal çarpanlarına ayıralım: 84 = 2² · 3 · 7.\n2) k/84 (0 < k < 84) kesrinin sadeleşemeyen bir basit kesir olması için k payının 2, 3 ve 7 asal çarpanlarından hiçbirine bölünmemesi gerekir.\n3) 1'den başlayarak 2, 3 ve 7'ye bölünmeyen pozitif tam sayıları sıralayalım:\n   - 1 (1. kesir: 1/84)\n   - 2, 3, 4 elenir.\n   - 5 (2. kesir: 5/84)\n   - 6, 7, 8, 9, 10 elenir.\n   - 11 (3. kesir: 11/84)\n   - 12 elenir.\n   - 13 (4. kesir: 13/84)\n   - 14, 15, 16 elenir.\n   - 17 (5. kesir: 17/84)\n4) Sadece 5 tane sadeleşemeyen basit kesir oluşması için dizide 17/84 kesri bulunmalı (19/84 bulunmamalıdır). Dolayısıyla n en az 17 olur. (Doğru cevap B)"
+  },
+  {
+    "id": "mat_05_orj_001",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "-41/5 kesrinin tam sayılı kesre çevrilmiş hâli aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-7 3/5",
+      "-7 4/3",
+      "-6 2/5",
+      "-8 1/5",
+      "-4 4/5"
+    ],
+    "cevap": "-8 1/5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bileşik kesri tam sayılı kesre çevirmek için payı paydaya böleriz: 41 ÷ 5 = 8 ve kalan 1 olur.\n2) Buna göre 41/5 = 8 1/5 şeklinde yazılır.\n3) Kesrin önündeki eksi işaretini koruduğumuzda sonuç -8 1/5 olur.\nDoğru cevap: D (-8 1/5)"
+  },
+  {
+    "id": "mat_05_orj_002",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "-2 1/3 + 3/4 işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-11/12",
+      "-19/12",
+      "-5/6",
+      "1/4",
+      "5/4"
+    ],
+    "cevap": "-19/12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Öncelikle tam sayılı kesri bileşik kesre çevirelim: -2 1/3 = -(2·3 + 1)/3 = -7/3.\n2) İşlem -7/3 + 3/4 hâline gelir. Paydaları 12'de eşitleyelim: (-7·4)/12 + (3·3)/12 = -28/12 + 9/12.\n3) Payları toplarsak (-28 + 9)/12 = -19/12 bulunur.\nDoğru cevap: B (-19/12)"
+  },
+  {
+    "id": "mat_05_orj_003",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "(5 + 0,4)/(2 - 1/5) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Pay kısmındaki ondalık sayıyı kesre çevirelim: 0,4 = 4/10 = 2/5. Buna göre pay: 5 + 2/5 = 27/5 olur (veya ondalık olarak 5,4).\n2) Payda kısmındaki işlemi yapalım: 2 - 1/5 = 10/5 - 1/5 = 9/5 olur (veya ondalık olarak 1,8).\n3) Payı paydaya bölelim: (27/5)/(9/5) = (27/5)·(5/9) = 27/9 = 3.\nDoğru cevap: C (3)"
+  },
+  {
+    "id": "mat_05_orj_004",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "(4,8)/(0,12) + 3/(0,15) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "24",
+      "30",
+      "45",
+      "60",
+      "64"
+    ],
+    "cevap": "60",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ondalık kesirleri virgülden kurtarmak için pay ve paydayı 100 ile genişletelim.\n2) 4,8/0,12 = 480/12 = 40 bulunur.\n3) 3/0,15 = 300/15 = 20 bulunur.\n4) İki sonucu toplayalım: 40 + 20 = 60.\nDoğru cevap: D (60)"
+  },
+  {
+    "id": "mat_05_orj_005",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "(1 - 1/5)·(1 - 2/5)·(1 - 3/5)·...·(1 - 9/5) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "7/5",
+      "2",
+      "1",
+      "0",
+      "3/5"
+    ],
+    "cevap": "0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çarpımdaki parantezler (1 - 1/5)'ten başlayarak payı 1 artarak (1 - 9/5)'e kadar gitmektedir.\n2) Bu aralıkta (1 - 5/5) çarpanı da yer alır.\n3) 1 - 5/5 = 1 - 1 = 0 olduğundan çarpımın diğer terimlerini hesaplamaya gerek kalmadan tüm çarpım 0 olur.\nDoğru cevap: D (0)"
+  },
+  {
+    "id": "mat_05_orj_006",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "8/(n + 3) ifadesi bir bileşik kesir olduğuna göre, n sayısının alabileceği en büyük ve en küçük tam sayı değerleri toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-7",
+      "-6",
+      "-3",
+      "2",
+      "5"
+    ],
+    "cevap": "-6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir a/b kesrinin bileşik kesir olması için |a| ≥ |b| ve b ≠ 0 şartı sağlanmalıdır.\n2) 8/(n + 3) ifadesi için |8| ≥ |n + 3| ve n + 3 ≠ 0 olmalıdır.\n3) Mutlak değer eşitsizliğini açarsak -8 ≤ n + 3 ≤ 8 (ve n ≠ -3) elde edilir.\n4) Her taraftan 3 çıkarırsak -11 ≤ n ≤ 5 olur.\n5) n'in alabileceği en küçük tam sayı değeri -11, en büyük tam sayı değeri 5'tir.\n6) Bu iki değerin toplamı: -11 + 5 = -6.\nDoğru cevap: B (-6)"
+  },
+  {
+    "id": "mat_05_orj_007",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "(0,26̄)/(0,8) (burada 0,26̄ devirli ondalık sayısında yalnızca 6 devretmektedir) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/6",
+      "2/3",
+      "1/4",
+      "1/3",
+      "2/5"
+    ],
+    "cevap": "1/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Devirli ondalık sayıyı rasyonel sayıya çevirelim: 0,26̄ = (26 - 2)/90 = 24/90 = 4/15.\n2) Paydadaki ondalık sayıyı kesre çevirelim: 0,8 = 8/10 = 4/5.\n3) Bölme işlemini yapalım: (4/15)/(4/5) = (4/15)·(5/4) = 5/15 = 1/3.\nDoğru cevap: D (1/3)"
+  },
+  {
+    "id": "mat_05_orj_008",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "x pozitif tam sayıdır. (3x - 4)/(2x + 1) ifadesi basit kesir olduğuna göre, x'in alabileceği kaç farklı değer vardır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir kesrin basit kesir olması için |pay| < |payda| olmalıdır: |3x - 4| < |2x + 1|.\n2) x pozitif tam sayı (x ≥ 1) olduğundan 2x + 1 > 0 olur. Eşitsizlik -(2x + 1) < 3x - 4 < 2x + 1 biçiminde yazılır.\n3) Sol eşitsizlik: -2x - 1 < 3x - 4 => 3 < 5x => x > 3/5 (tüm pozitif tam sayılar için sağlanır).\n4) Sağ eşitsizlik: 3x - 4 < 2x + 1 => x < 5.\n5) Buna göre x pozitif tam sayısı {1, 2, 3, 4} değerlerini alabilir; yani 4 farklı değer vardır.\nDoğru cevap: C (4)"
+  },
+  {
+    "id": "mat_05_orj_009",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "6/5 - 1/5 : 3/4 + 1/15 işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "1/3",
+      "2/5",
+      "3/5",
+      "2/15"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İşlem önceliği gereği önce bölme işlemini yapalım: (1/5) : (3/4) = (1/5)·(4/3) = 4/15.\n2) İfade 6/5 - 4/15 + 1/15 hâline gelir.\n3) Paydaları 15'te eşitleyelim: 6/5 = 18/15.\n4) Toplama ve çıkarmayı yapalım: 18/15 - 4/15 + 1/15 = 15/15 = 1.\nDoğru cevap: A (1)"
+  },
+  {
+    "id": "mat_05_orj_010",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "I. 4\nII. -3/5\nIII. 0\nIV. 1/4\n\nVerilen sayılar ile,\na) Pozitif basit kesir\nb) Hem basit kesir hem tam sayı\nc) Pozitif bileşik kesir\nd) Negatif basit kesir\ntanımlarının doğru eşleştirilmesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "a: IV, b: III, c: II, d: I",
+      "a: IV, b: I, c: III, d: II",
+      "a: IV, b: II, c: I, d: III",
+      "a: IV, b: III, c: I, d: II",
+      "a: I, b: II, c: III, d: IV"
+    ],
+    "cevap": "a: IV, b: III, c: I, d: II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a) Pozitif basit kesir: İşareti pozitif ve |pay| < |payda| olan sayı 1/4'tür. (a -> IV)\n2) b) Hem basit kesir hem tam sayı: 0 = 0/1 şeklinde yazıldığında |0| < |1| olduğu için basit kesirdir ve aynı zamanda bir tam sayıdır. (b -> III)\n3) c) Pozitif bileşik kesir: 4 = 4/1 şeklinde yazıldığında |4| ≥ |1| ve pozitif olduğundan bileşik kesirdir. (c -> I)\n4) d) Negatif basit kesir: İşareti negatif ve |-3| < |5| olan sayı -3/5'tir. (d -> II)\n5) Doğru eşleştirme: a: IV, b: III, c: I, d: II.\nDoğru cevap: D (a: IV, b: III, c: I, d: II)"
+  },
+  {
+    "id": "mat_05_orj_011",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "3 : ((1 + 1/2)/(1 + 1/3)) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5/3",
+      "7/6",
+      "5/2",
+      "8/3",
+      "4"
+    ],
+    "cevap": "8/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ana kesrin payını hesaplayalım: 1 + 1/2 = 3/2.\n2) Ana kesrin paydasını hesaplayalım: 1 + 1/3 = 4/3.\n3) Kesir değerini bulalım: (3/2)/(4/3) = (3/2)·(3/4) = 9/8.\n4) Şimdi bölme işlemini yapalım: 3 : (9/8) = 3·(8/9) = 24/9 = 8/3.\nDoğru cevap: D (8/3)"
+  },
+  {
+    "id": "mat_05_orj_012",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki kesirlerden hangisi diğerlerinden daha küçüktür?",
+    "gorsel": null,
+    "siklar": [
+      "17/18",
+      "12/13",
+      "14/15",
+      "21/22",
+      "13/14"
+    ],
+    "cevap": "12/13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen tüm kesirler pozitif basit kesirdir ve her birinde pay ile payda arasındaki fark 1'dir.\n2) Bu kesirleri 1'den çıkararak inceleyelim: 17/18 = 1 - 1/18, 12/13 = 1 - 1/13, 14/15 = 1 - 1/15, 21/22 = 1 - 1/22, 13/14 = 1 - 1/14.\n3) Çıkarılan birim kesirler içinde en büyüğü 1/13 olduğundan, 1 - 1/13 = 12/13 değeri en küçüktür.\nDoğru cevap: B (12/13)"
+  },
+  {
+    "id": "mat_05_orj_013",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "((3/5) / 4) + (3 / (5/4)) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "13/20",
+      "17/30",
+      "21/40",
+      "13/15",
+      "51/20"
+    ],
+    "cevap": "51/20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk kesirde pay (3/5), payda ise 4'tür. Bölme işlemini yapalım: (3/5) / 4 = (3/5) · (1/4) = 3/20.\n2) İkinci kesirde pay 3, payda ise (5/4)'tür. Bölme işlemini yapalım: 3 / (5/4) = 3 · (4/5) = 12/5.\n3) İki sonucu toplayalım ve paydaları 20'de eşitleyelim: 3/20 + 12/5 = 3/20 + 48/20 = 51/20.\nDoğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_014",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "0,46̅ sayısının en az kaç katı pozitif bir doğal sayıdır?",
+    "gorsel": null,
+    "siklar": [
+      "10",
+      "12",
+      "15",
+      "18",
+      "30"
+    ],
+    "cevap": "15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Devirli ondalık sayıyı kesre çevirelim: 0,46̅ = (46 - 4)/90 = 42/90.\n2) Kesri en sade hâline getirelim (pay ve paydayı 6 ile bölelim): 42/90 = 7/15.\n3) (7/15) · k ifadesinin pozitif bir doğal sayı olması için k sayısı 15'in pozitif bir tam katı olmalıdır.\n4) En az kat istendiği için k = 15 olur (sonuç 7 çıkar).\nDoğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_015",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "(a + 0,3) / 0,2 = 11/4 olduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/3",
+      "1/4",
+      "2/3",
+      "3/4",
+      "1"
+    ],
+    "cevap": "1/4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen denklemde içler dışlar çarpımı yapalım veya 0,2 ile çarpalım: a + 0,3 = (11/4) · 0,2.\n2) 0,2 = 2/10 = 1/5 olduğundan: a + 0,3 = (11/4) · (1/5) = 11/20.\n3) 0,3 = 3/10 = 6/20 olduğundan denklemi çözelim: a = 11/20 - 6/20 = 5/20 = 1/4.\nDoğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_016",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "x ve y tam sayı olmak üzere,\n(x - 1)/3 basit kesir ve (y + 1)/5 pozitif bileşik kesirdir.\nBuna göre, x - y ifadesinin en büyük tam sayı değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-3",
+      "-2",
+      "-1",
+      "0",
+      "1"
+    ],
+    "cevap": "-1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (x - 1)/3 basit kesir ise mutlak değerce payı paydasından küçük olmalıdır: |x - 1| < 3.\n2) Buradan -3 < x - 1 < 3 elde edilir. Her tarafa 1 eklersek -2 < x < 4 olur. x tam sayı olduğundan en büyük değeri x = 3'tür.\n3) (y + 1)/5 pozitif bileşik kesir ise değeri en az 1 olmalıdır: (y + 1)/5 ≥ 1 ⇒ y + 1 ≥ 5 ⇒ y ≥ 4. y tam sayı olduğundan en küçük değeri y = 4'tür.\n4) x - y ifadesinin en büyük değeri için x en büyük, y en küçük seçilir: 3 - 4 = -1.\nDoğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_017",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "x = 2/3, y = 2/5 ve z = 3/4\nolduğuna göre x, y ve z'nin doğru sıralanışı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "x < y < z",
+      "y < z < x",
+      "y < x < z",
+      "z < y < x",
+      "z < x < y"
+    ],
+    "cevap": "y < x < z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kesirlerin paydalarını 60'ta eşitleyelim:\n   - x = 2/3 = 40/60\n   - y = 2/5 = 24/60\n   - z = 3/4 = 45/60\n2) Paydaları eşit pozitif kesirlerde payı küçük olan daha küçüktür: 24/60 < 40/60 < 45/60.\n3) Buna göre sıralama y < x < z olur.\nDoğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_018",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "A + 13/25 ifadesi bir sayma sayısına eşit olduğuna göre, A rasyonel sayısının virgülden sonraki kısmı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "16",
+      "24",
+      "32",
+      "48",
+      "75"
+    ],
+    "cevap": "48",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 13/25 kesrini ondalık gösterime çevirelim: 13/25 = (13 · 4)/(25 · 4) = 52/100 = 0,52.\n2) A + 0,52 ifadesi bir sayma sayısına (1, 2, 3, ...) eşitmiş. Bu sayma sayısına k diyelim (k ≥ 1).\n3) A = k - 0,52 = (k - 1) + 0,48 şeklinde yazılır.\n4) k ≥ 1 olduğu için k - 1 ≥ 0 bir tam sayıdır ve A pozitif bir sayıdır. Dolayısıyla A sayısının virgülden sonraki kısmı 48'dir.\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_019",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "K = 7/11 + 15/17 olduğuna göre, 4/11 + 2/17 ifadesinin K cinsinden değeri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "1 - K",
+      "K + 2",
+      "K - 1",
+      "2 - K",
+      "2 + 2K"
+    ],
+    "cevap": "2 - K",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İstenen ifadeye M diyelim: M = 4/11 + 2/17.\n2) K ile M ifadelerini taraf tarafa toplayalım:\n   K + M = (7/11 + 15/17) + (4/11 + 2/17) = (7/11 + 4/11) + (15/17 + 2/17) = 11/11 + 17/17 = 1 + 1 = 2.\n3) K + M = 2 olduğundan M = 2 - K bulunur.\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_020",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "A = 47/5, B = 47/7, C = 47/4\nolduğuna göre A, B ve C'nin doğru sıralanışı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A < B < C",
+      "B < C < A",
+      "C < A < B",
+      "C < B < A",
+      "B < A < C"
+    ],
+    "cevap": "B < A < C",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen pozitif kesirlerin payları eşittir (47).\n2) Payları eşit olan pozitif kesirlerde paydası büyük olan daha küçük, paydası küçük olan daha büyüktür.\n3) Paydalar arasındaki ilişki 7 > 5 > 4 olduğundan kesirler arasındaki sıralama 47/7 < 47/5 < 47/4, yani B < A < C olur.\nDoğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_021",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "1/5 + 11/55 + 111/555 + 1111/5555 + ... + (111...1)/(555...5) (son kesrin payı ve paydası 60 basamaklı)\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "11",
+      "12",
+      "15",
+      "18",
+      "21"
+    ],
+    "cevap": "12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Toplamdaki her bir kesri sadeleştirelim:\n   - 1/5\n   - 11/55 = 11/(5 · 11) = 1/5\n   - 111/555 = 111/(5 · 111) = 1/5\n   - ...\n   - (60 basamaklı 111...1)/(60 basamaklı 555...5) = 1/5.\n2) 1 basamaklıdan 60 basamaklıya kadar toplam 60 tane terim vardır ve her biri 1/5'e eşittir.\n3) Toplam = 60 · (1/5) = 12 bulunur.\nDoğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_022",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "(1,9̅ + 2,9̅) / 1,6̅ işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2/3",
+      "4/3",
+      "3/2",
+      "2",
+      "3"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Devirli ondalık sayıları rasyonel sayıya çevirelim:\n   - 1,9̅ = (19 - 1)/9 = 18/9 = 2\n   - 2,9̅ = (29 - 2)/9 = 27/9 = 3\n   - 1,6̅ = (16 - 1)/9 = 15/9 = 5/3\n2) Değerleri işlemde yerine yazalım: (2 + 3) / (5/3) = 5 / (5/3) = 5 · (3/5) = 3.\nDoğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_023",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "39/78 - 36/96 = A olduğuna göre, 8 · A işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/4",
+      "1/3",
+      "1/2",
+      "2/3",
+      "1"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kesirleri en sade hâline getirelim:\n   - 39/78 = 1/2 (pay ve payda 39'a bölünür)\n   - 36/96 = 3/8 (pay ve payda 12'ye bölünür)\n2) A değerini hesaplayalım: A = 1/2 - 3/8 = 4/8 - 3/8 = 1/8.\n3) Bizden istenen 8 · A = 8 · (1/8) = 1 bulunur.\nDoğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_024",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "m = 4,2̅2̅2̅ ve n = 1,7̅7̅ olduğuna göre, m + n toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5/2",
+      "3",
+      "13/4",
+      "17/3",
+      "6"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Devirli ondalık sayıları kesre çevirelim:\n   - m = 4,2̅2̅2̅ = 4,2̅ = (42 - 4)/9 = 38/9.\n   - n = 1,7̅7̅ = 1,7̅ = (17 - 1)/9 = 16/9.\n2) İki sayıyı toplayalım: m + n = 38/9 + 16/9 = 54/9 = 6.\nDoğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_025",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "(0,6 / 8) · ▲ işleminin sonucu bir tam sayı olduğuna göre, ▲ yerine aşağıdaki sayılardan hangisi yazılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "180",
+      "160",
+      "150",
+      "100",
+      "60"
+    ],
+    "cevap": "160",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 0,6 / 8 kesrini düzenleyelim: 0,6 = 6/10 = 3/5 olduğundan (3/5) / 8 = 3/40 elde edilir.\n2) (3/40) · ▲ işleminin sonucunun tam sayı olması için ▲ sayısı 40'ın tam katı olmalıdır.\n3) Seçenekler incelendiğinde sadece 160 sayısı 40'ın tam katıdır ((3/40) · 160 = 12).\nDoğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_026",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "a ve b pozitif tam sayılardır.\n35/8 = a + b/8 olduğuna göre, a + b toplamının en büyük değeri ile en küçük değerinin farkı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "21",
+      "22",
+      "23",
+      "24",
+      "25"
+    ],
+    "cevap": "21",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitliğin sağ tarafında payda eşitleyelim: 35/8 = (8a + b)/8 ⇒ 8a + b = 35.\n2) a ve b pozitif tam sayılar olduğu için a'ya 1'den başlayarak değerler verelim:\n   - a = 1 için b = 27 ⇒ a + b = 28 (en büyük değer)\n   - a = 2 için b = 19 ⇒ a + b = 21\n   - a = 3 için b = 11 ⇒ a + b = 14\n   - a = 4 için b = 3 ⇒ a + b = 7 (en küçük değer)\n   - a ≥ 5 için b ≤ -5 olacağından pozitif tam sayı koşulunu sağlamaz.\n3) En büyük değer ile en küçük değerin farkı: 28 - 7 = 21.\nDoğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_027",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Orta",
+    "soru": "0,abc ondalık sayısının sadeleşmiş hâli 2,5 / 4 olduğuna göre, c,a - a,b işleminin sonucu aşağıdakilerden hangisine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "1,6",
+      "1,2",
+      "0,6",
+      "-0,6",
+      "-0,8"
+    ],
+    "cevap": "-0,6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 2,5 / 4 kesrini ondalık sayıya çevirelim: 2,5 / 4 = 25 / 40 = 5 / 8.\n2) 5/8 kesrinin pay ve paydasını 125 ile genişletelim: (5 · 125)/(8 · 125) = 625/1000 = 0,625.\n3) 0,abc = 0,625 olduğundan a = 6, b = 2 ve c = 5 bulunur.\n4) İstenen işlemi hesaplayalım: c,a - a,b = 5,6 - 6,2 = -0,6.\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_028",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "(41/53 - 36/49) - (13/49 - 12/53) işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-2",
+      "-1",
+      "0",
+      "1",
+      "2"
+    ],
+    "cevap": "0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Parantezleri açalım (ikinci parantezin önündeki eksi işaretini dağıtalım):\n   41/53 - 36/49 - 13/49 + 12/53.\n2) Paydası aynı olan terimleri kendi aralarında gruplayalım:\n   (41/53 + 12/53) - (36/49 + 13/49) = 53/53 - 49/49 = 1 - 1 = 0.\nDoğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_029",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir şeklin eş parçalarından bir tanesini ifade eden en sade kesire birim kesir denir.\n\nBuna göre, (x - 3)/(y + x) ve (y + 3)/(x + 1) birim kesirlerinin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5/12",
+      "7/9",
+      "11/12",
+      "5/8",
+      "7/10"
+    ],
+    "cevap": "7/10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Payı 1 olan en sade kesirlere birim kesir denir. Verilen ifadelerin birim kesir olması için paylarının 1 olması gerekir.\n2) Birinci kesirden x - 3 = 1 ⇒ x = 4 bulunur.\n3) İkinci kesirden y + 3 = 1 ⇒ y = -2 bulunur.\n4) Bu değerleri kesirlerde yerine yazarsak:\n   (x - 3)/(y + x) = (4 - 3)/(-2 + 4) = 1/2\n   (y + 3)/(x + 1) = (-2 + 3)/(4 + 1) = 1/5\n5) İki birim kesrin toplamı: 1/2 + 1/5 = 5/10 + 2/10 = 7/10 olur. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_030",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "(ABC) = A + B/C olarak tanımlanıyor. (c ≠ 0)\n\n(673) + (2x6) toplamı bir tam sayı olduğuna göre, x rakamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen tanıma göre (ABC) = A + B/C olduğundan ifadeleri ayrı ayrı yazalım:\n   (673) = 6 + 7/3\n   (2x6) = 2 + x/6\n2) İki ifadeyi toplayalım:\n   (6 + 7/3) + (2 + x/6) = 8 + 14/6 + x/6 = 8 + (14 + x)/6\n3) Bu toplamın bir tam sayı olması için (14 + x)/6 kesrinin bir tam sayı olması, yani 14 + x ifadesinin 6'nın katı olması gerekir.\n4) x bir rakam olduğu için (0 ≤ x ≤ 9), 14 + x toplamı 14 ile 23 arasında olmalıdır. Bu aralıktaki tek 6'nın katı 18'dir.\n5) 14 + x = 18 ⇒ x = 4 bulunur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_031",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a = 2,6̅8̅     b = 2,6̅     c = 2,687\n\nolduğuna göre a, b ve c'nin doğru sıralanışı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "c > a > b",
+      "b > a > c",
+      "c > b > a",
+      "b > c > a",
+      "a > b > c"
+    ],
+    "cevap": "c > a > b",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sayıların devirli açılımlarını yazalım:\n   a = 2,686868...\n   b = 2,666666...\n   c = 2,687000...\n2) Tam kısımları ve onda birler basamakları (6) aynıdır. Yüzde birler basamağına bakarsak:\n   a ve c'nin yüzde birler basamağı 8, b'nin yüzde birler basamağı 6 olduğundan b en küçük sayıdır.\n3) Binde birler basamağında c'nin basamağı 7, a'nın basamağı 6 olduğu için c > a olur.\n4) Sonuç olarak doğru sıralama c > a > b şeklindedir. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_032",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bilgi: x ≠ 0 ve x ≠ -1 olmak üzere, 1/(x · (x + 1)) = 1/x - 1/(x + 1)'dir.\n\nBuna göre, 1/72 + 1/90 + 1/110 işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5/63",
+      "3/88",
+      "7/99",
+      "10/77",
+      "9/70"
+    ],
+    "cevap": "3/88",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen bilgiye göre 1/(x · (x + 1)) = 1/x - 1/(x + 1) eşitliğini her kesre uygulayalım:\n   1/72 = 1/(8 · 9) = 1/8 - 1/9\n   1/90 = 1/(9 · 10) = 1/9 - 1/10\n   1/110 = 1/(10 · 11) = 1/10 - 1/11\n2) Bu kesirleri taraf tarafa topladığımızda aradaki terimler birbirini götürür:\n   (1/8 - 1/9) + (1/9 - 1/10) + (1/10 - 1/11) = 1/8 - 1/11\n3) Payda eşitlersek:\n   1/8 - 1/11 = (11 - 8)/88 = 3/88 bulunur. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_033",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "[xyz] = x/(y + z) olarak tanımlanıyor. (y, z ≠ 0)\n\n[64m] < [314] olduğuna göre, m yerine yazılabilecek kaç farklı rakam vardır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanıma göre [xyz] = x/(y + z) olduğundan ifadeleri yazalım:\n   [64m] = 6/(4 + m)\n   [314] = 3/(1 + 4) = 3/5\n2) Verilen eşitsizliği kuralım:\n   6/(4 + m) < 3/5\n3) m bir rakam olduğu ve z ≠ 0 koşulu nedeniyle m ≥ 1 olduğu için 4 + m > 0'dır. Eşitsizliğin her iki tarafını pozitif olan 5 · (4 + m) ile çarpalım:\n   6 · 5 < 3 · (4 + m)\n   30 < 12 + 3m\n   18 < 3m ⇒ 6 < m\n4) m > 6 koşulunu sağlayan rakamlar 7, 8 ve 9'dur.\n5) Dolayısıyla m yerine yazılabilecek 3 farklı rakam vardır. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_034",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "[xyz] = x/6 + y/11 + z/13 olarak tanımlanıyor.\n\n[127] = K olduğuna göre, [596] ifadesinin K cinsinden değeri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "K + 3",
+      "2K",
+      "3 - K",
+      "1 - K",
+      "K + 1"
+    ],
+    "cevap": "3 - K",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen tanıma göre [127] ve [596] ifadelerini yazalım:\n   [127] = 1/6 + 2/11 + 7/13 = K\n   [596] = 5/6 + 9/11 + 6/13\n2) İki ifadeyi alt alta toplayalım:\n   [127] + [596] = (1/6 + 5/6) + (2/11 + 9/11) + (7/13 + 6/13)\n   [127] + [596] = 6/6 + 11/11 + 13/13 = 1 + 1 + 1 = 3\n3) [127] = K olduğundan K + [596] = 3 ⇒ [596] = 3 - K bulunur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_035",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdakilerden hangisi her zaman doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "m/n kesrinin çarpma işlemine göre tersi -n/m'dir.",
+      "a tam b/c = a - b/c'dir.",
+      "b ≠ 0 olmak üzere a < b ise a/b basit kesirdir.",
+      "Tüm gerçel sayılar bir bileşik kesirdir.",
+      "a, b ve c sıfırdan farklı gerçel sayılar olmak üzere a : (b : c) = (a · c) : b'dir."
+    ],
+    "cevap": "a, b ve c sıfırdan farklı gerçel sayılar olmak üzere a : (b : c) = (a · c) : b'dir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Seçenekleri tek tek inceleyelim:\n   - A) m/n kesrinin çarpma işlemine göre tersi n/m'dir (-n/m değildir). Yanlış.\n   - B) a tam b/c tam sayılı kesri, a > 0 iken a + b/c'ye eşittir (a - b/c değildir). Her zaman doğru değildir.\n   - C) a < b iken a = -5 ve b = 2 seçilirse -5/2 basit kesir değildir (basit kesirde |a| < |b| olmalıdır). Her zaman doğru değildir.\n   - D) Örneğin 1/2 basit kesirdir, √2 ise rasyonel bile değildir; dolayısıyla tüm gerçel sayılar bileşik kesir değildir. Yanlış.\n   - E) a, b ve c sıfırdan farklı olmak üzere a : (b : c) = a / (b/c) = a · (c/b) = (a · c)/b = (a · c) : b eşitliği her zaman doğrudur.\n2) Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_036",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir ülkenin kullandığı 3 farklı A, B ve C kâğıt paraları ve 2 farklı D ve E metal paraları için,\n\nA = 4B, B = 3C, C = 8D, D = 6E\n\nolduğu bilindiğine göre, en küçük değerli metal paranın en büyük değerli kâğıt paraya oranı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/678",
+      "1/576",
+      "1/484",
+      "1/256",
+      "1/128"
+    ],
+    "cevap": "1/576",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tüm paraları en küçük değerli metal para olan E cinsinden yazalım:\n   D = 6E (Dolayısıyla E < D olduğundan en küçük değerli metal para E'dir.)\n   C = 8D = 8 · 6E = 48E\n   B = 3C = 3 · 48E = 144E\n   A = 4B = 4 · 144E = 576E\n2) Kâğıt paralar A, B ve C olduğundan en büyük değerli kâğıt para A = 576E'dir.\n3) En küçük değerli metal paranın (E) en büyük değerli kâğıt paraya (A) oranı:\n   E/A = E/(576E) = 1/576 bulunur. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_037",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Dosya adı | Boyutu\nA | 1/4 GB\nB | 3/4 GB\n\nHafıza kapasitesi 16 GB olan içi boş bir flash belleğe tablodaki A dosyasını yükleyen Emir, flash bellekte kalan kısma B dosyasından en fazla kaç tane yükleyebilir?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "9",
+      "12",
+      "15",
+      "21"
+    ],
+    "cevap": "21",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 16 GB kapasiteli flash belleğe 1/4 GB boyutundaki A dosyası yüklendiğinde kalan boş alan:\n   16 - 1/4 = (64 - 1)/4 = 63/4 GB olur.\n2) Her bir B dosyasının boyutu 3/4 GB olduğuna göre kalan alana sığabilecek en fazla B dosyası sayısı:\n   (63/4) / (3/4) = (63/4) · (4/3) = 63/3 = 21 tane bulunur. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_038",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Guatr tedavisi için doktora giden Eda'ya birbirinden farklı iki ilaç yazılmıştır.\n• 1. ilaçtan (günde 2 hap kullanılıyor) 4 kutu, her kutuda 8 tane hap,\n• 2. ilaçtan (günde 1 hap kullanılıyor) 2 kutu, her kutuda 12 tane hap bulunmaktadır.\nBuna göre, 1 haftada Eda'nın kullandığı toplam hap sayısının tüm hapların sayısına oranı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "15/56",
+      "23/56",
+      "7/8",
+      "3/8",
+      "11/28"
+    ],
+    "cevap": "3/8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eda'nın 1 haftada (7 günde) kullandığı toplam hap sayısını bulalım:\n   • 1. ilaçtan günde 2 hap kullandığı için 7 günde: 7 · 2 = 14 hap kullanır.\n   • 2. ilaçtan günde 1 hap kullandığı için 7 günde: 7 · 1 = 7 hap kullanır.\n   • 1 haftada kullanılan toplam hap sayısı = 14 + 7 = 21 olur.\n2) Kutulardaki tüm hapların toplam sayısını bulalım:\n   • 1. ilaçtan 4 kutu ve her kutuda 8 hap olduğu için: 4 · 8 = 32 hap vardır.\n   • 2. ilaçtan 2 kutu ve her kutuda 12 hap olduğu için: 2 · 12 = 24 hap vardır.\n   • Tüm hapların toplam sayısı = 32 + 24 = 56 olur.\n3) Kullanılan hap sayısının tüm hapların sayısına oranını hesaplayalım:\n   21 / 56 kesrini 7 ile sadeleştirirsek: (21 / 7) / (56 / 7) = 3/8 bulunur.\n4) Doğru cevap D seçeneği (3/8) olur."
+  },
+  {
+    "id": "mat_05_orj_039",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Uzunluğu 9 tam 3/8 cm olan bir çivinin 1/3'ü duvara çakıldığında, duvara çakılı olmayan kısmın uzunluğu kaç cm'dir?",
+    "gorsel": null,
+    "siklar": [
+      "4,25",
+      "6",
+      "6,25",
+      "6,5",
+      "8"
+    ],
+    "cevap": "6,25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çivinin tam uzunluğunu bileşik kesre çevirelim:\n   9 tam 3/8 = (9 · 8 + 3) / 8 = 75/8 cm.\n2) Çivinin 1/3'ü duvara çakıldığına göre, duvara çakılı olmayan kısım çivinin tamamının:\n   1 - 1/3 = 2/3'üdür.\n3) Duvara çakılı olmayan kısmın uzunluğunu bulalım:\n   (75/8) · (2/3) = (75 · 2) / (8 · 3) = 150/24 = 25/4 cm.\n4) Kesri ondalık sayıya çevirelim:\n   25/4 = (25 · 25) / (4 · 25) = 625/100 = 6,25 cm bulunur.\n5) Doğru cevap C seçeneği (6,25) olur."
+  },
+  {
+    "id": "mat_05_orj_040",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aₙ = 1 - 1/n² (n ≠ 0) ve Bₙ = A₂ · A₃ · A₄ · ... · Aₙ olarak tanımlanıyor.\nBuna göre, B₈/B₄ oranı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "100/3",
+      "9/10",
+      "450/11",
+      "15/9",
+      "800/3"
+    ],
+    "cevap": "9/10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bₙ tanımına göre B₈ ve B₄ ifadelerini açalım:\n   B₈ = A₂ · A₃ · A₄ · A₅ · A₆ · A₇ · A₈\n   B₄ = A₂ · A₃ · A₄\n2) B₈ / B₄ oranında ortak çarpanlar (A₂ · A₃ · A₄) sadeleşir:\n   B₈ / B₄ = A₅ · A₆ · A₇ · A₈\n3) Aₙ = 1 - 1/n² = (n² - 1)/n² = ((n - 1)(n + 1)) / (n · n) şeklinde çarpanlarına ayıralım ve n = 5, 6, 7, 8 değerlerini yerine yazalım:\n   • A₅ = (4 · 6) / (5 · 5)\n   • A₆ = (5 · 7) / (6 · 6)\n   • A₇ = (6 · 8) / (7 · 7)\n   • A₈ = (7 · 9) / (8 · 8)\n4) Bu dört ifadeyi yan yana çarpalım:\n   B₈ / B₄ = (4/5 · 6/5) · (5/6 · 7/6) · (6/7 · 8/7) · (7/8 · 9/8)\n   Ardışık kesirler birbirini sadeleştirir: (6/5 · 5/6) = 1, (7/6 · 6/7) = 1, (8/7 · 7/8) = 1.\n   Geriye yalnızca baştaki ve sondaki çarpanlar kalır:\n   B₈ / B₄ = (4/5) · (9/8) = 36/40 = 9/10.\n5) Doğru cevap B seçeneği (9/10) olur."
+  },
+  {
+    "id": "mat_05_orj_041",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Asya, girdiği bir sınavın sonucuna dair kâğıdı posta yoluyla almış ve sonucunu gördükten sonra kâğıdı rastgele iki parçaya bölmüştür. Bu iki parçadan birinin sayfanın kaçta kaçı olduğunu ifade eden rasyonel sayı (8 - n)/(4 + n)'dir.\n\nBuna göre, n'nin alabileceği kaç farklı tam sayı değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kâğıt iki parçaya bölündüğüne göre, her bir parça bütün sayfanın (1 tamın) 0'dan büyük ve 1'den küçük bir kesri olmalıdır.\n2) Buna göre 0 < (8 - n)/(4 + n) < 1 eşitsizliği sağlanmalıdır.\n3) Önce 4 + n > 0 (yani n > -4) durumunu inceleyelim:\n   - Kesrin 0'dan büyük olması için 8 - n > 0, yani n < 8 olmalıdır.\n   - Kesrin 1'den küçük olması için 8 - n < 4 + n, yani 4 < 2n ve buradan n > 2 olmalıdır.\n   - Bu iki koşulu birleştirirsek 2 < n < 8 elde edilir. Bu aralıktaki tam sayılar 3, 4, 5, 6 ve 7'dir.\n4) Eğer 4 + n < 0 (yani n < -4) olsaydı, kesrin pozitif olması için 8 - n < 0 (yani n > 8) gerekirdi; ancak n hem -4'ten küçük hem 8'den büyük olamaz.\n5) Dolayısıyla n'nin alabileceği 5 farklı tam sayı değeri vardır. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_042",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "[a] = { a'dan büyük olmayan en büyük tam sayı (a ∈ Q ise), a'dan küçük olan en büyük tam sayı (a ∉ Q ise) } olarak tanımlanıyor.\n\nBuna göre,\n[-√70] + [81/7] - [-23]\nişleminin sonucu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "25",
+      "26",
+      "27",
+      "28",
+      "29"
+    ],
+    "cevap": "25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanıma göre kutu içindeki sayı rasyonel (a ∈ Q) ise kendisinden büyük olmayan (kendisine eşit veya küçük) en büyük tam sayıya; irrasyonel (a ∉ Q) ise kendisinden küçük olan en büyük tam sayıya eşittir.\n2) İlk terim [-√70]: √64 < √70 < √81 olduğundan 8 < √70 < 9'dur. Eksi ile çarparsak -9 < -√70 < -8 olur. Ayrıca √70 tam kare olmadığı için -√70 ∉ Q'dur. -√70'ten küçük olan en büyük tam sayı -9'dur.\n3) İkinci terim [81/7]: 81/7 = 11 + 4/7 ≈ 11,57 ve 81/7 ∈ Q'dur. 81/7'den büyük olmayan en büyük tam sayı 11'dir.\n4) Üçüncü terim [-23]: -23 ∈ Q'dur. -23'ten büyük olmayan en büyük tam sayı -23'ün kendisidir.\n5) Değerleri işlemde yerine yazalım: (-9) + 11 - (-23) = 2 + 23 = 25 bulunur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_043",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "Kolay",
+    "soru": "Uzunluğu 3/10 m olan bir mum dakikada 0,02 m yanmaktadır.\n\nBuna göre, yakıldıktan 6 dakika sonra mumun yanmayan uzunluğu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "0,12",
+      "0,15",
+      "0,18",
+      "0,24",
+      "0,25"
+    ],
+    "cevap": "0,18",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mumun başlangıçtaki uzunluğunu ondalık sayıya çevirelim: 3/10 = 0,3 m.\n2) Mum dakikada 0,02 m yandığına göre 6 dakikada yanan kısmı: 6 · 0,02 = 0,12 m olur.\n3) Kalan (yanmayan) uzunluk: 0,3 - 0,12 = 0,30 - 0,12 = 0,18 m olarak bulunur.\n4) Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_05_orj_044",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Büyük boy pizzanın yarıçapı, küçük boy pizzanın yarıçapının 2 katıdır.\n• Alışveriş merkezine giden Aras, Rızaberk ve Asya iki adet büyük boy pizza siparişi vermişler ve eşit paylaşmışlardır.\n• Aynı alışveriş merkezine giden Zekiye ile Özge ise üç adet küçük boy pizza siparişi vermişler ve eşit paylaşmışlardır.\n\nBuna göre, Asya'nın payına düşen pizza miktarının Zekiye'nin payına düşen pizza miktarına oranı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2/3",
+      "8/3",
+      "9/8",
+      "16/9",
+      "3/8"
+    ],
+    "cevap": "16/9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Küçük boy pizzanın yarıçapı r olsun. Büyük boy pizzanın yarıçapı, küçük boy pizzanın yarıçapının 2 katı olduğundan 2r olur.\n2) Daire biçimindeki pizzaların miktarı alanları ile orantılıdır (Alan = π · yarıçap²):\n- Küçük boy pizzanın alanı = π · r² = A olsun.\n- Büyük boy pizzanın alanı = π · (2r)² = 4 · π · r² = 4A olur.\n3) Aras, Rızaberk ve Asya (3 kişi) 2 adet büyük boy pizzayı eşit paylaştığına göre Asya'nın payına düşen miktar:\n(2 · 4A) / 3 = 8A/3\n4) Zekiye ve Özge (2 kişi) 3 adet küçük boy pizzayı eşit paylaştığına göre Zekiye'nin payına düşen miktar:\n(3 · A) / 2 = 3A/2\n5) Asya'nın payına düşen pizza miktarının Zekiye'nin payına düşen pizza miktarına oranı:\n(8A/3) / (3A/2) = (8/3) · (2/3) = 16/9 bulunur."
+  },
+  {
+    "id": "mat_05_orj_045",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Beş katlı bir kolejin her katında birbirinden farklı sayıda sınıf vardır.\nKolejin katlarındaki sınıf sayıları A, B, C, D ve E tanedir.\n\nBuna göre, katlardaki sınıf sayılarının birbirine oranı alındığında kaç tanesi bileşik kesirdir? (A, B, C, D, E ≠ 0)",
+    "gorsel": null,
+    "siklar": [
+      "5",
+      "6",
+      "8",
+      "10",
+      "15"
+    ],
+    "cevap": "10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kolej 5 katlıdır ve her katta birbirinden farklı, sıfırdan farklı sayıda (A, B, C, D, E) sınıf vardır.\n2) Farklı iki katın sınıf sayıları x ve y (x ≠ y ve x, y > 0) seçildiğinde birbirine oranları x/y ve y/x olmak üzere iki kesir elde edilir.\n3) Bu iki sayı birbirinden farklı ve pozitif olduğundan büyük olanın küçük olana oranı 1'den büyük (bileşik kesir), küçük olanın büyük olana oranı ise 1'den küçük (basit kesir) olur. Yani her farklı ikili kat seçiminden tam olarak 1 tane bileşik kesir elde edilir.\n4) 5 farklı kat arasından seçilebilecek farklı ikililerin sayısı:\n(5 · 4) / 2 = 10 tanedir.\n5) Dolayısıyla bu oranlardan 10 tanesi bileşik kesirdir."
+  },
+  {
+    "id": "mat_05_orj_046",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a + b = 3/8,   b + c = 4/9,   a + c = 6/11\n\nolduğuna göre a, b ve c sayılarının doğru sıralaması aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "c > b > a",
+      "c > a > b",
+      "a > b > c",
+      "a > c > b",
+      "b > c > a"
+    ],
+    "cevap": "c > a > b",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk olarak a + b = 3/8 ile b + c = 4/9 ifadelerini karşılaştırmak için paydaları 72'de eşitleyelim:\n3/8 = 27/72 ve 4/9 = 32/72 olduğundan 3/8 < 4/9'dur.\nYani a + b < b + c olur. Her iki taraftan b çıkarıldığında a < c elde edilir.\n2) Şimdi b + c = 4/9 ile a + c = 6/11 ifadelerini karşılaştırmak için paydaları 99'da eşitleyelim:\n4/9 = 44/99 ve 6/11 = 54/99 olduğundan 4/9 < 6/11'dir.\nYani b + c < a + c olur. Her iki taraftan c çıkarıldığında b < a elde edilir.\n3) Bulduğumuz b < a ve a < c eşitsizliklerini birleştirirsek:\nb < a < c, yani c > a > b sıralaması elde edilir."
+  },
+  {
+    "id": "mat_05_orj_047",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "5. Rasyonel Sayılar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir radyonun frekansı ayar düğmesi ile ayarlanmaktadır. Ayar düğmesi ok yönünde 5° döndürüldüğünde frekans değeri 0,2 artmaktadır.\n\nBuna göre, 68,4 frekansındaki bir kanalı dinleyen Betül frekans ayar düğmesini ok yönünde kaç derece döndürürse 76,8 frekansındaki bir kanalı dinleyebilir?",
+    "gorsel": null,
+    "siklar": [
+      "160",
+      "180",
+      "200",
+      "210",
+      "240"
+    ],
+    "cevap": "210",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 68,4 frekansından 76,8 frekansına ulaşmak için frekansın ne kadar artması gerektiğini bulalım:\n76,8 - 68,4 = 8,4\n2) Ayar düğmesi ok yönünde her 5° döndürüldüğünde frekans değeri 0,2 artmaktadır. Toplam 8,4'lük artışın kaç adımda gerçekleşeceğini bulalım:\n8,4 / 0,2 = 84 / 2 = 42 adım\n3) Her adımda düğme 5° döndürüldüğüne göre toplam döndürülmesi gereken açı:\n42 · 5 = 210 derece olur."
+  }
+]

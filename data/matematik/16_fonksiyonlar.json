@@ -1,0 +1,2790 @@
+[
+  {
+    "id": "mat_16_3d_001",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "A = {1, 2, 3} olmak üzere, aşağıdakilerden hangisi A'dan A'ya bir fonksiyondur?",
+    "gorsel": null,
+    "siklar": [
+      "A) {(1, 3), (2, 3), (3, 4)}",
+      "B) {(1, 1), (2, 3), (2, 4)}",
+      "C) {(1, 3), (3, 2)}",
+      "D) {(1, 3), (2, 2), (3, 1)}",
+      "E) {(1, 2), (2, 3), (3, 1), (2, 1)}"
+    ],
+    "cevap": "D) {(1, 3), (2, 2), (3, 1)}",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A'dan A'ya bir bağıntının fonksiyon olabilmesi için tanım kümesi olan A = {1, 2, 3} kümesindeki her elemanın değer kümesi olan A'daki tam olarak bir elemanla eşleşmesi gerekir.\n2) A şıkkında (3, 4) ikilisindeki 4 elemanı A kümesinde olmadığından fonksiyon değildir.\n3) B şıkkında 2 iki farklı elemanla eşleşmiş ve 4 elemanı A'da değildir.\n4) C şıkkında tanım kümesindeki 2 elemanı açıkta kalmıştır.\n5) E şıkkında 2 elemanı hem 3 hem de 1 ile eşleştiği için fonksiyon değildir.\n6) D şıkkında {(1, 3), (2, 2), (3, 1)} kümesinde A'nın her elemanı yalnızca bir kez birinci bileşen olmuş ve tüm görüntüler A kümesinin elemanıdır. Dolayısıyla D şıkkı A'dan A'ya bir fonksiyondur."
+  },
+  {
+    "id": "mat_16_3d_002",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(x) = x³ - 2x + 3 olduğuna göre, f(2) + f(3) toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 30",
+      "B) 31",
+      "C) 32",
+      "D) 33",
+      "E) 34"
+    ],
+    "cevap": "B) 31",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(2) değerini bulmak için x yerine 2 yazalım: f(2) = 2³ - 2·2 + 3 = 8 - 4 + 3 = 7.\n2) f(3) değerini bulmak için x yerine 3 yazalım: f(3) = 3³ - 2·3 + 3 = 27 - 6 + 3 = 24.\n3) İki değeri toplayalım: f(2) + f(3) = 7 + 24 = 31."
+  },
+  {
+    "id": "mat_16_3d_003",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "Tanım kümesi A = {1, 2, 3, 4} ve görüntü kümesi B = {2, 3, 4, 5, 6, 7, 8, 9, 10} olan f(x) = 2x + 1 bağıntısı tanımlanıyor. f bağıntısının fonksiyon olabilmesi için B kümesinden silinecek elemanların toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 18",
+      "B) 24",
+      "C) 30",
+      "D) 32",
+      "E) 36"
+    ],
+    "cevap": "C) 30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanım kümesi A'nın elemanlarını f(x) = 2x + 1 kuralında yerine yazarak gerçek görüntü kümesini bulalım:\n   f(1) = 2·1 + 1 = 3\n   f(2) = 2·2 + 1 = 5\n   f(3) = 2·3 + 1 = 7\n   f(4) = 2·4 + 1 = 9\n2) Dolayısıyla f(A) = {3, 5, 7, 9} olur.\n3) B kümesinin f fonksiyonunun görüntü kümesi olabilmesi için {3, 5, 7, 9} dışındaki elemanların B'den silinmesi gerekir.\n4) Silinecek elemanlar: 2, 4, 6, 8 ve 10'dur.\n5) Bu elemanların toplamı: 2 + 4 + 6 + 8 + 10 = 30."
+  },
+  {
+    "id": "mat_16_3d_004",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(2x - 1) = x² - 2x + 3 olduğuna göre, f(3) + f(5) toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 10",
+      "C) 11",
+      "D) 12",
+      "E) 13"
+    ],
+    "cevap": "A) 9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(3) değerini bulmak için parantez içini 3'e eşitleyelim: 2x - 1 = 3 ⇒ 2x = 4 ⇒ x = 2.\n2) Eşitlikte x = 2 yazarsak: f(3) = 2² - 2·2 + 3 = 4 - 4 + 3 = 3.\n3) f(5) değerini bulmak için parantez içini 5'e eşitleyelim: 2x - 1 = 5 ⇒ 2x = 6 ⇒ x = 3.\n4) Eşitlikte x = 3 yazarsak: f(5) = 3² - 2·3 + 3 = 9 - 6 + 3 = 6.\n5) İki değeri toplayalım: f(3) + f(5) = 3 + 6 = 9."
+  },
+  {
+    "id": "mat_16_3d_005",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) = { x + 6 (x < 1 için); 2x + 3 (x ≥ 1 için) } ve g(x) = { x + 1 (x > 3 için); 3x - 2 (x ≤ 3 için) } olduğuna göre, x = 2 için f(g(x)) + g(f(1 - x)) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 15",
+      "B) 16",
+      "C) 17",
+      "D) 18",
+      "E) 19"
+    ],
+    "cevap": "C) 17",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x = 2 değerini ifadede yerine yazalım: f(g(2)) + g(f(1 - 2)) = f(g(2)) + g(f(-1)).\n2) g(2) değerini bulalım: 2 ≤ 3 olduğundan g(2) = 3·2 - 2 = 4.\n3) Buradan f(g(2)) = f(4) olur. 4 ≥ 1 olduğundan f(4) = 2·4 + 3 = 11.\n4) f(-1) değerini bulalım: -1 < 1 olduğundan f(-1) = -1 + 6 = 5.\n5) Buradan g(f(-1)) = g(5) olur. 5 > 3 olduğundan g(5) = 5 + 1 = 6.\n6) Sonuç: f(g(2)) + g(f(-1)) = 11 + 6 = 17."
+  },
+  {
+    "id": "mat_16_3d_006",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f pozitif tam sayılar kümesinde tanımlı bir fonksiyondur. f(x + 1) = (2x + 1)! olduğuna göre, EKOK(f(4)/f(3), f(3)/f(2)) ifadesinin sonucu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 350",
+      "B) 360",
+      "C) 400",
+      "D) 420",
+      "E) 480"
+    ],
+    "cevap": "D) 420",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(4), f(3) ve f(2) değerlerini kuralı kullanarak bulalım:\n   x = 3 için f(4) = (2·3 + 1)! = 7!\n   x = 2 için f(3) = (2·2 + 1)! = 5!\n   x = 1 için f(2) = (2·1 + 1)! = 3!\n2) Oranları hesaplayalım:\n   f(4) / f(3) = 7! / 5! = (7 · 6 · 5!) / 5! = 42\n   f(3) / f(2) = 5! / 3! = (5 · 4 · 3!) / 3! = 20\n3) EKOK(42, 20) değerini bulalım: 42 = 2 · 3 · 7 ve 20 = 2² · 5.\n4) EKOK(42, 20) = 2² · 3 · 5 · 7 = 4 · 3 · 5 · 7 = 420."
+  },
+  {
+    "id": "mat_16_3d_007",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f: ℝ → ℝ olmak üzere, f(2x³ - x + 1) = 4 fonksiyonu veriliyor. Buna göre, f(40) + f(44) toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 4",
+      "C) 6",
+      "D) 8",
+      "E) 10"
+    ],
+    "cevap": "D) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 2x³ - x + 1 ifadesi tek dereceli bir polinom olduğundan x tüm ℝ değerlerini alırken bu ifade de tüm gerçek sayı değerlerini alır.\n2) Buna karşılık f fonksiyonunun görüntüsü her zaman 4'e eşit olduğundan f(x) = 4 sabit fonksiyonudur.\n3) Dolayısıyla f(40) = 4 ve f(44) = 4 olur.\n4) f(40) + f(44) = 4 + 4 = 8."
+  },
+  {
+    "id": "mat_16_3d_008",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "(f(x) + f(3)) / (x + 3) = x + 2 olduğuna göre, f(2) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3",
+      "B) 5",
+      "C) 6",
+      "D) 7",
+      "E) 9"
+    ],
+    "cevap": "B) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İçler dışlar çarpımı yapalım: f(x) + f(3) = (x + 2)(x + 3).\n2) Önce f(3) değerini bulmak için x = 3 yazalım:\n   f(3) + f(3) = (3 + 2)(3 + 3) = 5 · 6 = 30\n   2·f(3) = 30 ⇒ f(3) = 15.\n3) Şimdi f(2) değerini bulmak için x = 2 yazalım:\n   f(2) + f(3) = (2 + 2)(2 + 3) = 4 · 5 = 20\n   f(2) + 15 = 20 ⇒ f(2) = 5."
+  },
+  {
+    "id": "mat_16_3d_009",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "Tanım kümesi gerçek sayılar olan y = f(x) fonksiyonu,\n• x bir tam sayı ise tanım kümesindeki her elemanı kendisinden bir fazlasına eşler.\n• x bir tam sayı değil ise tanım kümesindeki her elemanı kendisinden büyük olan en küçük tam sayıya eşler.\nbiçiminde tanımlanıyor. Buna göre, f(-2) + f(3,12) + f(-5/2) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -2",
+      "B) -1",
+      "C) 0",
+      "D) 1",
+      "E) 2"
+    ],
+    "cevap": "D) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(-2): -2 bir tam sayı olduğundan kendisinden bir fazlasına eşlenir: f(-2) = -2 + 1 = -1.\n2) f(3,12): 3,12 bir tam sayı değildir. 3,12'den büyük olan en küçük tam sayı 4'tür. Dolayısıyla f(3,12) = 4.\n3) f(-5/2): -5/2 = -2,5 bir tam sayı değildir. -2,5'ten büyük olan en küçük tam sayı -2'dir. Dolayısıyla f(-5/2) = -2.\n4) Toplamı bulalım: -1 + 4 + (-2) = 1."
+  },
+  {
+    "id": "mat_16_3d_010",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) = { x - 4 (x ≥ 4 ise); 2x - 3 (x < 4 ise) } olduğuna göre, |f(x) - 4| = 4 denkleminin çözüm kümesindeki elemanların çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 96",
+      "B) 84",
+      "C) 80",
+      "D) 72",
+      "E) 60"
+    ],
+    "cevap": "D) 72",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mutlak değer denklemini çözelim: |f(x) - 4| = 4 ⇒ f(x) - 4 = 4 veya f(x) - 4 = -4.\n2) Buradan f(x) = 8 veya f(x) = 0 olmalıdır.\n3) f(x) = 8 için:\n   • x ≥ 4 ise x - 4 = 8 ⇒ x = 12 (x ≥ 4 koşulunu sağlar).\n   • x < 4 ise 2x - 3 = 8 ⇒ x = 11/2 = 5,5 (x < 4 koşulunu sağlamaz).\n4) f(x) = 0 için:\n   • x ≥ 4 ise x - 4 = 0 ⇒ x = 4 (x ≥ 4 koşulunu sağlar).\n   • x < 4 ise 2x - 3 = 0 ⇒ x = 3/2 = 1,5 (x < 4 koşulunu sağlar).\n5) Çözüm kümesi {12, 4, 3/2} olur. Elemanların çarpımı: 12 · 4 · (3/2) = 72."
+  },
+  {
+    "id": "mat_16_3d_011",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "Parçalı bir f fonksiyonu f(x) = { g(x) + 2 (x ≤ 0 için); g(x + 1) (x > 0 için) } olarak tanımlanıyor. g(x - 1) = x² - x + 1 olduğuna göre, g(-4 + f(1)) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 11",
+      "C) 12",
+      "D) 13",
+      "E) 14"
+    ],
+    "cevap": "D) 13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce f(1) değerini bulalım: 1 > 0 olduğundan f(1) = g(1 + 1) = g(2).\n2) g(2) değerini bulmak için g(x - 1) = x² - x + 1 eşitliğinde x - 1 = 2 ⇒ x = 3 yazalım:\n   g(2) = 3² - 3 + 1 = 9 - 3 + 1 = 7.\n3) Böylece f(1) = 7 elde edilir.\n4) İstenen ifade: g(-4 + f(1)) = g(-4 + 7) = g(3).\n5) g(3) değerini bulmak için x - 1 = 3 ⇒ x = 4 yazalım:\n   g(3) = 4² - 4 + 1 = 16 - 4 + 1 = 13."
+  },
+  {
+    "id": "mat_16_3d_012",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(x) = 3x + 1 olduğuna göre, f(2x - 1) + f(x + 1) ifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6x + 2",
+      "B) 7x + 1",
+      "C) 8x + 4",
+      "D) 9x - 7",
+      "E) 9x + 2"
+    ],
+    "cevap": "E) 9x + 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(x) = 3x + 1 kuralında x yerine 2x - 1 yazalım: f(2x - 1) = 3(2x - 1) + 1 = 6x - 3 + 1 = 6x - 2.\n2) Aynı kuralda x yerine x + 1 yazalım: f(x + 1) = 3(x + 1) + 1 = 3x + 3 + 1 = 3x + 4.\n3) İki ifadeyi toplayalım: (6x - 2) + (3x + 4) = 9x + 2 bulunur."
+  },
+  {
+    "id": "mat_16_3d_013",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(g(x)) = 2g(x) + 5 olduğuna göre, f(2) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 10",
+      "C) 11",
+      "D) 12",
+      "E) 13"
+    ],
+    "cevap": "A) 9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen f(g(x)) = 2g(x) + 5 eşitliğinde içteki g(x) ifadesine t dersek f(t) = 2t + 5 olur.\n2) f(2) değerini bulmak için t = 2 (yani g(x) = 2) yazarız: f(2) = 2 · 2 + 5 = 4 + 5 = 9 bulunur."
+  },
+  {
+    "id": "mat_16_3d_014",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(4x - 1) = xᵐ - 7\nf(7) = 25\nolduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "E) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(7) değerini kullanmak için fonksiyonun içini 7'ye eşitleyelim: 4x - 1 = 7 ⇒ 4x = 8 ⇒ x = 2.\n2) x = 2 için f(7) = 2ᵐ - 7 = 25 olur.\n3) Buradan 2ᵐ = 32 = 2⁵ elde edilir, dolayısıyla m = 5 bulunur."
+  },
+  {
+    "id": "mat_16_3d_015",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "M(4/x) + M(x/4) = x olduğuna göre, M(1) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) M(1) değerini elde etmek için eşitlikte x = 4 yazalım.\n2) M(4/4) + M(4/4) = 4 ⇒ M(1) + M(1) = 4 ⇒ 2 · M(1) = 4 olur.\n3) Her iki tarafı 2'ye bölersek M(1) = 2 bulunur."
+  },
+  {
+    "id": "mat_16_3d_016",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) = x³ - 4x² + 4x + 1 olmak üzere, x³ · f(1/x) çarpımı aşağıdakilerden hangisine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "A) x³ + 2x² - x + 3",
+      "B) x³ - 5x² + x + 1",
+      "C) x³ + x² - 4x + 4",
+      "D) x³ - 4x² + 2x + 1",
+      "E) x³ + 4x² - 4x + 1"
+    ],
+    "cevap": "E) x³ + 4x² - 4x + 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(x) kuralında x yerine 1/x yazalım: f(1/x) = (1/x)³ - 4(1/x)² + 4(1/x) + 1 = 1/x³ - 4/x² + 4/x + 1.\n2) Bu ifadeyi x³ ile çarpalım: x³ · (1/x³ - 4/x² + 4/x + 1) = 1 - 4x + 4x² + x³.\n3) Terimleri derecelerine göre sıralarsak x³ + 4x² - 4x + 1 bulunur."
+  },
+  {
+    "id": "mat_16_3d_017",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f fonksiyonu n ≥ 1 tam sayıları için\nf(n) = 4 · f(n - 1) + 2\neşitliğini sağlıyor.\nf(0) = 1 olduğuna göre, f(3) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 108",
+      "B) 106",
+      "C) 104",
+      "D) 102",
+      "E) 100"
+    ],
+    "cevap": "B) 106",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) n = 1 için: f(1) = 4 · f(0) + 2 = 4 · 1 + 2 = 6.\n2) n = 2 için: f(2) = 4 · f(1) + 2 = 4 · 6 + 2 = 26.\n3) n = 3 için: f(3) = 4 · f(2) + 2 = 4 · 26 + 2 = 104 + 2 = 106 bulunur."
+  },
+  {
+    "id": "mat_16_3d_018",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "Gerçek sayılar kümesinde, kutu içindeki ifade için [x] = x² + 2 eşitliği tanımlanıyor. Buna göre, [x + 4] = [x + 2] eşitliğini sağlayan x değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -4",
+      "B) -3",
+      "C) -2",
+      "D) -1",
+      "E) 0"
+    ],
+    "cevap": "B) -3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen tanıma göre [x + 4] = (x + 4)² + 2 ve [x + 2] = (x + 2)² + 2 olur.\n2) Eşitliği kuralım: (x + 4)² + 2 = (x + 2)² + 2 ⇒ (x + 4)² = (x + 2)².\n3) Kareleri açalım: x² + 8x + 16 = x² + 4x + 4.\n4) x² terimleri sadeleşir: 8x + 16 = 4x + 4 ⇒ 4x = -12 ⇒ x = -3 bulunur."
+  },
+  {
+    "id": "mat_16_3d_019",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(2ˣ) = 8ˣ - 4ˣ⁺¹ + 10 olduğuna göre, f(3) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 3",
+      "C) 5",
+      "D) 7",
+      "E) 9"
+    ],
+    "cevap": "A) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sağ taraftaki üslü ifadeleri 2ˣ cinsinden yazalım: 8ˣ = (2³)ˣ = (2ˣ)³ ve 4ˣ⁺¹ = 4 · 4ˣ = 4 · (2ˣ)².\n2) Böylece f(2ˣ) = (2ˣ)³ - 4 · (2ˣ)² + 10 olur.\n3) f(3) değerini bulmak için 2ˣ = 3 yazarız: f(3) = 3³ - 4 · 3² + 10 = 27 - 36 + 10 = 1 bulunur."
+  },
+  {
+    "id": "mat_16_3d_020",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(-1) = 1 ve f(2) = 3 olmak üzere,\ng(x² + f(x)) = 6 · f(x) + x\nfonksiyonu veriliyor.\nBuna göre, g(2) + g(7) toplamının alabileceği değer kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 23",
+      "B) 24",
+      "C) 25",
+      "D) 26",
+      "E) 27"
+    ],
+    "cevap": "C) 25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x = -1 yazarsak g((-1)² + f(-1)) = g(1 + 1) = g(2) olur. Sağ taraf: 6 · f(-1) + (-1) = 6 · 1 - 1 = 5. Yani g(2) = 5.\n2) x = 2 yazarsak g(2² + f(2)) = g(4 + 3) = g(7) olur. Sağ taraf: 6 · f(2) + 2 = 6 · 3 + 2 = 20. Yani g(7) = 20.\n3) İstenen toplam: g(2) + g(7) = 5 + 20 = 25 bulunur."
+  },
+  {
+    "id": "mat_16_3d_021",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) parçalı fonksiyonu;\n• x ≥ 2 için f(x) = 3x + 2,\n• -1 ≤ x < 2 için f(x) = f(x + 2),\n• x < -1 için f(x) = f(x + 4)\nşeklinde tanımlanıyor.\nBuna göre, f(-8) + f(-13) toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 19",
+      "B) 20",
+      "C) 21",
+      "D) 22",
+      "E) 23"
+    ],
+    "cevap": "A) 19",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(-8) değerini bulalım: -8 < -1 olduğu için 4 ekleyerek ilerleriz: f(-8) = f(-4) = f(0). 0 sayısı -1 ≤ x < 2 aralığında olduğundan 2 ekleriz: f(0) = f(2). 2 ≥ 2 olduğu için f(2) = 3 · 2 + 2 = 8 olur.\n2) f(-13) değerini bulalım: -13 < -1 olduğu için 4 ekleyerek ilerleriz: f(-13) = f(-9) = f(-5) = f(-1). -1 sayısı -1 ≤ x < 2 aralığında olduğundan 2 ekleyerek ilerleriz: f(-1) = f(1) = f(3). 3 ≥ 2 olduğu için f(3) = 3 · 3 + 2 = 11 olur.\n3) Toplam: f(-8) + f(-13) = 8 + 11 = 19 bulunur."
+  },
+  {
+    "id": "mat_16_3d_022",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) = x² + x + 2 ve g(x) = f(x + 2) - f(x + 1) olduğuna göre, g(1), g(2), g(3), ..., g(10) sayılarının aritmetik ortalaması kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 12",
+      "C) 14",
+      "D) 15",
+      "E) 17"
+    ],
+    "cevap": "D) 15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) g(x) değerlerini alt alta yazıp toplayalım:\n   g(1) = f(3) - f(2)\n   g(2) = f(4) - f(3)\n   ...\n   g(10) = f(12) - f(11)\n2) Taraf tarafa topladığımızda ara terimler birbirini götürür ve toplam f(12) - f(2) olur.\n3) f(12) = 12² + 12 + 2 = 144 + 14 = 158 ve f(2) = 2² + 2 + 2 = 8 bulunur.\n4) Toplam = 158 - 8 = 150 olur. 10 sayının aritmetik ortalaması = 150 ÷ 10 = 15 bulunur."
+  },
+  {
+    "id": "mat_16_3d_023",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "I. f(x) = 3x\nII. f(x) = 3ˣ\nIII. f(x) = x³\nfonksiyonlarının hangileri her a ve b gerçek sayısı için\nf(a + b) = f(a) · f(b)\neşitliğini sağlar?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. ifade: f(a + b) = 3(a + b) iken f(a) · f(b) = 3a · 3b = 9ab olur. Örneğin a = 1, b = 1 için 6 ≠ 9 olduğundan her zaman sağlanmaz.\n2) II. ifade: f(a + b) = 3ᵃ⁺ᵇ = 3ᵃ · 3ᵇ = f(a) · f(b) olduğundan her a ve b gerçek sayısı için sağlanır.\n3) III. ifade: f(a + b) = (a + b)³ iken f(a) · f(b) = a³ · b³ olur. Örneğin a = 1, b = 1 için 8 ≠ 1 olduğundan her zaman sağlanmaz.\n4) Dolayısıyla yalnız II doğrudur."
+  },
+  {
+    "id": "mat_16_3d_024",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) = (x - 2) · (-ax + 12) + (x - 3) · (ax + 6) fonksiyonu için, f(2) < 0 < f(3) olduğuna göre, a'nın alabileceği kaç farklı tam sayı değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 5",
+      "C) 6",
+      "D) 7",
+      "E) 8"
+    ],
+    "cevap": "C) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(2) değerini hesaplayalım: x = 2 için ilk çarpan sıfır olur, f(2) = 0 + (2 - 3) · (2a + 6) = -2a - 6.\n2) f(2) < 0 şartından: -2a - 6 < 0 ⇒ -6 < 2a ⇒ a > -3.\n3) f(3) değerini hesaplayalım: x = 3 için ikinci terim sıfır olur, f(3) = (3 - 2) · (-3a + 12) + 0 = -3a + 12.\n4) 0 < f(3) şartından: 0 < -3a + 12 ⇒ 3a < 12 ⇒ a < 4.\n5) -3 < a < 4 aralığındaki tam sayılar -2, -1, 0, 1, 2, 3 olmak üzere 6 tanedir."
+  },
+  {
+    "id": "mat_16_3d_025",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) fonksiyonunun tanım kümesi pozitif gerçek sayılar olmak üzere,\nf(x² - x + 4) = x + 7\nolarak tanımlanıyor.\nBuna göre, f(a) = a denklemini sağlayan a değerlerinin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 12",
+      "C) 13",
+      "D) 16",
+      "E) 20"
+    ],
+    "cevap": "D) 16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(a) = a eşitliğinin sağlanması için fonksiyonun girdi ve çıktı değerleri eşit olmalıdır: x² - x + 4 = x + 7.\n2) Denklemi düzenleyelim: x² - 2x - 3 = 0 ⇒ (x - 3)(x + 1) = 0. Buradan x = 3 veya x = -1 bulunur.\n3) x = 3 için a = 3 + 7 = 10 olur ve f(10) = 10 elde edilir (10 > 0 olduğu için tanım kümesindedir).\n4) x = -1 için a = -1 + 7 = 6 olur ve f(6) = 6 elde edilir (6 > 0 olduğu için tanım kümesindedir).\n5) a değerlerinin toplamı 10 + 6 = 16 bulunur."
+  },
+  {
+    "id": "mat_16_3d_026",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "a, b, c gerçek sayılar olmak üzere,\n• f: R → R\n• f(x) = ax⁷ + bx³ + cx + 3\nfonksiyonu tanımlanıyor. f(2) = 4 olduğuna göre, f(-2) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x = 2 için: f(2) = a · 2⁷ + b · 2³ + c · 2 + 3 = 4 ⇒ 128a + 8b + 2c = 1 bulunur.\n2) x = -2 için: f(-2) = a · (-2)⁷ + b · (-2)³ + c · (-2) + 3 = -(128a + 8b + 2c) + 3 olur.\n3) 128a + 8b + 2c = 1 değerini yerine yazarsak f(-2) = -1 + 3 = 2 bulunur."
+  },
+  {
+    "id": "mat_16_3d_027",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Gerçek sayılar kümesi üzerinde tanımlı bir f fonksiyonu, her x gerçek sayısı için,\nf(x) < f(x + 4)\neşitliğini sağlıyor.\nBuna göre,\nI. f(2) < f(10)\nII. |f(-2)| < |f(2)|\nIII. f(4) + f(8) < 2 · f(12)\nifadelerinden hangileri her zaman doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen koşula göre x'in 4 fazlasında fonksiyon değeri kesinlikle büyür.\n2) I. ifade: f(2) < f(6) ve f(6) < f(10) olduğundan f(2) < f(10) her zaman doğrudur.\n3) II. ifade: Örneğin f(x) = x - 10 fonksiyonu koşulu sağlar; ancak f(-2) = -12 ve f(2) = -8 için |-12| = 12 < |-8| = 8 yanlıştır. Her zaman doğru değildir.\n4) III. ifade: f(4) < f(8) < f(12) olduğundan hem f(4) < f(12) hem de f(8) < f(12) doğrudur. Bu iki eşitsizliği taraf tarafa toplarsak f(4) + f(8) < 2 · f(12) her zaman doğrudur.\n5) Dolayısıyla I ve III her zaman doğrudur."
+  },
+  {
+    "id": "mat_16_3d_028",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(x - 3) = 3x + 7\nolduğuna göre, f(x) fonksiyonu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3x + 1",
+      "B) 3x + 4",
+      "C) 3x + 16",
+      "D) 3x + 12",
+      "E) 3x + 18"
+    ],
+    "cevap": "C) 3x + 16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(x) ifadesini elde etmek için f(x - 3) = 3x + 7 eşitliğinde x - 3 yerine x, yani x yerine x + 3 yazalım.\n2) f((x + 3) - 3) = 3(x + 3) + 7\n3) f(x) = 3x + 9 + 7 = 3x + 16 bulunur."
+  },
+  {
+    "id": "mat_16_3d_029",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "Gerçek sayılardan gerçek sayılara tanımlı f ve g fonksiyonları,\nf(x) = x + 4\ng(x) = x² + 1\nolarak tanımlanıyor.\nBuna göre, (f · g + 2)(-1) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 8",
+      "C) 7",
+      "D) 6",
+      "E) 5"
+    ],
+    "cevap": "B) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (f · g + 2)(-1) = f(-1) · g(-1) + 2 şeklindedir.\n2) f(-1) = -1 + 4 = 3 ve g(-1) = (-1)² + 1 = 1 + 1 = 2 olarak hesaplanır.\n3) Yerine yazarsak: 3 · 2 + 2 = 6 + 2 = 8 bulunur."
+  },
+  {
+    "id": "mat_16_3d_030",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f = {(-1, 5), (0, -3), (1, 3), (2, 8)}\ng = {(-1, 3), (-2, 3), (3, 5), (0, 3)}\nfonksiyonları veriliyor.\nBuna göre, (f - g)(x) fonksiyonu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) {(-1, 2)}",
+      "B) {(-1, 2), (2, 3)}",
+      "C) {(0, 3)}",
+      "D) {(-1, 2), (0, -6)}",
+      "E) {(-1, -2), (0, 6)}"
+    ],
+    "cevap": "D) {(-1, 2), (0, -6)}",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki fonksiyonun farkı (f - g)(x), yalnızca her iki fonksiyonun ortak tanım kümesinde tanımlıdır.\n2) f'nin tanım kümesi {-1, 0, 1, 2} ve g'nin tanım kümesi {-2, -1, 0, 3} olduğundan ortak tanım kümesi {-1, 0} olur.\n3) x = -1 için: (f - g)(-1) = f(-1) - g(-1) = 5 - 3 = 2 → (-1, 2).\n4) x = 0 için: (f - g)(0) = f(0) - g(0) = -3 - 3 = -6 → (0, -6).\n5) Dolayısıyla (f - g)(x) = {(-1, 2), (0, -6)} bulunur."
+  },
+  {
+    "id": "mat_16_3d_031",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "Sayma sayılarından sayma sayılarına tanımlı y = f(x) fonksiyonu,\n• x² - x sayısı 3 ile tam bölünüyorsa f(x) = x / 3\n• x² - x sayısı 3 ile tam bölünemiyorsa f(x) = x + 2\nolarak tanımlanıyor.\nBuna göre, f(2) + f(3) + f(5) toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 10",
+      "C) 11",
+      "D) 12",
+      "E) 13"
+    ],
+    "cevap": "D) 12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x = 2 için x² - x = 2² - 2 = 2 olur. 2 sayısı 3 ile tam bölünemediğinden f(2) = 2 + 2 = 4 olur.\n2) x = 3 için x² - x = 3² - 3 = 6 olur. 6 sayısı 3 ile tam bölündüğünden f(3) = 3 / 3 = 1 olur.\n3) x = 5 için x² - x = 5² - 5 = 20 olur. 20 sayısı 3 ile tam bölünemediğinden f(5) = 5 + 2 = 7 olur.\n4) Toplam: f(2) + f(3) + f(5) = 4 + 1 + 7 = 12 bulunur."
+  },
+  {
+    "id": "mat_16_3d_032",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) = 3x - 2\nolduğuna göre, f(2x) fonksiyonunun f(x + 4) cinsinden değeri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) f(x + 4)/2",
+      "B) 2f(x + 4)",
+      "C) 2f(x + 4) + 12",
+      "D) 2f(x + 4) + 10",
+      "E) 2f(x + 4) - 22"
+    ],
+    "cevap": "E) 2f(x + 4) - 22",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(2x) = 3(2x) - 2 = 6x - 2 olur.\n2) f(x + 4) = 3(x + 4) - 2 = 3x + 12 - 2 = 3x + 10 olur.\n3) Buradan 3x = f(x + 4) - 10 elde edilir.\n4) f(2x) = 2 · (3x) - 2 ifadesinde 3x yerine f(x + 4) - 10 yazarsak:\nf(2x) = 2 · (f(x + 4) - 10) - 2 = 2f(x + 4) - 20 - 2 = 2f(x + 4) - 22 bulunur."
+  },
+  {
+    "id": "mat_16_3d_033",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) = 3^(x - 1) olarak tanımlanıyor.\nBuna göre, f(2x - 1) · f(2 - x) ifadesinin f(x) türünden değeri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) f(x)",
+      "B) 3f(x)",
+      "C) f²(x)",
+      "D) 3f²(x)",
+      "E) f²(x)/3"
+    ],
+    "cevap": "A) f(x)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(2x - 1) = 3^((2x - 1) - 1) = 3^(2x - 2) olur.\n2) f(2 - x) = 3^((2 - x) - 1) = 3^(1 - x) olur.\n3) İkisini çarparsak üsler toplanır:\nf(2x - 1) · f(2 - x) = 3^(2x - 2 + 1 - x) = 3^(x - 1) = f(x) bulunur."
+  },
+  {
+    "id": "mat_16_3d_034",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f((3x + 3) / (x - 2)) = (2x - 4) / (x + 1)\nolduğuna göre, f(1 - 1/x) fonksiyonu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (x - 1)/6",
+      "B) (6x - 6)/x",
+      "C) (x - 1)/x",
+      "D) 6x/(x - 1)",
+      "E) x/(x - 1)"
+    ],
+    "cevap": "D) 6x/(x - 1)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İfadeleri çarpanlarına ayıralım:\n(3x + 3) / (x - 2) = 3 · (x + 1) / (x - 2)\n(2x - 4) / (x + 1) = 2 · (x - 2) / (x + 1)\n2) İçerideki ifadeye u dersek: u = 3 · (x + 1) / (x - 2) ⇒ (x + 1) / (x - 2) = u / 3 ve (x - 2) / (x + 1) = 3 / u olur.\n3) Böylece f(u) = 2 · (3 / u) = 6 / u elde edilir.\n4) u yerine 1 - 1/x = (x - 1) / x yazarsak:\nf(1 - 1/x) = 6 / ((x - 1) / x) = 6x / (x - 1) bulunur."
+  },
+  {
+    "id": "mat_16_3d_035",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) = 2^(x - 1)\ng(x) = 4^(x + 1)\nolduğuna göre, g(x + 1) fonksiyonunun f(x + 2) fonksiyonu türünden eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 64 · f²(x + 2)",
+      "B) 32 · f²(x + 2)",
+      "C) 16 · f²(x + 2)",
+      "D) 4 · f²(x + 2)",
+      "E) 4 · f(x + 2)"
+    ],
+    "cevap": "D) 4 · f²(x + 2)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(x + 2) = 2^((x + 2) - 1) = 2^(x + 1) olur.\n2) g(x + 1) = 4^((x + 1) + 1) = 4^(x + 2) = (2²)^(x + 2) = 2^(2x + 4) olur.\n3) 2^(2x + 4) ifadesini düzenleyelim:\n2^(2x + 4) = 2² · 2^(2x + 2) = 4 · (2^(x + 1))².\n4) 2^(x + 1) = f(x + 2) olduğundan g(x + 1) = 4 · f²(x + 2) bulunur."
+  },
+  {
+    "id": "mat_16_3d_036",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x - y) = f(x) - f(y)\nbiçiminde tanımlanan fonksiyonda\nf(9) = 3\nolduğuna göre, f(72) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 12",
+      "C) 18",
+      "D) 24",
+      "E) 36"
+    ],
+    "cevap": "D) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(x - y) = f(x) - f(y) eşitliğinde f(y) karşıya atılırsa f(x) = f(x - y) + f(y) elde edilir.\n2) x = 18 ve y = 9 alalım: f(18) = f(9) + f(9) = 3 + 3 = 6.\n3) x = 36 ve y = 18 alalım: f(36) = f(18) + f(18) = 6 + 6 = 12.\n4) x = 72 ve y = 36 alalım: f(72) = f(36) + f(36) = 12 + 12 = 24 bulunur."
+  },
+  {
+    "id": "mat_16_3d_037",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f: (1, 4] → ℝ olmak üzere,\nf(x) = |x - 5| - |4x - 1|\nolduğuna göre, f(x + 3) fonksiyonu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) -5x + 1",
+      "B) -5x - 9",
+      "C) -4x + 6",
+      "D) -3x - 9",
+      "E) -3x + 9"
+    ],
+    "cevap": "B) -5x - 9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanım kümesi x ∈ (1, 4] olduğundan:\n• x ≤ 4 < 5 için x - 5 < 0 olur, yani |x - 5| = -(x - 5) = 5 - x.\n• x > 1 > 1/4 için 4x - 1 > 0 olur, yani |4x - 1| = 4x - 1.\n2) Buna göre f(x) = (5 - x) - (4x - 1) = 5 - x - 4x + 1 = -5x + 6 elde edilir.\n3) f(x + 3) için x yerine x + 3 yazarsak:\nf(x + 3) = -5(x + 3) + 6 = -5x - 15 + 6 = -5x - 9 bulunur."
+  },
+  {
+    "id": "mat_16_3d_038",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir m doğal sayısının rakamlarının en küçüğü m̲ ile gösteriliyor.\nDoğal sayılar kümesi üzerinde bir f fonksiyonu, her m doğal sayısı için,\nf(m) = m + (m̲)²\nolarak tanımlanıyor.\nf(x) = 76 olduğuna göre, x̲ ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5",
+      "E) 6"
+    ],
+    "cevap": "A) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(x) = x + (x̲)² = 76 olduğundan x = 76 - (x̲)² olur.\n2) x̲ bir rakamdır (0 ≤ x̲ ≤ 9). Olası rakam değerlerini deneyelim:\n• x̲ = 0 ⇒ x = 76 (en küçük rakamı 6 ≠ 0)\n• x̲ = 1 ⇒ x = 75 (en küçük rakamı 5 ≠ 1)\n• x̲ = 2 ⇒ x = 76 - 4 = 72 (72 sayısının rakamları 7 ve 2 olup en küçük rakamı 2'dir, sağlar!)\n3) Diğer rakamlarda da (3 için 67, 4 için 60, 5 için 51, 6 için 40, 7 için 27, 8 için 12, 9 için -5) şart sağlanmadığından x = 72 ve x̲ = 2 bulunur."
+  },
+  {
+    "id": "mat_16_3d_039",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f fonksiyonu her x ∈ (-3, 1] için,\nf(x) = -2x + 3\nbiçiminde tanımlanıyor ve her x ∈ ℝ için,\nf(x) = f(x + 4)\neşitliği sağlanıyor.\nBuna göre, f(4015) + f(-119) toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 5",
+      "C) 6",
+      "D) 7",
+      "E) 8"
+    ],
+    "cevap": "C) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(x) = f(x + 4) eşitliği fonksiyonun periyodunun 4 olduğunu gösterir; yani x'e 4'ün tam katlarını ekleyip çıkarabiliriz.\n2) 4015 = 4 · 1004 - 1 olduğundan f(4015) = f(-1) olur. -1 ∈ (-3, 1] aralığında olduğu için f(-1) = -2(-1) + 3 = 5 bulunur.\n3) -119 = 4 · (-30) + 1 olduğundan f(-119) = f(1) olur. 1 ∈ (-3, 1] aralığında olduğu için f(1) = -2(1) + 3 = 1 bulunur.\n4) Toplam: 5 + 1 = 6 elde edilir."
+  },
+  {
+    "id": "mat_16_3d_040",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) = x² - 3x\ng(x) = 3x - 1\nolduğuna göre, (xf + g)(x) fonksiyonunun x = ∛3 + 1 için görüntüsü aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 6"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (xf + g)(x) = x · f(x) + g(x) = x(x² - 3x) + (3x - 1) = x³ - 3x² + 3x - 1 olur.\n2) Bu ifade binom açılımıyla (x - 1)³ özdeşliğine eşittir.\n3) x = ∛3 + 1 değerini yerine yazarsak: ((∛3 + 1) - 1)³ = (∛3)³ = 3 bulunur."
+  },
+  {
+    "id": "mat_16_3d_041",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "Gerçek sayılar kümesi üzerinde tanımlı f ve g fonksiyonları\n(f + g)(x - 1) = 2x + 3\n(f - g)(x + 1) = 4x + 3\neşitliklerini sağlıyor.\nBuna göre, f(2) · g(0) çarpımının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 15",
+      "B) 18",
+      "C) 21",
+      "D) 24",
+      "E) 36"
+    ],
+    "cevap": "D) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(2) değerini bulmak için her iki denklemde de parantez içlerini 2'ye eşitleyelim:\n• (f + g)(x - 1) = 2x + 3 denkleminde x - 1 = 2 ⇒ x = 3 yazılırsa f(2) + g(2) = 2(3) + 3 = 9 olur.\n• (f - g)(x + 1) = 4x + 3 denkleminde x + 1 = 2 ⇒ x = 1 yazılırsa f(2) - g(2) = 4(1) + 3 = 7 olur.\n• Bu iki denklemi taraf tarafa toplarsak 2f(2) = 16 ⇒ f(2) = 8 bulunur.\n2) g(0) değerini bulmak için parantez içlerini 0'a eşitleyelim:\n• x - 1 = 0 ⇒ x = 1 yazılırsa f(0) + g(0) = 2(1) + 3 = 5 olur.\n• x + 1 = 0 ⇒ x = -1 yazılırsa f(0) - g(0) = 4(-1) + 3 = -1 olur.\n• Birinci denklemden ikinciyi çıkarırsak 2g(0) = 5 - (-1) = 6 ⇒ g(0) = 3 bulunur.\n3) Çarpım: f(2) · g(0) = 8 · 3 = 24 elde edilir."
+  },
+  {
+    "id": "mat_16_3d_042",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "s(A) = 3 ve s(B) = 2 olduğuna göre, A'dan B'ye tanımlanan fonksiyon sayısı, B'den A'ya tanımlanan fonksiyon sayısından kaç eksiktir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "A) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A'dan B'ye tanımlanabilecek fonksiyon sayısı s(B)^s(A) formülü ile bulunur: 2³ = 8.\n2) B'den A'ya tanımlanabilecek fonksiyon sayısı s(A)^s(B) formülü ile bulunur: 3² = 9.\n3) Aradaki fark 9 - 8 = 1'dir."
+  },
+  {
+    "id": "mat_16_3d_043",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(x) = (x² - 4x) / (x² - 2x - 3) fonksiyonunun en geniş tanım kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) ℝ",
+      "B) ℝ - {0}",
+      "C) ℝ - {0, 4}",
+      "D) ℝ - {-1, 3}",
+      "E) ℝ - {1, -3}"
+    ],
+    "cevap": "D) ℝ - {-1, 3}",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Rasyonel bir fonksiyonun tanımlı olması için paydasının 0'dan farklı olması gerekir.\n2) x² - 2x - 3 = 0 denklemini çarpanlarına ayıralım: (x - 3)(x + 1) = 0.\n3) Paydayı sıfır yapan değerler x = 3 ve x = -1'dir.\n4) Bu değerler gerçek sayılardan çıkarıldığında en geniş tanım kümesi ℝ - {-1, 3} olur."
+  },
+  {
+    "id": "mat_16_3d_044",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(x) = ∛(11 - x) + √(x - 3) fonksiyonunun en geniş tanım aralığı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (-∞, 3]",
+      "B) [3, ∞)",
+      "C) [3, 11]",
+      "D) [11, ∞)",
+      "E) (-∞, 11]"
+    ],
+    "cevap": "B) [3, ∞)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Küpkök (∛) tek dereceli bir kök olduğu için içerisindeki 11 - x ifadesi tüm gerçek sayılar için tanımlıdır.\n2) Karekök (√) çift dereceli bir kök olduğu için içerisindeki x - 3 ifadesi negatif olamaz: x - 3 ≥ 0.\n3) Buradan x ≥ 3 bulunur. Dolayısıyla en geniş tanım aralığı [3, ∞) olur."
+  },
+  {
+    "id": "mat_16_3d_045",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(x) = √(4 - |x - 1|) fonksiyonunun en geniş tanım aralığı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) -2 ≤ x ≤ 5",
+      "B) -4 ≤ x ≤ 5",
+      "C) -2 ≤ x ≤ 3",
+      "D) -3 ≤ x ≤ 5",
+      "E) -2 ≤ x ≤ 4"
+    ],
+    "cevap": "D) -3 ≤ x ≤ 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çift dereceli kökün tanımlı olması için kök içi 0 veya pozitif olmalıdır: 4 - |x - 1| ≥ 0.\n2) Buradan |x - 1| ≤ 4 elde edilir.\n3) Mutlak değer eşitsizliği açılırsa: -4 ≤ x - 1 ≤ 4.\n4) Her tarafa 1 eklenirse -3 ≤ x ≤ 5 bulunur."
+  },
+  {
+    "id": "mat_16_3d_046",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "B = {1, 3, 5, 7} olmak üzere A'dan B'ye tanımlı f(x) = 2x + 1 fonksiyonu veriliyor. Buna göre, boş kümeden farklı kaç A kümesi vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 7",
+      "B) 8",
+      "C) 12",
+      "D) 15",
+      "E) 16"
+    ],
+    "cevap": "D) 15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A'dan B'ye tanımlı olması için A'daki her elemanın görüntüsü B kümesinin bir elemanı olmalıdır.\n2) 2x + 1 = 1 ⇒ x = 0\n   2x + 1 = 3 ⇒ x = 1\n   2x + 1 = 5 ⇒ x = 2\n   2x + 1 = 7 ⇒ x = 3\n3) Buna göre A kümesi, {0, 1, 2, 3} kümesinin boş olmayan herhangi bir alt kümesi olabilir.\n4) 4 elemanlı bir kümenin boş kümeden farklı alt küme sayısı 2⁴ - 1 = 16 - 1 = 15'tir."
+  },
+  {
+    "id": "mat_16_3d_047",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "x bir gerçek sayı olmak üzere, f(x) = √((12 - 2x) / (√x + 4)) fonksiyonunun en geniş tanım kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (0, 2)",
+      "B) (-4, 12]",
+      "C) [0, 6]",
+      "D) (-4, 6]",
+      "E) (6, 12]"
+    ],
+    "cevap": "C) [0, 6]",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydadaki √x ifadesinin tanımlı olması için x ≥ 0 olmalıdır.\n2) x ≥ 0 iken √x + 4 ≥ 4 > 0 olduğundan payda her zaman pozitiftir ve sıfır olmaz.\n3) Dıştaki karekökün içinin negatif olmaması için (12 - 2x) / (√x + 4) ≥ 0 olmalıdır. Payda pozitif olduğu için 12 - 2x ≥ 0 ⇒ x ≤ 6 gerekir.\n4) x ≥ 0 ve x ≤ 6 koşullarının kesişimi [0, 6] olur."
+  },
+  {
+    "id": "mat_16_3d_048",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f: [-2, 3) → ℝ, f(x) = (1/2)^x fonksiyonunun görüntü kümesindeki tam sayı elemanlarının toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 10",
+      "C) 15",
+      "D) 21",
+      "E) 28"
+    ],
+    "cevap": "B) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(x) = (1/2)^x tabanı 0 ile 1 arasında olduğundan azalan bir üstel fonksiyondur.\n2) x = -2 için en büyük değer: f(-2) = (1/2)⁻² = 4 (aralığa dahil).\n3) x = 3 sınır değeri için: (1/2)³ = 1/8 (aralığa dahil değil).\n4) Görüntü kümesi (1/8, 4] olur.\n5) Bu aralıktaki tam sayılar 1, 2, 3 ve 4'tür. Toplamları 1 + 2 + 3 + 4 = 10'dur."
+  },
+  {
+    "id": "mat_16_3d_049",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f: ℝ → ℝ olmak üzere, f(x) = (2x + a + 3) / ((a - 3)x + a - 2) fonksiyonu tanımlanıyor. Buna göre, f(a²) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 28",
+      "B) 27",
+      "C) 26",
+      "D) 25",
+      "E) 24"
+    ],
+    "cevap": "E) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Fonksiyon tüm gerçek sayılarda tanımlı olduğuna göre payda hiçbir x gerçek sayısı için sıfır olmamalıdır.\n2) Paydadaki doğrusal ifadenin kökü olmaması için x'in katsayısı sıfır olmalıdır: a - 3 = 0 ⇒ a = 3.\n3) a = 3 için payda 0·x + 3 - 2 = 1 olur ve fonksiyon f(x) = 2x + 6 haline gelir.\n4) a² = 3² = 9 olduğundan f(a²) = f(9) = 2·9 + 6 = 24 bulunur."
+  },
+  {
+    "id": "mat_16_3d_050",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f: ℝ → ℝ⁺ olmak üzere, f(x) = (2a + 2b - 10) / (x² + 2) fonksiyonu veriliyor. Buna göre, aşağıdakilerden hangisi kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) a > 4",
+      "B) b > 5",
+      "C) a + b > 5",
+      "D) a + b < 2",
+      "E) a · b > 10"
+    ],
+    "cevap": "C) a + b > 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Değer kümesi pozitif gerçek sayılar (ℝ⁺) olduğu için her x gerçek sayısı için f(x) > 0 olmalıdır.\n2) Paydadaki x² + 2 ifadesi daima 2 veya daha büyük olduğundan kesinlikle pozitiftir.\n3) Kesrin pozitif olması için pay da pozitif olmalıdır: 2a + 2b - 10 > 0.\n4) Buradan 2(a + b) > 10 ⇒ a + b > 5 kesinlikle doğrudur."
+  },
+  {
+    "id": "mat_16_3d_051",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "En geniş tanım aralığı [2, ∞) olan, f(x) = √(2x - a - 1) fonksiyonu için f⁻¹(a + 1) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 10",
+      "C) 11",
+      "D) 12",
+      "E) 13"
+    ],
+    "cevap": "B) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Karekök içi negatif olamayacağından 2x - a - 1 ≥ 0 ⇒ x ≥ (a + 1) / 2 bulunur.\n2) En geniş tanım aralığı [2, ∞) verildiğinden (a + 1) / 2 = 2 ⇒ a + 1 = 4 ⇒ a = 3 elde edilir.\n3) Fonksiyon f(x) = √(2x - 4) olur ve bizden f⁻¹(4) değeri istenmektedir.\n4) f⁻¹(4) = k dersek f(k) = 4 ⇒ √(2k - 4) = 4 ⇒ 2k - 4 = 16 ⇒ 2k = 20 ⇒ k = 10 bulunur."
+  },
+  {
+    "id": "mat_16_3d_052",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) = (mx + 3) / ((m - 2)x² + 2) fonksiyonunun en geniş tanım kümesi gerçek sayılardır. Buna göre, m'nin değer aralığı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) [0, ∞)",
+      "B) [2, ∞)",
+      "C) (-∞, 2]",
+      "D) (1, 2]",
+      "E) (0, 2]"
+    ],
+    "cevap": "B) [2, ∞)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanım kümesi tüm gerçek sayılar olduğuna göre payda hiçbir x gerçek sayısı için sıfır olmamalıdır.\n2) m = 2 için payda 2 olur ve sıfır olmaz (sağlar).\n3) m > 2 için (m - 2)x² ≥ 0 olduğundan payda ≥ 2 > 0 olur ve sıfır olmaz (sağlar).\n4) m < 2 için (m - 2)x² + 2 = 0 denkleminin x² = 2 / (2 - m) > 0 şeklinde gerçek kökleri vardır; bu durumda payda sıfır olur (sağlamaz).\n5) Dolayısıyla m'nin değer aralığı [2, ∞) olur."
+  },
+  {
+    "id": "mat_16_3d_053",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f: [1, 3) → ℝ, f(x) = 2x fonksiyonunun görüntü kümesindeki tam sayı elemanlarının toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 14",
+      "B) 15",
+      "C) 16",
+      "D) 17",
+      "E) 18"
+    ],
+    "cevap": "A) 14",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanım kümesi 1 ≤ x < 3 aralığıdır.\n2) Eşitsizliğin her tarafı 2 ile çarpılırsa 2 ≤ 2x < 6 elde edilir.\n3) Görüntü kümesi [2, 6) aralığıdır.\n4) Bu aralıktaki tam sayılar 2, 3, 4 ve 5'tir. Toplamları 2 + 3 + 4 + 5 = 14'tür."
+  },
+  {
+    "id": "mat_16_3d_054",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f: (-3, 2) → ℝ olmak üzere, f(x) = x³ + a biçiminde tanımlanan f fonksiyonunun görüntü kümesindeki en büyük ve en küçük tam sayının toplamı -5'tir. Buna göre, a tam sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 5",
+      "C) 6",
+      "D) 7",
+      "E) 8"
+    ],
+    "cevap": "D) 7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) -3 < x < 2 aralığının küpü alınırsa -27 < x³ < 8 bulunur.\n2) Her tarafa a eklenirse görüntü kümesi (a - 27, a + 8) açık aralığı olur.\n3) a bir tam sayı olduğu için bu aralıktaki en küçük tam sayı a - 26, en büyük tam sayı a + 7'dir.\n4) (a - 26) + (a + 7) = -5 ⇒ 2a - 19 = -5 ⇒ 2a = 14 ⇒ a = 7 bulunur."
+  },
+  {
+    "id": "mat_16_3d_055",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "Gerçek sayılardan gerçek sayılara tanımlı f(x) = |x - 2| + |3x - 9| fonksiyonunun görüntü kümesi A, g(x) = -x² + 6x + 10 fonksiyonunun görüntü kümesi B'dir. Buna göre, A ∩ B kümesinin tam sayı elemanlarının adedi kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 17",
+      "B) 18",
+      "C) 19",
+      "D) 20",
+      "E) 21"
+    ],
+    "cevap": "C) 19",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(x) = |x - 2| + 3|x - 3| fonksiyonu en küçük değerini kritik noktalardan biri olan x = 3'te alır: f(3) = |3 - 2| + 0 = 1 (x = 2 için f(2) = 3'tür). O halde A = [1, ∞) olur.\n2) g(x) = -(x - 3)² + 19 parabolü en büyük değerini x = 3'te 19 olarak alır. O halde B = (-∞, 19] olur.\n3) Kesişim kümesi A ∩ B = [1, 19] aralığıdır.\n4) Bu aralıktaki tam sayıların adedi 19 - 1 + 1 = 19'dur."
+  },
+  {
+    "id": "mat_16_3d_056",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "A = {1, 2, 3, 4} ve B = {a, b, c, d, e} kümeleri veriliyor ve A'dan B'ye bir f fonksiyonu tanımlanıyor. Buna göre, f(1) = a ve f(2) ≠ c koşulunu sağlayan kaç farklı f fonksiyonu vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 96",
+      "B) 100",
+      "C) 108",
+      "D) 120",
+      "E) 125"
+    ],
+    "cevap": "B) 100",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(1) = a olarak sabitlendiği için 1 elemanı için 1 seçenek vardır.\n2) f(2) ≠ c olduğundan 2 elemanı için B kümesinden c hariç 4 seçenek vardır.\n3) 3 ve 4 elemanları için bir kısıtlama olmadığından her biri B kümesindeki 5 elemandan birine gidebilir.\n4) Çarpma kuralıyla toplam fonksiyon sayısı 1 × 4 × 5 × 5 = 100 olur."
+  },
+  {
+    "id": "mat_16_3d_057",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "Gerçek sayılardan gerçek sayılara tanımlı f(x) parçalı fonksiyonu x < 1 ise f(x) = -x + 4, x ≥ 1 ise f(x) = x + 2 olarak tanımlanıyor. Buna göre, f fonksiyonunun görüntü kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (0, 3]",
+      "B) (-∞, 3)",
+      "C) (-∞, 3]",
+      "D) [3, ∞)",
+      "E) (3, ∞)"
+    ],
+    "cevap": "D) [3, ∞)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x < 1 için -x > -1 ⇒ -x + 4 > 3 olduğundan bu parçanın görüntü kümesi (3, ∞) aralığıdır.\n2) x ≥ 1 için x + 2 ≥ 3 olduğundan bu parçanın görüntü kümesi [3, ∞) aralığıdır.\n3) İki parçanın görüntü kümelerinin birleşimi (3, ∞) ∪ [3, ∞) = [3, ∞) olur."
+  },
+  {
+    "id": "mat_16_3d_058",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f doğrusal bir fonksiyondur.\nf(x) = (a – 2)x³ + (b – 3)x² + (a + b)x + a\nolduğuna göre, f(b) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 12",
+      "C) 15",
+      "D) 17",
+      "E) 19"
+    ],
+    "cevap": "D) 17",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Doğrusal fonksiyon ax + b biçimindedir; yani x³ ve x² terimlerinin katsayıları 0 olmalıdır.\n2) a – 2 = 0 ⇒ a = 2 ve b – 3 = 0 ⇒ b = 3 bulunur.\n3) Değerler yerine yazılırsa f(x) = (2 + 3)x + 2 = 5x + 2 olur.\n4) f(b) = f(3) = 5 · 3 + 2 = 17 elde edilir."
+  },
+  {
+    "id": "mat_16_3d_059",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(x) = (m – 3)x + n – 2\ng(x) = (a – 1)x + b + 4\nfonksiyonları veriliyor.\nf(x) birim fonksiyon, g(x) sabit fonksiyon olduğuna göre, a · n + m işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 5",
+      "C) 6",
+      "D) 7",
+      "E) 8"
+    ],
+    "cevap": "C) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(x) birim fonksiyon olduğundan f(x) = x olmalıdır. Buna göre m – 3 = 1 ⇒ m = 4 ve n – 2 = 0 ⇒ n = 2 bulunur.\n2) g(x) sabit fonksiyon olduğundan x'li terimin katsayısı 0 olmalıdır. Buna göre a – 1 = 0 ⇒ a = 1 bulunur.\n3) a · n + m = 1 · 2 + 4 = 6 elde edilir."
+  },
+  {
+    "id": "mat_16_3d_060",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(x) = x² – (a – 3)x + c – 4\ng(x) = (b – 1)x² + 4x + 1\nfonksiyonları eşit fonksiyonlardır.\nBuna göre, f(a + b + c) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 58",
+      "B) 59",
+      "C) 61",
+      "D) 62",
+      "E) 63"
+    ],
+    "cevap": "C) 61",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşit fonksiyonlarda aynı dereceli terimlerin katsayıları birbirine eşittir.\n2) x² katsayılarından 1 = b – 1 ⇒ b = 2 bulunur.\n3) x katsayılarından –(a – 3) = 4 ⇒ a – 3 = –4 ⇒ a = –1 bulunur.\n4) Sabit terimlerden c – 4 = 1 ⇒ c = 5 bulunur.\n5) a + b + c = –1 + 2 + 5 = 6 ve f(x) = x² + 4x + 1 olduğundan f(6) = 6² + 4 · 6 + 1 = 36 + 24 + 1 = 61 bulunur."
+  },
+  {
+    "id": "mat_16_3d_061",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "Gerçek sayılardan gerçek sayılara tanımlı f fonksiyonu tek, g fonksiyonu çift fonksiyondur.\nf(x) = (a + b)x² + 4x\ng(x) = x² – (b – 4)x + 3\nolduğuna göre, f(a) + g(b) toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tek fonksiyonlarda çift dereceli terimlerin katsayıları 0 olur: a + b = 0.\n2) Çift fonksiyonlarda tek dereceli terimlerin katsayıları 0 olur: –(b – 4) = 0 ⇒ b = 4.\n3) Buradan a = –4 bulunur. Fonksiyonlar f(x) = 4x ve g(x) = x² + 3 olur.\n4) f(a) + g(b) = f(–4) + g(4) = 4 · (–4) + (4² + 3) = –16 + 19 = 3 elde edilir."
+  },
+  {
+    "id": "mat_16_3d_062",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "Gerçek sayılardan gerçek sayılara\nf(x) = (m – n – 4)x² + (n – m)x + 2\nbire bir fonksiyonu tanımlanıyor.\nm ve n gerçek sayılar olduğuna göre, f(3) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) –10",
+      "B) –9",
+      "C) –8",
+      "D) –7",
+      "E) –6"
+    ],
+    "cevap": "A) –10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Gerçek sayılardan gerçek sayılara tanımlı ikinci dereceden bir fonksiyon (parabol) bire bir olamaz. Bu nedenle x² teriminin katsayısı 0 olmalıdır.\n2) m – n – 4 = 0 ⇒ m – n = 4 ⇒ n – m = –4 olur.\n3) Böylece f(x) = –4x + 2 doğrusal ve bire bir fonksiyonu elde edilir.\n4) f(3) = –4 · 3 + 2 = –12 + 2 = –10 bulunur."
+  },
+  {
+    "id": "mat_16_3d_063",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) = |x – 1| + x\nfonksiyonu bire bir olduğuna göre, aşağıdaki kümelerden hangisi f fonksiyonunun tanım kümesi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) {0, 1, 2, 3}",
+      "B) {–2, –3, 4}",
+      "C) {–4, –2, 0}",
+      "D) {–3, 0, 5}",
+      "E) {2, 3, 4}"
+    ],
+    "cevap": "E) {2, 3, 4}",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x ≤ 1 için |x – 1| = 1 – x olduğundan f(x) = 1 – x + x = 1 sabit değerini alır.\n2) Dolayısıyla tanım kümesinde 1'den küçük veya eşit en az iki eleman bulunursa bu elemanların görüntüleri 1 olacağından fonksiyon bire bir olmaz.\n3) A, B, C ve D şıklarındaki kümelerde x ≤ 1 koşulunu sağlayan en az iki eleman vardır. E şıkkındaki {2, 3, 4} kümesinin tüm elemanları 1'den büyüktür ve f(2) = 3, f(3) = 5, f(4) = 7 değerleri birbirinden farklıdır."
+  },
+  {
+    "id": "mat_16_3d_064",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(x) doğrusal bir fonksiyondur.\nf(2) = 4\nf(4) = 6\nolduğuna göre, f(f(f(5))) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 11",
+      "C) 10",
+      "D) 9",
+      "E) 8"
+    ],
+    "cevap": "B) 11",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(x) = ax + b doğrusal fonksiyonunda x değerleri 2'den 4'e (2 birim) artarken f(x) değeri 4'ten 6'ya (2 birim) arttığı için eğim a = 2 ÷ 2 = 1 olur.\n2) f(2) = 1 · 2 + b = 4 ⇒ b = 2 bulunur; yani f(x) = x + 2'dir.\n3) Sırasıyla bileşke hesaplanırsa: f(5) = 7, f(f(5)) = f(7) = 9 ve f(f(f(5))) = f(9) = 11 elde edilir."
+  },
+  {
+    "id": "mat_16_3d_065",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) sabit fonksiyonu\nf(x) = (mx + 12) / (–3x + m – 12)\nolarak tanımlanıyor.\nBuna göre, m + f(2) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Rasyonel bir f(x) = (ax + b) / (cx + d) fonksiyonunun sabit fonksiyon olması için aynı dereceli terimlerin katsayıları oranı eşit olmalıdır: m / (–3) = 12 / (m – 12).\n2) İçler dışlar çarpımından m(m – 12) = –36 ⇒ m² – 12m + 36 = 0 ⇒ (m – 6)² = 0 ⇒ m = 6 bulunur.\n3) m = 6 için f(x) = (6x + 12) / (–3x – 6) = –2 sabit fonksiyonu elde edilir.\n4) f(2) = –2 olduğundan m + f(2) = 6 + (–2) = 4 bulunur."
+  },
+  {
+    "id": "mat_16_3d_066",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f: [0, ∞) → ℝ olmak üzere,\nf(x) = x – 2\nfonksiyonu için,\nI. Bire birdir.\nII. Azalandır.\nIII. Örtendir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(x₁) = f(x₂) ⇒ x₁ – 2 = x₂ – 2 ⇒ x₁ = x₂ olduğundan f bire birdir (I doğru).\n2) x'in katsayısı 1 > 0 olduğu için fonksiyon artandır, azalan değildir (II yanlış).\n3) x ≥ 0 iken f(x) = x – 2 ≥ –2 olduğundan görüntü kümesi [–2, ∞) olur ve değer kümesi olan ℝ'yi örtmez (III yanlış).\n4) Dolayısıyla yalnız I doğrudur."
+  },
+  {
+    "id": "mat_16_3d_067",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "A = {1, 2, 3, 4}\nB = {a, b, c, d}\nolduğuna göre, A'dan B'ye kaç farklı örten fonksiyon tanımlanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 36",
+      "B) 32",
+      "C) 28",
+      "D) 24",
+      "E) 18"
+    ],
+    "cevap": "D) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) s(A) = 4 ve s(B) = 4 olduğundan A'dan B'ye tanımlı her örten fonksiyon aynı zamanda bire bir olur.\n2) 4 elemanlı bir kümeden 4 elemanlı bir kümeye bire bir ve örten fonksiyonların sayısı 4! = 4 · 3 · 2 · 1 = 24 tanedir."
+  },
+  {
+    "id": "mat_16_3d_068",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "Gerçek sayılar kümesinde tanımlı,\nI. f(x) = 3x – 4\nII. f(x) = x⁴ + 5\nIII. f(x) = 4 + |x|\nfonksiyonlarından hangileri bire birdir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. f(x) = 3x – 4 doğrusal bir fonksiyondur; f(x₁) = f(x₂) ⇒ 3x₁ – 4 = 3x₂ – 4 ⇒ x₁ = x₂ olduğundan bire birdir.\n2) II. f(x) = x⁴ + 5 fonksiyonunda f(–1) = 6 = f(1) olduğundan bire bir değildir.\n3) III. f(x) = 4 + |x| fonksiyonunda f(–1) = 5 = f(1) olduğundan bire bir değildir.\n4) Dolayısıyla yalnız I bire birdir."
+  },
+  {
+    "id": "mat_16_3d_069",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "A = {1, 2, 3, 4}\nB = {4, 5, 6, 7, 8}\nolduğuna göre, A'dan B'ye tanımlı kaç farklı sabit fonksiyon tanımlanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 6",
+      "C) 10",
+      "D) 12",
+      "E) 15"
+    ],
+    "cevap": "A) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sabit fonksiyon, tanım kümesindeki tüm elemanları değer kümesindeki tek bir elemana eşler.\n2) B kümesinin eleman sayısı s(B) = 5 olduğundan A'dan B'ye 5 farklı sabit fonksiyon tanımlanabilir."
+  },
+  {
+    "id": "mat_16_3d_070",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) birim, g(x) sabit fonksiyondur.\nf(2a – 4) + g(3) = f²(√a) + g(a)\nolduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/2",
+      "B) 1",
+      "C) 3/2",
+      "D) 2",
+      "E) 4"
+    ],
+    "cevap": "E) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(x) birim fonksiyon olduğundan f(x) = x'tir; buradan f(2a – 4) = 2a – 4 ve f²(√a) = (√a)² = a (a ≥ 0) olur.\n2) g(x) sabit fonksiyon olduğundan g(3) = g(a) eşitliği sağlanır ve bu terimler birbirini götürür.\n3) Kalan denklem: 2a – 4 = a ⇒ a = 4 bulunur."
+  },
+  {
+    "id": "mat_16_3d_071",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "Tam sayılardan tam sayılara tanımlı f fonksiyonu, m bir gerçek sayı olmak üzere,\nf(x) = (4m – 7)x + 2m\nolarak veriliyor.\nf fonksiyonu örten olduğuna göre, f(2)'nin alabileceği değerlerin çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 9",
+      "C) 10",
+      "D) 12",
+      "E) 15"
+    ],
+    "cevap": "A) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tam sayılardan tam sayılara tanımlı f(x) = ax + b doğrusal fonksiyonunun örten olabilmesi için b ∈ ℤ ve eğim |a| = 1 (yani a = 1 veya a = –1) olmalıdır.\n2) 4m – 7 = 1 ise 4m = 8 ⇒ m = 2 olur; bu durumda 2m = 4 ∈ ℤ olup f(x) = x + 4 ve f(2) = 6 bulunur.\n3) 4m – 7 = –1 ise 4m = 6 ⇒ m = 3/2 olur; bu durumda 2m = 3 ∈ ℤ olup f(x) = –x + 3 ve f(2) = 1 bulunur.\n4) f(2)'nin alabileceği değerlerin çarpımı 6 · 1 = 6 olur."
+  },
+  {
+    "id": "mat_16_3d_072",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "A, B ve C boş kümeden farklı kümelerdir.\n• A = {x: 1 < x² < 27, x ∈ ℤ}\n• A'dan B'ye tanımlı f fonksiyonu, bire bir ve örten fonksiyondur.\n• B'den C'ye tanımlı g fonksiyonu, bire bir ve içine fonksiyondur.\nBuna göre, C kümesinin eleman sayısı en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 5",
+      "C) 6",
+      "D) 8",
+      "E) 9"
+    ],
+    "cevap": "E) 9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1 < x² < 27 koşulunu sağlayan tam sayılar A = {–5, –4, –3, –2, 2, 3, 4, 5} olduğundan s(A) = 8'dir.\n2) f: A → B bire bir ve örten olduğu için s(B) = s(A) = 8 olur.\n3) g: B → C bire bir ve içine (örten olmayan) olduğu için s(C) > s(B) olmalıdır. Dolayısıyla s(C) en az 8 + 1 = 9 olur."
+  },
+  {
+    "id": "mat_16_3d_073",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir f fonksiyonu ile ilgili aşağıdaki bilgiler veriliyor.\n• Tanım kümesi [a – 3, a + 7] aralığıdır.\n• Grafiği orijine göre simetriktir.\n• a ve b birbirinden farklı gerçek sayılar olmak üzere f(a) = –f(b)'dir.\nBuna göre, 2a + 3b toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) –2",
+      "B) –1",
+      "C) 1/2",
+      "D) 1",
+      "E) 2"
+    ],
+    "cevap": "E) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Grafiği orijine göre simetrik olan f fonksiyonu tek fonksiyondur. Tek fonksiyonun tanım kümesi de 0'a göre simetrik olmalıdır.\n2) Buna göre (a – 3) + (a + 7) = 0 ⇒ 2a + 4 = 0 ⇒ a = –2 bulunur.\n3) Tek fonksiyonda f(–x) = –f(x) olduğundan f(a) = –f(–a) eşitliği geçerlidir. f(a) = –f(b) ve a ≠ b verildiğinden b = –a = 2 alınır.\n4) 2a + 3b = 2 · (–2) + 3 · 2 = –4 + 6 = 2 elde edilir."
+  },
+  {
+    "id": "mat_16_3d_074",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen fonksiyonlardan hangisinin grafiği y eksenine göre simetriktir?",
+    "gorsel": null,
+    "siklar": [
+      "A) f(x) = x² - x",
+      "B) g(x) = x - 4",
+      "C) h(x) = x³ - x",
+      "D) m(x) = x⁴ + x³",
+      "E) n(x) = x² - x⁴ + 1"
+    ],
+    "cevap": "E) n(x) = x² - x⁴ + 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Grafiği y eksenine göre simetrik olan fonksiyonlar çift fonksiyonlardır; yani her x için f(-x) = f(x) eşitliği sağlanır.\n2) Polinom şeklindeki bir fonksiyonun çift olması için tüm terimlerinin derecesi çift olmalıdır (sabit terim x⁰ olduğundan çift derecelidir).\n3) Seçenekler incelendiğinde:\n   - A, B, C ve D seçeneklerinde tek dereceli terimler (-x, x, x³) bulunduğundan çift fonksiyon değildir.\n   - E seçeneğindeki n(x) = x² - x⁴ + 1 fonksiyonunda yalnızca çift dereceli terimler (x², x⁴ ve 1) vardır.\n4) Kontrol: n(-x) = (-x)² - (-x)⁴ + 1 = x² - x⁴ + 1 = n(x) olduğundan grafiği y eksenine göre simetriktir."
+  },
+  {
+    "id": "mat_16_3d_075",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(x) fonksiyonunun grafiği orijine göre simetriktir.\nf(x) = (a + 2)x² + (a + b - 4)x + b - 3\nolduğuna göre, f(12) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -36",
+      "B) -24",
+      "C) -18",
+      "D) -15",
+      "E) -12"
+    ],
+    "cevap": "A) -36",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Grafiği orijine göre simetrik olan fonksiyonlar tek fonksiyonlardır; polinom şeklindeki tek fonksiyonlarda çift dereceli terimlerin ve sabit terimin katsayıları sıfır olmalıdır.\n2) x² teriminin katsayısı sıfır olmalıdır: a + 2 = 0 ⇒ a = -2.\n3) Sabit terim sıfır olmalıdır: b - 3 = 0 ⇒ b = 3.\n4) Bulunan a = -2 ve b = 3 değerleri x teriminin katsayısında yerine yazılır: a + b - 4 = -2 + 3 - 4 = -3.\n5) Fonksiyon f(x) = -3x olarak elde edilir. Buna göre f(12) = -3 · 12 = -36 bulunur."
+  },
+  {
+    "id": "mat_16_3d_076",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "A = {1, 2, 3, 4} ve B = {2, 3, 4, 5, 6, 7}\nolmak üzere, A'dan B'ye f fonksiyonu tanımlanıyor.\nBuna göre, f(1) = 2 koşuluna uyan kaç farklı bire bir f fonksiyonu vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 36",
+      "B) 48",
+      "C) 60",
+      "D) 96",
+      "E) 120"
+    ],
+    "cevap": "C) 60",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f bire bir fonksiyon olduğundan tanım kümesindeki farklı elemanlar değer kümesinde farklı elemanlara eşlenmelidir.\n2) f(1) = 2 olduğu için 2 elemanı artık başka bir elemana eşlenemez. B kümesinde geriye {3, 4, 5, 6, 7} olmak üzere 5 eleman kalır.\n3) A kümesinin kalan elemanları 2, 3 ve 4 için:\n   - f(2) değeri 5 farklı değer alabilir.\n   - f(3) değeri f(2)'den farklı 4 değer alabilir.\n   - f(4) değeri f(2) ve f(3)'ten farklı 3 değer alabilir.\n4) Toplam bire bir fonksiyon sayısı: 5 × 4 × 3 = 60 bulunur."
+  },
+  {
+    "id": "mat_16_3d_077",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f sabit, g birim fonksiyondur.\n(f(x) + g(2x - 2)) / (g(3x + 2) - f(2x)) = 2/3\nolduğuna göre, f(3) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f sabit fonksiyon olduğundan her x için f(x) = c (bir sabit sayı) ve f(2x) = c olur.\n2) g birim fonksiyon olduğundan içindeki ifadeyi aynen çıkarır: g(2x - 2) = 2x - 2 ve g(3x + 2) = 3x + 2.\n3) Verilen denklemde yerine yazalım:\n   (c + 2x - 2) / (3x + 2 - c) = 2/3\n4) İçler dışlar çarpımı yapalım:\n   3(c + 2x - 2) = 2(3x + 2 - c)\n   3c + 6x - 6 = 6x + 4 - 2c\n5) Her iki taraftaki 6x terimleri sadeleşir: 3c - 6 = 4 - 2c ⇒ 5c = 10 ⇒ c = 2.\n6) f sabit fonksiyon olduğundan f(3) = c = 2 bulunur."
+  },
+  {
+    "id": "mat_16_3d_078",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) fonksiyonunun grafiği y eksenine göre simetriktir.\n3f(x) + f(-x) = 2x² + (a - 3)x + a - 5\nolduğuna göre, f(a) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 4",
+      "C) 3",
+      "D) 2",
+      "E) 1"
+    ],
+    "cevap": "B) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Grafiği y eksenine göre simetrik olan f fonksiyonu çift fonksiyondur, dolayısıyla f(-x) = f(x) olur.\n2) Eşitlikte f(-x) yerine f(x) yazarsak:\n   3f(x) + f(x) = 4f(x) = 2x² + (a - 3)x + a - 5\n3) f(x) çift fonksiyon olduğundan 4f(x) de çift fonksiyondur; bu nedenle x teriminin katsayısı sıfır olmalıdır:\n   a - 3 = 0 ⇒ a = 3.\n4) a = 3 değeri yerine yazılır:\n   4f(x) = 2x² + 3 - 5 = 2x² - 2 ⇒ f(x) = (x² - 1) / 2.\n5) İstenen değer f(a) = f(3) = (3² - 1) / 2 = 8 / 2 = 4 bulunur."
+  },
+  {
+    "id": "mat_16_3d_079",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f fonksiyonu doğrusal fonksiyon olmak üzere g fonksiyonu g(2x) = f(x) / 2 olarak tanımlanıyor.\ng(0) = 4\ng(4) = 5\nolduğuna göre, f(5) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 16",
+      "B) 15",
+      "C) 14",
+      "D) 13",
+      "E) 12"
+    ],
+    "cevap": "D) 13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) g(2x) = f(x) / 2 eşitliğinde x = 0 yazalım:\n   g(0) = f(0) / 2 ⇒ 4 = f(0) / 2 ⇒ f(0) = 8.\n2) g(4) değerini elde etmek için x = 2 yazalım:\n   g(4) = f(2) / 2 ⇒ 5 = f(2) / 2 ⇒ f(2) = 10.\n3) f doğrusal bir fonksiyon olduğundan f(x) = ax + b şeklindedir.\n4) f(0) = 8 ⇒ b = 8 bulunur.\n5) f(2) = 2a + 8 = 10 ⇒ 2a = 2 ⇒ a = 1 bulunur. Böylece f(x) = x + 8 olur.\n6) f(5) = 5 + 8 = 13 bulunur."
+  },
+  {
+    "id": "mat_16_3d_080",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "m bir gerçek sayı olmak üzere,\nf(x) = x^(2m-3) + x^(m-1) + m + 2\nfonksiyonu tanımlanıyor.\ny = f(x) doğrusal fonksiyon olduğuna göre, f(m + 2) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 16",
+      "B) 14",
+      "C) 12",
+      "D) 10",
+      "E) 8"
+    ],
+    "cevap": "C) 12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Doğrusal fonksiyonun kuralı f(x) = ax + b biçimindedir; yani x'in üsleri yalnızca 1 veya 0 olabilir (negatif ya da kesirli üs olamaz).\n2) Üsleri inceleyelim:\n   - 2m - 3 = 1 ise m = 2 olur. Bu durumda diğer üs m - 1 = 2 - 1 = 1 olduğundan her iki terim de birinci derecedendir.\n   - Diğer olasılıkları kontrol edelim: 2m - 3 = 0 ⇒ m = 3/2 için m - 1 = 1/2 kesirli çıkar; m - 1 = 0 ⇒ m = 1 için 2m - 3 = -1 negatif çıkar. Dolayısıyla tek uygun değer m = 2'dir.\n3) m = 2 için fonksiyon:\n   f(x) = x¹ + x¹ + 2 + 2 = 2x + 4 olur.\n4) İstenen değer f(m + 2) = f(2 + 2) = f(4) = 2 · 4 + 4 = 12 bulunur."
+  },
+  {
+    "id": "mat_16_3d_081",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f, A'dan B'ye tanımlı bire bir ve içine fonksiyondur.\ns(A) = 2^(4m+5)\ns(B) = 2^(2m+13)\nolduğuna göre, m doğal sayısının alabileceği kaç farklı değer vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3",
+      "B) 4",
+      "C) 5",
+      "D) 6",
+      "E) 7"
+    ],
+    "cevap": "B) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sonlu A ve B kümeleri arasında tanımlanan bir f fonksiyonu bire bir ise s(A) ≤ s(B) olmalıdır.\n2) Ayrıca f içine bir fonksiyon olduğundan değer kümesi B'de en az bir eleman açıkta kalmalıdır. Eğer s(A) = s(B) olsaydı bire bir fonksiyon aynı zamanda örten olurdu. Bu nedenle kesin eşitsizlik geçerlidir:\n   s(A) < s(B)\n3) Verilen ifadeleri yerine yazalım:\n   2^(4m+5) < 2^(2m+13)\n4) Taban 2 > 1 olduğundan üsler arasında aynı yönlü eşitsizlik yazılır:\n   4m + 5 < 2m + 13 ⇒ 2m < 8 ⇒ m < 4.\n5) m bir doğal sayı olduğundan (ℕ = {0, 1, 2, ...}) alabileceği değerler 0, 1, 2 ve 3 olmak üzere 4 tanedir."
+  },
+  {
+    "id": "mat_16_3d_082",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "Tam sayılardan tam sayılara tanımlı f fonksiyonu,\nf(x) · f(2x) · f(3x) = 8\nolarak tanımlanıyor.\nBuna göre,\nI. f birim fonksiyondur.\nII. f sabit fonksiyondur.\nIII. f içine fonksiyondur.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitlikte x = 0 yazalım:\n   f(0) · f(0) · f(0) = 8 ⇒ [f(0)]³ = 8 ⇒ f(0) = 2 bulunur.\n2) Birim fonksiyonda f(0) = 0 olması gerektiğinden I. ifade yanlıştır.\n3) Her x tam sayısı için f(x) = 2 sabit fonksiyonu f(x) · f(2x) · f(3x) = 2 · 2 · 2 = 8 eşitliğini sağlar (II. ifade doğru kabul edilir).\n4) f: ℤ → ℤ fonksiyonunun görüntü kümesi değer kümesinin tamamını örtmediğinden (örneğin 1 veya 0 elemanları açıkta kaldığından) f içine fonksiyondur (III. ifade doğru).\n5) Doğru ifadeler II ve III olup cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_16_3d_083",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f: ℝ → ℝ\nf(x) = (m - 4)x² + (n - 3)x + m + n\nfonksiyonu için,\nI. m = 4 ve n = 3 için f fonksiyonu sabit fonksiyondur.\nII. n = 3 ve m ≠ 4 için f fonksiyonu çift fonksiyondur.\nIII. n ≠ 3 ve m = 4 için f fonksiyonu tek fonksiyondur.\nifadelerinden hangileri daima doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. ifade: m = 4 ve n = 3 değerleri yerine yazılırsa f(x) = 0 · x² + 0 · x + 4 + 3 = 7 elde edilir. Bu sabit fonksiyondur, dolayısıyla I daima doğrudur.\n2) II. ifade: n = 3 ve m ≠ 4 yazılırsa f(x) = (m - 4)x² + m + 3 olur. Tüm terimlerin derecesi çift (x² ve sabit terim) olduğundan f(-x) = f(x) sağlanır; yani f çift fonksiyondur, II daima doğrudur.\n3) III. ifade: n ≠ 3 ve m = 4 yazılırsa f(x) = (n - 3)x + 4 + n olur. Tek fonksiyon olması için sabit terim 4 + n = 0 (n = -4) olmalıdır. Örneğin n = 0 seçildiğinde f(x) = -3x + 4 tek fonksiyon değildir, dolayısıyla III daima doğru değildir.\n4) Sonuç olarak I ve II daima doğrudur."
+  },
+  {
+    "id": "mat_16_3d_084",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f : A → B bire bir\ng : B → C örten ve bire bir\nh : C → D içine\nfonksiyonları tanımlanıyor.\nBuna göre,\nI. s(A) ≥ s(B)\nII. s(B) = s(C)\nIII. s(C) ≤ s(D)\nifadelerinden hangileri her zaman doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. ifade: f : A → B bire bir olduğundan tanım kümesinin eleman sayısı değer kümesinden büyük olamaz; yani s(A) ≤ s(B) olur. s(A) ≥ s(B) her zaman doğru değildir (örneğin s(A) = 2, s(B) = 5 olabilir).\n2) II. ifade: g : B → C hem bire bir hem örten olduğundan B ve C kümeleri bire bir eşlenebilir; dolayısıyla s(B) = s(C) her zaman doğrudur.\n3) III. ifade: h : C → D içine fonksiyonunun bire bir olması gerekmez. Örneğin C = {1, 2, 3} ve D = {a, b} için C'deki tüm elemanlar a'ya giderse b açıkta kalır (h içine olur), ancak s(C) = 3 > 2 = s(D) olur. Bu yüzden s(C) ≤ s(D) her zaman doğru değildir.\n4) Yalnız II her zaman doğrudur."
+  },
+  {
+    "id": "mat_16_3d_085",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "A = {x : 1 < x < 7, x ∈ ℕ}\nB = {y : -1 < y < 10, y ∈ ℤ}\nkümeleri veriliyor.\nf : A → B, sabit fonksiyon\ng : B → B, birim fonksiyon\nolmak üzere, m ∈ A ve n ∈ B elemanları seçiliyor.\nBuna göre, f(m) + g(n) toplamı en fazla kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 18",
+      "B) 17",
+      "C) 16",
+      "D) 15",
+      "E) 14"
+    ],
+    "cevap": "A) 18",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kümeleri liste yöntemiyle yazalım:\n   A = {2, 3, 4, 5, 6}\n   B = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9}\n2) f : A → B sabit fonksiyonunun alabileceği değer B kümesinin bir elemanıdır. Toplamın en büyük olması için f(m) değeri B kümesindeki en büyük eleman olan 9 seçilir.\n3) g : B → B birim fonksiyon olduğundan g(n) = n'dir. n ∈ B için g(n)'nin alabileceği en büyük değer yine 9'dur (n = 9 seçilerek).\n4) Buna göre f(m) + g(n) toplamı en fazla 9 + 9 = 18 bulunur."
+  },
+  {
+    "id": "mat_16_3d_086",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f: A → [5, 10) olmak üzere,\nf(x) = √(x - 1) + 4\nfonksiyonu bire bir ve örten olduğuna göre, A kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (3, 19]",
+      "B) (-2, 15]",
+      "C) [5, 12)",
+      "D) [2, 37)",
+      "E) [2, 17)"
+    ],
+    "cevap": "D) [2, 37)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(x) = √(x - 1) + 4 fonksiyonu x ≥ 1 için tanımlı ve daima artan olduğundan bire birdir.\n2) Fonksiyonun [5, 10) değer kümesini örtmesi için görüntü değerleri 5 ≤ f(x) < 10 aralığını tamamen doldurmalıdır.\n3) Eşitsizliği çözelim:\n   5 ≤ √(x - 1) + 4 < 10\n   1 ≤ √(x - 1) < 6\n4) Tüm taraflar pozitif olduğundan karelerini alabiliriz:\n   1² ≤ x - 1 < 6²\n   1 ≤ x - 1 < 36\n   2 ≤ x < 37\n5) Dolayısıyla A = [2, 37) bulunur."
+  },
+  {
+    "id": "mat_16_3d_087",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "Gerçek sayılardan gerçek sayıların bir A alt kümesine tanımlı\nf(x) = {\n  -x + 4 ,  x < -1 ise\n  x + 2 ,  x ≥ -1 ise\n}\nfonksiyonu örtendir.\nBuna göre, en geniş A kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (5, 8)",
+      "B) (1, 5)",
+      "C) [1, 5)",
+      "D) [5, ∞)",
+      "E) [1, ∞)"
+    ],
+    "cevap": "E) [1, ∞)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f : ℝ → A fonksiyonunun örten olması için en geniş A kümesi f fonksiyonunun görüntü kümesine eşittir: A = f(ℝ).\n2) x < -1 aralığı için:\n   x < -1 ⇒ -x > 1 ⇒ -x + 4 > 5\n   Bu parçadan gelen görüntüler (5, ∞) aralığıdır.\n3) x ≥ -1 aralığı için:\n   x ≥ -1 ⇒ x + 2 ≥ 1\n   Bu parçadan gelen görüntüler [1, ∞) aralığıdır.\n4) Tüm görüntü kümesi iki aralığın birleşimidir:\n   (5, ∞) ∪ [1, ∞) = [1, ∞).\n5) Dolayısıyla en geniş A kümesi [1, ∞) bulunur."
+  },
+  {
+    "id": "mat_16_3d_088",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "A = {2, 3, 4} ve B = {5, 6, 3}\nolmak üzere f, A'dan B'ye tanımlı bire bir fonksiyondur.\nBuna göre,\nI. f(2) + f(4) = 7\nII. f(3) · f(2) = 30\nIII. f(3) + f(2) + f(4) = 14\nifadelerinden hangileri her zaman yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f : A → B bire bir fonksiyon ve s(A) = s(B) = 3 olduğundan f(2), f(3) ve f(4) değerleri B = {3, 5, 6} kümesinin birbirinden farklı elemanlarıdır.\n2) I. ifade: B kümesinden seçilen herhangi iki farklı elemanın toplamı:\n   3 + 5 = 8, 3 + 6 = 9 veya 5 + 6 = 11 olabilir. Hiçbir eşlemede f(2) + f(4) = 7 olamaz. Dolayısıyla I her zaman yanlıştır.\n3) II. ifade: f(3) = 5 ve f(2) = 6 (veya tersi) seçilirse f(3) · f(2) = 30 olabilir. Her zaman yanlış değildir.\n4) III. ifade: Değerler {3, 5, 6} olduğundan f(3) + f(2) + f(4) = 3 + 5 + 6 = 14 her zaman doğrudur.\n5) Sonuç olarak yalnızca I her zaman yanlıştır."
+  },
+  {
+    "id": "mat_16_3d_089",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki fonksiyonlardan hangisinin tersi, tanımlı olduğu aralıkta kendisine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (x + 4)/(x - 3)",
+      "B) (x + 5)/(x + 2)",
+      "C) (2x - 3)/(5x - 2)",
+      "D) (x + 3)/(x + 1)",
+      "E) (4x - 1)/(x + 4)"
+    ],
+    "cevap": "C) (2x - 3)/(5x - 2)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(x) = (ax + b)/(cx + d) biçimindeki bir kesirli fonksiyonun tersi f⁻¹(x) = (-dx + b)/(cx - a) olur.\n2) Tersi kendisine eşit olan bir fonksiyon için a = -d (yani a + d = 0) koşulu sağlanmalıdır.\n3) Şıkları incelediğimizde:\n   - A) 1 + (-3) = -2 ≠ 0\n   - B) 1 + 2 = 3 ≠ 0\n   - C) 2 + (-2) = 0 (tersi (2x - 3)/(5x - 2) olur, kendisine eşittir)\n   - D) 1 + 1 = 2 ≠ 0\n   - E) 4 + 4 = 8 ≠ 0\n4) Dolayısıyla doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "mat_16_3d_090",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "(f⁻¹)⁻¹(x) = 2x + 5 olduğuna göre, f(2) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 7",
+      "B) 8",
+      "C) 9",
+      "D) 10",
+      "E) 11"
+    ],
+    "cevap": "C) 9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir fonksiyonun tersinin tersi kendisidir: (f⁻¹)⁻¹(x) = f(x).\n2) Bu durumda f(x) = 2x + 5 olur.\n3) x = 2 yazarsak f(2) = 2 · 2 + 5 = 4 + 5 = 9 bulunur."
+  },
+  {
+    "id": "mat_16_3d_091",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f bire bir fonksiyonunda f⁻¹(2a - 1) = 5 ve f(5) = a + 2 olduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3",
+      "E) 4"
+    ],
+    "cevap": "D) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f⁻¹(2a - 1) = 5 eşitliği, f(5) = 2a - 1 anlamına gelir.\n2) Soruda f(5) = a + 2 olarak da verilmiştir.\n3) İki ifadeyi birbirine eşitlersek 2a - 1 = a + 2 olur.\n4) Buradan a = 3 bulunur."
+  },
+  {
+    "id": "mat_16_3d_092",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f: ℝ → ℝ ve f(2x - 3) = 4x + m fonksiyonu veriliyor. f⁻¹(5) = 3 olduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -7",
+      "B) -6",
+      "C) -5",
+      "D) -4",
+      "E) -3"
+    ],
+    "cevap": "A) -7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f⁻¹(5) = 3 eşitliğinden f(3) = 5 elde edilir.\n2) f(2x - 3) ifadesinin içini 3 yapmak için 2x - 3 = 3 denklemini çözeriz: 2x = 6 ⇒ x = 3.\n3) x = 3 değerini eşitlikte yerine yazarsak f(3) = 4 · 3 + m = 12 + m olur.\n4) 12 + m = 5 ⇒ m = -7 bulunur."
+  },
+  {
+    "id": "mat_16_3d_093",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f⁻¹((x + 4)/(x - 2)) = (x + 2)/(x + 3) olduğuna göre, f(1/2) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -2",
+      "B) -3/2",
+      "C) -1",
+      "D) 1/2",
+      "E) 2"
+    ],
+    "cevap": "C) -1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f⁻¹(A) = B ise f(B) = A olur. Buna göre f((x + 2)/(x + 3)) = (x + 4)/(x - 2) yazılabilir.\n2) f(1/2) değerini bulmak için (x + 2)/(x + 3) = 1/2 eşitliğini çözelim:\n   2(x + 2) = x + 3 ⇒ 2x + 4 = x + 3 ⇒ x = -1.\n3) x = -1 değerini sağ tarafta yerine koyarsak:\n   f(1/2) = (-1 + 4)/(-1 - 2) = 3/(-3) = -1 bulunur."
+  },
+  {
+    "id": "mat_16_3d_094",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "Bire bir ve örten f fonksiyonu f(x) = (10x - 2)/(2x - 5) olarak veriliyor. Buna göre, f fonksiyonunun en geniş görüntü kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) ℝ",
+      "B) ℝ - {2}",
+      "C) ℝ - {5/2}",
+      "D) ℝ - {5}",
+      "E) ℝ⁺"
+    ],
+    "cevap": "D) ℝ - {5}",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bire bir ve örten bir fonksiyonun görüntü kümesi, ters fonksiyonunun tanım kümesine eşittir.\n2) f(x) = (10x - 2)/(2x - 5) fonksiyonunun tersi f⁻¹(x) = (5x - 2)/(2x - 10) olur.\n3) Ters fonksiyonun tanımlı olabilmesi için payda sıfır olmamalıdır: 2x - 10 ≠ 0 ⇒ x ≠ 5.\n4) Bu nedenle en geniş görüntü kümesi ℝ - {5} olarak bulunur."
+  },
+  {
+    "id": "mat_16_3d_095",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "Bire bir ve örten f fonksiyonu x ≥ 3 için f(x) = x² - 5x, x < 3 için f(x) = 2x + 4 olarak veriliyor. Buna göre, f⁻¹(14) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 7",
+      "B) 8",
+      "C) 9",
+      "D) 10",
+      "E) 11"
+    ],
+    "cevap": "A) 7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f⁻¹(14) = a dersek f(a) = 14 olur.\n2) İlk dal (x ≥ 3) için x² - 5x = 14 denklemini çözelim:\n   x² - 5x - 14 = 0 ⇒ (x - 7)(x + 2) = 0 ⇒ x = 7 veya x = -2.\n   Koşul x ≥ 3 olduğundan yalnızca x = 7 uygundur.\n3) İkinci dal (x < 3) için kontrol edersek 2x + 4 = 14 ⇒ x = 5 olur, ancak 5 < 3 koşulunu sağlamaz.\n4) Dolayısıyla f⁻¹(14) = 7 bulunur."
+  },
+  {
+    "id": "mat_16_3d_096",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "y = f(x) bir fonksiyon olmak üzere, 4xy - 2x + 4y - 3 = 0 olduğuna göre, f⁻¹(x) fonksiyonu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (4x - 2)/(3 - 4x)",
+      "B) (4x - 3)/(4x - 2)",
+      "C) (2x - 4)/(4x - 2)",
+      "D) (2x + 3)/(4x + 4)",
+      "E) (3 - 4x)/(4x - 2)"
+    ],
+    "cevap": "E) (3 - 4x)/(4x - 2)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce verilen denklemde x'i yalnız bırakalım:\n   4xy - 2x = 3 - 4y ⇒ x(4y - 2) = 3 - 4y ⇒ x = (3 - 4y)/(4y - 2).\n2) y = f(x) olduğundan x = f⁻¹(y) olur. Yani f⁻¹(y) = (3 - 4y)/(4y - 2) elde edilir.\n3) Değişken adını x olarak yazarsak f⁻¹(x) = (3 - 4x)/(4x - 2) bulunur."
+  },
+  {
+    "id": "mat_16_3d_097",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f: [1, ∞) → [-9/4, ∞) olmak üzere, f(x) = x² - 3x olduğuna göre, f⁻¹(10) + f(2) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -4",
+      "B) -2",
+      "C) -1",
+      "D) 2",
+      "E) 3"
+    ],
+    "cevap": "E) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f⁻¹(10) = k dersek f(k) = 10 olur. Buradan k² - 3k = 10 ⇒ k² - 3k - 10 = 0 denklemi elde edilir.\n2) Çarpanlara ayırırsak (k - 5)(k + 2) = 0 ⇒ k = 5 veya k = -2 olur. Tanım kümesi [1, ∞) olduğundan k = 5 alınır; yani f⁻¹(10) = 5.\n3) f(2) değerini hesaplayalım: f(2) = 2² - 3 · 2 = 4 - 6 = -2.\n4) Toplam: f⁻¹(10) + f(2) = 5 + (-2) = 3 bulunur."
+  },
+  {
+    "id": "mat_16_3d_098",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) = 3ˣ ve f⁻¹(9ᵃ) · f(1/2) = 6 olduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) √2",
+      "C) √3",
+      "D) 2",
+      "E) 3"
+    ],
+    "cevap": "C) √3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f⁻¹(9ᵃ) = k diyelim. Bu durumda f(k) = 9ᵃ olur.\n2) f(k) = 3ᵏ ve 9ᵃ = 3²ᵃ olduğundan 3ᵏ = 3²ᵃ ⇒ k = 2a, yani f⁻¹(9ᵃ) = 2a bulunur.\n3) f(1/2) = 3^(1/2) = √3 değerindedir.\n4) Verilen çarpımda yerine yazarsak 2a · √3 = 6 ⇒ a · √3 = 3 ⇒ a = 3/√3 = √3 bulunur."
+  },
+  {
+    "id": "mat_16_3d_099",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "Uygun koşullarda tanımlı f, g ve h fonksiyonları için f⁻¹((h + g)(x)) = (h · g)(x), h(4) = 3 ve g(4) = 2 olduğuna göre, f(6) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 5",
+      "D) 7",
+      "E) 9"
+    ],
+    "cevap": "C) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitlikte x = 4 yazalım: f⁻¹((h + g)(4)) = (h · g)(4).\n2) (h + g)(4) = h(4) + g(4) = 3 + 2 = 5 olur.\n3) (h · g)(4) = h(4) · g(4) = 3 · 2 = 6 olur.\n4) Böylece f⁻¹(5) = 6 elde edilir; ters fonksiyon tanımından f(6) = 5 bulunur."
+  },
+  {
+    "id": "mat_16_3d_100",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f: [2, ∞) → [1, ∞) ve f(x) = x² - 4x + 5 olduğuna göre, f⁻¹(x) fonksiyonu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4 - √(x + 1)",
+      "B) 2 - √(x + 1)",
+      "C) 2 + √(x - 1)",
+      "D) 2 + √(x + 1)",
+      "E) 4 + √(x - 1)"
+    ],
+    "cevap": "C) 2 + √(x - 1)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) y = x² - 4x + 5 ifadesini tam kareye tamamlayalım: y = (x - 2)² + 1.\n2) x'i yalnız bırakmak için (x - 2)² = y - 1 yazarız.\n3) Her iki tarafın karekökünü alırsak |x - 2| = √(y - 1) olur. Tanım kümesi [2, ∞) olduğundan x ≥ 2 ve dolayısıyla x - 2 ≥ 0'dır.\n4) Bu nedenle x - 2 = √(y - 1) ⇒ x = 2 + √(y - 1) elde edilir. Değişkenleri değiştirirsek f⁻¹(x) = 2 + √(x - 1) bulunur."
+  },
+  {
+    "id": "mat_16_3d_101",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "ℝ den ℝ ye tanımlı f fonksiyonu f(3x² - 5x + 1) = 12x² - 20x + 11 olduğuna göre, f⁻¹(x) aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (x - 7)/4",
+      "B) (x - 7)/2",
+      "C) x - 7",
+      "D) (x - 5)/2",
+      "E) (x - 5)/4"
+    ],
+    "cevap": "A) (x - 7)/4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sağ taraftaki ifadeyi içteki ifadeye benzetelim: 12x² - 20x + 11 = 4(3x² - 5x + 1) + 7.\n2) u = 3x² - 5x + 1 dersek f(u) = 4u + 7, yani f(x) = 4x + 7 olur.\n3) y = 4x + 7 eşitliğinden x = (y - 7)/4 çekilir.\n4) Böylece f⁻¹(x) = (x - 7)/4 bulunur."
+  },
+  {
+    "id": "mat_16_3d_102",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Zor",
+    "soru": "Pozitif gerçek sayılardan pozitif gerçek sayılara tanımlı y = f(x) fonksiyonu f(x · f⁻¹(y)) = x · y eşitliğini sağladığına göre, f(4)/f(2) + f(9)/f(3) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 6",
+      "C) 8",
+      "D) 10",
+      "E) 12"
+    ],
+    "cevap": "A) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen f(x · f⁻¹(y)) = x · y eşitliğinde y = f(1) seçelim. Bu durumda f⁻¹(y) = f⁻¹(f(1)) = 1 olur.\n2) Yerine koyarsak f(x · 1) = x · f(1), yani her x > 0 için f(x) = f(1) · x elde edilir.\n3) f(1) = c > 0 dersek f(x) = c · x olur.\n4) İstenen toplamda yerine yazalım:\n   f(4)/f(2) + f(9)/f(3) = (4c)/(2c) + (9c)/(3c) = 2 + 3 = 5 bulunur."
+  },
+  {
+    "id": "mat_16_3d_103",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) = (2 - x)/x olduğuna göre, f(1 / f⁻¹(x)) = 2 denklemini sağlayan x değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/4",
+      "B) 1/3",
+      "C) 1/2",
+      "D) 7",
+      "E) 9"
+    ],
+    "cevap": "B) 1/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce f⁻¹(x) fonksiyonunu bulalım: y = (2 - x)/x ⇒ xy = 2 - x ⇒ x(y + 1) = 2 ⇒ x = 2/(y + 1).\n   Buradan f⁻¹(x) = 2/(x + 1) ve dolayısıyla 1 / f⁻¹(x) = (x + 1)/2 olur.\n2) f(1 / f⁻¹(x)) = 2 denkleminden 1 / f⁻¹(x) = f⁻¹(2) yazılabilir.\n3) f⁻¹(2) = 2/(2 + 1) = 2/3 olduğundan (x + 1)/2 = 2/3 eşitliği kurulur.\n4) İçler dışlar çarpımı yaparsak 3(x + 1) = 4 ⇒ 3x + 3 = 4 ⇒ 3x = 1 ⇒ x = 1/3 bulunur."
+  },
+  {
+    "id": "mat_16_3d_104",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "f(x) = x³ + x - 27 fonksiyonu tanımlanıyor. Buna göre, f(m) = f⁻¹(m) denklemini sağlayan m sayısı için f(m) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(x) = x³ + x - 27 fonksiyonu artan bir fonksiyondur (x büyüdükçe x³ + x - 27 değeri kesin olarak büyür).\n2) Artan bir fonksiyonda f(m) = f⁻¹(m) eşitliği ancak f(m) = m olduğunda sağlanır. (Eğer f(m) > m olsaydı artanlıktan dolayı f(f(m)) > f(m) > m olurdu; oysa f(m) = f⁻¹(m) eşitliğinden f(f(m)) = m olmalıdır.)\n3) f(m) = m ⇒ m³ + m - 27 = m ⇒ m³ = 27 ⇒ m = 3 bulunur.\n4) Buradan f(m) = f(3) = 3 bulunur."
+  },
+  {
+    "id": "mat_16_3d_105",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f⁻¹(x + 2) = x\ng(x) = x²\nolduğuna göre, (fog)(4) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 15",
+      "B) 16",
+      "C) 17",
+      "D) 18",
+      "E) 19"
+    ],
+    "cevap": "D) 18",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (fog)(4) = f(g(4)) şeklindedir. Önce g(4) değerini bulalım: g(4) = 4² = 16.\n2) f⁻¹(x + 2) = x eşitliğinden ters fonksiyon tanımı gereği f(x) = x + 2 olur.\n3) Buradan f(16) = 16 + 2 = 18 bulunur."
+  },
+  {
+    "id": "mat_16_3d_106",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(3x - 2) = 4x + 7\ng(x + 15) = 2x - 6\nolduğuna göre, (gof)(10) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 6",
+      "C) 8",
+      "D) 10",
+      "E) 12"
+    ],
+    "cevap": "D) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (gof)(10) = g(f(10)) ifadesinde önce f(10)'u bulalım. 3x - 2 = 10 ⇒ 3x = 12 ⇒ x = 4 olur.\n2) f(10) = 4 · 4 + 7 = 16 + 7 = 23 bulunur.\n3) Şimdi g(23) değerini bulalım. x + 15 = 23 ⇒ x = 8 olur.\n4) g(23) = 2 · 8 - 6 = 16 - 6 = 10 bulunur."
+  },
+  {
+    "id": "mat_16_3d_107",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "g(x) = 4x + m\nf(x) = mx + 2\n(g⁻¹of)(2) = 3\nolduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 7",
+      "C) 8",
+      "D) 9",
+      "E) 10"
+    ],
+    "cevap": "E) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (g⁻¹of)(2) = 3 ⇒ g⁻¹(f(2)) = 3 ⇒ f(2) = g(3) olur.\n2) f(2) = m · 2 + 2 = 2m + 2 ve g(3) = 4 · 3 + m = 12 + m değerlerini yazalım.\n3) 2m + 2 = 12 + m ⇒ m = 10 bulunur."
+  },
+  {
+    "id": "mat_16_3d_108",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x - 2) = x - 1\ng(x + 2) = 2x - 3\nolduğuna göre, (fog)(x) fonksiyonunun tersi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (1/2)(x - 4)",
+      "B) (1/3)(x - 2)",
+      "C) (1/2)(x + 6)",
+      "D) (1/4)(x + 6)",
+      "E) (1/6)(x + 2)"
+    ],
+    "cevap": "C) (1/2)(x + 6)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(x - 2) = x - 1 = (x - 2) + 1 olduğundan f(x) = x + 1 olur.\n2) g(x + 2) = 2x - 3 = 2(x + 2) - 7 olduğundan g(x) = 2x - 7 olur.\n3) (fog)(x) = f(g(x)) = (2x - 7) + 1 = 2x - 6 bulunur.\n4) y = 2x - 6 eşitliğinde x'i yalnız bırakalım: x = (y + 6) / 2. Dolayısıyla ters fonksiyon (fog)⁻¹(x) = (1/2)(x + 6) olur."
+  },
+  {
+    "id": "mat_16_3d_109",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) = (2 - x) / 3\n(gof)(x) = (x + 2) / (x - 2)\nolduğuna göre, g(x) aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3 - 1/x",
+      "B) 1 + 2/x",
+      "C) 1 - 2/x",
+      "D) 1 + 1/(3x)",
+      "E) 1 - 4/(3x)"
+    ],
+    "cevap": "E) 1 - 4/(3x)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(x) = (2 - x) / 3 = k diyelim. Buradan 2 - x = 3k ⇒ x = 2 - 3k elde edilir.\n2) g(f(x)) = (x + 2) / (x - 2) ifadesinde x yerine 2 - 3k yazalım:\n   x + 2 = 4 - 3k ve x - 2 = -3k olur.\n3) g(k) = (4 - 3k) / (-3k) = (-3k) / (-3k) + 4 / (-3k) = 1 - 4/(3k) olur.\n4) Değişken adını x yaparsak g(x) = 1 - 4/(3x) bulunur."
+  },
+  {
+    "id": "mat_16_3d_110",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) ve g(x) birer fonksiyondur.\n(fog)(x) = x + 6\nf(x) = (2x - 4) / 5\nolduğuna göre, g⁻¹(x) aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (2x + 3)/4",
+      "B) (3x + 12)/5",
+      "C) (2x - 34)/5",
+      "D) (5x + 1)/4",
+      "E) (5x + 34)/2"
+    ],
+    "cevap": "C) (2x - 34)/5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (fog)(x) = f(g(x)) = x + 6 eşitliğinde f(x) kuralını uygulayalım:\n   (2 · g(x) - 4) / 5 = x + 6\n2) İçler dışlar çarpımı yapalım: 2 · g(x) - 4 = 5x + 30 ⇒ 2 · g(x) = 5x + 34 ⇒ g(x) = (5x + 34) / 2.\n3) Tersini bulmak için y = (5x + 34) / 2 eşitliğinde x'i yalnız bırakalım: 2y = 5x + 34 ⇒ x = (2y - 34) / 5.\n4) Dolayısıyla g⁻¹(x) = (2x - 34)/5 bulunur."
+  },
+  {
+    "id": "mat_16_3d_111",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "g fonksiyonu bire bir ve örten olmak üzere\n(gog)(x) = g(3x - 4)\nolduğuna göre, (gog)(2) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3",
+      "E) 4"
+    ],
+    "cevap": "C) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) g(g(x)) = g(3x - 4) eşitliğinde g bire bir olduğu için içleri birbirine eşit olmalıdır: g(x) = 3x - 4.\n2) x = 2 için g(2) = 3 · 2 - 4 = 2 olur.\n3) Buradan (gog)(2) = g(g(2)) = g(2) = 2 bulunur."
+  },
+  {
+    "id": "mat_16_3d_112",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f: ℝ → ℝ, f(x) = (2x + 1)ᵐ polinom fonksiyonu olmak üzere\nf(4) = 27²\nolduğuna göre, (fof)(0) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 3",
+      "C) 9",
+      "D) 27",
+      "E) 81"
+    ],
+    "cevap": "D) 27",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(4) = (2 · 4 + 1)ᵐ = 9ᵐ = (3²)ᵐ = 3^(2m) olur.\n2) 27² = (3³)² = 3⁶ olduğundan 3^(2m) = 3⁶ ⇒ 2m = 6 ⇒ m = 3 bulunur.\n3) Fonksiyon f(x) = (2x + 1)³ şeklindedir.\n4) f(0) = (2 · 0 + 1)³ = 1³ = 1 ve (fof)(0) = f(f(0)) = f(1) = (2 · 1 + 1)³ = 3³ = 27 bulunur."
+  },
+  {
+    "id": "mat_16_3d_113",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "ℝ den ℝ ye tanımlı f, g ve h fonksiyonları için\ng(2x + 1) = f(x - 2)\nf(x + 3) = h(3x - 2)\neşitlikleri tanımlanıyor.\nBuna göre, (g⁻¹oh)(7) + (f⁻¹og)(5) toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 19",
+      "B) 18",
+      "C) 17",
+      "D) 16",
+      "E) 15"
+    ],
+    "cevap": "C) 17",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk olarak (g⁻¹oh)(7) = g⁻¹(h(7)) değerini bulalım. f(x + 3) = h(3x - 2) eşitliğinde 3x - 2 = 7 ⇒ x = 3 alırsak h(7) = f(6) olur.\n2) g⁻¹(f(6)) değerini bulmak için g(2x + 1) = f(x - 2) eşitliğinde x - 2 = 6 ⇒ x = 8 alalım: g(17) = f(6) ⇒ g⁻¹(f(6)) = 17.\n3) Şimdi (f⁻¹og)(5) = f⁻¹(g(5)) değerini bulalım. g(2x + 1) = f(x - 2) eşitliğinde 2x + 1 = 5 ⇒ x = 2 alırsak g(5) = f(0) olur.\n4) Buradan f⁻¹(g(5)) = f⁻¹(f(0)) = 0 bulunur.\n5) Toplam: 17 + 0 = 17 olur."
+  },
+  {
+    "id": "mat_16_3d_114",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "a ve b gerçek sayılar olmak üzere, f: ℝ → ℝ ve g: ℝ → ℝ fonksiyonları\nf(x) = 2x + a\ng(x) = bx + 4\nolarak veriliyor. gof bileşke fonksiyonu birim fonksiyon olduğuna göre, a/b oranı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -24",
+      "B) -20",
+      "C) -18",
+      "D) -16",
+      "E) -12"
+    ],
+    "cevap": "D) -16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (gof)(x) = g(f(x)) = b(2x + a) + 4 = 2bx + ab + 4 olur.\n2) gof birim fonksiyon olduğundan her x için (gof)(x) = x olmalıdır.\n3) Polinom eşitliğinden 2b = 1 ⇒ b = 1/2 ve ab + 4 = 0 ⇒ a · (1/2) + 4 = 0 ⇒ a = -8 bulunur.\n4) İstenen oran: a/b = (-8) / (1/2) = -16 olur."
+  },
+  {
+    "id": "mat_16_3d_115",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f ve g fonksiyon olmak üzere,\n• f'nin periyodu 5 ve f(-22) = 7\n• g'nin periyodu 6 ve g(19) = 3\nolarak veriliyor.\nBuna göre, 2 · (fog)(-5) + (gof)(103) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 13",
+      "B) 14",
+      "C) 15",
+      "D) 16",
+      "E) 17"
+    ],
+    "cevap": "E) 17",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) g'nin periyodu 6 olduğundan -5 + 6 · 4 = 19 ⇒ g(-5) = g(19) = 3 olur.\n2) Buradan (fog)(-5) = f(g(-5)) = f(3) olur. f'nin periyodu 5 olduğundan -22 + 5 · 5 = 3 ⇒ f(3) = f(-22) = 7 elde edilir.\n3) Şimdi (gof)(103) = g(f(103)) değerini bulalım. 103 = 5 · 20 + 3 olduğundan f(103) = f(3) = 7 olur.\n4) g(7) için 19 - 6 · 2 = 7 olduğundan g(7) = g(19) = 3 elde edilir.\n5) Sonuç: 2 · 7 + 3 = 14 + 3 = 17 olur."
+  },
+  {
+    "id": "mat_16_3d_116",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "y = f(x) bir doğrusal fonksiyondur.\n(fofof)(x) = 8x\nolduğuna göre, f(4) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 5",
+      "C) 6",
+      "D) 7",
+      "E) 8"
+    ],
+    "cevap": "E) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f doğrusal fonksiyon olduğundan f(x) = ax + b yazalım.\n2) (fof)(x) = a(ax + b) + b = a²x + ab + b ve (fofof)(x) = a(a²x + ab + b) + b = a³x + b(a² + a + 1) olur.\n3) (fofof)(x) = 8x eşitliğinden a³ = 8 ⇒ a = 2 ve b(4 + 2 + 1) = 0 ⇒ 7b = 0 ⇒ b = 0 bulunur.\n4) f(x) = 2x olduğundan f(4) = 2 · 4 = 8 bulunur."
+  },
+  {
+    "id": "mat_16_3d_117",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) = x² - 4x + 1\n(fog)(x) = x⁶ - 3\nolduğuna göre, g(2) ifadesinin alabileceği değerlerin çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -48",
+      "B) -56",
+      "C) -60",
+      "D) -64",
+      "E) -72"
+    ],
+    "cevap": "C) -60",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x = 2 için (fog)(2) = f(g(2)) = 2⁶ - 3 = 64 - 3 = 61 olur.\n2) f(x) = x² - 4x + 1 olduğundan f(g(2)) = (g(2))² - 4 · g(2) + 1 = 61 yazılır.\n3) g(2) = t dersek t² - 4t - 60 = 0 denklemi elde edilir.\n4) Δ = (-4)² - 4 · 1 · (-60) = 256 > 0 olduğundan iki gerçek kök vardır (t₁ = 10, t₂ = -6). Kökler çarpımı c/a = -60 olur."
+  },
+  {
+    "id": "mat_16_3d_118",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Tanım kümesi doğal sayılar olan f ve g fonksiyonları\nf(m) = 2m + 3\ng(m) = 3m + 2\nbiçiminde tanımlanıyor.\nBuna göre,\nI. (fof)(m) fonksiyonunun görüntü kümesinin en küçük elemanı 9'dur.\nII. (gog)(m) fonksiyonunun görüntü kümesinin en küçük elemanı 8'dir.\nIII. (fogof)(m) fonksiyonunun görüntü kümesinde rakam yoktur.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanım kümesi doğal sayılar (0, 1, 2, ...) ve f, g artan fonksiyonlar olduğundan bileşkeler en küçük değerlerini m = 0 için alır.\n2) I. (fof)(m) = 2(2m + 3) + 3 = 4m + 9. m = 0 için en küçük değer 9'dur. (Doğru)\n3) II. (gog)(m) = 3(3m + 2) + 2 = 9m + 8. m = 0 için en küçük değer 8'dir. (Doğru)\n4) III. (fogof)(m) = f(3(2m + 3) + 2) = f(6m + 11) = 2(6m + 11) + 3 = 12m + 25. En küçük değer m = 0 için 25 olduğundan görüntü kümesinde rakam (0–9) yoktur. (Doğru)\n5) Tüm öncüller doğrudur."
+  },
+  {
+    "id": "mat_16_3d_119",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "Sayma sayılar kümesinde f ve g fonksiyonları\nf(x) = \"x sayısının pozitif bölen sayısıdır.\"\ng(x) = \"x sayısının asal bölenlerinin toplamıdır.\"\nolarak tanımlanıyor.\nBuna göre, (g∘f)(2⁴ · 3² · 5) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 8",
+      "B) 9",
+      "C) 10",
+      "D) 11",
+      "E) 12"
+    ],
+    "cevap": "C) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (g∘f)(x) = g(f(x)) demektir. Önce f(2⁴ · 3² · 5) değerini bulalım.\n2) Asal çarpanlarına ayrılmış bir sayının pozitif bölen sayısı, üslerin 1 artırılıp çarpılmasıyla bulunur: f(2⁴ · 3² · 5) = (4 + 1) · (2 + 1) · (1 + 1) = 5 · 3 · 2 = 30.\n3) Şimdi g(30) değerini hesaplayalım. 30 = 2 · 3 · 5 olduğundan asal bölenleri 2, 3 ve 5'tir.\n4) Asal bölenlerin toplamı: g(30) = 2 + 3 + 5 = 10 bulunur."
+  },
+  {
+    "id": "mat_16_3d_120",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "Gerçek sayılar kümesinde tanımlı\nf(x) = 4x + 3\nfonksiyonu için\n(f∘f)(a) = 63\nolduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (f∘f)(a) = f(f(a)) = 63 verilmiştir.\n2) f(a) = 4a + 3 olduğundan, f(4a + 3) = 4(4a + 3) + 3 = 16a + 12 + 3 = 16a + 15 olur.\n3) 16a + 15 = 63 eşitliğinden 16a = 48 ve a = 3 bulunur."
+  },
+  {
+    "id": "mat_16_3d_121",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(x) = { x + 1 , x < 2 ise ; x , x ≥ 2 ise }\ng(x) = { √(-x) , x < 0 ise ; 4 , x ≥ 0 ise }\nolduğuna göre,\nI. (f + g)(2) = 6\nII. (f∘g)(-9) = 3\nIII. (f · g)(1) = 12\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. öncül: (f + g)(2) = f(2) + g(2). x = 2 ≥ 2 olduğu için f(2) = 2, x = 2 ≥ 0 olduğu için g(2) = 4'tür. Toplam 2 + 4 = 6 olduğundan I doğrudur.\n2) II. öncül: (f∘g)(-9) = f(g(-9)). x = -9 < 0 olduğu için g(-9) = √(-(-9)) = √9 = 3'tür. f(3) için 3 ≥ 2 olduğundan f(3) = 3 olur. II doğrudur.\n3) III. öncül: (f · g)(1) = f(1) · g(1). x = 1 < 2 olduğu için f(1) = 1 + 1 = 2, x = 1 ≥ 0 olduğu için g(1) = 4'tür. Çarpım 2 · 4 = 8 ≠ 12 olduğundan III yanlıştır.\n4) Doğru cevap I ve II'dir."
+  },
+  {
+    "id": "mat_16_3d_122",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f: {(5, 1), (1, 2), (2, 3), (3, 4), (4, 5)}\ng: {(5, 4), (1, 2), (2, 5), (3, 1), (4, 3)}\nfonksiyonları veriliyor.\nBuna göre,\n(f∘g)(x) = x\neşitliğini sağlayan kaç farklı x değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 4",
+      "C) 3",
+      "D) 2",
+      "E) 1"
+    ],
+    "cevap": "D) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanım kümesindeki tüm elemanlar (1, 2, 3, 4, 5) için f(g(x)) = x eşitliğini kontrol edelim:\n2) x = 1 için: g(1) = 2 → f(2) = 3 ≠ 1\n3) x = 2 için: g(2) = 5 → f(5) = 1 ≠ 2\n4) x = 3 için: g(3) = 1 → f(1) = 2 ≠ 3\n5) x = 4 için: g(4) = 3 → f(3) = 4 (sağlar)\n6) x = 5 için: g(5) = 4 → f(4) = 5 (sağlar)\n7) Eşitliği sağlayan 2 farklı x değeri (4 ve 5) vardır."
+  },
+  {
+    "id": "mat_16_3d_123",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "A = {1, 2, 3, 4} olmak üzere A dan A ya tanımlı f ve g⁻¹ fonksiyonları\nf: {(1, 2), (2, 4), (3, 3), (4, 1)}\ng⁻¹: {(1, 3), (2, 1), (3, 2), (4, 4)}\nolduğuna göre, (f∘g⁻¹)⁻¹ bileşke fonksiyonu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) {(1, 3), (2, 4), (3, 1), (4, 3)}",
+      "B) {(2, 3), (1, 4), (3, 2), (4, 1)}",
+      "C) {(1, 3), (2, 4), (3, 1), (4, 2)}",
+      "D) {(1, 2), (2, 3), (3, 4), (4, 1)}",
+      "E) {(3, 1), (2, 2), (4, 3), (1, 4)}"
+    ],
+    "cevap": "E) {(3, 1), (2, 2), (4, 3), (1, 4)}",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bileşkenin tersi kuralına göre (f∘g⁻¹)⁻¹ = (g⁻¹)⁻¹∘f⁻¹ = g∘f⁻¹ olur.\n2) Verilen kümelerin elemanlarını yer değiştirerek f⁻¹ ve g fonksiyonlarını yazalım:\n   f⁻¹ = {(2, 1), (4, 2), (3, 3), (1, 4)}\n   g = {(3, 1), (1, 2), (2, 3), (4, 4)}\n3) Şimdi her eleman için (g∘f⁻¹)(x) = g(f⁻¹(x)) değerlerini bulalım:\n   • (g∘f⁻¹)(1) = g(f⁻¹(1)) = g(4) = 4 → (1, 4)\n   • (g∘f⁻¹)(2) = g(f⁻¹(2)) = g(1) = 2 → (2, 2)\n   • (g∘f⁻¹)(3) = g(f⁻¹(3)) = g(3) = 1 → (3, 1)\n   • (g∘f⁻¹)(4) = g(f⁻¹(4)) = g(2) = 3 → (4, 3)\n4) Elde edilen küme {(3, 1), (2, 2), (4, 3), (1, 4)} olur."
+  },
+  {
+    "id": "mat_16_3d_124",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "Tam sayılar kümesinden gerçek sayılar kümesine tanımlı\nf fonksiyonu, Her bir pozitif tam sayıyı kendisinin toplamsal tersinin iki fazlasına dönüştürmektedir.\ng fonksiyonu, Her bir pozitif tam sayıyı kendisinin çarpımsal tersinin iki eksiğine dönüştürmektedir.\nBuna göre, (f∘g)(x) fonksiyonu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (3x + 1)/2",
+      "B) (4x - 1)/2",
+      "C) (5x - 2)/(3x + 1)",
+      "D) (4x - 1)/x",
+      "E) (3x + 4)/(x - 2)"
+    ],
+    "cevap": "D) (4x - 1)/x",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x sayısının toplamsal tersi -x olduğundan f(x) = -x + 2 olur.\n2) x sayısının çarpımsal tersi 1/x olduğundan g(x) = (1/x) - 2 olur.\n3) (f∘g)(x) = f(g(x)) = -((1/x) - 2) + 2 = -(1/x) + 2 + 2 = 4 - (1/x) = (4x - 1)/x bulunur."
+  },
+  {
+    "id": "mat_16_3d_125",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "Tam sayılar kümesinde tanımlı olan f fonksiyonu,\nf(x) = { 2 , x çift sayı ; 4 , x tek sayı }\nbiçiminde tanımlanıyor.\na, b ve c tam sayılar olmak üzere,\na · b · c\nçarpımı tek sayı olduğuna göre,\nf(a + b) · f(a) + f(a · b + c)\nifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 18",
+      "C) 12",
+      "D) 10",
+      "E) 6"
+    ],
+    "cevap": "D) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a · b · c çarpımı tek tam sayı olduğuna göre a, b ve c sayılarının üçü de tek tam sayıdır.\n2) a + b = tek + tek = çift sayı olduğundan f(a + b) = 2 olur.\n3) a tek sayı olduğundan f(a) = 4 olur.\n4) a · b + c = (tek · tek) + tek = tek + tek = çift sayı olduğundan f(a · b + c) = 2 olur.\n5) İfadenin değeri: 2 · 4 + 2 = 8 + 2 = 10 bulunur."
+  },
+  {
+    "id": "mat_16_3d_126",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "y = f(x) bir fonksiyon olmak üzere\n(x - 2) · (y + 2) = 12\nolarak veriliyor.\nBuna göre, f⁻¹(4) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f⁻¹(4) = k olsun. Bu durumda f(k) = 4 olur, yani x = k iken y = 4'tür.\n2) Verilen denklemde x yerine k ve y yerine 4 yazalım:\n   (k - 2) · (4 + 2) = 12\n3) (k - 2) · 6 = 12 → k - 2 = 2 → k = 4 bulunur."
+  },
+  {
+    "id": "mat_16_3d_127",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f: ℝ - {4} → ℝ - {3}\nf(x) - m = (2f(x) + x) / (x - 2)\nifadesi fonksiyon olduğuna göre, (f∘f)(2) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3",
+      "B) 5/2",
+      "C) 2",
+      "D) 8/5",
+      "E) 7/5"
+    ],
+    "cevap": "E) 7/5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitlikte içler dışlar çarpımı yaparak f(x)'i yalnız bırakalım:\n   f(x)(x - 2) - m(x - 2) = 2f(x) + x\n   f(x)(x - 4) = (m + 1)x - 2m\n   f(x) = ((m + 1)x - 2m) / (x - 4)\n2) f fonksiyonunun değer kümesi ℝ - {3} olduğundan ters fonksiyonun tanım kümesinde 3 olmamalıdır (f⁻¹(x)'in paydasını 0 yapan değer 3'tür). (ax + b)/(cx + d) biçimindeki fonksiyonda değer kümesinden çıkarılan eleman a/c oranına eşittir.\n3) Buradan (m + 1)/1 = 3 → m = 2 bulunur.\n4) m = 2 yazılırsa f(x) = (3x - 4)/(x - 4) olur.\n5) f(2) = (3·2 - 4)/(2 - 4) = 2/(-2) = -1.\n6) (f∘f)(2) = f(f(2)) = f(-1) = (3·(-1) - 4)/(-1 - 4) = -7/(-5) = 7/5 bulunur."
+  },
+  {
+    "id": "mat_16_3d_128",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "(f∘g)(x) = 2g(x) + 3\n(g∘h)(x) = h(x) + 2\nolduğuna göre, (f∘g)(3) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 13",
+      "B) 12",
+      "C) 11",
+      "D) 10",
+      "E) 9"
+    ],
+    "cevap": "A) 13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(g(x)) = 2g(x) + 3 eşitliğinde g(x) yerine u yazarsak f(u) = 2u + 3 elde edilir.\n2) g(h(x)) = h(x) + 2 eşitliğinde h(x) yerine u yazarsak g(u) = u + 2 elde edilir.\n3) (f∘g)(3) = f(g(3)) değerini bulmak için önce g(3) = 3 + 2 = 5 hesaplanır.\n4) Ardından f(5) = 2 · 5 + 3 = 13 bulunur."
+  },
+  {
+    "id": "mat_16_3d_129",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) = (4x + 3) / (5x - 4)\nolduğuna göre,\n(f∘f∘f∘...∘f)(1) (27 tane f)\nifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 7",
+      "C) 5",
+      "D) 3",
+      "E) 1"
+    ],
+    "cevap": "B) 7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(x) = (4x + 3)/(5x - 4) fonksiyonunun tersini alalım: paydaki x'in katsayısı ile paydadaki sabit terim işaret değiştirerek yer değiştiğinde f⁻¹(x) = (4x + 3)/(5x - 4) = f(x) olur.\n2) f = f⁻¹ olduğundan (f∘f)(x) = x (birim fonksiyon) olur. Yani her 2 tane f birbirini götürür.\n3) 27 tek sayı olduğundan 26 tane f birim fonksiyon verir ve geriye 1 tane f kalır: (f∘f∘...∘f)(1) = f(1).\n4) f(1) = (4·1 + 3)/(5·1 - 4) = 7/1 = 7 bulunur."
+  },
+  {
+    "id": "mat_16_3d_130",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "(f∘g)(x) = x³ + 1\n(g⁻¹∘h)(x) = x + 2\nolduğuna göre, (f∘h)⁻¹(65) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) g⁻¹(h(x)) = x + 2 eşitliğinin her iki yanına soldan g fonksiyonunu uygularsak h(x) = g(x + 2) elde edilir.\n2) (f∘h)(x) = f(h(x)) = f(g(x + 2)) = (f∘g)(x + 2) olur.\n3) (f∘g)(x) = x³ + 1 olduğundan, x yerine x + 2 yazarsak (f∘h)(x) = (x + 2)³ + 1 bulunur.\n4) (f∘h)⁻¹(65) = k ise (f∘h)(k) = 65 olmalıdır: (k + 2)³ + 1 = 65 → (k + 2)³ = 64 → k + 2 = 4 → k = 2 bulunur."
+  },
+  {
+    "id": "mat_16_3d_131",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) = { x + 8 , x < 8 ise ; 2x + 4 , x ≥ 8 ise }\nfonksiyonu veriliyor.\n(f∘f∘f)(m) = 56\nolduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(f(f(m))) = 56 eşitliğinde f(u) = 56 diyelim:\n   • u < 8 ise u + 8 = 56 → u = 48 (48 < 8 olmadığı için geçersiz).\n   • u ≥ 8 ise 2u + 4 = 56 → 2u = 52 → u = 26 (26 ≥ 8 olduğundan geçerli).\n   Yani f(f(m)) = 26 olur.\n2) Şimdi f(v) = 26 diyelim:\n   • v < 8 ise v + 8 = 26 → v = 18 (geçersiz).\n   • v ≥ 8 ise 2v + 4 = 26 → 2v = 22 → v = 11 (11 ≥ 8 olduğundan geçerli).\n   Yani f(m) = 11 olur.\n3) Son olarak f(m) = 11 için:\n   • m < 8 ise m + 8 = 11 → m = 3 (3 < 8 olduğundan geçerli).\n   • m ≥ 8 ise 2m + 4 = 11 → m = 3,5 (3,5 ≥ 8 olmadığı için geçersiz).\n4) Dolayısıyla m = 3 bulunur."
+  },
+  {
+    "id": "mat_16_3d_132",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "Gerçek sayılarda tanımlı f fonksiyonu\n• x tam sayı ise x,\n• x tam sayı değilse x'in tam kısmı olarak tanımlanıyor.\ng(x) = 1/x + x/10\nolduğuna göre,\n(f∘g)(10) + (f∘g)(20)\ntoplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) g(10) = 1/10 + 10/10 = 0,1 + 1 = 1,1 olur.\n2) 1,1 tam sayı olmadığından f(1,1) = 1,1 sayısının tam kısmı = 1'dir. Böylece (f∘g)(10) = 1 olur.\n3) g(20) = 1/20 + 20/10 = 0,05 + 2 = 2,05 olur.\n4) 2,05 tam sayı olmadığından f(2,05) = 2,05 sayısının tam kısmı = 2'dir. Böylece (f∘g)(20) = 2 olur.\n5) Toplam: 1 + 2 = 3 bulunur."
+  },
+  {
+    "id": "mat_16_3d_133",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) ve g(x) birer fonksiyondur.\n(f⁻¹∘g)⁻¹(x) = 2x + 3\nf(x) = 3x - 4\nolduğuna göre, g(5) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -2",
+      "B) -1",
+      "C) 1",
+      "D) 2",
+      "E) 3"
+    ],
+    "cevap": "B) -1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bileşkenin tersi kuralıyla (f⁻¹∘g)⁻¹(x) = (g⁻¹∘f)(x) = g⁻¹(f(x)) = 2x + 3 olur.\n2) Ters fonksiyon tanımına göre g⁻¹(f(x)) = 2x + 3 ise g(2x + 3) = f(x) olur.\n3) f(x) = 3x - 4 olduğundan g(2x + 3) = 3x - 4 elde edilir.\n4) g(5) değerini bulmak için 2x + 3 = 5 → 2x = 2 → x = 1 yazalım:\n   g(5) = 3·1 - 4 = -1 bulunur."
+  },
+  {
+    "id": "mat_16_3d_134",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(x) = |x - 4| + x fonksiyonunun parçalı fonksiyona dönüştürülmüş hâli aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) x < 4 için x - 4; x ≥ 4 için 4",
+      "B) x ≥ 4 için 2x - 4; x < 4 için -4",
+      "C) x < 4 için 2x; x ≥ 4 için -4",
+      "D) x ≥ 4 için 2x - 4; x < 4 için 4",
+      "E) x ≤ 4 için x - 8; x ≥ 4 için 4"
+    ],
+    "cevap": "D) x ≥ 4 için 2x - 4; x < 4 için 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mutlak değerin içindeki ifadeyi sıfır yapan kritik nokta x - 4 = 0 ⇒ x = 4'tür.\n2) x ≥ 4 iken x - 4 ≥ 0 olduğundan |x - 4| = x - 4 olarak çıkar ve f(x) = (x - 4) + x = 2x - 4 olur.\n3) x < 4 iken x - 4 < 0 olduğundan |x - 4| = -(x - 4) = 4 - x olarak çıkar ve f(x) = (4 - x) + x = 4 olur.\n4) Dolayısıyla parçalı fonksiyon x ≥ 4 için 2x - 4; x < 4 için 4 şeklinde yazılır."
+  },
+  {
+    "id": "mat_16_3d_135",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "y = f(x) fonksiyonunun grafiği A(2, 5) noktasından, y = g(x) fonksiyonunun grafiği B(3, 8) noktasından, y = h(x) fonksiyonunun grafiği C(1, a) noktasından geçmektedir.\n\nh(x) = f(x + 1) · x + g(2x + 1) + x\n\nolduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 13",
+      "B) 14",
+      "C) 15",
+      "D) 16",
+      "E) 17"
+    ],
+    "cevap": "B) 14",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Noktaların grafik üzerinde olması fonksiyon değerlerini verir: f(2) = 5, g(3) = 8 ve h(1) = a.\n2) h(x) = f(x + 1) · x + g(2x + 1) + x eşitliğinde x = 1 yazalım.\n3) h(1) = f(1 + 1) · 1 + g(2 · 1 + 1) + 1 = f(2) · 1 + g(3) + 1 olur.\n4) Bilinen değerleri yerine koyarsak a = 5 · 1 + 8 + 1 = 14 bulunur."
+  },
+  {
+    "id": "mat_16_3d_136",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) =\n  4 - 2x, x < 1 ise\n  2, 1 ≤ x < 3 ise\n  2x - 4, x ≥ 3 ise\nfonksiyonu ve y = 4 doğrusu arasında kalan kapalı bölgenin alanı kaç br² dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 8",
+      "C) 10",
+      "D) 12",
+      "E) 15"
+    ],
+    "cevap": "A) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) y = 4 doğrusu ile f(x) fonksiyonunun kesişim noktalarını bulalım:\n   - x < 1 için 4 - 2x = 4 ⇒ x = 0 bulunur. Bu noktada (0, 4) köşesi oluşur. x = 1 sınırında f(1⁻) = 4 - 2(1) = 2 olur.\n   - 1 ≤ x < 3 aralığında fonksiyon y = 2 sabit doğrusudur; (1, 2) ile (3, 2) noktaları arası yatay bir kenardır.\n   - x ≥ 3 için 2x - 4 = 4 ⇒ x = 4 bulunur. Bu noktada (4, 4) köşesi oluşur. x = 3 sınırında f(3) = 2(3) - 4 = 2 olur.\n2) Kapalı bölge; köşeleri (0, 4), (1, 2), (3, 2) ve (4, 4) olan bir yamuktur.\n3) Üst taban uzunluğu (y = 4 üzerinde): 4 - 0 = 4 br.\n   Alt taban uzunluğu (y = 2 üzerinde): 3 - 1 = 2 br.\n   Yükseklik (y = 2 ile y = 4 arası): 4 - 2 = 2 br.\n4) Yamuğun alanı = ((4 + 2) ÷ 2) × 2 = 6 br² bulunur."
+  },
+  {
+    "id": "mat_16_3d_137",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f: ℝ → ℝ\nf(x) = ||x - 3| - m|\nfonksiyonu x eksenini -1 noktasında kesiyor.\nBuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir fonksiyonun x eksenini kestiği noktada değeri 0 olur. Fonksiyon x eksenini -1 noktasında kestiği için f(-1) = 0 olmalıdır.\n2) Verilen fonksiyonda x yerine -1 yazalım:\n   f(-1) = ||-1 - 3| - m| = 0\n   ||-4| - m| = 0\n3) |-4| = 4 olduğundan ifade |4 - m| = 0 şeklini alır.\n4) Mutlak değeri 0 olan tek sayı 0 olduğu için 4 - m = 0 ve buradan m = 4 bulunur."
+  },
+  {
+    "id": "mat_16_3d_138",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(x) = |x - 2| - |x|\nolduğuna göre, f(3) - f(-2) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -4",
+      "B) -3",
+      "C) 0",
+      "D) 2",
+      "E) 4"
+    ],
+    "cevap": "A) -4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(3) değerini bulmak için x = 3 yazarız: f(3) = |3 - 2| - |3| = |1| - 3 = 1 - 3 = -2.\n2) f(-2) değerini bulmak için x = -2 yazarız: f(-2) = |-2 - 2| - |-2| = |-4| - 2 = 4 - 2 = 2.\n3) İstenen farkı hesaplarız: f(3) - f(-2) = -2 - 2 = -4."
+  },
+  {
+    "id": "mat_16_3d_139",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "(f(3x - 2) + x) / 3 = (f(2x - 1) + 3x) / 2\nolduğuna göre, f(1) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -7",
+      "B) -6",
+      "C) -5",
+      "D) -4",
+      "E) -3"
+    ],
+    "cevap": "A) -7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Fonksiyonların içini 1 yapmak için 3x - 2 = 1 ve 2x - 1 = 1 denklemlerini inceleriz; her ikisi için de x = 1 değeri sağlar.\n2) Eşitlikte x = 1 yazarız: (f(1) + 1) / 3 = (f(1) + 3) / 2.\n3) İçler dışlar çarpımı yaparız: 2 · (f(1) + 1) = 3 · (f(1) + 3) ⇒ 2·f(1) + 2 = 3·f(1) + 9.\n4) Buradan f(1) = 2 - 9 = -7 bulunur."
+  },
+  {
+    "id": "mat_16_3d_140",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "A = {1, 2, 3, 4} ve B = {3, 4, 5, 6, 7, 8} kümeleri verilmiştir.\nBuna göre, A'dan B'ye f(1) = 3 ve f(4) = 8 olacak biçimde kaç tane bire bir f fonksiyonu tanımlanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 12",
+      "C) 16",
+      "D) 18",
+      "E) 20"
+    ],
+    "cevap": "B) 12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(1) = 3 ve f(4) = 8 değerleri sabitlenmiştir.\n2) Fonksiyon bire bir olacağı için A kümesindeki 2 ve 3 elemanları, B kümesinde 3 ve 8 dışındaki {4, 5, 6, 7} elemanlarına eşlenmelidir.\n3) f(2) için 4 farklı seçenek vardır. f(2) seçildikten sonra bire birliği korumak için f(3) için geriye 3 farklı seçenek kalır.\n4) Toplam bire bir fonksiyon sayısı: 4 × 3 = 12 bulunur."
+  },
+  {
+    "id": "mat_16_3d_141",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) = 4√(1 - |x|)\nbağıntısı ile verilen f fonksiyonunun gerçek sayılardaki en geniş tanım kümesi A, görüntü kümesi B'dir.\nBuna göre, A ∩ B kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) [0, 1]",
+      "B) [1, 4]",
+      "C) [2, 4]",
+      "D) [0, √2]",
+      "E) [1, √2]"
+    ],
+    "cevap": "A) [0, 1]",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Karekökün içinin negatif olmaması gerekir: 1 - |x| ≥ 0 ⇒ |x| ≤ 1 ⇒ -1 ≤ x ≤ 1. Böylece en geniş tanım kümesi A = [-1, 1] olur.\n2) Tanım kümesindeki x değerleri için 0 ≤ |x| ≤ 1 olduğundan 0 ≤ 1 - |x| ≤ 1 olur.\n3) Her tarafın karekökünü alıp 4 ile çarparsak 0 ≤ 4√(1 - |x|) ≤ 4 elde edilir. Dolayısıyla görüntü kümesi B = [0, 4] olur.\n4) İki kümenin kesişimi: A ∩ B = [-1, 1] ∩ [0, 4] = [0, 1] bulunur."
+  },
+  {
+    "id": "mat_16_3d_142",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(x) = ((a - 3)x³ + (a + 1)x + 2) / (bx + 3)\nfonksiyonu sabit fonksiyondur.\nBuna göre, b kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5",
+      "E) 6"
+    ],
+    "cevap": "E) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kesirli bir ifadenin sabit fonksiyon olabilmesi için pay ve paydadaki aynı dereceli terimlerin katsayıları orantılı olmalıdır. Paydada x³ terimi bulunmadığından paydaki x³ katsayısı 0 olmalıdır: a - 3 = 0 ⇒ a = 3.\n2) a = 3 yazılırsa f(x) = (4x + 2) / (bx + 3) olur.\n3) x'li terimlerin katsayıları oranı sabit terimlerin oranına eşit olmalıdır: 4 / b = 2 / 3.\n4) İçler dışlar çarpımı ile 2b = 12 ⇒ b = 6 bulunur."
+  },
+  {
+    "id": "mat_16_3d_143",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f(x) ve g(x) birer fonksiyondur.\n(g⁻¹ o f⁻¹)(x) = 2x + 3\ng(x) = 4x - 7\nolduğuna göre, f(x) aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (2x + 1) / 3",
+      "B) (3x - 1) / 4",
+      "C) (4x - 7) / 2",
+      "D) (x + 1) / 8",
+      "E) (x - 5) / 8"
+    ],
+    "cevap": "E) (x - 5) / 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bileşke fonksiyonun tersi özelliğinden (g⁻¹ o f⁻¹)(x) = (f o g)⁻¹(x) = 2x + 3 olur.\n2) Ters fonksiyon kuralından (f o g)(2x + 3) = x yazılır. Burada 2x + 3'ün tersi olan (x - 3) / 2 yerine yazılırsa (f o g)(x) = f(g(x)) = (x - 3) / 2 bulunur.\n3) g(x) = 4x - 7 olduğundan f(4x - 7) = (x - 3) / 2 eşitliği elde edilir.\n4) f(x)'i bulmak için x yerine (4x - 7)'nin tersi olan (x + 7) / 4 yazarız: f(x) = (((x + 7) / 4) - 3) / 2 = ((x - 5) / 4) / 2 = (x - 5) / 8."
+  },
+  {
+    "id": "mat_16_3d_144",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "y = f(x) tek, y = g(x) çift fonksiyondur.\nBuna göre, aşağıdakilerden hangisi daima çift fonksiyondur?",
+    "gorsel": null,
+    "siklar": [
+      "A) f³(x)",
+      "B) (f + g)(x)",
+      "C) (f · g)(x)",
+      "D) (f / g)(x)",
+      "E) (f o g)(x)"
+    ],
+    "cevap": "E) (f o g)(x)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f tek fonksiyon olduğu için f(-x) = -f(x), g çift fonksiyon olduğu için g(-x) = g(x) eşitlikleri sağlanır.\n2) Şıkları x yerine -x yazarak test ederiz:\n   - A) f³(-x) = (-f(x))³ = -f³(x) (tek)\n   - B) (f + g)(-x) = -f(x) + g(x) (ne tek ne çift olabilir)\n   - C) (f · g)(-x) = (-f(x)) · g(x) = -(f · g)(x) (tek)\n   - D) (f / g)(-x) = -f(x) / g(x) = -(f / g)(x) (tek)\n   - E) (f o g)(-x) = f(g(-x)) = f(g(x)) = (f o g)(x) (daima çift).\n3) Dolayısıyla doğru cevap (f o g)(x) olur."
+  },
+  {
+    "id": "mat_16_3d_145",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f tanımlı olduğu aralıkta bire bir ve örten bir fonksiyondur.\nf(2ˣ - 3) = (3x - m) / 2\nf⁻¹(2) = 1\nolduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f⁻¹(2) = 1 eşitliğinden f(1) = 2 bulunur.\n2) f(2ˣ - 3) ifadesinin içini 1 yapmak için 2ˣ - 3 = 1 ⇒ 2ˣ = 4 ⇒ x = 2 değerini buluruz.\n3) Verilen denklemde x = 2 yazarız: f(1) = (3·2 - m) / 2 = (6 - m) / 2.\n4) f(1) = 2 olduğundan (6 - m) / 2 = 2 ⇒ 6 - m = 4 ⇒ m = 2 bulunur."
+  },
+  {
+    "id": "mat_16_3d_146",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "A = {1, 2, 3} ve B = {2, 3, 4, 5, 6} kümeleri veriliyor.\nBuna göre, her a ∈ A için\na² + f(a) < 15\nkoşulunu sağlayan, A'dan B'ye tanımlı kaç tane f fonksiyonu vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 120",
+      "B) 112",
+      "C) 100",
+      "D) 96",
+      "E) 84"
+    ],
+    "cevap": "C) 100",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a = 1 için: 1² + f(1) < 15 ⇒ f(1) < 14. B kümesindeki 5 elemanın tamamı bu koşulu sağlar (5 seçenek).\n2) a = 2 için: 2² + f(2) < 15 ⇒ f(2) < 11. B kümesindeki 5 elemanın tamamı bu koşulu sağlar (5 seçenek).\n3) a = 3 için: 3² + f(3) < 15 ⇒ f(3) < 6. B kümesinde 6'dan küçük elemanlar {2, 3, 4, 5} olduğundan 4 seçenek vardır.\n4) Koşulu sağlayan toplam fonksiyon sayısı: 5 × 5 × 4 = 100 bulunur."
+  },
+  {
+    "id": "mat_16_3d_147",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "ℝ gerçek sayılar kümesi üzerinde tanımlı bir f fonksiyonu\n• Her x ∈ [-12, 12] için f(x) = |x|\n• Her x ∈ ℝ için f(x) = f(x + 24)\nözelliklerini sağladığına göre, f(141) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5",
+      "E) 6"
+    ],
+    "cevap": "B) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(x) = f(x + 24) eşitliği fonksiyonun periyodunun 24 olduğunu gösterir. Yani 24'ün tam katlarını ekleyip çıkarmak sonucu değiştirmez.\n2) 141 sayısını [-12, 12] aralığına taşımak için 141'den 24 × 6 = 144 çıkarırız: f(141) = f(141 - 144) = f(-3).\n3) -3 sayısı [-12, 12] aralığında olduğu için ilk kuralı uygularız: f(-3) = |-3| = 3."
+  },
+  {
+    "id": "mat_16_3d_148",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(x) = 2x + 3 ve g(x) = (x + 1)/2 olduğuna göre, (fog)(1) + (gof)(2) toplamının sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 9",
+      "C) 8",
+      "D) 7",
+      "E) 6"
+    ],
+    "cevap": "B) 9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (fog)(1) = f(g(1)) ifadesini bulalım: g(1) = (1 + 1)/2 = 1 olur. Buradan f(1) = 2·1 + 3 = 5 bulunur.\n2) (gof)(2) = g(f(2)) ifadesini bulalım: f(2) = 2·2 + 3 = 7 olur. Buradan g(7) = (7 + 1)/2 = 4 bulunur.\n3) İki değerin toplamı 5 + 4 = 9 olur."
+  },
+  {
+    "id": "mat_16_3d_149",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(x) doğrusal fonksiyon olmak üzere,\nf(x) = (gog⁻¹)(x) + (f⁻¹of)(4)\nolduğuna göre, f(3) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 7",
+      "B) 8",
+      "C) 9",
+      "D) 10",
+      "E) 11"
+    ],
+    "cevap": "A) 7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir fonksiyonun kendisiyle tersinin bileşkesi birim fonksiyona eşittir: (gog⁻¹)(x) = x ve (f⁻¹of)(4) = 4.\n2) Verilen eşitlikte yerine yazılırsa f(x) = x + 4 elde edilir.\n3) x = 3 için f(3) = 3 + 4 = 7 bulunur."
+  },
+  {
+    "id": "mat_16_3d_150",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "g(x) = x + 1\nf(x - 1) = x + 2\nolduğuna göre, (f⁻¹og)⁻¹(2) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bileşkenin tersi alınırken sıra değişir: (f⁻¹og)⁻¹(2) = (g⁻¹o(f⁻¹)⁻¹)(2) = (g⁻¹of)(2) = g⁻¹(f(2)).\n2) f(2) değerini bulmak için f(x - 1) = x + 2 eşitliğinde x - 1 = 2 yani x = 3 yazarız: f(2) = 3 + 2 = 5.\n3) Şimdi g⁻¹(5) değerini bulalım: g(a) = 5 ise a + 1 = 5 buradan a = 4 olur. Yani g⁻¹(5) = 4 bulunur."
+  },
+  {
+    "id": "mat_16_3d_151",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f(x) = 4x - 12\ng(x) = (x - 3)³\nfonksiyonları veriliyor. Buna göre, (gof⁻¹)(x) aşağıdakilerden hangisine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "A) x³/8",
+      "B) x³/64",
+      "C) (3x + 4)³",
+      "D) (3x - 8)³",
+      "E) (x - 1)³"
+    ],
+    "cevap": "B) x³/64",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce f(x) = 4x - 12 fonksiyonunun tersini bulalım: y = 4x - 12 ise x = (y + 12)/4 olur. Dolayısıyla f⁻¹(x) = (x + 12)/4 = x/4 + 3 bulunur.\n2) (gof⁻¹)(x) = g(f⁻¹(x)) = g(x/4 + 3) olur.\n3) g(x) = (x - 3)³ kuralında yerine yazılırsa ((x/4 + 3) - 3)³ = (x/4)³ = x³/64 elde edilir."
+  },
+  {
+    "id": "mat_16_3d_152",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "(f⁻¹og)(x) = x + 1\nolduğuna göre, f(3)/g(2) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/3",
+      "B) 1/2",
+      "C) 1",
+      "D) 2",
+      "E) 3"
+    ],
+    "cevap": "C) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (f⁻¹og)(x) = f⁻¹(g(x)) = x + 1 eşitliğinin her iki tarafına soldan f fonksiyonu uygulanırsa g(x) = f(x + 1) elde edilir.\n2) x = 2 yazılırsa g(2) = f(2 + 1) = f(3) olur.\n3) Buradan f(3)/g(2) = 1 bulunur."
+  },
+  {
+    "id": "mat_16_3d_153",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "(fofofof)(x) = 16\nolduğuna göre, (fof)(2) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 4",
+      "D) 8",
+      "E) 16"
+    ],
+    "cevap": "E) 16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (fofofof)(x) = 16 bileşkesi x'ten bağımsız sabit bir sonuç verdiği için f fonksiyonu sabit fonksiyondur.\n2) f(x) = c alınırsa f(f(f(f(x)))) = c = 16 olur, yani f(x) = 16'dır.\n3) Buradan (fof)(2) = f(f(2)) = f(16) = 16 bulunur."
+  },
+  {
+    "id": "mat_16_3d_154",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "Pozitif gerçek sayılar kümesi üzerinde tanımlı f ve g fonksiyonları için,\n(fog)(x) = f(x) · g(x)\nf(x) = 3x + 1\nolduğuna göre, g(3) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/8",
+      "B) 1/7",
+      "C) 1/6",
+      "D) 1/5",
+      "E) 1/4"
+    ],
+    "cevap": "B) 1/7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (fog)(x) = f(g(x)) = 3·g(x) + 1 olur.\n2) Verilen eşitlikte yerine yazılırsa 3·g(x) + 1 = (3x + 1)·g(x) elde edilir.\n3) x = 3 yazılırsa 3·g(3) + 1 = (3·3 + 1)·g(3) ⇒ 3·g(3) + 1 = 10·g(3) ⇒ 7·g(3) = 1 ⇒ g(3) = 1/7 bulunur."
+  },
+  {
+    "id": "mat_16_3d_155",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f bire bir ve örten fonksiyondur.\n2^((f⁻¹og)(x + 2)) = 4x + 8\nolduğuna göre, f(5)/g(8) oranının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/2",
+      "B) 1",
+      "C) 3/2",
+      "D) 2",
+      "E) 5/2"
+    ],
+    "cevap": "B) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) g(8) ifadesini elde etmek için x + 2 = 8 yani x = 6 yazalım.\n2) x = 6 için 2^((f⁻¹og)(8)) = 4·6 + 8 = 32 = 2⁵ olur.\n3) Üsler eşitlenirse (f⁻¹og)(8) = 5, yani f⁻¹(g(8)) = 5 bulunur. Buradan g(8) = f(5) elde edilir.\n4) Dolayısıyla f(5)/g(8) = 1 olur."
+  },
+  {
+    "id": "mat_16_3d_156",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "(gof⁻¹)(x) = 2x + 8\n(fog⁻¹oh)(x) = 3x - 2\nolduğuna göre, h(3) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 22",
+      "B) 23",
+      "C) 24",
+      "D) 25",
+      "E) 26"
+    ],
+    "cevap": "A) 22",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (gof⁻¹) fonksiyonunun tersi (gof⁻¹)⁻¹ = fog⁻¹ fonksiyonudur.\n2) (gof⁻¹)(x) = 2x + 8 olduğundan tersi (fog⁻¹)(x) = (x - 8)/2 bulunur.\n3) (fog⁻¹oh)(x) = (fog⁻¹)(h(x)) = (h(x) - 8)/2 = 3x - 2 eşitliğinde x = 3 yazılırsa (h(3) - 8)/2 = 3·3 - 2 = 7 olur.\n4) h(3) - 8 = 14 ⇒ h(3) = 22 bulunur."
+  },
+  {
+    "id": "mat_16_3d_157",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "k bir tam sayı olmak üzere,\nf(x) = { x + 3 , x = 3k ise ; 2x , x = 3k + 1 ise ; x + m , x = 3k + 2 ise }\nfonksiyonu veriliyor.\n(fof)(13) = (fofof)(3)\nolduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -15",
+      "B) -14",
+      "C) -13",
+      "D) -12",
+      "E) -11"
+    ],
+    "cevap": "B) -14",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (fof)(13) değerini hesaplayalım: 13 = 3·4 + 1 biçiminde (3k + 1) olduğundan f(13) = 2·13 = 26 olur. 26 = 3·8 + 2 biçiminde (3k + 2) olduğundan f(26) = 26 + m olur. Yani (fof)(13) = 26 + m'dir.\n2) (fofof)(3) değerini hesaplayalım: 3 = 3·1 (3k) olduğundan f(3) = 3 + 3 = 6; 6 = 3·2 (3k) olduğundan f(6) = 6 + 3 = 9; 9 = 3·3 (3k) olduğundan f(9) = 9 + 3 = 12 olur.\n3) Eşitlikten 26 + m = 12 ⇒ m = -14 bulunur."
+  },
+  {
+    "id": "mat_16_3d_158",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "Gerçek sayılarda tanımlı bire bir ve örten f fonksiyonu için\nf(1) = 3 ve (f⁻¹og)(3) = 7\nolduğuna göre,\n(gof)(x) = f(a + f(x))\nbiçiminde tanımlanan g fonksiyonu için a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (f⁻¹og)(3) = 7 ⇒ f⁻¹(g(3)) = 7 ⇒ g(3) = f(7) olur.\n2) (gof)(x) = f(a + f(x)) eşitliğinde x = 1 yazalım: g(f(1)) = f(a + f(1)).\n3) f(1) = 3 değeri yerine yazılırsa g(3) = f(a + 3) elde edilir.\n4) g(3) = f(7) olduğundan f(a + 3) = f(7) olur. f bire bir olduğu için a + 3 = 7 ⇒ a = 4 bulunur."
+  },
+  {
+    "id": "mat_16_3d_159",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f: ℝ⁺ → (-∞, 9) olmak üzere\ng(x) = 2x - 3\n(fog)(x) = x² - 4x - 66\nolduğuna göre, f⁻¹(30) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 22",
+      "B) 21",
+      "C) 20",
+      "D) 19",
+      "E) 18"
+    ],
+    "cevap": "B) 21",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f⁻¹(30) = k dersek f(k) = 30 ve f fonksiyonunun tanım kümesi ℝ⁺ olduğu için k > 0 olmalıdır.\n2) f(g(x)) = x² - 4x - 66 = 30 eşitliğini çözelim: x² - 4x - 96 = 0 ⇒ (x - 12)(x + 8) = 0 bulunur.\n3) Buradan x = 12 veya x = -8 elde edilir.\n4) x = 12 için g(12) = 2·12 - 3 = 21 ∈ ℝ⁺ olur; x = -8 için g(-8) = 2·(-8) - 3 = -19 ∉ ℝ⁺ olduğundan alınmaz.\n5) Dolayısıyla f(21) = 30, yani f⁻¹(30) = 21 bulunur."
+  },
+  {
+    "id": "mat_16_3d_160",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Kolay",
+    "soru": "f ve g bire bir ve örten fonksiyonlar olmak üzere,\n(fog)(x) = x\nf(3) = 5\nf(7) = 6\nolduğuna göre, g(6) + (gof)(3) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 11",
+      "C) 12",
+      "D) 13",
+      "E) 14"
+    ],
+    "cevap": "A) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (fog)(x) = x olduğundan f ve g birbirinin tersidir, yani g = f⁻¹ ve (gof)(x) = x olur.\n2) Buradan (gof)(3) = 3 bulunur.\n3) f(7) = 6 olduğundan g(6) = f⁻¹(6) = 7 olur.\n4) Toplam 7 + 3 = 10 bulunur."
+  },
+  {
+    "id": "mat_16_3d_161",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "(fog⁻¹)(x) = 2x - 4\n(f⁻¹og⁻¹)⁻¹(x) = x³ - 2\nolduğuna göre, (fof)(2) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 6",
+      "C) 8",
+      "D) 10",
+      "E) 12"
+    ],
+    "cevap": "C) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (f⁻¹og⁻¹)⁻¹ = (g⁻¹)⁻¹o(f⁻¹)⁻¹ = gof olduğundan (gof)(x) = x³ - 2 olur.\n2) x = 2 için (gof)(2) = 2³ - 2 = 6 ⇒ g(f(2)) = 6 ⇒ f(2) = g⁻¹(6) elde edilir.\n3) İstenen (fof)(2) = f(f(2)) = f(g⁻¹(6)) = (fog⁻¹)(6) olur.\n4) (fog⁻¹)(x) = 2x - 4 kuralında x = 6 yazılırsa (fog⁻¹)(6) = 2·6 - 4 = 8 bulunur."
+  },
+  {
+    "id": "mat_16_3d_162",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "f, g ve h bire bir ve örten, w ise birim fonksiyondur.\n(f⁻¹ogoh)(x) = w⁻¹(x)\nolduğuna göre, g fonksiyonu aşağıdakilerden hangisine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "A) (foh)(x)",
+      "B) (wof)(x)",
+      "C) (foh⁻¹)(x)",
+      "D) (h⁻¹of)(x)",
+      "E) (hof)(x)"
+    ],
+    "cevap": "C) (foh⁻¹)(x)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) w birim fonksiyon olduğu için tersi de birim fonksiyondur: w⁻¹(x) = I(x) = x.\n2) f⁻¹ogoh = I eşitliğinin her iki tarafını soldan f ile bileşkeye alırsak goh = f elde edilir.\n3) goh = f eşitliğinin her iki tarafını sağdan h⁻¹ ile bileşkeye alırsak g = foh⁻¹ olur, yani g(x) = (foh⁻¹)(x) bulunur."
+  },
+  {
+    "id": "mat_16_3d_163",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "Bire bir ve örten f ve g fonksiyonları için\n(fog)(x) + (g⁻¹of⁻¹)⁻¹(x) = g²(x) + 2·g(x)\neşitliği veriliyor. Buna göre, f(2) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (g⁻¹of⁻¹)⁻¹ = (f⁻¹)⁻¹o(g⁻¹)⁻¹ = fog olduğundan eşitliğin sol tarafı (fog)(x) + (fog)(x) = 2·f(g(x)) olur.\n2) 2·f(g(x)) = g²(x) + 2·g(x) ⇒ f(g(x)) = (g²(x) + 2·g(x))/2 elde edilir.\n3) g örten fonksiyon olduğu için g(x) = 2 değerini alan bir x vardır; g(x) = 2 yazılırsa f(2) = (2² + 2·2)/2 = 8/2 = 4 bulunur."
+  },
+  {
+    "id": "mat_16_3d_164",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "16. Fonksiyonlar",
+    "seviye": "Orta",
+    "soru": "Gerçek sayılardan gerçek sayılara tanımlı bir f(a, b) fonksiyonu,\n\"2x + 3y - 24 = 0 doğrusu, x ekseni, x = a ve x = b doğruları arasında kalan kapalı bölgenin alanı\"\nolarak tanımlanıyor.\nBuna göre, f(6, 12) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 8",
+      "B) 10",
+      "C) 12",
+      "D) 15",
+      "E) 16"
+    ],
+    "cevap": "C) 12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(6, 12) değerini bulmak için 2x + 3y - 24 = 0 doğrusu, x ekseni (y = 0), x = 6 ve x = 12 doğruları arasında kalan kapalı bölgenin alanını hesaplamalıyız.\n2) Doğru denkleminde y'yi yalnız bırakalım: 3y = 24 - 2x ⇒ y = (24 - 2x) ÷ 3.\n3) x = 6 için y = (24 - 2·6) ÷ 3 = 12 ÷ 3 = 4 bulunur.\n4) x = 12 için y = (24 - 2·12) ÷ 3 = 0 bulunur; yani doğru x eksenini x = 12 noktasında keser.\n5) Oluşan kapalı bölge, köşeleri (6, 0), (12, 0) ve (6, 4) olan bir dik üçgendir.\n6) Dik üçgenin taban uzunluğu 12 - 6 = 6 birim, yüksekliği ise 4 birimdir.\n7) Alan = (6 × 4) ÷ 2 = 12 birimkare olur. Doğru cevap C şıkkıdır."
+  }
+]

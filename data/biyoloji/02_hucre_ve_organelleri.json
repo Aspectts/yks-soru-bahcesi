@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "bio_u2_dr_k01",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Hücre zarı tüm canlı hücrelerin ortak yapısıdır.\nBuna göre hücre zarı ile ilgili;\nI. Seçici geçirgen olma,\nII. Tam geçirgen olma,\nIII. Taşıdığı glikoproteinlerden dolayı antijen/kimlik özelliği gösterme\nözelliklerinden hangileri SÖYLENEMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "aciklama": "🧬 Biyolog Notu:\n• Hücre zarı canlıdır, esnektir ve SEÇİCİ GEÇİRGEN (yarı geçirgen) özelliğe sahiptir. Her maddenin kafasına göre geçmesine izin vermez.\n• TAM GEÇİRGEN olma özelliği hücre çeperine (hücre duvarına) aittir!\n• Zarın dış yüzeyindeki glikoprotein ve glikolipitler hücreye özgüllük, kimlik ve antijen özelliği kazandırır."
+  },
+  {
+    "id": "bio_u2_dr_k02",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki hücresel yapılardan hangisi zarsızdır ve protein sentezinden sorumludur?",
+    "gorsel": null,
+    "siklar": [
+      "Ribozom",
+      "Mitokondri",
+      "Kloroplast",
+      "Golgi cisimciği",
+      "Lizozom"
+    ],
+    "cevap": "Ribozom",
+    "aciklama": "🧬 Sıfırdan Adım Adım Biyoloji:\n• Ribozom rRNA ve proteinden oluşur (nükleoprotein yapılıdır) ve ZARSIZ bir organeldir.\n• Görevi amino asitleri peptit bağlarıyla bağlayarak protein sentezlemektir.\n• Bakterilerden insanlara kadar istisnasız TÜM canlı hücrelerde ortak bulunur."
+  },
+  {
+    "id": "bio_u2_dr_k03",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Hücre zarının yapısında en fazla bulunan ve akıcı mozaik zar modeline göre çift katlı tabaka oluşturan temel organik bileşik aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Fosfolipit",
+      "Trigliserit",
+      "Glikojen",
+      "Kolesterol",
+      "Nükleik asit"
+    ],
+    "cevap": "Fosfolipit",
+    "aciklama": "🧬 Biyolog Notu:\nHücre zarı çift katlı FOSFOLİPİT tabakasından oluşur. Fosfat başlı kısmı hidrofilik (suyu seven), yağ asidi kuyrukları ise hidrofobik (sudan kaçan) özelliktedir. Yağ kuyrukları birbirine dönük durarak zarı oluşturur."
+  },
+  {
+    "id": "bio_u2_dr_k04",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Bir bitki hücresi saf su (hipotonik ortam) içerisine bırakıldığında hücrede meydana gelen değişim için hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Hücre su alarak şişer ve turgor basıncı artar",
+      "Hücre su kaybederek büzülür (plazmoliz)",
+      "Hücre aşırı su alıp patlar (hemoliz)",
+      "Osmotik basınç yükselir",
+      "Emme kuvveti maksimum seviyeye çıkar"
+    ],
+    "cevap": "Hücre su alarak şişer ve turgor basıncı artar",
+    "aciklama": "🧬 Sıfırdan Biyoloji Mantığı:\nHipotonik (az yoğun / saf su) ortamda hücre osmozla su alır. İçindeki su arttıkça zara yapılan iç basınç yani TURGOR BASINCI artar. Bitkilerde selüloz çeper olduğu için çeper patlamayı engeller; asla hemoliz olmazlar (Hemoliz çepersiz hayvan hücrelerinde görülür)."
+  },
+  {
+    "id": "bio_u2_dr_k05",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Bir hayvan hücresinin aşırı hipotonik (saf su) bir ortama konulduğunda su alarak şişmesi ve bir süre sonra patlaması olayına ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "Hemoliz",
+      "Plazmoliz",
+      "Deplazmoliz",
+      "Turgor",
+      "Krenasyon"
+    ],
+    "cevap": "Hemoliz",
+    "aciklama": "🧬 Biyolog Notu:\nHayvan hücrelerinin dış kısmında hücre çeperi (duvarı) bulunmaz. Saf suya bırakıldıklarında içeri kontrolsüz su girer ve zar basınca dayanamayarak patlar. Bu olaya HEMOLİZ denir."
+  },
+  {
+    "id": "bio_u2_dr_k06",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Ribozom faaliyeti azalan bir hücrede aşağıdaki durumlardan hangisi GERÇEKLEŞMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "Amino asit üretiminde azalma",
+      "Enzim sentezinde azalma",
+      "Antikor üretiminde azalma",
+      "Protein sentezinde azalma",
+      "Hormon (protein yapılı) üretiminde azalma"
+    ],
+    "cevap": "Amino asit üretiminde azalma",
+    "aciklama": "⭐ ÖSYM'nin En Sevdiği Ters Köşe:\nRibozom amino asit ÜRETMEZ! Ribozom var olan amino asitleri TÜKETEREK protein sentezler. Ribozom faaliyeti azalırsa amino asit tüketimi azalır, hatta hücrede serbest amino asitler birikebilir."
+  },
+  {
+    "id": "bio_u2_dr_k07",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Hücre içinde işlevini yitirmiş yaşlı organellerin veya hücre içi yabancı maddelerin parçalanarak yok edilmesine ne ad verilir ve bu görevi hangi organel üstlenir?",
+    "gorsel": null,
+    "siklar": [
+      "Otofaji - Lizozom",
+      "Otoliz - Ribozom",
+      "Fagositoz - Mitokondri",
+      "Deplasman - Golgi",
+      "Pinostoz - Sentrozom"
+    ],
+    "cevap": "Otofaji - Lizozom",
+    "aciklama": "🧬 Biyolog Notu:\n• Lizozom hidrolitik (sindirim) enzimleri taşır.\n• Hücrenin kendi yıpranmış organellerini parçalamasına 'otofaji' (kendini yeme) denir ve bunu Lizozom yapar.\n• Canlının ölümü sonrası lizozomun patlayıp tüm hücreyi eritmesine ise 'otoliz' denir."
+  },
+  {
+    "id": "bio_u2_dr_k08",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Patates yumruları güneşte bırakıldığında kabuklarının yeşil renk almaya başladığı gözlemlenmiştir. Bu durum hangi plastidin neye dönüştüğünü kanıtlar?",
+    "gorsel": null,
+    "siklar": [
+      "Lökoplastın kloroplasta dönüşmesi",
+      "Kloroplastın kromoplasta dönüşmesi",
+      "Kromoplastın lökoplasta dönüşmesi",
+      "Kloroplastın lökoplasta dönüşmesi",
+      "Lökoplastın kromoplasta dönüşmesi"
+    ],
+    "cevap": "Lökoplastın kloroplasta dönüşmesi",
+    "aciklama": "🧬 Günlük Hayattan Biyoloji:\nPatateste nişasta depolayan renksiz plastit LÖKOPLAST'tır. Işık aldığında lökoplastlar klorofil sentezleyerek KLOROPLAST'a dönüşür ve patates yeşillenir."
+  },
+  {
+    "id": "bio_u2_dr_k09",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Gelişmiş bitki hücrelerinde aşağıdaki organellerden hangisinin bulunması BEKLENMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "Sentrozom",
+      "Kloroplast",
+      "Mitokondri",
+      "Golgi aygıtı",
+      "Endoplazmik retikulum"
+    ],
+    "cevap": "Sentrozom",
+    "aciklama": "🧬 Biyolog Notu & Sık Yapılan Hata:\nGelişmiş bitki hücrelerinde SENTROZOM ve LİZOZOM bulunmaz! İğ ipliklerini sentrozom yerine sitoplazmik mikrotübül organize edici bölgeler oluşturur."
+  },
+  {
+    "id": "bio_u2_dr_k10",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki madde taşıma biçimlerinden hangisinde hücre KESİNLİKLE ATP HARCAMAZ?",
+    "gorsel": null,
+    "siklar": [
+      "Kolaylaştırılmış difüzyon",
+      "Aktif taşıma",
+      "Fagositoz",
+      "Pinositoz",
+      "Ekzositoz"
+    ],
+    "cevap": "Kolaylaştırılmış difüzyon",
+    "aciklama": "🧬 Sıfırdan Adım Adım:\n• Pasif Taşımalar (Basit Difüzyon, Kolaylaştırılmış Difüzyon, Osmoz): Moleküller çok yoğundan az yoğuna kendi kinetik enerjileriyle geçer, ASLA ATP HARCANMAZ.\n• Aktif taşıma, endositoz ve ekzositozda ise MUTLAKA ATP harcanır."
+  },
+  {
+    "id": "bio_u2_dr_k11",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Büyük katı moleküllerin yalancı ayaklar oluşturularak hücre içine koful şeklinde alınması olayına ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "Fagositoz",
+      "Pinositoz",
+      "Ekzositoz",
+      "Aktif taşıma",
+      "Kolaylaştırılmış difüzyon"
+    ],
+    "cevap": "Fagositoz",
+    "aciklama": "🧬 Biyolog Notu:\nZardan geçemeyen büyük moleküllerin içeri alınması Endositozdur. Katı maddeler yalancı ayakla alınıyorsa FAGOSİTOZ (hücre yemesi), sıvı maddeler cep oluşturularak alınıyorsa PİNOSİTOZ (hücre içmesi) denir."
+  },
+  {
+    "id": "bio_u2_dr_k12",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Hücrede salgılama, paketleme ve glikoprotein/glikolipit üretiminden sorumlu, üst üste dizilmiş yassı keseciklerden oluşan organel hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Golgi cisimciği",
+      "Lizozom",
+      "Sentrozom",
+      "Ribozom",
+      "Peroksizom"
+    ],
+    "cevap": "Golgi cisimciği",
+    "aciklama": "🧬 Biyolog Notu:\nGolgi cisimciği (aygıtı) hücrenin kargo ve paketleme merkezidir. Gözyaşı, tükürük, mukus gibi salgıları üretir; proteinlere şeker ekleyerek glikoprotein sentezler."
+  },
+  {
+    "id": "bio_u2_dr_k13",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Oksijenli solunum yaparak hücrenin ihtiyaç duyduğu ATP'nin büyük kısmını üreten ve çift katlı zara sahip olan organel hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Mitokondri",
+      "Ribozom",
+      "Lizozom",
+      "Sentrozom",
+      "Koful"
+    ],
+    "cevap": "Mitokondri",
+    "aciklama": "🧬 Biyolog Notu:\nMitokondri hücrenin enerji santralidir. Oksijenli solunum ile glikoz ve yağ asitlerini yıkarak ATP üretir. Kendine ait DNA'sı, RNA'sı ve ribozomları vardır."
+  },
+  {
+    "id": "bio_u2_dr_k14",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Ökaryot bir hücrenin kalıtım ve yönetim merkezi olan yapı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Çekirdek (Nükleus)",
+      "Mitokondri",
+      "Sentrozom",
+      "Golgi",
+      "Lizozom"
+    ],
+    "cevap": "Çekirdek (Nükleus)",
+    "aciklama": "🧬 Sıfırdan Adım Adım:\nÇekirdek hücrenin beynidir. DNA'yı korur, hücre bölünmesini ve metabolik olayları yönetir. Prokaryot canlılarda (bakterilerde) çekirdek bulunmaz, DNA sitoplazmada dağınık durur."
+  },
+  {
+    "id": "bio_u2_dr_k15",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Hücre çeperi (hücre duvarı) ile ilgili aşağıda verilen bilgilerden hangisi YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Canlıdır ve seçici geçirgendir",
+      "Bitkilerde selüloz yapıdadır",
+      "Mantarlarda kitin yapıdadır",
+      "Bakterilerde peptidoglikan yapıdadır",
+      "Hücreyi mekanik etkilere ve patlamaya (hemolize) karşı korur"
+    ],
+    "cevap": "Canlıdır ve seçici geçirgendir",
+    "aciklama": "⭐ ÖSYM Klasiği:\nHücre zarı canlı ve seçici geçirgendir. Hücre çeperi ise CANSIZDIR ve TAM GEÇİRGEN (üzerindeki geçitler büyüktür) yapıdadır."
+  },
+  {
+    "id": "bio_u2_dr_o01",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Bir hayvan hücresinde gerçekleşen;\nI. Glikojen sentezi\nII. Oksijenli solunum\nIII. Yağ hidrolizi\nIV. Protein sentezi\nolaylarından hangileri hücre içi OSMOTİK BASINCI AZALTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve IV",
+      "II, III ve IV"
+    ],
+    "cevap": "I, II ve IV",
+    "aciklama": "🧬 Sıfırdan Mantık Kurma:\n• Osmotik basınç = 'Su emme isteği'dir. Hücredeki su miktarı artarsa osmotik basınç DÜŞER.\n• Glikojen sentezi (dehidrasyon): Su açığa çıkar -> Osmotik basınç azalır.\n• Oksijenli solunum: Su açığa çıkar -> Osmotik basınç azalır.\n• Protein sentezi (dehidrasyon): Su açığa çıkar -> Osmotik basınç azalır.\n• Yağ hidrolizi: Su TÜKETİR! Su azaldığı için osmotik basınç artar (bu yüzden III alınmaz). Cevap I, II ve IV'tür."
+  },
+  {
+    "id": "bio_u2_dr_o02",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Hücre içi ve hücre dışı derişimleri verilen;\nI. Hücre dışı %4 Glukoz → Hücre içi %20 Glukoz\nII. Hücre dışı %10 Kalsiyum → Hücre içi %2 Kalsiyum\nIII. Hücre dışı %20 Amino asit → Hücre içi %20 Amino asit\nIV. Hücre dışı %5 Oksijen → Hücre içi %40 Oksijen\ndurumlarından hangilerinde madde hücre içine girerken AKTİF TAŞIMA gerçekleşmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "I ve IV",
+      "II ve IV"
+    ],
+    "cevap": "I ve III",
+    "aciklama": "🧬 Aktif Taşıma Kuralları:\n1) Az yoğundan çok yoğuna madde alımı AKTİF TAŞIMADIR (%4'ten %20'ye) -> (I doğru).\n2) İki ortam EŞİT olduğunda (%20'ye %20) madde içeri alınmak isteniyorsa dengeyi bozmak için ATP harcanır, yani AKTİF TAŞIMA yapılır -> (III doğru).\n3) Çoktan aza geçiş (%10'dan %2'ye) difüzyondur.\n4) Oksijen gibi gazlar HER ZAMAN sadece difüzyonla geçer, asla aktif taşınmaz!"
+  },
+  {
+    "id": "bio_u2_dr_o03",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Endositoz ve ekzositoz olayları karşılaştırıldığında aşağıdakilerden hangisi her iki olay için ORTAK bir özelliktir?",
+    "gorsel": null,
+    "siklar": [
+      "Taşınma sırasında ATP harcanması (defosforilasyon)",
+      "Maddelerin hücre içine doğru alınması",
+      "Hücre zar yüzeyinin büyümesi",
+      "Hücre zar yüzeyinin küçülmesi",
+      "Sadece monomer maddelerin taşınmasında kullanılması"
+    ],
+    "cevap": "Taşınma sırasında ATP harcanması (defosforilasyon)",
+    "aciklama": "🧬 Biyolog Notu:\n• Hem endositozda hem ekzositozda ATP harcanır ve enzimler görev yapar (Ortaktır).\n• Endositozda madde içeri alınır ve koful koptuğu için ZAR YÜZEYİ KÜÇÜLÜR.\n• Ekzositozda madde dışarı atılır ve koful zara kaynaştığı için ZAR YÜZEYİ BÜYÜR."
+  },
+  {
+    "id": "bio_u2_dr_o04",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Bir akyuvar hücresinin vücuda giren bir bakteriyi fagositoz yaparak etkisiz hale getirmesi sürecinde aşağıdaki olaylardan hangisi GERÇEKLEŞMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "Hücre zar yüzeyinin bir miktar büyümesi",
+      "Akyuvar hücresinde harcanan ATP miktarının artması",
+      "Bakterinin besin kofulu içerisine alınması",
+      "Besin kofulunun lizozom organeliyle birleşmesi",
+      "Hücre zarında yalancı ayakların oluşturulması"
+    ],
+    "cevap": "Hücre zar yüzeyinin bir miktar büyümesi",
+    "aciklama": "🧬 Dikkat Edilecek Tuzak:\nFagositoz bir endositozdur! Hücre zarı içeriye doğru kıvrılıp koful oluşturduğu için hücre zarından bir parça eksilir; dolayısıyla hücre zar yüzeyi BÜYÜMEZ, KÜÇÜLÜR!"
+  },
+  {
+    "id": "bio_u2_dr_o05",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Ökaryot bir hücrede salgılanacak bir glikoprotein molekülünün sentezinden hücre dışına atılmasına kadar geçen süreçte aşağıdaki hücresel yapılar hangi sırayla görev yapar?\nI. Golgi cisimciği\nII. Granüllü Endoplazmik Retikulum\nIII. Ribozom\nIV. Hücre zarı (Ekzositoz)",
+    "gorsel": null,
+    "siklar": [
+      "III - II - I - IV",
+      "II - III - I - IV",
+      "III - I - II - IV",
+      "I - II - III - IV",
+      "II - I - III - IV"
+    ],
+    "cevap": "III - II - I - IV",
+    "aciklama": "⭐ ÖSYM Klasik Salgı Yolu:\n1. Adım: Ribozomda protein polipeptit zinciri sentezlenir (III).\n2. Adım: Granüllü ER lümeninde protein katlanır ve taşınır (II).\n3. Adım: Golgi aygıtında proteine karbonhidrat eklenip glikoprotein olarak paketlenir (I).\n4. Adım: Salgı kofulu hücre zarına kaynaşarak ekzositozla dışarı atılır (IV)."
+  },
+  {
+    "id": "bio_u2_dr_o06",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Bir bitki hücresi hipertonik (çok yoğun tuzlu su) ortama konulduğunda meydana gelen plazmoliz sürecinde aşağıdakilerden hangisi GÖZLENMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "Hücrenin turgor basıncının artması",
+      "Hücre çeperi ile hücre zarı arasındaki mesafenin artması",
+      "Merkezi kofulun hacminin küçülmesi",
+      "Hücre içi osmotik basıncın yükselmesi",
+      "Hücrenin su kaybederek büzülmesi"
+    ],
+    "cevap": "Hücrenin turgor basıncının artması",
+    "aciklama": "🧬 Sıfırdan Adım Adım Biyoloji:\nHipertonik ortamda hücre su kaybeder. Su kaybeden hücrede:\n• Büzülme olur (plazmoliz).\n• Su azaldığı için turgor basıncı ARTMAZ, AZALIR!\n• Su alma isteği yani osmotik basınç yükselir.\n• Hücre zarı içeri çekildiği için çeper ile zar arası mesafe artar."
+  },
+  {
+    "id": "bio_u2_dr_o07",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Tatlı sularda yaşayan bir amip hücresinde bulunan kontraktil kofulların çalışması engellenirse hücrede ilk olarak ne gerçekleşmesi beklenir?",
+    "gorsel": null,
+    "siklar": [
+      "Hücre aşırı su alarak hemoliz olur (patlar)",
+      "Hücre plazmoliz olarak büzülür",
+      "Hücre fotosentez yapamaz hale gelir",
+      "Hücrenin turgor basıncı sıfıra iner",
+      "Hücre aktif taşıma yapamaz"
+    ],
+    "cevap": "Hücre aşırı su alarak hemoliz olur (patlar)",
+    "aciklama": "🧬 Biyolog Notu:\nTatlı su hipotoniktir, amipin içine sürekli osmozla su girer. Çeperi olmayan amip, patlamamak için fazla suyu KONTRAKTİL KOFUL ile ATP harcayarak dışarı pompalar. Koful durursa amip şişer ve patlar (hemoliz olur)."
+  },
+  {
+    "id": "bio_u2_dr_o08",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Mitokondri ve kloroplast organelleri için aşağıdakilerden hangisi ORTAK DEĞİLDİR?",
+    "gorsel": null,
+    "siklar": [
+      "Fotofosforilasyon ile ATP üretme",
+      "Çift katlı zara sahip olma",
+      "Kendine ait dairesel DNA ve ribozoma sahip olma",
+      "Çekirdek kontrolünde çoğalabilme",
+      "İçerisinde protein sentezi yapabilme"
+    ],
+    "cevap": "Fotofosforilasyon ile ATP üretme",
+    "aciklama": "🧬 Biyolog Notu:\nFotofosforilasyon (ışık enerjisiyle ATP sentezi) YALNIZCA KLOROPLASTTA görülür! Mitokondri ise besinleri oksitleyerek 'oksidatif fosforilasyon' ile ATP üretir. Diğer özellikler ise ikisinde de ortaktır."
+  },
+  {
+    "id": "bio_u2_dr_o09",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Ökaryot bir hücrenin çekirdekçiği (nükleolus) ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "rRNA sentezi yapar ve ribozomun alt birimlerini birleştirir",
+      "Çift katlı zarla sitoplazmadan ayrılır",
+      "Hücrenin oksijenli solunum merkezidir",
+      "Tüm proteinlerin sentezlendiği yerdir",
+      "Bölünme sırasında kaybolmaz, kalıcıdır"
+    ],
+    "cevap": "rRNA sentezi yapar ve ribozomun alt birimlerini birleştirir",
+    "aciklama": "🧬 Biyolog Notu:\nÇekirdekçik zarsız bir yapıdır. DNA'dan rRNA sentezler ve sitoplazmadan gelen proteinlerle rRNA'yı birleştirerek ribozomun büyük ve küçük alt birimlerini üretir."
+  },
+  {
+    "id": "bio_u2_dr_o10",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki canlılardan hangisi hücre çeperine sahip olduğu için ENDOSİTOZ (fagositoz/pinositoz) YAPAMAZ?",
+    "gorsel": null,
+    "siklar": [
+      "Meşe ağacı (Bitki)",
+      "Amip",
+      "Öglena",
+      "İnsan akyuvarı",
+      "Paramesyum"
+    ],
+    "cevap": "Meşe ağacı (Bitki)",
+    "aciklama": "⭐ Altın Kural:\nÇeperi olan canlılar (Bitkiler, Mantarlar, Bakteriler) sert çeper zarı içeri doğru bükülmeye izin vermediği için ENDOSİTOZ YAPAMAZLAR! Amip ve akyuvar gibi çepersiz hücreler fagositoz yapabilir."
+  },
+  {
+    "id": "bio_u2_dr_o11",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Ökaryotik hücre iskeleti elemanları olan mikrotübül, mikrofilament ve ara filamentler ile ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Bakterilerde kamçı ve pilus oluşumunu sağlarlar",
+      "Hücre bölünmesinde iğ ipliklerinin oluşmasında görev alırlar",
+      "Amipte yalancı ayak oluşumunu sağlarlar",
+      "Hücre organellerinin yerinde sabitlenmesini sağlarlar",
+      "Tüm hücre iskeleti elemanları protein yapılıdır"
+    ],
+    "cevap": "Bakterilerde kamçı ve pilus oluşumunu sağlarlar",
+    "aciklama": "⭐ ÖSYM Tuzağı:\nHücre iskeleti YALNIZCA ÖKARYOT hücrelerde bulunur! Prokaryot bakterilerde hücre iskeleti YOKTUR. Bakteri kamçısı mikrotübül değil, flagellin proteini içerir."
+  },
+  {
+    "id": "bio_u2_dr_o12",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Çekirdek zarı üzerinde bulunan porlar ile hücre zarı üzerindeki porlar karşılaştırıldığında hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Çekirdek porları daha büyüktür; RNA ve enzim gibi polimerlerin geçişine izin verir",
+      "Hücre zarı porları DNA'nın geçişine izin verir",
+      "Çekirdek porları ATP geçişini kesinlikle engeller",
+      "Her iki por da sadece inorganik minerallerin geçişine izin verir",
+      "Çekirdek porları tek katlı yağ tabakasından oluşur"
+    ],
+    "cevap": "Çekirdek porları daha büyüktür; RNA ve enzim gibi polimerlerin geçişine izin verir",
+    "aciklama": "🧬 Biyolog Notu:\nÇekirdek porları hücre zarı porlarına göre oldukça büyüktür. Sitoplazmada üretilen proteinler, enzimler ve ATP içeri girer; çekirdekte üretilen mRNA ve tRNA sitoplazmaya çıkar. Ancak DNA asla dışarı çıkamaz!"
+  },
+  {
+    "id": "bio_u2_dr_o13",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Hücrede zehirli hidrojen peroksiti (H2O2) katalaz enzimi yardımıyla su ve oksijene parçalayan, tek zarlı organel hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Peroksizom",
+      "Lizozom",
+      "Sentrozom",
+      "Ribozom",
+      "Kloroplast"
+    ],
+    "cevap": "Peroksizom",
+    "aciklama": "🧬 Biyolog Notu:\nPeroksizom, hem bitki hem hayvan hücrelerinde bulunan tek zarlı bir organeldir. Metabolizma artığı zehirli H2O2'yi katalaz enzimiyle H2O ve 1/2 O2'ye parçalayarak detoksifiye eder."
+  },
+  {
+    "id": "bio_u2_dr_o14",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Bitki hücresinde Emme Kuvveti (EK), Osmotik Basınç (OB) ve Turgor Basıncı (TB) arasındaki ilişki aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "EK = OB - TB",
+      "EK = OB + TB",
+      "EK = TB - OB",
+      "EK = OB × TB",
+      "EK = TB / OB"
+    ],
+    "cevap": "EK = OB - TB",
+    "aciklama": "💡 Matematiksel Biyoloji:\nEmme Kuvveti hücrenin su çekme net gücüdür. Su alma isteği (OB) ile suyun yaptığı iç itme basıncı (TB) arasındaki farka eşittir:\nEK = OB - TB.\nHücre su aldıkça TB yükselir, OB düşer ve fark (Emme Kuvveti) sıfırlanır."
+  },
+  {
+    "id": "bio_u2_dr_o15",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "İzotonik (eş yoğunluklu) bir çözeltiye bırakılan bir alyuvar hücresi için aşağıdakilerden hangisi SÖYLENEBİLİR?",
+    "gorsel": null,
+    "siklar": [
+      "Hücreye giren su miktarı ile hücreden çıkan su miktarı eşittir",
+      "Hücre ile ortam arasında hiçbir madde alışverişi gerçekleşmez",
+      "Hücre su alarak şişer ve patlar",
+      "Hücrenin osmotik basıncı sürekli artar",
+      "Hücre plazmolize uğrar"
+    ],
+    "cevap": "Hücreye giren su miktarı ile hücreden çıkan su miktarı eşittir",
+    "aciklama": "🧬 Tuzak Nokta:\nİzotonik ortamda madde geçişi DURMAZ! Difüzyon devam eder, ancak içeri giren madde miktarı ile dışarı çıkan madde miktarı birbirine eşit olduğundan (dinamik denge) hücre hacminde net bir değişim olmaz."
+  },
+  {
+    "id": "bio_u2_dr_z01",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Sitoplazma yoğunluğu %3 glikoz olan bir amip hücresi, %7 glikoz içeren bir çözeltiye konuluyor. Bir süre sonra amip hücresinin canlılığını korumak için dış ortamdan içeriye glikoz aldığı ve harcadığı ATP miktarının arttığı tespit ediliyor. Bu süreçte amip hücresi ile ilgili;\nI. Hücre içi osmotik basınç artar.\nII. Hücre turgor durumuna geçmiştir.\nIII. Glikoz geçişi kolaylaştırılmış difüzyon ile gerçekleşmiştir.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız I",
+    "aciklama": "🧬 Zor Soru Analizi:\n1) Amip %7'lik hipertonik ortama konduğunda öncelikle dışarıya su kaybeder (plazmoliz). Su kaybettikçe osmotik basınç ARTAR (I doğru).\n2) Su kaybettiği için turgor durumuna geçemez (II yanlış).\n3) Dışarıdan içeriye glikoz alırken ATP harcadığı belirtilmiş; çok yoğun ortamdan içeriye zorla madde alımı veya dengeye rağmen alım aktif taşımadır, difüzyon değildir (III yanlış)."
+  },
+  {
+    "id": "bio_u2_dr_z02",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "U şeklindeki bir cam borunun ortasına sükroza (çay şekeri) geçirgen olmayan yarı geçirgen bir zar yerleştirilmiştir. A koluna %10 sükroz çözeltisi, B koluna ise saf su konulmuştur. Bir süre sonra sistem dengeye ulaştığında aşağıdakilerden hangisi GERÇEKLEŞMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "B kolundaki sükroz miktarı artar",
+      "A kolundaki sıvı seviyesi yükselir",
+      "B kolundaki sıvı seviyesi alçalır",
+      "A kolundaki sükroz derişimi başlangıca göre azalır",
+      "B kolundan A koluna osmoz ile su geçişi olur"
+    ],
+    "cevap": "B kolundaki sükroz miktarı artar",
+    "aciklama": "🧬 Klasik Deney Sorusu Mantığı:\n• Sükroz disakkarittir (büyük molekül) ve yarı geçirgen zardan GEÇEMEZ! Bu yüzden B koluna asla sükroz geçemez.\n• A kolu daha yoğun olduğu için B kolundaki saf su osmozla A koluna çekilir. A kolunda sıvı seviyesi yükselir, giren su sükrozu seyreltir (derişimi azaltır)."
+  },
+  {
+    "id": "bio_u2_dr_z03",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Bir bitki hücresinde hücre çeperi ile hücre zarı arasındaki mesafe zamanla ARTMAKTADIR. Bu duruma neden olan faktör ve hücredeki değişimle ilgili hangisi SÖYLENEBİLİR?",
+    "gorsel": null,
+    "siklar": [
+      "Hücre hipertonik ortama konmuştur ve merkezi kofulu küçülmektedir.",
+      "Hücre saf suya konmuştur ve turgor basıncı artmaktadır.",
+      "Hücrede fotosentez hızı solunum hızından çok yüksektir.",
+      "Hücrenin emme kuvveti zamanla sıfıra yaklaşmaktadır.",
+      "Hücre hemoliz olmaya başlamıştır."
+    ],
+    "cevap": "Hücre hipertonik ortama konmuştur ve merkezi kofulu küçülmektedir.",
+    "aciklama": "🧬 Görsel Yorumlama Becerisi:\nBitki hücresinde selüloz çeper sabittir, kımıldamaz. Çeper ile zar arasındaki mesafenin ARTMASI, zarın su kaybedip içeriye doğru büzüldüğünü (plazmoliz) gösterir. Plazmoliz sadece hücre hipertonik (çok yoğun) ortama konduğunda gerçekleşir."
+  },
+  {
+    "id": "bio_u2_dr_z04",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Mitokondri ve kloroplast organellerinin kökenini açıklayan Endosimbiyoz Hipotezi'ne göre bu organellerin prokaryot bakterilerden evrimleştiğini kanıtlayan özellikler arasında hangisi YER ALMAZ?",
+    "gorsel": null,
+    "siklar": [
+      "Hücre bölünmesi sırasında sentrozom tarafından kutuplara çekilmeleri",
+      "Kendi dairesel DNA'larına sahip olmaları",
+      "Ribozomlarının prokaryot ribozomları büyüklüğünde (70S) olması",
+      "Çekirdek DNA'sından bağımsız olarak ikiye bölünerek çoğalabilmeleri",
+      "İç zarlarının bakteriyel zar lipitlerine benzemesi"
+    ],
+    "cevap": "Hücre bölünmesi sırasında sentrozom tarafından kutuplara çekilmeleri",
+    "aciklama": "🧬 Endosimbiyoz Kanıtları:\nMitokondri ve kloroplast kromozom değildir! Sentrozom tarafından kutuplara çekilmezler; sitoplazma bölünmesi sırasında yavru hücrelere rastgele dağılırlar. Dairesel DNA, 70S ribozom ve bölünerek çoğalma ise bakteri kökenli olduklarının en güçlü kanıtlarıdır."
+  },
+  {
+    "id": "bio_u2_dr_z05",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Lizozom organelinde lipitleri parçalayan bir hidrolaz enziminin genetik bir bozukluk nedeniyle üretilememesi sonucu beyin hücrelerinde lipit birikir ve sinir iletimi bozulur (Tay-Sachs hastalığı). Bu durumla ilgili;\nI. Lizozomun işlev bozukluğu hücre ölümüne yol açabilir.\nII. Lizozom enzimlerinin sentezi ribozomda başlar, golgide olgunlaşır.\nIII. Lizozom organeli hücre içinde kendi hidrolitik enzimlerini kendi DNA'sından sentezler.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "🧬 Önemli Lizozom Tuzağı:\n• Lizozomun kendi DNA'sı veya ribozomu YOKTUR! Bu yüzden enzimlerini kendisi sentezleyemez (III kesinlikle yanlış).\n• Enzimleri ribozom üretir, ER taşır, Golgi paketleyip lizozom kesesi yapar (II doğru).\n• Tay-Sachs hastalığı lizozom fonksiyon bozukluğudur (I doğru)."
+  },
+  {
+    "id": "bio_u2_dr_z06",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Bir bitki hücresinde hücre bölünmesi sırasında orta lamel (ara lamel) oluşumunu ve hücre duvarının sentezlenmesini organize eden organel aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Golgi cisimciği",
+      "Sentrozom",
+      "Lizozom",
+      "Kloroplast",
+      "Ribozom"
+    ],
+    "cevap": "Golgi cisimciği",
+    "aciklama": "🧬 Sınavda Çıkmış Bilgi:\nBitki hücrelerinde çeper olduğu için boğumlanma gerçekleşemez. Sitoplazma bölünmesinde hücrenin ortasında pektin ve selüloz içerikli ARA LAMEL (orta lamel) oluşur. Bu ara lameli GOLGİ CİSİMCİĞİ kesecikleri oluşturur!"
+  },
+  {
+    "id": "bio_u2_dr_z07",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Bir hücreye glikozun difüzyonla geçiş hızını araştıran bir bilim insanı deney ortamına solunum zehri olan siyanür eklemiştir. Hücrede ATP üretimi tamamen durmasına rağmen glikozun içeri geçişinin devam ettiği gözlemlenmiştir. Bu durum glikozun hangi yolla taşındığını KANITLAR?",
+    "gorsel": null,
+    "siklar": [
+      "Kolaylaştırılmış difüzyon",
+      "Aktif taşıma",
+      "Pinositoz",
+      "Ekzositoz",
+      "Fagositoz"
+    ],
+    "cevap": "Kolaylaştırılmış difüzyon",
+    "aciklama": "🧬 Mantık Yürütme:\nATP üretimi durduğunda Aktif Taşıma ve Endositoz/Ekzositoz tamamen durur. Eğer glikoz geçişi devam ediyorsa, bu geçiş ATP harcamayan PASİF bir yolla yani KOLAYLAŞTIRILMIŞ DİFÜZYON ile gerçekleşmektedir."
+  },
+  {
+    "id": "bio_u2_dr_z08",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Ökaryot bir hücrede sentrozom organeli iğ ipliklerini organize eder. Ancak gelişmiş bitki hücrelerinde sentrozom bulunmamasına rağmen iğ iplikleri sorunsuz oluşur. Bu durum bitkilerde hangi hücresel yapının varlığıyla açıklanır?",
+    "gorsel": null,
+    "siklar": [
+      "Sitoplazmadaki mikrotübül organize edici protein bölgeleri",
+      "Kloroplastın granum zarları",
+      "Merkezi kofulun tonoplast zarı",
+      "Çekirdek zarının dış katmanı",
+      "Hücre çeperindeki plazmodezma kanalları"
+    ],
+    "cevap": "Sitoplazmadaki mikrotübül organize edici protein bölgeleri",
+    "aciklama": "🧬 MEB Kitabından Kritik Detay:\nGelişmiş bitkilerde sentrozom (sentriyoller) yoktur. Fakat sitoplazmada serbest bulunan özel mikrotübül organize edici protein kompleksleri mitoz sırasında iğ ipliklerini sentezler ve kromozomları kutuplara çeker."
+  },
+  {
+    "id": "bio_u2_dr_z09",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Bir hayvan hücresinde granülsüz (düz) endoplazmik retikulumun görevleri arasında aşağıdakilerden hangisi YER ALMAZ?",
+    "gorsel": null,
+    "siklar": [
+      "Salgılanacak proteinlerin primer yapısını sentezlemek",
+      "Fosfolipit ve steroit hormonların sentezini yapmak",
+      "Çizgili kas hücrelerinde kalsiyum (Ca++) iyonlarını depolamak",
+      "Karaciğerde ilaç ve zehirli maddeleri etkisiz hale getirmek",
+      "Karaciğerde glikojenin glikoza yıkılmasında rol almak"
+    ],
+    "cevap": "Salgılanacak proteinlerin primer yapısını sentezlemek",
+    "aciklama": "🧬 Granüllü vs Granülsüz ER:\n• Granüllü ER: Üzerinde ribozom taşır, protein sentezi ve taşınmasında görev alır.\n• Granülsüz (Düz) ER: Üzerinde ribozom taşımaz! Bu yüzden protein sentezlemez! Yağ/steroit sentezi, Ca++ depolama ve zehir temizleme (karaciğer) yapar."
+  },
+  {
+    "id": "bio_u2_dr_z10",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Olgun bir bitki hücresinde merkezi koful ile ilgili;\nI. Hücre yaşlandıkça küçük kofulların birleşmesiyle büyür.\nII. İçerisinde antosiyan gibi renk maddeleri bulundurarak çiçek ve meyvelere renk verir.\nIII. Bitkinin turgor basıncının ayarlanmasında ve dik durmasında başrol oynar.\nIV. İçerisinde sindirim enzimleri depolayarak lizozom benzeri işlev görebilir.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I ve III",
+      "II ve IV",
+      "I, II ve III",
+      "I, III ve IV",
+      "I, II, III ve IV"
+    ],
+    "cevap": "I, II, III ve IV",
+    "aciklama": "🧬 Bitki Kofulunun Sırları:\nTüm öncüller doğrudur!\n• Genç bitkide kofullar çok ve küçüktür; yaşlandıkça birleşip devasa merkezi koful oluşturur.\n• Asidik/bazik duruma göre renk değiştiren antosiyanin pigmentlerini taşır.\n• Su depolayarak turgor sağlar.\n• Bitkide lizozom olmadığı için koful sindirim enzimleriyle lizozom görevini üstlenir."
+  },
+  {
+    "id": "bio_u2_dr_z11",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Aşağıdaki grafikte ökaryot bir hücredeki organelin faaliyeti sonucunda zamana bağlı olarak serbest amino asit miktarının azaldığı, su ve peptit bağı sayısının arttığı tespit edilmiştir. Bu organel ile ilgili hangisi KESİNLİKLE söylenemez?",
+    "gorsel": null,
+    "siklar": [
+      "Çift katlı zarla çevrilidir",
+      "Tüm hücresel canlılarda bulunur",
+      "Zarsız bir yapıya sahiptir",
+      "rRNA ve proteinden oluşur",
+      "Faaliyeti hücrenin osmotik basıncını azaltır"
+    ],
+    "cevap": "Çift katlı zarla çevrilidir",
+    "aciklama": "🧬 Çeldirici Analizi:\nAmino asit tüketip peptit bağı ve su üreten organel RİBOZOM'dur. Ribozom zarsızdır; asla çift katlı zarla çevrili olamaz! (Mitokondri ve kloroplastın içinde ribozom bulunur ama ribozomun kendisi çift zarlı değildir)."
+  },
+  {
+    "id": "bio_u2_dr_z12",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Bir alyuvar hücresi sırasıyla X, Y ve Z ortamlarına konulduğunda meydana gelen değişimler:\n• X ortamında: Hacmi değişmemiştir.\n• Y ortamında: Su kaybederek büzülmüştür.\n• Z ortamında: Aşırı su alarak patlamıştır (hemoliz).\nBuna göre X, Y ve Z ortamlarının yoğunlukları hücrenin başlangıç yoğunluğuna göre nasıldır?",
+    "gorsel": null,
+    "siklar": [
+      "X: İzotonik, Y: Hipertonik, Z: Hipotonik",
+      "X: Hipotonik, Y: İzotonik, Z: Hipertonik",
+      "X: İzotonik, Y: Hipotonik, Z: Hipertonik",
+      "X: Hipertonik, Y: İzotonik, Z: Hipotonik",
+      "X: Hipotonik, Y: Hipertonik, Z: İzotonik"
+    ],
+    "cevap": "X: İzotonik, Y: Hipertonik, Z: Hipotonik",
+    "aciklama": "🧬 Sıfırdan Adım Adım Çözüm:\n• Hacim değişmiyorsa ortam eş yoğunlukludur -> X = İZOTONİK.\n• Su kaybedip büzülüyorsa (plazmoliz) dışarısı çok yoğundur -> Y = HİPERTONİK.\n• Su alıp şişip patlıyorsa dışarısı saf su/az yoğundur -> Z = HİPOTONİK."
+  },
+  {
+    "id": "bio_u2_dr_osym01",
+    "kaynak": "Dr. Biyoloji TYT (ÖSYM Tadında)",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "%20 glukoz ve %3 nişasta çözeltisi içeren bir bağırsak torba, içinde saf su ve iyot bulunan bir kaba konuluyor. Bir süre sonra bu deney düzeneğinde;\nI. Glukozun bağırsak ve kap içerisinde eşitlenmesi,\nII. Kap içerisinde mor renk oluşması,\nIII. Bağırsaktaki nişastanın kaba geçmesi,\nIV. Kaptaki su miktarının azalması\ndurumlarından hangileri GÖZLENEBİLİR? (İyot, nişasta ile mavi-mor renk verir)",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I ve IV",
+      "II, III ve IV"
+    ],
+    "cevap": "I ve IV",
+    "aciklama": "⭐ ÖSYM'nin En Meşhur Klasik Soru Tipi:\n1) Glukoz monomerdir, bağırsak zarı porlarından geçer ve kap ile bağırsak arasında eşitlenir (I doğru).\n2) Nişasta polimerdir, zardan GEÇEMEZ! Bu yüzden kaba çıkamaz (III yanlış).\n3) İyot küçük bir moleküldür, bağırsağın içine girer ve içerideki nişastayı mor renge boyar. Kapta nişasta olmadığı için kapta morluk oluşmaz (II yanlış).\n4) Bağırsak içi derişik olduğundan kaptaki saf su bağırsağa girer, böylece kaptaki su miktarı azalır (IV doğru). Cevap I ve IV'tür."
+  },
+  {
+    "id": "bio_u2_dr_osym02",
+    "kaynak": "Dr. Biyoloji TYT (ÖSYM Tadında)",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Golgi aygıtının görev yapamaması ya da işlevlerindeki bozulmalardan dolayı aşağıdaki durumlardan hangisinin görülmesi BEKLENMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "Protein sentezinde doğrudan azalma meydana gelmesi",
+      "Salgıların akışkanlığının değişmesi ve solunum yolu rahatsızlıkları oluşması",
+      "Alzheimer ve kistik fibrozis gibi hastalıkların tetiklenmesi",
+      "Mukus salgısı azaldığı için besinlerin bağırsakta ilerlemesinin zorlaşması",
+      "Pankreas bezinin enzim salgılama işlevlerinde aksamalar olması"
+    ],
+    "cevap": "Protein sentezinde doğrudan azalma meydana gelmesi",
+    "aciklama": "🧬 Biyolog Notu & Kritik Ayrıntı:\nProtein sentezinden doğrudan RİBOZOM organeli sorumludur. Golgi ribozomun ürettiği proteinleri işler, paketler ve salgılar. Golginin bozulması salgıları ve mukusu bozar ancak doğrudan amino asitlerden protein üretimini durdurmaz."
+  },
+  {
+    "id": "bio_u2_dr_osym03",
+    "kaynak": "Dr. Biyoloji TYT (ÖSYM Tadında)",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir bitki hücresinde;\nI. ATP sentezi,\nII. Dehidrasyon tepkimeleri,\nIII. Nükleik asit (DNA/RNA) sentezi\nolaylarından hangileri mitokondri, kloroplast ve çekirdek yapılarında ORTAK olarak görülür?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "II ve III",
+    "aciklama": "⭐ ÖSYM Tuzağı:\n• Mitokondri ve kloroplast ATP sentezlerken (fosforilasyon), ÇEKİRDEK ATP SENTEZLEMEZ! Çekirdek ihtiyacı olan ATP'yi sitoplazmadan porları aracılığıyla alır.\n• Ancak üçünde de DNA replikasyonu, RNA transkripsiyonu ve protein sentezi (dehidrasyon) ortak olarak gerçekleşir (II ve III ortaktır)."
+  },
+  {
+    "id": "bio_u2_dr_osym04",
+    "kaynak": "Dr. Biyoloji TYT (ÖSYM Tadında)",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Hücrede gerçekleşen;\n• A yapısı: Amino asitlerden protein sentezi yapar.\n• B yapısı: Işık enerjisiyle CO2 ve H2O'dan glikoz sentezler.\n• C yapısı: Glikoz ve proteini birleştirerek glikoprotein üretir.\nBu yapılarla ilgili aşağıdakilerden hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "C, hücre zarının yapımı ve özgüllüğünün sağlanmasında görevlidir.",
+      "A, yalnızca ökaryot hücrelerin çekirdeğinde bulunur.",
+      "B, insan karaciğer hücresinde aktif çalışır.",
+      "Her üç yapı da mantar hücrelerinde ortak olarak bulunur.",
+      "C yapısının üzerinde ribozom organelleri bulunur."
+    ],
+    "cevap": "C, hücre zarının yapımı ve özgüllüğünün sağlanmasında görevlidir.",
+    "aciklama": "🧬 Eşleştirme ve Yorum:\n• A = Ribozom\n• B = Kloroplast\n• C = Golgi aygıtı\nGolgi, glikoprotein sentezleyerek hücre zarının yapısına katar ve hücreye kimlik kazandırır (Doğru!). Kloroplast insan ve mantarda bulunmaz."
+  },
+  {
+    "id": "bio_u2_dr_osym05",
+    "kaynak": "Dr. Biyoloji TYT (ÖSYM Tadında)",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir bitki hücresinde sitoplazmadaki serbest su miktarının zamana bağlı olarak sürekli ARTTIĞI gözlenmiştir. Bu durumun ortaya çıkmasında;\nI. Hücrenin hipotonik ortama konması,\nII. Ribozomda protein sentezi yapılması,\nIII. Golgide selüloz ve kompleks polisakkarit sentezlenmesi,\nIV. Mitokondride oksijenli solunum yapılması\nolaylarından hangileri etkilidir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "II ve IV",
+      "I, III ve IV",
+      "I, II, III ve IV"
+    ],
+    "cevap": "I, II, III ve IV",
+    "aciklama": "🧬 Biyokimyasal Mantık:\n• Hipotonik ortamdan hücreye osmozla su girer (+su).\n• Ribozomda protein sentezi dehidrasyondur, (n-1) su açığa çıkar (+su).\n• Golgide polisakkarit sentezi dehidrasyondur, su açığa çıkar (+su).\n• Mitokondride glikoz + O2 -> CO2 + H2O açığa çıkar (+su).\nTüm olaylar hücredeki serbest su miktarını artırır!"
+  },
+  {
+    "id": "bio_u2_dr_osym06",
+    "kaynak": "Dr. Biyoloji TYT (ÖSYM Tadında)",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Ökaryot bir hücrenin çekirdeği ile ilgili aşağıda verilen ifadelerden hangileri YANLIŞTIR?\nI. Çekirdek istisnasız tüm canlı hücrelerde bulunur.\nII. Çekirdekçik bölgesinde doğrudan protein sentezi gerçekleşir.\nIII. Çekirdek zarı çift katlı olup dış zarı endoplazmik retikulum ile bağlantılıdır.\nIV. Memelilerin olgun alyuvar hücrelerinde çekirdek bulunmaz.",
+    "gorsel": null,
+    "siklar": [
+      "I ve II",
+      "I ve III",
+      "II ve IV",
+      "III ve IV",
+      "I, II ve IV"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "🧬 Sıfırdan Adım Adım Biyoloji:\n• I. Yanlıştır: Bakterilerde çekirdek yoktur; memeli olgun alyuvarları da çekirdeğini kaybetmiştir.\n• II. Yanlıştır: Çekirdekçikte protein sentezi OLMAZ! Çekirdekçikte rRNA üretilir ve ribozom alt birimleri birleştirilir.\n• III ve IV doğrudur. Bu yüzden yanlış olanlar I ve II'dir."
+  },
+  {
+    "id": "bio_u2_dr_osym07",
+    "kaynak": "Dr. Biyoloji TYT (ÖSYM Tadında)",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Besinlerin hücre içindeki yıkım ve enerji üretim sürecinde;\nI. Dışarıdan alınan proteinin sindirim kofulunda amino asitlere hidroliz edilmesi,\nII. Amino asitlerin ribozomda yeni bir proteine dönüştürülmesi,\nIII. Amino asitlerin mitokondride oksijenli solunumla CO2, H2O ve NH3'e parçalanması\nolaylarında görev alan organeller sırasıyla aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "I: Lizozom, II: Ribozom, III: Mitokondri",
+      "I: Golgi, II: Lizozom, III: Kloroplast",
+      "I: Sindirim kofulu, II: Sentrozom, III: Golgi",
+      "I: Lizozom, II: Golgi, III: Mitokondri",
+      "I: Besin kofulu, II: Ribozom, III: Kloroplast"
+    ],
+    "cevap": "I: Lizozom, II: Ribozom, III: Mitokondri",
+    "aciklama": "🧬 Klasik Organel Yolu:\n1. Hücre içi protein sindirimi -> Lizozom\n2. Amino asitten protein üretimi -> Ribozom\n3. O2'li solunum ile ATP üretimi -> Mitokondri"
+  },
+  {
+    "id": "bio_u2_dr_osym08",
+    "kaynak": "Dr. Biyoloji TYT (ÖSYM Tadında)",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Hücre zarından madde taşınmasıyla ilgili aşağıdaki grafiklerden hangisi aktif taşıma hızının zamanla sıfıra düşmesine neden OLMAZ?",
+    "gorsel": null,
+    "siklar": [
+      "Ortamdaki oksijen miktarının artması",
+      "Hücrede ATP üretiminin durması",
+      "Sıcaklığın 65°C üzerine çıkarak enzimlerin denatüre olması",
+      "Hücreye solunum zehri olan siyanür verilmesi",
+      "Taşıyıcı proteinlerin yapısının bozulması"
+    ],
+    "cevap": "Ortamdaki oksijen miktarının artması",
+    "aciklama": "💡 Mantık Yürütme:\nOrtamda oksijenin artması oksijenli solunumu ve dolayısıyla ATP üretimini destekler; bu durum aktif taşımayı durdurmaz, aksine hızlandırabilir! Diğer tüm şıklar ATP'yi veya enzimleri yok ettiği için aktif taşımayı durdurur."
+  },
+  {
+    "id": "bio_u2_dr_osym09",
+    "kaynak": "Dr. Biyoloji TYT (ÖSYM Tadında)",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir bilim insanı işaretlenmiş azot (15N) atomu içeren amino asitleri bir kobay faresine enjekte etmiştir. Bir süre sonra bu işaretli azot atomlarına karaciğer hücresinin;\nI. Hücre zarındaki glikoproteinlerinde,\nII. Çekirdeğindeki DNA molekülünde,\nIII. Sitoplazmadaki antikor proteinlerinde\nhangilerinde rastlanması BEKLENİR?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız III",
+      "I ve III",
+      "II ve III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "⭐ ÖSYM Radyoaktif İşaretleme Sorusu:\n• Glikoprotein yapısındaki protein amino asitlerden yapılır -> Azot içerir (I).\n• Amino asitler karaciğerde azotlu bazlara (adenin, guanin vb.) dönüştürülüp yeni DNA sentezinde kullanılabilir -> Azot içerir (II).\n• Antikorlar protein yapılıdır -> Azot içerir (III).\nTüm yapılarda rastlanabilir!"
+  },
+  {
+    "id": "bio_u2_dr_osym10",
+    "kaynak": "Dr. Biyoloji TYT (ÖSYM Tadında)",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Ökaryotik bir hücrenin çekirdek zarı porlarından;\nI. DNA polimeraz enzimi,\nII. mRNA molekülü,\nIII. Kromatin iplik (DNA),\nIV. ATP molekülü\nyapılarından hangilerinin GEÇİŞİNE İZİN VERİLMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız III",
+      "I ve III",
+      "II ve IV",
+      "III ve IV",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız III",
+    "aciklama": "⭐ ÖSYM'nin En Önemli Kuralı:\nDNA hiçbir koşulda çekirdeğin dışına ÇIKAMAZ! Çekirdek porlarından RNA çıkar, protein/enzim ve ATP içeri girer; ancak DNA (kromatin iplik) asla porlardan geçemez."
+  },
+  {
+    "id": "bio_u2_pl_k01",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Prokaryot hücreler ile ilgili,\nI. Kalıtım materyali (DNA) sitoplazmada dağınık bulunur.\nII. Amino asitlerin proteine dönüşümü ribozom organelinde gerçekleşir.\nIII. Oksijenli solunumda görev alan ETS elemanları mitokondri zarında bulunur.\nifadelerinden hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "🧬 Biyolog Notu:\n• Prokaryotlarda çekirdek zarı ve zarlı organeller (mitokondri, kloroplast, ER vb.) YOKTUR!\n• Bu yüzden DNA sitoplazmada çıplak bulunur (I doğru).\n• Ribozom zarsız olduğu için prokaryotlarda protein sentezini ribozom yapar (II doğru).\n• Oksijenli solunum yapan prokaryotlarda mitokondri OLMADIĞI için ETS elemanları hücre zarında bulunur (III yanlış)."
+  },
+  {
+    "id": "bio_u2_pl_k02",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Fotosentez yapan kloroplast organelinin yapısı ile ilgili aşağıdaki bilgilerden hangisi DOĞRU DEĞİLDİR?",
+    "gorsel": null,
+    "siklar": [
+      "Klorofil pigmentleri stroma sıvısında serbest olarak bulunur.",
+      "Çift katlı zar yapısına sahiptir.",
+      "Granumlar tilakoit zarların üst üste yığılmasıyla oluşur.",
+      "Stroma sıvısında kendine ait DNA, RNA ve ribozomlar bulunur.",
+      "Granumlar ara lamellerle birbirine bağlanarak yüzey alanını artırır."
+    ],
+    "cevap": "Klorofil pigmentleri stroma sıvısında serbest olarak bulunur.",
+    "aciklama": "⭐ ÖSYM ve Palme Tuzağı:\nKlorofil pigmentleri stroma sıvısında serbest bulunmaz! Işığı soğurmak için TİLAKOİT ZARLARIN üzerine gömülü olarak yer alırlar. Stroma ise enzimlerin, DNA'nın ve ribozomun bulunduğu ara sıvıdır."
+  },
+  {
+    "id": "bio_u2_pl_k03",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Bir bitki hücresinde;\nI. Glikozu nişasta şeklinde depolama,\nII. CO2 özümlemesi ile glikoz sentezleme,\nIII. Salgı maddelerini üretme ve paketleme\nolaylarının gerçekleştiği organeller sırasıyla aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "I: Lökoplast, II: Kloroplast, III: Golgi",
+      "I: Kloroplast, II: Lökoplast, III: Ribozom",
+      "I: Mitokondri, II: Kloroplast, III: Ribozom",
+      "I: Lökoplast, II: Mitokondri, III: Golgi",
+      "I: Kloroplast, II: Mitokondri, III: Koful"
+    ],
+    "cevap": "I: Lökoplast, II: Kloroplast, III: Golgi",
+    "aciklama": "🧬 Sıfırdan Temel Biyoloji:\n• Nişasta depolayan renksiz plastit = Lökoplast\n• CO2 ve sudan fotosentezle glikoz üreten = Kloroplast\n• Salgı maddelerini paketleyen = Golgi cisimciği"
+  },
+  {
+    "id": "bio_u2_pl_k04",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi ribozom organelinin özelliklerinden biri DEĞİLDİR?",
+    "gorsel": null,
+    "siklar": [
+      "Hücre bölünmesi sırasında kendini eşleyebilir.",
+      "Sitoplazmada serbest ya da granüllü ER üzerinde bulunur.",
+      "rRNA ve proteinden oluşur.",
+      "Protein sentezi aktivitesi sırasında ATP harcanır.",
+      "Büyük ve küçük iki alt birimden oluşur."
+    ],
+    "cevap": "Hücre bölünmesi sırasında kendini eşleyebilir.",
+    "aciklama": "🧬 Biyolog Notu:\nRibozom kendini eşleyemez! Kendini eşleyebilen organeller sentrozom, mitokondri ve kloroplasttır. Ribozomun alt birimleri çekirdekçikte DNA şifresine göre sıfırdan sentezlenir."
+  },
+  {
+    "id": "bio_u2_pl_k05",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Bitki hücrelerinin ZAR yapısında aşağıdaki moleküllerden hangisi BULUNMAZ?",
+    "gorsel": null,
+    "siklar": [
+      "Selüloz",
+      "Fosfolipit",
+      "Taşıyıcı protein",
+      "Glikolipit",
+      "Glikoprotein"
+    ],
+    "cevap": "Selüloz",
+    "aciklama": "⭐ Palme ve Sınav Klasiği:\nSelüloz hücre zarında DEĞİL, hücrenin dışındaki HÜCRE ÇEPERİNDE (hücre duvarında) bulunur! Hücre zarı ise fosfolipit, protein ve karbonhidrat zincirlerinden oluşur."
+  },
+  {
+    "id": "bio_u2_pl_k06",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Mitokondri organeli ile ilgili aşağıdaki açıklamalardan hangisi YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Tek katlı zar yapısına sahiptir.",
+      "Oksijenli solunum ile ATP sentezini gerçekleştirir.",
+      "Fotosentezde kullanılan CO2 ve H2O hammaddelerini oluşturur.",
+      "İç zarında ETS (Elektron Taşıma Sistemi) elemanlarını içerir.",
+      "Besinleri yıktığı için katabolik (yadımlama) reaksiyonlar yürütür."
+    ],
+    "cevap": "Tek katlı zar yapısına sahiptir.",
+    "aciklama": "🧬 Sıfırdan Adım Adım Biyoloji:\nMitokondri TEK zarlı değil, ÇİFT ZARLI bir organeldir! Dış zarı düz, iç zarı ise yüzey alanını artırmak için kıvrımlıdır (krista)."
+  },
+  {
+    "id": "bio_u2_pl_k07",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Fotosentez yapabilen prokaryot bir bakteri hücresinde aşağıdaki yapılardan hangisi KESİNLİKLE BULUNAMAZ?",
+    "gorsel": null,
+    "siklar": [
+      "Kloroplast",
+      "Klorofil",
+      "Ribozom",
+      "DNA ve RNA",
+      "Hücre çeperi"
+    ],
+    "cevap": "Kloroplast",
+    "aciklama": "🧬 Altın Bilgi:\nBakteriler prokaryottur ve hiçbir zarlı organele sahip olamazlar! Fotosentez yapan bakterilerde (siyanobakteri) kloroplast organeli yoktur; klorofil pigmentleri doğrudan sitoplazmada yer alır."
+  },
+  {
+    "id": "bio_u2_pl_k08",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Ökaryot bir hücrede ribozomal RNA (rRNA) molekülü aşağıdaki hücresel yapıların hangisinde sentezlenir?",
+    "gorsel": null,
+    "siklar": [
+      "Çekirdekçik",
+      "Ribozom",
+      "Golgi cisimciği",
+      "Sentrozom",
+      "Lizozom"
+    ],
+    "cevap": "Çekirdekçik",
+    "aciklama": "🧬 Biyolog Notu:\nÇekirdek içinde koyu renkli görünen ÇEKİRDEKÇİK (nükleolus), DNA'daki özel bölgelerden rRNA sentezler ve proteinlerle birleştirerek ribozomun alt birimlerini oluşturur."
+  },
+  {
+    "id": "bio_u2_pl_k09",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Hücre zarının yapısını açıklayan 'Akıcı Mozaik Zar Modeli' ile ilgili;\nI. Zar yapısında iki sıralı hareketli fosfolipit tabakası bulunur.\nII. Karbonhidratlar proteinlere (glikoprotein) ya da lipitlere (glikolipit) bağlıdır.\nIII. Proteinler lipit tabakasına gömülü ya da yüzeyde yer alır.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Akıcı Mozaik Zarı Öğrenelim:\nTüm öncüller doğrudur!\n• Fosfolipitler sürekli yana doğru hareket eder (akıcı kısım).\n• Proteinler bu yağ denizinde mozaik gibi dağılmıştır.\n• Karbonhidratlar tek başına bulunmaz; glikoprotein veya glikolipit olarak dış yüzeyde yer alır."
+  },
+  {
+    "id": "bio_u2_pl_k10",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Hücre zarından aktif taşıma ile dışarıdan içeriye glikoz moleküllerini almakta olan bir hücre için aşağıdakilerden hangisi KESİNLİKLE DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Canlı bir hücredir.",
+      "Oksijenli solunum yapmaktadır.",
+      "Ökaryot hücre yapısına sahiptir.",
+      "Hücre duvarı içerir.",
+      "Hayvan hücresidir."
+    ],
+    "cevap": "Canlı bir hücredir.",
+    "aciklama": "🧬 Mantık Zinciri:\nAktif taşıma ATP harcanmasını gerektirir. Ölü bir hücre ATP üretemez! Bu yüzden aktif taşıma yapan bir hücre KESİNLİKLE CANLIDIR. (Fakat bakteri de olabilir bitki de, o yüzden ökaryot veya oksijenli solunum kesin değildir)."
+  },
+  {
+    "id": "bio_u2_pl_k11",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Pasif taşıma ve aktif taşıma olayları karşılaştırıldığında aşağıdakilerden hangisi her iki olay için ORTAKTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Zardan geçebilecek küçüklükteki monomer maddelerin taşınması",
+      "ATP enerjisinin harcanması",
+      "Maddelerin az yoğundan çok yoğuna taşınması",
+      "Sadece canlı hücrelerde gerçekleşebilmesi",
+      "Hücre zarında koful oluşturulması"
+    ],
+    "cevap": "Zardan geçebilecek küçüklükteki monomer maddelerin taşınması",
+    "aciklama": "🧬 Biyolog Notu:\nHem pasif taşıma (difüzyon/osmoz) hem aktif taşıma ZARDAN GEÇEBİLEN KÜÇÜK MOLEKÜLLER (glikoz, iyon, gaz vb.) içindir. Büyük polimerler için ise endositoz/ekzositoz kullanılır."
+  },
+  {
+    "id": "bio_u2_pl_k12",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Lökoplast taşıyan bir bitki hücresi aşağıdaki hücresel olaylardan hangisini GERÇEKLEŞTİREMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "Hücre bölünmesinde boğumlanma ile sitoplazmayı bölme",
+      "Mitoz bölünme geçirme",
+      "Ribozomlarında protein sentezleme",
+      "Glikozu nişasta şeklinde depolama",
+      "Mitokondrisinde ATP sentezleme"
+    ],
+    "cevap": "Hücre bölünmesinde boğumlanma ile sitoplazmayı bölme",
+    "aciklama": "⭐ ÖSYM Tuzağı:\nBitki hücrelerinde selüloz çeper olduğu için dışarıdan içeriye doğru boğumlanamazlar! Bitki hücreleri ortadan dışa doğru ARA LAMEL (orta lamel) oluşturarak bölünür. Boğumlanma hayvan hücrelerine özgüdür."
+  },
+  {
+    "id": "bio_u2_pl_k13",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Bir amipin fagositoz ile aldığı bir besin maddesinin sindirilmesi sürecinde fagositoz kofulu (besin kofulu) aşağıdaki organellerden hangisiyle birleşerek sindirim kofulunu oluşturur?",
+    "gorsel": null,
+    "siklar": [
+      "Lizozom",
+      "Mitokondri",
+      "Ribozom",
+      "Sentrozom",
+      "Kloroplast"
+    ],
+    "cevap": "Lizozom",
+    "aciklama": "🧬 Biyolog Notu:\nBesin kofulu hücre içine girdiğinde hidrolitik sindirim enzimlerini taşıyan LİZOZOM ile kaynaşır ve 'Sindirim Kofulu' adını alır. Enzimler besini monomerlerine parçalar."
+  },
+  {
+    "id": "bio_u2_pl_k14",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Kolay",
+    "soru": "Hayvan hücrelerinin zar yapısına katılarak hücre zarına mekanik dayanıklılık kazandıran ve zarın aşırı akışkan veya aşırı katı olmasını engelleyen steroit yapılı molekül hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Kolesterol",
+      "Glikojen",
+      "Nişasta",
+      "Trigliserit",
+      "Selüloz"
+    ],
+    "cevap": "Kolesterol",
+    "aciklama": "🧬 Kolesterolün Rolü:\nKolesterol hayvan hücresi zarına özgü bir steroittir. Sıcakta zarın fazla sıvılaşmasını, soğukta ise zarın donup katılaşmasını önler (akışkanlık tamponudur). Bitki hücrelerinde kolesterol bulunmaz."
+  },
+  {
+    "id": "bio_u2_pl_o01",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Hipertonik (çok yoğun) ortama konulan bir bitki hücresinde;\nI. Hücre zarı ile çeper arasındaki mesafenin artması,\nII. Hücre sitoplazma yoğunluğunun artması,\nIII. Merkezi koful hacminin azalması\ndeğişimlerinden hangileri meydana gelir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Adım Adım Analiz:\nHipertonik ortama konan hücre su kaybeder (plazmoliz).\n• Su kaybettikçe koful küçülür (III).\n• Hücre büzülür, zar içeri çekilir, çeper sabit kaldığı için aradaki mesafe artar (I).\n• Su azaldığı için içindeki maddeler derişir, yoğunluk artar (II).\nTüm öncüller gerçekleşir!"
+  },
+  {
+    "id": "bio_u2_pl_o02",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Kolaylaştırılmış difüzyon olayı aşağıdaki özelliklerden hangileri ile AKTİF TAŞIMAYA benzerlik gösterir?\nI. Maddenin çok yoğundan az yoğuna taşınması\nII. Monomer moleküllerin geçişini sağlaması\nIII. Hücre zarındaki taşıyıcı proteinlerin görev alması",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "II ve III",
+    "aciklama": "🧬 Karşılaştırma Notu:\n• Taşıyıcı protein kullanılması ve monomer taşınması hem kolaylaştırılmış difüzyonda hem aktif taşımada ortaktır (II ve III).\n• I. öncül (çoktan aza geçiş) sadece difüzyona aittir; aktif taşımada azdan çoğa taşınır."
+  },
+  {
+    "id": "bio_u2_pl_o03",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Aktif taşıma ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Hücre içi ve dışı arasındaki yoğunluk farkının zamanla azalmasına neden olur.",
+      "Taşıyıcı proteinler ve enzimler görev yapar.",
+      "Hücre zarından geçebilecek büyüklükteki maddelerin taşınmasını sağlar.",
+      "Moleküllerin az yoğun ortamdan çok yoğun ortama taşınmasını sağlar.",
+      "Madde taşınması sırasında ATP enerjisi harcanır."
+    ],
+    "cevap": "Hücre içi ve dışı arasındaki yoğunluk farkının zamanla azalmasına neden olur.",
+    "aciklama": "⭐ ÖSYM & Palme Klasiği:\nDifüzyon iki ortam arasındaki farkı azaltıp eşitler. AKTİF TAŞIMA ise az olan taraftan çok olan tarafa madde pompaladığı için ortamlar arasındaki yoğunluk farkını KORUR veya ARTIRIR, asla azaltmaz!"
+  },
+  {
+    "id": "bio_u2_pl_o04",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Üç farklı organelde gerçekleşen olaylar şunlardır:\n• X organelinde: Oksijen kullanılarak su açığa çıkarılmaktadır.\n• Y organelinde: Büyük moleküllerin hücre içi sindirimi gerçekleşmektedir.\n• Z organelinde: Hücre bölünmesi sırasında iğ ipliklerinin organizasyonu sağlanmaktadır.\nBuna göre X, Y ve Z organelleri aşağıdakilerden hangisinde doğru eşleştirilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "X: Mitokondri, Y: Lizozom, Z: Sentrozom",
+      "X: Kloroplast, Y: Lizozom, Z: Sentrozom",
+      "X: Mitokondri, Y: Koful, Z: Golgi",
+      "X: Mitokondri, Y: Golgi, Z: Endoplazmik retikulum",
+      "X: Lizozom, Y: Golgi, Z: Mitokondri"
+    ],
+    "cevap": "X: Mitokondri, Y: Lizozom, Z: Sentrozom",
+    "aciklama": "🧬 Eşleştirme:\n• O2'li solunumda oksijeni suya çeviren: Mitokondri (X)\n• Hücre içi sindirimi yapan: Lizozom (Y)\n• Hayvan hücresinde iğ ipliği oluşturan: Sentrozom (Z)"
+  },
+  {
+    "id": "bio_u2_pl_o05",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Özdeş üç bitki hücresi yoğunlukları farklı P, R ve S ortamlarına konulup bekletildiğinde;\n• P ortamında: Çeper ile zar arası mesafe başlangıca göre azalmıştır.\n• R ortamında: Çeper ile zar arası mesafe değişmemiştir.\n• S ortamında: Çeper ile zar arası mesafe artmıştır.\nBuna göre hücrelerin bırakıldığı P, R ve S ortamlarının yoğunlukları hücre yoğunluğuna göre nasıldır?",
+    "gorsel": null,
+    "siklar": [
+      "P: Hipotonik, R: İzotonik, S: Hipertonik",
+      "P: Hipertonik, R: İzotonik, S: Hipotonik",
+      "P: İzotonik, R: Hipertonik, S: Hipotonik",
+      "P: Hipotonik, R: Hipertonik, S: İzotonik",
+      "P: Hipertonik, R: Hipotonik, S: İzotonik"
+    ],
+    "cevap": "P: Hipotonik, R: İzotonik, S: Hipertonik",
+    "aciklama": "🧬 Grafik ve Ortam Yorumu:\n• Mesafe azaldıysa hücre su almış ve şişmiştir -> P = HİPOTONİK\n• Mesafe değişmediyse osmotik dengededir -> R = İZOTONİK\n• Mesafe arttıysa hücre su kaybetmiş büzülmüştür -> S = HİPERTONİK"
+  },
+  {
+    "id": "bio_u2_pl_o06",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Ökaryot bir bitki hücresinde kloroplastın ürettiği ATP molekülleri aşağıdaki olaylardan hangisinde KULLANILIR?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnızca kloroplast içindeki fotosentez reaksiyonlarında (CO2 bağlanmasında)",
+      "Ribozomdaki protein sentezinde",
+      "Hücre zarındaki aktif taşıma olaylarında",
+      "Hücre bölünmesinde kromozomların hareketinde",
+      "Golgide salgı maddelerinin paketlenmesinde"
+    ],
+    "cevap": "Yalnızca kloroplast içindeki fotosentez reaksiyonlarında (CO2 bağlanmasında)",
+    "aciklama": "⭐ ÖSYM'nin En Büyük Kuralı:\nKloroplast fotofosforilasyon ile ürettiği ATP'yi ASLA sitoplazmaya veya diğer organellere vermez! O ATP sadece ve sadece kloroplastın kendi içinde fotosentezde glikoz sentezlemek için kullanılır. Hücrenin genel ATP ihtiyacını Mitokondri karşılar."
+  },
+  {
+    "id": "bio_u2_pl_o07",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Tatlı sularda yaşayan bir paramesyum hücresinde kontraktil kofulun çalışma hızının zamanla YAVAŞLADIĞI tespit edilmiştir. Bu durum paramesyumun nasıl bir ortama konulduğunu gösterir?",
+    "gorsel": null,
+    "siklar": [
+      "Kendi sitoplazmasına göre daha yoğun (hipertonik) tuzlu bir ortama",
+      "Tamamen saf suya (hipotonik ortama)",
+      "Işık şiddetinin yüksek olduğu ortama",
+      "Oksijen konsantrasyonu artırılmış ortama",
+      "Sıcaklığın optimum seviyeye çıkarıldığı ortama"
+    ],
+    "cevap": "Kendi sitoplazmasına göre daha yoğun (hipertonik) tuzlu bir ortama",
+    "aciklama": "🧬 Kontraktil Koful Mantığı:\nKontraktil koful içeri giren fazla suyu atmak için çalışır. Eğer ortam tuzlu/hipertonik olursa hücreye su girişi durur veya hücre su kaybeder. İçeri su girmediği için kontraktil kofulun çalışmasına gerek kalmaz ve yavaşlar."
+  },
+  {
+    "id": "bio_u2_pl_o08",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Bir hayvan hücresinde sentrozom organelinin yapısı ile ilgili aşağıdaki bilgilerden hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Birbirine dik iki sentriyolden oluşur ve her sentriyol dokuz adet üçerli mikrotübülden meydana gelir.",
+      "Çift katlı zar yapısına sahiptir ve içinde DNA bulunur.",
+      "Protein sentezinin birincil merkezidir.",
+      "Gelişmiş bitki hücrelerinde hücre çeperini oluşturur.",
+      "Yalnızca mayoz bölünmede görev yapar, mitozda görev yapmaz."
+    ],
+    "cevap": "Birbirine dik iki sentriyolden oluşur ve her sentriyol dokuz adet üçerli mikrotübülden meydana gelir.",
+    "aciklama": "🧬 Biyolog Notu:\nSentrozom zarsızdır. Birbirine dik iki sentriyolden oluşur. Her sentriyolde 9x3 = 27 adet mikrotübül protein iplikçiği bulunur. Hücre bölünmesinde iğ ipliklerini oluşturur."
+  },
+  {
+    "id": "bio_u2_pl_o09",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Hücre zarından madde geçişlerinde moleküllerin difüzyon hızını aşağıdakilerden hangisi AZALTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Molekül büyüklüğünün artması",
+      "Ortam sıcaklığının optimum sınırlarda artması",
+      "İki ortam arasındaki yoğunluk farkının artması",
+      "Zardaki por sayısının artması",
+      "Molekülün yağda çözünürlüğünün artması"
+    ],
+    "cevap": "Molekül büyüklüğünün artması",
+    "aciklama": "🧬 Difüzyon Hızını Etkileyen Faktörler:\n• Molekül büyüdükçe (ağırlığı arttıkça) zardan geçişi zorlaşır ve difüzyon hızı AZALIR.\n• Sıcaklık, yoğunluk farkı, por sayısı ve yağda çözünürlük ise difüzyon hızını ARTIRIR."
+  },
+  {
+    "id": "bio_u2_pl_o10",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki hücresel yapılardan hangisi tek katlı zara sahip organeller grubunda YER ALMAZ?",
+    "gorsel": null,
+    "siklar": [
+      "Mitokondri",
+      "Golgi cisimciği",
+      "Endoplazmik retikulum",
+      "Lizozom",
+      "Peroksizom"
+    ],
+    "cevap": "Mitokondri",
+    "aciklama": "🧬 Organel Zar Sınıflandırması:\n• Zarsızlar: Ribozom, Sentrozom\n• Tek zarlılar: ER, Golgi, Lizozom, Koful, Peroksizom\n• Çift zarlılar: Mitokondri, Kloroplast, Çekirdek zarı"
+  },
+  {
+    "id": "bio_u2_pl_o11",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Genç bir bitki hücresi yaşlandıkça hücrede meydana gelen değişimlerle ilgili hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Kofullar birleşerek büyük bir merkezi koful oluşturur ve çeper kalınlaşır.",
+      "Sitoplazma miktarı artar ve çekirdek hücrenin tam ortasına yerleşir.",
+      "Hücre çeperi incelir ve esnekliği artar.",
+      "Hücrenin metabolizma hızı maksimuma ulaşır.",
+      "Mitokondri sayısı kloroplast sayısını geçer."
+    ],
+    "cevap": "Kofullar birleşerek büyük bir merkezi koful oluşturur ve çeper kalınlaşır.",
+    "aciklama": "🧬 Bitki Büyüme Mantığı:\nBitki hücresi yaşlandıkça:\n1) Çeperde lignin ve süberin birikir, çeper kalınlaşır.\n2) Küçük kofullar birleşir ve devasa merkezi koful oluşur.\n3) Çekirdek kenara doğru itilir ve metabolizma yavaşlar."
+  },
+  {
+    "id": "bio_u2_pl_o12",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Maddelerin hücre zarından geçiş kolaylığı ile ilgili aşağıdaki kıyaslamalardan hangisi YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Negatif (-) yüklü iyonlar, nötr atomlara göre daha kolay geçer.",
+      "Küçük moleküller, büyük moleküllere göre daha kolay geçer.",
+      "Nötr atomlar, iyonlara göre daha kolay geçer.",
+      "Yağda çözünen maddeler (A, D, E, K), suda çözünenlere göre daha kolay geçer.",
+      "Yağı çözen maddeler (alkol, eter), çözemeyenlere göre daha kolay geçer."
+    ],
+    "cevap": "Negatif (-) yüklü iyonlar, nötr atomlara göre daha kolay geçer.",
+    "aciklama": "⭐ ÖSYM Kuralı:\nZar geçiş kuralları:\n1. Nötr atomlar > İyonlar (Nötrler iyonlardan daha kolay geçer!)\n2. İyonlar arasında ise (-) iyonlar > (+) iyonlardan daha kolay geçer.\nDolayısıyla negatif iyonların nötrden kolay geçtiği iddiası yanlıştır!"
+  },
+  {
+    "id": "bio_u2_pl_o13",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Bir insanın karaciğer hücrelerinde ilaçların toksik etkilerini yok etme (detoksifikasyon) ve glikojen depolama görevlerinde en aktif çalışan organel hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Granülsüz (Düz) Endoplazmik Retikulum",
+      "Granüllü Endoplazmik Retikulum",
+      "Ribozom",
+      "Lizozom",
+      "Sentrozom"
+    ],
+    "cevap": "Granülsüz (Düz) Endoplazmik Retikulum",
+    "aciklama": "🧬 Biyolog Notu:\nGranülsüz ER (Düz ER) karaciğerde alkol, ilaç ve zehirleri etkisiz hale getirir (detoksifikasyon), ayrıca karbonhidrat ve lipit metabolizmasını yürütür."
+  },
+  {
+    "id": "bio_u2_pl_o14",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Orta",
+    "soru": "Hücre zarında bulunan glikoproteinlerin sentezinde aşağıdaki organellerden hangisinin doğrudan bir katkısı BULUNMAZ?",
+    "gorsel": null,
+    "siklar": [
+      "Sentrozom",
+      "Ribozom",
+      "Granüllü Endoplazmik Retikulum",
+      "Golgi cisimciği",
+      "Mitokondri (ATP sağlama)"
+    ],
+    "cevap": "Sentrozom",
+    "aciklama": "🧬 Biyolog Notu:\nGlikoprotein yapımında protein kısmı ribozomda sentezlenir, granüllü ER'de taşınır, golgide şekerle birleştirilir, mitokondri ise ATP sağlar. Sentrozomun ise sadece iğ ipliği oluşturma görevi vardır; salgı yapımında rolü yoktur."
+  },
+  {
+    "id": "bio_u2_pl_z01",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Denizde yaşayan kemikli bir balık türünün solungaç hücreleri, hücre içi sodyum derişimi deniz suyundan daha düşük olmasına rağmen deniz suyuna sürekli sodyum pompalamaktadır. Bu olayla ilgili;\nI. Balık solungaç hücreleri bu işlem sırasında ATP harcar.\nII. Sodyum iyonları hücre zarındaki taşıyıcı proteinler aracılığıyla atılır.\nIII. Bu taşıma şekli basit difüzyondur.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "🧬 Zor Soru Analizi:\nHücre içi sodyum az, dışarısı çoktur. Az yoğundan çok yoğuna doğru iyon pompalanması AKTİF TAŞIMADIR. Aktif taşımada taşıyıcı proteinler görev yapar ve ATP harcanır (I ve II doğru). Difüzyon olamaz (III yanlış)."
+  },
+  {
+    "id": "bio_u2_pl_z02",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Modern Hücre Teorisi ile ilgili ortaya atılan ilkelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Tüm canlılar kalıtım maddesi olarak RNA molekülü taşır.",
+      "Tüm canlılar bir ya da birden fazla hücreden oluşmuştur.",
+      "Hücre, canlıların temel yapısal ve işlevsel birimidir.",
+      "Yeni hücreler var olan hücrelerin bölünmesiyle meydana gelir.",
+      "Hücreler kalıtım maddelerini bölünerek yavru hücrelere aktarırlar."
+    ],
+    "cevap": "Tüm canlılar kalıtım maddesi olarak RNA molekülü taşır.",
+    "aciklama": "🧬 Hücre Teorisi İlkeleri:\nTüm hücresel canlıların kalıtım maddesi DNA'dır! Sadece bazı virüsler (örneğin grip, HIV) kalıtım maddesi olarak RNA taşır ancak virüsler hücresel yapıda olmadıkları için hücre teorisinin kapsamına girmezler."
+  },
+  {
+    "id": "bio_u2_pl_z03",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Lizozom organelinin içindeki hidrolitik enzimlerin optimum çalışma pH'si asidiktir (pH ~4.8). Hücre sitoplazmasının pH'si ise yaklaşık 7.2'dir. Bu pH farkının hücre için sağladığı en önemli avantaj aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Kazara tek bir lizozom zarı patlarsa enzimlerin nötr sitoplazmada inaktif kalarak hücreyi sindirmesini önlemek",
+      "Lizozomun ATP üretimini hızlandırmak",
+      "Mitokondrinin glikoz yıkımını desteklemek",
+      "Hücre çekirdeğinin bölünmesini kolaylaştırmak",
+      "Hücre zarındaki aktif taşımayı durdurmak"
+    ],
+    "cevap": "Kazara tek bir lizozom zarı patlarsa enzimlerin nötr sitoplazmada inaktif kalarak hücreyi sindirmesini önlemek",
+    "aciklama": "🧬 Harika Bir Koruma Mekanizması:\nLizozom enzimleri asidik ortamda aktiftir. Eğer tek bir lizozom kazara patlarsa, sitoplazmanın nötr ortamında (pH 7.2) enzimler çalışamaz ve hücre kendi kendini sindirip ölmekten korunmuş olur."
+  },
+  {
+    "id": "bio_u2_pl_z04",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Mitokondri ve kloroplastın iç zarlarındaki ETS (Elektron Taşıma Sistemi) düzeni incelendiğinde mitokondride krista kıvrımları, kloroplastta ise tilakoit disklerin granumları oluşturduğu görülür. Bu yapısal adaptasyonun ortak amacı nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Zar yüzey alanını artırarak birim zamanda üretilen ATP miktarını maksimize etmek",
+      "Organellerin hücre bölünmesinde sentrozoma bağlanmasını sağlamak",
+      "Glikozun doğrudan hücre dışına atılmasını sağlamak",
+      "DNA replikasyonunu engellemek",
+      "Klorofillerin sitoplazmaya dağılmasını sağlamak"
+    ],
+    "cevap": "Zar yüzey alanını artırarak birim zamanda üretilen ATP miktarını maksimize etmek",
+    "aciklama": "🧬 Biyolojide Yüzey / Hacim Kuralı:\nZar ne kadar çok kıvrım yaparsa (krista ve tilakoit diskler), o kadar çok ETS elemanı ve ATP sentaz enzimi yerleşebilir. Amaç yüzey alanını artırıp maksimum ATP üretmektir."
+  },
+  {
+    "id": "bio_u2_pl_z05",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Hücre iskeletinin mikrotübül yapısını bozan kolşisin maddesi bölünmekte olan bir hücreye verildiğinde hücrede ilk olarak hangi olayın aksaması beklenir?",
+    "gorsel": null,
+    "siklar": [
+      "İğ ipliklerinin oluşamaması ve kromozomların kutuplara çekilememesi",
+      "DNA replikasyonunun durması",
+      "Ribozomlarda protein sentezinin durması",
+      "Hücre zarından glikoz difüzyonunun engellenmesi",
+      "Mitokondride ATP sentezinin durması"
+    ],
+    "cevap": "İğ ipliklerinin oluşamaması ve kromozomların kutuplara çekilememesi",
+    "aciklama": "🧬 Hücre İskeleti Detayı:\nİğ iplikleri MİKROTÜBÜL yapılıdır. Kolşisin mikrotübül sentezini engellediği için iğ iplikleri oluşamaz ve kromozomlar ayrılamaz (hücre metafazda kilitlenir)."
+  },
+  {
+    "id": "bio_u2_pl_z06",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Saprofit (ayrıştırıcı) bir mantar hücresinin dış ortamdaki ölü organizma proteinlerini sindirip beslenmesi sürecinde aşağıdaki olaylardan hangisi GERÇEKLEŞMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "Büyük protein moleküllerini fagositoz ile hücre içine alma",
+      "Sindirim enzimlerini ekzositoz ile dış ortama salgılama",
+      "Dış ortamda oluşan amino asitleri kolaylaştırılmış difüzyon veya aktif taşımayla içeri alma",
+      "Enzim sentezi için ribozomda protein üretme",
+      "Salgı kofulu oluştururken golgi organelini kullanma"
+    ],
+    "cevap": "Büyük protein moleküllerini fagositoz ile hücre içine alma",
+    "aciklama": "⭐ ÖSYM Tuzağı:\nMantarların hücre çeperi (kitin) vardır! Çeperi olan hiçbir canlı ENDOSİTOZ / FAGOSİTOZ YAPAMAZ! Mantarlar enzimleri dışarı salgılar (ekzositoz), besini dışarıda sindirir ve içeri sadece küçük monomerleri (amino asitleri) alırlar."
+  },
+  {
+    "id": "bio_u2_pl_z07",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Saf su dolu bir kaba konulan bir bitki hücresinde turgor basıncının (TB) artmasına bağlı olarak meydana gelen değişimlerle ilgili hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Emme kuvveti (EK) giderek azalır ve TB = OB olduğunda sıfır olur.",
+      "Hücrenin osmotik basıncı (OB) sürekli artar.",
+      "Hücre çeperi patlayarak hemoliz gerçekleşir.",
+      "Hücre dışarıya sürekli aktif taşıma ile su pompalar.",
+      "Hücre içi derişim artar."
+    ],
+    "cevap": "Emme kuvveti (EK) giderek azalır ve TB = OB olduğunda sıfır olur.",
+    "aciklama": "💡 Matematiksel Eşitlik:\nEK = OB - TB formülüne göre; hücre su aldıkça TB yükselir, OB düşer. Turgor basıncı osmotik basınca eşitlendiğinde (TB = OB), Emme Kuvveti SIFIR olur ve hücre artık net su alamaz."
+  },
+  {
+    "id": "bio_u2_pl_z08",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Hücre zarından madde taşınmasında endositoz ve ekzositoz olaylarının difüzyondan en temel farkı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Yoğunluk farkına bağlı olmaksızın zardan geçemeyen polimer maddelerin taşınması ve koful oluşması",
+      "Maddelerin sadece hücre dışından hücre içine doğru tek yönlü geçmesi",
+      "Sadece hayvan hücrelerinde görülebilmesi",
+      "Monomerlerin taşıyıcı proteinlerle taşınması",
+      "Zar yüzeyinin hiçbir zaman değişmemesi"
+    ],
+    "cevap": "Yoğunluk farkına bağlı olmaksızın zardan geçemeyen polimer maddelerin taşınması ve koful oluşması",
+    "aciklama": "🧬 Temel Ayrım:\nDifüzyon çoktan aza doğru yoğunluk farkıyla gerçekleşir. Endositoz ve ekzositoz ise yoğunluk farkına BAKMAKSIZIN büyük molekülleri koful oluşturarak ATP harcayarak taşır."
+  },
+  {
+    "id": "bio_u2_pl_z09",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Ökaryot bir hücrede sentrozom organelinin eşlenmesi hücre döngüsünün hangi evresinde gerçekleşir?",
+    "gorsel": null,
+    "siklar": [
+      "İnterfaz",
+      "Profaz",
+      "Metafaz",
+      "Anafaz",
+      "Telofaz"
+    ],
+    "cevap": "İnterfaz",
+    "aciklama": "🧬 Hücre Bölünmesi Bağlantısı:\nSentrozom tıpkı DNA gibi hücre bölünmeye hazırlanırken İNTERFAZ evresinde (G2 evresinde) eşlenerek iki katına çıkar. Profazda ise kutuplara doğru çekilmeye başlar."
+  },
+  {
+    "id": "bio_u2_pl_z10",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "Zor",
+    "soru": "Yoğunluğu %1 tuz olan bir tatlı su algi, yoğunluğu %0.01 olan göl suyundan içeriye sürekli aktif taşıma ile potasyum iyonu almaktadır. Bu alge solunum inhibitörü (oksijenli solunumu engelleyen zehir) verilirse hücrede hangisi ilk olarak gerçekleşir?",
+    "gorsel": null,
+    "siklar": [
+      "Potasyumun aktif taşınması durur ve zamanla potasyum difüzyonla dışarı kaçarak yoğunluklar eşitlenir.",
+      "Alg hücresi hemen hemoliz olur.",
+      "Hücrenin fotosentez hızı aniden tavan yapar.",
+      "Hücre çeperi erir.",
+      "Kontraktil koful daha hızlı çalışmaya başlar."
+    ],
+    "cevap": "Potasyumun aktif taşınması durur ve zamanla potasyum difüzyonla dışarı kaçarak yoğunluklar eşitlenir.",
+    "aciklama": "🧬 Mantık Adımları:\nSolunum zehri ATP üretimini durdurur. ATP durunca aktif taşıma biter. Aktif taşıma durunca hücre içindeki yüksek potasyum, pasif difüzyonla dışarı kaçar ve sonunda ortamla hücre içi eşitlenir."
+  },
+  {
+    "id": "bio_u2_pl_osym01",
+    "kaynak": "Palme TYT Biyoloji (Sarmal Deney)",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bilim insanları fare hücresi ile insan hücresini laboratuvar ortamında kaynaştırarak hibrit bir hücre elde etmişlerdir. Başlangıçta farenin zar proteinleri mavi, insanın zar proteinleri kırmızı floresan boyayla işaretlenmiştir. Kaynaşmadan 40 dakika sonra mavi ve kırmızı proteinlerin tüm hücre zarı yüzeyinde eşit ve mozaik şeklinde dağıldığı gözlenmiştir.\nBu deney aşağıdakilerden hangisini KESİNLİKLE KANITLAR?",
+    "gorsel": null,
+    "siklar": [
+      "Hücre zarının dinamik ve akıcı bir yapıya sahip olduğunu",
+      "Hücre zarında proteinlerin sabit ve hareketsiz durduğunu",
+      "Hücre zarının tam geçirgen olduğunu",
+      "İnsan ve fare hücrelerinin aynı kromozom sayısına sahip olduğunu",
+      "Hücre zarında sadece protein moleküllerinin bulunduğunu"
+    ],
+    "cevap": "Hücre zarının dinamik ve akıcı bir yapıya sahip olduğunu",
+    "aciklama": "⭐ Biyoloji Tarihinin En Meşhur Deneyi (Frye-Edidin Deneyi):\nİnsan ve fare zar proteinlerinin bir süre sonra birbirine karışması, zar proteinlerinin ve lipitlerinin akıcı mozaik zar modeline göre yanlamasına serbestçe hareket edebildiğini (AKICI olduğunu) doğrudan kanıtlar!"
+  },
+  {
+    "id": "bio_u2_pl_osym02",
+    "kaynak": "Palme TYT Biyoloji (Karma Soru)",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir hücrede üç farklı maddenin hücre içi ve dışı derişimleri verilmiştir:\n• I. Madde: Hücre dışı %3 Glikoz → Hücre içi %2 Glikoz\n• II. Madde: Hücre dışı %4 Protein → Hücre içi %0 Protein (İçeri alınıyor)\n• III. Madde: Hücre dışı %2 Sodyum → Hücre içi %1 Sodyum (Hücre dışına atılıyor)\nNumaralandırılmış maddelerin taşınma biçimleri sırasıyla aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "I: Difüzyon, II: Endositoz, III: Aktif taşıma",
+      "I: Aktif taşıma, II: Endositoz, III: Difüzyon",
+      "I: Difüzyon, II: Ekzositoz, III: Difüzyon",
+      "I: Endositoz, II: Aktif taşıma, III: Difüzyon",
+      "I: Aktif taşıma, II: Aktif taşıma, III: Difüzyon"
+    ],
+    "cevap": "I: Difüzyon, II: Endositoz, III: Aktif taşıma",
+    "aciklama": "🧬 Tablo Analizi:\n1) Glikoz çoktan (%3) aza (%2) giriyor -> DİFÜZYON\n2) Protein polimerdir, zardan geçemez, içeri alınıyorsa -> ENDOSİTOZ\n3) Sodyum az olduğu hücre içinden (%1) çok olduğu hücre dışına (%2) pompalanıyor -> AKTİF TAŞIMA"
+  },
+  {
+    "id": "bio_u2_pl_osym03",
+    "kaynak": "Palme TYT Biyoloji (Karma Soru)",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "İnsan vücudundaki hücre tipleri ve içerdikleri organel yoğunlukları eşleştirildiğinde aşağıdakilerden hangisi YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Çizgili kas hücresi → Sentrozom organeli sayısı maksimum düzeydedir.",
+      "Kalp kası hücresi → Mitokondri sayısı ve ATP üretimi çok yüksektir.",
+      "Tükürük ve pankreas bezi hücresi → Golgi aygıtı ve salgı kofulları çok fazladır.",
+      "Akyuvar hücresi → Yabancı mikropları sindirmek için Lizozom sayısı çok fazladır.",
+      "Karaciğer hücresi → Zehirleri temizlemek için Granülsüz ER ve Peroksizom oldukça gelişmiştir."
+    ],
+    "cevap": "Çizgili kas hücresi → Sentrozom organeli sayısı maksimum düzeydedir.",
+    "aciklama": "⭐ ÖSYM Tuzağı:\nOlgun çizgili kas hücreleri, sinir hücreleri ve olgun alyuvarlar BÖLÜNME YETENEKLERİNİ KAYBETMİŞTİR! Bu yüzden sentrozom organeli taşımazlar veya sentrozomları işlevsizdir."
+  },
+  {
+    "id": "bio_u2_pl_osym04",
+    "kaynak": "Palme TYT Biyoloji (Karma Soru)",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir bitki hücresinde fotosentez hızı oksijenli solunum hızından DAHA YÜKSEK olduğu bir zaman diliminde hücrede aşağıdaki değişimlerden hangisinin gerçekleşmesi BEKLENMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "Hücrenin sitoplazmasındaki karbondioksit miktarının artması",
+      "Kloroplastın mitokondriye oksijen vermesi",
+      "Hücrede üretilen glikoz miktarının tüketilen glikozdan fazla olması",
+      "Kloroplastta üretilen glikozun lökoplastta nişastaya dönüştürülmesi",
+      "Hücrenin kuru ağırlığının artması"
+    ],
+    "cevap": "Hücrenin sitoplazmasındaki karbondioksit miktarının artması",
+    "aciklama": "🧬 Mantık Adımları:\nFotosentez hızı solunumdan yüksekse kloroplast ortamdaki tüm CO2'yi tüketir, hatta dışarıdan da CO2 alır. Dolayısıyla karbondioksit miktarı ARTMAZ, HIZLA AZALIR!"
+  },
+  {
+    "id": "bio_u2_pl_osym05",
+    "kaynak": "Palme TYT Biyoloji (Karma Soru)",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Ökaryotik hücre iskeleti elemanları olan mikrofilament, ara filament ve mikrotübüller ile ilgili;\nI. Mikrofilamentler aktin proteininden oluşur, kas kasılması ve boğumlanmada görev alır.\nII. Mikrotübüller tübülin proteininden oluşur, iğ ipliklerini, sil ve kamçıyı oluşturur.\nIII. Ara filamentler en kararlı olanıdır, çekirdeği ve organelleri yerinde sabitler.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Hücre İskeletinin Özeti:\nÜç öncül de MEB kitabındaki tanımdır:\n• Mikrofilament: En ince, aktin, hücre hareketi ve boğumlanma.\n• Mikrotübül: En kalın, tübülin, iğ iplikleri, sentrozom, sil/kamçı.\n• Ara filament: Orta kalınlıkta, en dayanıklı, organel sabitleyici."
+  },
+  {
+    "id": "bio_u2_pl_osym06",
+    "kaynak": "Palme TYT Biyoloji (Karma Soru)",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Böbrek yetmezliği olan hastalarda uygulanan diyaliz makinesinin çalışma prensibi hücre zarından madde taşınma mekanizmalarından hangisine dayanır?",
+    "gorsel": null,
+    "siklar": [
+      "Yarı geçirgen zardan küçük zararlı moleküllerin (üre, tuz) difüzyonla diyaliz sıvısına geçmesi",
+      "Kan proteinlerinin fagositoz ile temizlenmesi",
+      "Alyuvarların aktif taşıma ile dışarı atılması",
+      "Zardan ekzositoz ile su çekilmesi",
+      "Kandaki minerallerin pinositoz ile geri emilmesi"
+    ],
+    "cevap": "Yarı geçirgen zardan küçük zararlı moleküllerin (üre, tuz) difüzyonla diyaliz sıvısına geçmesi",
+    "aciklama": "🧬 Tıbbi Biyoloji & ÖSYM:\nDiyaliz, yarı geçirgen zar üzerinden PASİF DİFÜZYON prensibiyle çalışır. Kandaki üre ve atık mineraller konsantrasyon farkıyla diyaliz sıvısına geçer; kan proteinleri ve kan hücreleri ise zardan geçemeyecek kadar büyük olduğundan kanda kalır."
+  },
+  {
+    "id": "bio_u2_pl_osym07",
+    "kaynak": "Palme TYT Biyoloji (Karma Soru)",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir bakteri hücresi ile bir kara yosunu (bitki) hücresi karşılaştırıldığında aşağıdakilerden hangisi her iki hücre için ORTAKTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Dış kısımda koruyucu bir hücre duvarı (çeper) bulundurma",
+      "Çift zarlı kloroplast organeline sahip olma",
+      "Çekirdek zarı içerisinde doğrusal DNA taşıma",
+      "Endoplazmik retikulum kanal sistemine sahip olma",
+      "Mitokondri organelinde oksijenli solunum yapma"
+    ],
+    "cevap": "Dış kısımda koruyucu bir hücre duvarı (çeper) bulundurma",
+    "aciklama": "🧬 Karşılaştırma Analizi:\nHem bakterilerde (peptidoglikan) hem bitkilerde (selüloz) hücre duvarı/çeperi bulunur. Ancak kloroplast, mitokondri, ER ve çekirdek zarı yalnızca ökaryot olan kara yosununda bulunur; bakteride bulunmaz."
+  },
+  {
+    "id": "bio_u2_pl_osym08",
+    "kaynak": "Palme TYT Biyoloji (Karma Soru)",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Ökaryot bir hücrede çekirdek zarı, granüllü endoplazmik retikulum ve golgi aygıtı arasındaki ilişkiyi açıklayan 'Endomembran (İç Zar) Sistemi' ile ilgili hangisi YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Mitokondri ve kloroplastın iç zarları da endomembran sisteminin doğrudan bir parçasıdır.",
+      "Çekirdek dış zarı endoplazmik retikulum ile fiziksel olarak bağlantılıdır.",
+      "ER'den kopan taşıyıcı veziküller Golgi aygıtının cis yüzeyine kaynaşır.",
+      "Golgiden ayrılan salgı kofulları hücre zarı ile birleşerek ekzositoz yapar.",
+      "Bu sistem hücre içinde dinamik bir zar ve madde akışı sağlar."
+    ],
+    "cevap": "Mitokondri ve kloroplastın iç zarları da endomembran sisteminin doğrudan bir parçasıdır.",
+    "aciklama": "⭐ ÖSYM Seviyesi Detay:\nEndomembran sistemi; çekirdek zarı, ER, golgi, lizozom, koful ve hücre zarını kapsar. Mitokondri ve kloroplast ise endosimbiyoz kökenli bağımsız organellerdir; zarları endomembran sistemine doğrudan katılmaz!"
+  },
+  {
+    "id": "bio_u2_pl_osym09",
+    "kaynak": "Palme TYT Biyoloji (Karma Soru)",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bitki hücrelerinde turgor basıncının sağladığı fizyolojik faydalar arasında aşağıdakilerden hangisi YER ALMAZ?",
+    "gorsel": null,
+    "siklar": [
+      "Hücrenin genetik materyalinin krossing-over yapmasını sağlamak",
+      "Otsu bitkilerin dik ve diri durmasını sağlamak",
+      "Yapraklarda gaz alışverişini sağlayan stomaların (gözeneklerin) açılıp kapanmasını kontrol etmek",
+      "Küstüm otu gibi bitkilerde nasti (ırganım) hareketlerinin gerçekleşmesini sağlamak",
+      "Kök hücrelerinin gençleşmesini ve büyümesini desteklemek"
+    ],
+    "cevap": "Hücrenin genetik materyalinin krossing-over yapmasını sağlamak",
+    "aciklama": "🧬 Turgor Basıncının Faydaları:\nTurgor mekanik destek, stoma açılması ve ırganım hareketlerini sağlar. Krossing-over ise mayoz bölünmede homolog kromozomlar arasında gerçekleşen genetik bir olaydır, turgor ile hiçbir ilgisi yoktur."
+  },
+  {
+    "id": "bio_u2_pl_osym10",
+    "kaynak": "Palme TYT Biyoloji (Karma Soru)",
+    "konu": "2. Hücre ve Organelleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Kök hücre teknolojisi ve hücre farklılaşması ile ilgili;\nI. Embriyonik kök hücreler vücuttaki tüm hücre tiplerine dönüşebilme potansiyeline sahiptir.\nII. Yetişkin bir bireyin kemik iliğinde bulunan kök hücreler kan hücrelerine farklılaşabilir.\nIII. Farklılaşmış tüm vücut hücrelerinin DNA nükleotid dizilimi birbirinden tamamen farklıdır.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "⭐ ÖSYM Genetik Kuralı:\n• Bir bireyin karaciğer, göz veya kas hücresinin DNA dizilimleri TAMAMEN AYNIDIR! Farklı olan tek şey HANGİ GENLERİN AKTİF olduğudur (aktif genler farklıdır). Bu yüzden III kesinlikle yanlıştır!\n• I ve II öncülleri ise kök hücrenin doğru özellikleridir."
+  }
+]

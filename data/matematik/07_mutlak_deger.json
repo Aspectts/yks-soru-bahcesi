@@ -1,0 +1,1889 @@
+[
+  {
+    "id": "mat_07_k_01",
+    "kaynak": "YKS TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "|-7| + |4 - 9| - |-3| işleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "9",
+      "15",
+      "11",
+      "5",
+      "8"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nMutlak değer uzaklık belirtir, içi negatif olsa da dışarı POZİTİF çıkar.\n1) |-7| = +7\n2) 4 - 9 = -5 olduğundan |-5| = +5\n3) |-3| = +3\n4) İşlemi yapalım: 7 + 5 - 3 = 12 - 3 = 9 bulunur."
+  },
+  {
+    "id": "mat_07_o_01",
+    "kaynak": "YKS TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "|2x - 3| = 7 denklemini sağlayan x değerlerinin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "2"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n|A| = k denklemi iki duruma ayrılır (A = k veya A = -k):\n1. Durum:\n   2x - 3 = 7\n   2x = 10 → x₁ = 5\n2. Durum:\n   2x - 3 = -7\n   2x = -4 → x₂ = -2\n3) Köklerin toplamı: 5 + (-2) = 3 bulunur."
+  },
+  {
+    "id": "mat_07_z_01",
+    "kaynak": "YKS TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Zor",
+    "soru": "|x - 2| + |x + 6| ifadesinin alabileceği EN KÜÇÜK değer kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "8",
+      "4",
+      "6",
+      "10",
+      "0"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Geometrik Uzaklık Taktiği:\n|x - a| + |x - b| ifadesinin en küçük değeri, sayı doğrusundaki a ile b noktaları arasındaki uzaklığa eşittir!\n1) Kökler: x - 2 = 0 → x = 2\n   x + 6 = 0 → x = -6\n2) x = 2 koyarsak: |0| + |2 + 6| = 8\n3) x = -6 koyarsak: |-6 - 2| + |0| = |-8| = 8\n4) En küçük değer daima 8'dir."
+  },
+  {
+    "id": "mat_07_osym_01",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir kargo firması, ağırlığı 15 kg olan bir paketin ağırlığını ölçtüğünde tartının en fazla 0,4 kg hata payı ile ölçüm yaptığını belirtiyor. Buna göre tartının gösterdiği x değerini ifade eden eşitsizlik aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "|x - 15| ≤ 0,4",
+      "|x - 0,4| ≤ 15",
+      "|x + 15| ≤ 0,4",
+      "|x - 15| ≥ 0,4",
+      "|x - 14,6| ≤ 0,4"
+    ],
+    "cevap": "|x - 15| ≤ 0,4",
+    "aciklama": "⭐ ÖSYM'nin Klasik 'Hata Payı' Eşitsizlik Kalıbı:\n1) Gerçek değer 15 kg.\n2) Ölçülen değer x ile gerçek değer 15 arasındaki fark: |x - 15|\n3) Bu fark en fazla 0,4 kg olabileceği için:\n   |x - 15| ≤ 0,4 olarak modellenir."
+  },
+  {
+    "id": "mat_07_k_02",
+    "kaynak": "YKS TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "|2x - 4| = 10 denklemini sağlayan x değerlerinin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mutlak değerli bir ifade pozitif bir sayıya eşitse iki durum vardır:\n   • Durum 1: 2x - 4 = 10\n     2x = 14 → x = 7\n   • Durum 2: 2x - 4 = -10\n     2x = -6 → x = -3\n2) x değerlerinin toplamı: 7 + (-3) = 4 bulunur.\n(Pratik Yol: |ax + b| = c denkleminin kökler toplamı daima içini sıfır yapan değerin 2 katıdır: 2x - 4 = 0 → x = 2; Kökler toplamı = 2 × 2 = 4)."
+  },
+  {
+    "id": "mat_07_o_02",
+    "kaynak": "YKS TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "|x - 3| ≤ 5 eşitsizliğini sağlayan x TAM SAYILARININ adedi kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "cevap": "11",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |A| ≤ c kuralı: -c ≤ A ≤ c şeklinde açılır.\n2) -5 ≤ x - 3 ≤ 5\n3) Her tarafa 3 ekleyelim:\n   -5 + 3 ≤ x ≤ 5 + 3\n   -2 ≤ x ≤ 8\n4) Bu aralıktaki tam sayı adedi = Son Terim - İlk Terim + 1:\n   8 - (-2) + 1 = 8 + 2 + 1 = 11 tane tam sayı vardır."
+  },
+  {
+    "id": "mat_07_z_02",
+    "kaynak": "YKS TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Zor",
+    "soru": "x < 0 < y olmak üzere,\n|x - y| + |-x| - |y|\nişleminin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-2x",
+      "0",
+      "2y",
+      "2x - 2y",
+      "-2y"
+    ],
+    "cevap": "-2x",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her mutlak değerin içinin işaretini belirleyelim:\n   • x < y olduğuna göre küçük sayıdan büyük sayı çıkarsa negatif olur: (x - y) < 0 (-)\n   • x < 0 olduğuna göre -x pozitiftir: (-x) > 0 (+)\n   • y > 0 olduğuna göre içi pozitiftir: y > 0 (+)\n2) Dışarı çıkaralım:\n   • İçi eksi olan işaret değiştirerek çıkar: |x - y| = -(x - y) = -x + y\n   • İçi artı olan aynen çıkar: |-x| = -x\n   • İçi artı olan aynen çıkar: |y| = y\n3) İfadeleri birleştirelim:\n   (-x + y) + (-x) - (y) = -x + y - x - y = -2x bulunur."
+  },
+  {
+    "id": "mat_07_osym_02",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir hava durumu spikeri: 'Bugün Ankara'da sıcaklığın 18 derece olması bekleniyor, ancak gün içindeki hava değişimleri nedeniyle sıcaklık 4 dereceye kadar artabilir veya azalabilir.' demiştir.\nBuna göre, gün içindeki sıcaklığı (T) ifade eden eşitsizlik aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "|T - 18| ≤ 4",
+      "|T - 4| ≤ 18",
+      "|T + 18| ≤ 4",
+      "|T - 14| ≤ 22",
+      "|T - 22| ≤ 14"
+    ],
+    "cevap": "|T - 18| ≤ 4",
+    "aciklama": "⭐ ÖSYM Tarzı Sayı Doğrusu Uzaklık Kurgusu:\n1) Sıcaklık 18 derecenin en fazla 4 derece üstü (18 + 4 = 22) veya en fazla 4 derece altı (18 - 4 = 14) olabilir:\n   14 ≤ T ≤ 22\n2) Mutlak değer geometrik olarak uzaklıktır: T sayısının 18 noktasına olan uzaklığı en fazla 4 birimdir:\n   |T - 18| ≤ 4\n3) Açtığımızda: -4 ≤ T - 18 ≤ 4 → 14 ≤ T ≤ 22 elde edilir."
+  },
+  {
+    "id": "mat_07_3d_01",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "|-4 - 3| - |-3 - |-4|| + |(-2)³|\n\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Adım adım mutlak değerlerin içini hesaplayalım:\n   • |-4 - 3| = |-7| = 7\n   • En içteki |-4| = 4'tür. O halde: |-3 - 4| = |-7| = 7\n   • |(-2)³| = |-8| = 8\n2) İşlemi yapalım:\n   7 - 7 + 8 = 8 bulunur."
+  },
+  {
+    "id": "mat_07_3d_02",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "a negatif bir gerçek sayıdır.\nBuna göre,\n|a| + |1 - a| - |-a|\n\nifadesinin değeri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-2a",
+      "1 - a",
+      "2a - 1",
+      "-a",
+      "2a + 1"
+    ],
+    "cevap": "1 - a",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a < 0 (negatif) olduğundan her bir terimin işaretini belirleyelim:\n   • a < 0 olduğundan |a| = -a olarak çıkar.\n   • a negatif ise (1 - a) pozitiftir: 1 - (-sayı) = 1 + sayı > 0. O halde |1 - a| = 1 - a olarak çıkar.\n   • a negatif ise (-a) pozitiftir. O halde |-a| = -a olarak çıkar.\n2) İfadeleri yerlerine yazalım:\n   (-a) + (1 - a) - (-a) = -a + 1 - a + a = 1 - a bulunur."
+  },
+  {
+    "id": "mat_07_3d_03",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "x ≠ 4 olmak üzere,\n|x - 4| / (4 - x)\n\nifadesinin alabileceği farklı değerlerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "2",
+      "1",
+      "0",
+      "-1"
+    ],
+    "cevap": "0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mutlak değerin kritik noktası x = 4'tür. İki durumu inceleyelim:\n   • Durum 1 (x > 4): |x - 4| = x - 4 olur.\n     (x - 4) / (4 - x) = -(4 - x) / (4 - x) = -1\n   • Durum 2 (x < 4): |x - 4| = -(x - 4) = 4 - x olur.\n     (4 - x) / (4 - x) = 1\n2) Alabileceği farklı değerler: -1 ve 1'dir.\n3) Toplamı: -1 + 1 = 0 bulunur."
+  },
+  {
+    "id": "mat_07_3d_04",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "a² < a  ve  |b| = -b  olduğuna göre,\n|b - a| - |a| - |-b|\n\nifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-b",
+      "-a",
+      "0",
+      "a - b",
+      "2a - 2b"
+    ],
+    "cevap": "0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitsizlikleri yorumlayalım:\n   • a² < a  =>  0 < a < 1 (a pozitiftir)\n   • |b| = -b  =>  b ≤ 0 (b negatif veya sıfırdır)\n2) Mutlak değer içlerinin işaretlerini bulalım:\n   • (b - a): b negatif, a pozitif olduğundan (negatif - pozitif) = negatiftir.\n     |b - a| = -(b - a) = a - b\n   • |a|: a > 0 olduğundan |a| = a\n   • |-b|: b ≤ 0 ise -b ≥ 0 olduğundan |-b| = -b\n3) İfadeyi yerine koyalım:\n   (a - b) - a - (-b) = a - b - a + b = 0 bulunur."
+  },
+  {
+    "id": "mat_07_3d_05",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "a³ · b > 0\nb² · c < 0\na · c < 0\n\nolduğuna göre, |a + b| - |b - c| + |c - a| ifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "2a",
+      "a + b - c",
+      "a - 2c",
+      "2c - 2a",
+      "2c"
+    ],
+    "cevap": "2a",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sayıların işaretlerini belirleyelim:\n   • b² > 0 olduğundan b² · c < 0 => c < 0 (c negatiftir)\n   • a · c < 0 ve c < 0 => a > 0 (a pozitiftir)\n   • a³ · b > 0 ve a > 0 => b > 0 (b pozitiftir)\n2) Mutlak değerlerin içini inceleyelim:\n   • a + b: pozitif + pozitif = pozitif  =>  |a + b| = a + b\n   • b - c: pozitif - (negatif) = pozitif  =>  |b - c| = b - c\n   • c - a: negatif - pozitif = negatif  =>  |c - a| = -(c - a) = a - c\n3) İfadeleri yerleştirelim:\n   (a + b) - (b - c) + (a - c) = a + b - b + c + a - c = 2a bulunur."
+  },
+  {
+    "id": "mat_07_3d_06",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "Sıfırdan farklı a ve b gerçek sayıları için,\n|a · b| = -a · b\neşitliği sağlanıyor.\n\nBuna göre,\nI. a pozitif ise b pozitiftir.\nII. b pozitif ise a negatiftir.\nIII. a negatif ise b negatiftir.\n\nifadelerinden hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |a · b| = -(a · b) olması için parantez içinin negatif veya sıfır olması gerekir.\n   Sıfırdan farklı olduklarından: a · b < 0 olmalıdır.\n2) İki sayının çarpımı negatifse, sayılar ZIT İŞARETLİDİR (biri pozitif, diğeri negatif).\n3) Öncülleri değerlendirelim:\n   • I. a pozitif ise b pozitiftir (Yanlış, zıt olmalı).\n   • II. b pozitif ise a negatiftir (Doğru, zıt işaretlidir).\n   • III. a negatif ise b negatiftir (Yanlış, zıt olmalı).\n4) Doğru cevap Yalnız II'dir."
+  },
+  {
+    "id": "mat_07_3d_07",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Zor",
+    "soru": "a, b ve c birbirinden farklı tam sayılardır.\n|a - b| = b - a\n|c - b| = c - b\n|c - 9| = 9 - c\n\nolduğuna göre, a + b + c toplamı EN FAZLA kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "27",
+      "26",
+      "25",
+      "24",
+      "21"
+    ],
+    "cevap": "24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mutlak değer eşitliklerini eşitsizliğe dönüştürelim:\n   • |a - b| = -(a - b)  =>  a - b ≤ 0  =>  a ≤ b (farklı dendiğinden a < b)\n   • |c - b| = c - b      =>  c - b ≥ 0  =>  b ≤ c (farklı dendiğinden b < c)\n   • |c - 9| = -(c - 9)  =>  c - 9 ≤ 0  =>  c ≤ 9\n2) Sıralamayı birleştirelim:\n   a < b < c ≤ 9\n3) Toplamın en fazla olması için c'den başlayarak en büyük tam sayı değerlerini verelim:\n   • c = 9\n   • b = 8 (b < c)\n   • a = 7 (a < b)\n4) a + b + c = 7 + 8 + 9 = 24 bulunur."
+  },
+  {
+    "id": "mat_07_ori_01",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "|-8x| + |2x| = 30\n\nolduğuna göre, 4x ifadesinin EN KÜÇÜK tam sayı değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-24",
+      "-20",
+      "-16",
+      "-12",
+      "-8"
+    ],
+    "cevap": "-12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mutlak değer dışına katsayı çıkarma kuralı: |k · x| = |k| · |x|\n   • |-8x| = |-8| · |x| = 8|x|\n   • |2x| = |2| · |x| = 2|x|\n2) Denklemde toplayalım:\n   8|x| + 2|x| = 30\n   10|x| = 30\n   |x| = 3\n3) |x| = 3 ise x = 3 veya x = -3'tür.\n4) 4x ifadesinin en küçük değeri için negatif olan x = -3 seçilir:\n   4 · (-3) = -12 bulunur."
+  },
+  {
+    "id": "mat_07_ori_02",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Zor",
+    "soru": "a, b ve c sayıları A = {-4, -2, 1, 2} kümesinin birbirinden farklı üç elemanıdır.\n• |x - 2| = a + b denkleminin çözüm kümesi 2 elemanlıdır.\n• |x - 2| = b + c denkleminin çözüm kümesi 1 elemanlıdır.\n\nBuna göre, a + 2b + 3c ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-2",
+      "-1",
+      "0",
+      "1",
+      "2"
+    ],
+    "cevap": "-1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir mutlak değerli ifadenin (|x - 2| = k) çözüm kümesinin 1 elemanlı olması için k = 0 olmalıdır!\n   Buradan: b + c = 0 olmalıdır.\n2) A kümesinde toplamı 0 olan eleman çifti sadece (-2, 2)'dir.\n   Demek ki b ve c sayıları -2 ve 2'dir.\n3) |x - 2| = a + b denkleminin 2 elemanlı olması için a + b > 0 (pozitif) olmalıdır.\n   • Eğer b = -2 olursa: geriye kalan {-4, 1} elemanlarından a ne seçilirse seçilsin (a + b) negatif olur (örneğin 1 + (-2) = -1 < 0).\n   • Demek ki b kesinlikle 2 olmalıdır! Buradan c = -2 olur.\n4) b = 2 için a + b = a + 2 > 0 olmalıdır. Geriye kalan {-4, 1} içinden a = 1 seçilmelidir (1 + 2 = 3 > 0).\n5) Bulunan değerler: a = 1, b = 2, c = -2'dir.\n   a + 2b + 3c = 1 + 2(2) + 3(-2) = 1 + 4 - 6 = -1 bulunur."
+  },
+  {
+    "id": "mat_07_ori_03",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "|x - 5| = K olmak üzere,\nI. K < 4 eşitsizliğini sağlayan 7 farklı doğal sayı değeri vardır.\nII. K > 3 eşitsizliğinin çözüm kümesi R - [2, 8]'dir.\nIII. K + 4 < 0 eşitsizliğini sağlayan hiçbir gerçek sayı yoktur.\n\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) K = |x - 5| olduğunu hatırlayalım:\n   • I. |x - 5| < 4 => -4 < x - 5 < 4 => 1 < x < 9. Doğal sayılar: {2, 3, 4, 5, 6, 7, 8} (7 tane, DOĞRU)\n   • II. |x - 5| > 3 eşitsizliğinin tersi |x - 5| ≤ 3 => 2 ≤ x ≤ 8'dir. Dolayısıyla çözüm kümesi R - [2, 8]'dir (DOĞRU)\n   • III. K + 4 < 0 => |x - 5| < -4. Mutlak değer asla negatiften küçük olamaz, çözüm boş kümedir (DOĞRU)\n2) Her üç ifade de doğrudur."
+  },
+  {
+    "id": "mat_07_ori_04",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir hava durumu spikeri:\n\"Bugün ilimizde en düşük sıcaklık 8°C, en yüksek sıcaklık ise 18°C ölçülecektir.\"\n\nBuna göre, gün içindeki sıcaklığı (x) ifade eden mutlak değerli eşitsizlik aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "|x - 13| ≤ 5",
+      "|x - 10| ≤ 8",
+      "|x - 13| ≤ 10",
+      "|x - 5| ≤ 13",
+      "|x - 8| ≤ 10"
+    ],
+    "cevap": "|x - 13| ≤ 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Gün içindeki sıcaklık aralığı: 8 ≤ x ≤ 18'dir.\n2) Bu tür aralıkları mutlak değer formatına dönüştürmek için pratik yöntem:\n   • Orta Nokta (Merkez) = (En Büyük + En Küçük) / 2 = (18 + 8) / 2 = 13\n   • Yarıçap (Uzaklık) = (En Büyük - En Küçük) / 2 = (18 - 8) / 2 = 5\n3) Mutlak değerli formül:\n   |x - Merkez| ≤ Yarıçap\n   |x - 13| ≤ 5\n4) Sağlamasını yapalım:\n   -5 ≤ x - 13 ≤ 5  =>  8 ≤ x ≤ 18 (Tam olarak sağlanır)."
+  },
+  {
+    "id": "mat_07_ori_05",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a ve b sıfırdan farklı gerçek sayılar olmak üzere,\n|a| / a + |b| / b\n\ntoplamının alabileceği farklı değerlerin kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "{-2, 0, 2}",
+      "{-1, 0, 1}",
+      "{-2, 2}",
+      "{0, 2}",
+      "{-2, -1, 1, 2}"
+    ],
+    "cevap": "{-2, 0, 2}",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sıfırdan farklı bir gerçek sayı için |x| / x değeri:\n   • x > 0 ise |x| / x = x / x = 1\n   • x < 0 ise |x| / x = -x / x = -1\n2) O halde |a|/a ∈ {1, -1} ve |b|/b ∈ {1, -1} değerlerini alabilir.\n3) Tüm olasılıkları toplayalım:\n   • İkisi de pozitif: 1 + 1 = 2\n   • Biri pozitif biri negatif: 1 + (-1) = 0\n   • İkisi de negatif: (-1) + (-1) = -2\n4) Alabileceği farklı değerlerin kümesi {-2, 0, 2} bulunur."
+  },
+  {
+    "id": "mat_07_3d_008",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "√((-2)²) - ∛((-5)³) + ⁵√(-1)\nişleminin sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "6",
+      "5",
+      "4",
+      "3"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çift dereceli kökte √(x²) = |x| olduğundan √((-2)²) = |-2| = 2 olur.\n2) Tek dereceli köklerde sayı dışarı kendi işaretiyle çıkar: ∛((-5)³) = -5 ve ⁵√(-1) = -1 bulunur.\n3) Değerleri işlemde yerine yazalım: 2 - (-5) + (-1) = 2 + 5 - 1 = 6 elde edilir. (Doğru cevap: B)"
+  },
+  {
+    "id": "mat_07_3d_009",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "a negatif gerçek sayıdır.\nBuna göre,\n|a| + |1 - a| - |-a|\nifadesinin değeri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-2a",
+      "1 - a",
+      "2a - 1",
+      "-a",
+      "2a + 1"
+    ],
+    "cevap": "1 - a",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a < 0 olduğundan mutlak değerlerin içindeki ifadelerin işaretlerini belirleyelim.\n2) a negatif olduğu için |a| = -a olarak çıkar.\n3) a < 0 ise -a > 0 olur, dolayısıyla 1 - a > 0 (pozitif) olur. Bu nedenle |1 - a| = 1 - a olarak çıkar.\n4) -a pozitif bir sayı olduğu için |-a| = -a olarak çıkar.\n5) İşlemi düzenleyelim: (-a) + (1 - a) - (-a) = -a + 1 - a + a = 1 - a bulunur. (Doğru cevap: B)"
+  },
+  {
+    "id": "mat_07_3d_010",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "a² < a\n|b| = -b\nolduğuna göre,\n|b - a| - |a| - |-b|\nifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-b",
+      "-a",
+      "0",
+      "a - b",
+      "2a - 2b"
+    ],
+    "cevap": "0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a² < a eşitsizliği 0 < a < 1 aralığında sağlanır, dolayısıyla a > 0 (pozitif) olur.\n2) |b| = -b eşitliği b ≤ 0 olduğunu gösterir.\n3) b ≤ 0 ve a > 0 olduğundan b - a < 0 (negatif) olur. Bu yüzden |b - a| = a - b olarak çıkar.\n4) a > 0 olduğu için |a| = a, b ≤ 0 olduğu için -b ≥ 0 olduğundan |-b| = -b olarak çıkar.\n5) İfadede yerine yazarsak: (a - b) - a - (-b) = a - b - a + b = 0 bulunur. (Doğru cevap: C)"
+  },
+  {
+    "id": "mat_07_3d_011",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "a < -3 olduğuna göre,\n√(a² - 3a + 7 + √(a² + 6a + 9))\nifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "2 - a",
+      "a - 2",
+      "a - 3",
+      "3 - a",
+      "a - 4"
+    ],
+    "cevap": "2 - a",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İçteki kök içindeki ifade tam karedir: a² + 6a + 9 = (a + 3)².\n2) √((a + 3)²) = |a + 3| olur. a < -3 olduğundan a + 3 < 0'dır, yani |a + 3| = -a - 3 olarak çıkar.\n3) Bu sonucu dıştaki kök içinde yerine yazalım: √(a² - 3a + 7 - a - 3) = √(a² - 4a + 4) = √((a - 2)²) = |a - 2|.\n4) a < -3 olduğu için a - 2 < 0'dır. Dolayısıyla |a - 2| = -(a - 2) = 2 - a bulunur. (Doğru cevap: A)"
+  },
+  {
+    "id": "mat_07_3d_012",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "a < b < 0 olduğuna göre,\n√(a² - 2ab + b²) + |4 - b| = 10\ndenklemini sağlayan kaç farklı b tam sayısı vardır?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "6",
+      "5",
+      "4",
+      "3"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kök içindeki ifade tam karedir: √(a² - 2ab + b²) = √((a - b)²) = |a - b|.\n2) a < b < 0 olduğundan a - b < 0'dır, bu nedenle |a - b| = b - a olarak çıkar.\n3) b < 0 olduğundan 4 - b > 0 olur, yani |4 - b| = 4 - b olarak çıkar.\n4) Denklemde yerine yazarsak: (b - a) + (4 - b) = 10 -> 4 - a = 10 -> a = -6 bulunur.\n5) a < b < 0 şartına göre -6 < b < 0 olmalıdır. Bu aralıktaki b tam sayıları {-5, -4, -3, -2, -1} olmak üzere 5 tanedir. (Doğru cevap: C)"
+  },
+  {
+    "id": "mat_07_3d_013",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "Sıfırdan farklı a ve b gerçek sayıları için,\n|a · b| = -a · b\neşitliği sağlanıyor.\nBuna göre,\nI. a pozitif ise b pozitiftir.\nII. b pozitif ise a negatiftir.\nIII. a negatif ise b negatiftir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a ve b sıfırdan farklı olduğundan a · b ≠ 0'dır.\n2) |a · b| = -a · b eşitliği, a · b çarpımının negatif (a · b < 0) olduğunu gösterir. Yani a ve b zıt işaretlidir.\n3) Öncülleri inceleyelim:\n   - I. a pozitif ise b negatif olmalıdır; yanlış.\n   - II. b pozitif ise a negatif olmalıdır; doğru.\n   - III. a negatif ise b pozitif olmalıdır; yanlış.\n4) Dolayısıyla yalnızca II. ifade doğrudur. (Doğru cevap: B)"
+  },
+  {
+    "id": "mat_07_3d_014",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Sayı doğrusu üzerinde bulunan a ve b tam sayılarıyla ilgili aşağıdaki bilgiler veriliyor.\n• |x| = -a³ · b⁵ denklemini sağlayan birbirinden farklı iki x gerçek sayısı vardır.\n• a, 2 ile aralarında asal olan iki basamaklı en küçük doğal sayıdır.\n• b ve a noktaları arasındaki uzaklık 19 birimdir.\nBuna göre, a + b toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "5",
+      "4",
+      "3",
+      "2"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki basamaklı en küçük doğal sayı 10'dur ancak 2 ile aralarında asal değildir. Bir sonraki doğal sayı olan 11, 2 ile aralarında asaldır. Dolayısıyla a = 11 olur.\n2) b ile a noktaları arasındaki uzaklık 19 birim olduğundan |b - 11| = 19 yazılır. Buradan b - 11 = 19 -> b = 30 veya b - 11 = -19 -> b = -8 olabilir.\n3) |x| = -a³ · b⁵ denkleminin birbirinden farklı iki gerçek kökü olması için sağ tarafın pozitif olması gerekir: -a³ · b⁵ > 0.\n4) a = 11 > 0 olduğundan a³ > 0'dır; eşitsizliğin sağlanması için b⁵ < 0 yani b < 0 olmalıdır. Bu nedenle b = -8 seçilir.\n5) Sonuç olarak a + b = 11 + (-8) = 3 bulunur. (Doğru cevap: D)"
+  },
+  {
+    "id": "mat_07_3d_015",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "{-10, -7, -3, -2, 1, 4, 6, 9, 12}\nkümesinin elemanlarının dördü seçilip a, b, c ve d harfleri ile isimlendiriliyor.\n• a sayısı, mutlak değeri en küçük olan sayıdır.\n• a ve c sayılarının mutlak değerlerinin toplamı, bu sayıların toplamlarının mutlak değerinden büyüktür.\n• a ile toplandığında oluşan toplamın mutlak değerini en fazla yapan sayı d dir.\nBuna göre, a + b + c + d toplamı en fazla kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "17",
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "cevap": "20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kümedeki elemanların mutlak değerleri sırasıyla 10, 7, 3, 2, 1, 4, 6, 9, 12'dir. Mutlak değeri en küçük olan sayı 1 olduğundan a = 1'dir.\n2) |a| + |c| > |a + c| eşitsizliğinin sağlanması için a ve c sayıları zıt işaretli olmalıdır. a = 1 > 0 olduğundan c negatif seçilmelidir. Toplamın en fazla olması için en büyük negatif eleman olan c = -2 seçilir.\n3) |a + d| = |1 + d| değerini en fazla yapan küme elemanı d = 12'dir (|1 + 12| = 13, oysa |-10 + 1| = 9 olur).\n4) Geriye kalan elemanlar arasından b'yi en büyük seçersek b = 9 olur.\n5) Toplam en fazla a + b + c + d = 1 + 9 + (-2) + 12 = 20 bulunur. (Doğru cevap: D)"
+  },
+  {
+    "id": "mat_07_3d_016",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "|2a - 12| + |3b - a| = 0\nolduğuna göre, |a - b|^(|b - 1|) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mutlak değerli iki ifadenin toplamı 0 ise her iki mutlak değerin içi de ayrı ayrı 0 olmalıdır:\n   |2a - 12| = 0 ⇒ 2a - 12 = 0 ⇒ 2a = 12 ⇒ a = 6\n   |3b - a| = 0 ⇒ 3b - a = 0 ⇒ 3b - 6 = 0 ⇒ 3b = 6 ⇒ b = 2\n2) Bulunan değerler istenen ifadede yerine yazılır:\n   |a - b|^(|b - 1|) = |6 - 2|^(|2 - 1|) = |4|^|1| = 4¹ = 4 bulunur."
+  },
+  {
+    "id": "mat_07_3d_017",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "Sayı doğrusu üzerinde, başlangıç noktasına uzaklığı asal sayı olan noktalara \"asal nokta\" denir.\nBuna göre,\n|x + 3| ≤ 10\neşitsizliğini sağlayan kaç tane x asal noktası vardır?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "6",
+      "8",
+      "10",
+      "11"
+    ],
+    "cevap": "10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitsizliği çözelim:\n   |x + 3| ≤ 10 ⇒ -10 ≤ x + 3 ≤ 10 ⇒ -13 ≤ x ≤ 7\n2) Sayı doğrusunda x noktasının başlangıç noktasına (0'a) olan uzaklığı |x| birimdir. Bu uzaklığın asal sayı olması için |x| bir asal sayı olmalıdır.\n3) -13 ≤ x ≤ 7 aralığında |x| değerinin asal olduğu noktalar:\n   • Pozitif x değerleri (0 < x ≤ 7): 2, 3, 5, 7 (4 tane)\n   • Negatif x değerleri (-13 ≤ x < 0): -2, -3, -5, -7, -11, -13 (6 tane)\n4) Toplam 4 + 6 = 10 tane x asal noktası vardır."
+  },
+  {
+    "id": "mat_07_3d_018",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "|x - y + 5|\nifadesinin alabileceği en küçük değer için,\n√(x² - 2xy + y²) + 4\nifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mutlak değerli bir ifadenin alabileceği en küçük değer 0'dır:\n   |x - y + 5| = 0 ⇒ x - y + 5 = 0 ⇒ x - y = -5\n2) Karekök içindeki ifade tam kare özdeşliğidir:\n   x² - 2xy + y² = (x - y)²\n3) İfadeyi düzenleyelim:\n   √((x - y)²) + 4 = |x - y| + 4\n4) x - y = -5 yerine yazılırsa:\n   |-5| + 4 = 5 + 4 = 9 bulunur."
+  },
+  {
+    "id": "mat_07_3d_019",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "||x - 5| - 4| = 2\nolduğuna göre, x'in alabileceği değerlerin çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "231",
+      "132",
+      "66",
+      "-132",
+      "-231"
+    ],
+    "cevap": "-231",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Dıştaki mutlak değerden kurtulalım:\n   ||x - 5| - 4| = 2 ise |x - 5| - 4 = 2 veya |x - 5| - 4 = -2 olur.\n2) 1. Durum: |x - 5| - 4 = 2 ⇒ |x - 5| = 6\n   • x - 5 = 6 ⇒ x = 11\n   • x - 5 = -6 ⇒ x = -1\n3) 2. Durum: |x - 5| - 4 = -2 ⇒ |x - 5| = 2\n   • x - 5 = 2 ⇒ x = 7\n   • x - 5 = -2 ⇒ x = 3\n4) x'in alabileceği tüm değerlerin çarpımı:\n   11 · (-1) · 7 · 3 = -231 bulunur."
+  },
+  {
+    "id": "mat_07_3d_020",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "(|a| - 3) · (|a| + 3) = 7\nolduğuna göre, a'nın alabileceği değerlerin küçüğünün 3 katı ile büyüğünün 5 katının toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki kare farkı özdeşliğini kullanalım:\n   (|a| - 3) · (|a| + 3) = |a|² - 9 = 7\n2) |a|² = 16 ⇒ |a| = 4 (mutlak değer negatif olamaz).\n3) Buradan a = -4 veya a = 4 bulunur.\n4) Küçük değer -4, büyük değer 4'tür.\n   Küçüğünün 3 katı ile büyüğünün 5 katının toplamı:\n   3 · (-4) + 5 · 4 = -12 + 20 = 8 bulunur."
+  },
+  {
+    "id": "mat_07_3d_021",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "x > |y| > y > -10 olmak üzere,\n|x + y| + |x + 3| = |y + 13|\ndenklemini sağlayan x değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |y| > y eşitsizliği yalnızca y < 0 olduğunda sağlanır. Verilen y > -10 koşuluyla birlikte -10 < y < 0 olur ve |y| = -y'dir.\n2) x > |y| olduğundan x > 0 ve x > -y ⇒ x + y > 0 olur.\n3) Mutlak değerlerin içlerinin işaretlerini inceleyelim:\n   • x + y > 0 (pozitif)\n   • x > 0 olduğundan x + 3 > 0 (pozitif)\n   • y > -10 olduğundan y + 13 > 3 > 0 (pozitif)\n4) Her mutlak değer dışına olduğu gibi çıkar:\n   (x + y) + (x + 3) = y + 13\n   2x + y + 3 = y + 13\n   2x + 3 = 13 ⇒ 2x = 10 ⇒ x = 5 bulunur."
+  },
+  {
+    "id": "mat_07_3d_022",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "a, b ve c gerçek sayıları için,\n|a| = 1\n|b| = 2\n|c| = 4\neşitlikleri veriliyor.\nBuna göre, |a + b + c| ifadesinin değeri aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "-2",
+      "0",
+      "1",
+      "4",
+      "6"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitliklere göre:\n   a ∈ {-1, 1}, b ∈ {-2, 2}, c ∈ {-4, 4} olur.\n2) |a + b + c| ifadesinin alabileceği değerleri bulmak için c = 4 alarak tüm a, b işaret kombinasyonlarını deneyebiliriz (c = -4 seçildiğinde toplamların eksilisi gelir, mutlak değer değişmez):\n   • 1 + 2 + 4 = 7 ⇒ |7| = 7\n   • -1 + 2 + 4 = 5 ⇒ |5| = 5\n   • 1 - 2 + 4 = 3 ⇒ |3| = 3\n   • -1 - 2 + 4 = 1 ⇒ |1| = 1\n3) İfadenin alabileceği değerler {1, 3, 5, 7} kümesindedir. Seçeneklerde bunlardan yalnızca 1 vardır."
+  },
+  {
+    "id": "mat_07_3d_023",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "a ve b sıfırdan farklı gerçek sayılar olmak üzere,\n|3a| = (a · b)/2\na + b > 0\nolduğuna göre, a + b toplamı aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "cevap": "7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) a ≠ 0 olduğu için |3a| > 0'dır. Dolayısıyla (a · b)/2 > 0 olmalıdır, yani a ile b aynı işaretlidir.\n2) a + b > 0 ve a ile b aynı işaretli olduğuna göre a > 0 ve b > 0 olmalıdır.\n3) a > 0 olduğu için |3a| = 3a olarak çıkar:\n   3a = (a · b)/2\n4) a ≠ 0 olduğundan her iki tarafı a ile sadeleştirelim:\n   3 = b/2 ⇒ b = 6 bulunur.\n5) a > 0 herhangi bir pozitif gerçek sayı olabileceğinden a + b = a + 6 > 6 olmalıdır.\n6) Seçeneklerde 6'dan büyük tek değer 7'dir (a = 1 için a + b = 7 olabilir)."
+  },
+  {
+    "id": "mat_07_3d_024",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Zor",
+    "soru": "Bir ayakkabı mağazasının A marka ayakkabıyı alış ve satış fiyatı aşağıda verilmiştir:\nAlış fiyatı: (|y - 2| + 4) ₺\nSatış fiyatı: (|x + 7| - |x - 16|) ₺\nBuna göre, A marka bir ayakkabının satışından elde edilen kâr en fazla kaç ₺ olur?",
+    "gorsel": null,
+    "siklar": [
+      "18",
+      "19",
+      "20",
+      "21",
+      "22"
+    ],
+    "cevap": "19",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kâr = Satış fiyatı - Alış fiyatı olduğundan kârın en fazla olması için satış fiyatı en büyük, alış fiyatı en küçük olmalıdır.\n2) Alış fiyatının en küçük değeri: |y - 2| ≥ 0 olduğundan y = 2 için |2 - 2| + 4 = 4 ₺ olur.\n3) Satış fiyatının (|x + 7| - |x - 16|) en büyük değeri:\n   Mutlak değer eşitsizliğine göre |A| - |B| ≤ |A - B| olduğundan:\n   |x + 7| - |x - 16| ≤ |(x + 7) - (x - 16)| = |23| = 23 olur (örneğin x ≥ 16 için bu değer 23'tür).\n4) En fazla kâr = 23 - 4 = 19 ₺ bulunur."
+  },
+  {
+    "id": "mat_07_3d_025",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "a bir gerçek sayı olmak üzere sayı doğrusu üzerinde a'nın -7'ye olan uzaklığı |a| birimdir.\nBuna göre, |a + 3/2| ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sayı doğrusunda a'nın -7'ye olan uzaklığı |a - (-7)| = |a + 7| birimdir.\n2) Verilen bilgiye göre:\n   |a + 7| = |a|\n3) Bu denklemde içteki ifadeler birbirine eşit ya da zıt işaretli olabilir:\n   • a + 7 = a ⇒ 7 = 0 (çözüm yok)\n   • a + 7 = -a ⇒ 2a = -7 ⇒ a = -7/2\n4) İstenen ifadede yerine yazalım:\n   |a + 3/2| = |-7/2 + 3/2| = |-4/2| = |-2| = 2 bulunur."
+  },
+  {
+    "id": "mat_07_3d_026",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir ülkedeki her şehir ABC-DEFG biçiminde yedi rakamdan ve bir tire (-) işaretinden oluşan bir numara ile tanımlanmıştır.\nBu numaralarda,\n• 6 = |A - F|\n• |B + C - D| = E\nkuralları bulunmaktadır.\nBuna göre, şehir numaralarından biri,\nxaa-5917\nolduğuna göre, x · a çarpımının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "35",
+      "42",
+      "45",
+      "49",
+      "63"
+    ],
+    "cevap": "49",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) ABC-DEFG formatını xaa-5917 ile eşleştirirsek:\n   A = x, B = a, C = a, D = 5, E = 9, F = 1, G = 7 olur (her harf bir rakamdır).\n2) İlk kuralı kullanalım:\n   6 = |A - F| ⇒ |x - 1| = 6\n   Buradan x - 1 = 6 ⇒ x = 7 veya x - 1 = -6 ⇒ x = -5 olur. x bir rakam olduğundan x = 7'dir.\n3) İkinci kuralı kullanalım:\n   |B + C - D| = E ⇒ |a + a - 5| = 9 ⇒ |2a - 5| = 9\n   Buradan 2a - 5 = 9 ⇒ 2a = 14 ⇒ a = 7 veya 2a - 5 = -9 ⇒ 2a = -4 ⇒ a = -2 olur. a bir rakam olduğundan a = 7'dir.\n4) x · a = 7 · 7 = 49 bulunur."
+  },
+  {
+    "id": "mat_07_3d_027",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Zor",
+    "soru": "A, B ve C sayıları\n{1, 2, 3, 4, ..., 32}\nkümesinin elemanlarıdır.\n• |A - B| = 12\n• |B - C| = 4\nolduğuna göre, A + C toplamının alabileceği en küçük değer kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "9",
+      "10",
+      "15",
+      "18"
+    ],
+    "cevap": "10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A + C toplamının en küçük olması için A ve C değerlerini mümkün olduğunca küçük seçmeliyiz. A, B, C ∈ {1, 2, ..., 32} olduğundan en küçük eleman 1'dir.\n2) |A - B| = 12 ve |B - C| = 4 koşullarını inceleyelim:\n   • A = 1 seçilirse: |1 - B| = 12 ve B ≥ 1 olduğundan B = 13 olur. Bu durumda |13 - C| = 4 ⇒ C = 9 veya C = 17 bulunur. En küçük C = 9 için A + C = 1 + 9 = 10 olur.\n   • C = 1 seçilirse: |B - 1| = 4 ve B ≥ 1 olduğundan B = 5 olur. Bu durumda |A - 5| = 12 ve A ≥ 1 olduğundan A = 17 bulunur ve A + C = 17 + 1 = 18 olur.\n   • B = 1 seçilirse A = 13 ve C = 5 olur, A + C = 18 olur.\n3) Genel olarak B - A = 12 ve B - C = 4 iken A + C = 2B - 16 elde edilir; A = B - 12 ≥ 1 şartından B ≥ 13 olacağından toplam en az 2·13 - 16 = 10 olabilir (diğer işaret durumlarında A veya C daha büyük olur).\n4) Dolayısıyla A + C toplamının alabileceği en küçük değer 10'dur."
+  },
+  {
+    "id": "mat_07_3d_028",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "|x - 4| + |4 - x| = 8\nolduğuna göre, x'in alabileceği değerlerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "9",
+      "8",
+      "7",
+      "6",
+      "4"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mutlak değer özelliğine göre |4 - x| = |-(x - 4)| = |x - 4| olur.\n2) Denklemde yerine yazalım: |x - 4| + |x - 4| = 8 ⇒ 2 · |x - 4| = 8 ⇒ |x - 4| = 4 elde edilir.\n3) Mutlak değerin içi 4 veya -4 olabilir:\n   • x - 4 = 4 ⇒ x = 8\n   • x - 4 = -4 ⇒ x = 0\n4) x'in alabileceği değerlerin toplamı 8 + 0 = 8 bulunur. Doğru cevap B (8)."
+  },
+  {
+    "id": "mat_07_3d_029",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "|x| + |2x| + |-3x| = 24\nolduğuna göre, x'in alabileceği değerlerin çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-16",
+      "-12",
+      "-13",
+      "10",
+      "16"
+    ],
+    "cevap": "-16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mutlak değer özelliklerini kullanarak her terimi |x| cinsinden yazalım:\n   • |2x| = 2 · |x|\n   • |-3x| = |-3| · |x| = 3 · |x|\n2) Denklem |x| + 2|x| + 3|x| = 24 olur, yani 6|x| = 24 ⇒ |x| = 4 bulunur.\n3) Buradan x = 4 veya x = -4 değerleri elde edilir.\n4) x'in alabileceği değerlerin çarpımı 4 · (-4) = -16 olur. Doğru cevap A (-16)."
+  },
+  {
+    "id": "mat_07_3d_030",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "|2x - 3| = x\ndenklemini sağlayan x değerlerinin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "5",
+      "4",
+      "3",
+      "2"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mutlak değerli bir ifade negatif olamayacağından |2x - 3| = x eşitliğinde x ≥ 0 olmalıdır.\n2) Denklemi iki durumda çözelim:\n   • 2x - 3 = x ⇒ x = 3 (x ≥ 0 şartını sağlar)\n   • 2x - 3 = -x ⇒ 3x = 3 ⇒ x = 1 (x ≥ 0 şartını sağlar)\n3) Denklemi sağlayan x değerlerinin toplamı 3 + 1 = 4 bulunur. Doğru cevap C (4)."
+  },
+  {
+    "id": "mat_07_3d_031",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "|x + 6| = m\ndenklemini sağlayan x gerçek sayılarının çarpımı pozitiftir.\nBuna göre, m'nin alabileceği tam sayı değerlerinin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "0",
+      "15",
+      "18",
+      "21",
+      "28"
+    ],
+    "cevap": "15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |x + 6| = m denkleminin gerçek sayılarda çözümünün olması için m ≥ 0 olmalıdır.\n2) Eğer m = 0 olursa |x + 6| = 0 ⇒ x = -6 olur ve negatif tek bir kök gelir, çarpım pozitif olmaz. Dolayısıyla m > 0 olmalıdır.\n3) m > 0 için kökler:\n   • x + 6 = m ⇒ x₁ = m - 6\n   • x + 6 = -m ⇒ x₂ = -m - 6\n4) m > 0 olduğundan x₂ = -m - 6 kesinlikle negatiftir. İki kökün çarpımının pozitif (x₁ · x₂ > 0) olması için x₁ = m - 6 da negatif olmalıdır:\n   m - 6 < 0 ⇒ m < 6\n5) 0 < m < 6 aralığındaki m tam sayıları {1, 2, 3, 4, 5} olur. Toplamları 1 + 2 + 3 + 4 + 5 = 15'tir. Doğru cevap B (15)."
+  },
+  {
+    "id": "mat_07_3d_032",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "Mutlak değer konusunu yanlış anlayan bir öğrenci\nx̄ =\n• x , x < 0 ise\n• 0 , x = 0 ise\n• -x , x > 0 ise\nfonksiyonunu tanımlıyor.\nBuna göre, bu öğrenci\n(x - 6)̄ = 2x\ndenklemini sağlayan x değerini kaç olarak bulmuştur?",
+    "gorsel": null,
+    "siklar": [
+      "-6",
+      "-3",
+      "-2",
+      "2",
+      "3"
+    ],
+    "cevap": "-6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanımlanan x̄ fonksiyonu incelendiğinde x < 0 için x̄ = x < 0, x = 0 için 0̄ = 0 ve x > 0 için x̄ = -x < 0 olur. Yani her gerçek sayı için sonuç ≤ 0'dır.\n2) (x - 6)̄ = 2x denkleminde sol taraf ≤ 0 olduğundan 2x ≤ 0 ⇒ x ≤ 0 olmalıdır.\n3) x ≤ 0 ise x - 6 ≤ -6 < 0 olur; yani (x - 6) ifadesi kesinlikle negatiftir.\n4) Negatif sayılar için tanım gereği (x - 6)̄ = x - 6 olacağından denklem x - 6 = 2x haline gelir.\n5) Buradan x = -6 bulunur. Sağlama: x - 6 = -12 < 0 ⇒ (-12)̄ = -12 ve 2x = -12 olduğundan eşitlik sağlanır. Doğru cevap A (-6)."
+  },
+  {
+    "id": "mat_07_3d_033",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "|A - 1| = 5 - A\n|B| - B = 2\nolduğuna göre, A + B toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |A - 1| = 5 - A denkleminde |A - 1| ≥ 0 olduğundan 5 - A ≥ 0 ⇒ A ≤ 5 olmalıdır.\n   • A - 1 = 5 - A ⇒ 2A = 6 ⇒ A = 3 (A ≤ 5 koşulunu sağlar)\n   • A - 1 = -(5 - A) = A - 5 ⇒ -1 = -5 (çözüm yok)\n   Buradan A = 3 bulunur.\n2) |B| - B = 2 ⇒ |B| = B + 2 denkleminde:\n   • B ≥ 0 ise B = B + 2 ⇒ 0 = 2 (çözüm yok)\n   • B < 0 ise -B = B + 2 ⇒ 2B = -2 ⇒ B = -1 (B < 0 koşulunu sağlar)\n   Buradan B = -1 bulunur.\n3) A + B = 3 + (-1) = 2 olur. Doğru cevap C (2)."
+  },
+  {
+    "id": "mat_07_3d_034",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Zor",
+    "soru": "|x² - 4x + m| = x + 2\ndenkleminin çözüm kümesi A olmak üzere,\nA ∩ {1, 3, 4, 5, 6, 7, 8} = {3}\nolarak veriliyor.\nBuna göre, m'nin alabileceği değerlerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "0",
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A ∩ {1, 3, 4, 5, 6, 7, 8} = {3} olduğuna göre 3 ∈ A'dır, yani x = 3 denklemi sağlar:\n   |3² - 4·3 + m| = 3 + 2 ⇒ |9 - 12 + m| = 5 ⇒ |m - 3| = 5\n2) Buradan m - 3 = 5 ⇒ m = 8 veya m - 3 = -5 ⇒ m = -2 aday değerleri bulunur.\n3) İki değeri de küme koşulu için kontrol edelim:\n   • m = 8 için |x² - 4x + 8| = x + 2 olur. x² - 4x + 8 = (x - 2)² + 4 > 0 olduğundan denklem x² - 4x + 8 = x + 2 ⇒ x² - 5x + 6 = 0 ⇒ (x - 2)(x - 3) = 0 olur. Kökler {2, 3} olup {1, 3, 4, 5, 6, 7, 8} ile kesişimi yalnızca {3}'tür.\n   • m = -2 için |x² - 4x - 2| = x + 2 olur. x² - 4x - 2 = x + 2 ⇒ x² - 5x - 4 = 0 denkleminin kökleri (5 ± √41)/2 tam sayı değildir; x² - 4x - 2 = -x - 2 ⇒ x² - 3x = 0 denkleminin kökleri 0 ve 3'tür. Kesişim yine yalnızca {3}'tür.\n4) Dolayısıyla m'nin alabileceği değerler 8 ve -2 olup toplamları 8 + (-2) = 6 bulunur. Doğru cevap D (6)."
+  },
+  {
+    "id": "mat_07_3d_035",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "x ve y gerçek sayıları\n||x| + |y|| = |x + y|\neşitliğini sağlamaktadır.\nBuna göre, aşağıdaki eşitsizliklerden hangisi her zaman doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "x · y ≥ 0",
+      "x · y ≤ 0",
+      "x + y ≥ 0",
+      "x + y ≤ 0",
+      "x - y ≤ 0"
+    ],
+    "cevap": "x · y ≥ 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |x| + |y| ≥ 0 olduğundan en dıştaki mutlak değer aynen çıkar: ||x| + |y|| = |x| + |y|.\n2) Eşitlik |x| + |y| = |x + y| biçimini alır. Her iki tarafın karesini alalım:\n   (|x| + |y|)² = |x + y|²\n   x² + 2·|x|·|y| + y² = x² + 2·x·y + y²\n3) Sadeleştirirsek 2·|x · y| = 2·x·y ⇒ |x · y| = x · y elde edilir.\n4) Bir sayının mutlak değerinin kendisine eşit olması için o sayının sıfır veya pozitif olması gerekir: x · y ≥ 0. Doğru cevap A (x · y ≥ 0)."
+  },
+  {
+    "id": "mat_07_3d_036",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "Reel sayı doğrusu üzerinde\nA(3), B(m + 4) ve C(m + 5)\nnoktaları veriliyor.\nA ve B noktaları arasındaki uzaklık, A ve C noktaları arasındaki uzaklığın 2 katı olduğuna göre, m sayısının alabileceği değerlerin çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "12",
+      "10",
+      "6",
+      "5",
+      "3"
+    ],
+    "cevap": "5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sayı doğrusunda iki nokta arasındaki uzaklık koordinatlarının farkının mutlak değeridir:\n   • |AB| = |(m + 4) - 3| = |m + 1|\n   • |AC| = |(m + 5) - 3| = |m + 2|\n2) Verilen bilgiye göre |AB| = 2·|AC| olduğundan |m + 1| = 2·|m + 2| olur.\n3) İki durumu çözelim:\n   • m + 1 = 2(m + 2) ⇒ m + 1 = 2m + 4 ⇒ m = -3\n   • m + 1 = -2(m + 2) ⇒ m + 1 = -2m - 4 ⇒ 3m = -5 ⇒ m = -5/3\n4) m'nin alabileceği değerlerin çarpımı (-3) · (-5/3) = 5 bulunur. Doğru cevap D (5)."
+  },
+  {
+    "id": "mat_07_3d_037",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "4x = 9 - |y|\n2y = |x|\nolduğuna göre, x + y toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci denklemde 2y = |x| ≥ 0 olduğundan y ≥ 0 olduğu anlaşılır.\n2) y ≥ 0 olduğu için |y| = y olur ve birinci denklem 4x = 9 - y ⇒ y = 9 - 4x biçimine gelir.\n3) Bunu 2y = |x| denkleminde yerine yazalım:\n   2(9 - 4x) = |x| ⇒ 18 - 8x = |x|\n4) y ≥ 0 için 9 - 4x ≥ 0 ⇒ x ≤ 9/4 olmalıdır. Şimdi x işaretine göre inceleyelim:\n   • x ≥ 0 ise 18 - 8x = x ⇒ 9x = 18 ⇒ x = 2 (x ≤ 9/4 şartını sağlar). Buradan y = 9 - 4(2) = 1 olur.\n   • x < 0 ise 18 - 8x = -x ⇒ 7x = 18 ⇒ x = 18/7 (x < 0 ile çelişir, çözüm değil).\n5) Böylece x = 2, y = 1 bulunur ve x + y = 2 + 1 = 3 olur. Doğru cevap A (3)."
+  },
+  {
+    "id": "mat_07_3d_038",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "2023 yılında Ahmet Burcu'ya,\n– Burcu, yaşım senin yaşına geldiğinde yıl 2027 olacak.\nbilgisini veriyor.\nAhmet ve Burcu'nun yaşları sırasıyla A ve B tam sayıları olmak üzere,\n|A - 15| ≤ 4\n|B - 10| < 8\nolduğuna göre, Ahmet'in yaşının alabileceği kaç farklı değer vardır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 2023 yılından 2027 yılına 2027 - 2023 = 4 yıl geçer. Ahmet'in yaşı 4 yıl sonra Burcu'nun şimdiki yaşına (B) eşit olacağından A + 4 = B olur.\n2) Verilen ilk eşitsizliği çözelim:\n   |A - 15| ≤ 4 ⇒ -4 ≤ A - 15 ≤ 4 ⇒ 11 ≤ A ≤ 19\n3) İkinci eşitsizliği çözelim ve B = A + 4 yazalım:\n   |B - 10| < 8 ⇒ -8 < B - 10 < 8 ⇒ 2 < B < 18\n   2 < A + 4 < 18 ⇒ -2 < A < 14\n4) İki aralığın kesişimi 11 ≤ A < 14 olur. A tam sayı olduğundan alabileceği değerler {11, 12, 13} olmak üzere 3 tanedir. Doğru cevap B (3)."
+  },
+  {
+    "id": "mat_07_3d_039",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "a ve b birer gerçek sayı olmak üzere\n|2x - 3| = 2a - 4\ndenkleminin çözüm kümesi {b} dir.\nBuna göre, a · b kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |2x - 3| = k biçimindeki bir denklemin çözüm kümesinin tek elemanlı {b} olabilmesi için sağ tarafın sıfıra eşit olması gerekir (k < 0 ise çözüm kümesi boş, k > 0 ise iki farklı kök vardır).\n2) Buradan 2a - 4 = 0 ⇒ 2a = 4 ⇒ a = 2 bulunur.\n3) Denklem |2x - 3| = 0 ⇒ 2x - 3 = 0 ⇒ x = 3/2 olur; yani b = 3/2'dir.\n4) a · b = 2 · (3/2) = 3 bulunur. Doğru cevap C (3)."
+  },
+  {
+    "id": "mat_07_3d_040",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Zor",
+    "soru": "m ve n gerçek sayılar olmak üzere,\n|m - 4| + |n + 2| = 7\nolduğuna göre,\nI. m'nin alabileceği 15 tam sayı değeri vardır.\nII. n en fazla 7'dir.\nIII. m + n toplamı 9 olabilir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |n + 2| ≥ 0 olduğundan |m - 4| = 7 - |n + 2| ≤ 7 olur.\n   -7 ≤ m - 4 ≤ 7 ⇒ -3 ≤ m ≤ 11.\n   Bu aralıktaki tam sayılar {-3, -2, ..., 11} olup 11 - (-3) + 1 = 15 tanedir. (I. ifade doğrudur.)\n2) Benzer şekilde |m - 4| ≥ 0 olduğundan |n + 2| ≤ 7 olur.\n   -7 ≤ n + 2 ≤ 7 ⇒ -9 ≤ n ≤ 5.\n   n en fazla 5 olabilir, 7 olamaz. (II. ifade yanlıştır.)\n3) m - 4 ≥ 0 ve n + 2 ≥ 0 seçilirse (m - 4) + (n + 2) = 7 ⇒ m + n - 2 = 7 ⇒ m + n = 9 elde edilir. Örneğin m = 4 ve n = 5 için |4 - 4| + |5 + 2| = 0 + 7 = 7 sağlanır ve m + n = 9 olur. (III. ifade doğrudur.)\n4) Bu durumda I ve III doğrudur. Doğru cevap D (I ve III)."
+  },
+  {
+    "id": "mat_07_3d_041",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "Çözüm kümesi,\n\"Sayı doğrusu üzerindeki -3 sayısına en az 6 birim, en fazla 7 birim uzaklıkta bulunan tüm x gerçek sayılarından oluşan küme\"\nolan eşitsizlik aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-3 ≤ |x - 7| ≤ 6",
+      "6 < |x - 3| ≤ 7",
+      "6 ≤ |x + 3| < 7",
+      "|x + 3| ≤ 1",
+      "6 ≤ |x + 3| ≤ 7"
+    ],
+    "cevap": "6 ≤ |x + 3| ≤ 7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sayı doğrusu üzerinde bir x gerçek sayısının -3 sayısına olan uzaklığı |x - (-3)| = |x + 3| şeklinde gösterilir.\n2) Bu uzaklık en az 6 birim olduğuna göre |x + 3| ≥ 6, en fazla 7 birim olduğuna göre |x + 3| ≤ 7 olmalıdır.\n3) İki koşul birleştirildiğinde aranan eşitsizlik 6 ≤ |x + 3| ≤ 7 olarak bulunur.\nDoğru cevap: 6 ≤ |x + 3| ≤ 7"
+  },
+  {
+    "id": "mat_07_3d_042",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "|x - 1| > 3\neşitsizliğinin en geniş çözüm aralığı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(4, ∞)",
+      "ℝ - [-2, 4)",
+      "(-2, 4)",
+      "ℝ - (-2, 4]",
+      "ℝ - [-2, 4]"
+    ],
+    "cevap": "ℝ - [-2, 4]",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |x - 1| > 3 eşitsizliği iki duruma ayrılır: x - 1 > 3 veya x - 1 < -3.\n2) Birinci durumdan x > 4, ikinci durumdan x < -2 bulunur.\n3) Çözüm kümesi (-∞, -2) ∪ (4, ∞) olur. Bu küme, tüm gerçek sayılardan [-2, 4] kapalı aralığının çıkarılmasıyla ℝ - [-2, 4] şeklinde ifade edilir.\nDoğru cevap: ℝ - [-2, 4]"
+  },
+  {
+    "id": "mat_07_3d_043",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "3 ≤ |x - 4| < 7\neşitsizliğini sağlayan x tam sayılarının toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "30",
+      "32",
+      "33",
+      "34",
+      "35"
+    ],
+    "cevap": "32",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 3 ≤ |x - 4| < 7 eşitsizliği iki ayrı durumla çözülür:\n   - 1. durum: 3 ≤ x - 4 < 7 => 7 ≤ x < 11. Bu aralıktaki x tam sayıları: 7, 8, 9, 10.\n   - 2. durum: -7 < x - 4 ≤ -3 => -3 < x ≤ 1. Bu aralıktaki x tam sayıları: -2, -1, 0, 1.\n2) Elde edilen tüm x tam sayılarının toplamı: (-2) + (-1) + 0 + 1 + 7 + 8 + 9 + 10 = 32 olur.\nDoğru cevap: 32"
+  },
+  {
+    "id": "mat_07_3d_044",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "√(x² - 6x + 9) + ∛((x - 2)³) ≥ ⁵√((x + 2)⁵)\neşitsizliğini sağlayan kaç farklı x rakamı vardır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "cevap": "3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² - 6x + 9 = (x - 3)² olduğundan √(x² - 6x + 9) = √((x - 3)²) = |x - 3| olarak çıkar (çift dereceli kök).\n2) Tek dereceli köklerde ∛((x - 2)³) = x - 2 ve ⁵√((x + 2)⁵) = x + 2 olarak dışarı çıkar.\n3) Eşitsizliği düzenlersek: |x - 3| + x - 2 ≥ x + 2 => |x - 3| ≥ 4 elde edilir.\n4) Buradan x - 3 ≥ 4 veya x - 3 ≤ -4 => x ≥ 7 veya x ≤ -1 bulunur.\n5) x bir rakam ({0, 1, 2, 3, 4, 5, 6, 7, 8, 9}) olduğu için sadece x ≥ 7 koşulunu sağlayan 7, 8 ve 9 değerleri alınabilir.\n6) Toplam 3 farklı x rakamı vardır.\nDoğru cevap: 3"
+  },
+  {
+    "id": "mat_07_3d_045",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "Fatih, elindeki bir çuval unu geriye un kalmayacak ve ziyan olmayacak biçimde ağırlıkları |x - 10| kg, |-10| kg ve |x + 15| kg olan üç çuvala bölüyor.\n\n|x - 2| < 8\n\nolduğuna göre, başlangıçta Fatih'in elinde bulunan un çuvalında kaç kg un vardı?",
+    "gorsel": null,
+    "siklar": [
+      "15",
+      "20",
+      "25",
+      "35",
+      "40"
+    ],
+    "cevap": "35",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |x - 2| < 8 eşitsizliğinden -8 < x - 2 < 8 => -6 < x < 10 aralığı elde edilir.\n2) Bu aralıktaki x değerleri için ifadelerin işaretlerini inceleyelim:\n   - x < 10 olduğundan x - 10 < 0'dır; yani |x - 10| = 10 - x olur.\n   - |-10| = 10'dur.\n   - x > -6 olduğundan x + 15 > 0'dır; yani |x + 15| = x + 15 olur.\n3) Üç çuvalın ağırlıkları toplamı başlangıçtaki un miktarını verir:\n   (10 - x) + 10 + (x + 15) = 35 kg.\nDoğru cevap: 35"
+  },
+  {
+    "id": "mat_07_3d_046",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "|x - 3| ≤ |5 - x|\neşitsizliğinin en geniş çözüm aralığı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "[3, 5]",
+      "(3, 5]",
+      "(-∞, 4]",
+      "(-3, 4]",
+      "(4, ∞)"
+    ],
+    "cevap": "(-∞, 4]",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |x - 3| ≤ |5 - x| eşitsizliğinin her iki tarafı da negatif olmadığından karesi alınabilir:\n   (x - 3)² ≤ (5 - x)²\n2) Parantez kareleri açarsak:\n   x² - 6x + 9 ≤ 25 - 10x + x²\n3) Her iki taraftan x² silinir ve terimler düzenlenirse:\n   -6x + 9 ≤ 25 - 10x => 4x ≤ 16 => x ≤ 4 bulunur.\n4) En geniş çözüm aralığı (-∞, 4] olur.\nDoğru cevap: (-∞, 4]"
+  },
+  {
+    "id": "mat_07_3d_047",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "x bir gerçek sayı ve |x| ≤ 6 olmak üzere,\n2x + 3y = 1\neşitliğini sağlayan y tam sayılarının toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |x| ≤ 6 olduğundan -6 ≤ x ≤ 6 olur.\n2) 2x + 3y = 1 eşitliğinden x = (1 - 3y)/2 şeklinde yazılır ve eşitsizlikte yerine konur:\n   -6 ≤ (1 - 3y)/2 ≤ 6\n3) Her taraf 2 ile çarpılır: -12 ≤ 1 - 3y ≤ 12.\n4) Her taraftan 1 çıkarılır: -13 ≤ -3y ≤ 11.\n5) Her taraf -3'e bölündüğünde eşitsizlik yön değiştirir: -11/3 ≤ y ≤ 13/3.\n6) Bu aralıktaki y tam sayıları -3, -2, -1, 0, 1, 2, 3, 4'tür.\n7) Toplamları: (-3) + (-2) + (-1) + 0 + 1 + 2 + 3 + 4 = 4 bulunur.\nDoğru cevap: 4"
+  },
+  {
+    "id": "mat_07_3d_048",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir hastanın kan tahlil sonuçlarında ÜREA testinin sonucu x mg/dl, referans değer aralığı ise 15 - 55 mg/dl olarak verilmiştir.\nReferans değer aralığı sağlıklı bir bireyin olması gereken değer aralığının alt ve üst sınırıdır.\nBuna göre, sağlıklı bir bireyin ÜREA sonucu olan x değeri aşağıdaki ifadelerden hangisi ile gösterilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "|x - 10| ≤ 5",
+      "|x - 15| ≤ 40",
+      "|x - 10| ≤ 35",
+      "|x - 35| ≤ 20",
+      "|x - 25| ≤ 20"
+    ],
+    "cevap": "|x - 35| ≤ 20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sağlıklı bir bireyin ÜREA sonucu olan x değeri 15 ile 55 arasında (sınırlar dahil) olmalıdır: 15 ≤ x ≤ 55.\n2) Bu aralığın orta noktası (15 + 55)/2 = 35'tir.\n3) Orta noktanın alt ve üst sınırlara uzaklığı 55 - 35 = 20 birimdir.\n4) Dolayısıyla x'in 35'e olan uzaklığı en fazla 20 olmalıdır; bu da |x - 35| ≤ 20 eşitsizliği ile ifade edilir.\nDoğru cevap: |x - 35| ≤ 20"
+  },
+  {
+    "id": "mat_07_3d_049",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "1/6 < 1/|2x - 4|\neşitsizliğini sağlayan kaç farklı x tam sayısı vardır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "5",
+      "4",
+      "3",
+      "2"
+    ],
+    "cevap": "4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Paydada bulunan |2x - 4| sıfır olamayacağından 2x - 4 ≠ 0 => x ≠ 2 olmalıdır.\n2) x ≠ 2 iken |2x - 4| > 0 olduğundan her iki kesir de pozitiftir. Çarpma işlemine göre tersleri alındığında eşitsizlik yön değiştirir:\n   |2x - 4| < 6\n3) Buradan -6 < 2x - 4 < 6 => -2 < 2x < 10 => -1 < x < 5 bulunur.\n4) Bu aralıktaki tam sayılar 0, 1, 2, 3, 4'tür. Ancak x ≠ 2 koşulu nedeniyle 2 değeri elenir.\n5) Geriye 0, 1, 3, 4 olmak üzere 4 farklı x tam sayısı kalır.\nDoğru cevap: 4"
+  },
+  {
+    "id": "mat_07_3d_050",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Zor",
+    "soru": "|x² - 5x + 4| < |x - 1|\neşitsizliğinin en geniş çözüm kümesi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(3, 5)",
+      "(1, 5)",
+      "(-1, 3)",
+      "(-1, 5)",
+      "(-3, 5)"
+    ],
+    "cevap": "(3, 5)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² - 5x + 4 ifadesi (x - 1)(x - 4) biçiminde çarpanlarına ayrılır.\n2) Mutlak değer özelliğiyle eşitsizlik |x - 1| · |x - 4| < |x - 1| şeklinde yazılır.\n3) x = 1 için 0 < 0 eşitsizliği yanlış olacağından x ≠ 1 olmalıdır.\n4) x ≠ 1 iken |x - 1| > 0 olduğu için eşitsizliğin her iki tarafı |x - 1| ile sadeleştirilebilir:\n   |x - 4| < 1\n5) Buradan -1 < x - 4 < 1 => 3 < x < 5 elde edilir. (3, 5) aralığı 1'i içermediğinden en geniş çözüm kümesi (3, 5) olur.\nDoğru cevap: (3, 5)"
+  },
+  {
+    "id": "mat_07_3d_051",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Zor",
+    "soru": "Bir okulun A, B ve C sınıflarında bulunan öğrenci sayıları sırasıyla |a - 6|, |b - 4| ve 20'dir.\n• A sınıfının mevcudu, C sınıfının mevcudunun yarısından 2 fazladır.\n• B sınıfının mevcudu, C sınıfının mevcudundan azdır.\nBuna göre, a + b toplamı en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-23",
+      "-22",
+      "-21",
+      "-20",
+      "-19"
+    ],
+    "cevap": "-21",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) C sınıfının mevcudu 20'dir. A sınıfının mevcudu C'nin yarısından 2 fazla olduğundan 20/2 + 2 = 12'dir.\n2) |a - 6| = 12 eşitliğinden a - 6 = 12 => a = 18 veya a - 6 = -12 => a = -6 bulunur. Toplamın en az olması için a = -6 seçilir.\n3) B sınıfının mevcudu C sınıfından az olduğundan |b - 4| < 20 eşitsizliği sağlanır. Buradan -20 < b - 4 < 20 => -16 < b < 24 elde edilir.\n4) Kişi sayısı tam sayı olduğu için |b - 4| ve dolayısıyla b de tam sayı olmalıdır. -16 < b aralığındaki en küçük tam sayı b = -15'tir (bu durumda B sınıfında |-15 - 4| = 19 öğrenci olur).\n5) Buna göre a + b toplamı en az (-6) + (-15) = -21 olur.\nDoğru cevap: -21"
+  },
+  {
+    "id": "mat_07_orj_001",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "|-8| + |3| - |-2| işleminin sonucu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-6",
+      "-3",
+      "5",
+      "9",
+      "13"
+    ],
+    "cevap": "9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mutlak değer içindeki sayıların işaretlerine göre değerlerini bulalım:\n   |-8| = 8, |3| = 3 ve |-2| = 2'dir.\n2) İfadede yerlerine yazarak işlemi yapalım:\n   8 + 3 - 2 = 11 - 2 = 9 bulunur.\n3) Doğru seçenek 9 (D) olur."
+  },
+  {
+    "id": "mat_07_orj_002",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "Sayı doğrusu üzerinde herhangi bir sayının (-5) noktasına olan uzaklığı aşağıdakilerden hangisi ile ifade edilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "x - 5",
+      "5 - x",
+      "|x - 5|",
+      "|x + 5|",
+      "5x"
+    ],
+    "cevap": "|x + 5|",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sayı doğrusu üzerinde alınan herhangi bir sayıyı x ile gösterelim.\n2) Bir x noktasının a noktasına olan uzaklığı |x - a| şeklinde ifade edilir.\n3) Buna göre x sayısının (-5) noktasına olan uzaklığı:\n   |x - (-5)| = |x + 5| olur.\n4) Doğru seçenek |x + 5| (D) olur."
+  },
+  {
+    "id": "mat_07_orj_003",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "m < 0 < n olduğuna göre,\n|m| + |m - n| - |n|\nifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-2m",
+      "-2n",
+      "2m - 2n",
+      "2n - 2m",
+      "0"
+    ],
+    "cevap": "-2m",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitsizliğe göre m < 0 ve n > 0'dır.\n2) Mutlak değerlerin içindeki ifadelerin işaretlerini belirleyelim:\n   - m < 0 olduğu için |m| = -m olur.\n   - m < n olduğu için m - n < 0'dır; dolayısıyla |m - n| = -(m - n) = n - m olur.\n   - n > 0 olduğu için |n| = n olur.\n3) Bulduğumuz ifadeleri yerine yazalım:\n   |m| + |m - n| - |n| = (-m) + (n - m) - n = -2m bulunur.\n4) Doğru seçenek -2m (A) olur."
+  },
+  {
+    "id": "mat_07_orj_004",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "A = √5 olduğuna göre,\n|A - 2| + |A - 3|\nifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "2√5",
+      "-2√5",
+      "1",
+      "5",
+      "2√5 - 1"
+    ],
+    "cevap": "1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A = √5 sayısının hangi iki tam sayı arasında olduğunu bulalım:\n   √4 < √5 < √9 olduğundan 2 < √5 < 3, yani 2 < A < 3'tür.\n2) Mutlak değerlerin içindeki ifadelerin işaretlerini belirleyelim:\n   - A > 2 olduğu için A - 2 > 0'dır; dolayısıyla |A - 2| = A - 2 olur.\n   - A < 3 olduğu için A - 3 < 0'dır; dolayısıyla |A - 3| = -(A - 3) = 3 - A olur.\n3) Değerleri toplayalım:\n   (A - 2) + (3 - A) = 1 bulunur.\n4) Doğru seçenek 1 (C) olur."
+  },
+  {
+    "id": "mat_07_orj_005",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "|A + 3| + |B + A - 2| = 0 olduğuna göre, A · B çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "6",
+      "-6",
+      "-15",
+      "-18"
+    ],
+    "cevap": "-15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mutlak değerli ifadeler sıfırdan küçük olamayacağından, iki mutlak değerli ifadenin toplamının 0 olması için her ikisinin de içi 0 olmalıdır:\n   A + 3 = 0 ve B + A - 2 = 0\n2) İlk denklemden A = -3 bulunur.\n3) İkinci denklemde A = -3 yazalım:\n   B + (-3) - 2 = 0 => B - 5 = 0 => B = 5 bulunur.\n4) İstenen çarpım:\n   A · B = (-3) · 5 = -15 olur.\n5) Doğru seçenek -15 (D) olur."
+  },
+  {
+    "id": "mat_07_orj_006",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "x bir gerçel sayı ve -x > 0 olduğuna göre,\n|-2x| + |3x|\nifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-5x",
+      "-x",
+      "x",
+      "5x",
+      "4x"
+    ],
+    "cevap": "-5x",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) -x > 0 eşitsizliğinin her iki yanını -1 ile çarparsak yön değişir ve x < 0 elde edilir.\n2) x negatif olduğundan mutlak değerlerin içindeki ifadelerin işaretlerini inceleyelim:\n   - x < 0 için -2x > 0 olur, dolayısıyla |-2x| = -2x çıkar.\n   - x < 0 için 3x < 0 olur, dolayısıyla |3x| = -3x çıkar.\n3) İfadeleri toplayalım:\n   |-2x| + |3x| = -2x + (-3x) = -5x bulunur.\n4) Doğru seçenek -5x (A) olur."
+  },
+  {
+    "id": "mat_07_orj_007",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "|-x| = ♥ olduğuna göre,\n|8x| - |-3x| + |x|\nifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "-4♥",
+      "-7♥",
+      "4♥",
+      "6♥",
+      "9♥"
+    ],
+    "cevap": "6♥",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mutlak değer özelliğinden |-x| = |x| olduğundan |x| = ♥ olur.\n2) Verilen ifadeyi |x| cinsinden düzenleyelim:\n   |8x| = 8 · |x| = 8♥\n   |-3x| = |-3| · |x| = 3 · |x| = 3♥\n   |x| = ♥\n3) Yerine yazarak işlemi yapalım:\n   8♥ - 3♥ + ♥ = 6♥ bulunur.\n4) Doğru seçenek 6♥ (D) olur."
+  },
+  {
+    "id": "mat_07_orj_008",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "|x - 5| = K olmak üzere\nI. K < 4 eşitsizliğini sağlayan 7 farklı doğal sayı değeri vardır.\nII. K > 3 eşitsizliğinin çözüm kümesi R - [2, 8]'dir.\nIII. K + 4 < 0 eşitsizliği hiçbir x gerçel sayısı için sağlanmaz.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) K = |x - 5| olarak verilmiştir. Üç öncülü ayrı ayrı inceleyelim:\n   - I. öncül: |x - 5| < 4 => -4 < x - 5 < 4 => 1 < x < 9 olur. Bu aralıktaki doğal sayılar 2, 3, 4, 5, 6, 7, 8 olmak üzere 7 tanedir. I. ifade doğrudur.\n   - II. öncül: |x - 5| > 3 => x - 5 > 3 veya x - 5 < -3 => x > 8 veya x < 2 olur. Bu durum tüm gerçel sayılardan [2, 8] kapalı aralığının çıkarılmasına, yani R - [2, 8] kümesine eşittir. II. ifade doğrudur.\n   - III. öncül: K + 4 < 0 => |x - 5| + 4 < 0 => |x - 5| < -4 olur. Mutlak değer daima 0'dan büyük veya eşit olduğu için negatif bir sayıdan küçük olamaz; dolayısıyla hiçbir x gerçel sayısı için sağlanmaz. III. ifade doğrudur.\n2) Buna göre I, II ve III ifadelerinin tamamı doğrudur. Doğru seçenek I, II ve III (E) olur."
+  },
+  {
+    "id": "mat_07_orj_009",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "a, b ve c, A = {-4, -2, 1, 2} kümesinin farklı üç elemanını temsil etmektedir.\n• |x - 2| = a + b denkleminin çözüm kümesi iki elemanlıdır.\n• |x - 2| = b + c denkleminin çözüm kümesi 1 elemanlıdır.\nBuna göre, a + 2·b + 3·c toplamı kaça eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "-2",
+      "-1",
+      "0",
+      "1",
+      "2"
+    ],
+    "cevap": "-1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |x - 2| = b + c denkleminin çözüm kümesi 1 elemanlı olduğuna göre mutlak değerin eşiti 0 olmalıdır:\n   b + c = 0.\n2) A = {-4, -2, 1, 2} kümesinde toplamları 0 olan farklı iki eleman yalnızca -2 ve 2'dir. Dolayısıyla {b, c} = {-2, 2} olur.\n3) |x - 2| = a + b denkleminin çözüm kümesi iki elemanlı olduğuna göre a + b > 0 olmalıdır.\n   - Eğer b = -2 seçilirse, kalan elemanlardan a ∈ {-4, 1} olur. Her iki durumda da a + b = a - 2 < 0 (-6 < 0 ve -1 < 0) olacağından çözüm kümesi boş küme olur. Bu durum mümkün değildir.\n   - O hâlde b = 2 ve c = -2 olmalıdır.\n4) b = 2 iken a + b > 0 => a + 2 > 0 eşitsizliğini sağlayan kalan eleman a ∈ {-4, 1} arasından seçilmelidir:\n   - a = -4 için -4 + 2 = -2 < 0 (sağlamaz).\n   - a = 1 için 1 + 2 = 3 > 0 (sağlar).\n5) Böylece a = 1, b = 2, c = -2 bulunur. İstenen toplam:\n   a + 2·b + 3·c = 1 + 2·2 + 3·(-2) = 1 + 4 - 6 = -1 olur.\n6) Doğru seçenek -1 (B) olur."
+  },
+  {
+    "id": "mat_07_orj_010",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "|2 - a| + |a - 2| = 18 olduğuna göre, 2a + 1 ifadesinin en küçük değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-21",
+      "-15",
+      "-13",
+      "-11",
+      "-6"
+    ],
+    "cevap": "-13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mutlak değerin simetri özelliğinden |2 - a| = |a - 2| eşittir.\n2) Denklemde yerine yazarsak |a - 2| + |a - 2| = 18, yani 2·|a - 2| = 18 elde edilir.\n3) Her iki tarafı 2'ye bölersek |a - 2| = 9 olur.\n4) Buradan a - 2 = 9 için a = 11 veya a - 2 = -9 için a = -7 bulunur.\n5) 2a + 1 ifadesinin en küçük değeri için a = -7 seçilir: 2·(-7) + 1 = -14 + 1 = -13 bulunur. (Cevap: C)"
+  },
+  {
+    "id": "mat_07_orj_011",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "I. |x - 2| < -2 eşitsizliğinin çözüm kümesi Ø'dir.\nII. |x - 5| ≤ 0 eşitsizliğinin çözüm kümesi {5}'tir.\nIII. |x + 1| > 0 eşitsizliğinin çözüm kümesi R'dir.\n\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. öncül: Her reel x sayısı için |x - 2| ≥ 0 olduğundan |x - 2| < -2 eşitsizliğini sağlayan hiçbir reel sayı yoktur. Çözüm kümesi Ø'dir. (Doğru)\n2) II. öncül: |x - 5| ≥ 0 olduğu için |x - 5| ≤ 0 eşitsizliği yalnızca |x - 5| = 0 olduğunda sağlanır. Buradan x - 5 = 0 ve x = 5 bulunur. Çözüm kümesi {5}'tir. (Doğru)\n3) III. öncül: |x + 1| ≥ 0 olduğundan |x + 1| > 0 eşitsizliği x = -1 dışında tüm reel sayılar için sağlanır; x = -1 için |0| = 0 > 0 yanlıştır. Dolayısıyla çözüm kümesi R değil, R - {-1}'dir. (Yanlış)\n4) Buna göre I ve II numaralı ifadeler doğrudur. (Cevap: C)"
+  },
+  {
+    "id": "mat_07_orj_012",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "x ≠ 0 olmak üzere,\n|-x·y| = 2|x|\n|z·x| = 5|x|\nolduğuna göre, z + y toplamının en küçük tam sayı değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-7",
+      "-3",
+      "3",
+      "2",
+      "5"
+    ],
+    "cevap": "-7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk denklemde |-x·y| = |x|·|y| olduğundan |x|·|y| = 2|x| yazılır. x ≠ 0 olduğu için |x| > 0'dır; her iki taraf |x|'e bölünürse |y| = 2 bulunur. Buradan y = 2 veya y = -2 olur.\n2) İkinci denklemde |z·x| = |z|·|x| = 5|x| yazılır. Yine |x| > 0 olduğu için sadeleştirme yapılırsa |z| = 5 bulunur. Buradan z = 5 veya z = -5 olur.\n3) z + y toplamının en küçük tam sayı değeri için en küçük değerler seçilir: z = -5 ve y = -2.\n4) z + y = -5 + (-2) = -7 olarak bulunur. (Cevap: A)"
+  },
+  {
+    "id": "mat_07_orj_013",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "|2A - 8| = 6A + 4 olduğuna göre, A'nın alabileceği değerler toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "8",
+      "-5/2",
+      "-3",
+      "1/2",
+      "1"
+    ],
+    "cevap": "1/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mutlak değer sonucu negatif olamayacağından sağ taraf için 6A + 4 ≥ 0, yani A ≥ -2/3 şartı sağlanmalıdır.\n2) 1. durum: 2A - 8 = 6A + 4 ise -12 = 4A ve A = -3 bulunur. Ancak A = -3 için 6(-3) + 4 = -14 < 0 olduğundan bu değer denklemi sağlamaz.\n3) 2. durum: 2A - 8 = -(6A + 4) = -6A - 4 ise 8A = 4 ve A = 4/8 = 1/2 bulunur. A = 1/2 ≥ -2/3 şartını sağlar (|2·(1/2) - 8| = 7 ve 6·(1/2) + 4 = 7).\n4) A'nın alabileceği tek değer 1/2 olduğundan değerler toplamı 1/2'dir. (Cevap: D)"
+  },
+  {
+    "id": "mat_07_orj_014",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "|2x - 4| + |x + 5| ifadesinin en küçük değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "5",
+      "7",
+      "9",
+      "11"
+    ],
+    "cevap": "7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mutlak değerlerin toplamının alabileceği en küçük değeri bulmak için içlerini sıfır yapan kritik noktaları bulalım:\n   2x - 4 = 0 ⇒ x = 2\n   x + 5 = 0 ⇒ x = -5\n2) Kritik noktaları ifadede yerine yazalım:\n   x = 2 için: |2·2 - 4| + |2 + 5| = 0 + 7 = 7\n   x = -5 için: |2·(-5) - 4| + |-5 + 5| = |-14| + 0 = 14\n3) İki kritik noktadan küçük sonucu veren x = 2 değerinde ifade minimum değerini alır. Dolayısıyla en küçük değer 7'dir. (Cevap: C)"
+  },
+  {
+    "id": "mat_07_orj_015",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "-3 < x < 5\n-2 < y < 3\nolduğuna göre, |x + y| ifadesinin alabileceği kaç farklı tam sayı değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "13",
+      "10",
+      "8",
+      "7",
+      "6"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitsizlikleri taraf tarafa toplayalım:\n   -3 + (-2) < x + y < 5 + 3\n   -5 < x + y < 8\n2) x + y toplamı (-5, 8) aralığındaki tüm reel değerleri alabilir ve bu aralık 0'ı içerir.\n3) Dolayısıyla |x + y| ifadesinin en küçük değeri 0 olur (x + y = 0 olduğunda). Üst sınır ise |-5| = 5 ve |8| = 8 değerlerinden büyük olan 8'den küçük kalır: 0 ≤ |x + y| < 8.\n4) Bu aralıktaki tam sayı değerleri 0, 1, 2, 3, 4, 5, 6, 7 olmak üzere 8 tanedir. (Cevap: C)"
+  },
+  {
+    "id": "mat_07_orj_016",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "||x - 3| - 2| = 5 olduğuna göre, x² + 1 sayısının en büyük değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "17",
+      "50",
+      "65",
+      "82",
+      "101"
+    ],
+    "cevap": "101",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Dıştaki mutlak değeri açarsak iki durum elde edilir:\n   - |x - 3| - 2 = 5 ⇒ |x - 3| = 7\n   - |x - 3| - 2 = -5 ⇒ |x - 3| = -3 (mutlak değer negatif olamayacağından buradan çözüm gelmez)\n2) |x - 3| = 7 denklemini çözersek:\n   - x - 3 = 7 ⇒ x = 10\n   - x - 3 = -7 ⇒ x = -4\n3) x² + 1 sayısının en büyük değeri için mutlakça büyük olan x = 10 seçilir:\n   10² + 1 = 100 + 1 = 101 bulunur. (Cevap: E)"
+  },
+  {
+    "id": "mat_07_orj_017",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "Sayı doğrusu üzerinde, 3 katının (+5) sayısına olan uzaklığı 16'dan küçük olan kaç tane tam sayı vardır?",
+    "gorsel": null,
+    "siklar": [
+      "11",
+      "10",
+      "9",
+      "8",
+      "7"
+    ],
+    "cevap": "10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aranan tam sayı x olsun. Bu sayının 3 katı 3x'tir.\n2) 3x sayısının (+5) sayısına olan uzaklığı |3x - 5| olarak yazılır. Bu uzaklık 16'dan küçük olduğundan:\n   |3x - 5| < 16\n3) Eşitsizliği açalım: -16 < 3x - 5 < 16\n4) Her tarafa 5 ekleyelim: -11 < 3x < 21\n5) Her tarafı 3'e bölelim: -11/3 < x < 7, yani -3,66... < x < 7.\n6) Bu aralıktaki x tam sayıları: -3, -2, -1, 0, 1, 2, 3, 4, 5, 6 olmak üzere toplam 10 tanedir. (Cevap: B)"
+  },
+  {
+    "id": "mat_07_orj_018",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "|-x| ≤ 3 ve y + x - 8 = 0 olduğuna göre, y'nin alabileceği tam sayı değerlerinin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "54",
+      "56",
+      "60",
+      "62",
+      "64"
+    ],
+    "cevap": "56",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |-x| = |x| olduğundan verilen eşitsizlik |x| ≤ 3 biçiminde yazılır.\n2) |x| ≤ 3 eşitsizliğinin çözümü -3 ≤ x ≤ 3 aralığıdır.\n3) y + x - 8 = 0 denkleminden x = 8 - y elde edilir.\n4) x = 8 - y ifadesini eşitsizlikte yerine yazalım:\n-3 ≤ 8 - y ≤ 3\n5) Her taraftan 8 çıkaralım:\n-11 ≤ -y ≤ -5\n6) Eşitsizliği -1 ile çarpalım (yönler değişir):\n5 ≤ y ≤ 11\n7) y'nin alabileceği tam sayı değerleri: 5, 6, 7, 8, 9, 10, 11.\n8) Bu değerlerin toplamı = 5 + 6 + 7 + 8 + 9 + 10 + 11 = 56 olur. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "mat_07_orj_019",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "İçindeki suyun sıcaklığı 18 °C olan A kabının içine eşit hacimli, sıcaklıkları x °C, y °C ve z °C olan sıvılardan\n• Sadece x sıvısı ilave edilirse sıcaklığı -4 °C,\n• Sadece y sıvısı ilave edilirse sıcaklığı 2 °C,\n• Sadece z sıvısı ilave edilirse sıcaklığı -6 °C\noluyor.\n\nBuna göre,\n|z - x| - |x - y| + |y - z|\nifadesinin eşiti aşağıdakilerden hangisine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "2x - 2z",
+      "2y - 2z",
+      "0",
+      "2x",
+      "-2y"
+    ],
+    "cevap": "2x - 2z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 18 °C sıcaklığındaki A kabına eşit hacimli x, y ve z sıvıları ayrı ayrı eklendiğinde oluşan son sıcaklıklar sırasıyla -4 °C, 2 °C ve -6 °C olmaktadır.\n2) Eklenen sıvıların hacimleri eşit olduğundan, karışımın son sıcaklığı ne kadar düşükse eklenen sıvının başlangıç sıcaklığı da o kadar düşüktür.\n3) Son sıcaklıkları küçükten büyüğe sıralayalım: -6 < -4 < 2.\n4) Buna göre sıvıların başlangıç sıcaklıkları arasındaki sıralama z < x < y olur.\n5) Mutlak değer içindeki ifadelerin işaretlerini belirleyelim:\n- z < x olduğundan z - x < 0'dır; dolayısıyla |z - x| = -(z - x) = x - z olur.\n- x < y olduğundan x - y < 0'dır; dolayısıyla |x - y| = -(x - y) = y - x olur.\n- y > z olduğundan y - z > 0'dır; dolayısıyla |y - z| = y - z olur.\n6) Verilen ifadede yerlerine yazalım:\n|z - x| - |x - y| + |y - z| = (x - z) - (y - x) + (y - z)\n= x - z - y + x + y - z\n= 2x - 2z bulunur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_07_orj_020",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "I. |a| - a > 0 ise a > 0'dır.\nII. |b| = -b ise b < 0'dır.\nIII. |c| - c = 0 ise c ≥ 0'dır.\n\nifadelerinden hangileri her zaman doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "cevap": "Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. öncül: |a| - a > 0 ise |a| > a olur. Bir sayının mutlak değerinin kendisinden büyük olması için sayının negatif olması gerekir (a < 0). Örneğin a = -2 için |-2| - (-2) = 4 > 0'dır; ancak a > 0 değildir. Dolayısıyla I. öncül yanlıştır.\n2) II. öncül: |b| = -b eşitliği b ≤ 0 olan tüm gerçel sayılar için sağlanır. b = 0 olduğunda da |0| = -0 = 0 sağlanır; ancak b < 0 olmak zorunda değildir. Dolayısıyla II. öncül her zaman doğru değildir.\n3) III. öncül: |c| - c = 0 ise |c| = c olur. Bir sayının mutlak değerinin kendisine eşit olması için sayının sıfır veya pozitif olması gerekir, yani c ≥ 0'dır. Dolayısıyla III. öncül her zaman doğrudur.\n4) Bu durumda yalnızca III. öncül her zaman doğrudur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_07_orj_021",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "|2x - 4| = 2x - 4\n|x - 7| = 7 - x\nolduğuna göre, (2x + 5)/3 ifadesinin en büyük tam sayı değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "cevap": "6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |2x - 4| = 2x - 4 eşitliği mutlak değerin içi 0 veya pozitif olduğunda sağlanır:\n2x - 4 ≥ 0 ⇒ 2x ≥ 4 ⇒ x ≥ 2.\n2) |x - 7| = 7 - x = -(x - 7) eşitliği mutlak değerin içi 0 veya negatif olduğunda sağlanır:\nx - 7 ≤ 0 ⇒ x ≤ 7.\n3) İki koşulu birleştirirsek 2 ≤ x ≤ 7 elde edilir. (x'in tam sayı olma şartı yoktur.)\n4) İstenen (2x + 5)/3 ifadesinin aralığını bulalım:\n2 ≤ x ≤ 7\n2 ile çarpalım: 4 ≤ 2x ≤ 14\n5 ekleyelim: 9 ≤ 2x + 5 ≤ 19\n3'e bölelim: 3 ≤ (2x + 5)/3 ≤ 19/3\n5) 19/3 ≈ 6,33 olduğundan bu aralıktaki (2x + 5)/3 ifadesinin alabileceği en büyük tam sayı değeri 6'dır. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_07_orj_022",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Kolay",
+    "soru": "3 < |x - 1| ≤ 7 eşitsizliğini sağlayan kaç farklı x tam sayısı vardır?",
+    "gorsel": null,
+    "siklar": [
+      "3",
+      "4",
+      "6",
+      "8",
+      "9"
+    ],
+    "cevap": "8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 3 < |x - 1| ≤ 7 eşitsizliği iki ayrı duruma ayrılır:\n2) 1. Durum (x - 1 > 0 iken):\n3 < x - 1 ≤ 7\nHer tarafa 1 ekleyelim: 4 < x ≤ 8.\nBu aralıktaki x tam sayıları: 5, 6, 7, 8 (4 tane).\n3) 2. Durum (x - 1 < 0 iken):\n-7 ≤ x - 1 < -3\nHer tarafa 1 ekleyelim: -6 ≤ x < -2.\nBu aralıktaki x tam sayıları: -6, -5, -4, -3 (4 tane).\n4) Toplam farklı x tam sayısı = 4 + 4 = 8'dir. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "mat_07_orj_023",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "A_B = |A - B| olarak tanımlanıyor.\nx₃ + 6₂ₓ = 18\nolduğuna göre, x'in alabileceği değerler çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-27",
+      "-15",
+      "-12",
+      "12",
+      "15"
+    ],
+    "cevap": "-27",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen tanıma göre A_B = |A - B|'dir.\n2) Denklemdeki terimleri bu tanıma göre yazalım:\nx₃ = |x - 3|\n6₂ₓ = |6 - 2x| = |2·(3 - x)| = 2·|x - 3|\n3) Denklemde yerlerine yazalım:\n|x - 3| + 2·|x - 3| = 18\n3·|x - 3| = 18\n|x - 3| = 6\n4) Mutlak değer denklemini çözelim:\nx - 3 = 6 ⇒ x = 9\nx - 3 = -6 ⇒ x = -3\n5) x'in alabileceği değerlerin çarpımı = 9 × (-3) = -27 olur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "mat_07_orj_024",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "K(ab) = \"a sayısının b sayısına olan uzaklığı\" olarak tanımlanıyor.\nx > 3 olmak üzere,\nK(x2) - K(3x)\nifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "K(1x)",
+      "K(x1)",
+      "K(23)",
+      "K(33)",
+      "K(2x)"
+    ],
+    "cevap": "K(23)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sayı doğrusunda a sayısının b sayısına olan uzaklığı |a - b| ile gösterilir. Yani K(ab) = |a - b|'dir.\n2) x > 3 olduğu bilindiğine göre verilen ifadeyi açalım:\n- K(x2) = |x - 2|. x > 3 > 2 olduğu için x - 2 > 0'dır, yani |x - 2| = x - 2 olur.\n- K(3x) = |3 - x|. x > 3 olduğu için 3 - x < 0'dır, yani |3 - x| = -(3 - x) = x - 3 olur.\n3) İki ifadeyi birbirinden çıkaralım:\nK(x2) - K(3x) = (x - 2) - (x - 3) = x - 2 - x + 3 = 1.\n4) Şimdi şıklardan hangisinin değerinin 1 olduğuna bakalım:\n- K(1x) = |1 - x| = x - 1\n- K(x1) = |x - 1| = x - 1\n- K(23) = |2 - 3| = |-1| = 1\n- K(33) = |3 - 3| = 0\n- K(2x) = |2 - x| = x - 2\n5) Sonuç 1 olduğu için doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "mat_07_orj_025",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Devlet, 56 yaşın üzerinde ve 18 yaşın altında olan vatandaşlarına sosyal yardım yaparken diğer yaş gruplarına ise çalışan veya çalışabilecek yaşta oldukları için sosyal yardım yapmamaktadır.\n\nBuna göre, sosyal yardım alabilen vatandaşların yaşlarını gösteren aralık aşağıdakilerden hangisi ile ifade edilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "|x - 19| ≥ 37",
+      "|x - 37| < 19",
+      "|x - 37| ≥ 19",
+      "|x - 19| < 37",
+      "|x - 37| > 19"
+    ],
+    "cevap": "|x - 37| > 19",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sosyal yardım alabilen vatandaşların yaşı x olmak üzere verilen koşul:\nx > 56 veya x < 18 (\"56 yaşın üzerinde ve 18 yaşın altında\").\n2) 18 ve 56 sınır değerlerinin orta noktasını bulalım:\n(18 + 56) / 2 = 74 / 2 = 37.\n3) Orta nokta olan 37'nin sınırlara olan uzaklığını hesaplayalım:\n56 - 37 = 19 ve 37 - 18 = 19.\n4) Yaş değerleri 18 ile 56 aralığının dışında (x < 18 veya x > 56) kaldığı için, x'in 37'ye olan uzaklığı 19'dan kesinlikle büyük olmalıdır.\n5) Bu durum mutlak değerle |x - 37| > 19 şeklinde ifade edilir. (Sağlama: |x - 37| > 19 ⇒ x - 37 > 19 yani x > 56 veya x - 37 < -19 yani x < 18).\nDoğru cevap E seçeneğidir."
+  },
+  {
+    "id": "mat_07_orj_026",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "|x - y| + |y - z| = z - x olduğuna göre x, y ve z sayılarının doğru sıralanışı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "y < x < z",
+      "x < z < y",
+      "y < z < x",
+      "x < y < z",
+      "z < y < x"
+    ],
+    "cevap": "x < y < z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mutlak değer özelliğine göre her a gerçel sayısı için |a| ≥ -a eşitsizliği geçerlidir. Dolayısıyla |x - y| ≥ y - x ve |y - z| ≥ z - y olur.\n2) Bu iki eşitsizliği taraf tarafa topladığımızda |x - y| + |y - z| ≥ (y - x) + (z - y) = z - x elde edilir.\n3) Verilen denklemde eşitlik sağlandığına göre her iki mutlak değerin de içi sıfır veya negatif olmalıdır:\n   • |x - y| = y - x ⇒ x - y ≤ 0 ⇒ x ≤ y\n   • |y - z| = z - y ⇒ y - z ≤ 0 ⇒ y ≤ z\n4) Şıklar kesin eşitsizlik biçiminde verildiğinden doğru sıralama x < y < z olur. (Doğru cevap: D)"
+  },
+  {
+    "id": "mat_07_orj_027",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "[A] sembolü;\n|A| > 5 ise 1,\n|A| = 5 ise 0,\n|A| < 5 ise -1\nolarak tanımlanmıştır.\n[x - 1] - [x - 4] = 2 olduğuna göre, x'in alabileceği kaç tane tam sayı değeri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "5",
+      "6",
+      "8"
+    ],
+    "cevap": "2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanıma göre [A] ifadesi yalnızca -1, 0 veya 1 değerlerini alabilir.\n2) [x - 1] - [x - 4] = 2 eşitliğinin sağlanabilmesi için ilk terimin en büyük değeri olan 1'i, ikinci terimin ise en küçük değeri olan -1'i alması gerekir (1 - (-1) = 2).\n3) Birinci koşul: [x - 1] = 1 ⇒ |x - 1| > 5 ⇒ x - 1 > 5 veya x - 1 < -5 ⇒ x > 6 veya x < -4.\n4) İkinci koşul: [x - 4] = -1 ⇒ |x - 4| < 5 ⇒ -5 < x - 4 < 5 ⇒ -1 < x < 9.\n5) İki koşulun kesişimi alındığında (-1 < x < 9) ile (x > 6 veya x < -4) aralıklarının ortak bölgesi 6 < x < 9 olur.\n6) Bu aralıktaki x tam sayıları 7 ve 8 olmak üzere 2 tanedir. (Doğru cevap: A)"
+  },
+  {
+    "id": "mat_07_orj_028",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Tarih öğretmeni Ahmet Bey, öğrencilerine ara sınavda tarih kitabının 17 ile 35. ve 73 ile 91. sayfaları arasındaki konulardan sorumlu olduklarını söylemiştir. Buna göre, öğrencilerin ara sınavda sorumlu oldukları sayfaları gösteren eşitsizlik aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "|x - 54| > 37",
+      "|x - 37| < 54",
+      "2 < |x - 19| < 72",
+      "19 < |x - 54| < 37",
+      "21 < |x - 19| < 54"
+    ],
+    "cevap": "19 < |x - 54| < 37",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Öğrencilerin sorumlu olduğu sayfalar x ile gösterilirse 17 < x < 35 veya 73 < x < 91 aralıkları elde edilir.\n2) Bu iki aralığın ortak simetri merkezi (orta noktası): (17 + 91)/2 = 54 (aynı şekilde (35 + 73)/2 = 54) olur.\n3) 54 sayısının 35 ve 73'e uzaklığı |54 - 35| = |73 - 54| = 19 birimdir.\n4) 54 sayısının 17 ve 91'e uzaklığı |54 - 17| = |91 - 54| = 37 birimdir.\n5) Dolayısıyla x sayısının 54'e olan uzaklığı 19 ile 37 arasında olmalıdır: 19 < |x - 54| < 37. (Doğru cevap: D)"
+  },
+  {
+    "id": "mat_07_orj_029",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Zor",
+    "soru": "x, y ve z gerçel sayıları için |x + y| < |x| + |y| ve |-z| = z bilgileri veriliyor.\nBuna göre,\nI. x > y ise x · z < y · z'dir.\nII. x · z negatif ise y pozitiftir.\nIII. |z| - |x| < |y|'dir.\nifadelerinden hangileri daima doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "Yalnız II",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |x + y| < |x| + |y| eşitsizliği yalnızca x ile y zıt işaretli olduğunda (x · y < 0) sağlanır; yani hiçbiri 0 değildir ve işaretleri farklıdır.\n2) |-z| = z ⇒ |z| = z olduğundan z ≥ 0'dır (z = 0 olabilir).\n3) Öncülleri inceleyelim:\n   • I. z = 0 olabileceğinden x > y iken x · z = y · z = 0 olur (ayrıca z > 0 iken x · z > y · z olur). Daima doğru değildir.\n   • II. x · z < 0 ise z ≥ 0 olduğundan z > 0 ve x < 0 olmalıdır. x ile y zıt işaretli olduğu için y > 0 (pozitif) olmak zorundadır. Daima doğrudur.\n   • III. |z| < |x| + |y| olması gerekir; ancak x = -1, y = 1 ve z = 10 seçilirse verilen tüm şartlar sağlanırken |10| - |-1| = 9 < |1| yanlış olur. Daima doğru değildir.\n4) Dolayısıyla yalnızca II daima doğrudur. (Doğru cevap: D)"
+  },
+  {
+    "id": "mat_07_orj_030",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Sayı doğrusu şeklinde modellenen bir yolda ağaç (-4), elektrik direği ise (+6) noktası üzerindedir. Yolun herhangi bir noktasında bulunan İsmail'in ağaca olan uzaklığının 2 katı ile elektrik direğine olan uzaklığının toplamının tam sayı değeri en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "8",
+      "10",
+      "12",
+      "16",
+      "20"
+    ],
+    "cevap": "10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İsmail'in bulunduğu nokta x olsun. Ağaca (-4) olan uzaklığı |x - (-4)| = |x + 4|, elektrik direğine (+6) olan uzaklığı |x - 6| olur.\n2) İstenen toplam ifade f(x) = 2|x + 4| + |x - 6| şeklindedir.\n3) Mutlak değerli doğrusal ifadelerin toplamı kritik noktalardan birinde en küçük değerini alır. Kritik noktalar x = -4 ve x = 6'dır:\n   • x = -4 için: 2|0| + |-4 - 6| = 0 + 10 = 10\n   • x = 6 için: 2|6 + 4| + |0| = 20 + 0 = 20\n4) Diğer tüm x değerleri için (örneğin x < -4 iken f(x) = -3x - 2 > 10; x > 6 iken f(x) = 3x + 2 > 20) sonuç 10'dan büyüktür.\n5) Dolayısıyla toplamın alabileceği en küçük tam sayı değeri 10'dur. (Doğru cevap: B)"
+  },
+  {
+    "id": "mat_07_orj_031",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "|2x - a| < 5 eşitsizliğinin çözüm kümesi (-1, 4) olduğuna göre, |x| ≤ a eşitsizliğini sağlayan kaç farklı x tam sayısı vardır?",
+    "gorsel": null,
+    "siklar": [
+      "9",
+      "7",
+      "6",
+      "5",
+      "4"
+    ],
+    "cevap": "7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |2x - a| < 5 eşitsizliği -5 < 2x - a < 5 şeklinde açılır.\n2) Her tarafa a ekleyip 2'ye bölersek: (a - 5)/2 < x < (a + 5)/2 bulunur.\n3) Çözüm kümesi (-1, 4) verildiğinden (a - 5)/2 = -1 ⇒ a - 5 = -2 ⇒ a = 3 elde edilir. (Üst sınır kontrolü: (3 + 5)/2 = 4, doğrudur.)\n4) İkinci eşitsizlik olan |x| ≤ a ifadesinde a = 3 yazılırsa |x| ≤ 3 ⇒ -3 ≤ x ≤ 3 bulunur.\n5) Bu aralıktaki x tam sayıları {-3, -2, -1, 0, 1, 2, 3} olmak üzere 7 tanedir. (Doğru cevap: B)"
+  },
+  {
+    "id": "mat_07_orj_032",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "A ve B bitkileri ile ilgili olarak,\n• A bitkisi hava sıcaklığı 4 °C ile 10 °C arasında olan iklimde yetişmektedir.\n• B bitkisi hava sıcaklığı 6 °C den küçük veya 8 °C den büyük olan iklimde yetişmektedir.\nBuna göre, A ve B bitkilerinin aynı anda yetiştirilebileceği iklim sıcaklığını gösteren eşitsizlik aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "|x - 2| < 7",
+      "2 < |x - 6| < 3",
+      "1 < |x - 7| < 2",
+      "1 < |x - 7| < 3",
+      "1 < |x - 2| < 3"
+    ],
+    "cevap": "1 < |x - 7| < 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sıcaklık x °C olmak üzere, A bitkisi için 4 < x < 10 ve B bitkisi için x < 6 veya x > 8 olmalıdır.\n2) Her iki bitkinin aynı anda yetiştirilebileceği sıcaklık aralığı bu iki kümenin kesişimidir:\n   4 < x < 6 veya 8 < x < 10.\n3) Bu aralıkların orta noktası (4 + 10)/2 = 7 (veya (6 + 8)/2 = 7) olur.\n4) 7 sayısının 6 ve 8'e uzaklığı 1 birim, 4 ve 10'a uzaklığı 3 birimdir.\n5) Dolayısıyla x sayısının 7'ye uzaklığı 1 ile 3 arasında olmalıdır: 1 < |x - 7| < 3. (Doğru cevap: D)"
+  },
+  {
+    "id": "mat_07_orj_033",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Asya ile Aras sayı doğrusu üzerinde başlangıç noktasına göre aynı tarafta bulunmaktadır. Zafer (3) ve Özge ise (6) noktası üzerindedir.\n• Asya'nın başlangıç noktasına olan uzaklığı, Aras'ın başlangıç noktasına olan uzaklığının 2 katıdır.\n• Aras'ın Zafer'e olan uzaklığı ile Asya'nın Özge'ye olan uzaklığının toplamı 27 birimdir.\nBuna göre, Asya'nın Zafer'e olan uzaklığı aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "12",
+      "16",
+      "18",
+      "21",
+      "24"
+    ],
+    "cevap": "21",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Asya ile Aras başlangıç noktasına (0'a) göre aynı tarafta ve Asya'nın 0'a uzaklığı Aras'ın 0'a uzaklığının 2 katı olduğundan, Aras'ın konumu a ise Asya'nın konumu 2a olur.\n2) Aras'ın Zafer'e (3) olan uzaklığı |a - 3|, Asya'nın Özge'ye (6) olan uzaklığı |2a - 6| = 2|a - 3| olur.\n3) Bu iki uzaklığın toplamı 27 verildiğine göre:\n   |a - 3| + 2|a - 3| = 27 ⇒ 3|a - 3| = 27 ⇒ |a - 3| = 9 elde edilir.\n4) Buradan a - 3 = 9 ⇒ a = 12 veya a - 3 = -9 ⇒ a = -6 bulunur.\n   • a = 12 ise Asya'nın konumu 2a = 24 olur ve Zafer'e (3) uzaklığı |24 - 3| = 21'dir.\n   • a = -6 ise Asya'nın konumu 2a = -12 olur ve Zafer'e (3) uzaklığı |-12 - 3| = 15'tir.\n5) Şıklarda 21 bulunduğundan cevap 21'dir. (Doğru cevap: D)"
+  },
+  {
+    "id": "mat_07_orj_034",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Orta",
+    "soru": "Sayı doğrusu üzerinde (-2) sayısına olan uzaklığı (1) sayısına olan uzaklığının 3 katına eşit olan gerçel sayıların çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "6/5",
+      "7/8",
+      "3/4",
+      "5/8",
+      "11/3"
+    ],
+    "cevap": "5/8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aranan gerçel sayı x olsun. -2 sayısına uzaklığı |x - (-2)| = |x + 2|, 1 sayısına uzaklığı |x - 1| olur.\n2) Sorudaki koşula göre denklem: |x + 2| = 3|x - 1|.\n3) İki durum incelenir:\n   • x + 2 = 3(x - 1) ⇒ x + 2 = 3x - 3 ⇒ 2x = 5 ⇒ x₁ = 5/2.\n   • x + 2 = -3(x - 1) ⇒ x + 2 = -3x + 3 ⇒ 4x = 1 ⇒ x₂ = 1/4.\n4) Bulunan bu gerçel sayıların çarpımı: (5/2) · (1/4) = 5/8 olur. (Doğru cevap: D)"
+  },
+  {
+    "id": "mat_07_orj_035",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Afet, Murat ve Rıza'nın sayı doğrusu üzerindeki konumları sırasıyla (12 - x), (x) ve (2x - 18) olarak verilmiştir. Murat'ın, Afet ve Rıza'ya olan uzaklıkları eşit olduğuna göre, Murat'ın başlangıç noktasına olan uzaklığının alabileceği değerler toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "16",
+      "18",
+      "20",
+      "21",
+      "24"
+    ],
+    "cevap": "16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Murat'ın Afet'e uzaklığı |x - (12 - x)| = |2x - 12|, Rıza'ya uzaklığı ise |x - (2x - 18)| = |18 - x| olur.\n2) Uzaklıklar eşit olduğundan |2x - 12| = |18 - x| denklemi çözülür:\n   • 2x - 12 = 18 - x ⇒ 3x = 30 ⇒ x₁ = 10.\n   • 2x - 12 = -(18 - x) ⇒ 2x - 12 = x - 18 ⇒ x₂ = -6.\n3) Murat'ın başlangıç noktasına (0'a) olan uzaklığı |x| değeridir:\n   • x = 10 için |10| = 10\n   • x = -6 için |-6| = 6\n4) Alabileceği değerler toplamı: 10 + 6 = 16 bulunur. (Doğru cevap: A)"
+  },
+  {
+    "id": "mat_07_orj_036",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "Zor",
+    "soru": "(A)_B = |A · B - B| olarak modelleniyor.\nx < 0 olmak üzere, (-5)_x - (-1)_(-x) ifadesinin eşiti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "(2)_x",
+      "(-3)_x",
+      "(1)_(-x)",
+      "(4)_x",
+      "(0)_x"
+    ],
+    "cevap": "(-3)_x",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tanıma göre (A)_B = |A · B - B| olduğundan ifadeleri tek tek hesaplayalım (x < 0 verilmiştir):\n   • (-5)_x = |(-5) · x - x| = |-6x|. x < 0 olduğu için -6x > 0'dır, dolayısıyla |-6x| = -6x olur.\n   • (-1)_(-x) = |(-1) · (-x) - (-x)| = |x + x| = |2x|. x < 0 olduğu için 2x < 0'dır, dolayısıyla |2x| = -2x olur.\n2) İki ifadeyi çıkaralım: (-5)_x - (-1)_(-x) = -6x - (-2x) = -4x.\n3) Şimdi şıklardaki ifadelerin x < 0 için değerlerini kontrol edelim:\n   • A) (2)_x = |2x - x| = |x| = -x\n   • B) (-3)_x = |-3x - x| = |-4x| = -4x (Doğru eşitlik!)\n   • C) (1)_(-x) = |-x - (-x)| = |0| = 0\n   • D) (4)_x = |4x - x| = |3x| = -3x\n   • E) (0)_x = |0 - x| = |-x| = -x\n4) Dolayısıyla ifade (-3)_x değerine eşittir. (Doğru cevap: B)"
+  },
+  {
+    "id": "mat_07_orj_037",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "|x + y| = |x| + |y|\n|x + z| < |x| + |z| ve y ≠ 0\nolduğuna göre, aşağıdakilerden hangisi her zaman doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "y + z > 0",
+      "x + y - z < 0",
+      "x·y - z > 0",
+      "x - z + y > 0",
+      "(x·y)/z² > 0"
+    ],
+    "cevap": "(x·y)/z² > 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) |x + z| < |x| + |z| eşitsizliği, x ile z sayılarının zıt işaretli ve sıfırdan farklı olduğunu gösterir (x ≠ 0 ve z ≠ 0).\n2) |x + y| = |x| + |y| eşitliği ve y ≠ 0 (ayrıca x ≠ 0) bilgisi, x ile y sayılarının aynı işaretli olduğunu gösterir.\n3) Aynı işaretli iki sıfırdan farklı sayının çarpımı pozitiftir: x·y > 0.\n4) z ≠ 0 olduğu için z² > 0 olur.\n5) Pozitif bir sayının (x·y) pozitif bir sayıya (z²) bölümü her zaman pozitiftir: (x·y)/z² > 0.\nDoğru cevap: (x·y)/z² > 0"
+  },
+  {
+    "id": "mat_07_orj_038",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Sayı doğrusunda Metin (-12) noktası, Ferhat ise (+16) noktası üzerinde durmaktadır.\n\nMurat'ın Metin'e olan uzaklığı ile Ferhat'a olan uzaklığının toplamı 30 birim olduğuna göre, Murat'ın başlangıç noktasına olan uzaklığının alabileceği değerler toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "24",
+      "26",
+      "28",
+      "30",
+      "32"
+    ],
+    "cevap": "30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Murat'ın bulunduğu nokta x olsun. Metin'e (-12) olan uzaklığı |x + 12|, Ferhat'a (+16) olan uzaklığı |x - 16| olur.\n2) Verilen denklem: |x + 12| + |x - 16| = 30.\n3) Metin ile Ferhat arasındaki uzaklık 16 - (-12) = 28 birimdir. Toplam uzaklık 28'den büyük (30) olduğu için Murat ya 16'nın sağında ya da -12'nin solundadır.\n4) x > 16 ise (x + 12) + (x - 16) = 30 => 2x - 4 = 30 => 2x = 34 => x = 17. Başlangıç noktasına (0) uzaklık |17| = 17 birimdir.\n5) x < -12 ise -(x + 12) - (x - 16) = 30 => -2x + 4 = 30 => -2x = 26 => x = -13. Başlangıç noktasına (0) uzaklık |-13| = 13 birimdir.\n6) Alabileceği değerler toplamı: 17 + 13 = 30 bulunur.\nDoğru cevap: 30"
+  },
+  {
+    "id": "mat_07_orj_039",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "x, y ve z gerçel sayılardır.\n• |2x + 3y - 25| ≤ 0\n• |z + y| > 0\n• |3x - 6| ≤ 0\nolduğuna göre, z sayısı aşağıdaki sayılardan hangisi olamaz?",
+    "gorsel": null,
+    "siklar": [
+      "-9",
+      "-7",
+      "-5",
+      "3",
+      "5"
+    ],
+    "cevap": "-7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir mutlak değerli ifade negatif olamayacağından |A| ≤ 0 ise A = 0 olmalıdır.\n2) |3x - 6| ≤ 0 => 3x - 6 = 0 => x = 2 bulunur.\n3) |2x + 3y - 25| ≤ 0 => 2x + 3y - 25 = 0 olmalıdır. x = 2 yazılırsa 4 + 3y - 25 = 0 => 3y = 21 => y = 7 bulunur.\n4) |z + y| > 0 => z + y ≠ 0 olmalıdır. y = 7 yazılırsa z + 7 ≠ 0 => z ≠ -7 olur.\n5) Dolayısıyla z sayısı -7 olamaz.\nDoğru cevap: -7"
+  },
+  {
+    "id": "mat_07_orj_040",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Kutup ayılarının yaşam alanlarındaki hava sıcaklık değerleri [-70, -30] derece aralığında olduğu bilinmektedir. Bu koşullarda yaşayan bir kutup ayısının ortalama ömrü 100 yıldır. Hava sıcaklığı bu aralığın dışına çıktığında artan her bir 1 °C'lik değerde kutup ayılarının ömürlerinin 1 yıl azaldığı bilinmektedir.\n\nBuna göre, bir kutup ayısının ömrünün [20, 40] yılları arasında olması için yaşam alanlarındaki hava sıcaklığının değerleri aşağıdaki seçeneklerden hangisindeki gibi olmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "|x| ≤ 40",
+      "|x - 60| ≤ 10",
+      "|x - 20| ≤ 30",
+      "|x - 40| ≤ 20",
+      "|x - 40| ≤ 10"
+    ],
+    "cevap": "|x - 40| ≤ 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Hava sıcaklığı [-70, -30] °C aralığında iken kutup ayısının ortalama ömrü 100 yıldır.\n2) Sıcaklık bu aralığın dışına çıkıp arttığında (x > -30 °C), -30 °C'nin üzerine artan sıcaklık miktarı x - (-30) = x + 30 °C olur.\n3) Artan her 1 °C için ömür 1 yıl azaldığından, yeni ömür: 100 - (x + 30) = 70 - x yıl olur.\n4) Ömrün [20, 40] aralığında olması için: 20 ≤ 70 - x ≤ 40.\n5) Her taraftan 70 çıkarıp -1 ile çarparsak: -50 ≤ -x ≤ -30 => 30 ≤ x ≤ 50 elde edilir.\n6) [30, 50] aralığının orta noktası (30 + 50)/2 = 40 ve yarıçapı (50 - 30)/2 = 10 olduğundan eşitsizlik |x - 40| ≤ 10 şeklinde yazılır.\nDoğru cevap: |x - 40| ≤ 10"
+  },
+  {
+    "id": "mat_07_orj_041",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "|x + y - 3| < 5 olduğuna göre, sayı doğrusu üzerinde;\nI. (x + 1) sayısı ile (4 - y) sayısı arasındaki uzaklık 4 birim olabilir.\nII. (x + 2) sayısı ile (5 - y) sayısı arasındaki uzaklık 1 birim olabilir.\nIII. (2x - 3) sayısı ile (x - y) sayısı arasındaki uzaklık 6 birim olabilir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen bilgiye göre |x + y - 3| < 5'tir.\n2) I. ifade: (x + 1) ile (4 - y) arasındaki uzaklık |(x + 1) - (4 - y)| = |x + y - 3| olur. Bu ifade 5'ten küçük olduğu için 4 olabilir. (Doğru)\n3) II. ifade: (x + 2) ile (5 - y) arasındaki uzaklık |(x + 2) - (5 - y)| = |x + y - 3| olur. Bu ifade 5'ten küçük olduğu için 1 olabilir. (Doğru)\n4) III. ifade: (2x - 3) ile (x - y) arasındaki uzaklık |(2x - 3) - (x - y)| = |x + y - 3| olur. |x + y - 3| < 5 olduğundan 6 olamaz. (Yanlış)\n5) Bu durumda I ve II doğrudur.\nDoğru cevap: I ve II"
+  },
+  {
+    "id": "mat_07_orj_042",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "|x - 2| + |x - 4| + |x - 6| + .... + |x - 14|\nifadesinin en küçük değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "24",
+      "26",
+      "28",
+      "30",
+      "32"
+    ],
+    "cevap": "24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İfadede 2, 4, 6, 8, 10, 12, 14 köklerine sahip 7 tane mutlak değerli terim vardır.\n2) Bu toplamın alabileceği en küçük değer, köklerin ortancasını (medyan) sıfırlayan x değeri için elde edilir.\n3) 7 terimli dizinin ortancası 4. terim olan 8'dir. Dolayısıyla x = 8 alınır.\n4) x = 8 için toplam: |8 - 2| + |8 - 4| + |8 - 6| + |8 - 8| + |8 - 10| + |8 - 12| + |8 - 14| = 6 + 4 + 2 + 0 + 2 + 4 + 6 = 24 bulunur.\nDoğru cevap: 24"
+  },
+  {
+    "id": "mat_07_orj_043",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bilgi: |x|² = x² dir.\n(x - 2)² - |2x - 4| = 8\nolduğuna göre, x'in alabileceği değerlerin çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "-18",
+      "-12",
+      "-8",
+      "-6",
+      "-4"
+    ],
+    "cevap": "-12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) (x - 2)² = |x - 2|² ve |2x - 4| = 2|x - 2| olduğundan denklem |x - 2|² - 2|x - 2| - 8 = 0 şeklinde yazılır.\n2) t = |x - 2| (t ≥ 0) dönüşümü yapılırsa: t² - 2t - 8 = 0 => (t - 4)(t + 2) = 0 olur.\n3) t ≥ 0 olduğu için t = 4 alınır (t = -2 olamaz).\n4) |x - 2| = 4 => x - 2 = 4 veya x - 2 = -4 => x = 6 veya x = -2 bulunur.\n5) x'in alabileceği değerlerin çarpımı: 6 × (-2) = -12 olur.\nDoğru cevap: -12"
+  },
+  {
+    "id": "mat_07_orj_044",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "x ve y gerçel sayıları için\n|x| = -x\n|y + 2| = -y\neşitlikleri sağlanıyor.\n\nBuna göre, x ve y gerçel sayıları için aşağıdakilerden hangisi daima doğrudur?\nA) x + y ≤ -1     B) x · y ≤ 0     C) x/y ≤ 0     D) y + 1 = 0     E) x ≥ 0\n\nYukarıdaki soruyu çözen Ümit iki seçeneğin doğru olduğunu görüyor.\nBuna göre, bu soruda aşağıdaki düzeltmelerden hangisi yapılırsa sorunun tek doğru cevabı olur?",
+    "gorsel": null,
+    "siklar": [
+      "A seçeneği x ≤ 0 olarak değiştirilirse",
+      "B seçeneği x · y ≥ 0 olarak değiştirilirse",
+      "C seçeneği x/y < 0 olarak değiştirilirse",
+      "D seçeneği y > -1 olarak değiştirilirse",
+      "E seçeneği x > 0 olarak değiştirilirse"
+    ],
+    "cevap": "D seçeneği y > -1 olarak değiştirilirse",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk eşitlikten |x| = -x olduğu için mutlak değer tanımı gereği x ≤ 0 olur.\n2) İkinci eşitlikte |y + 2| = -y verilmiştir. Mutlak değerin sonucu negatif olamayacağından -y ≥ 0, yani y ≤ 0 olmalıdır.\n3) Şimdi y + 2 ifadesinin işaretini inceleyelim:\n   • Eğer y + 2 ≥ 0 (yani -2 ≤ y ≤ 0) ise mutlak değer dışına aynen çıkar: y + 2 = -y ⇒ 2y = -2 ⇒ y = -1 bulunur (aralığa uygundur).\n   • Eğer y + 2 < 0 (yani y < -2) ise mutlak değer dışına eksi ile çarpılarak çıkar: -y - 2 = -y ⇒ -2 = 0 elde edilir ki bu imkânsızdır.\n   Dolayısıyla kesinlikle y = -1 ve x ≤ 0 olur.\n4) Ümit'in incelediği sorunun şıklarını kontrol edelim:\n   • A) x + y = x - 1 ≤ -1 (x ≤ 0 olduğu için daima doğru)\n   • B) x · y = -x ≥ 0 (x < 0 için pozitif olur, daima ≤ 0 değildir)\n   • C) x/y = -x ≥ 0 (daima ≤ 0 değildir)\n   • D) y + 1 = -1 + 1 = 0 (daima doğru)\n   • E) x ≥ 0 (x < 0 olabileceğinden daima doğru değildir)\n5) Görüldüğü gibi A ve D seçeneklerinin ikisi de doğrudur. Tek doğru cevabın kalması için A veya D seçeneklerinden birinin yanlış hâle getirilmesi gerekir. D seçeneği \"y > -1\" olarak değiştirilirse y = -1 olduğu için D seçeneği yanlış olur ve yalnızca A seçeneği doğru kalır. Doğru yanıt D seçeneğidir."
+  },
+  {
+    "id": "mat_07_orj_045",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Matematik dersinde, Ayhan sırası ile aşağıdaki adımları takip ederek verilen soruyu çözmüştür.\n\n2 < x < 3 için\n|2x + 7 + |x - 1 - |2x - 3||| ifadesinin eşiti nedir?\n\nI. adım: |2x + 7 + |x - 1 - 2x + 3||\nII. adım: |2x + 7 + |-x + 2||\nIII. adım: |2x - 7 - x + 2|\nIV. adım: |x - 5|\nV. adım: -x + 5\n\nBu adımlar sonunda Ayhan sorunun cevabını -x + 5 bulmuştur.\nBuna göre, Ayhan ilk kez numaralanmış adımlardan hangisinde hata yapmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "cevap": "III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen aralık 2 < x < 3 şeklindedir. En içteki mutlak değerden başlayarak işaret analizi yapalım.\n2) 2 < x < 3 için 4 < 2x < 6 olduğundan 2x - 3 > 0 olur. Bu nedenle |2x - 3| = 2x - 3 olarak dışarı çıkar:\n   |2x + 7 + |x - 1 - (2x - 3)|| = |2x + 7 + |x - 1 - 2x + 3||\n   I. adım doğrudur.\n3) İçerideki ifade düzenlenirse x - 1 - 2x + 3 = -x + 2 bulunur:\n   |2x + 7 + |-x + 2||\n   II. adım doğrudur.\n4) Şimdi |-x + 2| ifadesinin işaretini belirleyelim. 2 < x < 3 olduğundan -3 < -x < -2 ve buradan -1 < -x + 2 < 0 bulunur. Yani -x + 2 ifadesi negatiftir; mutlak değer dışına -(-x + 2) = x - 2 olarak çıkmalıdır.\n5) Dolayısıyla III. adım |2x + 7 + x - 2| = |3x + 5| olmalıydı. Ancak Ayhan III. adımda hem +7 yerine -7 yazmış hem de |-x + 2| ifadesini dışarıya -x + 2 şeklinde yanlış çıkarmıştır. İlk hata III. adımda yapılmıştır. Doğru yanıt C seçeneğidir."
+  },
+  {
+    "id": "mat_07_orj_046",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aynı apartmanda oturan üç arkadaş olan Aras, Asya ve Nil aralarında su savaşı yapmışlardır. Daire olarak diğerlerinden üst katta oturanlar, aşağıdaki kişileri ıslatabilmektedir ve bu apartmanda zemin katın altında oturanların da olduğu bilinmektedir.\n\nApartmanda; Aras x., Asya y. ve Nil z. katta oturmaktadır.\n\nBu savaşta;\n• Asya, hem ıslanmış hem de bir arkadaşını ıslatmıştır.\n• Nil, tüm arkadaşlarını ıslatmıştır.\n\n|y| < |x| < |z| olduğu bilindiğine göre,\nI. Nil, zemin katın altında değildir.\nII. Aras, zemin katın üstünde oturmaktadır.\nIII. Asya, zemin katta oturuyor olamaz.\ndeğerlendirmelerinden hangisi daima doğrudur?\n(Zemin kat sıfırıncı kat olarak kabul edilecektir.)",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Üst katta oturanlar alt kattakileri ıslatabildiğine göre kat numaraları büyükten küçüğe doğru sıralanmalıdır.\n2) Nil tüm arkadaşlarını ıslattığına göre z > x ve z > y olmalıdır. Asya ise hem ıslanmış (Nil'den) hem de bir arkadaşını (Aras'ı) ıslatmıştır. Bu durumda katların sıralaması x < y < z şeklindedir.\n3) Ayrıca |y| < |x| < |z| eşitsizliği verilmiştir. Bu iki bilgiyi birlikte inceleyelim:\n   • Eğer z ≤ 0 olsaydı x < y < z ≤ 0 olur ve tüm sayılar negatif veya sıfır olduğundan |z| < |y| < |x| sıralaması çıkardı; bu durum |y| < |x| < |z| bilgisiyle çelişir. O hâlde kesinlikle z > 0 olmalıdır. Yani Nil zemin katın üstündedir (zemin katın altında değildir). I. öncül daima doğrudur.\n   • Eğer x ≥ 0 olsaydı 0 ≤ x < y olduğundan |x| < |y| olurdu, yine |y| < |x| bilgisiyle çelişir. Bu nedenle x < 0 olmak zorundadır. Yani Aras kesinlikle zemin katın altında oturmaktadır; II. öncül yanlıştır.\n   • Asya için y = 0 olup olamayacağını test edelim: Örneğin x = -2, y = 0, z = 3 seçilirse -2 < 0 < 3 ve |0| < |-2| < |3| (0 < 2 < 3) koşulları sağlanır. Dolayısıyla Asya zemin katta oturuyor olabilir; III. öncül daima doğru değildir.\n4) Sonuç olarak yalnızca I. öncül daima doğrudur. Doğru yanıt A seçeneğidir."
+  },
+  {
+    "id": "mat_07_orj_047",
+    "kaynak": "Orijinal Yayınları TYT",
+    "konu": "7. Mutlak Değer",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a, b ve c birbirinden farklı birer gerçel sayı olmak üzere,\n\n|x - a| + |x - b| + |x - c|\n\nifadesinin en küçük değeri b - a olduğuna göre, aşağıdaki sıralamalardan hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "a < b < c",
+      "c < a < b",
+      "b < a < c",
+      "a < c < b",
+      "b < c < a"
+    ],
+    "cevap": "a < c < b",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Birbirinden farklı m₁ < m₂ < m₃ gerçel sayıları için |x - m₁| + |x - m₂| + |x - m₃| toplamının alabileceği en küçük değer, ortanca değer olan x = m₂ noktası için elde edilir.\n2) x = m₂ yerine yazılırsa en küçük değer:\n   |m₂ - m₁| + |m₂ - m₂| + |m₂ - m₃| = (m₂ - m₁) + 0 + (m₃ - m₂) = m₃ - m₁ olur.\n   Yani bu toplamın en küçük değeri daima (en büyük sayı) - (en küçük sayı) farkına eşittir.\n3) Soruda bu en küçük değer b - a olarak verilmiştir. Sayılar birbirinden farklı olduğu için en küçük değer pozitif olmalı, dolayısıyla en büyük sayı b ve en küçük sayı a olmalıdır.\n4) Üçüncü sayı olan c ise en küçük ile en büyük arasında yer almalıdır. Bu durumda doğru sıralama a < c < b olur. Doğru yanıt D seçeneğidir."
+  }
+]

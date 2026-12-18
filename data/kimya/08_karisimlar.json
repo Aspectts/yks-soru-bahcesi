@@ -1,0 +1,2280 @@
+[
+  {
+    "id": "kim_08_orb_001",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "I. Saf madde\nII. Çözelti\nIII. Süspansiyon\n\nYukarıda verilenlerden hangileri aynı tür atom veya moleküllerden oluşmuştur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Saf maddeler (elementler ve bileşikler) yalnızca tek tür atomdan ya da tek tür molekülden oluşur.\n2) Çözeltiler homojen karışım, süspansiyonlar ise katı-sıvı heterojen karışımdır; karışımlar en az iki farklı tür tanecik içerir.\n3) Bu nedenle aynı tür atom veya moleküllerden oluşan yalnızca I. öncüldeki saf maddedir."
+  },
+  {
+    "id": "kim_08_orb_002",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki ifadelerden hangisi hem saf su (H₂O) hem de tuzlu su için ortak bir özelliktir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Aynı tür taneciklerden oluşmaktadırlar.",
+      "B) Fiziksel yollarla bileşenlerine ayrılırlar.",
+      "C) Elektriği iyi iletirler.",
+      "D) Donma noktaları sabittir.",
+      "E) Homojendirler."
+    ],
+    "cevap": "E) Homojendirler.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Saf su (H₂O) bir bileşiktir; tek tür molekülden oluşur, donma noktası sabittir, elektriği iletmez ve fiziksel yollarla ayrışmaz.\n2) Tuzlu su ise bir çözeltidir; farklı tür tanecikler içerir, fiziksel yollarla ayrılır, iyon içerdiği için elektriği iletir ve donma noktası sabit değildir.\n3) Hem saf maddeler (saf su) hem de çözeltiler (tuzlu su) her yerinde aynı özelliği gösterdiği için homojendir."
+  },
+  {
+    "id": "kim_08_orb_003",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki maddelerden hangisi aerosole örnek olarak verilemez?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sis",
+      "B) Bulut",
+      "C) Sprey",
+      "D) Duman",
+      "E) Kan"
+    ],
+    "cevap": "E) Kan",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aerosol, bir gaz ortamında sıvı veya katı taneciklerin dağılmasıyla oluşan heterojen karışımdır.\n2) Sis, bulut ve sprey gaz içinde sıvı; duman ise gaz içinde katı dağılmasıyla oluşan aerosol örnekleridir.\n3) Kan ise sıvı (plazma) ortamında katı kan hücrelerinin dağıldığı bir kolloit/süspansiyon örneğidir, aerosol değildir."
+  },
+  {
+    "id": "kim_08_orb_004",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki su örneklerinden hangisi çözelti değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Deniz suyu",
+      "B) Maden suyu",
+      "C) Alkollü su",
+      "D) Çamurlu su",
+      "E) Sirkeli su"
+    ],
+    "cevap": "D) Çamurlu su",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çözelti, birbiri içinde tamamen karışarak tek faz oluşturan homojen karışımdır.\n2) Deniz suyu, maden suyu, alkollü su ve sirkeli su dışarıdan bakıldığında tek görünümde olan çözeltilerdir.\n3) Çamurlu suda ise toprak parçacıkları su içinde çözünmez ve zamanla dibe çöker; bu nedenle çözelti değil, süspansiyon (heterojen karışım) örneğidir."
+  },
+  {
+    "id": "kim_08_orb_005",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Bir katı-sıvı karışımı ile ilgili,\n• Bekletildiğinde çökme olmuyor.\n• Çıplak gözle bakıldığında homojen görünüyor.\n• Mikroskopla bakıldığında heterojen olduğu gözleniyor.\n\nBuna göre bu karışım aşağıdaki örneklerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kolloit",
+      "B) Çözelti",
+      "C) Süspansiyon",
+      "D) Homojen karışım",
+      "E) Emülsiyon"
+    ],
+    "cevap": "A) Kolloit",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Dağılan tanecik boyutu 1 nm ile 1000 nm arasında olan karışımlara kolloit denir.\n2) Kolloitler çıplak gözle homojen gibi görünür ve bekletildiklerinde çökme yapmazlar; ancak mikroskop altında heterojen oldukları fark edilir.\n3) Süspansiyonda çökme gözlenir, çözeltiler ise mikroskopla bile homojen kalır. Emülsiyon ise sıvı-sıvı heterojen karışımdır."
+  },
+  {
+    "id": "kim_08_orb_006",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Şekerli su ve tuzlu su çözeltileri için aşağıdaki özelliklerden hangisi ortak değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Homojen olma",
+      "B) Elektrolit olma",
+      "C) Yoğunluklarının saf sudan büyük olması",
+      "D) Tek fazlı olma",
+      "E) Sabit bir kütle oranlarının olmaması"
+    ],
+    "cevap": "B) Elektrolit olma",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Hem şekerli su hem tuzlu su çözelti olduğu için homojendir, tek fazlıdır, belirli bir bileşim oranları yoktur ve içlerinde katı çözündüğü için yoğunlukları saf sudan büyüktür.\n2) Tuz (NaCl) suda iyonlarına ayrışarak çözündüğü için tuzlu su elektriği iletir (elektrolittir).\n3) Şeker ise suda moleküler olarak çözündüğü için serbest iyon oluşturmaz ve elektriği iletmez (elektrolit değildir)."
+  },
+  {
+    "id": "kim_08_orb_007",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki çözeltilerden hangisinde çözücü ve çözünen aynı fiziksel halde değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Alkollü su",
+      "B) Bronz",
+      "C) Sirkeli su",
+      "D) Temiz hava",
+      "E) Şekerli su"
+    ],
+    "cevap": "E) Şekerli su",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Alkollü su (sıvı-sıvı), bronz (katı-katı alaşım), sirkeli su (sıvı-sıvı) ve temiz hava (gaz-gaz) aynı fiziksel haldeki maddelerin oluşturduğu çözeltilerdir.\n2) Şekerli suda ise çözücü olan su sıvı halde, çözünen olan şeker katı haldedir.\n3) Bu nedenle çözücü ve çözüneni farklı fiziksel halde olan seçenek şekerli sudur."
+  },
+  {
+    "id": "kim_08_orb_008",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Aynı sıcaklıktaki 40 gram metil alkolün hacmi 50 cm³, 50 gram suyun hacmi 50 cm³'tür. Bu iki sıvı sabit sıcaklıkta kapalı bir kapta karıştırılıyor ve bir süre bekleniyor.\n\nOluşan karışımla ilgili;\nI. Toplam kütlesi 90 gramdır.\nII. Karışımın toplam hacmi 100 cm³ tür.\nIII. Homojendir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Karışımlarda toplam kütle korunur; 40 g metil alkol + 50 g su = 90 g karışım elde edilir (I doğru).\n2) Alkol ve su molekülleri birbiri içinde çözünürken moleküller arası boşluklara yerleştiği için toplam hacim 50 + 50 = 100 cm³'ten daha küçük olur; hacim korunmaz (II yanlış).\n3) Metil alkol ve su her oranda birbiriyle karışıp tek faz oluşturduğu için karışım homojendir (III doğru)."
+  },
+  {
+    "id": "kim_08_orb_009",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki cümlelerin hangisinde erime veya çözünme kavramı yanlış kullanılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Buz suda erimeye başladı.",
+      "B) Çaya atılan şeker eridi.",
+      "C) Etil alkol suda çözündü.",
+      "D) Oksijen gazı suda çözündü.",
+      "E) Margarin sıcakta erimeye başladı."
+    ],
+    "cevap": "B) Çaya atılan şeker eridi.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Erime, saf katı bir maddenin ısı alarak sıvı hale geçmesidir (buzun veya margarinin ısı etkisiyle sıvılaşması gibi).\n2) Çözünme ise bir maddenin başka bir madde (çözücü) içinde tanecik boyutunda dağılarak homojen karışım oluşturmasıdır.\n3) Şekerin sıcak çaya atıldığında kaybolması ısı etkisiyle sıvılaşması (erime) değil, su içinde çözünmesidir; bu yüzden B seçeneğinde kavram yanlış kullanılmıştır."
+  },
+  {
+    "id": "kim_08_orb_010",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Heterojen bir karışımda, dağıtan ve dağılan fazların fiziksel hali sıvı ise emülsiyon olarak adlandırılır.\n\nBuna göre aşağıdaki karışımlardan hangisi emülsiyondur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sirke-su",
+      "B) Etil alkol-su",
+      "C) Yağmur suyu",
+      "D) Benzin-su",
+      "E) Jöle"
+    ],
+    "cevap": "D) Benzin-su",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Emülsiyon, birbiri içinde çözünmeyen iki sıvının oluşturduğu sıvı-sıvı heterojen karışımdır.\n2) Sirke-su, etil alkol-su ve yağmur suyu homojen karışımlardır (çözelti). Jöle ise katı-sıvı yapıda bir kolloittir.\n3) Benzin ve su ikisi de sıvı olduğu halde birbiri içinde çözünmez ve iki ayrı faz oluşturur; bu nedenle benzin-su bir emülsiyondur."
+  },
+  {
+    "id": "kim_08_orb_011",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Gaz ortamında heterojen olarak dağılmış sıvı veya katı taneciklerden oluşan karışıma aerosol denir.\nBuna göre, aşağıdaki maddelerden hangisi aerosol örneği değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sis",
+      "B) Saç spreyi",
+      "C) Duman",
+      "D) Mayonez",
+      "E) Böcek ilacı"
+    ],
+    "cevap": "D) Mayonez",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aerosol, gaz fazı içinde sıvı veya katı taneciklerin dağılmasıyla oluşan heterojen karışımdır.\n2) Sis (gaz içinde sıvı), saç spreyi (gaz içinde sıvı), böcek ilacı (gaz içinde sıvı) ve duman (gaz içinde katı) aerosol örnekleridir.\n3) Mayonez ise sıvı içinde sıvının dağılmasıyla oluşan bir emülsiyon (kolloid) örneğidir; dağıtıcı ortamı gaz değildir."
+  },
+  {
+    "id": "kim_08_orb_012",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Bir maddenin başka bir madde içerisinde homojen olarak dağılması ile oluşan karışımlara çözelti denir.\nBuna göre, aşağıdaki karışımlardan hangisi çözelti değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kolonya",
+      "B) Doğal gaz",
+      "C) Sirke",
+      "D) Maden suyu",
+      "E) Tozlu hava"
+    ],
+    "cevap": "E) Tozlu hava",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çözeltiler, her yerinde aynı özelliği gösteren tek fazlı (homojen) karışımlardır.\n2) Kolonya (alkol-su), doğal gaz (gaz-gaz), sirke (asit-su) ve maden suyu (mineral/gaz-su) homojen karışım yani çözeltidir.\n3) Tozlu hava ise gaz içinde katı toz taneciklerinin dağıldığı heterojen bir karışımdır (aerosol), bu nedenle çözelti değildir."
+  },
+  {
+    "id": "kim_08_orb_013",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki karışımlardan hangisi süspansiyondur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Tuzlu su",
+      "B) Benzin – su karışımı",
+      "C) Tebeşir tozu – su karışımı",
+      "D) Mayonez",
+      "E) Kum – kireç karışımı"
+    ],
+    "cevap": "C) Tebeşir tozu – su karışımı",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Süspansiyon, bir katının bir sıvı içinde çözünmeden heterojen olarak dağılmasıyla oluşan karışımdır.\n2) Tuzlu su çözelti (homojen), benzin-su ve mayonez emülsiyon (sıvı-sıvı heterojen), kum-kireç ise adi karışımdır (katı-katı heterojen).\n3) Tebeşir tozu suda çözünmez ve katı-sıvı heterojen karışım oluşturur; bu nedenle süspansiyondur."
+  },
+  {
+    "id": "kim_08_orb_014",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Saf su içerisine bir miktar NaCl katısı atılıyor. Katının tamamen çözünmesi sonucunda oluşan karışımla ilgili;\nI. İki bileşenlidir.\nII. Heterojendir.\nIII. Tek fazlıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) Yalnız II",
+      "D) Yalnız III",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Karışımda çözücü olarak saf su (H₂O) ve çözünen olarak yemek tuzu (NaCl) bulunduğu için karışım iki bileşenlidir (I doğru).\n2) Katı tamamen çözündüğünde her yerinde aynı özelliği gösteren homojen bir karışım (çözelti) oluşur; heterojen değildir (II yanlış).\n3) Homojen karışımlar dışarıdan bakıldığında tek bir görünüm sergiler, yani tek fazlıdır (III doğru)."
+  },
+  {
+    "id": "kim_08_orb_015",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Çözeltilerle ilgili aşağıda verilen bilgilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Belirli özkütleleri vardır.",
+      "B) Bileşenleri arasında sabit bir oran yoktur.",
+      "C) Homojendirler.",
+      "D) Tek fazlıdırlar.",
+      "E) Dağılan taneciklerin boyutu genelde 1 nm'den daha küçüktür."
+    ],
+    "cevap": "A) Belirli özkütleleri vardır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çözeltiler karışım olduğu için bileşenleri istenilen oranlarda karıştırılabilir; sabit bir birleşme oranı yoktur (B doğru).\n2) Çözünen ve çözücü oranları değişebildiği için çözeltilerin sabit ve belirli bir özkütlesi yoktur; derişime göre özkütle değişir (A yanlış).\n3) Çözeltiler homojen ve tek fazlıdır, ayrıca dağılan tanecik boyutları 1 nm'den küçüktür (C, D, E doğru)."
+  },
+  {
+    "id": "kim_08_orb_016",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Saf etil alkol ve saf sudan oluşan karışımla ilgili;\nI. Homojen karışımdır.\nII. Farklı tür moleküller içerir.\nIII. Berrak görünümlüdür.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "A) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Etil alkol ve su birbiri içinde her oranda çözünür; bu yüzden oluşan karışım homojendir (I doğru).\n2) Karışım hem etil alkol (C₂H₅OH) hem de su (H₂O) molekülleri içerdiğinden farklı tür moleküller barındırır (II doğru).\n3) Sıvı-sıvı homojen karışımlar (çözeltiler) çökelti veya bulanıklık oluşturmadığından berrak görünümlüdür (III doğru)."
+  },
+  {
+    "id": "kim_08_orb_017",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Çözeltilerle ilgili aşağıdakilerden hangisi her zaman doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Çözücüsü sıvıdır.",
+      "B) Homojen yapıdadır.",
+      "C) Elektrik akımını iletir.",
+      "D) Hacimleri, çözücü ve çözünenin hacimleri toplamına eşittir.",
+      "E) Renksizdir."
+    ],
+    "cevap": "B) Homojen yapıdadır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çözeltilerin katı (alaşımlar) veya gaz (hava) çözücülü olanları da vardır; çözücüsü her zaman sıvı değildir (A yanlış).\n2) Şekerli su gibi moleküler çözeltiler elektriği iletmez (C yanlış).\n3) Sıvı-sıvı çözeltilerde tanecikler arası boşluklar dolabileceği için toplam hacim genellikle bileşenlerin hacimleri toplamından küçüktür (D yanlış).\n4) Bakır(II) sülfat çözeltisi (mavi) gibi renkli çözeltiler de vardır (E yanlış).\n5) Tüm çözeltiler tanım gereği her zaman homojen yapıdadır (B doğru)."
+  },
+  {
+    "id": "kim_08_orb_018",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Karışımlar, çözeltiler, kolloitler ve heterojen karışımlar olarak sınıflandırılır.\nBuna göre; bu karışım türlerinde dağılan fazın tanecik boyutları arasındaki ilişki aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Çözelti < Kolloit < Heterojen Karışım",
+      "B) Heterojen Karışım < Çözelti < Kolloit",
+      "C) Çözelti < Heterojen Karışım < Kolloit",
+      "D) Heterojen Karışım < Kolloit < Çözelti",
+      "E) Kolloit < Çözelti < Heterojen Karışım"
+    ],
+    "cevap": "A) Çözelti < Kolloit < Heterojen Karışım",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Karışımlar dağılan taneciklerin boyutuna göre üç sınıfa ayrılır.\n2) Çözeltilerde tanecik boyutu 1 nm'den küçüktür (< 10⁻⁹ m).\n3) Kolloitlerde tanecik boyutu 1 nm ile 1000 nm arasındadır.\n4) Heterojen karışımlarda (süspansiyon, emülsiyon vb.) tanecik boyutu 1000 nm'den büyüktür (> 10⁻⁶ m).\n5) Dolayısıyla sıralama Çözelti < Kolloit < Heterojen Karışım şeklindedir."
+  },
+  {
+    "id": "kim_08_orb_019",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "I. KNO₃ çözeltisi\nII. Şeker çözeltisi\nÇözeltileri ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) KNO₃ çözeltisi elektrik akımını iletir.",
+      "B) Şekerli su fiziksel ayırma yöntemleri ile ayrılabilir.",
+      "C) Şeker moleküler halde çözünmüştür.",
+      "D) Her iki çözeltide iki fazlıdır.",
+      "E) Her iki çözeltide iki bileşenlidir."
+    ],
+    "cevap": "D) Her iki çözeltide iki fazlıdır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) KNO₃ iyonik bir bileşiktir, suda K⁺ ve NO₃⁻ iyonlarına ayrışarak çözündüğü için çözeltisi elektriği iletir (A doğru).\n2) Karışımlar fiziksel yollarla bileşenlerine ayrılır; şekerli su buharlaştırma gibi fiziksel yöntemlerle ayrılabilir (B doğru).\n3) Şeker kovalent yapılı bir moleküldür, suda iyonlaşmadan moleküler halde çözünür (C doğru).\n4) Her iki çözeltide de bir çözücü (su) ve bir çözünen bulunduğundan iki bileşenlidir (E doğru).\n5) Çözeltiler homojen karışım oldukları için tek fazlıdır, iki fazlı değildir (D yanlış)."
+  },
+  {
+    "id": "kim_08_orb_020",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki maddelerden hangisi suda çözünürken su molekülleriyle hidrojen bağı oluşturmaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) HF",
+      "B) CCl₄",
+      "C) NH₃",
+      "D) CH₃OH",
+      "E) C₆H₁₂O₆"
+    ],
+    "cevap": "B) CCl₄",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Hidrojen bağı, H atomunun elektronegatifliği çok yüksek olan F, O veya N atomlarına doğrudan bağlı olduğu polar moleküller arasında görülür.\n2) Su (H₂O) molekülünde O–H bağı bulunduğu için HF, NH₃, CH₃OH ve C₆H₁₂O₆ gibi H–F, H–N veya H–O bağı içeren moleküller suyla hidrojen bağı kurar.\n3) CCl₄ ise simetrik yapılı apolar bir moleküldür ve yapısında hidrojen atomu içermez; bu nedenle su molekülleriyle hidrojen bağı oluşturamaz. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_021",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Karışım — Bileşenler arasındaki etkileşim\nI. NaCl–H₂O — Dipol–dipol\nII. C₂H₅OH–H₂O — Hidrojen bağı\nIII. CCl₄–H₂O — İndüklenmiş dipol–dipol\n\nYukarıda verilen karışımların hangilerinde bileşenler arasındaki baskın olan etkileşim türleri doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. NaCl iyonik bir bileşik, H₂O ise polar bir moleküldür. Aralarındaki baskın etkileşim dipol–dipol değil, iyon–dipol etkileşimidir (yanlış).\n2) II. C₂H₅OH (etanol) ve H₂O moleküllerinin ikisinde de O–H bağı bulunur; dolayısıyla aralarındaki baskın etkileşim hidrojen bağıdır (doğru).\n3) III. CCl₄ apolar (indüklenmiş dipol), H₂O ise polar (dipol) moleküldür; bu nedenle aralarındaki baskın etkileşim indüklenmiş dipol–dipol etkileşimidir (doğru).\n4) Doğru olanlar II ve III olduğundan cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_022",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "NaCl tuzunun suda çözünmesiyle ilgili;\nI. İyonlar su molekülleri tarafından sarılır.\nII. Hidratasyon gerçekleşir.\nIII. İyon-dipol etkileşimleri gözlenir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) NaCl iyonik bir katıdır ve suda çözündüğünde Na⁺ ve Cl⁻ iyonlarına ayrışır.\n2) Bu iyonlar polar su (H₂O) molekülleri tarafından sarılır (I doğru).\n3) Çözücünün su olduğu çözünmelerde çözünen taneciklerin su molekülleriyle sarılmasına hidratasyon denir (II doğru).\n4) Na⁺ ve Cl⁻ iyonları ile polar H₂O molekülleri (kalıcı dipol) arasında iyon–dipol etkileşimleri kurulur (III doğru).\n5) Tüm yargılar doğru olduğu için cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_023",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Apolar moleküller arasında görülen çekim kuvvetlerine London çekim kuvvetleri denir.\nBuna göre;\nI. I₂ – CCl₄\nII. CH₄ – C₃H₈\nIII. H₂O – HCl\nyukarıda verilen madde çiftlerinden hangileri birbiri içerisinde çözünürken yalnızca London çekim kuvvetleri etkilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yalnızca London çekim kuvvetlerinin etkili olması için karışan iki maddenin de apolar yapılı olması gerekir.\n2) I. I₂ (aynı atomlardan oluşan iki atomlu molekül) ve CCl₄ (simetrik yapılı) apolar moleküllerdir; aralarında yalnızca London kuvvetleri etkilidir.\n3) II. CH₄ ve C₃H₈ hidrokarbonlardır ve apolar moleküllerdir; aralarında yalnızca London kuvvetleri etkilidir.\n4) III. H₂O ve HCl polar moleküllerdir; aralarında London kuvvetlerinin yanında dipol–dipol etkileşimleri de etkilidir.\n5) Bu nedenle doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_024",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "I. NH₃\nII. CCl₄\nIII. I₂\nYukarıdaki maddelerden hangilerinin oda sıcaklığındaki suda çok çözünmesi beklenmez?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kimyada \"benzer benzeri çözer\" kuralı geçerlidir; polar maddeler polar çözücülerde, apolar maddeler apolar çözücülerde iyi çözünür.\n2) Su (H₂O) polar bir çözücüdür. NH₃ molekülü de polardır ve su ile hidrojen bağı kurabildiği için suda çok iyi çözünür.\n3) CCl₄ ve I₂ ise apolar moleküllerdir; bu nedenle polar olan suda çok çözünmeleri beklenmez.\n4) Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_025",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen gazlardan hangisinin aynı koşullarda saf suda en çok çözünmesi beklenir?",
+    "gorsel": null,
+    "siklar": [
+      "A) NH₃",
+      "B) O₂",
+      "C) CH₄",
+      "D) N₂",
+      "E) C₃H₈"
+    ],
+    "cevap": "A) NH₃",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Saf su (H₂O) polar bir çözücüdür ve hidrojen bağı yapabilir; bu nedenle suda en iyi çözünen maddeler genellikle polar ve hidrojen bağı kurabilen maddelerdir.\n2) B, C, D ve E şıklarındaki O₂, CH₄, N₂ ve C₃H₈ gazlarının tamamı apolar moleküllerdir; su içinde çok az çözünürler.\n3) NH₃ (amonyak) ise polar bir moleküldür ve su molekülleriyle hidrojen bağı oluşturabildiği için saf suda en çok çözünmesi beklenir. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_026",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki madde çiftlerinden hangisinde moleküller arasındaki etkin olan çekim kuvveti London çekim kuvvetleridir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Su–tuz",
+      "B) Su–alkol",
+      "C) Su–tuz ruhu",
+      "D) Alkol–şeker",
+      "E) Benzen–sıvı brom"
+    ],
+    "cevap": "E) Benzen–sıvı brom",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) London çekim kuvvetlerinin etkin (baskın) olabilmesi için her iki bileşenin de apolar moleküllerden oluşması gerekir.\n2) Su–tuz arasında iyon–dipol, su–alkol ve alkol–şeker arasında hidrojen bağı, su–tuz ruhu (HCl) arasında ise dipol–dipol/iyon–dipol etkileşimleri baskındır.\n3) Benzen (C₆H₆, hidrokarbon) ve sıvı brom (Br₂, aynı atomlardan oluşan molekül) ikisi de apolardır; bu nedenle aralarındaki etkin çekim kuvveti London kuvvetleridir. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_027",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Katı bir madde suda iyonlaşarak çözünüyorsa, oluşan çözelti elektriği .....I..... . Kristal yapıdaki katıyı oluşturan iyonların su molekülleri tarafından sarılmasına .....II..... denir. Katıyı oluşturan iyonların su dışında başka bir çözücü molekülleri tarafından sarılmasına .....III..... denir.\n\nCümlelerindeki I, II, III numaralı boşluklara gelmesi gereken en uygun kelimeler, aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I: İletir, II: Solvatasyon, III: Hidratasyon",
+      "B) I: İletmez, II: Hidratasyon, III: Solvatasyon",
+      "C) I: İletir, II: Hidratasyon, III: Solvatasyon",
+      "D) I: İletir, II: Kristalizasyon, III: Hidratasyon",
+      "E) I: İletmez, II: Solvatasyon, III: Hidratlaşma"
+    ],
+    "cevap": "C) I: İletir, II: Hidratasyon, III: Solvatasyon",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İyonlaşarak çözünen maddelerin sulu çözeltilerinde serbest hareket edebilen iyonlar bulunduğu için çözelti elektriği iletir (I: İletir).\n2) Çözünen taneciklerin su molekülleri tarafından sarılması olayına hidratasyon denir (II: Hidratasyon).\n3) Çözünen taneciklerin su dışındaki başka bir çözücü molekülleri tarafından sarılması olayına ise solvatasyon denir (III: Solvatasyon).\n4) Doğru sıralama C seçeneğinde verilmiştir."
+  },
+  {
+    "id": "kim_08_orb_028",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Cam bardaktaki şeffaf CCl₄ sıvısı içerisine birkaç parça renkli I₂ kristali atılıyor. Baget yardımıyla karıştırılıyor ve bekleniyor.\n\nOluşan karışımla ilgili,\nI. Çözeltidir.\nII. I₂ ve CCl₄ molekülleri arasında London çekim kuvvetleri etkindir.\nIII. Oluşan çözelti renklidir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I₂ ve CCl₄ moleküllerinin ikisi de apolar yapıdadır; \"benzer benzeri çözer\" ilkesine göre I₂, CCl₄ içinde çözünerek homojen bir karışım (çözelti) oluşturur (I doğru).\n2) İki madde de apolar olduğu için tanecikler arasında etkin olan etkileşim türü London çekim kuvvetleridir (II doğru).\n3) Renkli I₂ katısı şeffaf CCl₄ sıvısında çözündüğünde çözeltiye renk verir, bu nedenle oluşan çözelti renklidir (III doğru).\n4) Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_029",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "I. 100 g su + 25 g şeker\nII. 150 g su + 50 g şeker\nIII. 225 g su + 75 g şeker\nYukarıdaki çözeltilerden hangileri kütlece % 25'liktir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kütlece yüzde derişim formülü: % derişim = (Çözünen kütlesi / Toplam çözelti kütlesi) × 100.\n2) Burada toplam çözelti kütlesi = su kütlesi + şeker kütlesidir.\n3) I. çözelti: 25 / (100 + 25) × 100 = (25 / 125) × 100 = %20 (Yanlış).\n4) II. çözelti: 50 / (150 + 50) × 100 = (50 / 200) × 100 = %25 (Doğru).\n5) III. çözelti: 75 / (225 + 75) × 100 = (75 / 300) × 100 = %25 (Doğru).\n6) Bu nedenle kütlece %25'lik olanlar II ve III'tür."
+  },
+  {
+    "id": "kim_08_orb_030",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Oda koşullarında 120 gram su ile kütlece %20'lik şekerli su çözeltisi hazırlanıyor.\nÇözeltide bulunan şeker miktarı kaç gramdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 24",
+      "C) 30",
+      "D) 40",
+      "E) 50"
+    ],
+    "cevap": "C) 30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kütlece %20'lik çözeltinin %20'si şeker, geri kalan %80'i sudur.\n2) Verilen 120 gram su, toplam çözeltinin %80'ine karşılık gelir.\n3) Orantı kurarsak: %80'i 120 g ise %20'si (yani dörtte biri) kaç gramdır? 120 / 4 = 30 g şeker.\n4) Sağlama: Toplam çözelti = 120 + 30 = 150 g; (30 / 150) × 100 = %20."
+  },
+  {
+    "id": "kim_08_orb_031",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "İçerisinde kütlece %2'lik 1 L NaCl çözeltisi bulunan şişeden, 100 mL çözelti boş bir behere aktarılıyor.\nBuna göre son durumda şişede kalan ve beherde bulunan çözeltiler ile ilgili,\nI. Hacimleri\nII. Kütlece % derişimleri\nIII. İçerdikleri NaCl kütleleri\nniceliklerinden hangileri aynıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çözeltiler homojen karışımlardır; her noktasında özellik ve derişim aynıdır.\n2) 1 L (1000 mL) çözeltiden 100 mL aktarıldığında şişede 900 mL, beherde 100 mL çözelti bulunur. Yani hacimleri farklıdır (I yanlış).\n3) Bir çözeltiden örnek almak derişimi değiştirmez; her iki kaptaki çözelti de kütlece %2'liktir (II doğru).\n4) Derişimler aynı ancak çözelti miktarları (hacim ve kütle) farklı olduğu için içerdikleri çözünmüş NaCl kütleleri de farklıdır (III yanlış)."
+  },
+  {
+    "id": "kim_08_orb_032",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "%20'lik 200 gram tuz çözeltisi ile kütlece % kaçlık 100 gram aynı tuzun çözeltisinden karıştırıldığında %30'luk çözelti elde edilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 25",
+      "C) 40",
+      "D) 50",
+      "E) 100"
+    ],
+    "cevap": "D) 50",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki çözelti karıştırıldığında formül: m₁·%₁ + m₂·%₂ = m_son·%son.\n2) Verilenleri yerine yazalım: (200 × 20) + (100 × x) = (200 + 100) × 30.\n3) 4000 + 100x = 300 × 30 = 9000.\n4) 100x = 5000 → x = 50 bulunur. Yani ikinci çözelti kütlece %50'lik olmalıdır."
+  },
+  {
+    "id": "kim_08_orb_033",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Kütlece %30'luk 250 gram şekerli su çözeltisini, kütlece %50'lik yapabilmek için kaç gram şeker eklenmelidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 50",
+      "B) 100",
+      "C) 150",
+      "D) 200",
+      "E) 250"
+    ],
+    "cevap": "B) 100",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçtaki şeker miktarını bulalım: 250 × (30 / 100) = 75 g şeker.\n2) Çözeltiye x gram saf şeker eklendiğinde hem çözünen şeker kütlesi hem de toplam çözelti kütlesi x gram artar.\n3) Yeni derişim %50 olacağına göre: (75 + x) / (250 + x) = 50 / 100 = 1 / 2.\n4) İçler dışlar çarpımı yapalım: 2 × (75 + x) = 250 + x → 150 + 2x = 250 + x → x = 100 g."
+  },
+  {
+    "id": "kim_08_orb_034",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Kütlece % 30'luk ve kütlece % 80'lik NaCl çözeltileri kaçar gram karıştırılırsa kütlece % 50'lik 500 g çözelti elde edilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) %30'luk: 300 g, %80'lik: 200 g",
+      "B) %30'luk: 200 g, %80'lik: 300 g",
+      "C) %30'luk: 100 g, %80'lik: 400 g",
+      "D) %30'luk: 400 g, %80'lik: 100 g",
+      "E) %30'luk: 250 g, %80'lik: 250 g"
+    ],
+    "cevap": "A) %30'luk: 300 g, %80'lik: 200 g",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) %30'luk çözeltiden x gram alınırsa toplam 500 g çözelti için %80'likten (500 - x) gram alınmalıdır.\n2) Karışım formülü: 30·x + 80·(500 - x) = 50 × 500.\n3) 30x + 40000 - 80x = 25000 → 50x = 15000 → x = 300 g (%30'luk).\n4) %80'lik çözelti miktarı = 500 - 300 = 200 g olur."
+  },
+  {
+    "id": "kim_08_orb_035",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Kütlece %30'luk 200 gram tuz çözeltisinden çökme olmadan kaç gram su buharlaştırılırsa son çözelti %50'lik olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 100",
+      "B) 80",
+      "C) 60",
+      "D) 50",
+      "E) 40"
+    ],
+    "cevap": "B) 80",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçtaki tuz miktarı: 200 × (30 / 100) = 60 g.\n2) Çökme olmadan x gram su buharlaştırıldığında tuz miktarı (60 g) değişmez, çözelti kütlesi (200 - x) g olur.\n3) Son çözelti %50'lik olacaksa: 60 / (200 - x) = 50 / 100 = 1 / 2.\n4) 120 = 200 - x → x = 80 g su buharlaştırılmalıdır."
+  },
+  {
+    "id": "kim_08_orb_036",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Kütlece %25'lik 400 g şekerli su çözeltisi ile kütlece %20'lik 100 gram şekerli su çözeltisi karıştırılıyor.\nSon çözeltinin kütlece %16'lık olması için kaç gram su eklenmelidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 100",
+      "B) 150",
+      "C) 200",
+      "D) 250",
+      "E) 350"
+    ],
+    "cevap": "D) 250",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki çözeltideki toplam şeker miktarını bulalım:\n   - 1. çözeltiden: 400 × (25 / 100) = 100 g şeker\n   - 2. çözeltiden: 100 × (20 / 100) = 20 g şeker\n   - Toplam şeker = 120 g.\n2) Karışımın su eklenmeden önceki kütlesi = 400 + 100 = 500 g.\n3) x gram saf su eklendiğinde şeker kütlesi değişmez, toplam kütle (500 + x) g olur.\n4) 120 / (500 + x) = 16 / 100 → 16·(500 + x) = 12000 → 500 + x = 750 → x = 250 g."
+  },
+  {
+    "id": "kim_08_orb_037",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Kütlece %8'lik şekerli su çözeltisini, kütlece %16'lık hale getirmek için sabit sıcaklıkta,\nI. Çözeltide çözülmüş şeker kadar şeker ekleyip tamamen çözmek.\nII. Çökme olmaksızın çözeltideki suyun yarısını buharlaştırmak.\nIII. Çökme olmaksızın buharlaştırma yöntemiyle çözeltinin kütlesini yarıya indirmek\nişlemlerinden hangileri ayrı ayrı uygulanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kolay hesap için başlangıç çözeltisini 100 g alalım: 8 g şeker + 92 g su (%8'lik).\n2) I. işlem: 8 g daha şeker eklenirse şeker 16 g olur ama çözelti kütlesi de 108 g'a çıkar. Yeni derişim (16 / 108) × 100 ≈ %14,8 olur, %16 olmaz (Yanlış).\n3) II. işlem: Suyun yarısı (46 g) buharlaştırılırsa çözelti kütlesi 8 + 46 = 54 g olur. Derişim (8 / 54) × 100 ≈ %14,8 olur, %16 olmaz (Yanlış).\n4) III. işlem: Çözeltinin toplam kütlesi yarıya (50 g'a) indirilirse (50 g su buharlaştırılarak) şeker hâlâ 8 g kalır. Derişim (8 / 50) × 100 = %16 olur (Doğru)."
+  },
+  {
+    "id": "kim_08_orb_038",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "0,12 mol CaBr₂ katısı ile hazırlanan 100 mL çözelti kütlece % 20'lik olduğuna göre çözeltinin yoğunluğu kaç g/mL'dir? (Ca: 40, Br: 80 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,3",
+      "B) 0,5",
+      "C) 0,6",
+      "D) 0,9",
+      "E) 1,2"
+    ],
+    "cevap": "E) 1,2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) CaBr₂'nin mol kütlesini (Mₐ) bulalım: 40 + (2 × 80) = 200 g/mol.\n2) Çözünen CaBr₂ kütlesi: m = n × Mₐ = 0,12 × 200 = 24 g.\n3) Bu 24 g katı, çözeltinin kütlece %20'sini oluşturmaktadır. %20'si 24 g ise çözeltinin tamamı (%100'ü): 24 × 5 = 120 g'dır.\n4) Yoğunluk formülü: d = m_çözelti / V_çözelti = 120 g / 100 mL = 1,2 g/mL."
+  },
+  {
+    "id": "kim_08_orb_039",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Kütlece %40 derişime sahip tuzlu su çözeltisinde 10 g tuz çözündüğünde derişim kütlece %50 olmaktadır.\nBuna göre,\nI. Başlangıçtaki tuz kütlesi 20 gramdır.\nII. Son durumdaki çözeltinin kütlesi 60 gramdır.\nIII. Çözeltideki su kütlesi 50 gramdır.\nyargılardan hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıç çözeltisinin kütlesine m diyelim. İçindeki tuz 0,40·m olur.\n2) 10 g tuz eklenip çözündüğünde yeni derişim %50 oluyor:\n   (0,40·m + 10) / (m + 10) = 50 / 100 = 0,50.\n3) 0,40·m + 10 = 0,50·m + 5 → 0,10·m = 5 → m = 50 g (başlangıç çözeltisi).\n4) I. Başlangıçtaki tuz kütlesi = 50 × 0,40 = 20 g (Doğru).\n5) II. Son durumdaki çözelti kütlesi = 50 + 10 = 60 g (Doğru).\n6) III. Çözeltideki su kütlesi = 50 - 20 = 30 g'dır, 50 g değildir (Yanlış)."
+  },
+  {
+    "id": "kim_08_orb_040",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "İki sıvıdan oluşan homojen bir karışımı ayrımsal damıtma yöntemiyle bileşenlerine ayırmak için bileşenlerin;\nI. Çözünürlük,\nII. Yoğunluk,\nIII. Tanecik boyutu,\nIV. Kaynama noktası\nözelliklerinden hangilerinin birbirinden farklı olması gerekir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız IV",
+      "C) I ve II",
+      "D) I, II ve III",
+      "E) II, III ve IV"
+    ],
+    "cevap": "B) Yalnız IV",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ayrımsal damıtma, birbiri içinde çözünerek homojen karışım (çözelti) oluşturan sıvıları ayırmak için kullanılan bir yöntemdir (örneğin alkol-su karışımı).\n2) Bu yöntemde karışım ısıtılır ve kaynama noktası daha düşük olan sıvı önce buharlaşıp soğutucuda yoğunlaştırılarak ayrı bir kapta toplanır.\n3) Dolayısıyla bileşenlerin birbirinden ayrılabilmesi için kaynama noktalarının (IV) birbirinden farklı olması gerekir. Çözünürlük, yoğunluk veya tanecik boyutu farkı bu yöntemin temel ilkesi değildir.\n4) Doğru cevap B) Yalnız IV'tür."
+  },
+  {
+    "id": "kim_08_orb_041",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Çakıl taşları, kum taneleri ve toz haldeki şekerden oluşan bir karışım bulunmaktadır.\nBu karışımdaki maddeleri birbirinden ayırmak için,\nI. Suda çözme\nII. Eleme\nIII. Buharlaştırma\nIV. Süzme\nişlemleri hangi sırada uygulanmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) II, I, III, IV",
+      "B) II, III, I, IV",
+      "C) II, I, IV, III",
+      "D) III, IV, II, I",
+      "E) IV, III, II, I"
+    ],
+    "cevap": "C) II, I, IV, III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Karışımdaki çakıl taşları, kum ve şeker tozuna göre çok daha büyük tanecik boyutuna sahiptir. Bu nedenle ilk olarak eleme (II) işlemiyle çakıl taşları ayrılır.\n2) Geriye kalan kum ve şeker karışımında şeker suda çözünürken kum çözünmez. Karışıma su eklenerek suda çözme (I) işlemi yapılır.\n3) Elde edilen kumlu şekerli su karışımından çözünmeyen kum tanelerini ayırmak için süzme (IV) uygulanır.\n4) Son olarak süzüntüdeki şekerli sudan suyu uzaklaştırıp şekeri katı halde elde etmek için buharlaştırma (III) yapılır.\n5) Doğru sıralama II, I, IV, III olup cevap C'dir."
+  },
+  {
+    "id": "kim_08_orb_042",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Karışımdaki maddelerin birbirinden ayrılması ile ilgili,\nI. Kum-talaş karışımına su katarak aktarma\nII. Yemek tuzu-kükürt karışımına su katarak süzme\nIII. Su-zeytinyağı karışımını ayırma hunisi ile ayırma\nişlemlerinin hangilerinde, karışımdaki maddelerin özkütle farkından yararlanılır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. işlemde kumun özkütlesi sudan büyük olduğu için dibe çöker, talaşın özkütlesi sudan küçük olduğu için su yüzeyinde yüzer. Burada yüzdürme (flotasyon) ve aktarma yoluyla özkütle farkından yararlanılır.\n2) II. işlemde yemek tuzu suda çözünür, kükürt çözünmez. Bu yöntemde çözünürlük farkından ve süzme ile tanecik boyutu farkından yararlanılır; özkütle farkı temel alınmaz.\n3) III. işlemde su ve zeytinyağı birbiri içinde çözünmeyen iki sıvıdır. Özkütlesi büyük olan su altta, küçük olan zeytinyağı üstte toplanır ve ayırma hunisi ile özkütle farkından yararlanılarak ayrılır.\n4) Bu nedenle I ve III'te özkütle farkından yararlanılır. Doğru cevap D'dir."
+  },
+  {
+    "id": "kim_08_orb_043",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Nikel tozu, tebeşir tozu, pudra şekeri karışımından her bir bileşeni ayrı ayrı elde etmek için;\nI. Suda çözme\nII. Süzme\nIII. Buharlaştırma\nIV. Mıknatıs kullanma\nişlemleri hangi sıra ile uygulanmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) IV - I - II - III",
+      "B) I - II - III - IV",
+      "C) III - II - I - IV",
+      "D) II - IV - III - I",
+      "E) IV - III - II - I"
+    ],
+    "cevap": "A) IV - I - II - III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Nikel ferromanyetik (mıknatıs tarafından çekilen) bir metaldir; tebeşir tozu ve pudra şekeri ise mıknatıstan etkilenmez. Bu yüzden önce mıknatıs kullanılarak (IV) nikel tozu ayrılır.\n2) Kalan tebeşir tozu ve pudra şekeri karışımında pudra şekeri suda çözünür, tebeşir tozu çözünmez. Bu nedenle suya atılarak suda çözme (I) işlemi uygulanır.\n3) Çözünmeden kalan tebeşir tozunu ayırmak için karışım süzülür (II).\n4) Süzüntüdeki şekerli sudan şekeri elde etmek için su buharlaştırılır (III).\n5) Sıralama IV - I - II - III olduğundan doğru cevap A'dır."
+  },
+  {
+    "id": "kim_08_orb_044",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Maden suyu kaynatıldığında içinde çözünmüş halde bulunan Ca²⁺ iyonları ile HCO₃⁻ (bikarbonat) iyonları arasında,\nCa²⁺ + 2HCO₃⁻ --(Isı)--> CaCO₃(k) + CO₂(g) + H₂O\ntepkimesi gerçekleşir.\nBuna göre maden suyunda bulunan Ca²⁺ iyonlarını uzaklaştırmak için aşağıdaki işlemlerden hangisi yapılmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Önce kaynatmak, sonra süzmek",
+      "B) Önce süzmek, sonra kaynatmak",
+      "C) Önce kaynatmak, sonra ayırma hunisi ile ayırmak",
+      "D) Önce süzmek, sonra ayırma hunisi ile ayırmak",
+      "E) Anyon değiştirici reçineden geçirmek"
+    ],
+    "cevap": "A) Önce kaynatmak, sonra süzmek",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçta Ca²⁺ iyonları maden suyu içinde çözünmüş halde (homojen) bulunur; bu durumda süzme işlemi iyonları tutamaz.\n2) Verilen tepkimeye göre maden suyu kaynatıldığında (ısıtıldığında) çözünmüş Ca²⁺ iyonları suda çözünmeyen katı CaCO₃(k) (kireç taşı) şeklinde çöker.\n3) Oluşan katı CaCO₃ çökeleğini sıvıdan ayırmak için süzme işlemi uygulanmalıdır.\n4) Ayrıca Ca²⁺ bir katyon olduğu için anyon değiştirici reçine Ca²⁺ iyonunu tutmaz. Dolayısıyla önce kaynatmak, sonra süzmek gerekir. Doğru cevap A'dır."
+  },
+  {
+    "id": "kim_08_orb_045",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki ayırma yöntemlerinden hangisinde yoğunluk farkından yararlanılmaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Koagülasyon",
+      "B) Dekantasyon",
+      "C) Flotasyon",
+      "D) Ayırma hunisi ile ayırma",
+      "E) Destilasyon"
+    ],
+    "cevap": "E) Destilasyon",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Koagülasyon (pıhtılaştırma), kolloidal taneciklerin kimyasal madde eklenerek bir araya getirilip yoğunluk farkıyla dibe çöktürülmesidir.\n2) Dekantasyon (aktarma), yoğunluğu sıvıdan büyük olup dibe çökmüş katının üzerindeki sıvının dikkatlice başka kaba aktarılmasıdır; yoğunluk farkına dayanır.\n3) Flotasyon (yüzdürme) ve ayırma hunisi ile ayırma da yoğunluk farkından yararlanan yöntemlerdir.\n4) Destilasyon (damıtma) ise sıvı-sıvı veya katı-sıvı homojen karışımların bileşenlerinin kaynama noktası farkına dayanarak ayrılması işlemidir; yoğunluk farkından yararlanılmaz.\n5) Doğru cevap E'dir."
+  },
+  {
+    "id": "kim_08_orb_046",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "I. Ayrımsal damıtma\nII. Süzme\nIII. Ayırma hunisi ile ayırma\nYukarıdaki ayırma yöntemlerinden hangileri sıvı-sıvı karışımları ayırmak için kullanılamaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ayrımsal damıtma (I), birbiri içinde çözünen homojen sıvı-sıvı karışımları kaynama noktası farkıyla ayırmak için kullanılır.\n2) Ayırma hunisi ile ayırma (III), birbiri içinde çözünmeyen heterojen sıvı-sıvı karışımları (emülsiyonları) yoğunluk farkıyla ayırmak için kullanılır.\n3) Süzme (II) ise sıvı içinde çözünmemiş katı parçacıkları (süspansiyonları) tanecik boyutu farkıyla ayırmak için kullanılır; iki sıvıyı birbirinden ayıramaz.\n4) Bu nedenle yalnızca II sıvı-sıvı karışımları ayırmak için kullanılamaz. Doğru cevap B'dir."
+  },
+  {
+    "id": "kim_08_orb_047",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilen ayırma yöntemlerinden hangisi bileşenlerin tanecik boyutu farkına dayanan bir yöntemdir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kristallendirme",
+      "B) Diyaliz",
+      "C) Buharlaştırma",
+      "D) Ekstraksiyon",
+      "E) Damıtma"
+    ],
+    "cevap": "B) Diyaliz",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Diyaliz, yarı geçirgen bir zar kullanılarak kolloidal karışımlardaki küçük boyutlu taneciklerin (örneğin kandaki üre ve tuzların) zardan geçirilip büyük boyutlu taneciklerin (örneğin proteinlerin) tutulması esasına dayanır; yani tanecik boyutu farkını kullanır.\n2) Kristallendirme ve ekstraksiyon (özütleme) çözünürlük farkına dayanır.\n3) Buharlaştırma ve damıtma ise kaynama noktası (hal değişimi) farkına dayanan yöntemlerdir.\n4) Doğru cevap B) Diyaliz'dir."
+  },
+  {
+    "id": "kim_08_orb_048",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Katı ve sıvı halde bulunan maddelerin oluşturduğu karışımların birbirinden ayrılmasıyla ilgili,\nI. Karışım homojen ise damıtma ile bileşenlerine ayrılabilir.\nII. Karışım heterojen ise ayırma hunisi yardımıyla bileşenlerine ayrılabilir.\nIII. Fiziksel ayırma yöntemleri kullanılmalıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Katı-sıvı homojen karışımlarda (örneğin tuzlu su) hem katıyı hem de sıvıyı geri kazanmak için basit damıtma (damıtma) yöntemi kullanılır. (I doğru)\n2) Ayırma hunisi birbiri içinde çözünmeyen sıvı-sıvı heterojen karışımları (emülsiyonları) yoğunluk farkıyla ayırmak için kullanılır; katı-sıvı heterojen karışımlar (süspansiyonlar) ise süzme ile ayrılır. (II yanlış)\n3) Karışımlar bileşenlerinin fiziksel özellikleri (kaynama noktası, yoğunluk, tanecik boyutu vb.) kullanılarak fiziksel yöntemlerle ayrılır. (III doğru)\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_049",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "İki sıvıdan oluşan bir karışımın ayırma hunisi yardımıyla bileşenlerine ayrılabilmesi için;\nI. Birbiri içerisinde çözünmemelidir.\nII. Kaynama noktaları farklı olmalıdır.\nIII. Yoğunlukları farklı olmalıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ayırma hunisi ile ayırma, yoğunluk farkına dayalı bir ayırma yöntemidir.\n2) Bu yöntemin uygulanabilmesi için iki sıvının birbiri içinde çözünmemesi (iki ayrı faz oluşturması) ve yoğunluklarının farklı olması gerekir. (I ve III doğru)\n3) Kaynama noktalarının farklı olması damıtma yönteminin şartıdır, ayırma hunisi için gerekli değildir. (II yanlış)\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_050",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Karışım - Ayırma Yöntemi\nI. Alkol + su - Ayrımsal damıtma\nII. Kum + naftalin - Süblimleştirme\nIII. Demir tozu + kükürt - Mıknatıs ile ayırma\nYukarıda verilen karışımlardan hangilerinin ayırma yöntemi doğru önerilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Alkol + su birbiri içinde çözünen homojen bir sıvı-sıvı karışımdır; kaynama noktaları farkından yararlanılarak ayrımsal damıtma ile ayrılır. (I doğru)\n2) Kum + naftalin katı-katı karışımdır; naftalin ısıtıldığında erimeden doğrudan gaz hale geçerek (süblimleşerek) kumdan ayrılır. (II doğru)\n3) Demir tozu + kükürt karışımında demir mıknatıs tarafından çekilirken kükürt çekilmez; bu nedenle mıknatıs ile ayrılır. (III doğru)\nDoğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_051",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Bir maddenin bir katı yüzeyine tutunması olayına adsorpsiyon, katıya ise adsorban adı verilir. Bazı katıların yüzeyleri, belli maddeleri güçlü şekilde bağlarken başka pek çok maddeyi bağlamaz.\nBuna göre,\nI. Aktif kömür\nII. Sofra tuzu\nIII. Şeker\nkatılarından hangileri renkli organik bir safsızlık içeren su örneğini saflaştırmak için adsorban olarak kullanılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aktif kömür çok geniş ve gözenekli bir yüzey alanına sahip olduğu için sudaki renkli organik safsızlıkları yüzeyine tutarak (adsorpsiyon) suyu temizler. (I doğru)\n2) Sofra tuzu ve şeker ise suda çözünür ve suyu saflaştıracak bir adsorban olarak kullanılamaz. (II ve III yanlış)\nDoğru cevap A seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_052",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "X suda iyi çözünen, Y ise suda çözünmeyen sıvılardır.\nBuna göre,\nI. Y ile su karışımı tek fazlıdır.\nII. X ile suyun karışımı homojendir.\nIII. Y sıvısı ile sudan oluşan karışım, ayırma hunisi ile bileşenlerine ayrılır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Y suda çözünmeyen bir sıvı olduğu için su ile karıştırıldığında iki ayrı katman oluşturur, yani tek fazlı değil iki fazlı (heterojen) bir karışımdır. (I yanlış)\n2) X suda iyi çözünen bir sıvı olduğundan su ile homojen karışım (çözelti) oluşturur. (II doğru)\n3) Birbiri içinde çözünmeyen sıvı-sıvı heterojen karışımlar (Y ve su) yoğunluk farkı kullanılarak ayırma hunisi ile ayrılır. (III doğru)\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_053",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki karışımlar ve ayırma yöntemlerinden hangisi yanlış eşleştirilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Tuzlu su - Damıtma",
+      "B) Su + Zeytin yağı - Ayırma hunisi",
+      "C) Nikel + Kükürt - Mıknatıslanma",
+      "D) Su + Aseton - Ayırma hunisi",
+      "E) Su + Naftalin - Süzme"
+    ],
+    "cevap": "D) Su + Aseton - Ayırma hunisi",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Su ve aseton birbiri içinde her oranda çözünen homojen bir sıvı-sıvı karışım oluşturur.\n2) Homojen sıvı-sıvı karışımlar ayırma hunisi ile ayrılamaz; kaynama noktaları farkından yararlanılarak ayrımsal damıtma ile ayrılır.\n3) Tuzlu su damıtma ile, su + zeytinyağı ayırma hunisi ile, nikel + kükürt mıknatıslanma ile (nikel mıknatısla çekilir), su + naftalin ise süzme ile (naftalin suda çözünmez) ayrılabilir.\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_054",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Benzen – su – toluen karışımını bileşenlerine ayırmak için sırasıyla uygulanması gereken işlemler hangi seçenekte doğru verilmiştir?\n(Benzen ve toluen birbiri içerisinde çözünürler, suda çözünmezler.)",
+    "gorsel": null,
+    "siklar": [
+      "A) Ayrımsal kristallendirme – Ayrımsal damıtma",
+      "B) Ayırma hunisi ile ayırma – Ayrımsal damıtma",
+      "C) Süzme – Buharlaştırma",
+      "D) Yoğunlaştırma – Ayrımsal damıtma",
+      "E) Buharlaştırma – Süzme"
+    ],
+    "cevap": "B) Ayırma hunisi ile ayırma – Ayrımsal damıtma",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Benzen ve toluen birbiri içinde çözünerek tek bir sıvı faz oluştururken suda çözünmedikleri için su ile ikinci bir faz oluştururlar.\n2) Önce yoğunluk farkından yararlanarak ayırma hunisi ile su fazı benzen-toluen karışımından ayrılır.\n3) Geriye kalan homojen benzen-toluen sıvı karışımı ise kaynama noktaları farkıyla ayrımsal damıtma uygulanarak bileşenlerine ayrılır.\nDoğru cevap B seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_055",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Böbrek yetmezliği olan insanların kanları düzenli olarak diyaliz cihazıyla temizlenmektedir.\nDiyaliz işlemiyle ilgili;\nI. Tanecik boyutu farkına dayanmaktadır.\nII. Üre diyaliz sıvısına geçer.\nIII. Kan proteinleri kanda kalır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) II ve III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Diyaliz, yarı geçirgen bir zar kullanarak kolloidal karışımlardaki küçük taneciklerin büyük taneciklerden ayrılmasını sağlayan, tanecik boyutu farkına dayalı bir ayırma yöntemidir (I doğru).\n2) Kanda bulunan üre gibi küçük moleküllü zararlı atıklar yarı geçirgen zardan geçerek diyaliz sıvısına karışır ve kandan uzaklaştırılır (II doğru).\n3) Kan proteinleri ve kan hücreleri gibi büyük yapılar zardaki gözeneklerden geçemediği için kanda kalır (III doğru).\n4) Bu nedenle yargıların tamamı doğrudur."
+  },
+  {
+    "id": "kim_08_orb_056",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "I. Buharlaştırma\nII. Damıtma\nIII. Süblimleştirme\nYukarıdaki ayırma yöntemlerinden hangileri uçuculuk farkına dayanır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) I ve III",
+      "C) Yalnız II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Buharlaştırma: Uçucu olmayan bir katı ile uçucu bir sıvıdan oluşan çözeltide sıvının buharlaştırılarak ayrılmasıdır; uçuculuk (kaynama noktası) farkına dayanır.\n2) Damıtma: Bileşenlerin kaynama noktaları yani uçuculukları arasındaki farktan yararlanarak ayırma yöntemidir.\n3) Süblimleştirme: Katı–katı karışımlarda katılardan birinin ısıtıldığında sıvı hale geçmeden doğrudan gaz fazına geçmesi (uçuculuk/hal değişimi farkı) esasına dayanır.\n4) Üç yöntem de uçuculuk farkıyla ayırma grubunda yer alır."
+  },
+  {
+    "id": "kim_08_orb_057",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Kum ve tuzdan oluşan karışımı bileşenlerine ayırmak için;\nI. Süzme\nII. Su ekleme\nIII. Basit damıtma\nişlemleri hangi sıra ile yapılmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II, III",
+      "B) II, I, III",
+      "C) III, I, II",
+      "D) II, III, I",
+      "E) I, III, II"
+    ],
+    "cevap": "B) II, I, III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kum suda çözünmez, tuz ise suda iyi çözünür. Bu yüzden karışıma önce su eklenir (II) ve tuzun çözünmesi sağlanır.\n2) Ardından süzme (I) işlemi uygulanarak suda çözünmeyen kum süzgeç kağıdında ayrılır; tuzlu su süzüntü olarak ayrılır.\n3) Son olarak tuzlu suya basit damıtma (III) uygulanarak su buharlaştırılıp yoğunlaştırılır, kapta tuz katısı kalır.\n4) Doğru işlem sırası II, I, III şeklindedir."
+  },
+  {
+    "id": "kim_08_orb_058",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "KMnO₄ katısı menekşe renklidir ve suda çok iyi çözünür. KMnO₄'ün sulu çözeltisinin ayrıştırılması için basit damıtma yöntemi uygulanıyor.\nBu olayla ilgili;\nI. Soğutucunun ucundan çıkan su (damıtık su) renklidir.\nII. Uygulanan yöntem çözünürlük farkına dayalı fiziksel bir ayırma yöntemidir.\nIII. Damıtma işlemi bittiğinde damıtma balonunda katı KMnO₄ kalır.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Basit damıtmada uçucu olan sıvı (su) buharlaşıp soğutucuda yoğunlaşarak toplama kabına geçer. KMnO₄ uçucu olmadığı için soğutucudan çıkan damıtık su saf ve renksizdir (I yanlış).\n2) Basit damıtma çözünürlük farkına değil, kaynama noktası (uçuculuk) farkına dayanan fiziksel bir ayırma yöntemidir (II yanlış).\n3) Su tamamen buharlaşıp ayrıldığında uçucu olmayan KMnO₄ katısı damıtma balonunun dibinde kalır (III doğru).\n4) Yanlış olan yargılar I ve II'dir."
+  },
+  {
+    "id": "kim_08_orb_059",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Saf suyun içerisine bir miktar kil katısı atılıp karıştırılıyor. Oluşan karışımdaki kil taneciklerinin çapları 10–1000 nm aralığında yer almaktadır. Bu karışıma ışık tutulduğunda bir koni (Tyndall konisi) oluşmaktadır.\nBuna göre karışımla ilgili;\nI. Kolloit özelliği gösterir.\nII. Koagülasyon yöntemiyle bileşenlerine ayrılabilir.\nIII. Çözelti özelliği gösterir.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Dağılan tanecik boyutu 1 nm ile 1000 nm (10⁻⁹ – 10⁻⁶ m) arasında olan ve üzerine gönderilen ışığı saçarak Tyndall konisi oluşturan heterojen karışımlara kolloit denir (I doğru).\n2) Kolloitlerdeki asılı tanecikler, koagülasyon (pıhtılaştırma/çöktürme) yöntemiyle bir araya getirilerek çöktürülüp ayrılabilir (II doğru).\n3) Çözeltiler homojen karışımlardır ve tanecik boyutları 1 nm'den küçüktür; bu karışım ise heterojen olduğu için çözelti özelliği göstermez (III yanlış)."
+  },
+  {
+    "id": "kim_08_orb_060",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "I. Ayırma hunisi ile ayırma\nII. Süzme\nIII. Damıtma\nYukarıdaki ayırma ve saflaştırma yöntemlerinden hangileri homojen karışımları ayırmak için uygun değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ayırma hunisi, birbiri içinde çözünmeyen heterojen sıvı–sıvı karışımları (emülsiyonları) yoğunluk farkıyla ayırmak için kullanılır; homojen karışımlar için uygun değildir (I).\n2) Süzme, sıvı veya gaz içinde çözünmemiş katı taneciklerini (süspansiyon veya aerosol gibi heterojen karışımları) ayırmak için kullanılır; homojen karışımlar süzgeçten tamamen geçer (II).\n3) Damıtma ise çözeltileri (homojen karışımları) kaynama noktası farkıyla ayırmak için uygundur (III).\n4) Uygun olmayan yöntemler I ve II'dir."
+  },
+  {
+    "id": "kim_08_orb_061",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "X, Y ve Z sıvılarından oluşan karışım, ayırma hunisine konuluyor. Bir süre sonra musluk açıldığında yalnız X ayrılıyor. Ayırma hunisinde kalan karışımdaki Y ve Z ise ayrımsal damıtma yoluyla birbirinden ayrılıyor.\nBuna göre X, Y ve Z sıvılarıyla ilgili,\nI. X in özkütlesi, Y – Z karışımının özkütlesinden küçüktür.\nII. X sıvısı, Y – Z karışımında çözünmemiştir.\nIII. Y ve Z'nin kaynama noktaları birbirinden farklıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ayırma hunisinde musluk açıldığında ilk olarak alttaki sıvı faz ayrılır. Yalnız X ayrıldığına göre X altta yer almıştır; yani X'in özkütlesi Y – Z karışımının özkütlesinden büyüktür (I yanlış).\n2) Ayırma hunisiyle ayrılabilmesi, X sıvısının Y – Z karışımıyla heterojen bir faz oluşturduğunu ve çözünmediğini gösterir (II doğru).\n3) Y ve Z sıvıları ayrımsal damıtmayla ayrıldığına göre birbiri içinde çözünmüşlerdir ve kaynama noktaları birbirinden farklıdır (III doğru).\n4) Doğru yargılar II ve III'tür."
+  },
+  {
+    "id": "kim_08_orb_062",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Ayrımsal damıtma işlemi için aşağıdakilerden hangisi her zaman doğru değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Birbirleri içerisinde çözünebilen sıvı–sıvı karışımları ayırmak için kullanılırlar.",
+      "B) Kaynama noktaları farkından yararlanılır.",
+      "C) Toplama kabına ilk olarak buhar basıncı büyük olan sıvı gelir.",
+      "D) Fiziksel bir yöntemdir.",
+      "E) Bu yöntemle birbirinden ayrılan sıvılar %100 saftır."
+    ],
+    "cevap": "E) Bu yöntemle birbirinden ayrılan sıvılar %100 saftır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ayrımsal damıtma, birbiri içinde çözünebilen sıvı–sıvı homojen karışımları kaynama noktaları farkından yararlanarak ayıran fiziksel bir yöntemdir (A, B ve D doğru).\n2) Kaynama noktası düşük olan sıvının aynı sıcaklıktaki buhar basıncı daha büyüktür, bu nedenle ilk olarak toplama kabına o gelir (C doğru).\n3) Ancak sıvılar her sıcaklıkta buharlaştığı için, ilk bileşen damıtılırken diğer sıvıdan da bir miktar buharlaşıp yoğunlaşır. Bu yüzden ayrımsal damıtmayla ayrılan sıvılar %100 saf elde edilemez (E her zaman doğru değildir)."
+  },
+  {
+    "id": "kim_08_orb_063",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Tanecik boyutları birbirinden farklı karışımları ayırmak için kullanılan yöntemler arasında;\nI. Eleme\nII. Süzme\nIII. Diyaliz\nyukarıdaki ayırma yöntemlerinden hangileri vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eleme: Farklı boyutlardaki katı tanecikleri elek yardımıyla ayırır (tanecik boyutu farkı).\n2) Süzme: Sıvı veya gaz içindeki çözünmemiş büyük katı tanecikleri gözenekli süzgeçten geçirerek ayırır (tanecik boyutu farkı).\n3) Diyaliz: Yarı geçirgen zar kullanarak kolloidal karışımdaki küçük tanecikleri büyük taneciklerden ayırır (tanecik boyutu farkı).\n4) Verilen üç yöntemin tamamı tanecik boyutu farkına dayanır."
+  },
+  {
+    "id": "kim_08_orb_064",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Bir karışımı oluşturan X, Y ve Z katılarının çözünürlükleriyle ilgili olarak şu bilgiler veriliyor.\n• X katısı suda ve alkolde çözünüyor.\n• Y katısı yalnız suda çözünüyor.\n• Z katısı suda ve alkolde çözünmüyor.\nKarışımdaki X, Y ve Z katılarından oluşan karışımı ayırmak için, karışıma önce alkol ilave edilip 1. süzme işlemi yapılıyor. Süzgeç kağıdı üzerinde kalanlar alınıp su ile karıştırılarak 2. süzme işlemi yapılıyor.\nBuna göre 1. ve 2. süzme işleminde süzgeç kağıdında kalan katılar aşağıdakilerin hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1: X ve Y, 2: X",
+      "B) 1: X ve Y, 2: Y",
+      "C) 1: X ve Z, 2: Z",
+      "D) 1: Y ve Z, 2: Z",
+      "E) 1: Y ve Z, 2: Y"
+    ],
+    "cevap": "D) 1: Y ve Z, 2: Z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk adımda karışıma alkol ekleniyor. Alkolde yalnızca X çözündüğü için X sıvı faza geçer ve süzgeçten süzüntü olarak ayrılır.\n2) Alkolde çözünmeyen Y ve Z katıları 1. süzme işleminde süzgeç kağıdında kalır.\n3) İkinci adımda süzgeç kağıdında kalan Y ve Z karışımına su ekleniyor. Y suda çözünür, Z ise suda çözünmez.\n4) Bu nedenle 2. süzme işleminde süzgeç kağıdında yalnızca Z kalır. Doğru eşleştirme 1: Y ve Z, 2: Z olur."
+  },
+  {
+    "id": "kim_08_orb_065",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Zor",
+    "soru": "Kara yollarında buzlanmayı önlemek, kar ve buzu eritmek için sodyum klorür, kalsiyum klorür, pancar suyu, kepek gibi ürünler kullanılır. Ülkemizde bu amaçla en çok tercih edilen ürün sodyum klorürdür. Ancak NaCl ile yapılan tuzlama işlemi, bazı istenmeyen sonuçlara yol açar.\n\nAşağıdakilerden hangisi kışın yolların tuzlanmasının zararlı sonuçlarından biri değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Tuz suda çözünerek akarsuları ve yer altı sularını kirletir.",
+      "B) Yol kenarındaki bitki örtüsü üzerinde yaprak hasarına ve bitkinin ölümüne sebep olabilir.",
+      "C) Buzlanmayı engelleyerek trafik kazalarını önler.",
+      "D) Araçların alt kısmına sıçrayan tuzlar korozyona neden olur.",
+      "E) Tuzun yol açtığı korozyon nedeniyle köprüler ve yollar tahrip olur."
+    ],
+    "cevap": "C) Buzlanmayı engelleyerek trafik kazalarını önler.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yolların tuzlanmasıyla suyun donma noktası düşürülür ve buzlanma önlenir; ancak kullanılan NaCl tuzu çevreye ve yapılara zarar verebilir.\n2) A, B, D ve E şıklarındaki suların kirlenmesi, bitki örtüsünün zarar görmesi, araçlarda ve köprü/yollarda korozyon oluşması tuzlamanın zararlı sonuçlarıdır.\n3) C şıkkındaki buzlanmayı engelleyerek trafik kazalarını önlemesi ise tuzlamanın istenen faydalı bir sonucudur, zararlı sonuçlarından biri değildir. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_08_orb_066",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Zor",
+    "soru": "Aşağıdakilerden hangisi çözelti değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Şekerli su",
+      "B) Tuzlu su",
+      "C) Buzlu su",
+      "D) Alkollü su",
+      "E) Sirkeli su"
+    ],
+    "cevap": "C) Buzlu su",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çözelti, en az iki farklı maddenin birbiri içinde moleküler veya iyonik düzeyde dağılmasıyla oluşan homojen (tek görünümlü) karışımdır.\n2) Şekerli su, tuzlu su, alkollü su ve sirkeli su her yerinde aynı özelliği gösteren homojen karışımlar, yani çözeltilerdir.\n3) Buzlu su ise aynı saf maddenin (H₂O) katı ve sıvı hallerini bir arada bulunduran heterojen bir görünüme sahiptir; iki farklı madde karışımı olmadığı gibi homojen de değildir. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_08_orb_067",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Zor",
+    "soru": "Karışım — Karışım türü:\nI. Serum fizyolojik — Çözelti\nII. Sis — Aerosol\nIII. Tebeşir tozu – su — Emülsiyon\n\nYukarıdaki karışımlardan hangilerinin türü doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Serum fizyolojik, su içinde yaklaşık %0,9 oranında NaCl çözülmesiyle hazırlanan homojen bir karışımdır, yani çözeltidir (I doğru).\n2) Sis, gaz ortamda (hava) sıvı su damlacıklarının dağılmasıyla oluşan heterojen bir karışımdır ve türü aerosoldür (II doğru).\n3) Tebeşir tozu – su karışımı, çözünmeyen katı taneciklerin sıvı içinde dağılmasıyla oluştuğu için emülsiyon (sıvı-sıvı) değil, süspansiyondur (III yanlış).\n4) Doğru eşleştirmeler I ve II olduğundan cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_08_orb_068",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Zor",
+    "soru": "Hasta olan Damla doktora gitmiş ve doktoru reçetesine antibiyotik türü bir ilacı yazmıştır. İlacın kutusunu açtığında bir şişe içerisinde toz formda antibiyotik görmüş ve kullanım talimatına bakmıştır.\n\nAntibiyotik hazırlama talimatı: Antibiyotik toz haldedir, bu yüzden ilk önce sulandırmanız gerekir. Şişe üzerindeki çizgiye kadar önceden kaynatılmış ve soğutulmuş su ekleyiniz. Su ilavesinden sonra kapağını kapatıp iyice çalkalayınız. Her dozdan önce şişeyi iyice çalkalayınız.\n\nDamlanın uyguladığı talimatlara göre hazırladığı bu karışımla ilgili;\nI. Süspansiyondur.\nII. Bekletildiğinde çökelti oluşturabilir.\nIII. Antibiyotik su içerisinde tamamen çözünmüştür.\nyargılarından hangilerine ulaşılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Talimatta \"Her dozdan önce şişeyi iyice çalkalayınız\" denmesi, katı toz parçacıkların zamanla şişenin dibine çöktüğünü gösterir; yani bekletildiğinde çökelti oluşabilir (II. yargı doğrudur).\n2) Bir katının bir sıvı içerisinde çözünmeden dağılmasıyla oluşan heterojen karışımlara süspansiyon denir (I. yargı doğrudur).\n3) Eğer antibiyotik su içinde tamamen çözünmüş (homojen) olsaydı çökme olmaz ve her kullanım öncesi çalkalama gerekmezdi (III. yargı yanlıştır). Dolayısıyla doğru cevap C) I ve II'dir."
+  },
+  {
+    "id": "kim_08_orb_069",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Zor",
+    "soru": "Ham petrolün fiziksel yöntemlerle bileşenlerine ayrılmasıyla ilgili;\nI. Kaynama noktaları farkından yararlanılır.\nII. Ayrımsal kristallendirme işlemi uygulanır.\nIII. Bileşenlerin her biri saf olarak elde edilebilir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) II ve III",
+      "D) Yalnız III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ham petrol, kaynama noktaları farklı çok sayıda sıvı hidrokarbondan oluşan bir karışımdır ve rafinerilerde ayrımsal damıtma yöntemiyle, yani bileşenlerin kaynama noktaları farkından yararlanılarak ayrılır (I. yargı doğrudur).\n2) Ayrımsal kristallendirme, katıların çözünürlüklerinin sıcaklıkla değişim farkına dayanır; ham petrolün ayrılmasında kullanılmaz (II. yargı yanlıştır).\n3) Ayrımsal damıtma sonucunda benzin, mazot, gaz yağı gibi kaynama aralıklarına göre fraksiyonlar (yine karışım hâlinde ürün grupları) elde edilir; bileşenlerin her biri tek tek saf olarak ayrılmaz (III. yargı yanlıştır). Dolayısıyla doğru cevap A) Yalnız I'dir."
+  },
+  {
+    "id": "kim_08_orb_070",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Zor",
+    "soru": "100 mL'lik balon jojede bulunan 100 mL kütlece %40'lık NaOH çözeltisi, 250 mL'lik balon jojeye aktarılarak hacmi 250 mL'ye tamamlanıyor.\nElde edilen son çözelti kütlece % kaçlık olur?\n(1 mL çözelti = 1 gram)",
+    "gorsel": null,
+    "siklar": [
+      "A) 8",
+      "B) 12",
+      "C) 16",
+      "D) 24",
+      "E) 28"
+    ],
+    "cevap": "C) 16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başlangıçtaki çözeltinin hacmi 100 mL ve 1 mL çözelti = 1 g verildiğinden çözeltinin başlangıç kütlesi 100 g'dır.\n2) Bu çözelti kütlece %40'lık olduğuna göre içindeki çözünen NaOH kütlesi: 100 × 40 / 100 = 40 g'dır.\n3) Çözelti 250 mL'lik balon jojeye aktarılıp su ile 250 mL'ye tamamlandığında çözünen NaOH miktarı (40 g) değişmez; son çözelti kütlesi ise 1 mL = 1 g bilgisinden 250 g olur.\n4) Son çözeltinin kütlece yüzdesi = (Çözünen kütlesi / Toplam çözelti kütlesi) × 100 = (40 / 250) × 100 = %16 bulunur. Doğru cevap C) 16'dır."
+  },
+  {
+    "id": "kim_08_orb_071",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Zor",
+    "soru": "Kütlece % 34'lük 200 gram XSO₄ çözeltisinde 0,5 mol XSO₄ çözünmüş olarak bulunmaktadır.\nBuna göre, X in atom kütlesi nedir? (O: 16, S: 32 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 19",
+      "B) 24",
+      "C) 40",
+      "D) 56",
+      "E) 64"
+    ],
+    "cevap": "C) 40",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 200 gramlık çözeltinin kütlece %34'ü çözünen XSO₄ olduğuna göre çözünen kütlesi: 200 × 34 / 100 = 68 g'dır.\n2) Bu 68 gramlık maddenin 0,5 mol olduğu verilmiştir. 1 molünün kütlesini (mol kütlesini) bulmak için kütleyi mol sayısına böleriz: M(XSO₄) = 68 / 0,5 = 136 g/mol.\n3) Bir mol XSO₄ bileşiğinde 1 mol X, 1 mol S (32 g) ve 4 mol O (4 × 16 = 64 g) bulunur: M(X) + 32 + 64 = 136.\n4) Buradan M(X) = 136 - 96 = 40 g/mol olarak bulunur. Doğru cevap C) 40'tır."
+  },
+  {
+    "id": "kim_08_ayd_001",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "I. Sis\nII. Kolonya\nIII. Zeytinyağı\nIV. 14 ayar altın\nV. Çamurlu su\n\nYukarıda verilen karışımlardan hangileri homojendir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) II, III ve IV",
+      "C) I, III ve V",
+      "D) II, IV ve V",
+      "E) I, IV ve V"
+    ],
+    "cevap": "B) II, III ve IV",
+    "aciklama": "Her yerinde aynı özelliği gösteren, tek bir faz gibi görünen karışımlara homojen karışım (çözelti) denir. Kolonya (etil alkol-su karışımı), zeytinyağı (tek fazlı yağ asidi ve trigliserit karışımı) ve 14 ayar altın (altın ile diğer metallerin oluşturduğu alaşım) homojen karışımlardır. Sis (sıvı-gaz aerosol) ve çamurlu su (katı-sıvı süspansiyon) ise çıplak gözle veya mikroskopla farklı fazları seçilebilen heterojen karışımlardır. Bu nedenle doğru cevap II, III ve IV olur."
+  },
+  {
+    "id": "kim_08_ayd_002",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Heterojen karışımlarla ilgili;\nI. Sıvı halde bulunurlar.\nII. Elektriği iletirler.\nIII. Farklı türde tanecik içerirler.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız III",
+    "aciklama": "Karışımlar birden fazla saf maddenin kimyasal özelliklerini kaybetmeden fiziksel yollarla bir araya gelmesiyle oluşur. Bu nedenle tüm karışımlar (homojen veya heterojen fark etmeksizin) kesinlikle farklı türde tanecikler (atom, molekül veya iyon) içerir (III. yargı kesin doğrudur). Heterojen karışımlar katı, sıvı veya gaz halde bulunabilirler; örneğin kum-demir tozu katıdır (I kesin değildir). Ayrıca her heterojen karışım elektriği iletmez; örneğin zeytinyağı-su karışımı iletken değildir (II kesin değildir)."
+  },
+  {
+    "id": "kim_08_ayd_003",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Birden fazla saf maddenin oluşturduğu fiziksel sistemlerle ilgili;\nI. Elektrik akımını iyi iletirler.\nII. Kaynama noktaları kendisini oluşturan maddelerden yüksektir.\nIII. Homojen olanlarına çözelti denir.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız III",
+    "aciklama": "Birden fazla saf maddenin oluşturduğu fiziksel sistemler karışımlardır. Homojen karışımlara \"çözelti\" adı verilir, bu ifade tüm karışımlar için kesin olarak doğrudur (III. yargı doğru). Şekerli su gibi moleküler çözeltiler elektrik akımını iletmediğinden I. yargı kesin değildir. Alkol-su karışımının kaynama noktası saf suyun kaynama noktasından düşük olabildiği için karışımların kaynama noktası her zaman kendisini oluşturan maddelerin tamamından yüksek olmaz (II. yargı kesin değildir)."
+  },
+  {
+    "id": "kim_08_ayd_004",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Özellikleri her yerinde aynı olan maddeler için;\nI. Homojen maddelerdir.\nII. Tek tür atom veya molekül içerebilirler.\nIII. Musluk suyu örnek olarak verilebilir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Özellikleri her yerinde aynı olan maddelere homojen maddeler denir (I. yargı doğru). Hem saf maddeler (element ve bileşikler) hem de homojen karışımlar (çözeltiler) homojendir. Eğer madde bir element veya bileşik ise tek tür atom ya da tek tür molekül içerebilir (II. yargı doğru). Musluk suyu da içinde çözünmüş gazlar ve mineraller barındıran tek fazlı bir çözelti (homojen karışım) olduğu için bu gruba örnek verilebilir (III. yargı doğru)."
+  },
+  {
+    "id": "kim_08_ayd_005",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Karışımlarla ilgili;\nI. Belirli formülleri yoktur.\nII. Sadece çözücü ve çözünenin oluşturduğu fiziksel sistemlerdir.\nIII. Bileşenlerinin özelliklerini göstermezler.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Karışımlar saf madde olmadıkları için belirli kimyasal formülleri veya sembolleri yoktur (I. yargı doğru). Çözücü ve çözünen kavramları yalnızca homojen karışımlar (çözeltiler) için kullanılır; heterojen karışımlarda (süspansiyon, emülsiyon vb.) dağıtan ve dağılan fazlar bulunur, bu yüzden II. yargı yanlıştır. Karışımlar fiziksel yollarla oluştuğu için bileşenler kendi kimyasal özelliklerini korurlar; yani bileşenlerinin özelliklerini gösterirler (III. yargı yanlıştır)."
+  },
+  {
+    "id": "kim_08_ayd_006",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Karışımların genel özellikleri ile ilgili;\nI. Fiziksel yöntemlerle bileşenlerine ayrılırlar.\nII. Homojen ve heterojen olarak sınıflandırılabilirler.\nIII. Bileşenlerinin arasındaki oran gelişigüzel belirlenebilir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Karışımlar fiziksel etkileşimlerle bir araya geldiklerinden süzme, damıtma, mıknatıslanma gibi fiziksel yöntemlerle bileşenlerine ayrılabilirler (I. yargı doğru). Görünümlerine ve tanecik dağılımlarına göre homojen ve heterojen olarak iki ana sınıfa ayrılırlar (II. yargı doğru). Bileşiklerin aksine karışımlarda bileşenler arasında sabit bir kütle oranı yoktur; maddeler istenilen, gelişigüzel oranlarda karıştırılabilir (III. yargı doğru)."
+  },
+  {
+    "id": "kim_08_ayd_007",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Tebeşir tozu - su karışımının oluşumunda;\nI. Fiziksel bir olay meydana gelmiştir.\nII. Toplam kütle korunur.\nIII. Homojen bir karışım oluşur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Tebeşir tozu (kalsiyum karbonat, CaCO₃) suda çözünmez. Su ile karıştırıldığında yeni bir madde oluşmadığı için olay fizikseldir (I doğru). Tüm fiziksel ve kimyasal değişimlerde toplam kütle her zaman korunur (II doğru). Katı tebeşir tozu su içinde askıda kalıp zamanla dibe çöktüğü için homojen değil, heterojen bir karışım (süspansiyon) oluşur (III yanlış). Doğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_08_ayd_008",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "I. Su - Nişasta: Süspansiyon\nII. Karabiber - Tuz: Adi karışım\nIII. Etil alkol - Asetik asit: Emülsiyon\nYukarıda verilen karışımlardan hangilerinin türü doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Katı bir maddenin sıvı içinde çözünmeden asılı kalmasıyla oluşan heterojen karışımlara süspansiyon denir; nişasta suda çözünmediğinden su - nişasta karışımı süspansiyondur (I doğru). İki katının birbiri içinde çözünmeden oluşturduğu heterojen karışımlara adi (basit) karışım denir; karabiber - tuz bu türdendir (II doğru). Etil alkol ve asetik asit ise ikisi de polar sıvı olduğu için birbiri içinde tamamen çözünerek homojen karışım (çözelti) oluşturur; birbiri içinde çözünmeyen sıvıların oluşturduğu emülsiyon değildir (III yanlış)."
+  },
+  {
+    "id": "kim_08_ayd_009",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "I. Aerosol          a. Mercimek çorbası\nII. Emülsiyon     b. Deodorant\nIII. Süspansiyon c. Benzinli su\nYukarıda verilen karışımlarla türlerinin eşleştirilmesi aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I. b, II. a, III. c",
+      "B) I. c, II. a, III. b",
+      "C) I. a, II. b, III. c",
+      "D) I. b, II. c, III. a",
+      "E) I. a, II. c, III. b"
+    ],
+    "cevap": "D) I. b, II. c, III. a",
+    "aciklama": "Karışım türleri bileşenlerin fiziksel haline göre sınıflandırılır:\n- Aerosol: Katı veya sıvının gaz içinde dağıldığı heterojen karışımdır; deodorant bir aerosoldür (I - b).\n- Emülsiyon: Birbiri içinde çözünmeyen iki sıvının oluşturduğu heterojen karışımdır; benzin ve su birbiri içinde çözünmediğinden emülsiyondur (II - c).\n- Süspansiyon: Bir katının sıvı içinde çözünmeden dağıldığı heterojen karışımdır; mercimek çorbası katı tanecikler içeren bir süspansiyondur (III - a)."
+  },
+  {
+    "id": "kim_08_ayd_010",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen karışım örneklerinden hangisinin tanecik boyutu yanlış verilmiştir? (Karışım – Tanecik boyutu)",
+    "gorsel": null,
+    "siklar": [
+      "A) Tuzlu su – 10⁻⁹ m den küçük",
+      "B) Kahve – 10⁻⁶ m den büyük",
+      "C) Kan – 10⁻⁶ m ile 10⁻⁹ m arası",
+      "D) Çamurlu su – 10⁻⁶ m den büyük",
+      "E) Şekerli su – 10⁻⁹ m den büyük"
+    ],
+    "cevap": "E) Şekerli su – 10⁻⁹ m den büyük",
+    "aciklama": "Karışımlar dağılan tanecik boyutuna göre üçe ayrılır:\n1) Çözeltiler (homojen): Tanecik boyutu 10⁻⁹ m'den (1 nm'den) küçüktür. Tuzlu su ve şekerli su birer çözeltidir.\n2) Kolloidler: Tanecik boyutu 10⁻⁹ m ile 10⁻⁶ m arasındadır (örneğin kan).\n3) Süspansiyon ve emülsiyonlar (kaba heterojenler): Tanecik boyutu 10⁻⁶ m'den büyüktür (örneğin Türk kahvesi, çamurlu su).\nŞekerli su bir çözelti olduğu için tanecik boyutu 10⁻⁹ m'den büyük değil, küçük olmalıdır; bu nedenle E seçeneği yanlıştır."
+  },
+  {
+    "id": "kim_08_ayd_011",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Herhangi bir madde;\nI. Belirli bir formülünün olması\nII. Farklı cins taneciklerden oluşması\nIII. Bileşenlerinin özelliklerini taşıması\nözelliklerinden hangilerine sahipse, karışım değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Karışımlar birden fazla saf maddenin rastgele oranlarda bir araya gelmesiyle oluşur; bu yüzden belirli bir kimyasal formülleri yoktur (formüller bileşiklere, semboller ise elementlere özgüdür). Dolayısıyla bir maddenin belirli bir formülü varsa o madde karışım değil, saf bir bileşiktir (I). Farklı cins taneciklerden oluşma (II) ve kendini oluşturan bileşenlerin kimyasal özelliklerini koruma (III) ise karışımların temel özellikleridir."
+  },
+  {
+    "id": "kim_08_ayd_012",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen madde çiftlerinden hangileri heterojen karışım oluşturur?",
+    "gorsel": null,
+    "siklar": [
+      "A) N₂(g) – CO₂(g)",
+      "B) Fe(s) – Ni(s)",
+      "C) Cu(k) – NaCl(k)",
+      "D) H₂O(s) – C₂H₅OH(s)",
+      "E) H₂O(s) – CH₃COOH(s)"
+    ],
+    "cevap": "C) Cu(k) – NaCl(k)",
+    "aciklama": "Bütün gaz karışımları (N₂ – CO₂) her zaman homojen (çözelti) olur. Erimiş metaller (Fe(s) – Ni(s)) birbiri içinde homojen karışarak sıvı alaşım oluşturur. Polar yapıdaki su (H₂O) içinde yine polar ve hidrojen bağı yapabilen etil alkol (C₂H₅OH) ile asetik asit (CH₃COOH) tamamen çözünerek homojen çözeltiler oluşturur. Bakır katısı (Cu) ile yemek tuzu katısı (NaCl) ise katı halde birbiri içinde çözünmez; tanecikleri ayrı ayrı seçilebilen heterojen bir adi karışım oluşturur."
+  },
+  {
+    "id": "kim_08_ayd_013",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen çözeltilerin, çözücü ve çözünenlerinin fiziksel hali eşleştirmelerinden hangisi yanlıştır? (Çözelti – Çözücü – Çözünen)",
+    "gorsel": null,
+    "siklar": [
+      "A) Hava – Gaz – Gaz",
+      "B) Lehim – Sıvı – Gaz",
+      "C) Kolonya – Sıvı – Sıvı",
+      "D) Sirke – Sıvı – Sıvı",
+      "E) Gazoz – Sıvı – Gaz"
+    ],
+    "cevap": "B) Lehim – Sıvı – Gaz",
+    "aciklama": "Bir çözeltide miktarı genellikle fazla olan bileşen çözücü, diğeri çözünen olarak adlandırılır. Hava gaz-gaz, kolonya (alkol-su) sıvı-sıvı, sirke (asetik asit-su) sıvı-sıvı ve gazoz (karbondioksit-su) sıvı-gaz çözeltisidir. Lehim ise kalay ve kurşun metallerinin eritilip karıştırılmasıyla elde edilen katı-katı bir alaşımdır (katı çözelti); dolayısıyla çözücüsü de çözüneni de katı haldedir, sıvı-gaz değildir."
+  },
+  {
+    "id": "kim_08_ayd_014",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "I. Çelik\nII. Donmuş tuzlu su\nIII. Duman\nIV. Buzlu su\nYukarıda verilen madde örneklerinden hangileri heterojen karışımdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I, II, III ve IV",
+      "D) I, III ve IV",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "- Çelik bir metal alaşımıdır ve alaşımlar homojen karışımlardır (I değil).\n- Donmuş tuzlu suda su donarken tuz kristalleri buzdan ayrışır ve her yerinde aynı özelliği göstermeyen heterojen bir karışım oluşur (II heterojen karışımdır).\n- Duman, gaz içinde asılı katı taneciklerinden oluşan bir aerosoldür, yani heterojen karışımdır (III heterojen karışımdır).\n- Buzlu su ise yalnızca H₂O moleküllerinden oluşur; katı ve sıvı hal bir arada olduğu için görünümü heterojen olsa da tek tür madde içerdiğinden karışım değil, saf maddedir (IV değil).\nBu nedenle doğru cevap II ve III'tür."
+  },
+  {
+    "id": "kim_08_ayd_015",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "20 gram su ile bir miktar şekerin sabit sıcaklıkta karıştırılması ile elde edilen çözeltinin özkütlesinin bulunabilmesi için;\nI. Suyun özkütlesi\nII. Çözeltinin hacmi\nIII. Şekerin kütlesi\nniceliklerinden hangilerinin bilinmesi gereklidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Çözeltinin özkütlesi d = m_çözelti / V_çözelti formülüyle hesaplanır. Toplam kütle korunacağından m_çözelti = m_su + m_şeker olur. Suyun kütlesi (20 g) soruda zaten verilmiştir; bu yüzden toplam kütleyi bulmak için şekerin kütlesi (III) bilinmelidir. Çözünme sırasında hacimler toplamı her zaman çözelti hacmine eşit olmadığından, çözeltinin hacmi (II) doğrudan bilinmelidir. Suyun kütlesi zaten bilindiği için suyun özkütlesine (I) gerek yoktur."
+  },
+  {
+    "id": "kim_08_ayd_016",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "I. Tuzlu su\nII. Alkollü su\nIII. Sirke\nYukarıda verilen karışım örneklerinden hangileri elektriği iletmez?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Sulu çözeltilerin elektrik akımını iletebilmesi için çözelti içinde serbest hareket eden iyonların bulunması gerekir. Tuzlu suda Na⁺ ve Cl⁻ iyonları, sirkede (asetik asit çözeltisi) ise H⁺ ve CH₃COO⁻ iyonları bulunduğu için bu ikisi elektriği iletir (elektrolit çözeltiler). Alkollü suda etil alkol moleküler olarak çözünür ve ortama iyon vermez; bu nedenle alkollü su elektriği iletmez."
+  },
+  {
+    "id": "kim_08_ayd_017",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "I. Yağlı boyanın tinerle inceltilmesi\nII. Su ile NaOH katısının karıştırılması\nIII. Tükenmez kalem lekelerinin alkol ile temizlenmesi\nYukarıda verilen olaylardan hangileri çözünmedir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Bir maddenin başka bir madde içinde moleküler veya iyonik düzeyde homojen olarak dağılmasına çözünme denir.\n- Yağlı boyadaki apolar bileşenler yine apolar olan tiner içinde çözünür (I).\n- İyonik bir katı olan NaOH, polar su içinde Na⁺ ve OH⁻ iyonlarına ayrışarak çözünür (II).\n- Tükenmez kalem mürekkebi, alkol molekülleri içinde çözünerek lekenin kumaştan uzaklaşmasını sağlar (III).\nDolayısıyla verilen olayların üçü de çözünmedir."
+  },
+  {
+    "id": "kim_08_ayd_018",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Bir maddenin başka bir madde içinde homojen olarak dağılması ile oluşan fiziksel sistemlere çözelti denir.\nBuna göre;\nI. Benzen - Karbon tetraklorür\nII. Sodyum karbonat - Su\nIII. İyot katısı - Alkol\nmadde çiftlerinden hangileri çözelti oluşturur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Çözünmede \"benzer benzeri çözer\" ilkesi geçerlidir:\n- Benzen ve karbon tetraklorürün (CCl₄) her ikisi de apolar moleküllerdir; birbiri içinde çözünerek çözelti oluştururlar (I).\n- Sodyum karbonat (Na₂CO₃) iyonik bir katıdır ve polar su içinde iyon-dipol etkileşimiyle çözünerek sulu çözelti oluşturur (II).\n- İyot katısı (I₂) apolar yapıdadır ve hem polar hem apolar uçlara sahip etil alkol içinde iyi çözünerek tentürdiyot çözeltisini oluşturur (III).\nBu nedenle üç madde çifti de çözelti oluşturur."
+  },
+  {
+    "id": "kim_08_ayd_019",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Bir maddenin başka bir madde içinde homojen olarak dağılmasına çözünme denir.\n\nBuna göre;\nI. Dağılma ortamına çözünen denir.\nII. Dağılan maddeye çözücü denir.\nIII. Birbirlerine en yakın iki çözünen taneciğinin arasındaki çözücü taneciği sayısı eşittir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "Çözünme olayında dağılma ortamını oluşturan (genellikle miktarı fazla olan) maddeye çözücü, bu ortamda dağılan maddeye ise çözünen denir. Bu nedenle I. ve II. öncüllerde kavramlar ters verilmiştir ve yanlıştır. Homojen karışımlarda (çözeltilerde) çözünen tanecikleri çözücü içinde her noktaya eşit ve düzgün biçimde dağıldığı için birbirine en yakın iki çözünen taneciği arasındaki çözücü taneciği sayısı eşittir. Bu nedenle yalnızca III. yargı doğrudur."
+  },
+  {
+    "id": "kim_08_ayd_020",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Doymamış olduğu bilinen eşit sıcaklıktaki eşit kütlede suyla hazırlanmış iki tuzlu su çözeltisinin;\nI. Çözelti özkütleleri\nII. Kütlece yüzde derişimleri\nIII. Elektrik iletkenlikleri\n\nniceliklerinden hangileri bilinirse, çözeltilerin doygun hale gelebilmeleri için gerekli tuz miktarları karşılaştırılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "İki çözelti de eşit sıcaklıkta ve eşit kütlede su ile hazırlandığından doygunluğa ulaşmaları için gereken toplam tuz kapasiteleri eşittir. Dolayısıyla doygun hale gelmeleri için gereken ek tuz miktarlarını karşılaştırmak için mevcut çözeltilerde çözünmüş tuz miktarlarını bilmek yeterlidir.\nI. Özkütle: Aynı sıcaklıkta suda çözünen tuz miktarı arttıkça çözeltinin özkütlesi artar; özkütlesi büyük olan çözelti doygunluğa daha yakındır ve daha az ek tuz gerektirir.\nII. Kütlece yüzde derişim: Su kütleleri eşit olduğu için kütlece yüzde derişimi büyük olanda daha fazla tuz çözünmüştür ve doygunlaşması için daha az tuz gerekir.\nIII. Elektrik iletkenliği: Çözünmüş tuz (iyon) miktarı arttıkça elektrik iletkenliği artar; iletkenliği fazla olan çözeltide daha çok tuz bulunduğu için daha az ek tuz gerekir.\nBu nedenle üç nicelikten herhangi biri bilinirse gerekli tuz miktarları karşılaştırılabilir."
+  },
+  {
+    "id": "kim_08_ayd_021",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki çözeltilerden hangisi oluşum sürecinde çözücünün fiziksel hali göz önünde bulundurulduğunda diğerlerinden farklıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Gazoz",
+      "B) Kolonya",
+      "C) Tentürdiyot",
+      "D) Pirinç",
+      "E) Şekerli su"
+    ],
+    "cevap": "D) Pirinç",
+    "aciklama": "Gazoz (su içinde çözünmüş CO₂ gazı), kolonya (su içinde etil alkol), tentürdiyot (etil alkol içinde iyot katısı) ve şekerli su (su içinde şeker katısı) çözeltilerinde çözücü madde sıvı haldedir. Pirinç ise bakır ve çinko metallerinden oluşan bir alaşımdır; yani çözücüsü katı halde olan katı-katı bir çözeltidir. Çözücüsünün fiziksel hali katı olduğu için diğerlerinden farklıdır."
+  },
+  {
+    "id": "kim_08_ayd_022",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Sulu çözeltiler için;\nI. Elektriği iletirler.\nII. Özkütleleri sudan düşüktür.\nIII. Hacimleri bileşenlerinin toplam hacmine eşittir.\n\nyargılarından hangilerinin doğruluğu kesin değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Sulu çözeltiler için üç yargının da kesinliği yoktur:\nI. Tuzlu su veya asitli su gibi iyonik çözeltiler elektriği iletirken, şekerli su veya alkollü su gibi moleküler çözeltiler elektriği iletmez.\nII. Etil alkol-su çözeltisinin özkütlesi sudan düşükken, tuzlu su veya şekerli suyun özkütlesi sudan büyüktür.\nIII. Çözünme sırasında çözücü ve çözünen tanecikleri birbirinin boşluklarına girebildiğinden, oluşan çözeltinin hacmi genellikle bileşenlerinin hacimleri toplamından küçük olur; toplam hacme eşit olması kesin değildir."
+  },
+  {
+    "id": "kim_08_ayd_023",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi heterojen maddeye örnek gösterilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Deniz suyu",
+      "B) Çinko",
+      "C) Süt",
+      "D) Kükürt",
+      "E) Grafit"
+    ],
+    "cevap": "C) Süt",
+    "aciklama": "Elementler (saf maddeler) ve çözeltiler her yerinde aynı özelliği gösterdiği için homojendir. Çinko, kükürt ve grafit birer element; deniz suyu ise tuzlu su çözeltisi olduğu için homojen yapıdadır. Süt ise su, yağ damlacıkları ve proteinlerden oluşan, mikroskobik düzeyde birden fazla faz içeren kolloidal (heterojen) bir karışımdır."
+  },
+  {
+    "id": "kim_08_ayd_024",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Suda iyi çözündüğü bilinen bir X maddesi ile ilgili;\nI. Oluşan çözelti elektriği iyi iletiyorsa iyonik bileşiktir.\nII. Su ile hidrojen bağı kuruyorsa, oda koşullarında katı haldedir.\nIII. Tanecik yapısı suya benzerdir.\n\nyargılarından hangileri doğru olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Soruda \"doğru olabilir\" ifadesi yer aldığı için her öncüle uygun bir örnek bulunup bulunamadığına bakılır:\nI. X maddesi NaCl gibi suda iyonlarına ayrışarak iyi çözünen bir iyonik bileşik olabilir; bu durumda çözelti elektriği iyi iletir.\nII. X maddesi glikoz (C₆H₁₂O₆) veya çay şekeri gibi su ile hidrojen bağı kurabilen ve oda koşullarında katı halde olan bir madde olabilir.\nIII. \"Benzer benzeri çözer\" ilkesine göre su polar bir moleküldür; suda iyi çözünen X maddesi de etil alkol (C₂H₅OH) veya amonyak (NH₃) gibi polar yapılı, yani tanecik yapısı suya benzeyen bir madde olabilir.\nDolayısıyla üç yargı da doğru olabilir."
+  },
+  {
+    "id": "kim_08_ayd_025",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Çözücü ve çözünen taneciklerinin etkileşimi sırasında;\nI. Çözünen taneciklerinin su molekülleri tarafından çevrelenmesine \"hidratasyon\" denir.\nII. Çözünen taneciklerinin su haricinde başka çözücü molekülleri tarafından kuşatılmasına \"solvatasyon\" denir.\nIII. Hidratasyon sonucunda her zaman hidrojen bağı oluşur.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "I. Çözünen taneciklerin su molekülleri tarafından çevrelenmesine hidratasyon denir. Doğrudur.\nII. Çözünen taneciklerin su dışındaki başka bir çözücü molekülü (örneğin alkol veya CCl₄) tarafından kuşatılmasına solvatasyon denir. Doğrudur.\nIII. Hidratasyon sonucunda her zaman hidrojen bağı oluşmaz; örneğin NaCl suda çözünürken Na⁺ ve Cl⁻ iyonları ile polar H₂O molekülleri arasında iyon-dipol etkileşimi oluşur. Yanlıştır."
+  },
+  {
+    "id": "kim_08_ayd_026",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Tanecik yapıları birbirine benzeyen maddeler genellikle birbirleri içinde iyi çözünürler.\n\nBuna göre;\nI. NaCl(k) – CCl₄(s)\nII. I₂(k) – H₂O(s)\nIII. CH₄(g) – He(g)\n\nYukarıdaki madde çiftleri karıştırıldığında hangilerinde tek fazlı bir karışım meydana gelmez?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) I ve III",
+      "C) II ve III",
+      "D) I, II ve III",
+      "E) Yalnız III"
+    ],
+    "cevap": "A) I ve II",
+    "aciklama": "Tek fazlı karışım, homojen karışım (çözelti) demektir. \"Benzer benzeri çözer\" ilkesine göre iyonik veya polar maddeler polar çözücülerde, apolar maddeler ise apolar çözücülerde iyi çözünür.\nI. NaCl iyonik yapılı, CCl₄ ise apolar yapılıdır; birbirleri içinde çözünmezler ve tek fazlı karışım oluşmaz.\nII. I₂ apolar, H₂O ise polar yapılıdır; tanecik yapıları farklı olduğu için iyi çözünmezler ve tek fazlı karışım oluşmaz.\nIII. CH₄ ve He gaz halindedir; bütün gazlar birbiri içinde her oranda homojen karışarak daima tek fazlı karışım oluşturur.\nBu nedenle tek fazlı karışım meydana gelmeyenler I ve II'dir."
+  },
+  {
+    "id": "kim_08_ayd_027",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Kolay",
+    "soru": "Apolar olduğu bilinen saf X maddesi CCl₄ sıvısı içine atılıp karıştırılıyor.\n\nBuna göre;\nI. Çözünme olayı gerçekleşir.\nII. Maddeler arasında dipol-indüklenmiş dipol etkileşimi oluşur.\nIII. X maddesi iyonlarına ayrışarak çözünür.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "I. CCl₄ simetrik yapısı nedeniyle apolar bir sıvıdır. X maddesi de apolar olduğundan \"benzer benzeri çözer\" ilkesine göre çözünme olayı gerçekleşir. Doğrudur.\nII. Hem X hem de CCl₄ apolar olduğundan aralarında dipol-indüklenmiş dipol etkileşimi değil, indüklenmiş dipol - indüklenmiş dipol (London) etkileşimi oluşur. Yanlıştır.\nIII. Apolar maddeler apolar çözücülerde iyonlarına ayrışarak değil, moleküler halde dağılarak çözünür. Yanlıştır."
+  },
+  {
+    "id": "kim_08_ayd_028",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "• HBr - H₂O\n• He - Ne\n• NaBr - H₂O\n• CCl₄ - Benzen\n• H₂S - CH₄\nYukarıda verilen kimyasal tür çiftlerinden kaç tanesinin yoğun fazda birbiri içinde iyi çözünmeleri beklenir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "Çözünmede temel kural 'benzer benzeri çözer' ilkesidir; polar ve iyonik maddeler polar çözücülerde, apolar maddeler ise apolar çözücülerde iyi çözünür. HBr ve H₂O ikisi de polar olduğu için dipol-dipol etkileşimiyle iyi çözünür. He ve Ne ikisi de apolar soygaz olduğu için London kuvvetleriyle iyi çözünür. NaBr iyonik, H₂O polar olduğu için iyon-dipol etkileşimiyle iyi çözünür. CCl₄ ve benzen ikisi de apolar olduğundan iyi çözünür. H₂S polar, CH₄ apolar olduğu için yapıları benzer değildir ve birbiri içinde iyi çözünmez. Bu durumda 4 çiftin iyi çözünmesi beklenir."
+  },
+  {
+    "id": "kim_08_ayd_029",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Çözünme olayı ile ilgili;\nI. Polar maddeler, polar çözücülerde\nII. Apolar maddeler, apolar çözücülerde\nIII. İyonik maddeler, apolar çözücülerde iyi çözünürler.\nyukarıdaki yargılardan hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "'Benzer benzeri çözer' kuralına göre polar maddeler polar çözücülerde (dipol-dipol veya hidrojen bağı etkileşimleriyle), apolar maddeler ise apolar çözücülerde (London kuvvetleriyle) iyi çözünür. İyonik bileşikler ise apolar çözücülerde değil, su gibi polar çözücülerde iyon-dipol etkileşimleri kurarak iyi çözünürler. Bu nedenle I ve II doğru, III yanlıştır."
+  },
+  {
+    "id": "kim_08_ayd_030",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Naftalin molekülleri, CCl₄ sıvısı içinde solvatize olur.\nBuna göre, oluşan karışım için;\nI. Heterojendir.\nII. Moleküler bir çözünme gerçekleşir.\nIII. Naftalin ve CCl₄ taneciklerinin molekül yapıları benzerdir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "Çözünme olayı gerçekleştiğinde oluşan karışım çözeltidir ve tüm çözeltiler homojendir; bu yüzden I. yargı yanlıştır. Naftalin kovalent bağlı moleküler bir katı olduğundan CCl₄ içinde iyonlarına ayrışmadan, yani moleküler olarak çözünür (II doğru). Naftalin de CCl₄ de apolar moleküller olduğu için molekül yapıları benzerdir ve bu sayede birbirleri içinde çözünürler (III doğru)."
+  },
+  {
+    "id": "kim_08_ayd_031",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "I. NH₃\nII. HCl\nIII. He\nYukarıdaki maddelerin oda koşullarında sudaki çözünürlükleri arasındaki ilişki aşağıdakilerden hangisinde doğru verilmiştir? (₁H, ₂He, ₇N, ₁₇Cl)",
+    "gorsel": null,
+    "siklar": [
+      "A) I > II > III",
+      "B) III > II > I",
+      "C) I > III > II",
+      "D) III > I > II",
+      "E) II > I > III"
+    ],
+    "cevap": "A) I > II > III",
+    "aciklama": "Su (H₂O) polar bir çözücüdür ve molekülleri arasında hidrojen bağı vardır. NH₃ molekülleri polar olup su molekülleriyle doğrudan hidrojen bağı kurabildiği için suda en yüksek çözünürlüğe sahiptir. HCl polar bir moleküldür ancak su ile hidrojen bağı kuramaz (dipol-dipol etkileşimi ve asidik iyonlaşma gösterir), bu yüzden çözünürlüğü NH₃'ten düşüktür. He ise apolar bir soygaz atomudur ve polar su içinde yalnızca çok zayıf dipol-indüklenmiş dipol etkileşimleri oluşturabildiği için en az çözünür. Sıralama I > II > III olur."
+  },
+  {
+    "id": "kim_08_ayd_032",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Çözünme olaylarının endotermik veya ekzotermik olması;\nI. Çözücü tanecikleri arasındaki etkileşim kuvvetleri\nII. Çözünen tanecikleri arasındaki etkileşim kuvvetleri\nIII. Çözücü ve çözünen tanecikleri arasındaki etkileşim kuvvetleri\nyukarıdakilerden hangilerine bağlıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Bir çözünme olayı üç adımda gerçekleşir: (1) Çözücü taneciklerinin birbirinden ayrılması (ısı alır/endotermik), (2) Çözünen taneciklerinin birbirinden ayrılması (ısı alır/endotermik) ve (3) Çözücü ile çözünen taneciklerinin birbirini sarması (ısı verir/ekzotermik). Alınan toplam enerji verilen enerjiden büyükse çözünme endotermik, küçükse ekzotermik olur. Dolayısıyla çözünmenin ısı alışverişi yönü her üç etkileşim kuvvetine de bağlıdır."
+  },
+  {
+    "id": "kim_08_ayd_033",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Kütlece %40 lık 400 gram çözeltiye içindeki su miktarı 2 katına çıkacak şekilde su ekleniyor.\nBuna göre, yeni oluşan çözelti kütlece yüzde kaçlık olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 20",
+      "C) 25",
+      "D) 30",
+      "E) 35"
+    ],
+    "cevap": "C) 25",
+    "aciklama": "Başlangıçtaki 400 gram çözeltinin %40'ı çözünen madde olduğuna göre çözünen kütlesi = 400 × 40 / 100 = 160 gramdır. Geriye kalan 400 - 160 = 240 gram ise sudur. Su miktarı 2 katına çıkacak şekilde su eklendiğinde yeni su miktarı 2 × 240 = 480 gram olur (240 gram su eklenir). Yeni çözeltinin toplam kütlesi = 160 + 480 = 640 gramdır. Yeni kütlece yüzde derişim = (160 / 640) × 100 = %25 bulunur."
+  },
+  {
+    "id": "kim_08_ayd_034",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "%40 lık 200 gram şekerli su ile kaç gram %60 lık şekerli su çözeltisi karıştırılırsa yeni oluşan çözelti kütlece %55 lik olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 200",
+      "B) 300",
+      "C) 400",
+      "D) 500",
+      "E) 600"
+    ],
+    "cevap": "E) 600",
+    "aciklama": "Aynı tür iki çözelti karıştırıldığında m₁·C₁ + m₂·C₂ = (m₁ + m₂)·C_son formülü kullanılır. Burada m₁ = 200 g, C₁ = 40, C₂ = 60 ve C_son = 55'tir. Yerine yazarsak: 200·40 + m₂·60 = (200 + m₂)·55 → 8000 + 60m₂ = 11000 + 55m₂ → 5m₂ = 3000 → m₂ = 600 gram bulunur."
+  },
+  {
+    "id": "kim_08_ayd_035",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Kütlece %40 lık bir çözeltinin suyunun yarısı buharlaştırılıp, 200 gram daha çözünen madde eklendiğinde yeni çözelti kütlece %80 lik olmaktadır.\nBuna göre, başlangıçtaki çözelti kaç gramdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 50",
+      "B) 100",
+      "C) 150",
+      "D) 200",
+      "E) 250"
+    ],
+    "cevap": "E) 250",
+    "aciklama": "Başlangıçtaki çözelti kütlesine 100x gram diyelim. Bunun %40'ı yani 40x gramı çözünen, 60x gramı sudur. Suyun yarısı buharlaştırılınca 30x gram su kalır. 200 gram daha çözünen eklenince yeni çözünen kütlesi (40x + 200) gram, yeni toplam çözelti kütlesi ise (40x + 200) + 30x = (70x + 200) gram olur. Son derişim %80 olduğuna göre (40x + 200) / (70x + 200) = 80 / 100 = 4 / 5 yazılır. İçler dışlar çarpımıyla 200x + 1000 = 280x + 800 → 80x = 200 → x = 2,5 bulunur. Başlangıçtaki çözelti 100x = 100 × 2,5 = 250 gramdır."
+  },
+  {
+    "id": "kim_08_ayd_036",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Kütlece %20 lik 500 gram çözeltiye bir miktar daha su ve 100 gram daha çözünen madde eklendiğinde, çözelti kütlece %25 lik olmaktadır.\nBuna göre, çözeltiye eklenen su kaç gramdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 50",
+      "B) 100",
+      "C) 150",
+      "D) 200",
+      "E) 250"
+    ],
+    "cevap": "D) 200",
+    "aciklama": "Başlangıçtaki 500 gram %20'lik çözeltide çözünen madde miktarı = 500 × 20 / 100 = 100 gramdır. Çözeltiye x gram su ve 100 gram çözünen eklendiğinde yeni çözünen kütlesi 100 + 100 = 200 gram, yeni toplam çözelti kütlesi ise 500 + x + 100 = (600 + x) gram olur. Yeni çözelti %25'lik olduğuna göre 200 / (600 + x) = 25 / 100 = 1 / 4 olur. Buradan 600 + x = 800 → x = 200 gram su eklenmiştir."
+  },
+  {
+    "id": "kim_08_ayd_037",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Kütlece %20 lik tuzlu su çözeltisine;\nI. Kütlece %20 lik 200 gram daha çözelti ekleme\nII. 40 gram tuz ve 200 gram su ekleme\nIII. 20 gram tuz 80 gram su ekleme\nişlemlerinden hangileri uygulandığında çözeltinin kütlece yüzde derişimi değişmez?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Kütlece %20'lik bir çözeltinin derişiminin değişmemesi için eklenen çözeltinin (veya tuz-su karışımının) kütlece yüzdesinin de %20 olması gerekir.\nI. Kütlece %20'lik çözelti eklemek yüzde derişimi değiştirmez (%20 = %20).\nII. 40 g tuz + 200 g su = 240 g çözelti yapar. Yüzdesi (40 / 240) × 100 ≈ %16,7 olduğundan derişim azalır.\nIII. 20 g tuz + 80 g su = 100 g çözelti yapar. Yüzdesi (20 / 100) × 100 = %20 olduğundan derişim değişmez.\nBu nedenle I ve III doğru cevaptır."
+  },
+  {
+    "id": "kim_08_ayd_038",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "20 °C'de 100 cm³ su en fazla 30 g X tuzu çözebilmektedir.\n\nBuna göre, 20 °C'de 200 cm³ su ve 45 gram X tuzundan oluşan bir çözeltiyi doygun hale getirmek için;\nI. 50 cm³ daha su ekleme\nII. 15 gram daha X tuzu ekleme\nIII. Çözeltiyi soğutma\nişlemlerinden hangileri kesinlikle uygulanamaz?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I ve III"
+    ],
+    "cevap": "Yalnız I",
+    "aciklama": "Çözünürlük, belirli bir sıcaklıkta 100 cm³ çözücüde çözünebilen en fazla madde miktarıdır. 20 °C'de 100 cm³ su en fazla 30 g X tuzu çözdüğüne göre, 200 cm³ su en fazla 2 × 30 = 60 g X tuzu çözebilir. Elimizdeki çözeltide 200 cm³ suda 45 g X tuzu bulunduğu için çözelti doymamıştır (doygunluğa ulaşması için 15 g daha X tuzu eklenebilir).\n- I. işlemde 50 cm³ daha su eklenirse çözücü miktarı artar (250 cm³ su en fazla 75 g tuz çözebilir) ve çözelti daha da seyrelir; bu işlemle çözelti kesinlikle doygun hale gelmez.\n- II. işlemde 15 g daha X tuzu eklenirse toplam 60 g X tuzu olur ve çözelti 20 °C'de tam doygun hale gelir.\n- III. işlemde X tuzunun çözünmesinin endotermik mi ekzotermik mi olduğu bilinmediği için soğutma işlemi çözünürlüğü azaltıp çözeltiyi doygun yapabilir; bu nedenle kesinlikle uygulanamaz denemez.\nDoğru cevap: Yalnız I."
+  },
+  {
+    "id": "kim_08_ayd_039",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Kütlece %5'lik 200 gram tuzlu su çözeltisine 9 gram daha tuz eklendiğinde doygun hale gelmektedir.\n\nBuna göre, tuzun çözünürlüğü kaç g/100 cm³ sudur? (d(su) = 1 g/cm³)",
+    "gorsel": null,
+    "siklar": [
+      "5",
+      "7",
+      "9",
+      "10",
+      "11"
+    ],
+    "cevap": "10",
+    "aciklama": "Önce başlangıçtaki tuz ve su kütlelerini bulalım. 200 g çözeltinin kütlece %5'i tuz ise:\nTuz kütlesi = 200 × (5 / 100) = 10 g\nSu kütlesi = 200 - 10 = 190 g\nSuyun özkütlesi 1 g/cm³ olduğu için 190 g su = 190 cm³ su demektir. Çözeltiye 9 g daha tuz eklendiğinde doygun hale geldiğine göre, 190 cm³ su en fazla 10 + 9 = 19 g tuz çözebilmektedir. Orantı kurarsak:\n190 cm³ su 19 g tuz çözüyorsa\n100 cm³ su = (100 × 19) / 190 = 10 g tuz çözer.\nYani tuzun çözünürlüğü 10 g/100 cm³ sudur."
+  },
+  {
+    "id": "kim_08_ayd_040",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Oda koşullarında x gram şeker katısı ile y gram su karıştırılmaktadır.\n\nSabit sıcaklıkta şekerin tamamı suda çözündüğüne ve buharlaşma olmadığına göre;\nI. Çözeltinin hacmi şeker katısı ile suyun toplam hacminden küçüktür.\nII. Çözelti kütlesi (x + y) gramdır.\nIII. Şeker suda moleküler çözünmüştür.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "Çözünme olayındaki temel kuralları inceleyelim:\n- I. Çözeltilerde kütle korunur ancak hacim korunmaz. Şeker molekülleri su moleküllerinin arasındaki boşluklara yerleştiği için oluşan çözeltinin hacmi, şeker ve suyun başlangıçtaki hacimleri toplamından küçük olur. (Doğru)\n- II. Kütlenin korunumu gereği, x g şekerin tamamı y g suda buharlaşma olmadan çözündüğünde çözelti kütlesi (x + y) gram olur. (Doğru)\n- III. Şeker kovalent bağlı moleküler bir katıdır; suda çözünürken iyonlarına ayrışmaz, moleküler halde çözünür. (Doğru)\nBu nedenle üç yargı da doğrudur."
+  },
+  {
+    "id": "kim_08_ayd_041",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "500 mL'lik bir çözeltide kütlece %5 oranında şeker bulunmaktadır.\n\nŞeker kütlesi m gram olduğuna göre, çözeltinin özkütlesi m cinsinden kaç g/cm³'tür?",
+    "gorsel": null,
+    "siklar": [
+      "m",
+      "0,04 m",
+      "0,06 m",
+      "0,07 m",
+      "0,08 m"
+    ],
+    "cevap": "0,04 m",
+    "aciklama": "Kütlece %5'lik bir çözeltide şeker kütlesi, çözeltinin toplam kütlesinin %5'ine eşittir. Şeker kütlesi m gram ise çözeltinin toplam kütlesi:\nm(çözelti) × (5 / 100) = m → m(çözelti) = 20m gram olur.\nÇözeltinin hacmi 500 mL = 500 cm³'tür (1 mL = 1 cm³).\nÖzkütle d = kütle / hacim formülünden:\nd = 20m / 500 = 4m / 100 = 0,04 m g/cm³ bulunur."
+  },
+  {
+    "id": "kim_08_ayd_042",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Kütlece %50'lik bir tuzlu su çözeltisi ile %10'luk tuzlu su çözeltisi karıştırılıyor.\n\nSon karışımın kütlece %20'lik olabilmesi için başlangıçtaki çözeltilerin kütlelerinin oranı kaç olmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "1/2",
+      "3/2",
+      "1/3",
+      "5/3",
+      "6/5"
+    ],
+    "cevap": "1/3",
+    "aciklama": "İki farklı derişimdeki çözelti karıştırıldığında toplam çözünen madde kütlesi korunur: m₁·(%₁) + m₂·(%₂) = (m₁ + m₂)·(%son).\n%50'lik çözeltinin kütlesine m₁, %10'luk çözeltinin kütlesine m₂ diyelim:\nm₁·50 + m₂·10 = (m₁ + m₂)·20\n50m₁ + 10m₂ = 20m₁ + 20m₂\n30m₁ = 10m₂\nm₁ / m₂ = 10 / 30 = 1/3 bulunur."
+  },
+  {
+    "id": "kim_08_ayd_043",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "25 °C'de eşit derişimli iki farklı kapta şekerli su çözeltisi hazırlanıyor. 1. kapta bir miktar daha şeker çözülüyor, 2. kaba ise saf su ekleniyor.\n\nBuna göre;\nI. 1. kaptaki çözeltinin derişimi azalır.\nII. 2. kaptaki şeker miktarı değişmez.\nIII. 1. kaptaki çözeltinin kütlesi artarken, 2. kaptaki çözeltinin kütlesi değişmez.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "aciklama": "Derişim, birim çözücü veya çözeltideki çözünen madde oranıdır.\n- I. 1. kapta aynı çözeltide bir miktar daha şeker çözüldüğü için şeker oranı artar; yani çözeltinin derişimi artar, azalmaz. (Yanlış)\n- II. 2. kaba sadece saf su eklenmiştir; şeker eklenmediği veya çökme olmadığı için kaptaki çözünmüş şeker miktarı değişmez. (Doğru)\n- III. 1. kaba şeker, 2. kaba ise saf su eklendiği için her iki kaptaki çözelti kütlesi de artar; 2. kaptaki çözelti kütlesi sabit kalmaz. (Yanlış)\nDoğru cevap: Yalnız II."
+  },
+  {
+    "id": "kim_08_ayd_044",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Kütlece %40'lık 300 gram tuzlu su ile %20'lik bir miktar tuzlu su karıştırılıyor.\n\nKarışıma 100 gram daha saf su eklenince kütlece %25'lik bir çözelti elde edildiğine göre, %20'lik çözeltiden kaç gram kullanılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500"
+    ],
+    "cevap": "400",
+    "aciklama": "%20'lik çözeltinin kütlesine m gram diyelim. Saf suda tuz bulunmadığı için tuz oranı %0 alınır. Karışım formülünü uygularsak:\n300·40 + m·20 + 100·0 = (300 + m + 100)·25\n12000 + 20m = (400 + m)·25\n12000 + 20m = 10000 + 25m\n2000 = 5m → m = 400 gram bulunur."
+  },
+  {
+    "id": "kim_08_ayd_045",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Sudaki çözünürlükleri basınçtan etkilenen maddeler için;\nI. Suda ekzotermik çözünürler.\nII. Basınçları arttıkça çözünürlükleri azalır.\nIII. Sabit sıcaklıkta su kütlesi artırıldığında çözünürlükleri de artar.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız I",
+    "aciklama": "Katı ve sıvıların sudaki çözünürlüğü basınçtan pratik olarak etkilenmez; sudaki çözünürlükleri basınçtan etkilenen maddeler gazlardır.\n- I. Gazların tamamı suda ekzotermik (ısı vererek) çözünür. (Doğru)\n- II. Gazların üzerindeki basınç arttıkça sudaki çözünürlükleri artar, azalmaz. (Yanlış)\n- III. Çözünürlük (belirli sıcaklıkta 100 g suda çözünebilen en fazla madde miktarı) ayırt edici bir özelliktir; sabit sıcaklıkta su kütlesinin artırılması çözünen madde miktarını artırır ancak çözünürlüğü değiştirmez. (Yanlış)\nDoğru cevap: Yalnız I."
+  },
+  {
+    "id": "kim_08_ayd_046",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Sıcaklık arttıkça sudaki çözünürlüğü azalan bir madde ile ilgili olarak;\nI. Gazdır.\nII. Su miktarı arttıkça çözebileceği miktar azalır.\nIII. Çözünmesi kimyasal bir olaydır.\nyargılarından hangileri doğru olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Gazların sudaki çözünürlüğü ekzotermik (ısı veren) olduğu için sıcaklık arttıkça daima azalır; bu nedenle madde gaz olabilir (I doğru olabilir). Sabit sıcaklıkta su miktarı arttırılırsa çözünebilecek madde miktarı azalmaz, tam tersine artar (II yanlıştır). Bazı maddelerin (örneğin CO₂ veya SO₂ gibi gazların) suda çözünmesi kimyasal tepkime ile gerçekleşir ve sıcaklık arttıkça çözünürlükleri azalır (III doğru olabilir). Doğru cevap I ve III'tür."
+  },
+  {
+    "id": "kim_08_ayd_047",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Kütlece %30 X tuzu içeren bir çözeltinin 200 mL sinde 90 gram tuz bulunduğu bilinmektedir.\nBuna göre, çözeltinin yoğunluğu kaç g·mL⁻¹ dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,5",
+      "B) 0,75",
+      "C) 1",
+      "D) 1,25",
+      "E) 1,5"
+    ],
+    "cevap": "E) 1,5",
+    "aciklama": "Kütlece %30'luk çözelti demek, her 100 g çözeltide 30 g tuz bulunması demektir. Buna göre 90 g tuz içeren çözeltinin toplam kütlesi orantı ile bulunur: (90 × 100) / 30 = 300 g. Yoğunluk (d = m / V) formülünden çözeltinin yoğunluğu: 300 g / 200 mL = 1,5 g·mL⁻¹ olur."
+  },
+  {
+    "id": "kim_08_ayd_048",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Bir miktar su ve 50 gram X tuzunun karıştırılması ile 300 gram doymuş çözelti elde edilmektedir.\nBuna göre, 100 mL suda en fazla kaç gram X tuzu çözünebilir? (d(su) = 1 g·mL⁻¹)",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 15",
+      "C) 20",
+      "D) 25",
+      "E) 30"
+    ],
+    "cevap": "C) 20",
+    "aciklama": "300 g doymuş çözeltinin 50 g'ı X tuzu olduğuna göre çözeltideki su kütlesi 300 - 50 = 250 g'dır. Suyun yoğunluğu 1 g·mL⁻¹ olduğu için 100 mL su = 100 g sudur. 250 g su en fazla 50 g X tuzu çözebiliyorsa, 100 g (100 mL) su orantı ile en fazla (100 × 50) / 250 = 20 g X tuzu çözebilir."
+  },
+  {
+    "id": "kim_08_ayd_049",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Doygun bir tuz çözeltisine aşağıdaki işlemler ayrı ayrı uygulanmaktadır.\nI. Saf su ilave etmek\nII. Bir miktar katı tuz eklemek\nIII. Bir miktar doymamış tuz çözeltisi ilave etmek\nBu işlemler sırasında sıcaklık aynı kaldığına göre, çözelti derişimi nasıl değişir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I: Azalır, II: Artar, III: Azalır",
+      "B) I: Azalır, II: Değişmez, III: Azalır",
+      "C) I: Değişmez, II: Artar, III: Azalır",
+      "D) I: Değişmez, II: Artar, III: Değişmez",
+      "E) I: Artar, II: Değişmez, III: Değişmez"
+    ],
+    "cevap": "B) I: Azalır, II: Değişmez, III: Azalır",
+    "aciklama": "Doygun bir tuz çözeltisine;\nI. Saf su eklenirse çözünen tuz miktarı sabit kalırken su miktarı arttığı için derişim azalır.\nII. Sabit sıcaklıkta katı tuz eklenirse çözelti zaten doygun olduğundan eklenen katı çözünmeden dibe çöker; çözeltinin derişimi değişmez.\nIII. Doymamış (daha seyreltik) bir tuz çözeltisi eklenirse oluşan karışım doygunluk sınırının altında kalacağı için derişim azalır."
+  },
+  {
+    "id": "kim_08_ayd_050",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "X tuzunun %40 lık çözeltisinden eşit kütleli iki farklı örnek alınıyor. Örneklerden birisi ısıtılırken, diğeri soğutuluyor.\nBuna göre, bu iki çözeltinin son durumları için;\nI. Kütlece yüzde derişimleri\nII. Hacimleri\nIII. İçerdikleri tuz miktarları\nniceliklerinden hangilerinin her iki çözelti için de eşit olup olmadığı kesin değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "X tuzunun çözünürlüğünün sıcaklıkla nasıl değiştiği (endotermik mi ekzotermik mi olduğu), çözeltilerin başlangıçta doygun olup olmadığı ve ısıtma sırasında su buharlaşması gerçekleşip gerçekleşmediği verilmemiştir. Isıtma ve soğutma sonucunda buharlaşma veya tuz çökmesi meydana gelebileceğinden her iki çözeltinin kütlece yüzde derişimleri, sıcaklık değişimi ve olası kütle/faz değişimleri nedeniyle hacimleri ve çözeltideki tuz miktarlarının eşit olup olmadığı kesin değildir."
+  },
+  {
+    "id": "kim_08_ayd_051",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Kütlece %20 lik m gram şeker çözeltisine 50 gram daha su eklendikten sonra oluşan çözeltinin kütlece yüzdesi m cinsinden kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20m / (m + 50)",
+      "B) m / (m + 50)",
+      "C) (20m + 50) / (m + 50)",
+      "D) (m + 50) / m",
+      "E) (10m + 50) / m"
+    ],
+    "cevap": "A) 20m / (m + 50)",
+    "aciklama": "Başlangıçtaki m gram çözeltinin %20'si şeker olduğundan çözünen şeker kütlesi m × (20 / 100) = 0,2m gramdır. Çözeltiye 50 gram saf su eklendiğinde şeker kütlesi değişmez (0,2m g), ancak toplam çözelti kütlesi (m + 50) gram olur. Yeni kütlece yüzde derişim = (çözünen kütlesi / toplam çözelti kütlesi) × 100 = (0,2m / (m + 50)) × 100 = 20m / (m + 50) olarak bulunur."
+  },
+  {
+    "id": "kim_08_ayd_052",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Kütlece %25 lik bir miktar şekerli su çözeltisine su eklenerek kütlece %5 lik 400 gram şekerli su çözeltisi elde ediliyor.\nBuna göre, başlangıçtaki %25 lik çözelti kaç gramdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 100",
+      "B) 80",
+      "C) 60",
+      "D) 40",
+      "E) 20"
+    ],
+    "cevap": "B) 80",
+    "aciklama": "Son durumda elde edilen 400 gram %5'lik çözeltide bulunan şeker miktarı 400 × (5 / 100) = 20 gramdır. Çözeltiye yalnızca saf su eklendiği için başlangıçtaki %25'lik çözeltide de 20 gram şeker vardır. Başlangıç kütlesine m dersek: m × (25 / 100) = 20 denkleminden m = (20 × 100) / 25 = 80 gram bulunur."
+  },
+  {
+    "id": "kim_08_ayd_053",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "25°C de 30 gram X katısı kullanılarak 0,2 litrelik sulu çözelti elde ediliyor.\nÇözeltinin özkütlesi 1,5 g/mL olduğuna göre, çözelti kütlece yüzde kaçlıktır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 10",
+      "C) 15",
+      "D) 20",
+      "E) 25"
+    ],
+    "cevap": "B) 10",
+    "aciklama": "Öncelikle çözelti hacmini mililitreye çevirelim: 0,2 L = 200 mL. Çözeltinin kütlesi m = d × V formülüyle 1,5 g/mL × 200 mL = 300 gram bulunur. Bu 300 gramlık çözeltide 30 gram X katısı çözünmüş olduğuna göre kütlece yüzde derişim = (30 / 300) × 100 = %10 olur."
+  },
+  {
+    "id": "kim_08_ayd_054",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "800 gramlık bir çözeltide 120 gram şeker çözündüğü bilinmektedir.\nÇözeltinin özkütlesi 1,6 g/mL olduğuna göre, kütle/hacim yüzdesi kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 8",
+      "C) 12",
+      "D) 18",
+      "E) 24"
+    ],
+    "cevap": "E) 24",
+    "aciklama": "Kütle/hacim yüzdesi, 100 mL çözeltide çözünmüş maddenin gram cinsinden kütlesidir. Özkütlesi 1,6 g/mL olan 800 gram çözeltinin hacmi V = m / d = 800 / 1,6 = 500 mL'dir. 500 mL çözeltide 120 gram şeker çözündüğüne göre kütle/hacim yüzdesi = (120 / 500) × 100 = 24 olarak bulunur."
+  },
+  {
+    "id": "kim_08_ayd_055",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Kütle/hacim derişimi %8 olan bir çözelti hazırlamak için, özkütlesi 1,2 g/mL olan bir sıvının 600 gramı ile kaç gram X katısı karıştırılmalıdır? (Karışım sonucunda hacim değişimi ihmal edilecektir.)",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 20",
+      "C) 40",
+      "D) 80",
+      "E) 160"
+    ],
+    "cevap": "C) 40",
+    "aciklama": "Özkütlesi 1,2 g/mL olan sıvının 600 gramının hacmi V = m / d = 600 / 1,2 = 500 mL'dir. Hacim değişimi ihmal edildiğinden oluşacak çözeltinin toplam hacmi 500 mL olur. Kütle/hacim derişiminin %8 olması demek, 100 mL çözeltide 8 g X katısı bulunması demektir. Buna göre 500 mL çözeltide (500 × 8) / 100 = 40 gram X katısı karıştırılmalıdır."
+  },
+  {
+    "id": "kim_08_ayd_056",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Kütlece %10 tuz içeren bir çözeltinin özkütlesi 1,1 g/mL olduğuna göre, kaç mililitre çözeltide 44 gram tuz bulunur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 100",
+      "B) 300",
+      "C) 400",
+      "D) 600",
+      "E) 800"
+    ],
+    "cevap": "C) 400",
+    "aciklama": "Çözeltinin %10'u tuz olduğuna göre 44 gram tuz içeren çözeltinin toplam kütlesi (44 × 100) / 10 = 440 gramdır. Özkütlesi 1,1 g/mL olan bu çözeltinin hacmi V = m / d = 440 / 1,1 = 400 mL olarak hesaplanır."
+  },
+  {
+    "id": "kim_08_ayd_057",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Zor",
+    "soru": "Kütle/hacim derişimi %20 olan şekerli su çözeltisinde 60 gram şeker bulunmaktadır.\n\nBuna göre, çözeltinin hacmi kaç mililitredir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 300",
+      "B) 400",
+      "C) 500",
+      "D) 600",
+      "E) 800"
+    ],
+    "cevap": "A) 300",
+    "aciklama": "Kütle/hacim yüzde derişimi, 100 mL çözeltide çözünen maddenin gram cinsinden kütlesini gösterir ve şu formülle hesaplanır: %(m/V) = (çözünen kütlesi (g) / çözelti hacmi (mL)) × 100. Verilenleri yerine yazalım: 20 = (60 / V) × 100. Buradan V = (60 × 100) / 20 = 300 mL bulunur."
+  },
+  {
+    "id": "kim_08_ayd_058",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Zor",
+    "soru": "Hacimce %45 alkol içeren bir çözeltiye 100 mL su ve 250 mL alkol eklenince oluşan çözelti hacimce %50 lik oluyor.\n\nBuna göre, başlangıçtaki çözelti kaç mililitredir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 500",
+      "B) 750",
+      "C) 1000",
+      "D) 1250",
+      "E) 1500"
+    ],
+    "cevap": "E) 1500",
+    "aciklama": "Başlangıçtaki çözeltinin hacmine V mL diyelim. Bu çözeltide başlangıçta V × 45 / 100 = 0,45V mL alkol vardır. Çözeltiye 100 mL su ve 250 mL alkol eklendiğinde yeni alkol hacmi (0,45V + 250) mL, toplam çözelti hacmi ise (V + 100 + 250) = (V + 350) mL olur. Son çözelti hacimce %50'lik olduğu için: (0,45V + 250) / (V + 350) = 50 / 100 = 0,50. İçler dışlar çarpımı yaparsak 0,45V + 250 = 0,50V + 175 elde edilir. Buradan 0,05V = 75 ve V = 1500 mL bulunur."
+  },
+  {
+    "id": "kim_08_ayd_059",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Zor",
+    "soru": "Hacimce %40 oranında alkol içeren bir çözeltiye 30 mL daha alkol katıldığında yeni oran %50 olmaktadır.\n\nBuna göre, başlangıçtaki çözeltide kaç mL alkol bulunur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 30",
+      "B) 40",
+      "C) 50",
+      "D) 60",
+      "E) 80"
+    ],
+    "cevap": "D) 60",
+    "aciklama": "Başlangıçtaki çözeltinin hacmine V mL diyelim; içindeki alkol hacmi 0,40V mL olur. Çözeltiye 30 mL daha alkol eklendiğinde hem alkol hacmi hem de toplam çözelti hacmi 30 mL artar. Yeni oran %50 olduğundan: (0,40V + 30) / (V + 30) = 50 / 100 = 0,50. Buradan 0,40V + 30 = 0,50V + 15 bulunur; yani 0,10V = 15 ve V = 150 mL'dir. Soruda başlangıçtaki çözeltide bulunan alkol miktarı istendiği için 150 × 40 / 100 = 60 mL alkol bulunur."
+  },
+  {
+    "id": "kim_08_ayd_060",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Zor",
+    "soru": "245 gram benzin ile 350 mL solvent maddesi karıştırılıyor.\n\nBuna göre, oluşan yeni karışımın hacimce benzin yüzdesi kaçtır? (d(benzin) = 0,7 g/mL)\n(Maddeler karıştırıldığında hacim kaybı olmamaktadır.)",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 20",
+      "C) 30",
+      "D) 40",
+      "E) 50"
+    ],
+    "cevap": "E) 50",
+    "aciklama": "Hacimce yüzde derişimi bulmak için önce benzinin hacmini d = m / V formülüyle hesaplamalıyız: V(benzin) = 245 g / 0,7 g/mL = 350 mL. Karışımda hacim kaybı olmadığı için toplam hacim = 350 mL benzin + 350 mL solvent = 700 mL olur. Hacimce benzin yüzdesi = (350 / 700) × 100 = %50 bulunur."
+  },
+  {
+    "id": "kim_08_ayd_061",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Zor",
+    "soru": "Hacimce %80 oranında etil alkol içeren 200 mililitrelik tamamen dolu şişede satılan kolonya örneğinin içinde 42 gram su ve esans bulunmaktadır.\n\nBuna göre, kolonyanın özkütlesi kaç g/cm³ tür?\n(Etil alkolün özkütlesini 0,8 g/cm³ alınız.)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,85",
+      "B) 0,95",
+      "C) 1",
+      "D) 1,15",
+      "E) 1,25"
+    ],
+    "cevap": "A) 0,85",
+    "aciklama": "Kolonyanın toplam hacmi 200 mL (200 cm³) ve bunun %80'i etil alkoldür: V(alkol) = 200 × 80 / 100 = 160 cm³. Etil alkolün kütlesini m = d × V ile bulalım: m(alkol) = 0,8 g/cm³ × 160 cm³ = 128 gram. Şişede ayrıca 42 gram su ve esans olduğuna göre kolonyanın toplam kütlesi = 128 + 42 = 170 gramdır. Kolonyanın özkütlesi d = 170 g / 200 cm³ = 0,85 g/cm³ olur."
+  },
+  {
+    "id": "kim_08_ayd_062",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Zor",
+    "soru": "Kütlece %40 lık 200 gram şeker çözeltisi ile kütlece %20 lik 300 gram şeker çözeltisi karıştırılıyor.\nOluşan çözeltiyi kütlece %25 lik yapmak için;\nI. 20 gram su eklenmeli\nII. 20 gram şeker eklenmeli\nIII. 120 gram su ve 20 gram şeker eklenmeli\nIV. 30 gram şeker eklenmeli\nV. 30 gram su eklenmeli\nişlemlerinden hangisi uygulanmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I",
+      "B) II",
+      "C) III",
+      "D) IV",
+      "E) V"
+    ],
+    "cevap": "C) III",
+    "aciklama": "İlk çözeltideki şeker = 200 × 40 / 100 = 80 g, ikinci çözeltideki şeker = 300 × 20 / 100 = 60 g'dır. İkisi karıştırıldığında toplam şeker = 80 + 60 = 140 g, toplam çözelti kütlesi = 200 + 300 = 500 g olur (şu an %28'liktir). III. işlem uygulanıp 120 g su ve 20 g şeker eklenirse yeni şeker kütlesi 140 + 20 = 160 g, yeni toplam çözelti kütlesi 500 + 120 + 20 = 640 g olur. Son derişim = (160 / 640) × 100 = %25 elde edilir. Diğer işlemler %25 değerini vermez."
+  },
+  {
+    "id": "kim_08_ayd_063",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Zor",
+    "soru": "Kütlece %15 lik 200 gram tuzlu çözeltisine 50 gram su ve bir miktar daha tuz eklenmektedir.\n\nYeni oluşan çözelti kütlece %50 lik olduğuna göre, eklenen tuz kaç gramdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 60",
+      "B) 110",
+      "C) 130",
+      "D) 170",
+      "E) 190"
+    ],
+    "cevap": "E) 190",
+    "aciklama": "Başlangıçtaki 200 g çözeltinin %15'i tuzdur: m(tuz) = 200 × 15 / 100 = 30 g. Çözeltiye 50 g su ve x g tuz eklendiğinde yeni tuz kütlesi (30 + x) g, toplam çözelti kütlesi ise (200 + 50 + x) = (250 + x) g olur. Son çözelti kütlece %50'lik olduğu için: (30 + x) / (250 + x) = 50 / 100 = 0,50. Buradan 30 + x = 125 + 0,50x elde edilir; 0,50x = 95 ve x = 190 gram bulunur."
+  }
+]

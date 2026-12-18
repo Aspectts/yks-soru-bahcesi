@@ -1,0 +1,2926 @@
+[
+  {
+    "id": "kim_06_orb_001",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "C(k) + O₂(g) → CO₂(g)\n\nYukarıdaki yanma tepkimesinde 4,8 gram C(k) ve X gram O₂(g) tepkimeye girerek 17,6 gram CO₂(g) oluşturmaktadır.\n\nYukarıdaki yanma tepkimesinde karbonun tamamını yakmak için kullanılan oksijen gazı kaç gramdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12,8",
+      "B) 108",
+      "C) 86",
+      "D) 54",
+      "E) 44"
+    ],
+    "cevap": "A) 12,8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kütlenin Korunumu Kanunu'na göre bir kimyasal tepkimede giren maddelerin kütleleri toplamı, oluşan ürünlerin kütleleri toplamına eşittir.\n2) Tepkimeye göre: m(C) + m(O₂) = m(CO₂)\n3) Değerleri yerine yazalım: 4,8 + X = 17,6\n4) X = 17,6 - 4,8 = 12,8 gram oksijen gazı kullanılmıştır."
+  },
+  {
+    "id": "kim_06_orb_002",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + 8H₂O + 5Cl₂\n\nYukarıdaki denklemde tepkimeye giren ve oluşan maddelerin miktarları gram cinsinden sırasıyla 3,16 g KMnO₄, 5,84 g HCl, 1,49 g KCl, 2,52 g MnCl₂, ? g H₂O ve 3,55 g Cl₂ olarak verilmiştir.\n\nTepkime sırasında oluşan ve miktarı belirtilmemiş olan H₂O'nun kütlesi kaç gramdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1,02",
+      "B) 1,44",
+      "C) 2,64",
+      "D) 3,88",
+      "E) 4,12"
+    ],
+    "cevap": "B) 1,44",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kütlenin Korunumu Kanunu'na göre girenlerin toplam kütlesi ürünlerin toplam kütlesine eşittir.\n2) Girenlerin toplam kütlesi = 3,16 + 5,84 = 9,00 gramdır.\n3) Ürünlerin toplam kütlesi = 1,49 + 2,52 + m(H₂O) + 3,55 = 7,56 + m(H₂O) gramdır.\n4) Kütleleri eşitleyelim: 9,00 = 7,56 + m(H₂O) → m(H₂O) = 9,00 - 7,56 = 1,44 gram bulunur."
+  },
+  {
+    "id": "kim_06_orb_003",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "Kimyasal tepkimelerde toplam kütle her zaman korunur. Bu \"Kütlenin Korunumu Kanunu\" olarak bilinir.\n\nYukarıda açıklaması verilen kimyanın temel kanununu ortaya koyan bilim insanı aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Lavoisier",
+      "B) Dalton",
+      "C) Boyle",
+      "D) Proust",
+      "E) Avogadro"
+    ],
+    "cevap": "A) Lavoisier",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kimyanın temel kanunlarından ilki olan Kütlenin Korunumu Kanunu, 18. yüzyılda Fransız kimyacı Antoine Lavoisier tarafından kapalı kaplarda yaptığı yanma deneyleri sonucunda ortaya konulmuştur.\n2) Diğer seçeneklerdeki Proust Sabit Oranlar Kanunu'nu, Dalton Katlı Oranlar Kanunu'nu ve atom kuramını, Avogadro ise Avogadro Hipotezi'ni ortaya koymuştur."
+  },
+  {
+    "id": "kim_06_orb_004",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "9,6 gram Mg şerit açık havada yakıldığında 8,0 gram MgO katısı oluşurken 4,8 gram Mg yanmadan kalıyor.\n\nBuna göre yanma sırasında kaç gram O₂ gazı kullanılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2,4",
+      "B) 3,2",
+      "C) 6,4",
+      "D) 7,6",
+      "E) 8,4"
+    ],
+    "cevap": "B) 3,2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Öncelikle tepkimede gerçekte ne kadar Mg harcandığını bulalım: Başlangıçtaki 9,6 gram Mg'nin 4,8 gramı artmıştır.\n2) Harcanan Mg kütlesi = 9,6 - 4,8 = 4,8 gramdır.\n3) Kütlenin Korunumu Kanunu'na göre harcanan Mg ile harcanan O₂ kütlelerinin toplamı, oluşan MgO kütlesine eşittir.\n4) 4,8 + m(O₂) = 8,0 → m(O₂) = 8,0 - 4,8 = 3,2 gram O₂ gazı kullanılmıştır."
+  },
+  {
+    "id": "kim_06_orb_005",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "13,8 gram X maddesi ile 24,4 gram Y maddesi hiçbir madde artmayacak şekilde kimyasal tepkimeye girdiğinde 12,0 gram Z ve bir miktar da T maddesi oluşuyor.\n\nBuna göre tepkime sonucunda oluşan T maddesi kaç gramdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 26,2",
+      "B) 21,4",
+      "C) 19,6",
+      "D) 13,2",
+      "E) 9,0"
+    ],
+    "cevap": "A) 26,2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tepkimede artan madde olmadığı için giren X ve Y maddelerinin tamamı ürüne dönüşmüştür.\n2) Kütlenin Korunumu Kanunu'na göre: m(X) + m(Y) = m(Z) + m(T)\n3) 13,8 + 24,4 = 12,0 + m(T)\n4) 38,2 = 12,0 + m(T) → m(T) = 38,2 - 12,0 = 26,2 gram T maddesi oluşmuştur."
+  },
+  {
+    "id": "kim_06_orb_006",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g)\n\nYukarıda metan gazının yanma tepkimesinde yer alan maddelerin kütleleri sırasıyla 8 g CH₄, 32 g O₂, x g CO₂ ve 18 g H₂O olarak verilmiştir.\n\nBuna göre;\nI. Oluşan CO₂ gazı 22 gramdır.\nII. Tepkime, kütlenin korunumu yasasına uygun olarak gerçekleşmiştir.\nIII. Tepkimede yer alan tüm maddeler moleküler yapıdadır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kütlenin Korunumu Kanunu'na göre: 8 + 32 = x + 18 → 40 = x + 18 → x = 22 g CO₂ oluşmuştur (I. yargı doğrudur).\n2) Girenlerin toplam kütlesi (40 g) ürünlerin toplam kütlesine (40 g) eşit olduğu için tepkime kütlenin korunumu yasasına uygundur (II. yargı doğrudur).\n3) CH₄, O₂, CO₂ ve H₂O maddelerinin tamamı ametal atomlarından oluşan kovalent bağlı türler olduğu için moleküler yapıdadır (III. yargı doğrudur). Dolayısıyla üç yargı da doğrudur."
+  },
+  {
+    "id": "kim_06_orb_007",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g)\n\nYukarıdaki tepkimede girenlerin ve ürünlerin kütleleri sırasıyla x g CH₄, 12,8 g O₂, 8,8 g CO₂ ve y g H₂O olarak verilmiştir.\n\nBuna göre H₂O ile CH₄ kütleleri arasındaki fark (y–x) kaç gramdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2,0",
+      "B) 2,4",
+      "C) 4,0",
+      "D) 4,4",
+      "E) 8,8"
+    ],
+    "cevap": "C) 4,0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kütlenin Korunumu Kanunu'na göre tepkimeye girenlerin toplam kütlesi, oluşan ürünlerin toplam kütlesine eşittir.\n2) x + 12,8 = 8,8 + y\n3) Bizden (y - x) istendiği için x'i sağ tarafa, 8,8'i sol tarafa alalım: 12,8 - 8,8 = y - x\n4) y - x = 4,0 gram olarak bulunur."
+  },
+  {
+    "id": "kim_06_orb_008",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "N₂(g) + 3H₂(g) → 2NH₃(g)\n\nTepkimesinde NH₃ oluşurken 14 g N₂ ve 12 g H₂ tepkimeye sokuluyor.\n\nBu tepkime sonunda 9 g H₂ arttığına göre oluşan NH₃ kaç gramdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 17",
+      "B) 19",
+      "C) 21",
+      "D) 23",
+      "E) 26"
+    ],
+    "cevap": "A) 17",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tepkimeye 12 g H₂ sokulmuş ve sonunda 9 g H₂ artmıştır. Bu durumda tepkimede harcanan H₂ kütlesi = 12 - 9 = 3 gramdır.\n2) H₂ arttığına göre diğer tepken olan N₂'nin tamamı (14 g) harcanmıştır.\n3) Kütlenin Korunumu Kanunu'na göre oluşan NH₃ kütlesi, harcanan N₂ ve H₂ kütlelerinin toplamına eşittir: 14 + 3 = 17 gram NH₃ oluşur."
+  },
+  {
+    "id": "kim_06_orb_009",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "4NH₃(g) + 5O₂(g) → 4NO(g) + 6H₂O(g)\n\nDenklemine göre 40 g NH₃ ile 40 g O₂'nin tepkimesinde girenlerden biri tükendiğinde toplam 57 g ürün oluşuyor.\n\nBuna göre tepkimeye giren maddelerden kaç gram artar?",
+    "gorsel": null,
+    "siklar": [
+      "A) 27",
+      "B) 23",
+      "C) 21",
+      "D) 13",
+      "E) 9"
+    ],
+    "cevap": "B) 23",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kütlenin Korunumu Kanunu'na göre başlangıçtaki toplam kütle, tepkime sonundaki toplam kütleye (oluşan ürünler + artan madde) eşittir.\n2) Başlangıçta tepkimeye sokulan maddelerin toplam kütlesi = 40 + 40 = 80 gramdır.\n3) Tepkime sonunda 57 gram ürün oluştuğuna göre, harcanan madde miktarı da 57 gramdır.\n4) Artan madde miktarı = 80 - 57 = 23 gram bulunur."
+  },
+  {
+    "id": "kim_06_orb_010",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "HgO bileşiğinde elementlerin kütlece birleşme oranı m(Hg)/m(O) = 25/2 tir.\nBuna göre, HgO oluşturmak üzere 10 gram oksijen ile birleşen cıva elementi kaç gramdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 75",
+      "B) 100",
+      "C) 125",
+      "D) 150",
+      "E) 175"
+    ],
+    "cevap": "C) 125",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sabit Oranlar Yasası'na göre HgO bileşiğinde her 2 gram oksijen (O) ile 25 gram cıva (Hg) birleşir.\n2) Tepkimede 10 gram oksijen kullanıldığına göre oksijen kütlesi 10 / 2 = 5 katına çıkmıştır.\n3) Oranın korunması için birleşen cıva kütlesi de 5 katına çıkar: 25 × 5 = 125 gram cıva birleşir."
+  },
+  {
+    "id": "kim_06_orb_011",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "X ve Y elementlerinin oluşturduğu bir bileşikte X'in kütlesinin, Y'nin kütlesine oranı 3/4 tür.\nBuna göre, 56 gram bileşik elde etmek için kullanılması gereken X ve Y kütleleri kaçar gramdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) X: 32, Y: 24",
+      "B) X: 24, Y: 32",
+      "C) X: 40, Y: 16",
+      "D) X: 16, Y: 40",
+      "E) X: 36, Y: 20"
+    ],
+    "cevap": "B) X: 24, Y: 32",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kütlece birleşme oranı m(X)/m(Y) = 3/4 olduğundan, 3k gram X ile 4k gram Y birleşerek toplam 3k + 4k = 7k gram bileşik oluşturur.\n2) İstenen bileşik kütlesi 56 gram olduğu için 7k = 56 denkleminden k = 8 bulunur.\n3) Kullanılması gereken X = 3 × 8 = 24 gram, Y = 4 × 8 = 32 gramdır."
+  },
+  {
+    "id": "kim_06_orb_012",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "FeO bileşiğinde elementlerin kütlece birleşme oranı m(Fe)/m(O) = 7/2 dir.\nBuna göre, 21'er gram demir ve oksijen kullanarak en fazla kaç gram FeO elde edilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 21",
+      "B) 24",
+      "C) 27",
+      "D) 30",
+      "E) 42"
+    ],
+    "cevap": "C) 27",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Orana göre her 7 gram Fe ile 2 gram O birleşerek 7 + 2 = 9 gram FeO bileşiği oluşturur.\n2) Başlangıçta 21 g Fe ve 21 g O vardır. 21 g Fe'nin tamamı (7 × 3) harcanırsa 2 × 3 = 6 g O gerekir; elimizdeki 21 g O bu miktar için yeterlidir (15 g O artar).\n3) Toplam oluşan FeO kütlesi 21 + 6 = 27 gramdır."
+  },
+  {
+    "id": "kim_06_orb_013",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "CS₂ bileşiğinde elementlerin kütlece birleşme oranı m(C)/m(S) = 3/16 dır.\nBuna göre, elementlerden 64'er gram alınıp CS₂ oluşturulduğunda artan maddenin kütlesi ve türü aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12 gram karbon",
+      "B) 12 gram kükürt",
+      "C) 16 gram karbon",
+      "D) 52 gram karbon",
+      "E) 52 gram kükürt"
+    ],
+    "cevap": "D) 52 gram karbon",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) CS₂ bileşiğinde her 3 gram karbon (C) ile 16 gram kükürt (S) birleşir.\n2) İki elementten de 64'er gram alındığında kütlesi büyük oranda harcanan S önce biter: 64 g S (16 × 4) tamamen harcandığında 3 × 4 = 12 g C harcanır.\n3) Başlangıçtaki 64 g karbondan 64 - 12 = 52 gram karbon artar."
+  },
+  {
+    "id": "kim_06_orb_014",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "16 gram kükürt ve 24 gram oksijen elementinin tamamen birleşmesiyle kükürt trioksit (SO₃) bileşiği oluşur.\nBuna göre, SO₃ bileşiğindeki elementlerin kütlece birleşme oranı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/2",
+      "B) 1/3",
+      "C) 2/3",
+      "D) 3/4",
+      "E) 3/5"
+    ],
+    "cevap": "C) 2/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir bileşikteki elementlerin kütlece birleşme oranı, artansız tepkimeye giren kütlelerin birbirine oranıdır.\n2) SO₃ oluşurken 16 g kükürt (S) ile 24 g oksijen (O) tamamen birleştiği için m(S)/m(O) = 16/24 olur.\n3) Pay ve paydayı 8 ile sadeleştirirsek kütlece birleşme oranı 2/3 olarak bulunur."
+  },
+  {
+    "id": "kim_06_orb_015",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "X₂Y bileşiğinin kütlece 3/8'i X'tir.\nBuna göre, X₂Y bileşiğiyle ilgili;\nI. 9 gram X ile 15 gram Y elementi birleşir.\nII. 16 gram X₂Y bileşiğinde 6 gram X bulunur.\nIII. X₂Y bileşiğinin kütlece %37,5'i Y elementidir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bileşiğin 3/8'i X ise 5/8'i Y'dir; yani her 8 gram bileşikte 3 g X ve 5 g Y bulunur (m(X)/m(Y) = 3/5).\n2) I. öncül: Oranın 3 katı alınırsa 3 × 3 = 9 g X ile 5 × 3 = 15 g Y birleşir (Doğru).\n3) II. öncül: 16 gram bileşikte (8'in 2 katı) 3 × 2 = 6 g X vardır (Doğru).\n4) III. öncül: %37,5 olan X'tir (3/8 = %37,5); Y ise 5/8 = %62,5'tir (Yanlış). Doğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_06_orb_016",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "MgO bileşiğinin kütlece %40'ı oksijen elementidir.\n24 gram magnezyum ve 24 gram oksijen ile başlatılan tepkime tamamlandığında;\nI. En çok 48 gram MgO bileşiği oluşur.\nII. 8 gram oksijen elementi artar.\nIII. Tepkime ortamına bir miktar daha Mg eklenirse daha fazla MgO elde edilebilir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) MgO'nun %40'ı O ise %60'ı Mg'dir; kütlece birleşme oranı m(Mg)/m(O) = 60/40 = 3/2 olur.\n2) 24 g Mg'nin tamamı (3 × 8) harcandığında 2 × 8 = 16 g O gerekir. Toplam 24 + 16 = 40 g MgO oluşur; bu yüzden I. öncül yanlıştır.\n3) Başlangıçtaki 24 g oksijenden 24 - 16 = 8 g oksijen artar (II. öncül doğru).\n4) Ortamda artan oksijen bulunduğu için bir miktar daha Mg eklenirse artan oksijenle tepkimeye girip daha fazla MgO oluşturabilir (III. öncül doğru)."
+  },
+  {
+    "id": "kim_06_orb_017",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "Al₂S₃ bileşiğinde Al ve S elementlerinin kütlece birleşme oranı m(Al)/m(S) = 9/16'dır.\nBuna göre, eşit kütlelerde Al ve S alınarak 100 gram Al₂S₃ bileşiği oluşturulurken hangi elementten kaç gram artar?",
+    "gorsel": null,
+    "siklar": [
+      "A) 14 g Al",
+      "B) 28 g Al",
+      "C) 14 g S",
+      "D) 28 g S",
+      "E) 36 g S"
+    ],
+    "cevap": "B) 28 g Al",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her 9 g Al ile 16 g S birleşerek 9 + 16 = 25 g Al₂S₃ bileşiği oluşturur.\n2) 100 gram bileşik (25 × 4) elde etmek için 9 × 4 = 36 g Al ve 16 × 4 = 64 g S harcanmalıdır.\n3) Elementler eşit kütlede alındığına göre S'nin yetebilmesi için her ikisinden de 64'er gram alınmalıdır. Bu durumda 64 - 36 = 28 g Al artar."
+  },
+  {
+    "id": "kim_06_orb_018",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "\"1 gram Hidrojen ile 16 gram Kükürtün tam olarak birleşmesi sonucu 17 gram H₂S bileşiği elde edilir.\" ifadesinden,\nI. Kütlenin korunumu\nII. Sabit oranlar\nIII. Katlı oranlar\nkanunlarından hangilerine ulaşılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kütlenin Korunumu Kanunu: Tepkimeye giren 1 g H ile 16 g S'nin kütleleri toplamı (1 + 16 = 17 g), oluşan H₂S bileşiğinin kütlesine (17 g) eşittir. Bu nedenle I. yargıya ulaşılır.\n2) Sabit Oranlar Kanunu: H₂S bileşiğinde hidrojen ve kükürt elementlerinin belirli bir kütle oranıyla (1/16) birleştiği görülmektedir. Bu nedenle II. yargıya ulaşılır.\n3) Katlı Oranlar Kanunu: Aynı iki elementin oluşturduğu en az iki farklı bileşik gerekir. Burada tek bileşik (H₂S) verildiği için III. yargıya ulaşılamaz."
+  },
+  {
+    "id": "kim_06_orb_019",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "X₂Y bileşiğinde X elementinin kütlesinin Y elementinin kütlesine oranı 2/5'tir.\nBuna göre, eşit kütlede X ve Y alınarak 35 gram X₂Y elde edilirken hangi elementten kaç gram artar?",
+    "gorsel": null,
+    "siklar": [
+      "A) 15 gram X",
+      "B) 15 gram Y",
+      "C) 20 gram X",
+      "D) 20 gram Y",
+      "E) 14 gram Y"
+    ],
+    "cevap": "A) 15 gram X",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kütlece birleşme oranı X / Y = 2 / 5 olduğundan, her 2k gram X ile 5k gram Y birleşerek toplam 7k gram bileşik oluşturur.\n2) 35 gram bileşik oluşması için 7k = 35 → k = 5 olmalıdır. Yani tepkimede 2×5 = 10 gram X ve 5×5 = 25 gram Y harcanır.\n3) Başlangıçta eşit kütlede alındığı için harcanan büyük miktara göre her ikisinden de en az 25'er gram alınmalıdır (Y tamamen tükenir).\n4) Başlangıçta 25 gram X alınıp 10 gramı harcandığına göre 25 - 10 = 15 gram X artar."
+  },
+  {
+    "id": "kim_06_orb_020",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "CuO bileşiğinde elementlerin kütlece birleşme oranı Cu / O = 4'tür. Eşit kütlede Cu ve O alınarak gerçekleştirilen tepkimede CuO bileşiği elde edilirken 4,8 gram madde artıyor.\nBuna göre başlangıçta alınan karışımın kütlesi kaç gramdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12,8",
+      "B) 16,4",
+      "C) 20,0",
+      "D) 24,0",
+      "E) 25,6"
+    ],
+    "cevap": "A) 12,8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kütlece birleşme oranı Cu / O = 4/1 olduğu için 4k gram Cu ile 1k gram O tepkimeye girer.\n2) Eşit kütlede başlandığında her iki elementten de 4k gram alınır (toplam başlangıç kütlesi 4k + 4k = 8k gram).\n3) 4k gram Cu tamamen tükenirken O'dan 1k gram harcanır; dolayısıyla 4k - 1k = 3k gram O artar.\n4) Artan kütle 3k = 4,8 gram ise k = 1,6 gram olur. Başlangıç karışımı 8k = 8 × 1,6 = 12,8 gramdır."
+  },
+  {
+    "id": "kim_06_orb_021",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "8 g X ile 18 g Y'nin kapalı kapta gerçekleşen tepkimesinde en fazla 10 g XY bileşiği elde ediliyor.\nBuna göre;\nI. 16 g X artmıştır.\nII. 16 g Y artmıştır.\nIII. Tepkimeden sonra ortamda iki farklı türde madde vardır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) En fazla 10 g bileşik oluşabildiğine göre 18 g Y'nin tamamı tepkimeye girmiş olamaz; demek ki 8 g X tamamen tükenmiştir.\n2) Kütlenin korunumuna göre 8 g X ile tepkimeye giren Y kütlesi = 10 - 8 = 2 g'dır.\n3) Başlangıçtaki 18 g Y'nin 2 g'ı harcanınca 18 - 2 = 16 g Y artar (I yanlış, II doğru).\n4) Tepkime sonunda kapta oluşan XY bileşiği ve artan Y elementi olmak üzere iki farklı türde madde bulunur (III doğru)."
+  },
+  {
+    "id": "kim_06_orb_022",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "Cu, S ve O elementlerinden oluşan bir bileşik analiz edildiğinde,\n• Kütlece %40 Cu içeriyor.\n• O'nun kütlesi S'nin kütlesinin 2 katıdır.\nbilgilerine ulaşılıyor.\nBuna göre,\nI. 8 gram Cu ile 16 gram S ve 8 gram O birleşir.\nII. Bileşikte kütlece %20 S bulunur.\nIII. Eşit kütlede Cu, S ve O kullanılarak bileşik oluşturulduğunda S'den artan madde miktarı Cu'dan harcanan madde miktarının yarısıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bileşiğin %40'ı Cu ise kalan %60'ı S ve O'dur. O'nun kütlesi S'nin 2 katı olduğundan S = %20, O = %40 bulunur (II doğru).\n2) Elementlerin kütlece birleşme oranı Cu : S : O = 40 : 20 : 40 = 2 : 1 : 2 olur. Buna göre 8 g Cu ile 4 g S ve 8 g O birleşir (I yanlış).\n3) Eşit kütlede (örneğin her birinden 2k gram) alındığında Cu ve O'nun tamamı (2k'şer gram) tükenir, S'den 1k gram harcanır ve 1k gram S artar. Artan S (1k), harcanan Cu'nun (2k) yarısıdır (III doğru)."
+  },
+  {
+    "id": "kim_06_orb_023",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "XY bileşiğinde X elementinin Y elementi ile kütlece birleşme oranı m(X) / m(Y) = 7/8'dir.\nBuna göre, 45 gram XY bileşiği oluşurken kaç gram X yeterince Y ile artansız olarak tepkimeye girer?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 18",
+      "C) 21",
+      "D) 24",
+      "E) 35"
+    ],
+    "cevap": "C) 21",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kütlece birleşme oranı 7/8 olduğundan, 7k gram X ile 8k gram Y birleşerek toplam 7k + 8k = 15k gram XY bileşiği oluşturur.\n2) Bileşiğin toplam kütlesi 45 gram verildiğine göre 15k = 45 → k = 3 bulunur.\n3) Tepkimeye giren X kütlesi = 7k = 7 × 3 = 21 gramdır."
+  },
+  {
+    "id": "kim_06_orb_024",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "P₂O₅ bileşiğinde fosfor ve oksijen elementleri arasındaki kütlece birleşme oranını bulmak için,\nI. Bileşikteki P ve O elementlerinin kütleleri,\nII. Bileşikteki P'nin kütlece yüzdesi,\nIII. Bileşiğin kütlesi\nniceliklerinden hangilerinin tek başına verilmesi yeterlidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. yargı: Bileşikteki P ve O elementlerinin kütleleri biliniyorsa doğrudan m(P) / m(O) oranı hesaplanabilir (Yeterlidir).\n2) II. yargı: Bileşik yalnızca P ve O'dan oluştuğu için P'nin kütlece yüzdesi (%P) bilindiğinde O'nun yüzdesi de (100 - %P) bulunur ve oranlanabilir (Yeterlidir).\n3) III. yargı: Sadece bileşiğin toplam kütlesini bilmek, bu kütlenin ne kadarının P ne kadarının O olduğunu göstermez (Yeterli değildir)."
+  },
+  {
+    "id": "kim_06_orb_025",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "C₃H₈ ve C₂H₆ bileşiklerinde eşit miktarda karbon ile birleşen hidrojenler arasındaki katlı oran aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2/3",
+      "B) 3/4",
+      "C) 5/6",
+      "D) 6/7",
+      "E) 8/9"
+    ],
+    "cevap": "E) 8/9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki bileşikte hidrojenler arasındaki katlı oranı bulmak için önce karbon (C) atomlarının sayısını eşitlemeliyiz.\n2) C₃H₈ bileşiğindeki C sayısı 3, C₂H₆ bileşiğindeki C sayısı 2'dir. Ortak kat 6 olduğu için birinci bileşiği 2 ile, ikinci bileşiği 3 ile genişletiriz:\n   • C₃H₈ × 2 → C₆H₁₆ (16 H)\n   • C₂H₆ × 3 → C₆H₁₈ (18 H)\n3) Karbon miktarları eşitlendiğinde hidrojen sayılarının oranı 16/18 olur. Sadeleştirirsek 8/9 bulunur."
+  },
+  {
+    "id": "kim_06_orb_026",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "XO₂ ile XₐO₃ bileşiklerinde X'ler arasındaki katlı oran 3/4 olduğuna göre a değeri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) X'ler arasındaki katlı oranı bulmak için diğer element olan oksijen (O) sayılarını eşitlemeliyiz.\n2) XO₂ bileşiğinde 2 O, XₐO₃ bileşiğinde 3 O vardır. Ortak kat 6'dır; birinci bileşiği 3 ile, ikinci bileşiği 2 ile genişletiriz:\n   • XO₂ × 3 → X₃O₆\n   • XₐO₃ × 2 → X₂ₐO₆\n3) Oksijenler eşitken X'lerin oranı 3/(2a) olur. Bu oran 3/4'e eşit verildiğine göre:\n   3/(2a) = 3/4 → 2a = 4 → a = 2 bulunur."
+  },
+  {
+    "id": "kim_06_orb_027",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "X ve Y den oluşan iki farklı bileşikten;\nI. bileşik 8 gram X, 12 gram Y\nII. bileşik 16 gram X, 36 gram Y\niçermektedir.\nI. bileşiğin formülü XY₂ ise ikinci bileşiğin formülü aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) XY₃",
+      "B) XY₄",
+      "C) X₂Y₃",
+      "D) X₃Y₂",
+      "E) X₃Y₄"
+    ],
+    "cevap": "A) XY₃",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki bileşiği karşılaştırmak için X kütlelerini eşitleyelim. I. bileşiğin miktarlarını 2 ile çarparsak:\n   • I. bileşik: 16 g X ve 24 g Y içerir (formül yine XY₂'dir).\n   • II. bileşik: 16 g X ve 36 g Y içerir.\n2) Aynı miktar X (16 g) ile birleşen Y kütleleri oranı I. bileşik / II. bileşik = 24 / 36 = 2 / 3'tür.\n3) I. bileşikte 1 X'e karşılık 2 Y olduğuna göre, II. bileşikte 1 X'e karşılık 3 Y olmalıdır. Yani formül XY₃'tür."
+  },
+  {
+    "id": "kim_06_orb_028",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "X ve Y elementlerinden oluşan iki bileşikten, birincisinde elementlerin kütlece birleşme oranı,\nbirinci bileşikte X/Y = 3/4\nikinci bileşikte X/Y = 1/2 dir.\nBuna göre, iki bileşikte aynı miktar X ile birleşen Y'ler arasındaki katlı oran kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/2",
+      "B) 1/3",
+      "C) 2/3",
+      "D) 2/5",
+      "E) 3/4"
+    ],
+    "cevap": "C) 2/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aynı miktar X ile birleşen Y'ler arasındaki oranı bulmak için iki bileşikteki X miktarını eşitlemeliyiz.\n2) Birinci bileşikte X/Y = 3/4 olduğundan X = 3 g iken Y₁ = 4 g'dır.\n3) İkinci bileşikte X/Y = 1/2 oranını 3 ile genişletirsek X/Y = 3/6 olur; yani X = 3 g iken Y₂ = 6 g'dır.\n4) X miktarları eşitlendiğinde Y'ler arasındaki katlı oran Y₁/Y₂ = 4/6 = 2/3 bulunur."
+  },
+  {
+    "id": "kim_06_orb_029",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "X ve Y elementi arasında oluşan iki bileşikten; X₃Y₂ bileşiği kütlece %16 Y elementi içerdiğine göre X₂Y₃ bileşiği kütlece % kaç Y elementi içerir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 8",
+      "C) 12",
+      "D) 16",
+      "E) 30"
+    ],
+    "cevap": "E) 30",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) X₃Y₂ bileşiği %16 Y içeriyorsa %84 X içerir. Atom kütleleri oranını bulalım:\n   (3 · X) / (2 · Y) = 84 / 16 → X / Y = (84 × 2) / (16 × 3) = 7 / 2.\n   Yani X'in kütlesini 7k, Y'nin kütlesini 2k alabiliriz.\n2) X₂Y₃ bileşiğinde kütlece birleşme oranı:\n   (2 · 7k) / (3 · 2k) = 14 / 6 = 7 / 3.\n3) Toplam 7 + 3 = 10 birim bileşiğin 3 birimi Y'dir. Yüzde olarak: (3 / 10) × 100 = %30 bulunur."
+  },
+  {
+    "id": "kim_06_orb_030",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "CO₂ bileşiğinde elementlerin kütlece birleşme oranı mC/mO = 3/8 dir.\nBuna göre 42 gram CO bileşiği oluşturmak için gereken element miktarları aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 18 gram C ve 24 gram O",
+      "B) 24 gram C ve 18 gram O",
+      "C) 36 gram C ve 6 gram O",
+      "D) 6 gram C ve 36 gram O",
+      "E) 16 gram C ve 26 gram O"
+    ],
+    "cevap": "A) 18 gram C ve 24 gram O",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) CO₂ bileşiğinde 1 C ve 2 O atomu vardır: C / (2·O) = 3 / 8 ise tek atomların kütle oranı C / O = 3 / 4 olur.\n2) CO bileşiğinde 1 C ve 1 O atomu birleştiği için kütlece birleşme oranı mC / mO = 3 / 4'tür.\n3) 3 g C ile 4 g O birleşerek 7 g CO oluşturur. 42 g CO elde etmek için miktarları 42 / 7 = 6 katına çıkarırız:\n   • C = 3 × 6 = 18 gram\n   • O = 4 × 6 = 24 gram."
+  },
+  {
+    "id": "kim_06_orb_031",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen bileşik çiftlerinin hangisinde katlı oranlar kanunu uygulanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) NO ve CO",
+      "B) NO₂ ve N₂O₄",
+      "C) KMnO₄ ve K₂MnO₄",
+      "D) C₄H₈ ve C₂H₄",
+      "E) Fe₂O₃ ve Fe₃O₄"
+    ],
+    "cevap": "E) Fe₂O₃ ve Fe₃O₄",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Katlı oranlar kanununun uygulanabilmesi için üç şart vardır: Bileşikler aynı iki elementten oluşmalı, ikiden fazla türde element içermemeli ve basit (kaba) formülleri farklı olmalıdır.\n2) A) NO ve CO farklı elementlerden oluşur (uygulanamaz).\n   B) NO₂ ve N₂O₄'ün basit formülleri aynıdır: NO₂ (uygulanamaz).\n   C) KMnO₄ ve K₂MnO₄ üç farklı element içerir (uygulanamaz).\n   D) C₄H₈ ve C₂H₄'ün basit formülleri aynıdır: CH₂ (uygulanamaz).\n3) E) Fe₂O₃ ve Fe₃O₄ aynı iki elementten (Fe ve O) oluşur ve basit formülleri farklıdır; bu yüzden katlı oranlar kanunu uygulanabilir."
+  },
+  {
+    "id": "kim_06_orb_032",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "I. NO\nII. N₂O\nIII. NO₂\nIV. N₂O₄\nV. N₂O₅\nYukarıda verilen bileşiklerin hangisinde kütlece azot oranı en fazladır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I",
+      "B) II",
+      "C) III",
+      "D) IV",
+      "E) V"
+    ],
+    "cevap": "B) II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tüm bileşikler sadece N ve O elementlerinden oluştuğu için, kütlece azot (N) yüzdesi en fazla olan bileşik, oksijen başına düşen azot atomu sayısı (N/O oranı) en büyük olan bileşiktir.\n2) Bileşiklerdeki N/O atom oranlarını hesaplayalım:\n   • I. NO → 1/1 = 1\n   • II. N₂O → 2/1 = 2\n   • III. NO₂ → 1/2 = 0,5\n   • IV. N₂O₄ → 2/4 = 0,5\n   • V. N₂O₅ → 2/5 = 0,4\n3) En büyük oran 2 ile II. bileşik olan N₂O'ya aittir."
+  },
+  {
+    "id": "kim_06_orb_033",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "Kükürt ve oksijenden oluşan iki bileşikten, birincisinde kütlece %40 kükürt, ikincisinde ise %50 oksijen vardır.\nBu iki bileşikte aynı miktar kükürtle birleşen oksijenler arasındaki katlı oran kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 3/2",
+      "E) 3/4"
+    ],
+    "cevap": "D) 3/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bileşiklerin 100'er gramlık örneklerini ele alalım:\n   • 1. bileşik: %40 kükürt → 40 g kükürt ve 60 g oksijen içerir.\n   • 2. bileşik: %50 oksijen → 50 g kükürt ve 50 g oksijen içerir.\n2) Aynı miktar kükürt ile birleşen oksijenleri bulmak için kükürt kütlelerini eşitleyelim (örneğin 200 g kükürtte):\n   • 1. bileşiği 5 ile çarparsak: 200 g kükürt, 300 g oksijen.\n   • 2. bileşiği 4 ile çarparsak: 200 g kükürt, 200 g oksijen.\n3) Eşit kükürt miktarına karşılık gelen oksijen kütleleri oranı 300 / 200 = 3/2 bulunur."
+  },
+  {
+    "id": "kim_06_orb_034",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "3,4 gram NH₃ bileşiği kaç moldür? (H: 1, N: 14 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,1",
+      "B) 0,2",
+      "C) 0,5",
+      "D) 1,0",
+      "E) 2,0"
+    ],
+    "cevap": "B) 0,2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce NH₃ bileşiğinin 1 molünün kütlesini (mol kütlesini, Mₐ) bulalım: 1 mol N (14 g) + 3 mol H (3 × 1 = 3 g) = 17 g/mol.\n2) Mol sayısı formülü n = m / Mₐ şeklindedir. Verilen kütleyi mol kütlesine bölelim: n = 3,4 / 17 = 0,2 mol."
+  },
+  {
+    "id": "kim_06_orb_035",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Bir teneke konserve kutusu üretiminde 0,3 mol alüminyum kullanılmaktadır.\nBuna göre, üretilen bir konserve kutusunda kaç gram alüminyum elementi vardır? (Al: 27 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 81",
+      "B) 54",
+      "C) 8,1",
+      "D) 5,4",
+      "E) 2,7"
+    ],
+    "cevap": "C) 8,1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1 mol alüminyumun kütlesi 27 gramdır.\n2) Kütle bulmak için m = n × Mₐ formülünü kullanırız: m = 0,3 × 27 = 8,1 gram."
+  },
+  {
+    "id": "kim_06_orb_036",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "0,25 mol glikoz (C₆H₁₂O₆) bileşiği kaç gramdır? (H: 1, C: 12, O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 18",
+      "B) 45",
+      "C) 90",
+      "D) 180",
+      "E) 720"
+    ],
+    "cevap": "B) 45",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) C₆H₁₂O₆ bileşiğinin mol kütlesini hesaplayalım: (6 × 12) + (12 × 1) + (6 × 16) = 72 + 12 + 96 = 180 g/mol.\n2) Kütle = mol sayısı × mol kütlesi olduğuna göre: m = 0,25 × 180 = 45 gram bulunur."
+  },
+  {
+    "id": "kim_06_orb_037",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "11 gram CO₂ gazı kaç mol oksijen atomu içerir? (C: 12, O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,25",
+      "B) 0,50",
+      "C) 1,0",
+      "D) 1,5",
+      "E) 4,0"
+    ],
+    "cevap": "B) 0,50",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) CO₂'nin mol kütlesi: 12 + (2 × 16) = 44 g/mol.\n2) 11 gram CO₂'nin mol sayısı: n = 11 / 44 = 0,25 mol CO₂.\n3) Her 1 mol CO₂ molekülünde 2 mol O atomu bulunduğundan: 0,25 × 2 = 0,50 mol O atomu içerir."
+  },
+  {
+    "id": "kim_06_orb_038",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "4,8 gram S içeren Al₂S₃ bileşiği kaç moldür? (Al: 27, S: 32 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,05",
+      "B) 0,10",
+      "C) 0,20",
+      "D) 0,25",
+      "E) 0,50"
+    ],
+    "cevap": "A) 0,05",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce 4,8 gram kükürdün (S) kaç mol olduğunu bulalım: n(S) = 4,8 / 32 = 0,15 mol.\n2) Formülden görüldüğü gibi 1 mol Al₂S₃ bileşiğinde 3 mol S atomu vardır.\n3) Orantı kurarsak: 0,15 mol S içeren bileşik 0,15 / 3 = 0,05 moldür."
+  },
+  {
+    "id": "kim_06_orb_039",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "1,2 molü 48 gram olan bileşiğin mol kütlesi (Mₐ) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 40",
+      "C) 48",
+      "D) 56",
+      "E) 72"
+    ],
+    "cevap": "B) 40",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mol kütlesi (Mₐ), bir maddenin 1 molünün gram cinsinden kütlesidir.\n2) n = m / Mₐ formülünden Mₐ = m / n olur: Mₐ = 48 / 1,2 = 40 g/mol."
+  },
+  {
+    "id": "kim_06_orb_040",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Çakmak gazı C₄H₁₀ formülüne sahip bir bileşiktir.\n1 gram hidrojen içeren çakmak gazı kaç gramdır? (H: 1, C: 12 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 1,2",
+      "B) 4,8",
+      "C) 5,8",
+      "D) 48",
+      "E) 72"
+    ],
+    "cevap": "C) 5,8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1 gram H atomu: n(H) = 1 / 1 = 1 mol H demektir.\n2) 1 mol C₄H₁₀ bileşiğinde 10 mol H atomu bulunduğundan, 1 mol H içeren bileşik 1 / 10 = 0,1 mol C₄H₁₀'dur.\n3) C₄H₁₀'un mol kütlesi: (4 × 12) + (10 × 1) = 58 g/mol. Buradan kütlesi m = 0,1 × 58 = 5,8 gram bulunur."
+  },
+  {
+    "id": "kim_06_orb_041",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilenlerden hangisinin kütlesi en büyüktür?\n(O: 16, oksijen molekülü 2 atomlu, ozon molekülü 3 atomlu element molekülleridir.)",
+    "gorsel": null,
+    "siklar": [
+      "A) 1 tane oksijen atomu",
+      "B) 1 molekül oksijen",
+      "C) 1 mol oksijen atomu",
+      "D) 1 mol oksijen molekülü",
+      "E) 1 mol ozon molekülü"
+    ],
+    "cevap": "E) 1 mol ozon molekülü",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 'Tane' ile ifade edilen A ve B şıkları tek bir taneciğin kütlesidir (16 akb ve 32 akb), yani gramın çok küçük bir kesridir.\n2) 'Mol' ile ifade edilenlerin kütleleri: C) 1 mol O = 16 g, D) 1 mol O₂ = 32 g, E) 1 mol O₃ = 3 × 16 = 48 g.\n3) En büyük kütle 48 g ile 1 mol ozon molekülüne (E) aittir."
+  },
+  {
+    "id": "kim_06_orb_042",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "1 mol atom içeren SO₃ gazı kaç gramdır? (O: 16, S: 32 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 16",
+      "B) 20",
+      "C) 32",
+      "D) 80",
+      "E) 320"
+    ],
+    "cevap": "B) 20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1 mol SO₃ molekülünde 1 mol S + 3 mol O = 4 mol atom bulunur.\n2) 1 mol atom içeren SO₃ gazının mol sayısı 1 / 4 = 0,25 moldür.\n3) SO₃'ün mol kütlesi 32 + (3 × 16) = 80 g/mol olduğundan kütle m = 0,25 × 80 = 20 gramdır."
+  },
+  {
+    "id": "kim_06_orb_043",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "6,02·10²¹ tane molekül içeren H₂O bileşiği kaç gramdır? (H: 1, O: 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) 180",
+      "B) 36",
+      "C) 1,8",
+      "D) 3,6",
+      "E) 0,18"
+    ],
+    "cevap": "E) 0,18",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1 mol = 6,02·10²³ taneciktir. Verilen molekül sayısını Avogadro sayısına bölerek molü bulalım: n = (6,02·10²¹) / (6,02·10²³) = 0,01 mol.\n2) H₂O'nun mol kütlesi (2 × 1) + 16 = 18 g/mol'dür.\n3) Kütle m = 0,01 × 18 = 0,18 gram olur."
+  },
+  {
+    "id": "kim_06_orb_044",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "64 gram CH₄ bileşiği için,\nI. 0,25 moldür.\nII. 24,08·10²³ tane molekül içerir.\nIII. Toplam 2 mol atom içerir.\nyargılarından hangileri doğrudur?\n(H: 1, C: 12 g/mol, Avogadro sayısı (Nₐ): 6,02·10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) CH₄'ün mol kütlesi 12 + (4 × 1) = 16 g/mol'dür. Mol sayısı n = 64 / 16 = 4 moldür (I yanlıştır).\n2) 4 mol CH₄ bileşiği 4 × 6,02·10²³ = 24,08·10²³ tane molekül içerir (II doğrudur).\n3) 1 mol CH₄'te 5 mol atom olduğundan 4 molünde 4 × 5 = 20 mol atom bulunur (III yanlıştır)."
+  },
+  {
+    "id": "kim_06_orb_045",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilen maddelerden hangisinin kütlesi en fazladır? (H: 1, He: 4, C: 12, O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 2 mol He gazı",
+      "B) 1,2 mol O₂ gazı",
+      "C) 6,02·10²³ tane H₂ gazı",
+      "D) 3,01·10²³ tane CH₄ gazı",
+      "E) 1,6 mol H atomu içeren C₃H₈ gazı"
+    ],
+    "cevap": "B) 1,2 mol O₂ gazı",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her şıkkın kütlesini gram cinsinden hesaplayalım:\n   - A) 2 × 4 = 8 g\n   - B) 1,2 × 32 = 38,4 g\n   - C) 1 mol H₂ = 1 × 2 = 2 g\n   - D) 0,5 mol CH₄ = 0,5 × 16 = 8 g\n   - E) 1,6 / 8 = 0,2 mol C₃H₈ → 0,2 × 44 = 8,8 g\n2) En fazla kütle 38,4 gram ile B şıkkındadır."
+  },
+  {
+    "id": "kim_06_orb_046",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "0,1 mol CaCO₃ bileşiği ile ilgili;\nI. Kütlesi 10 gramdır.\nII. Toplam 0,5 mol atom içerir.\nIII. 4 g Ca atomu içerir.\nyargılarından hangileri doğrudur?\n(C: 12, O: 16, Ca: 40 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) CaCO₃'ün mol kütlesi: 40 + 12 + (3 × 16) = 100 g/mol. 0,1 molü 0,1 × 100 = 10 gramdır (I doğru).\n2) 1 mol CaCO₃'te toplam 1 + 1 + 3 = 5 mol atom vardır; 0,1 molünde 0,1 × 5 = 0,5 mol atom bulunur (II doğru).\n3) 0,1 mol CaCO₃ içinde 0,1 mol Ca vardır: 0,1 × 40 = 4 g Ca içerir (III doğru)."
+  },
+  {
+    "id": "kim_06_orb_047",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Toplam 3 mol H atomu içeren C₂H₆ bileşiğiyle ilgili,\nI. 0,2 molekül-gram'dır.\nII. Kütlesi 15 gramdır.\nIII. 12 gram karbon içerir.\nyargılarından hangileri doğrudur? (H: 1, C: 12 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1 mol C₂H₆'da 6 mol H atomu bulunduğundan, 3 mol H içeren bileşik 3 / 6 = 0,5 mol (0,5 molekül-gram) C₂H₆'dır (I yanlıştır).\n2) C₂H₆'nın mol kütlesi (2 × 12) + (6 × 1) = 30 g/mol; kütlesi 0,5 × 30 = 15 gramdır (II doğrudur).\n3) 0,5 mol C₂H₆ içinde 0,5 × 2 = 1 mol C atomu vardır ve kütlesi 1 × 12 = 12 gramdır (III doğrudur)."
+  },
+  {
+    "id": "kim_06_orb_048",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "4 tane Ne atomu kaç akb'dir?\n(Ne: 20 g/mol, Nₐ: Avogadro Sayısı)",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 5Nₐ",
+      "C) 80",
+      "D) 80Nₐ",
+      "E) 80/Nₐ"
+    ],
+    "cevap": "C) 80",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir elementin mol kütlesi (g/mol) sayısal olarak 1 tane atomunun akb (atomik kütle birimi) cinsinden kütlesine eşittir.\n2) Ne elementinin mol kütlesi 20 g/mol olduğuna göre, 1 tane Ne atomunun kütlesi 20 akb'dir.\n3) 4 tane Ne atomunun kütlesini bulmak için 4 ile çarparız: 4 × 20 akb = 80 akb.\n4) Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_049",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "128 akb Cu atomu kaç tanedir?\n(Cu: 64 g/mol, Nₐ: Avogadro Sayısı)",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 2Nₐ",
+      "C) 4",
+      "D) 4 Nₐ",
+      "E) 4/Nₐ"
+    ],
+    "cevap": "A) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mol kütlesi 64 g/mol olan Cu elementinin 1 tane atomu 64 akb kütleye sahiptir.\n2) Toplam kütle 128 akb verildiğine göre, atom sayısını bulmak için toplam kütleyi 1 atomun kütlesine böleriz.\n3) 128 akb / 64 akb = 2 tane Cu atomu bulunur.\n4) Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_050",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "5 tane H₂O molekülünün kütlesi aşağıdakilerden hangisinde doğru olarak verilmiştir? (H: 1, O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 18 akb",
+      "B) 18 g",
+      "C) 90 akb",
+      "D) 90 g",
+      "E) 180 akb"
+    ],
+    "cevap": "C) 90 akb",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce H₂O bileşiğinin mol kütlesini hesaplayalım: (2 × 1) + 16 = 18 g/mol.\n2) 1 mol H₂O 18 gram olduğuna göre, 1 tane H₂O molekülünün kütlesi 18 akb'dir.\n3) Bizden 5 tane molekül istendiği için 5 × 18 akb = 90 akb olur (gram birimi mol düzeyindeki çok büyük sayılar için kullanılır, birkaç molekül akb ile ifade edilir).\n4) Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_051",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "I. 64 akb O₂\nII. 128 gram O₂\nYukarıda kütleleri verilen I ve II numaralı O₂ örneklerinin molekül sayısı aşağıdakilerden hangisinde doğru verilmiştir? (O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) I: 2 tane, II: 2 mol",
+      "B) I: 2 tane, II: 4 mol",
+      "C) I: 2 mol, II: 4 tane",
+      "D) I: 4 tane, II: 2 mol",
+      "E) I: 2 tane, II: 4 tane"
+    ],
+    "cevap": "B) I: 2 tane, II: 4 mol",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) O₂ molekülünün mol kütlesi = 2 × 16 = 32 g/mol'dür. Yani 1 mol O₂ molekülü 32 gram, 1 tane O₂ molekülü ise 32 akb'dir.\n2) I. örnek: 64 akb O₂, her bir molekül 32 akb olduğu için 64 / 32 = 2 tane O₂ molekülüdür.\n3) II. örnek: 128 gram O₂, 1 molü 32 gram olduğu için n = m / Mₐ = 128 / 32 = 4 mol O₂ molekülüdür.\n4) Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_052",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "0,2 mol MgX₂ bileşiği 12,4 gramdır.\nBuna göre, bileşikteki 1 tane X atomunun kütlesi kaç akb'dir? (Mg: 24 g/mol, Nₐ: Avogadro sayısı)",
+    "gorsel": null,
+    "siklar": [
+      "A) 19",
+      "B) 19Nₐ",
+      "C) Nₐ/19",
+      "D) 38",
+      "E) 38Nₐ"
+    ],
+    "cevap": "A) 19",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce MgX₂ bileşiğinin 1 molünün kütlesini (Mₐ) bulalım: 0,2 molü 12,4 g ise 1 molü 12,4 / 0,2 = 62 g'dır.\n2) Bileşiğin mol kütlesi Mg ve 2 tane X'in toplamıdır: 24 + 2·X = 62 → 2·X = 38 → X = 19 g/mol.\n3) 1 mol X atomu 19 gram olduğuna göre, 1 tane X atomunun kütlesi 19 akb'dir.\n4) Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_053",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Kütlesi 92 akb olan NO₂ bileşiği için,\nI. 2 moldür.\nII. 12,08×10²³ tane molekül içerir\nIII. Toplam 6 tane atom içerir.\nyargılarından hangileri doğrudur? (N: 14, O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) NO₂ molekülünün mol kütlesi = 14 + (2 × 16) = 46 g/mol'dür. Dolayısıyla 1 tane NO₂ molekülü 46 akb'dir.\n2) Elimizdeki bileşik 92 akb olduğuna göre 92 / 46 = 2 tane NO₂ molekülü vardır.\n3) I. yargı yanlıştır; 2 mol değil, sadece 2 tanedir.\n4) II. yargı yanlıştır; sadece 2 tane molekül içerir.\n5) III. yargı doğrudur; 1 tane NO₂ molekülünde 1 N + 2 O = 3 atom vardır, 2 molekülde toplam 2 × 3 = 6 tane atom bulunur.\n6) Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_054",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilen maddelerin hangisinin kütlesi en büyüktür? (O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 1 tane oksijen molekülü",
+      "B) 1 tane oksijen atomu",
+      "C) 1 mol oksijen molekülü",
+      "D) 1 mol oksijen atomu",
+      "E) 6,02×10²³ tane oksijen atomu"
+    ],
+    "cevap": "C) 1 mol oksijen molekülü",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her şıkkın kütlesini hesaplayalım (Oksijen atomu: O, oksijen molekülü: O₂):\n   - A) 1 tane O₂ molekülü = 2 × 16 = 32 akb\n   - B) 1 tane O atomu = 16 akb\n   - C) 1 mol O₂ molekülü = 32 gram\n   - D) 1 mol O atomu = 16 gram\n   - E) 6,02×10²³ tane O atomu = 1 mol O atomu = 16 gram\n2) Gram, akb'den katrilyonlarca kat büyük bir kütle birimidir (1 g = 6,02×10²³ akb). Bu nedenle 32 gram ile en büyük kütle C şıkkındadır.\n3) Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_055",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Kütle numarası 12 olan karbon atomuyla ilgili aşağıdaki yargılardan hangisi yanlıştır? (C: 12 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 1 molü 12 gramdır.",
+      "B) 1 tanesi 12 akb'dir.",
+      "C) 1 tanesi 12/6,02×10²³ gramdır.",
+      "D) 1 molü 12×6,02×10²³ akb'dir.",
+      "E) 1 tanesi 12 gramdır."
+    ],
+    "cevap": "E) 1 tanesi 12 gramdır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Karbonun mol kütlesi 12 g/mol olduğu için 1 molü (6,02×10²³ tanesi) 12 gramdır (A doğru).\n2) 1 tane C atomunun kütlesi 12 akb'dir (B doğru).\n3) 6,02×10²³ tanesi 12 gram ise, 1 tanesi 12 / (6,02×10²³) gramdır (C doğru).\n4) 1 molü 6,02×10²³ tane atom içerir ve her biri 12 akb olduğundan 1 molü 12 × 6,02×10²³ akb'dir (D doğru).\n5) 1 tane karbon atomu 12 gram olamaz; 12 gram olan 1 molüdür (E yanlış).\n6) Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_056",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Kütlesi 32 akb olan CH₄ bileşiği için,\nI. 2 moldür.\nII. 12,08×10²³ tane molekül içerir\nIII. Toplam 10 tane atom içerir.\nyargılarından hangileri doğrudur? (H: 1, C: 12 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) CH₄ molekülünün mol kütlesi = 12 + (4 × 1) = 16 g/mol'dür. Yani 1 tane CH₄ molekülü 16 akb'dir.\n2) 32 akb kütleli örnekte 32 / 16 = 2 tane CH₄ molekülü vardır.\n3) I. yargı yanlıştır (2 mol değil, 2 tanedir).\n4) II. yargı yanlıştır (sadece 2 tane molekül içerir).\n5) III. yargı doğrudur; 1 tane CH₄ molekülünde 1 C + 4 H = 5 atom vardır, 2 molekülde toplam 2 × 5 = 10 tane atom bulunur.\n6) Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_057",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "I. 0,1 mol He atomu\nII. 4 tane He atomu\nIII. 4 akb He atomu\nYukarıdaki maddelerin kütlelerinin karşılaştırılması hangi seçenekte doğru verilmiştir? (He: 4 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) III > II > I",
+      "B) I > II > III",
+      "C) III > I > II",
+      "D) I > III > II",
+      "E) II = III > I"
+    ],
+    "cevap": "B) I > II > III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) He atomunun mol kütlesi 4 g/mol olduğundan, 1 mol He = 4 gram ve 1 tane He = 4 akb'dir.\n2) Her örneğin kütlesini aynı birime veya karşılaştırılabilir büyüklüğe getirelim:\n   - I. 0,1 mol He = 0,1 × 4 = 0,4 gramdır (yani 0,4 × 6,02×10²³ akb gibi çok büyük bir değerdir).\n   - II. 4 tane He = 4 × 4 = 16 akb'dir.\n   - III. 4 akb He = 4 akb'dir.\n3) Kütleler karşılaştırıldığında I > II > III sıralaması elde edilir.\n4) Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_058",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Atom kütlesi 32 olan X elementi için,\nI. 6,02×10²³ tane X atomu 32 gramdır.\nII. 1 tane X atomu 32 akb'dir.\nIII. 1 gramında 32/6,02×10²³ tane X atomu bulunur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Atom kütlesi 32 olan X elementinin 1 molü (6,02×10²³ tanesi) 32 gramdır. Bu nedenle I. yargı doğrudur.\n2) 1 tane X atomunun kütlesi akb cinsinden atom kütlesine eşittir, yani 32 akb'dir. II. yargı doğrudur.\n3) 32 gram X'te 6,02×10²³ tane atom varsa, 1 gram X'te (6,02×10²³) / 32 tane atom bulunur. İfadedeki 32 / (6,02×10²³) değeri ise 1 tane X atomunun gram cinsinden kütlesidir. Bu yüzden III. yargı yanlıştır.\n4) Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_059",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "0,2 mol metan gazının NK'daki hacmi kaç litredir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2,24",
+      "B) 4,48",
+      "C) 11,2",
+      "D) 22,4",
+      "E) 44,8"
+    ],
+    "cevap": "B) 4,48",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Normal koşullarda (NK: 0 °C ve 1 atm basınç) 1 mol ideal gaz 22,4 litre hacim kaplar.\n2) Verilen mol sayısı ile 22,4 L çarpılır: V = n × 22,4 = 0,2 × 22,4 = 4,48 litre bulunur.\n3) Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_060",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Normal koşullarda 5,6 L hacim kaplayan SO₂ gazı kaç gramdır? (O: 16, S: 32 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 16",
+      "C) 24",
+      "D) 32",
+      "E) 64"
+    ],
+    "cevap": "B) 16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Normal koşullarda 1 mol gaz 22,4 L hacim kapladığına göre SO₂ gazının mol sayısı: n = 5,6 / 22,4 = 0,25 mol.\n2) SO₂ gazının mol kütlesi (1 molünün kütlesi): M(SO₂) = 32 + 2 × 16 = 64 g/mol.\n3) Kütle = mol sayısı × mol kütlesi olduğundan: m = 0,25 × 64 = 16 gram bulunur.\n4) Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_061",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "6,02·10²¹ tane atom içeren Ne gazı NK'da kaç litre hacim kaplar? (Avogadro sayısı: 6,02·10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,224",
+      "B) 2,24",
+      "C) 22,4",
+      "D) 224",
+      "E) 2240"
+    ],
+    "cevap": "A) 0,224",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Neon (Ne) tek atomlu (monoatomik) bir soygazdır; yani 1 mol Ne gazında 6,02·10²³ tane Ne atomu vardır.\n2) Mol sayısı: n = 6,02·10²¹ / 6,02·10²³ = 10⁻² = 0,01 mol.\n3) Normal koşullarda (NK) 1 mol gaz 22,4 L hacim kaplar. O hâlde 0,01 mol Ne gazı: V = 0,01 × 22,4 = 0,224 L hacim kaplar.\n4) Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_062",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "NK'da hacmi 1,12 L olan N₂O₄ gazı ile ilgili aşağıdakilerden hangisi yanlıştır? (N: 14, O: 16 g/mol, Avogadro sayısı: 6·10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,05 moldür.",
+      "B) 0,3 mol atom içerir.",
+      "C) 3·10²² tanedir.",
+      "D) 92 gramdır.",
+      "E) 0,2 mol O atomu içerir."
+    ],
+    "cevap": "D) 92 gramdır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mol sayısı: n = 1,12 / 22,4 = 0,05 mol N₂O₄. (A doğru)\n2) 1 mol N₂O₄ toplam 2 + 4 = 6 mol atom içerdiğinden 0,05 × 6 = 0,3 mol atom içerir. (B doğru)\n3) Tanecik sayısı: 0,05 × 6·10²³ = 3·10²² tanedir. (C doğru)\n4) Mol kütlesi: M(N₂O₄) = 2 × 14 + 4 × 16 = 28 + 64 = 92 g/mol. Kütle = 0,05 × 92 = 4,6 gramdır; 92 gram değildir. (D yanlış)\n5) Oksijen atomu mol sayısı: 0,05 × 4 = 0,2 mol O atomu içerir. (E doğru)"
+  },
+  {
+    "id": "kim_06_orb_063",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "0,5Nₐ tane atom içeren SO₃ gazı ile ilgili;\nI. 0,125 moldür.\nII. NK'da 2,8 L hacim kaplar.\nIII. 10 gramdır.\nyargılarından hangileri doğrudur? (O: 16, S: 32 g/mol, Avogadro sayısı: Nₐ)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 0,5Nₐ tane atom = 0,5 mol atom demektir. 1 mol SO₃ bileşiğinde toplam 1 + 3 = 4 mol atom bulunur. O hâlde bileşiğin mol sayısı: n = 0,5 / 4 = 0,125 mol. (I. yargı doğru)\n2) NK'da hacmi: V = 0,125 × 22,4 = 2,8 L. (II. yargı doğru)\n3) SO₃'ün mol kütlesi: M(SO₃) = 32 + 3 × 16 = 80 g/mol. Kütlesi: m = 0,125 × 80 = 10 gramdır. (III. yargı doğru)\n4) Üç yargı da doğru olduğundan cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_064",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Eşit sayıda atom içeren;\nI. NO₂\nII. CO\nIII. C₂H₄\ngazların aynı şartlar altında hacimleri arasındaki ilişki aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I = II > III",
+      "B) III > I > II",
+      "C) I > II > III",
+      "D) II > I > III",
+      "E) II > III > I"
+    ],
+    "cevap": "D) II > I > III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Moleküllerdeki atom sayıları: NO₂ = 3 atomlu, CO = 2 atomlu, C₂H₄ = 6 atomludur.\n2) Hepsinin toplam atom sayısını 3, 2 ve 6'nın ortak katı olan 6 mol atom seçelim:\n   - I. NO₂ için mol sayısı = 6 / 3 = 2 mol\n   - II. CO için mol sayısı = 6 / 2 = 3 mol\n   - III. C₂H₄ için mol sayısı = 6 / 6 = 1 mol\n3) Aynı şartlar altında gazların hacimleri mol sayıları ile doğru orantılıdır (V ∝ n). Buna göre hacim sıralaması II > I > III olur.\n4) Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_065",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "22,4 gram N₂ gazı içeren hava NK'da kaç L hacim kaplar? (N: 14 g/mol, havanın molce %80'i Azot gazıdır)",
+    "gorsel": null,
+    "siklar": [
+      "A) 5,6",
+      "B) 8,96",
+      "C) 11,2",
+      "D) 22,4",
+      "E) 44,8"
+    ],
+    "cevap": "D) 22,4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) N₂ gazının mol kütlesi: M(N₂) = 2 × 14 = 28 g/mol.\n2) Azot gazının mol sayısı: n(N₂) = 22,4 / 28 = 0,8 mol.\n3) Havanın molce %80'i N₂ gazı olduğuna göre 0,8 mol N₂ içeren havanın toplam mol sayısı: (0,8 × 100) / 80 = 1 mol hava.\n4) NK'da 1 mol gaz karışımı 22,4 L hacim kaplar.\n5) Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_066",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Normal şartlar altında 5,6 L hacim kaplayan SO₃ gazı için;\nI. 0,25 moldür.\nII. Kütlesi 20 gramdır.\nIII. 6,02·10²³ tane molekül içerir.\nyargılarından hangileri doğrudur? (O: 16, S: 32 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mol sayısı: n = 5,6 / 22,4 = 0,25 mol. (I. yargı doğru)\n2) SO₃'ün mol kütlesi: M(SO₃) = 32 + 3 × 16 = 80 g/mol. Kütlesi: m = 0,25 × 80 = 20 gramdır. (II. yargı doğru)\n3) Molekül sayısı: 0,25 × 6,02·10²³ = 1,505·10²³ tanedir. 6,02·10²³ tane molekül 1 mol için geçerlidir. (III. yargı yanlış)\n4) Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_067",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "NK'da hacimleri eşit olan C₃H₈ ve CO₂ gazları için,\nI. Toplam atom sayıları\nII. Molekül sayıları\nIII. Kütleleri\nniceliklerinden hangileri eşittir? (H: 1, C: 12, O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Aynı şartlarda (NK) hacimleri eşit olan gazların mol sayıları da eşittir. Her ikisini de 1 mol kabul edelim.\n2) Toplam atom sayıları: 1 mol C₃H₈ bileşiğinde 3 + 8 = 11 mol atom, 1 mol CO₂ bileşiğinde 1 + 2 = 3 mol atom vardır. Eşit değildir. (I yanlış)\n3) Molekül sayıları: Mol sayıları eşit olduğundan molekül sayıları da eşittir (ikisi de 1·Nₐ tane molekül içerir). (II doğru)\n4) Mol kütleleri: M(C₃H₈) = 3 × 12 + 8 × 1 = 44 g/mol; M(CO₂) = 12 + 2 × 16 = 44 g/mol. Mol sayıları ve mol kütleleri eşit olduğundan kütleleri de eşittir. (III doğru)\n5) Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_068",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Aynı şartlar altında eşit kütledeki CH₄, O₂ ve SO₂ gazları ayrı ayrı özdeş esnek balonlara koyuluyor.\nBuna göre,\nI. Mol sayısı en fazla olan SO₂ gazıdır.\nII. Hacimleri eşittir.\nIII. Atom sayısı en fazla olan CH₄ gazıdır.\nyargılarından hangileri doğrudur? (H: 1, C: 12, O: 16, S: 32 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mol kütleleri: M(CH₄) = 12 + 4 = 16 g/mol, M(O₂) = 32 g/mol, M(SO₂) = 32 + 32 = 64 g/mol.\n2) Eşit kütle olarak ortak kat olan 64 gram alalım:\n   - n(CH₄) = 64 / 16 = 4 mol → toplam atom = 4 × 5 = 20 mol atom\n   - n(O₂) = 64 / 32 = 2 mol → toplam atom = 2 × 2 = 4 mol atom\n   - n(SO₂) = 64 / 64 = 1 mol → toplam atom = 1 × 3 = 3 mol atom\n3) Mol sayısı en fazla olan CH₄ gazıdır, en az olan SO₂'dir. (I yanlış)\n4) Aynı şartlarda hacim mol sayısıyla orantılı olduğundan hacimler eşit değildir (CH₄ > O₂ > SO₂). (II yanlış)\n5) Atom sayısı en fazla olan CH₄ gazıdır (20 mol atom). (III doğru)\n6) Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_069",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "2,408×10²³ tane altın atomu içeren yüzükteki altın atomları kaç moldür?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,2",
+      "B) 0,4",
+      "C) 0,6",
+      "D) 0,8",
+      "E) 1,2"
+    ],
+    "cevap": "B) 0,4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1 mol madde, Avogadro sayısı (Nₐ = 6,02×10²³) kadar tanecik içerir.\n2) Mol sayısını (n) bulmak için verilen tanecik sayısını Avogadro sayısına böleriz: n = N / Nₐ.\n3) n = (2,408×10²³) / (6,02×10²³) = 2,408 / 6,02 = 0,4 mol bulunur."
+  },
+  {
+    "id": "kim_06_orb_070",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "Kurşun kalemde saf grafitten oluşan karbon kullanılır.\nBir kurşun kalemde 0,240 gram karbon (C) atomu bulunduğuna göre kurşun kalemin içerdiği C atomu kaç moldür? (C: 12 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,02",
+      "B) 0,04",
+      "C) 0,2",
+      "D) 0,4",
+      "E) 2"
+    ],
+    "cevap": "A) 0,02",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kütleden mol sayısına geçmek için n = m / Mₐ formülünü kullanırız (m: kütle, Mₐ: mol kütlesi).\n2) Verilen değerler: m = 0,240 g ve Mₐ(C) = 12 g/mol.\n3) n = 0,240 / 12 = 0,02 mol olarak hesaplanır."
+  },
+  {
+    "id": "kim_06_orb_071",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "NK'da 11,2 litre hacim kaplayan NH₃ gazı için,\nI. 8,5 gramdır.\nII. 1 mol azot atomu içerir.\nIII. 9,03×10²³ tane H atomu içerir.\nifadelerinden hangileri doğrudur?\n(H: 1, N: 14 g/mol, Nₐ: 6,02×10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Normal koşullarda (NK) 1 mol gaz 22,4 L hacim kaplar. Buna göre n(NH₃) = 11,2 / 22,4 = 0,5 moldür.\n2) I. öncül: Mₐ(NH₃) = 14 + 3×1 = 17 g/mol. Kütle = 0,5 × 17 = 8,5 g (Doğru).\n3) II. öncül: 1 mol NH₃'te 1 mol N atomu vardır; 0,5 mol NH₃'te 0,5 mol N atomu bulunur (Yanlış).\n4) III. öncül: 0,5 mol NH₃'te 0,5 × 3 = 1,5 mol H atomu vardır. Tanecik sayısı = 1,5 × 6,02×10²³ = 9,03×10²³ tanedir (Doğru)."
+  },
+  {
+    "id": "kim_06_orb_072",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "4 gram CH₄ gazı için,\nI. 0,25 moldür.\nII. 3,01×10²³ tane molekül içerir.\nIII. Normal koşullarda 5,6 litre hacim kaplar.\nyargılarından hangileri doğrudur?\n(H: 1, C: 12 g/mol, Avogadro sayısı (Nₐ): 6,02×10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) CH₄'ün mol kütlesi Mₐ = 12 + 4×1 = 16 g/mol'dür.\n2) I. öncül: n = m / Mₐ = 4 / 16 = 0,25 mol (Doğru).\n3) II. öncül: Molekül sayısı = 0,25 × 6,02×10²³ = 1,505×10²³ tanedir; 3,01×10²³ değildir (Yanlış).\n4) III. öncül: Normal koşullarda 1 mol gaz 22,4 L hacim kapladığından V = 0,25 × 22,4 = 5,6 L olur (Doğru)."
+  },
+  {
+    "id": "kim_06_orb_073",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "KCN zehirli bir tuzdur. Vücut ağırlığının her bir kg'ı için öldürücü doz yaklaşık 0,1×10⁻³ moldür.\nBuna göre 80 kg ağırlığındaki bir kişi için öldürücü doz kaç mg'dır? (C: 12, N: 14, K: 39 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 6,5",
+      "B) 65",
+      "C) 52",
+      "D) 520",
+      "E) 650"
+    ],
+    "cevap": "D) 520",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 80 kg için öldürücü mol sayısı: 80 × 0,1×10⁻³ = 8×10⁻³ moldür.\n2) KCN'nin mol kütlesi: Mₐ(KCN) = 39 + 12 + 14 = 65 g/mol.\n3) Gram cinsinden kütle: m = n × Mₐ = 8×10⁻³ × 65 = 520×10⁻³ g = 0,52 g.\n4) 1 g = 1000 mg olduğundan 0,52 g = 520 mg bulunur."
+  },
+  {
+    "id": "kim_06_orb_074",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "0,1 mol Mg₃N₂ bileşiği ile ilgili:\nI. Kütlesi 10 gramdır.\nII. Toplam 0,5 mol atom içerir.\nIII. 7,2 g Mg atomu içerir.\nyargılarından hangileri doğrudur? (N: 14, Mg: 24 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve III",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. öncül: Mₐ(Mg₃N₂) = 3×24 + 2×14 = 72 + 28 = 100 g/mol. 0,1 mol bileşik = 0,1 × 100 = 10 g (Doğru).\n2) II. öncül: 1 mol Mg₃N₂ bileşiğinde 3 + 2 = 5 mol atom bulunur. 0,1 mol bileşikte 0,1 × 5 = 0,5 mol atom vardır (Doğru).\n3) III. öncül: 0,1 mol bileşikte 0,1 × 3 = 0,3 mol Mg atomu bulunur. Mg kütlesi = 0,3 × 24 = 7,2 g (Doğru)."
+  },
+  {
+    "id": "kim_06_orb_075",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "İnsan vücudunun yaklaşık %75'i sudur.\n72 kg'lık bir insanın vücudunda yaklaşık olarak kaç mol su vardır? (H: 1, O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 30",
+      "B) 300",
+      "C) 400",
+      "D) 3000",
+      "E) 4000"
+    ],
+    "cevap": "D) 3000",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 72 kg'lık vücuttaki su kütlesi: 72 × (75 / 100) = 54 kg = 54000 g.\n2) Suyun (H₂O) mol kütlesi: Mₐ = 2×1 + 16 = 18 g/mol.\n3) Mol sayısı: n = m / Mₐ = 54000 / 18 = 3000 mol su bulunur."
+  },
+  {
+    "id": "kim_06_orb_076",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "I. 0,2 mol CH₄ bileşiğinde toplam 1 mol atom bulunur.\nII. Toplam 6 mol H atomu içeren NH₃ bileşiği 34 gramdır.\nIII. Avogadro sayısı kadar atom içeren SO₃ bileşiği 1 moldür.\nYukarıda verilen yargılardan hangileri doğrudur?\n(H: 1, N: 14 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. öncül: 1 mol CH₄'te 1 + 4 = 5 mol atom vardır. 0,2 mol CH₄'te 0,2 × 5 = 1 mol atom bulunur (Doğru).\n2) II. öncül: 1 mol NH₃'te 3 mol H atomu vardır. 6 mol H atomu içeren NH₃ = 6 / 3 = 2 moldür. Mₐ(NH₃) = 14 + 3 = 17 g/mol olduğundan kütle = 2 × 17 = 34 g'dır (Doğru).\n3) III. öncül: Avogadro sayısı kadar atom = 1 mol atom demektir. 1 mol SO₃'te 4 mol atom olduğu için 1 mol atom içeren SO₃ sadece 1/4 = 0,25 moldür (Yanlış)."
+  },
+  {
+    "id": "kim_06_orb_077",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "0,1 mol XF₂ bileşiği 6,2 gramdır.\nBuna göre bileşikteki 1 tane X atomunun kütlesi kaç akb'dir? (F: 19 g/mol, Nₐ: Avogadro sayısı)",
+    "gorsel": null,
+    "siklar": [
+      "A) 24",
+      "B) Nₐ/24",
+      "C) 12",
+      "D) 12/Nₐ",
+      "E) 24/Nₐ"
+    ],
+    "cevap": "A) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 0,1 mol XF₂ 6,2 g ise 1 mol XF₂ = 6,2 / 0,1 = 62 gramdır.\n2) Mol kütlesinden X'in atom kütlesini bulalım: X + 2×19 = 62 → X + 38 = 62 → X = 24 g/mol.\n3) Bir elementin 1 molünün gram cinsinden kütlesi sayısal olarak 1 tane atomunun akb cinsinden kütlesine eşittir. Dolayısıyla 1 tane X atomu 24 akb'dir."
+  },
+  {
+    "id": "kim_06_orb_078",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "NK'da 11,2 litresi 26 gram olan CO₂ ve SO₂ gazları karışımında kaç mol CO₂ gazı bulunur?\n(C: 12, O: 16, S: 32 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,3",
+      "B) 0,4",
+      "C) 0,5",
+      "D) 0,6",
+      "E) 0,9"
+    ],
+    "cevap": "A) 0,3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) NK'da toplam mol sayısı: n_toplam = 11,2 / 22,4 = 0,5 mol.\n2) Mol kütleleri: Mₐ(CO₂) = 12 + 2×16 = 44 g/mol; Mₐ(SO₂) = 32 + 2×16 = 64 g/mol.\n3) CO₂'nin mol sayısına x dersek SO₂ (0,5 - x) mol olur.\n4) Kütle denklemi: 44x + 64(0,5 - x) = 26 → 44x + 32 - 64x = 26 → 20x = 6 → x = 0,3 mol CO₂ bulunur."
+  },
+  {
+    "id": "kim_06_orb_079",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "0,3 mol CaCO₃ katısı için aşağıdakilerden hangisi yanlıştır?\n(C: 12, O: 16, Ca: 40 g/mol, Nₐ: Avogadro sayısı)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,3 Nₐ tane Ca atomu içerir.",
+      "B) Toplam 1,5 mol atom içerir.",
+      "C) 3,6 gram C atomu içerir.",
+      "D) 30 Nₐ.akb'dir.",
+      "E) NK'da 6,72 L hacim kaplar."
+    ],
+    "cevap": "E) NK'da 6,72 L hacim kaplar.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A) 0,3 mol bileşikte 0,3 mol = 0,3 Nₐ tane Ca atomu vardır (Doğru).\n2) B) 1 mol CaCO₃'ta 5 mol atom vardır; 0,3 × 5 = 1,5 mol atom içerir (Doğru).\n3) C) 0,3 mol C atomu = 0,3 × 12 = 3,6 gramdır (Doğru).\n4) D) Mₐ(CaCO₃) = 40 + 12 + 48 = 100 g/mol olduğundan 0,3 molü 30 gramdır. 1 g = Nₐ akb olduğu için 30 g = 30 Nₐ akb'dir (Doğru).\n5) E) Normal koşullarda 1 molün 22,4 L hacim kaplaması kuralı yalnızca gazlar için geçerlidir; CaCO₃ katı olduğu için 6,72 L hacim kaplamaz (Yanlış)."
+  },
+  {
+    "id": "kim_06_orb_080",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "Aşağıda verilen atom, iyon ve bileşiklerden hangisinin mol sayısı en fazladır? (He: 4 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,2 Formül-gram NaNO₃",
+      "B) 0,1 İyon-gram PO₄³⁻",
+      "C) 0,3 Atom-gram Cu",
+      "D) 0,4 Gram He",
+      "E) 0,2 Molekül-gram CO₂"
+    ],
+    "cevap": "C) 0,3 Atom-gram Cu",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Formül-gram, iyon-gram, atom-gram ve molekül-gram ifadelerinin tamamı doğrudan 'mol' anlamına gelir.\n2) A = 0,2 mol, B = 0,1 mol, C = 0,3 mol, E = 0,2 moldür.\n3) D şıkkında kütle verilmiştir: n(He) = 0,4 g / 4 g/mol = 0,1 mol.\n4) Karşılaştırma yapıldığında en büyük mol sayısı 0,3 mol ile C şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_081",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "0,3 mol SO₂ gazı ile ilgili,\nI. Kütlesi 9,6 gramdır.\nII. Normal koşullarda 6,72 litre hacim kaplar.\nIII. 0,9 mol atom içerir.\nyargılarından hangileri doğrudur? (O: 16, S: 32 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Öncelikle SO₂'nin 1 molünün kütlesini (mol kütlesini) bulalım: 32 + 2 × 16 = 64 g/mol. Bu durumda 0,3 mol SO₂'nin kütlesi m = 0,3 × 64 = 19,2 gramdır. I. yargı yanlıştır.\n2) Normal koşullarda (NK) 1 mol gaz 22,4 L hacim kaplar. 0,3 mol SO₂ gazı V = 0,3 × 22,4 = 6,72 L hacim kaplar. II. yargı doğrudur.\n3) 1 mol SO₂ molekülünde 1 mol S ve 2 mol O olmak üzere toplam 3 mol atom vardır. 0,3 mol SO₂'de ise 0,3 × 3 = 0,9 mol atom bulunur. III. yargı doğrudur."
+  },
+  {
+    "id": "kim_06_orb_082",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "1 tane X atomunun kütlesi 40/N gramdır.\nBuna göre N/40 aşağıdakilerden hangisine eşittir? (N: Avogadro sayısı)",
+    "gorsel": null,
+    "siklar": [
+      "A) 40 gramdaki atom sayısı",
+      "B) 1 mol X atomunun kütlesi",
+      "C) 1 gram içindeki atom sayısı",
+      "D) 1 mol X elementi içindeki atom sayısı",
+      "E) X elementinin 1 akb'si içindeki atom sayısı"
+    ],
+    "cevap": "C) 1 gram içindeki atom sayısı",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1 tane X atomunun kütlesi 40/N gram ise 1 mol yani N tane X atomunun kütlesi N × (40/N) = 40 gramdır.\n2) Orantı kuralım: 40 gram X'te N tane atom varsa, 1 gram X'te kaç tane atom vardır?\n3) İçler dışlar çarpımıyla 1 gramdaki atom sayısı = N / 40 olarak bulunur."
+  },
+  {
+    "id": "kim_06_orb_083",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "Avogadro sayısı kadar atom içeren SO₃ gazı ile ilgili aşağıdakilerden hangisi doğrudur? (O: 16, S: 32 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 80 gramdır.",
+      "B) NK'da 22,4 litre hacim kaplar.",
+      "C) 0,25 moldür.",
+      "D) 32 gram Kükürt (S) içerir.",
+      "E) 3 mol O atomu içerir."
+    ],
+    "cevap": "C) 0,25 moldür.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Avogadro sayısı kadar atom demek, 1 mol atom demektir.\n2) 1 mol SO₃ bileşiğinde 1 mol S ve 3 mol O olmak üzere toplam 4 mol atom bulunur.\n3) Orantı kuralım: 4 mol atom içeren SO₃ 1 mol ise, 1 mol atom içeren SO₃ = 1 / 4 = 0,25 moldür (C doğrudur).\n4) Diğer şıkları kontrol edelim: SO₃'ün mol kütlesi 32 + 3 × 16 = 80 g/mol'dür; 0,25 molü 20 gramdır, NK'da 5,6 L hacim kaplar, 8 g S ve 0,75 mol O içerir."
+  },
+  {
+    "id": "kim_06_orb_084",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "Mol sayıları eşit olan NO ve CO₂ gaz karışımının toplam kütlesi 148 gramdır.\nBuna göre gaz karışımının NK'daki hacmi kaç litredir? (C: 12, N: 14, O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) 11,2",
+      "B) 22,4",
+      "C) 44,8",
+      "D) 56",
+      "E) 89,6"
+    ],
+    "cevap": "E) 89,6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Gazların mol sayıları eşit olduğundan her birine n mol diyelim.\n2) Mol kütlelerini hesaplayalım: NO = 14 + 16 = 30 g/mol, CO₂ = 12 + 2 × 16 = 44 g/mol.\n3) Toplam kütle: 30n + 44n = 74n = 148 g → buradan n = 2 mol bulunur.\n4) Karışımdaki toplam gaz molü = 2 + 2 = 4 moldür. NK'da 1 mol gaz 22,4 L olduğuna göre toplam hacim = 4 × 22,4 = 89,6 L olur."
+  },
+  {
+    "id": "kim_06_orb_085",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "Kükürt (S) atomunun kütlesi 32 akb'dir. Oksijen (O) atomunun kütlesi 16 akb'dir.\nBuna göre;\nI. 1 tane SO₂ molekülü 64 akb'dir.\nII. SO₃'ün mol kütlesi 80 gramdır.\nIII. SO₂'nin bir molünün kütlesi 64 akb'dir.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) akb (atomik kütle birimi) tek bir taneciğin kütlesini ifade etmek için kullanılır. 1 tane SO₂ molekülü 32 + 2 × 16 = 64 akb'dir. I. yargı doğrudur.\n2) Mol kütlesi ise 1 mol (Avogadro sayısı kadar) taneciğin gram cinsinden kütlesidir. SO₃ için 32 + 3 × 16 = 80 gram/mol'dür. II. yargı doğrudur.\n3) SO₂'nin 1 molünün kütlesi 64 gramdır, 64 akb değildir (64 akb yalnızca 1 molekülün kütlesidir). III. yargı yanlıştır."
+  },
+  {
+    "id": "kim_06_orb_086",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "I. 0,1 mol N₂\nII. 1 tane azot molekülü\nIII. 2 mol azot atomu\nYukarıdaki maddelerin kütlelerinin karşılaştırılması hangi seçenekte doğru verilmiştir? (N: 14 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) III > II > I",
+      "B) I > II > III",
+      "C) III > I > II",
+      "D) I > III > II",
+      "E) II = III > I"
+    ],
+    "cevap": "C) III > I > II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. madde: N₂'nin mol kütlesi 2 × 14 = 28 g/mol'dür. 0,1 mol N₂ = 0,1 × 28 = 2,8 gramdır.\n2) II. madde: 1 tane azot molekülü (N₂), 28 akb kütleye sahiptir (gram cinsinden 28 / Nₐ gram olur ki çok küçük bir değerdir).\n3) III. madde: 2 mol N atomu = 2 × 14 = 28 gramdır.\n4) Kütleleri büyükten küçüğe sıralarsak: 28 g > 2,8 g > 28 akb, yani III > I > II olur."
+  },
+  {
+    "id": "kim_06_orb_087",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "I. 1 mol O atomu içeren SO₂\nII. 1,2 gram H₂ gazı\nIII. 3,6×10²⁴ tane N₂ molekülü\nYukarıdaki maddelerin mol sayılarının karşılaştırılması hangi seçenekte doğru verilmiştir? (H: 1 g/mol, Nₐ: 6×10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) III > II > I",
+      "B) III > I > II",
+      "C) I = II = III",
+      "D) I > III > II",
+      "E) II > III > I"
+    ],
+    "cevap": "A) III > II > I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. madde: 1 mol SO₂'de 2 mol O atomu vardır. O hâlde 1 mol O atomu içeren SO₂ = 1 / 2 = 0,5 moldür.\n2) II. madde: H₂'nin mol kütlesi 2 × 1 = 2 g/mol'dür. n = m / M = 1,2 / 2 = 0,6 mol H₂ gazıdır.\n3) III. madde: Mol sayısı n = tanecik sayısı / Nₐ = (3,6×10²⁴) / (6×10²³) = 6 mol N₂ molekülüdür.\n4) Mol sayıları: 6 > 0,6 > 0,5 olduğundan sıralama III > II > I şeklindedir."
+  },
+  {
+    "id": "kim_06_orb_088",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "Elmas saf karbondur ve 1 karat elmas 0,200 gramdır.\nBuna göre bir tektaş yüzükteki 1,8 karat elmasta kaç tane karbon atomu vardır? (C: 12 g/mol, Nₐ: 6,02×10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) 1,806×10²²",
+      "B) 1,806×10²³",
+      "C) 3,612×10²²",
+      "D) 3,612×10²³",
+      "E) 2,709×10²³"
+    ],
+    "cevap": "A) 1,806×10²²",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1,8 karat elmasın kütlesini gram olarak bulalım: m = 1,8 × 0,200 = 0,36 gram karbon.\n2) Karbonun mol sayısını hesaplayalım: n = 0,36 / 12 = 0,03 mol.\n3) Atom sayısını bulmak için mol sayısını Avogadro sayısıyla çarpalım: 0,03 × 6,02×10²³ = 0,1806×10²³ = 1,806×10²² tane karbon atomu vardır."
+  },
+  {
+    "id": "kim_06_orb_089",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "İçerdikleri oksijen atom sayıları eşit olan O₂ ve O₃ gazları için;\nI. Mol sayıları\nII. Kütleleri\nIII. NK'daki hacimleri\nniceliklerinden hangileri aynıdır? (O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki gazın da eşit sayıda, örneğin 6 mol O atomu içerdiğini kabul edelim.\n2) Bu durumda O₂ gazı 6 / 2 = 3 mol, O₃ gazı ise 6 / 3 = 2 mol olur. Dolayısıyla mol sayıları farklıdır (I yanlış).\n3) Her iki gaz da yalnızca oksijen atomundan oluştuğu ve eşit sayıda O atomu içerdiği için kütleleri eşittir: ikisi de 6 × 16 = 96 gramdır (II doğru).\n4) NK'daki hacim mol sayısıyla doğru orantılıdır (V = n × 22,4). Mol sayıları farklı olduğundan hacimleri de farklıdır (III yanlış)."
+  },
+  {
+    "id": "kim_06_orb_090",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "Flor (F) elementinin mol kütlesi 19,0 g ve Avogadro sayısı 6,02×10²³ olduğuna göre, 38/(6,02×10²³) değeri aşağıdakilerden hangisini ifade eder?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1 mol F atomunun kütlesi",
+      "B) 1 mol F₂ molekülünün kütlesi",
+      "C) 1 gram F₂ deki atom sayısı",
+      "D) 1 gram F₂ deki molekül sayısı",
+      "E) 1 tane F₂ molekülünün kütlesi"
+    ],
+    "cevap": "E) 1 tane F₂ molekülünün kütlesi",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) F atomunun mol kütlesi 19 g olduğuna göre, F₂ molekülünün 1 molünün kütlesi 2 × 19 = 38 gramdır.\n2) 1 mol F₂ molekülü, 6,02×10²³ tane F₂ molekülü içerir ve toplam kütlesi 38 gramdır.\n3) Toplam kütleyi molekül sayısına bölersek (38 / 6,02×10²³), tek bir F₂ molekülünün gram cinsinden kütlesini bulmuş oluruz."
+  },
+  {
+    "id": "kim_06_orb_091",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "CaSO₄.nH₂O bileşiği molce % 50 oksijen atomu içermektedir.\nBuna göre;\nI. n sayısı 2'dir.\nII. 0,2 mol bileşikte 0,8 mol oksijen atomu bulunur.\nIII. 1 mol katı bileşik yeterince ısıtıldığında kütlesi 18 gram azalır.\nyargılarından hangileri doğrudur? (H: 1, O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1 mol CaSO₄.nH₂O bileşiğinde 1 Ca + 1 S + (4 + n) O + 2n H = toplam (6 + 3n) mol atom vardır.\n2) Atomların molce % 50'si oksijen olduğuna göre O atomu sayısı toplam atom sayısının yarısıdır: (4 + n) / (6 + 3n) = 1 / 2 → 8 + 2n = 6 + 3n → n = 2 bulunur (I doğru).\n3) Formül CaSO₄.2H₂O'dur; 1 molünde 4 + 2 = 6 mol O atomu vardır. 0,2 mol bileşikte 0,2 × 6 = 1,2 mol O atomu bulunur (II yanlış).\n4) 1 mol bileşik ısıtıldığında yapısındaki 2 mol H₂O buharlaşır; H₂O = 18 g/mol olduğundan kütle azalması 2 × 18 = 36 gramdır (III yanlış)."
+  },
+  {
+    "id": "kim_06_orb_092",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "I. 1 tane O₂ molekülü\nII. 1 gram H₂ gazı\nIII. 1 tane H₂ molekülü\nMaddelerinin kütleleri arasındaki ilişki aşağıdakilerden hangisinde doğru verilmiştir? (H: 1, O: 16 g/mol)",
+    "gorsel": null,
+    "siklar": [
+      "A) II > I = III",
+      "B) II > I > III",
+      "C) I > II = III",
+      "D) III > II > I",
+      "E) II > III > I"
+    ],
+    "cevap": "B) II > I > III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. madde: 1 tane O₂ molekülünün kütlesi 2 × 16 = 32 akb'dir (gram olarak 32 / Nₐ g).\n2) II. madde: 1 gram H₂ gazının kütlesi doğrudan 1 gramdır (yani Nₐ akb).\n3) III. madde: 1 tane H₂ molekülünün kütlesi 2 × 1 = 2 akb'dir (gram olarak 2 / Nₐ g).\n4) 1 gram, tek bir molekülün kütlesinden çok daha büyüktür; 32 akb de 2 akb'den büyüktür. Sıralama II > I > III olur."
+  },
+  {
+    "id": "kim_06_orb_093",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "3,01.10²³ tane atom içeren He gazı kaç moldür?\n(Avogadro sayısı: 6,02.10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,2",
+      "B) 0,5",
+      "C) 1,0",
+      "D) 2,0",
+      "E) 6,0"
+    ],
+    "cevap": "B) 0,5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1 mol madde, Avogadro sayısı kadar yani 6,02.10²³ tane tanecik içerir.\n2) He gazı tek atomlu (atomik) bir element olduğundan 1 mol He gazında 6,02.10²³ tane He atomu vardır.\n3) Mol sayısını bulmak için verilen atom sayısını Avogadro sayısına böleriz: n = (3,01.10²³) / (6,02.10²³) = 0,5 mol."
+  },
+  {
+    "id": "kim_06_orb_094",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "0,3 mol SO₃ bileşiğinde toplam kaç mol atom bulunur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,3",
+      "B) 0,6",
+      "C) 0,9",
+      "D) 1,2",
+      "E) 2,4"
+    ],
+    "cevap": "D) 1,2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Formüle göre 1 mol SO₃ bileşiğinde 1 mol S atomu ve 3 mol O atomu olmak üzere toplam 1 + 3 = 4 mol atom bulunur.\n2) Bileşiğin mol sayısını içindeki toplam atom sayısıyla çarparız: 0,3 × 4 = 1,2 mol atom bulunur."
+  },
+  {
+    "id": "kim_06_orb_095",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "1 mol Fosforik asit (H₃PO₄) içerisinde kaç tane hidrojen atomu bulunur? (Avogadro sayısı: 6,02.10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) 6,02.10²³",
+      "B) 12,04.10²³",
+      "C) 18,06.10²³",
+      "D) 24,08.10²³",
+      "E) 48,16.10²³"
+    ],
+    "cevap": "C) 18,06.10²³",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) H₃PO₄ formülündeki H'nin alt indisi 3 olduğu için 1 mol H₃PO₄ bileşiğinde 3 mol H atomu vardır.\n2) 1 mol atom 6,02.10²³ tane olduğuna göre, 3 mol H atomu: 3 × 6,02.10²³ = 18,06.10²³ tane H atomu içerir."
+  },
+  {
+    "id": "kim_06_orb_096",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "3 mol NH₃ bileşiğinde toplam kaç tane atom bulunur?\n(Avogadro sayısı: Nₐ)",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 12",
+      "C) Nₐ",
+      "D) 4Nₐ",
+      "E) 12Nₐ"
+    ],
+    "cevap": "E) 12Nₐ",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1 mol NH₃ molekülünde 1 mol N ve 3 mol H olmak üzere toplam 1 + 3 = 4 mol atom vardır.\n2) 3 mol NH₃ bileşiğinde toplam 3 × 4 = 12 mol atom bulunur.\n3) 1 mol tanecik Nₐ tane olduğu için 12 mol atom = 12Nₐ tane atom eder."
+  },
+  {
+    "id": "kim_06_orb_097",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "0,25 mol H₂CrO₄ bileşiğinde kaç tane oksijen atomu vardır? (Avogadro sayısı: 6.10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) 1,5.10²³",
+      "B) 3.10²³",
+      "C) 6.10²³",
+      "D) 12.10²³",
+      "E) 24.10²³"
+    ],
+    "cevap": "C) 6.10²³",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1 mol H₂CrO₄ bileşiğinde 4 mol oksijen (O) atomu vardır.\n2) 0,25 mol bileşikteki O atomunun mol sayısı: 0,25 × 4 = 1 mol O atomudur.\n3) 1 mol O atomu da Avogadro sayısı kadar yani 6.10²³ tane oksijen atomu içerir."
+  },
+  {
+    "id": "kim_06_orb_098",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "0,2 mol asetilen (C₂H₂) gazı kaç tane H atomu içerir?\n(Avogadro sayısı : 6,02.10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) 2,408.10²³",
+      "B) 6,02.10²³",
+      "C) 12,04.10²³",
+      "D) 18,06.10²³",
+      "E) 24,08.10²³"
+    ],
+    "cevap": "A) 2,408.10²³",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1 mol C₂H₂ bileşiğinde 2 mol H atomu bulunur.\n2) 0,2 mol C₂H₂ gazındaki H atomu mol sayısı: 0,2 × 2 = 0,4 mol H atomudur.\n3) Tane sayısını bulmak için Avogadro sayısı ile çarparız: 0,4 × 6,02.10²³ = 2,408.10²³ tane H atomu içerir."
+  },
+  {
+    "id": "kim_06_orb_099",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Aşağıdakilerden hangisi en fazla sayıda atom içerir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2,2 mol He gazı",
+      "B) 1,2 mol O₂ gazı",
+      "C) 0,4 mol C₂H₆ gazı",
+      "D) 6,02x10²³ tane H₂ gazı",
+      "E) 3,01x10²³ tane CO₂ gazı"
+    ],
+    "cevap": "C) 0,4 mol C₂H₆ gazı",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tüm seçeneklerdeki toplam atom mol sayılarını karşılaştıralım:\n- A) 2,2 mol He → 2,2 × 1 = 2,2 mol atom\n- B) 1,2 mol O₂ → 1,2 × 2 = 2,4 mol atom\n- C) 0,4 mol C₂H₆ → 0,4 × (2 + 6) = 3,2 mol atom\n- D) 6,02x10²³ tane H₂ = 1 mol H₂ → 1 × 2 = 2 mol atom\n- E) 3,01x10²³ tane CO₂ = 0,5 mol CO₂ → 0,5 × 3 = 1,5 mol atom\n2) En fazla atom sayısı 3,2 mol atom ile C şıkkındadır."
+  },
+  {
+    "id": "kim_06_orb_100",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "8 mol atom içeren PH₃ (fosfin) gazı kaç moldür?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,25",
+      "B) 0,5",
+      "C) 1",
+      "D) 2",
+      "E) 4"
+    ],
+    "cevap": "D) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1 mol PH₃ molekülünde 1 mol P ve 3 mol H olmak üzere toplam 1 + 3 = 4 mol atom bulunur.\n2) Toplam 8 mol atom içermesi için bileşiğin mol sayısı: 8 / 4 = 2 mol olmalıdır."
+  },
+  {
+    "id": "kim_06_orb_101",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "12,04x10²³ tane H atomu içeren H₂SO₄ bileşiği ile ilgili,\nI. 2 moldür.\nII. 1 mol S atomu içerir.\nIII. 6,02x10²³ tane H₂SO₄ molekülü içerir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) H atomunun mol sayısı: (12,04x10²³) / (6,02x10²³) = 2 mol H atomudur.\n2) 1 mol H₂SO₄ bileşiğinde 2 mol H atomu bulunduğu için elimizdeki bileşik 1 moldür. (I. yargı yanlıştır)\n3) 1 mol H₂SO₄ içinde 1 mol S atomu bulunur. (II. yargı doğrudur)\n4) 1 mol bileşik, Avogadro sayısı kadar yani 6,02x10²³ tane molekül içerir. (III. yargı doğrudur)"
+  },
+  {
+    "id": "kim_06_orb_102",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "0,6 mol H atomu içeren C₃H₆ bileşiği kaç tane atom içerir? (Avogadro sayısı: Nₐ)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,1",
+      "B) 0,6",
+      "C) 0,9",
+      "D) 0,1Nₐ",
+      "E) 0,9Nₐ"
+    ],
+    "cevap": "E) 0,9Nₐ",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1 mol C₃H₆ bileşiğinde 6 mol H atomu vardır. 0,6 mol H atomu içeren bileşik miktarı: 0,6 / 6 = 0,1 mol C₃H₆ olur.\n2) 1 mol C₃H₆ toplam 3 + 6 = 9 mol atom içerdiğinden, 0,1 mol bileşikte 0,1 × 9 = 0,9 mol atom bulunur.\n3) Tane cinsinden ifade edersek 0,9 mol atom = 0,9Nₐ tane atom içerir."
+  },
+  {
+    "id": "kim_06_orb_103",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "İçinde 0,25 mol CH₄ gazı bulunan sabit hacimli bir kaba musluk yardımıyla 1 mol NH₃ gazı gönderiliyor ve musluk kapatılıyor.\nBuna göre, kapta toplam kaç tane H atomu vardır? (Avogadro sayısı: Nₐ)",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 4",
+      "C) Nₐ",
+      "D) 3Nₐ",
+      "E) 4Nₐ"
+    ],
+    "cevap": "E) 4Nₐ",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 0,25 mol CH₄ gazındaki H atomu sayısı: 0,25 × 4 = 1 mol H atomudur.\n2) Kaba eklenen 1 mol NH₃ gazındaki H atomu sayısı: 1 × 3 = 3 mol H atomudur.\n3) Kapta toplam 1 + 3 = 4 mol H atomu vardır. Tane cinsinden bu değer 4Nₐ tane H atomuna eşittir."
+  },
+  {
+    "id": "kim_06_orb_104",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilen maddelerden hangisinin mol sayısı 1'e eşittir? (Avogadro sayısı: Nₐ)",
+    "gorsel": null,
+    "siklar": [
+      "A) 1 mol O atomu içeren CO₂",
+      "B) 2Nₐ tane H atomu içeren C₂H₄",
+      "C) 0,5Nₐ tane N atomu içeren N₂O",
+      "D) 4 mol C atomu içeren C₂H₅OH",
+      "E) 4Nₐ tane atom içeren NH₃"
+    ],
+    "cevap": "E) 4Nₐ tane atom içeren NH₃",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Seçeneklerin mol sayılarını ayrı ayrı hesaplayalım:\n- A) 1 mol O / 2 = 0,5 mol CO₂\n- B) 2Nₐ tane H = 2 mol H → 2 / 4 = 0,5 mol C₂H₄\n- C) 0,5Nₐ tane N = 0,5 mol N → 0,5 / 2 = 0,25 mol N₂O\n- D) 4 mol C / 2 = 2 mol C₂H₅OH\n- E) 4Nₐ tane atom = 4 mol atom. 1 mol NH₃ içinde 4 mol atom olduğu için 4 / 4 = 1 mol NH₃ bulunur.\n2) Mol sayısı 1'e eşit olan madde E şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_105",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "6.10⁻²² mol atom içeren N₂O₄ gazı kaç tane molekül içerir? (Avogadro sayısı: 6.10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 6",
+      "C) 10",
+      "D) 36",
+      "E) 60"
+    ],
+    "cevap": "E) 60",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) 1 mol N₂O₄ molekülünde 2 + 4 = 6 mol atom bulunur.\n2) 6.10⁻²² mol atom içeren N₂O₄ gazının mol sayısı: (6.10⁻²²) / 6 = 10⁻²² mol olur.\n3) Molekül sayısını bulmak için mol sayısını Avogadro sayısıyla çarparız: 10⁻²² × 6.10²³ = 6.10¹ = 60 tane molekül içerir."
+  },
+  {
+    "id": "kim_06_orb_106",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "n mol Na₂CO₃ katısıyla ilgili,\nI. 2n mol Na atomu içerir.\nII. 3 tane O atomu içerir.\nIII. Toplam 6Nₐ tane atom içerir.\nyargılarından hangileri doğrudur? (Nₐ: Avogadro sayısı)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. yargı: 1 mol Na₂CO₃ katısında 2 mol Na atomu vardır; n mol katıda 2n mol Na atomu bulunur. (Doğru)\n2) II. yargı: n mol katıda 3n mol yani 3nNₐ tane O atomu bulunur, 3 tane değil. (Yanlış)\n3) III. yargı: 1 mol Na₂CO₃ toplam 2 + 1 + 3 = 6 mol atom içerir; n mol katıda 6n mol yani 6nNₐ tane atom bulunur. (Yanlış)"
+  },
+  {
+    "id": "kim_06_orb_107",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "6,02.10²² tane ozon (O₃) molekülünün içerdiği kadar atom içeren oksijen (O₂) molekülü kaç moldür?\n(Avogadro sayısı: 6,02.10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,05",
+      "B) 0,15",
+      "C) 0,5",
+      "D) 1,0",
+      "E) 1,5"
+    ],
+    "cevap": "B) 0,15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ozonun mol sayısı: (6,02.10²²) / (6,02.10²³) = 0,1 mol O₃.\n2) 0,1 mol O₃ molekülündeki toplam atom sayısı: 0,1 × 3 = 0,3 mol atomdur.\n3) 1 mol O₂ molekülü 2 mol atom içerir. İçinde 0,3 mol atom bulunan O₂ gazının mol sayısı: 0,3 / 2 = 0,15 mol olur."
+  },
+  {
+    "id": "kim_06_ayd_001",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "8 gram C₃H₄ ile 25,6 gram O₂ artansız tepkimeye girerek bir miktar CO₂ ve 7,2 gram H₂O bileşiklerini oluşturmaktadır. Verilen bilgilere göre oluşan CO₂ bileşiğinin kütlesi kaç gramdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4,4",
+      "B) 8,8",
+      "C) 17,6",
+      "D) 22,4",
+      "E) 26,4"
+    ],
+    "cevap": "E) 26,4",
+    "aciklama": "Kütlenin Korunumu Kanunu'na göre bir kimyasal tepkimede tepkimeye giren maddelerin toplam kütlesi, oluşan ürünlerin toplam kütlesine eşittir. Artansız tepkimede girenlerin tamamı harcanır: 8 g C₃H₄ + 25,6 g O₂ = 33,6 g toplam kütle. Ürünlerin toplam kütlesi de 33,6 g olmalıdır. Oluşan H₂O 7,2 g olduğuna göre, CO₂ kütlesi = 33,6 - 7,2 = 26,4 gramdır."
+  },
+  {
+    "id": "kim_06_ayd_002",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "2X₂ + 3Y₂ → 2X₂Y₃ tepkimesine göre 6 gram X₂, 9,6 gram Y₂ tam verimle reaksiyona girerek X₂Y₃ bileşiğini oluşturuyor. Tepkime sonunda 0,4 gram X₂ arttığına göre oluşan X₂Y₃ bileşiği kaç gramdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 7,6",
+      "B) 11,2",
+      "C) 12,8",
+      "D) 15,2",
+      "E) 16"
+    ],
+    "cevap": "D) 15,2",
+    "aciklama": "Kütlenin Korunumu Kanunu gereği oluşan bileşiğin kütlesi, tepkimede yalnızca harcanan maddelerin kütleleri toplamına eşittir (artan madde bileşiğe katılmaz). Başlangıçta 6 g X₂ alınmış ve 0,4 g artmışsa harcanan X₂ = 6 - 0,4 = 5,6 gramdır. Tam verimle gerçekleşen tepkimede Y₂ tamamen harcandığı için harcanan Y₂ = 9,6 gramdır. Oluşan X₂Y₃ bileşiği = 5,6 + 9,6 = 15,2 gramdır."
+  },
+  {
+    "id": "kim_06_ayd_003",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "Al₂S₃ bileşiğinde elementlerin kütlece birleşme oranı (m(Al) / m(S)) kaçtır? (Al = 27, S = 32)",
+    "gorsel": null,
+    "siklar": [
+      "A) 27/16",
+      "B) 9/16",
+      "C) 27/32",
+      "D) 9/12",
+      "E) 16/9"
+    ],
+    "cevap": "B) 9/16",
+    "aciklama": "Bir bileşikteki elementlerin kütlece birleşme oranı, formüldeki atom sayıları ile atom kütlelerinin çarpımlarının oranına eşittir. Al₂S₃ formülünde 2 mol Al ve 3 mol S atomu bulunur. Buna göre: m(Al) / m(S) = (2 × 27) / (3 × 32) = 54 / 96. Pay ve payda 6 ile sadeleştirildiğinde oran 9/16 bulunur."
+  },
+  {
+    "id": "kim_06_ayd_004",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "X₂Y₃ bileşiğinde elementlerin kütlece birleşme oranı X / Y = 7/3 tür. X elementinin atom kütlesi 56 ise Y elementinin atom kütlesi kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 16",
+      "B) 32",
+      "C) 40",
+      "D) 64",
+      "E) 72"
+    ],
+    "cevap": "A) 16",
+    "aciklama": "X₂Y₃ bileşiğindeki kütlece birleşme oranı, atom sayıları ile atom kütlelerinin çarpımıyla bulunur: (2 × X) / (3 × Y) = 7/3. Soruda X'in atom kütlesi 56 verilmiştir. Yerine yazarsak: (2 × 56) / (3 × Y) = 7/3 olur. İki taraftaki 3'ler sadeleşir ve 112 / Y = 7 elde edilir. Buradan Y = 112 / 7 = 16 bulunur."
+  },
+  {
+    "id": "kim_06_ayd_005",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "Elementlerin atom kütleleri arasındaki oran X / Y = 12/7 olan X₃Y₂ bileşiğinin kütlece yüzde (%) kaçı X dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 14",
+      "B) 32",
+      "C) 40",
+      "D) 64",
+      "E) 72"
+    ],
+    "cevap": "E) 72",
+    "aciklama": "Atom kütleleri oranı X / Y = 12/7 olduğuna göre X = 12 g ve Y = 7 g kabul edilebilir. X₃Y₂ bileşiğinde 3 tane X ve 2 tane Y bulunduğundan: X kütlesi = 3 × 12 = 36 g, Y kütlesi = 2 × 7 = 14 g olur. Bileşiğin toplam kütlesi = 36 + 14 = 50 gramdır. 50 gram bileşiğin 36 gramı X ise kütlece yüzdesi = (36 / 50) × 100 = %72 olur."
+  },
+  {
+    "id": "kim_06_ayd_006",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "X₂O₃ bileşiğinin kütlece %70 i X elementi ise X in atom kütlesi kaçtır? (O = 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) 14",
+      "B) 27",
+      "C) 56",
+      "D) 112",
+      "E) 137"
+    ],
+    "cevap": "C) 56",
+    "aciklama": "Bileşiğin kütlece %70'i X ise kalan %30'u O elementidir. Bu durumda kütlece birleşme oranı m(X) / m(O) = 70 / 30 = 7/3 olur. X₂O₃ formülüne göre kütlece birleşme oranı: (2 × X) / (3 × 16) = 7/3 yazılır. Paydadaki 3'ler sadeleşir ve (2 × X) / 16 = 7 elde edilir. Buradan 2X = 112 ve X'in atom kütlesi 56 bulunur."
+  },
+  {
+    "id": "kim_06_ayd_007",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "15 gram XY₃ bileşiğinin 9 gramı Y dir. 18 gram X ve 12 gram Y nin tepkimesinden en fazla kaç gram bileşik oluşur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 20",
+      "C) 24",
+      "D) 28",
+      "E) 30"
+    ],
+    "cevap": "B) 20",
+    "aciklama": "Sabit Oranlar Yasası'na göre bir bileşiği oluşturan elementlerin kütlece birleşme oranı her zaman sabittir. 15 g XY₃ bileşiğinin 9 gramı Y ise 15 - 9 = 6 gramı X'tir. Yani oran m(X) / m(Y) = 6/9 = 2/3'tür (her 2 g X ile 3 g Y birleşir). Elimizde 18 g X ve 12 g Y var: 12 g Y'nin tamamı (3'ün 4 katı) harcandığında, 2'nin 4 katı olan 8 g X harcanır. (18 g X'in tamamı harcanmak istense 27 g Y gerekirdi, yetmez). Sonuçta en fazla 8 + 12 = 20 gram bileşik oluşur."
+  },
+  {
+    "id": "kim_06_ayd_008",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "Eşit kütlede X ve Y alınarak 66 gram X₂Y bileşiği elde edilirken, 18 gram Y elementi artmaktadır. Buna göre, bileşikteki elementlerin kütlece birleşme oranı (m(X) / m(Y)) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 7/2",
+      "B) 7/4",
+      "C) 8/7",
+      "D) 20/7",
+      "E) 7/3"
+    ],
+    "cevap": "B) 7/4",
+    "aciklama": "Başlangıçta eşit kütlede (örneğin m gram X ve m gram Y) alındığını düşünelim. Tepkime sonunda 18 g Y arttığına göre, artan madde olmaması gereken diğer element yani X tamamen harcanmıştır. Harcanan X = m g, harcanan Y = (m - 18) g olur. Oluşan bileşik kütlesi harcananların toplamıdır: m + (m - 18) = 66 buradan 2m = 84 ve m = 42 g bulunur. Yani 42 g X ve 42 - 18 = 24 g Y harcanmıştır. Kütlece birleşme oranı m(X) / m(Y) = 42 / 24 = 7/4 olur."
+  },
+  {
+    "id": "kim_06_ayd_009",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "Mg₃Nₓ bileşiğinde kütlece birleşme oranı Mg / N = 18/7 dir. Buna göre, x in değeri aşağıdakilerden hangisidir? (Mg = 24, N = 14)",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "Mg₃Nₓ bileşiğindeki kütlece birleşme oranı formüldeki atom sayıları ve atom kütlelerinin çarpımıyla yazılır: m(Mg) / m(N) = (3 × 24) / (x × 14) = 18/7. Buradan 72 / (14x) = 18/7 eşitliği kurulur. Sadeleştirme yaparsak (72/18 = 4 ve 14/7 = 2) eşitlik 4 / (2x) = 1 olur. Buradan 2x = 4 ve x = 2 bulunur."
+  },
+  {
+    "id": "kim_06_ayd_010",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "XY₄ bileşiğinde elementlerin kütlece birleşme oranı m(X) / m(Y) = 3 tür. Buna göre, X₃Y₄ bileşiğinin kütlece yüzde kaçı Y dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 10",
+      "C) 20",
+      "D) 40",
+      "E) 90"
+    ],
+    "cevap": "B) 10",
+    "aciklama": "XY₄ bileşiğinde 1 atom X ile 4 atom Y'nin kütleleri oranı (1 × X) / (4 × Y) = 3 verilmiştir. Buradan tek bir X atomunun Y atomuna kütlece oranı X / Y = 12/1 bulunur (X = 12 g, Y = 1 g alabiliriz). Şimdi X₃Y₄ bileşiğine bakalım: 3 tane X = 3 × 12 = 36 g, 4 tane Y = 4 × 1 = 4 g olur. Toplam bileşik kütlesi = 36 + 4 = 40 gramdır. 40 gram bileşikte 4 gram Y varsa kütlece Y yüzdesi = (4 / 40) × 100 = %10 olur."
+  },
+  {
+    "id": "kim_06_ayd_011",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "X₂Y₅ bileşiğindeki elementlerin kütlece birleşme oranı mX / mY = 7 / 20 dir. 38 gram X₂Y₃ bileşiğini oluşturmak için en az kaç gram Y kullanılmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 14",
+      "C) 18",
+      "D) 24",
+      "E) 30"
+    ],
+    "cevap": "D) 24",
+    "aciklama": "X₂Y₅ bileşiğinde 2 tane X atomunun kütlesi 7 birim, 5 tane Y atomunun kütlesi 20 birimdir. Buradan 1 tane X'in kütlesi 7/2 = 3,5 birim, 1 tane Y'nin kütlesi 20/5 = 4 birim bulunur. X₂Y₃ bileşiğinde ise kütlece birleşme oranı mX / mY = (2 × 3,5) / (3 × 4) = 7 / 12 olur. Yani 7 gram X ile 12 gram Y birleştiğinde toplam 19 gram X₂Y₃ oluşur. 38 gram bileşik (19 gramın 2 katı) oluşturmak için en az 2 × 12 = 24 gram Y kullanılmalıdır."
+  },
+  {
+    "id": "kim_06_ayd_012",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "X₃Y₂ bileşiğinde elementlerin kütlece birleşme oranı mX / mY = 18 / 7 dir. Buna göre, X₃Y₂ bileşiğinin kütlece yüzde kaçı X tir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 18",
+      "B) 36",
+      "C) 48",
+      "D) 54",
+      "E) 72"
+    ],
+    "cevap": "E) 72",
+    "aciklama": "Kütlece birleşme oranına göre 18 gram X ile 7 gram Y birleşerek toplam 18 + 7 = 25 gram X₃Y₂ bileşiği oluşturur. 25 gram bileşiğin 18 gramı X ise, 100 gram bileşikteki X miktarını bulmak için oranı 4 ile genişletiriz: (18 / 25) × 100 = 72. Dolayısıyla bileşiğin kütlece %72'si X'tir."
+  },
+  {
+    "id": "kim_06_ayd_013",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "Alüminyum sülfür bileşiği oluşturmak için 18 gram Al, 48 gram S tam verimle tepkimeye girdiğinde hangi elementten kaç gram artar? (Al = 27, S = 32)",
+    "gorsel": null,
+    "siklar": [
+      "A) 9 gram Al",
+      "B) 16 gram S",
+      "C) 32 gram Al",
+      "D) 32 gram S",
+      "E) 8 gram S"
+    ],
+    "cevap": "B) 16 gram S",
+    "aciklama": "Alüminyum (Al³⁺) ve kükürt (S²⁻) iyonlarından oluşan alüminyum sülfür bileşiğinin formülü Al₂S₃'tür. Bileşikteki kütlece birleşme oranı mAl / mS = (2 × 27) / (3 × 32) = 54 / 96 = 9 / 16'dır. Yani her 9 gram Al için 16 gram S gerekir. Elimizdeki 18 gram Al'nin tamamı (9 gramın 2 katı) tepkimeye girdiğinde 2 × 16 = 32 gram S harcanır. Başlangıçta 48 gram S olduğundan 48 - 32 = 16 gram S artar."
+  },
+  {
+    "id": "kim_06_ayd_014",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "50 gram Fe katısı oksitlenerek Fe₂O₃ katısını oluştururken toplam katı kütlesinin 62 gram olduğu gözleniyor. Buna göre, Fe nin kütlece yüzde kaçı oksitlenmiştir? (Fe = 56, O = 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) 14",
+      "B) 28",
+      "C) 56",
+      "D) 72",
+      "E) 80"
+    ],
+    "cevap": "C) 56",
+    "aciklama": "Başlangıçta 50 gram Fe katısı varken tepkime sonunda katı kütlesinin 62 grama çıkması, bileşiğe 62 - 50 = 12 gram oksijen (O) bağlandığını gösterir. Fe₂O₃ bileşiğinde kütlece birleşme oranı mFe / mO = (2 × 56) / (3 × 16) = 112 / 48 = 7 / 3'tür. Yani her 3 gram O ile 7 gram Fe birleşir. 12 gram O (3 gramın 4 katı) harcandığına göre 4 × 7 = 28 gram Fe oksitlenmiştir. 50 gram Fe'nin 28 gramı oksitlendiği için kütlece (28 / 50) × 100 = %56'sı oksitlenmiştir."
+  },
+  {
+    "id": "kim_06_ayd_015",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "XY₂ bileşiğinde elementlerin kütlece birleşme oranı mX / mY = 5 / 4 tür. Buna göre, eşit kütlelerde X ve Y kullanılarak tam verimle XY₂ bileşiği oluşturulduğunda hangi elementten kütlece yüzde kaç artar?",
+    "gorsel": null,
+    "siklar": [
+      "A) %20 Y",
+      "B) %80 X",
+      "C) %20 X",
+      "D) %60 Y",
+      "E) %40 Y"
+    ],
+    "cevap": "A) %20 Y",
+    "aciklama": "Sabit oran mX / mY = 5 / 4 olduğu için 5 gram X ile 4 gram Y birleşir. Eşit kütlelerde alındığında her iki elementten de büyük olan miktar kadar, yani 5'er gram alınmalıdır. Tam verimle tepkime gerçekleştiğinde 5 gram X tamamen tükenirken 4 gram Y harcanır ve 5 - 4 = 1 gram Y artar. Başlangıçtaki 5 gram Y'nin 1 gramı arttığı için Y elementinin kütlece (1 / 5) × 100 = %20'si artmış olur."
+  },
+  {
+    "id": "kim_06_ayd_016",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "28 gram X, 8 gram Y ile tepkimeye girdiğinde en fazla 22 gram bileşik oluşmaktadır. Buna göre;\nI. Bileşikte X in kütlesinin Y nin kütlesine oranı 7/4 tür.\nII. Bileşiğin basit formülü XY₂ dir.\nIII. 21 gram X ile 16 gram Y tepkimeye sokulduğunda en fazla 33 gram bileşik oluşur.\nyargılarından hangileri doğrudur? (X = 14, Y = 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "28 gram X ve 8 gram Y'den en fazla 22 gram bileşik oluştuğuna göre, kütlesi daha az olan 8 gram Y'nin tamamı harcanmıştır (çünkü 28 gram X'in tamamı harcansaydı bileşik 28 gramdan fazla olurdu). Bu durumda harcanan X kütlesi 22 - 8 = 14 gramdır. I. Kütlece birleşme oranı mX / mY = 14 / 8 = 7 / 4'tür (Doğru). II. Harcanan mol sayıları nX = 14 / 14 = 1 mol ve nY = 8 / 16 = 0,5 mol olduğundan basit formül X₂Y olur, XY₂ değildir (Yanlış). III. 7/4 oranına göre 21 gram X (3 katı) ile 3 × 4 = 12 gram Y birleşir (16 gram Y yeterlidir, 4 gram Y artar) ve en fazla 21 + 12 = 33 gram bileşik oluşur (Doğru)."
+  },
+  {
+    "id": "kim_06_ayd_017",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "1,2 gram X elementi harcanarak en fazla 3 gram XY₃ bileşiği oluşuyor. Buna göre, X₂Y₃ bileşiği ile ilgili;\nI. Kütlece yüzde (%) 60 Y dir.\nII. X in atom kütlesinin Y ninkine oranı 2 dir.\nIII. Eşit kütlede X ve Y tam verimle tepkimeye girerse bir miktar X artar.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "3 gram XY₃ bileşiğinin 1,2 gramı X ise 3 - 1,2 = 1,8 gramı Y'dir. XY₃ bileşiğinde mX / mY = 1,2 / 1,8 = 2 / 3'tür. Buradan atom kütleleri oranı X / (3Y) = 2 / 3 ise X / Y = 2 bulunur (II. yargı doğrudur). X₂Y₃ bileşiğinde kütlece birleşme oranı mX / mY = (2 × 2) / (3 × 1) = 4 / 3 olur. Buna göre 7 gram X₂Y₃ bileşiğinin 3 gramı Y olduğundan Y'nin kütlece yüzdesi (3 / 7) × 100 ≈ %42,8'dir, %60 değildir (I. yargı yanlıştır). Eşit kütlede (örneğin 4'er gram) X ve Y tepkimeye girerse 4 gram X ile 3 gram Y birleşir, dolayısıyla X değil 1 gram Y artar (III. yargı yanlıştır)."
+  },
+  {
+    "id": "kim_06_ayd_018",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "X₃Y₂ bileşiğinde elementlerin kütlece birleşme oranı mX / mY = 18 / 7 olduğuna göre, X elementinin atom kütlesinin, Y elementinin atom kütlesine oranı aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4/7",
+      "B) 12/7",
+      "C) 9/7",
+      "D) 7/12",
+      "E) 7/6"
+    ],
+    "cevap": "B) 12/7",
+    "aciklama": "X₃Y₂ bileşiğinde 3 tane X atomunun kütlesinin 2 tane Y atomunun kütlesine oranı (3 × X) / (2 × Y) = 18 / 7'dir. Buradan atom kütleleri oranı X / Y = (18 / 3) / (7 / 2) = 6 / (7 / 2) = 12 / 7 bulunur."
+  },
+  {
+    "id": "kim_06_ayd_019",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "X₂Y₅ bileşiğinde elementlerin kütlece birleşme oranı X / Y = 7 / 20 dir. X₂Y bileşiğinden 44 gram elde etmek için kaç gram X ve Y kullanılmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) X kütlesi: 14, Y kütlesi: 8",
+      "B) X kütlesi: 28, Y kütlesi: 16",
+      "C) X kütlesi: 16, Y kütlesi: 28",
+      "D) X kütlesi: 24, Y kütlesi: 20",
+      "E) X kütlesi: 35, Y kütlesi: 9"
+    ],
+    "cevap": "B) X kütlesi: 28, Y kütlesi: 16",
+    "aciklama": "X₂Y₅ bileşiğinde 2 tane X atomu 7 gram, 5 tane Y atomu 20 gram ile orantılıdır. Buradan 1 tane X atomu 7/2 = 3,5 birim, 1 tane Y atomu 20/5 = 4 birim kabul edilebilir. X₂Y bileşiğinde 2 tane X (2 × 3,5 = 7 gram) ile 1 tane Y (1 × 4 = 4 gram) birleşir ve toplam 7 + 4 = 11 gram bileşik oluşur. 44 gram (11 gramın 4 katı) bileşik elde etmek için 4 × 7 = 28 gram X ve 4 × 4 = 16 gram Y kullanılmalıdır."
+  },
+  {
+    "id": "kim_06_ayd_020",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "21 gram X ve yeterli miktarda Y den 30 gram X₂Y₃ bileşiği oluşmaktadır. Buna göre, 14 gram X ve 8 gram Y nin tepkimesinden en fazla kaç gram XY oluşur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 12",
+      "C) 18",
+      "D) 20",
+      "E) 22"
+    ],
+    "cevap": "C) 18",
+    "aciklama": "30 gram X₂Y₃ bileşiğinin 21 gramı X ise 30 - 21 = 9 gramı Y'dir. Yani X₂Y₃'te 2 tane X (21 gram) ile 3 tane Y (9 gram) birleşmektedir. Buradan 1 tane X kütlesi 21/2 = 10,5 birim, 1 tane Y kütlesi 9/3 = 3 birim olur. Atom kütleleri oranı X / Y = 10,5 / 3 = 7 / 2'dir. Dolayısıyla XY bileşiğinde 7 gram X ile 2 gram Y birleşir. Elimizdeki 14 gram X (7 gramın 2 katı) tepkimeye girdiğinde 2 × 2 = 4 gram Y harcanır (8 gram Y'nin 4 gramı artar) ve en fazla 14 + 4 = 18 gram XY oluşur."
+  },
+  {
+    "id": "kim_06_ayd_021",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "X ve Y elementlerinden oluşan bileşikte kütlece birleşme oranı X / Y = 7 / 12 dir. Eşit kütlede X ve Y alınarak 76 gram bileşik oluştuğuna göre;\nI. 20 gram X artar.\nII. 48 er gram X ve Y alınmıştır.\nIII. Bileşiğin basit formülü X₂Y₃ tür.\nyargılarından hangileri doğrudur? (X = 14, Y = 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "7 gram X ile 12 gram Y birleştiğinde 19 gram bileşik oluşur. 76 gram bileşik (19 gramın 4 katı) oluşması için 4 × 7 = 28 gram X ve 4 × 12 = 48 gram Y harcanmalıdır. Eşit kütlelerde alındığına göre her iki elementten de 48'er gram alınmıştır (II. yargı doğru). 48 gram X'in 28 gramı harcandığından 48 - 28 = 20 gram X artar (I. yargı doğru). Harcanan mol sayıları nX = 28 / 14 = 2 mol ve nY = 48 / 16 = 3 mol olduğu için bileşiğin basit formülü X₂Y₃'tür (III. yargı doğru)."
+  },
+  {
+    "id": "kim_06_ayd_022",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "XaYb bileşiğinin kütlece yüzde bileşimi bilinmektedir. XaYb bileşiğinin basit formülünü belirlemek için;\nI. X in atom kütlesi\nII. Y nin atom kütlesi\nIII. XaYb nin mol kütlesi\nniceliklerinden hangilerinin bilinmesi yeterlidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Bir bileşiğin basit formülü, bileşiği oluşturan elementlerin atom sayılarının en sade tam sayılı oranını (mol oranını) gösterir. Kütlece yüzde bileşim biliniyorsa 100 gram bileşikteki X ve Y kütleleri bilinir. Bu kütleleri X ve Y'nin atom kütlelerine bölerek mol sayılarını ve aralarındaki en sade oranı (basit formülü) bulabiliriz. Bileşiğin mol kütlesi basit formülü değil, molekül formülünü bulmak için gereklidir. Bu nedenle I ve II yeterlidir."
+  },
+  {
+    "id": "kim_06_ayd_023",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Kolay",
+    "soru": "XY₂Z₄ bileşiğini oluşturan elementlerin kütlece birleşme oranı sırasıyla 3:3:8 dir. X, Y ve Z den 48 er gram alınıp tam verimle reaksiyona sokulursa kaç gram bileşik oluşur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 48",
+      "B) 60",
+      "C) 72",
+      "D) 84",
+      "E) 144"
+    ],
+    "cevap": "D) 84",
+    "aciklama": "XY₂Z₄ bileşiğinde 3 gram X, 3 gram Y ve 8 gram Z birleşerek toplam 3 + 3 + 8 = 14 gram bileşik oluşturur. Eşit kütlelerde (48'er gram) alındığında ilk olarak harcanma oranı en büyük olan Z tükenir. 48 gram Z (8 gramın 6 katı) tamamen tükendiğinde diğer elementlerden de 6 kat harcanır ve toplam 6 × 14 = 84 gram bileşik oluşur (bu sırada 18 gram X ve 18 gram Y harcanıp 30'ar gram X ve Y artar)."
+  },
+  {
+    "id": "kim_06_ayd_024",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "0,8 gram SO₃ gazı kaç moldür? (S: 32, O: 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,01",
+      "B) 0,05",
+      "C) 0,1",
+      "D) 0,5",
+      "E) 1"
+    ],
+    "cevap": "A) 0,01",
+    "aciklama": "Önce SO₃ bileşiğinin mol kütlesini bulalım: Mₐ(SO₃) = 32 + 3 × 16 = 80 g/mol. Mol sayısı formülü n = m / Mₐ olduğuna göre, n = 0,8 / 80 = 0,01 mol bulunur."
+  },
+  {
+    "id": "kim_06_ayd_025",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "30 gram CH₃COOH molekülü kaç tane O atomu içerir? (C: 12, H: 1, O: 16, N: Avogadro sayısı)",
+    "gorsel": null,
+    "siklar": [
+      "A) 4Nₐ",
+      "B) 2Nₐ",
+      "C) Nₐ",
+      "D) Nₐ/2",
+      "E) Nₐ/5"
+    ],
+    "cevap": "C) Nₐ",
+    "aciklama": "CH₃COOH bileşiğinin mol kütlesi: Mₐ = 2×12 + 4×1 + 2×16 = 60 g/mol'dür. 30 gram bileşiğin mol sayısı n = 30 / 60 = 0,5 mol olur. 1 mol CH₃COOH molekülünde 2 mol O atomu bulunduğundan, 0,5 mol molekülde 0,5 × 2 = 1 mol O atomu vardır. 1 mol tanecik Avogadro sayısı kadar yani Nₐ tane olduğu için cevap Nₐ olur."
+  },
+  {
+    "id": "kim_06_ayd_026",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "0,2 mol C₃H₇OH bileşiğinde kaç mol atom vardır? (N: Avogadro sayısı)",
+    "gorsel": null,
+    "siklar": [
+      "A) 2,2",
+      "B) 2,4",
+      "C) 2,4Nₐ",
+      "D) 24Nₐ",
+      "E) Nₐ"
+    ],
+    "cevap": "B) 2,4",
+    "aciklama": "1 mol C₃H₇OH bileşiğinde 3 mol C, 8 mol H ve 1 mol O olmak üzere toplam 3 + 7 + 1 + 1 = 12 mol atom bulunur. O hâlde 0,2 mol bileşikte 0,2 × 12 = 2,4 mol atom vardır. Soru \"kaç mol\" diye sorduğu için sonuç Nₐ ile çarpılmaz."
+  },
+  {
+    "id": "kim_06_ayd_027",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "12,04·10²² tane atom içeren SO₃ gazı kaç gramdır? (S: 32, O: 16, Avogadro sayısı: 6,02·10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 4",
+      "C) 6",
+      "D) 8",
+      "E) 10"
+    ],
+    "cevap": "B) 4",
+    "aciklama": "Verilen atom sayısını Avogadro sayısına bölerek toplam atomun mol sayısını buluruz: n(atom) = (12,04 × 10²²) / (6,02 × 10²³) = 0,2 mol atom. 1 mol SO₃ molekülünde 1 + 3 = 4 mol atom bulunduğundan, bileşiğin mol sayısı 0,2 / 4 = 0,05 mol olur. SO₃'ün mol kütlesi 32 + 3 × 16 = 80 g/mol'dür. Kütle m = n × Mₐ = 0,05 × 80 = 4 gram bulunur."
+  },
+  {
+    "id": "kim_06_ayd_028",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "6,02·10²² tane H atomu içeren HCOOH bileşiği kaç gramdır? (C: 12, O: 16, H: 1, Avogadro sayısı: 6,02·10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) 46",
+      "B) 23",
+      "C) 4,6",
+      "D) 2,3",
+      "E) 0,05"
+    ],
+    "cevap": "D) 2,3",
+    "aciklama": "H atomlarının mol sayısını bulalım: n(H) = (6,02 × 10²²) / (6,02 × 10²³) = 0,1 mol H atomu. 1 mol HCOOH molekülünde 2 mol H atomu bulunduğu için bileşiğin mol sayısı n(HCOOH) = 0,1 / 2 = 0,05 mol olur. HCOOH mol kütlesi 1 + 12 + 2×16 + 1 = 46 g/mol'dür. Buna göre kütle m = 0,05 × 46 = 2,3 gramdır."
+  },
+  {
+    "id": "kim_06_ayd_029",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Normal koşullarda 5,6 litre hacim kaplayan C₂H₆ gazı kaç mol atom içerir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 1,5",
+      "C) 2",
+      "D) 2,5",
+      "E) 3"
+    ],
+    "cevap": "C) 2",
+    "aciklama": "Normal koşullarda (0 °C, 1 atm) 1 mol gaz 22,4 litre hacim kaplar. 5,6 litre C₂H₆ gazının mol sayısı n = 5,6 / 22,4 = 0,25 mol olur. 1 mol C₂H₆ molekülünde 2 + 6 = 8 mol atom vardır. Bu nedenle 0,25 mol gazda 0,25 × 8 = 2 mol atom bulunur."
+  },
+  {
+    "id": "kim_06_ayd_030",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "12,8 gram oksijen atomu içeren CO₂ gazı normal koşullar altında kaç litre hacim kaplar? (O: 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) 2,24",
+      "B) 4,48",
+      "C) 6,72",
+      "D) 8,96",
+      "E) 17,92"
+    ],
+    "cevap": "D) 8,96",
+    "aciklama": "Oksijen atomunun mol sayısı n(O) = 12,8 / 16 = 0,8 mol'dür. 1 mol CO₂ molekülünde 2 mol O atomu bulunduğundan CO₂ gazının mol sayısı n(CO₂) = 0,8 / 2 = 0,4 mol olur. Normal koşullarda 1 mol gaz 22,4 litre hacim kapladığı için V = 0,4 × 22,4 = 8,96 litre bulunur."
+  },
+  {
+    "id": "kim_06_ayd_031",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "0,4 mol X₃H₄ bileşiği 16 gram olduğuna göre, X elementinin bağıl atom kütlesi kaçtır? (H: 1)",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 14",
+      "C) 23",
+      "D) 24",
+      "E) 32"
+    ],
+    "cevap": "A) 12",
+    "aciklama": "1 mol bileşiğin kütlesini (mol kütlesini) bularak X'in atom kütlesine ulaşabiliriz. 0,4 mol X₃H₄ bileşiği 16 gram ise, 1 mol X₃H₄ bileşiği 16 / 0,4 = 40 gramdır. Bir mol X₃H₄'te 3 mol X ve 4 mol H atomu bulunur. H'nin atom kütlesi 1 olduğundan: 3·X + 4·1 = 40 olur. Buradan 3·X = 36 ve X = 12 bulunur."
+  },
+  {
+    "id": "kim_06_ayd_032",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "0,3 mol SO₂ gazındaki atom sayısına eşit sayıda molekül içeren CO₂ gazı kaç gramdır? (C: 12, O: 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) 13,2",
+      "B) 26,4",
+      "C) 39,6",
+      "D) 52,8",
+      "E) 65,6"
+    ],
+    "cevap": "C) 39,6",
+    "aciklama": "Önce 0,3 mol SO₂ gazındaki toplam atom sayısını bulalım. 1 mol SO₂'de 1 mol S ve 2 mol O olmak üzere toplam 3 mol atom vardır. Bu durumda 0,3 mol SO₂'de 0,3 × 3 = 0,9 mol atom bulunur. Soruda bu atom sayısına eşit sayıda molekül içeren CO₂ gazı soruluyor; yani 0,9 mol CO₂ gazının kütlesi istenmektedir. CO₂'nin 1 molünün kütlesi 12 + 2×16 = 44 gramdır. 0,9 mol CO₂ kütlesi ise 0,9 × 44 = 39,6 gram olur."
+  },
+  {
+    "id": "kim_06_ayd_033",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "14,4 gram FeO katısı için aşağıdakilerden hangisi yanlıştır? (Fe: 56, O: 16, Avogadro sayısı: 6,02·10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,2 moldür.",
+      "B) 0,4 mol atom içerir.",
+      "C) 11,2 gram Fe içerir.",
+      "D) 1,204·10²³ tane oksijen atomu içerir.",
+      "E) Normal koşullarda 4,48 litre hacim kaplar."
+    ],
+    "cevap": "E) Normal koşullarda 4,48 litre hacim kaplar.",
+    "aciklama": "FeO bileşiğinin mol kütlesi 56 + 16 = 72 g/mol'dür. 14,4 gram FeO ise 14,4 / 72 = 0,2 moldür (A doğru). 1 mol FeO'da 2 mol atom olduğu için 0,2 mol FeO'da 0,2 × 2 = 0,4 mol atom vardır (B doğru). 0,2 mol FeO'da 0,2 mol Fe bulunur ve kütlesi 0,2 × 56 = 11,2 gramdır (C doğru). 0,2 mol oksijen atomu ise 0,2 × 6,02·10²³ = 1,204·10²³ tanedir (D doğru). Ancak normal koşullarda 1 molün 22,4 litre hacim kaplama kuralı yalnızca gazlar için geçerlidir; FeO bir katı olduğu için E şıkkı yanlıştır."
+  },
+  {
+    "id": "kim_06_ayd_034",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "0,25 mol atom içeren N₂O₃ gazının kütlesi kaç gramdır? (N: 14, O: 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) 38",
+      "B) 19",
+      "C) 7,6",
+      "D) 3,8",
+      "E) 1,9"
+    ],
+    "cevap": "D) 3,8",
+    "aciklama": "1 mol N₂O₃ bileşiğinde 2 mol N ve 3 mol O olmak üzere toplam 5 mol atom bulunur. 0,25 mol atom içeren N₂O₃ gazı, 0,25 / 5 = 0,05 mol N₂O₃ demektir. N₂O₃'ün mol kütlesi 2×14 + 3×16 = 28 + 48 = 76 g/mol'dür. Dolayısıyla 0,05 mol N₂O₃ gazının kütlesi 0,05 × 76 = 3,8 gram olarak bulunur."
+  },
+  {
+    "id": "kim_06_ayd_035",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "1,5 mol karbon (C) atomu içeren C₃H₆(COOH)₂ bileşiğinde kaç tane oksijen atomu vardır? (Nₐ: Avogadro sayısı)",
+    "gorsel": null,
+    "siklar": [
+      "A) 6Nₐ",
+      "B) 1,2",
+      "C) 1,2Nₐ",
+      "D) 0,6",
+      "E) 0,6Nₐ"
+    ],
+    "cevap": "C) 1,2Nₐ",
+    "aciklama": "C₃H₆(COOH)₂ bileşiğinin 1 molünde toplam 3 + 2 = 5 mol karbon (C) atomu ve 2 × 2 = 4 mol oksijen (O) atomu vardır. Bileşik 1,5 mol C atomu içerdiğine göre bileşiğin mol sayısı 1,5 / 5 = 0,3 moldür. 0,3 mol bileşikte bulunan oksijen atomu ise 0,3 × 4 = 1,2 moldür. 1 mol tanecik Nₐ tane olduğu için 1,2 mol oksijen atomu 1,2Nₐ tanedir."
+  },
+  {
+    "id": "kim_06_ayd_036",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "1,8 mol atom içeren C₃H₆ gazı normal koşullarda kaç litre hacim kaplar?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1,12",
+      "B) 2,24",
+      "C) 4,48",
+      "D) 8,96",
+      "E) 11,2"
+    ],
+    "cevap": "C) 4,48",
+    "aciklama": "1 mol C₃H₆ molekülünde 3 mol C ve 6 mol H olmak üzere toplam 9 mol atom vardır. 1,8 mol atom içeren C₃H₆ gazı 1,8 / 9 = 0,2 moldür. Normal koşullarda (0 °C ve 1 atm) her 1 mol gaz 22,4 litre hacim kapladığından, 0,2 mol C₃H₆ gazı 0,2 × 22,4 = 4,48 litre hacim kaplar."
+  },
+  {
+    "id": "kim_06_ayd_037",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Avogadro sayısı kadar atom içeren Fe₂O₃ bileşiği kaç gramdır? (Fe: 56, O: 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) 160",
+      "B) 64",
+      "C) 32",
+      "D) 16",
+      "E) 3,2"
+    ],
+    "cevap": "C) 32",
+    "aciklama": "Avogadro sayısı kadar atom, 1 mol atom demektir. 1 mol Fe₂O₃ bileşiğinde 2 mol Fe ve 3 mol O olmak üzere toplam 5 mol atom bulunur. Bu durumda 1 mol atom içeren Fe₂O₃ bileşiği 1 / 5 = 0,2 moldür. Fe₂O₃'ün mol kütlesi 2×56 + 3×16 = 112 + 48 = 160 g/mol'dür. 0,2 mol Fe₂O₃ ise 0,2 × 160 = 32 gramdır."
+  },
+  {
+    "id": "kim_06_ayd_038",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "7,2 gram Mg içeren Mg₃N₂ bileşiği toplam kaç mol atom içerir? (Mg: 24)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,1",
+      "B) 0,2",
+      "C) 0,3",
+      "D) 0,4",
+      "E) 0,5"
+    ],
+    "cevap": "E) 0,5",
+    "aciklama": "Önce Mg atomlarının mol sayısını bulalım: n(Mg) = 7,2 / 24 = 0,3 mol. 1 mol Mg₃N₂ bileşiğinde 3 mol Mg atomu ve toplam 3 + 2 = 5 mol atom bulunur. 0,3 mol Mg içeren bileşik 0,3 / 3 = 0,1 mol Mg₃N₂'dir. 0,1 mol Mg₃N₂ bileşiğindeki toplam atom sayısı ise 0,1 × 5 = 0,5 moldür."
+  },
+  {
+    "id": "kim_06_ayd_039",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "24,08·10²² tane N₂ gazı için; I. Normal koşullarda 8,96 litre hacim kaplar. II. 11,2 gramdır. III. 0,4 moldür. yargılarından hangileri doğrudur? (N: 14, Avogadro sayısı: 6,02·10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Önce N₂ gazının mol sayısını bulalım: 24,08·10²² / 6,02·10²³ = 2,408·10²³ / 6,02·10²³ = 0,4 mol (III. yargı doğru). Gaz olduğu için normal koşullarda hacmi 0,4 × 22,4 = 8,96 litredir (I. yargı doğru). N₂'nin mol kütlesi 2×14 = 28 g/mol olduğundan kütlesi 0,4 × 28 = 11,2 gramdır (II. yargı doğru). Üç yargı da doğrudur."
+  },
+  {
+    "id": "kim_06_ayd_040",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "1,806·10²² tane Fe atomunun tamamı kullanılarak kaç gram Fe₂O₃ bileşiği oluşturulur? (Fe: 56, O: 16, Avogadro sayısı: 6,02·10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) 96",
+      "B) 48",
+      "C) 24",
+      "D) 4,8",
+      "E) 2,4"
+    ],
+    "cevap": "E) 2,4",
+    "aciklama": "Önce Fe atomunun mol sayısını bulalım: 1,806·10²² / 6,02·10²³ = 0,03 mol Fe. 1 mol Fe₂O₃ bileşiği oluşurken 2 mol Fe harcanır. Dolayısıyla 0,03 mol Fe'nin tamamı kullanıldığında 0,03 / 2 = 0,015 mol Fe₂O₃ oluşur. Fe₂O₃'ün mol kütlesi 2×56 + 3×16 = 160 g/mol'dür. Oluşan bileşiğin kütlesi 0,015 × 160 = 2,4 gram olur."
+  },
+  {
+    "id": "kim_06_ayd_041",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Nₐ tane atom içeren X gazı 0,125 mol olduğuna göre, X gazı aşağıdakilerden hangisi olabilir? (Nₐ: Avogadro sayısı)",
+    "gorsel": null,
+    "siklar": [
+      "A) SO₃",
+      "B) CH₄",
+      "C) C₃H₆",
+      "D) N₂O₅",
+      "E) C₂H₆"
+    ],
+    "cevap": "E) C₂H₆",
+    "aciklama": "Nₐ tane atom, 1 mol atom demektir. 0,125 mol X gazında 1 mol atom bulunuyorsa, 1 mol X gazında 1 / 0,125 = 8 mol atom bulunur. Yani X molekülünün 1 tanesinde toplam 8 atom olmalıdır. Şıklardaki atom sayılarına bakarsak: SO₃ (4), CH₄ (5), C₃H₆ (9), N₂O₅ (7), C₂H₆ (2 + 6 = 8). Bu nedenle X gazı C₂H₆ olabilir."
+  },
+  {
+    "id": "kim_06_ayd_042",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "0,6 mol K₂CrO₄ bileşiğinin içerdiği oksijen miktarı kadar oksijen içeren CO₂ gazı kaç moldür?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,6",
+      "B) 0,8",
+      "C) 1,2",
+      "D) 2,4",
+      "E) 4,8"
+    ],
+    "cevap": "C) 1,2",
+    "aciklama": "1 mol K₂CrO₄ bileşiğinde 4 mol O atomu vardır. 0,6 mol K₂CrO₄ bileşiğinde ise 0,6 × 4 = 2,4 mol O atomu bulunur. Aynı miktarda yani 2,4 mol oksijen atomu içeren CO₂ gazının mol sayısını bulmak için 1 mol CO₂'de 2 mol O atomu olduğunu kullanırız: 2,4 / 2 = 1,2 mol CO₂ olur."
+  },
+  {
+    "id": "kim_06_ayd_043",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "3,6 gram H₂O ve 0,05 mol glikoz (C₆H₁₂O₆) ile hazırlanan karışımda toplam kaç mol atom bulunur? (O: 16, H: 1)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,6",
+      "B) 1",
+      "C) 1,2",
+      "D) 1,8",
+      "E) 2,4"
+    ],
+    "cevap": "D) 1,8",
+    "aciklama": "Önce her iki maddenin mol ve atom sayılarını ayrı ayrı bulalım. H₂O'nun mol kütlesi 2×1 + 16 = 18 g/mol'dür; 3,6 gram H₂O = 3,6 / 18 = 0,2 moldür. 1 mol H₂O'da 3 mol atom olduğu için 0,2 mol H₂O'da 0,2 × 3 = 0,6 mol atom vardır. 1 mol C₆H₁₂O₆'da 6 + 12 + 6 = 24 mol atom vardır; 0,05 mol glikozda ise 0,05 × 24 = 1,2 mol atom bulunur. Toplam atom sayısı 0,6 + 1,2 = 1,8 moldür."
+  },
+  {
+    "id": "kim_06_ayd_044",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Toplam 1,6Nₐ tane atom içeren X₂ gazı m gramdır. X₂ gazının mol kütlesi m cinsinden aşağıdakilerden hangisinde doğru olarak verilmiştir? (Nₐ: Avogadro sayısı)",
+    "gorsel": null,
+    "siklar": [
+      "A) m/4",
+      "B) m/2",
+      "C) 3m/4",
+      "D) m",
+      "E) 5m/4"
+    ],
+    "cevap": "E) 5m/4",
+    "aciklama": "1,6Nₐ tane atom, 1,6 mol atom demektir. X₂ gazının 1 molünde 2 mol atom bulunur. Dolayısıyla 1,6 mol atom içeren X₂ gazı 1,6 / 2 = 0,8 moldür. 0,8 mol X₂ gazının kütlesi m gram ise, mol kütlesi (1 molünün kütlesi) m / 0,8 = 10m / 8 = 5m/4 olarak bulunur."
+  },
+  {
+    "id": "kim_06_ayd_045",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "19,2 gram SO₂ gazı için; I. Normal koşullarda 6,72 litre hacim kaplar. II. 0,3 moldür. III. 0,3Nₐ tane atom içerir. yargılarından hangileri doğrudur? (S: 32, O: 16, Nₐ: Avogadro sayısı)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "SO₂ gazının mol kütlesi 32 + 2×16 = 64 g/mol'dür. 19,2 gram SO₂ = 19,2 / 64 = 0,3 moldür (II. yargı doğru). Gaz olduğu için normal koşullarda 0,3 × 22,4 = 6,72 litre hacim kaplar (I. yargı doğru). 1 mol SO₂'de 3 mol atom bulunduğundan 0,3 mol SO₂'de 0,3 × 3 = 0,9 mol atom, yani 0,9Nₐ tane atom vardır; 0,3Nₐ olan atom değil molekül sayısıdır (III. yargı yanlış). Doğru yanıt I ve II'dir."
+  },
+  {
+    "id": "kim_06_ayd_046",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "I. CH₄\nII. C₂H₆\nIII. C₃H₈\nYukarıdaki gazların yapısında bulunan hidrojen atomları sayıları eşittir.\nBuna göre, bu gazlarla ilgili aşağıdaki ifadelerden hangisi yanlıştır? (H: 1, C: 12)",
+    "gorsel": null,
+    "siklar": [
+      "Molekül sayıları arasındaki ilişki I > II > III dür.",
+      "Kütleleri arasındaki ilişki III > II > I dir.",
+      "Normal koşullardaki hacimleri arasındaki ilişki I = II = III dür.",
+      "Mol sayıları arasındaki ilişki I > II > III dür.",
+      "Atom sayıları arasındaki ilişki III > II > I dir."
+    ],
+    "cevap": "Normal koşullardaki hacimleri arasındaki ilişki I = II = III dür.",
+    "aciklama": "Hidrojen atomu sayılarını eşitleyelim (4, 6 ve 8'in ortak katı 24 mol H olsun):\n• I. CH₄: 24 / 4 = 6 mol molekül içerir. Mol kütlesi 12 + 4 = 16 g/mol olduğundan kütlesi 6 × 16 = 96 g, toplam atom sayısı 6 × 5 = 30 mol atomdur.\n• II. C₂H₆: 24 / 6 = 4 mol molekül içerir. Mol kütlesi 24 + 6 = 30 g/mol olduğundan kütlesi 4 × 30 = 120 g, toplam atom sayısı 4 × 8 = 32 mol atomdur.\n• III. C₃H₈: 24 / 8 = 3 mol molekül içerir. Mol kütlesi 36 + 8 = 44 g/mol olduğundan kütlesi 3 × 44 = 132 g, toplam atom sayısı 3 × 11 = 33 mol atomdur.\nNormal koşullarda gazların hacimleri mol sayılarıyla doğru orantılıdır (V = n × 22,4 L). Mol sayıları I > II > III olduğu için normal koşullardaki hacimleri eşit değil, I > II > III şeklindedir. Dolayısıyla C seçeneğindeki ifade yanlıştır."
+  },
+  {
+    "id": "kim_06_ayd_047",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "• 1 mol Y atomu içeren XY₂ bileşiği 32 gramdır.\n• 1,505·10²³ tane molekül içeren XY₃ bileşiği 20 gramdır.\nBuna göre, X ve Y'nin atom kütleleri aşağıdakilerden hangisinde doğru verilmiştir? (Avogadro sayısı: 6,02 x 10²³)",
+    "gorsel": null,
+    "siklar": [
+      "X: 32, Y: 16",
+      "X: 16, Y: 8",
+      "X: 12, Y: 20",
+      "X: 32, Y: 14",
+      "X: 8, Y: 16"
+    ],
+    "cevap": "X: 32, Y: 16",
+    "aciklama": "Önce her iki bileşiğin 1 molünün kütlesini (mol kütlesini) bulalım:\n1. 1 mol XY₂ bileşiğinde 2 mol Y atomu bulunur. O hâlde 1 mol Y atomu içeren örnek 0,5 mol XY₂'dir. 0,5 mol XY₂ 32 gram ise 1 mol XY₂ = 64 gramdır. Yani X + 2Y = 64.\n2. 1,505·10²³ tane molekül = (1,505·10²³) / (6,02·10²³) = 0,25 mol XY₃'tür. 0,25 mol XY₃ 20 gram ise 1 mol XY₃ = 80 gramdır. Yani X + 3Y = 80.\nİki denklemi birbirinden çıkarırsak:\n(X + 3Y) - (X + 2Y) = 80 - 64 ⇒ Y = 16 g/mol bulunur.\nİlk denklemde yerine yazarsak: X + 2(16) = 64 ⇒ X = 32 g/mol bulunur."
+  },
+  {
+    "id": "kim_06_ayd_048",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "Normal koşullarda V litre C₂H₄ gazı ile 2V litre NO₂ gazı için;\nI. Molekül sayıları eşittir.\nII. İçerdikleri atom sayıları eşittir.\nIII. NO₂ nin mol sayısı, C₂H₄ ün mol sayısının iki katıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "cevap": "II ve III",
+    "aciklama": "Normal koşullarda (0 °C, 1 atm) aynı koşullarda bulunan gazların hacimleri mol sayılarıyla doğru orantılıdır. V litre C₂H₄ gazı n mol kabul edilirse, 2V litre NO₂ gazı 2n mol olur.\n• I. Molekül sayıları n mol ve 2n mol olduğundan eşit değildir (yanlış).\n• II. 1 mol C₂H₄'te 2 + 4 = 6 mol atom, 1 mol NO₂'de 1 + 2 = 3 mol atom vardır. Toplam atom sayıları: C₂H₄ için n × 6 = 6n mol atom, NO₂ için 2n × 3 = 6n mol atomdur. Dolayısıyla içerdikleri atom sayıları eşittir (doğru).\n• III. NO₂'nin mol sayısı (2n), C₂H₄'ün mol sayısının (n) iki katıdır (doğru).\nDoğru cevap II ve III'tür."
+  },
+  {
+    "id": "kim_06_ayd_049",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "1 gram = 6,02·10²³ akb dir.\nBuna göre, Ca atomu ile ilgili olarak;\nI. 1 tane Ca atomunun kütlesi 40 akb'dir.\nII. 1 mol Ca atomunun kütlesi 40 gramdır.\nIII. 1 tane Ca atomunun kütlesi (6,02·10²³) / 40 gramdır.\nyargılarından hangileri doğrudur? (Ca: 40)",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "Bir elementin bağıl atom kütlesi (Ca: 40), hem 1 tane atomunun akb cinsinden kütlesini hem de 1 mol atomunun gram cinsinden kütlesini verir:\n• I. 1 tane Ca atomunun kütlesi 40 akb'dir (doğru).\n• II. 1 mol Ca atomunun kütlesi 40 gramdır (doğru).\n• III. 1 gram = 6,02·10²³ akb olduğundan, 40 akb kütleli 1 tane Ca atomu 40 / (6,02·10²³) gramdır; (6,02·10²³) / 40 gram değildir (yanlış).\nDoğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_06_ayd_050",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "Bir azot atomu 14 / (6,02·10²³) gram olduğuna göre;\nI. 1 tane azot atomu 14 akb dir.\nII. 1 mol azot gazı 28 gramdır.\nIII. 1 atom - gram azot 1 gramdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "1 mol atom 6,02·10²³ tanedir. 1 tane azot atomu 14 / (6,02·10²³) gram olduğuna göre 1 mol azot atomunun kütlesi 14 gram, 1 tane azot atomunun kütlesi ise 14 akb'dir.\n• I. 1 tane azot atomu 14 akb'dir (doğru).\n• II. Azot gazı iki atomlu (N₂) molekül yapısındadır; 1 mol N₂ gazı = 2 × 14 = 28 gramdır (doğru).\n• III. 1 atom-gram azot ifadesi 1 mol azot atomunu ifade eder ve kütlesi 14 gramdır; 1 gram değildir (yanlış).\nDoğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_06_ayd_051",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "I. 1 atom – gram oksijen\nII. 1 tane oksijen molekülü\nIII. 2 tane oksijen atomu\nIV. 16 gram oksijen gazı\nYukarıda maddelerin kütleleri arasındaki ilişki aşağıdakilerden hangisinde doğru olarak verilmiştir? (O: 16)",
+    "gorsel": null,
+    "siklar": [
+      "IV > I > II > III",
+      "IV = I > II > III",
+      "IV = I > II = III",
+      "II > III > I > IV",
+      "I > IV > III > II"
+    ],
+    "cevap": "IV = I > II = III",
+    "aciklama": "Verilen maddelerin kütlelerini (O: 16) ayrı ayrı hesaplayalım:\n• I. 1 atom-gram oksijen = 1 mol oksijen atomu (O) = 16 gram.\n• II. 1 tane oksijen molekülü (O₂) = 2 × 16 = 32 akb = 32 / Nₐ gram.\n• III. 2 tane oksijen atomu (2 O) = 2 × 16 = 32 akb = 32 / Nₐ gram.\n• IV. 16 gram oksijen gazı = 16 gram.\nGram düzeyindeki kütleler (16 g) akb düzeyindeki kütlelerden (32 akb) çok daha büyüktür. Bu nedenle kütle sıralaması IV = I > II = III olur."
+  },
+  {
+    "id": "kim_06_ayd_052",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "Bir atomunun kütlesi 4,5·10⁻²³ gram olan bir X elementinin 1 molü kaç gramdır?\n(Avogadro sayısı: 6 x 10²³)",
+    "gorsel": null,
+    "siklar": [
+      "4,5 / 6",
+      "4,5 · 6",
+      "4,5 · 6 · 10²³",
+      "6 / 4,5",
+      "6 · 10²³"
+    ],
+    "cevap": "4,5 · 6",
+    "aciklama": "1 mol atom, Avogadro sayısı (6·10²³) kadar atom içerir. 1 tane X atomunun kütlesi 4,5·10⁻²³ gram olduğuna göre 1 mol X elementinin kütlesini Avogadro sayısı ile çarparak buluruz:\n1 mol X = (4,5·10⁻²³) × (6·10²³) = 4,5 · 6 · 10⁰ = 4,5 · 6 gramdır."
+  },
+  {
+    "id": "kim_06_ayd_053",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "Bir X atomunun kütlesi 7 / (3,01·10²³) gram olduğuna göre, normal koşullarda 4,48 litre X₂ gazının kütlesi kaç gramdır?",
+    "gorsel": null,
+    "siklar": [
+      "2,8",
+      "4,2",
+      "5,6",
+      "7",
+      "8,4"
+    ],
+    "cevap": "5,6",
+    "aciklama": "Önce 1 mol X atomunun kütlesini bulalım: 1 tane X atomu 7 / (3,01·10²³) gramdır. Pay ve paydayı 2 ile genişletirsek 14 / (6,02·10²³) gram olur. 1 mol (6,02·10²³ tane) X atomunun kütlesi bu sayının 6,02·10²³ ile çarpımından 14 gram olarak bulunur.\nX₂ gazının mol kütlesi 2 × 14 = 28 g/mol'dür.\nNormal koşullarda 1 mol gaz 22,4 litre hacim kapladığından 4,48 litre X₂ gazı:\nn = 4,48 / 22,4 = 0,2 moldür.\nKütlesi = 0,2 mol × 28 g/mol = 5,6 gram bulunur."
+  },
+  {
+    "id": "kim_06_ayd_054",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "Aşağıdakilerden hangisinin kütlesi en büyüktür? (Cl: 35, Nₐ: 6,02·10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,5 mol klor atomu",
+      "B) 1 tane klor atomu",
+      "C) 3,01·10²³ tane klor molekülü",
+      "D) 1 gram klor gazı",
+      "E) 35 akb klor atomu"
+    ],
+    "cevap": "C) 3,01·10²³ tane klor molekülü",
+    "aciklama": "Tüm seçenekleri gram cinsinden karşılaştıralım (1 g = Nₐ akb):\n- A) 0,5 mol Cl atomu = 0,5 × 35 = 17,5 g\n- B) 1 tane Cl atomu = 35 akb = 35 / (6,02·10²³) g\n- C) Klor molekülü Cl₂ şeklindedir. 3,01·10²³ tane Cl₂ molekülü = 3,01·10²³ / (6,02·10²³) = 0,5 mol Cl₂ eder. Cl₂ molekül kütlesi 2 × 35 = 70 g/mol olduğundan kütle = 0,5 × 70 = 35 g olur.\n- D) 1 g klor gazı = 1 g\n- E) 35 akb klor atomu = 35 / (6,02·10²³) g\nEn büyük kütle 35 g ile C seçeneğindedir."
+  },
+  {
+    "id": "kim_06_ayd_055",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "I. 1 mol O₂ molekülünün kütlesi\nII. 1 tane S atomunun kütlesi\nIII. 0,5 mol SO₂ gazının kütlesi\n32Nₐ akb yukarıda verilenlerden hangilerine eşittir? (O: 16, S: 32, Nₐ: Avogadro sayısı)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve III",
+      "C) I, II ve III",
+      "D) I ve II",
+      "E) Yalnız III"
+    ],
+    "cevap": "B) I ve III",
+    "aciklama": "1 gram = Nₐ akb olduğundan 32Nₐ akb = 32 gram demektir. Öncülleri gram cinsinden inceleyelim:\n- I. O₂'nin mol kütlesi 2 × 16 = 32 g/mol'dür. 1 mol O₂ molekülü 32 g (32Nₐ akb) gelir. (Doğru)\n- II. 1 tane S atomunun kütlesi 32 akb'dir (32 / Nₐ gram), 32Nₐ akb değildir. (Yanlış)\n- III. SO₂'nin mol kütlesi 32 + 2 × 16 = 64 g/mol'dür. 0,5 mol SO₂ gazı = 0,5 × 64 = 32 g (32Nₐ akb) gelir. (Doğru)\nDoğru cevap I ve III'tür."
+  },
+  {
+    "id": "kim_06_ayd_056",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "Normal koşullarda 8,96 litre hacim kaplayan X₂ gazı a gram ise, 1 tane X atomunun kütlesi kaç gramdır? (Nₐ: Avogadro sayısı)",
+    "gorsel": null,
+    "siklar": [
+      "A) 5a / (4Nₐ)",
+      "B) 5Nₐ·a",
+      "C) 5a / Nₐ",
+      "D) 4a / (5Nₐ)",
+      "E) 5a / (2Nₐ)"
+    ],
+    "cevap": "A) 5a / (4Nₐ)",
+    "aciklama": "Normal koşullarda 1 mol gaz 22,4 L hacim kaplar.\n- X₂ gazının mol sayısı: n = 8,96 / 22,4 = 0,4 mol\n- 0,4 mol X₂ gazı a gram ise 1 mol X₂ gazı = a / 0,4 = 5a / 2 gramdır.\n- 1 mol X₂ molekülü 2 mol X atomu içerdiğinden 1 mol X atomunun kütlesi = (5a / 2) / 2 = 5a / 4 gramdır.\n- 1 mol X atomunda Nₐ tane atom bulunduğu için 1 tane X atomunun kütlesi = 5a / (4Nₐ) gram olur."
+  },
+  {
+    "id": "kim_06_ayd_057",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "I. 32 akb O₂ molekülü\nII. 10 tane O₂ molekülü\nIII. 1 mol O₂ molekülü\nYukarıda verilen maddelerin kütlelerine göre sıralanışı aşağıdakilerden hangisinde doğru verilmiştir? (O: 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) I > II > III",
+      "B) III > I > II",
+      "C) III > II > I",
+      "D) I > III > II",
+      "E) II > I > III"
+    ],
+    "cevap": "C) III > II > I",
+    "aciklama": "O₂ molekülünün kütlesi 2 × 16 = 32 akb (1 molü ise 32 gram = 32Nₐ akb) olur.\n- I. 32 akb O₂ molekülü = 1 tane O₂ molekülüdür.\n- II. 10 tane O₂ molekülü = 10 × 32 = 320 akb'dir.\n- III. 1 mol O₂ molekülü = Nₐ tane (6,02·10²³ tane) O₂ molekülü = 32 gramdır.\nKütle sıralaması III > II > I şeklindedir."
+  },
+  {
+    "id": "kim_06_ayd_058",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "Aşağıda verilen çiftlerden hangisinin madde miktarları eşit değildir? (O: 16, S: 32, Nₐ: Avogadro sayısı)",
+    "gorsel": null,
+    "siklar": [
+      "A) 32 akb - 1 tane O₂",
+      "B) 64Nₐ akb - 1 mol SO₂",
+      "C) Normal koşullarda 11,2 L O₂ - 0,5 mol O₂",
+      "D) 16 / Nₐ gram - 1 tane O₂",
+      "E) 32 gram O₂ - Nₐ / 2 tane SO₂"
+    ],
+    "cevap": "D) 16 / Nₐ gram - 1 tane O₂",
+    "aciklama": "Seçeneklerdeki çiftlerin madde miktarlarını (kütle veya mol olarak) karşılaştıralım:\n- A) 1 tane O₂ molekülü = 2 × 16 = 32 akb'dir (eşit).\n- B) 1 mol SO₂ = 32 + 2 × 16 = 64 gram = 64Nₐ akb'dir (eşit).\n- C) Normal koşullarda 11,2 L O₂ = 11,2 / 22,4 = 0,5 mol O₂'dir (eşit).\n- D) 1 tane O₂ molekülü 32 akb = 32 / Nₐ gramdır. 16 / Nₐ gram ise sadece 1 tane O atomunun kütlesine eşittir; dolayısıyla 1 tane O₂ ile eşit değildir.\n- E) 32 g O₂ ve Nₐ / 2 tane (0,5 mol) SO₂'nin ikisi de 32 gramdır (kütleleri eşit).\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_06_ayd_059",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "Hidrojenin (H) atom ağırlığı 1 ve Avogadro sayısı Nₐ olmak üzere 2 / Nₐ değeri aşağıdakilerden hangisine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1 hidrojen molekülünün kütlesi",
+      "B) 1 gram H₂ nin molekül sayısı",
+      "C) 1 H atomunun kütlesi",
+      "D) 1 mol H₂ nin kütlesi",
+      "E) 1 mol H atomunun kütlesi"
+    ],
+    "cevap": "A) 1 hidrojen molekülünün kütlesi",
+    "aciklama": "Hidrojenin atom ağırlığı 1 olduğuna göre H₂ molekülünün mol kütlesi 2 × 1 = 2 g/mol'dür. Yani 1 mol (Nₐ tane) H₂ molekülü 2 gramdır. Buradan 1 tane hidrojen molekülünün (H₂) kütlesi 2 / Nₐ gram olarak bulunur."
+  },
+  {
+    "id": "kim_06_ayd_060",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "Eşit kütleli Ne ve SO₃ gazları karışımının normal koşullarda hacmi 6,72 litredir.\nKarışımla ilgili olarak;\nI. 9,6 gramdır.\nII. 0,48 mol atom içerir.\nIII. Ne mol sayısının SO₃ ün mol sayısına oranı 4 tür.\nyargılarından hangileri doğrudur? (Ne: 20, S: 32, O: 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Mol kütleleri: M(Ne) = 20 g/mol, M(SO₃) = 32 + 3 × 16 = 80 g/mol'dür.\n- Eşit kütleli (her biri m gram) alındığında n(Ne) / n(SO₃) = (m / 20) / (m / 80) = 4 olur. (III doğru)\n- Toplam mol sayısı: n_toplam = 6,72 / 22,4 = 0,3 mol. SO₃'e k mol dersek Ne 4k mol olur; 5k = 0,3 → k = 0,06 mol SO₃ ve 4k = 0,24 mol Ne bulunur.\n- Toplam kütle: m(Ne) = 0,24 × 20 = 4,8 g ve m(SO₃) = 0,06 × 80 = 4,8 g → Toplam = 9,6 gramdır. (I doğru)\n- Atom mol sayısı: 0,24 × 1 (Ne) + 0,06 × 4 (SO₃) = 0,24 + 0,24 = 0,48 mol atom içerir. (II doğru)\nTüm yargılar doğrudur."
+  },
+  {
+    "id": "kim_06_ayd_061",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "0,4 mol CO ve CO₂ gazları karışımının kütlesi 12,8 gramdır.\nBuna göre, karışımdaki CO gazının mol sayısı kaçtır? (C: 12, O: 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,1",
+      "B) 0,15",
+      "C) 0,2",
+      "D) 0,25",
+      "E) 0,3"
+    ],
+    "cevap": "E) 0,3",
+    "aciklama": "Mol kütleleri: M(CO) = 12 + 16 = 28 g/mol, M(CO₂) = 12 + 2 × 16 = 44 g/mol'dür.\nKarışımdaki CO gazı x mol ise CO₂ gazı (0,4 - x) mol olur. Toplam kütle denkleminden:\n28x + 44(0,4 - x) = 12,8\n28x + 17,6 - 44x = 12,8\n16x = 4,8 → x = 0,3 mol CO bulunur."
+  },
+  {
+    "id": "kim_06_ayd_062",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "Normal koşullarda hacimleri sırasıyla 5,6 ve 11,2 litre olan XO₂ ve XO₃ gazları karışımının toplam kütlesi 56 gramdır.\nBuna göre, X elementinin atom kütlesi aşağıdakilerden hangisidir? (O: 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 14",
+      "C) 27",
+      "D) 32",
+      "E) 56"
+    ],
+    "cevap": "D) 32",
+    "aciklama": "Normal koşullarda mol sayıları:\n- n(XO₂) = 5,6 / 22,4 = 0,25 mol\n- n(XO₃) = 11,2 / 22,4 = 0,50 mol\nX'in atom kütlesine X dersek:\n0,25(X + 32) + 0,50(X + 48) = 56\n0,25X + 8 + 0,50X + 24 = 56\n0,75X = 24 → X = 32 bulunur."
+  },
+  {
+    "id": "kim_06_ayd_063",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "Kapalı sabit hacimli bir kapta 0,5 mol N₂ gazı vardır. Kaba bir miktar CO gazı eklendiğinde kaptaki gazın yoğunluğu ve atom sayısı 3 katına çıkıyor.\nBuna göre, kaba eklenen CO gazının normal koşullardaki hacmi kaç litredir? (N: 14, C: 12, O: 16)",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2,24",
+      "C) 4,48",
+      "D) 22,4",
+      "E) 44,8"
+    ],
+    "cevap": "D) 22,4",
+    "aciklama": "Başlangıçta kapta 0,5 mol N₂ gazı vardır:\n- Kütle = 0,5 × 28 = 14 g\n- Atom sayısı = 0,5 × 2 = 1 mol atom\nSabit hacimli kapta yoğunluğun (d = m / V) 3 katına çıkması, toplam kütlenin 3 katına (3 × 14 = 42 g) çıkması demektir.\nO hâlde eklenen CO kütlesi = 42 - 14 = 28 g'dır.\nM(CO) = 12 + 16 = 28 g/mol olduğundan eklenen CO miktarı 28 / 28 = 1 mol'dür. (1 mol CO, 2 mol atom içerdiğinden toplam atom sayısı da 1 + 2 = 3 mol yani 3 katına çıkar.)\n1 mol CO gazının normal koşullardaki hacmi 22,4 litredir."
+  },
+  {
+    "id": "kim_06_ayd_064",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "0,2 mol CH₄ ve 40,8 gram X₂O₃ karışımında 3 mol atom bulunmaktadır.\nBuna göre, bir X atomunun kütlesi kaç gramdır? (O: 16, Avogadro sayısı: 6,02·10²³)",
+    "gorsel": null,
+    "siklar": [
+      "A) 27 / (6,02·10²³)",
+      "B) 54 / (6,02·10²³)",
+      "C) 27",
+      "D) 54",
+      "E) 102"
+    ],
+    "cevap": "A) 27 / (6,02·10²³)",
+    "aciklama": "CH₄ molekülü 5 atomludur; 0,2 mol CH₄'te 0,2 × 5 = 1 mol atom vardır.\nToplam 3 mol atom bulunduğuna göre X₂O₃'ten gelen atom sayısı 3 - 1 = 2 mol atomdur.\n1 mol X₂O₃ (2 + 3 = 5 mol atom) içerdiğinden n(X₂O₃) = 2 / 5 = 0,4 mol olur.\n0,4 mol X₂O₃ 40,8 gram ise 1 molü = 40,8 / 0,4 = 102 gramdır.\n2X + 3 × 16 = 102 → 2X = 54 → X = 27 g/mol bulunur.\n1 mol X atomu 27 gram ise 1 tane X atomunun kütlesi 27 / (6,02·10²³) gramdır."
+  },
+  {
+    "id": "kim_06_ayd_065",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Zor",
+    "soru": "CH₄ ve C₂H₆ gazlarından oluşan bir karışımın 17 gramında 3,8 mol hidrojen atomu bulunmaktadır.\nBuna göre, karışımdaki C₂H₆ kütlesi kaç gramdır? (C: 12, H: 1)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,3",
+      "B) 0,5",
+      "C) 8",
+      "D) 9",
+      "E) 15,2"
+    ],
+    "cevap": "D) 9",
+    "aciklama": "Mol kütleleri: M(CH₄) = 12 + 4 = 16 g/mol, M(C₂H₆) = 2 × 12 + 6 = 30 g/mol'dür.\nCH₄ mol sayısına x, C₂H₆ mol sayısına y diyelim:\n1) Toplam kütle: 16x + 30y = 17\n2) Toplam hidrojen molü: 4x + 6y = 3,8\nİkinci denklemi 4 ile çarpıp birinciden çıkaralım:\n(16x + 30y) - (16x + 24y) = 17 - 15,2 → 6y = 1,8 → y = 0,3 mol C₂H₆ bulunur.\nKarışımdaki C₂H₆ kütlesi = 0,3 × 30 = 9 gramdır."
+  }
+]

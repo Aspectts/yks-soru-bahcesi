@@ -1,0 +1,1668 @@
+[
+  {
+    "id": "bio_u4_dr_k01",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Mitoz bölünme ile ilgili olarak aşağıda verilen ifadelerden hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Bölünme sonucunda kromozom sayısı sabit kalır.",
+      "Krossing-over olayı ile genetik çeşitlilik sağlanır.",
+      "Homolog kromozomlar zıt kutuplara çekilir.",
+      "Sadece 2n kromozomlu üreme ana hücrelerinde görülür.",
+      "Bölünme sonucunda 4 yeni yavru hücre oluşur."
+    ],
+    "cevap": "Bölünme sonucunda kromozom sayısı sabit kalır.",
+    "aciklama": "🧬 Sıfırdan Adım Adım Biyoloji:\nMitoz vücut hücrelerinde (2n) veya n, 3n kromozomlu hücrelerde gerçekleşebilir. Mitozda kromozom sayısı DEĞİŞMEZ (2n ise 2n, n ise n kalır) ve 2 özdeş hücre oluşur.\nKrossing-over, homolog kromozom ayrılması ve 4 yeni hücre oluşumu MAYOZ bölünmeye aittir."
+  },
+  {
+    "id": "bio_u4_dr_k02",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Hücre döngüsünün evreleri düşünüldüğünde, DNA replikasyonunun (DNA eşlenmesi) gerçekleştiği evre aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "İnterfazın S evresi",
+      "Mitozun Profaz evresi",
+      "Mitozun Metafaz evresi",
+      "Mitozun Anafaz evresi",
+      "Sitokinez evresi"
+    ],
+    "cevap": "İnterfazın S evresi",
+    "aciklama": "🧬 Biyolog Notu:\nHücre bölünmeye hazırlanırken İnterfaz evresinden geçer (G1 -> S -> G2). DNA'nın kendini kopyaladığı (eşlediği) evre S (Sentez) evresidir. Bu evreden sonra DNA miktarı 2 katına çıkar."
+  },
+  {
+    "id": "bio_u4_dr_k03",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Bir kromozomun yapısında bulunan ve kardeş kromatitleri birbirine bağlayan daralmış bölgeye ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "Sentromer",
+      "Kinetokor",
+      "Sentrozom",
+      "Telomer",
+      "Kromatin"
+    ],
+    "cevap": "Sentromer",
+    "aciklama": "💡 Kavramları Karıştırma Rehberi:\n• Sentromer: Kardeş kromatitleri birbirine bağlayan merkez bölgedir.\n• Kinetokor: Sentromer üzerinde bulunan ve iğ ipliklerinin bağlandığı protein yapılı tutunma noktalarıdır.\n• Sentrozom: Hayvan hücresinde iğ ipliklerini oluşturan organeldir."
+  },
+  {
+    "id": "bio_u4_dr_k04",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Mitoz bölünme geçirmekte olan bir hücrede kromozomların ekvatoral düzlemde yan yana tek sıra halinde en net görüldüğü ve karyotip analizinin yapıldığı evre hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Metafaz",
+      "Profaz",
+      "Anafaz",
+      "Telofaz",
+      "İnterfaz"
+    ],
+    "cevap": "Metafaz",
+    "aciklama": "🧬 Şifre: Metafaz = Merkezde dizilme (M-M)\nKromozomların en belirgin, en düzenli ve hücrenin tam ortasına dizildiği evre Metafazdır. Genetik hastalıkların tespitinde kullanılan karyotip analizi bu evredeki fotoğraflarla yapılır."
+  },
+  {
+    "id": "bio_u4_dr_k05",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Mitozun anafaz evresinde gerçekleşen en temel olay aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Kardeş kromatitlerin zıt kutuplara çekilmesi",
+      "Homolog kromozomların ayrılması",
+      "Çekirdek zarının erimesi",
+      "DNA'nın kendini eşlemesi",
+      "Ara lamel oluşumu"
+    ],
+    "cevap": "Kardeş kromatitlerin zıt kutuplara çekilmesi",
+    "aciklama": "🧬 Biyolog Notu:\nAnafaz evresinde sentromerler bölünür ve kardeş kromatitler iğ iplikleri tarafından zıt kutuplara çekilir (A-A: Anafaz - Ayrılma). Homolog kromozomların ayrılması ise Mayoz-1'dedir."
+  },
+  {
+    "id": "bio_u4_dr_k06",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Bitki hücrelerinin sitokinezinde (sitoplazma bölünmesi) hayvan hücrelerinden farklı olarak aşağıdakilerden hangisi görülür?",
+    "gorsel": null,
+    "siklar": [
+      "Golgi aygıtı etkinliğiyle ara lamel (hücre plağı) oluşumu",
+      "Hücre zarının dıştan içe boğumlanması",
+      "Sentrozomların kutuplara çekilmesi",
+      "Kardeş kromatitlerin ayrılması",
+      "DNA'nın eşlenmesi"
+    ],
+    "cevap": "Golgi aygıtı etkinliğiyle ara lamel (hücre plağı) oluşumu",
+    "aciklama": "⭐ ÖSYM Tuzağı:\n• Bitki hücresinde sert çeper (hücre duvarı) bulunduğu için hücre boğumlanamaz! İçten dışa doğru Golgi vezikülleri yardımıyla ara lamel (hücre plağı) oluşturulur.\n• Hayvan hücresinde çeper yoktur, mikroflamentlerle dıştan içe boğumlanma gerçekleşir."
+  },
+  {
+    "id": "bio_u4_dr_k07",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi eşeysiz üremenin temel özelliklerinden biri DEĞİLDİR?",
+    "gorsel": null,
+    "siklar": [
+      "Döllenme olayı ile genetik çeşitlilik sağlanması",
+      "Temelinin genellikle mitoz bölünmeye dayanması",
+      "Kısa sürede çok sayıda birey oluşturulabilmesi",
+      "Oluşan yavruların ata canlı ile aynı kalıtsal yapıda olması",
+      "Tek bir ata canlının bulunması"
+    ],
+    "cevap": "Döllenme olayı ile genetik çeşitlilik sağlanması",
+    "aciklama": "🧬 Sıfırdan Adım Adım Biyoloji:\nEşeysiz üremede gamet oluşumu ve döllenme YOKTUR. Temeli mitoza dayanır, bu yüzden mutasyon olmadığı sürece çeşitlilik oluşmaz, ata canlının genetik kopyası yeni bireyler meydana gelir."
+  },
+  {
+    "id": "bio_u4_dr_k08",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki canlı ve eşeysiz üreme çeşidi eşleştirmelerinden hangisi YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Kertenkele - Kuyruğundan yeni canlı oluşması ile üreme",
+      "Bira mayası - Tomurcuklanma",
+      "Planarya - Rejenerasyonla üreme",
+      "Öglena - Boyuna ikiye bölünme",
+      "Patates - Yumru ile vejetatif üreme"
+    ],
+    "cevap": "Kertenkele - Kuyruğundan yeni canlı oluşması ile üreme",
+    "aciklama": "⭐ En Meşhur Biyoloji Tuzağı:\nKertenkelenin kopan kuyruğunun yenilenmesi organ düzeyinde onarımdır (rejenerasyondur), yeni bir canlı oluşmadığı için ÜREME DEĞİLDİR!\nPlanaryada ise kopan her bir parçadan yeni bir solucan oluştuğu için üremedir."
+  },
+  {
+    "id": "bio_u4_dr_k09",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Mayoz bölünmenin Profaz-1 evresinde homolog kromozomların yan yana gelerek oluşturduğu dört kromatitli yapıya ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "Tetrat",
+      "Sentromer",
+      "Kinetokor",
+      "Karyotip",
+      "Sentriyol"
+    ],
+    "cevap": "Tetrat",
+    "aciklama": "🧬 Mayozun Terimleri:\n• Sinapsis: Homolog kromozomların yan yana gelip birbirine sarılması.\n• Tetrat: 2 kromozomun yan yana gelmesiyle oluşan 4 kromatitli yapı (Tetra = 4 demektir).\n• Krossing-over: Kardeş olmayan kromatitler arasındaki gen alışverişi."
+  },
+  {
+    "id": "bio_u4_dr_k10",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Mayoz bölünme sonucunda 2n = 16 kromozomlu bir üreme ana hücresinden kaç adet yavru hücre oluşur ve bu hücrelerin kromozom sayısı (n) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "4 hücre oluşur, her biri n = 8 kromozomludur.",
+      "2 hücre oluşur, her biri 2n = 16 kromozomludur.",
+      "4 hücre oluşur, her biri 2n = 16 kromozomludur.",
+      "2 hücre oluşur, her biri n = 8 kromozomludur.",
+      "8 hücre oluşur, her biri n = 4 kromozomludur."
+    ],
+    "cevap": "4 hücre oluşur, her biri n = 8 kromozomludur.",
+    "aciklama": "🧬 Temel Kural:\nMayoz bölünme sonucunda 1 ana hücreden 4 yeni yavru hücre meydana gelir ve kromozom sayısı yarıya iner (2n = 16 -> n = 8)."
+  },
+  {
+    "id": "bio_u4_dr_k11",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Mayoz bölünmede kromozom sayısının 2n'den n'e inmesini sağlayan en kritik evre aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Anafaz-1 (Homolog kromozomların zıt kutuplara çekilmesi)",
+      "Anafaz-2 (Kardeş kromatitlerin ayrılması)",
+      "İnterfaz (DNA eşlenmesi)",
+      "Metafaz-2 (Kromozomların tek sıra dizilmesi)",
+      "Profaz-2 (Çekirdek zarının erimesi)"
+    ],
+    "cevap": "Anafaz-1 (Homolog kromozomların zıt kutuplara çekilmesi)",
+    "aciklama": "🧬 Çok Önemli Kural:\nKromozom sayısının yarıya inmesi Mayoz-1'de, özellikle Anafaz-1'de homolog kromozomların zıt kutuplara çekilip Sitokinez-1 ile iki ayrı hücreye ayrılmasıyla gerçekleşir. Mayoz-2'de ise kromozom sayısı yarıya inmez (tıpkı mitozdur)."
+  },
+  {
+    "id": "bio_u4_dr_k12",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Bitkilerde dal, yaprak veya sürgün gibi vejetatif organlardan yeni bir bitki üretilmesi yöntemi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Vejetatif üreme",
+      "Sporla üreme",
+      "Partenogenez",
+      "Tomurcuklanma",
+      "Konjugasyon"
+    ],
+    "cevap": "Vejetatif üreme",
+    "aciklama": "🧬 Biyolog Notu:\nYüksek yapılı bitkilerin kök, gövde, dal ve yaprak gibi vejetatif kısımlarından mitoz ve yenilenme esasına dayalı olarak yeni bitki üretilmesine 'vejetatif üreme' denir. Örneğin asma çeliğinden yeni asma, patates yumrusundan yeni patates üretimi."
+  },
+  {
+    "id": "bio_u4_dr_k13",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Bir hayvan hücresinin hücre döngüsü sırasında iğ ipliklerini organize eden organel aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Sentrozom",
+      "Ribozom",
+      "Golgi aygıtı",
+      "Lizozom",
+      "Mitokondri"
+    ],
+    "cevap": "Sentrozom",
+    "aciklama": "🧬 Sıfırdan Bilgi:\nHayvan hücrelerinde sentrozom organeli interfaz evresinde kendini eşler ve bölünme sırasında kutuplara çekilerek iğ ipliklerini organize eder. Yüksek yapılı bitkilerde sentrozom yoktur, iğ ipliklerini sitoplazmik mikrotübül organize edici bölgeler oluşturur."
+  },
+  {
+    "id": "bio_u4_dr_k14",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Mayoz bölünme ile mitoz bölünme karşılaştırıldığında, aşağıdakilerden hangisi YALNIZCA mayoz bölünmeye özgüdür?",
+    "gorsel": null,
+    "siklar": [
+      "Krossing-over ve tetrat oluşumu",
+      "Kardeş kromatitlerin ayrılması",
+      "İğ ipliklerinin kinetokorlara bağlanması",
+      "DNA replikasyonunun gerçekleşmesi",
+      "Sitoplazma bölünmesi (sitokinez)"
+    ],
+    "cevap": "Krossing-over ve tetrat oluşumu",
+    "aciklama": "🧬 Altın Kural:\nTetrat, sinapsis, kiyazma, krossing-over ve homolog kromozomların ayrılması SADECE mayoz bölünmede (özellikle Mayoz-1'de) görülür. Mitozda asla görülmez."
+  },
+  {
+    "id": "bio_u4_palme_k01",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "İnsana ait bir vücut hücresinin interfaz ve mitotik evreden oluşan hücre döngüsünde aşağıdakilerden hangisi bir kez gerçekleşir?",
+    "gorsel": null,
+    "siklar": [
+      "DNA replikasyonu",
+      "ATP sentezi",
+      "Protein sentezi",
+      "mRNA sentezi",
+      "Enzim faaliyeti"
+    ],
+    "cevap": "DNA replikasyonu",
+    "aciklama": "🧬 Biyolog Notu:\nHücre döngüsü boyunca protein, enzim, ATP ve RNA sentezi sürekli ve defalarca gerçekleşebilir. Ancak DNA replikasyonu (kopyalanması) hücre döngüsünde sadece bir kez (İnterfazın S evresinde) gerçekleşir."
+  },
+  {
+    "id": "bio_u4_palme_k02",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki hücrelerden hangisi bölünme yeteneğini KAYBETMİŞ olup normal koşullarda mitoz bölünme geçirmez?",
+    "gorsel": null,
+    "siklar": [
+      "Olgun alyuvar hücresi ve çizgili kas hücresi",
+      "Deri epitel hücresi",
+      "Kemik iliği kök hücresi",
+      "Karaciğer hücresi",
+      "Bağırsak epitel hücresi"
+    ],
+    "cevap": "Olgun alyuvar hücresi ve çizgili kas hücresi",
+    "aciklama": "⭐ ÖSYM'nin En Sevdiği İstisna Listesi:\nİnsanda olgun alyuvar hücreleri (çekirdeksizdir), çizgili kas hücreleri, gelişmiş sinir hücreleri ve gözün retina hücreleri bölünme yeteneğini kaybetmiştir (G0 evresinde kalırlar)."
+  },
+  {
+    "id": "bio_u4_palme_k03",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Mitoz bölünmede görev alan iğ ipliklerinin kimyasal yapısı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Protein (Tübülin)",
+      "Fosfolipit",
+      "Nükleik asit (RNA)",
+      "Polisakkarit (Selüloz)",
+      "Steroit"
+    ],
+    "cevap": "Protein (Tübülin)",
+    "aciklama": "🧬 Sıfırdan Adım Adım Biyoloji:\nİğ iplikleri mikrotübül yapılıdır ve mikrotübüller tübülin adı verilen PROTEİNLERDEN oluşur. Bu yüzden hidroliz edildiklerinde amino asit açığa çıkar."
+  },
+  {
+    "id": "bio_u4_palme_k04",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Mantarların eşeysiz üremesinde rol oynayan 'spor' yapıları ile ilgili;\nI. Olumsuz çevre koşullarına karşı dayanıklı bir örtüyle kaplıdır.\nII. Döllenme olmadan uygun ortamda çimlenerek yeni birey oluşturabilir.\nIII. Mitoz bölünmelerle yeni mantar miselyumlarını meydana getirir.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "Yalnız III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Biyolog Notu:\nSporlar kalın ve koruyucu bir çeperle sarılıdır. Rüzgar ve suyla taşınır, döllenmeye gerek duymadan uygun nem ve sıcaklık bulduğunda çimlenip mitozla yeni mantar oluşturur. Verilen öncüllerin tümü doğrudur."
+  },
+  {
+    "id": "bio_u4_palme_k05",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki canlılardan hangisinde görülen ikiye bölünme sırasında çekirdek zarı erimesi ve iğ iplikleri oluşumu (mitoz evreleri) GÖRÜLMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "Bakteri",
+      "Amip",
+      "Öglena",
+      "Paramesyum",
+      "Bira mayası"
+    ],
+    "cevap": "Bakteri",
+    "aciklama": "⭐ ÖSYM Tuzağı:\nBakteriler prokaryottur! Prokaryotlarda çekirdek zarı, iğ ipliği ve sentrozom yoktur. Bu yüzden bakterilerin bölünmesi mitoz değildir; 'basit ikiye bölünme' (amitoz/ikili fisyon) olarak adlandırılır. Amip, öglena ve paramesyum ise ökaryottur ve mitoz geçirir."
+  },
+  {
+    "id": "bio_u4_palme_k06",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Çilek bitkisinde toprak üstünde uzanan gövdelerin belirli boğumlarından yeni kök ve sürgünlerin gelişmesiyle gerçekleşen vejetatif üreme şekli aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Sürünücü gövde (Stolon) ile üreme",
+      "Rizom gövde ile üreme",
+      "Yumru gövde ile üreme",
+      "Soğan ile üreme",
+      "Sporla üreme"
+    ],
+    "cevap": "Sürünücü gövde (Stolon) ile üreme",
+    "aciklama": "🧬 Örneklerle Eşleştirme:\n• Çilek: Sürünücü gövde (stolon)\n• Zencefil, ayrık otu: Rizom gövde\n• Patates: Yumru gövde\n• Lale, sarımsak: Soğan (yassı gövde)\n• Asma, gül: Çelikle üreme."
+  },
+  {
+    "id": "bio_u4_palme_k07",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Bir canlının vücudunda gerçekleşen;\nI. Yaralanan derinin iyileşmesi\nII. Kırılan kemiğin kaynaması\nIII. Deniz yıldızının kopan kolundan yeni deniz yıldızı oluşması\nolaylarından hangileri 'üreme' olarak kabul edilir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız III",
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız III",
+    "aciklama": "🧬 Sıfırdan Adım Adım Biyoloji:\nBir olayın 'üreme' sayılması için BİREY SAYISINDA ARTIŞ olması şarttır! Derinin iyileşmesi doku onarımıdır, kemiğin kaynaması organ onarımıdır. Deniz yıldızının kopan kolundan yeni birey oluşması ise birey sayısını artırdığı için üremedir."
+  },
+  {
+    "id": "bio_u4_palme_k08",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Gametlerindeki (sperm veya yumurta) kromozom sayısı n = 20 olan sağlıklı diploit bir canlı türünün vücut hücresindeki kromozom sayısı (2n) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "40",
+      "10",
+      "20",
+      "80",
+      "60"
+    ],
+    "cevap": "40",
+    "aciklama": "🧬 Temel Matematik:\nGametler mayoz bölünmeyle oluştuğu için haploittir (n = 20). Vücut (somatik) hücreleri ise diploittir (2n). Dolayısıyla 2n = 2 x 20 = 40'tır."
+  },
+  {
+    "id": "bio_u4_palme_k09",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Mayoz bölünmenin başlangıcında (Profaz-1) 12 tetrat oluşturan bir hücrenin diploit kromozom sayısı (2n) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "24",
+      "12",
+      "6",
+      "48",
+      "36"
+    ],
+    "cevap": "24",
+    "aciklama": "🧬 Formül Notu:\n1 Tetrat = 1 çift homolog kromozom = 2 kromozom = 4 kromatit.\nTetrat sayısı doğrudan hücrenin 'n' (haploit) kromozom sayısına eşittir (n = 12).\nO halde hücrenin 2n kromozom sayısı 12 x 2 = 24'tür."
+  },
+  {
+    "id": "bio_u4_palme_k10",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi eşeyli üremenin eşeysiz üremeye göre sağladığı EN BÜYÜK evrimsel avantajdır?",
+    "gorsel": null,
+    "siklar": [
+      "Değişen ortam ve çevre koşullarına uyum yeteneği yüksek, genetik çeşitliliğe sahip bireyler oluşturması",
+      "Daha kısa sürede çok daha fazla sayıda yavru oluşturması",
+      "Eş bulma zorunluluğunu ortadan kaldırması",
+      "Enerji tasarrufu sağlaması",
+      "Atadaki genetik özelliklerin hiç değişmeden korunması"
+    ],
+    "cevap": "Değişen ortam ve çevre koşullarına uyum yeteneği yüksek, genetik çeşitliliğe sahip bireyler oluşturması",
+    "aciklama": "🧬 Biyolog Notu:\nEşeyli üremenin en büyük üstünlüğü mayoz ve döllenme sayesinde genetik çeşitlilik (varyasyon) yaratmasıdır. Çeşitlilik sayesinde çevre koşulları değiştiğinde (örneğin kuraklık veya salgın hastalıkta) popülasyondan hayatta kalabilen bireyler çıkar."
+  },
+  {
+    "id": "bio_u4_palme_k11",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Mayoz bölünmenin Mayoz-1 ve Mayoz-2 evreleri arasında gerçekleşen kısa dinlenme evresinde (İnterkinez) aşağıdakilerden hangisi KESİNLİKLE GERÇEKLEŞMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "DNA replikasyonu (DNA eşlenmesi)",
+      "Sentrozom eşlenmesi (hayvan hücresinde)",
+      "ATP sentezi",
+      "Protein sentezi",
+      "RNA sentezi"
+    ],
+    "cevap": "DNA replikasyonu (DNA eşlenmesi)",
+    "aciklama": "⭐ Çok Önemli Kural:\nMayoz-1 ile Mayoz-2 arasında DNA ASLA eşlenmez! Eğer eşlenseydi kromozom sayısı yarıya inemezdi. Bu yüzden Mayoz-2'nin başında replikasyon yoktur."
+  },
+  {
+    "id": "bio_u4_palme_k12",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Rejenerasyon (yenilenme) yeteneği ile canlıların gelişmişlik düzeyi arasındaki ilişki hangisinde doğru özetlenmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "Canlının gelişmişlik düzeyi arttıkça rejenerasyon yeteneği genellikle azalır.",
+      "Canlının gelişmişlik düzeyi arttıkça rejenerasyon yeteneği her zaman artar.",
+      "Bütün omurgalı hayvanlar vücut parçalarından tam bir canlı oluşturabilir.",
+      "Tek hücreli canlılarda rejenerasyon organ düzeyinde gerçekleşir.",
+      "İnsan vücudundaki tüm organlar koparıldığında kendini baştan oluşturabilir."
+    ],
+    "cevap": "Canlının gelişmişlik düzeyi arttıkça rejenerasyon yeteneği genellikle azalır.",
+    "aciklama": "🧬 Sıfırdan Adım Adım Biyoloji:\nİlkel yapılı omurgasızlarda (örneğin planarya, deniz yıldızı) rejenerasyon vücut düzeyindedir ve üremeyi sağlar. Kertenkelede organ düzeyinde (kuyruk), insanda ise yalnızca doku düzeyindedir (karaciğer yenilenmesi, yara iyileşmesi). Gelişmişlik arttıkça rejenerasyon gücü zayıflar."
+  },
+  {
+    "id": "bio_u4_palme_k13",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Mayoz bölünme geçirmekte olan bir hücrede krossing-over olayının gerçekleşmesi aşağıdakilerden hangisini sağlar?",
+    "gorsel": null,
+    "siklar": [
+      "Kardeş olmayan kromatitler arasında gen alışverişi ile yeni gen kombinasyonlarının (çeşitliliğin) oluşmasını",
+      "Kromozom sayısının iki katına çıkmasını",
+      "Genlerin nükleotit dizilimlerinin mutasyona uğramasını",
+      "Oluşacak yavru hücre sayısının 4'ten 8'e çıkmasını",
+      "Sentromer bölgesinin parçalanmasını"
+    ],
+    "cevap": "Kardeş olmayan kromatitler arasında gen alışverişi ile yeni gen kombinasyonlarının (çeşitliliğin) oluşmasını",
+    "aciklama": "🧬 Krossing-over'ın Özü:\nKrossing-over, homolog kromozomların kardeş olmayan kromatitleri arasındaki parça (gen) değişimidir. Yeni gen kombinasyonları üretir ve genetik çeşitliliği artırır. Ancak genin iç yapısını (nükleotit sırasını) değiştirmez (mutasyon değildir)."
+  },
+  {
+    "id": "bio_u4_palme_k14",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Kolay",
+    "soru": "Bir tohumlu bitkide vejetatif üreme (örneğin daldırma veya çelikle üretim) tercih edilmesinin EN ÖNEMLİ pratik sebebi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Ana bitkinin sahip olduğu kaliteli meyve veya çiçek özelliklerini genetik olarak aynen korumak ve hızlı ürün almak",
+      "Bitkinin tohum oluşturma yeteneğini artırmak",
+      "Yeni bitkide daha fazla mutasyon oluşmasını sağlamak",
+      "Bitkinin kromozom sayısını iki katına çıkarmak",
+      "Topraktan daha fazla su çekmesini sağlamak"
+    ],
+    "cevap": "Ana bitkinin sahip olduğu kaliteli meyve veya çiçek özelliklerini genetik olarak aynen korumak ve hızlı ürün almak",
+    "aciklama": "🧬 Tarımsal Mantık:\nEğer çok tatlı bir elmanız varsa, tohumunu ekerseniz tozlaşma ve mayoz yüzünden genetik çeşitlilik olur ve aynı kalitede elma çıkmayabilir! Ama dalından çelikle üretirseniz (vejetatif üreme), ata bitkinin birebir kopyası elde edilir ve üstün özellikler korunur."
+  },
+  {
+    "id": "bio_u4_dr_o01",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Bir hücrenin bölünmeye karar vermesinde;\nI. Yüzey/hacim (r²/r³) oranının hücre büyüdükçe azalması\nII. Çekirdeğin sitoplazmayı yönetmede yetersiz kalması\nIII. Hücre zarından madde alışveriş hızının hücrenin ihtiyaçlarını karşılayamaması\ndurumlarından hangileri hücresel bir bölünme uyarısı oluşturur?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "Yalnız II"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Bölünmenin Fiziksel Nedeni:\nHücre büyürken yarıçapı r arttıkça yüzey alanı r² ile, hacmi ise r³ ile büyür. Hacim yüzeyden çok daha hızlı büyüdüğü için yüzey/hacim oranı küçülür. Hücre zarı besin ve gaz alışverişine yetersiz kalır, çekirdek devasa sitoplazmayı yönetemez hale gelir ve bölünme emri verilir."
+  },
+  {
+    "id": "bio_u4_dr_o02",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Amip ile yapılan ünlü deneylerde:\n1. Durum: Bölünme büyüklüğüne henüz ulaşmamış amibin sitoplazması kesildiğinde çekirdekli kısım kendini onarır ancak bölünmez.\n2. Durum: Bölünme büyüklüğüne ulaşıp 'bölünme emri' verilmiş amibin sitoplazması kesilse bile çekirdekli kısım bölünür.\nBu deney sonuçları aşağıdakilerden hangisini KESİNLİKLE kanıtlar?",
+    "gorsel": null,
+    "siklar": [
+      "Hücrede bölünme emri bir kez verildikten sonra sitoplazma miktarı azalsa bile bölünmenin durdurulamayacağını",
+      "Çekirdeksiz sitoplazma parçalarının her zaman bölünebileceğini",
+      "Amibin eşeyli üreme ile çoğaldığını",
+      "Bölünmenin yalnızca sitoplazma miktarına bağlı olduğunu",
+      "Amipte bölünme sırasında ara lamel oluştuğunu"
+    ],
+    "cevap": "Hücrede bölünme emri bir kez verildikten sonra sitoplazma miktarı azalsa bile bölünmenin durdurulamayacağını",
+    "aciklama": "🧬 Deney Analizi:\nÇekirdek DNA'sını eşleyip bölünme emrini verdiği an geri dönüş yoktur. Sitoplazmanın bir kısmı kesilerek küçültülse dahi hücre bölünme sürecini tamamlar. Bu da bölünmenin nihai kararının çekirdek tarafından verildiğini kanıtlar."
+  },
+  {
+    "id": "bio_u4_dr_o03",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Hücre döngüsünün kontrol noktaları ile ilgili olarak;\nI. G1 kontrol noktasında hücre yeterli büyüklüğe ve besine ulaşmışsa 'devam et' sinyali verilir.\nII. G2 kontrol noktasında DNA'nın doğru ve eksiksiz kopyalanıp kopyalanmadığı denetlenir.\nIII. M kontrol noktasında tüm kinetokorların iğ ipliklerine tutunup tutunmadığı denetlenir.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Hücre Döngüsü Kontrol Noktaları:\n• G1: Hücre boyutu, besin, büyüme faktörleri ve DNA hasarı kontrol edilir.\n• G2: DNA replikasyonunun hatasız tamamlanıp tamamlanmadığına bakılır.\n• M (Metafaz): Kinetokorların iğ ipliklerine kusursuz bağlanması denetlenir (bağlanmazsa Anafaz başlamaz, kromozom anomalileri engellenir)."
+  },
+  {
+    "id": "bio_u4_dr_o04",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Bal arılarında görülen partenogenez ve üreme döngüsü ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Erkek arılar spermlerini mayoz bölünme ile üretir.",
+      "Kraliçe arı 2n kromozomlu olup mayoz bölünmeyle yumurtalarını oluşturur.",
+      "Döllenmemiş yumurtanın mitozla gelişerek erkek arıyı oluşturmasına partenogenez denir.",
+      "Erkek arılar n (haploit) kromozomludur.",
+      "Döllenme sonucu oluşan 2n zigotların beslenme şekline göre kraliçe veya işçi arı olması modifikasyondur."
+    ],
+    "cevap": "Erkek arılar spermlerini mayoz bölünme ile üretir.",
+    "aciklama": "⭐ ÖSYM'nin En Çok Sorduğu Kural:\nErkek arılar haploittir (n). Haploit bir hücre mayoz geçiremez! Bu nedenle erkek arılar spermlerini MAYOZLA DEĞİL, MİTOZLA üretir. Dolayısıyla bir erkek arının oluşturduğu tüm spermler genetik olarak birbiriyle tamamen aynıdır!"
+  },
+  {
+    "id": "bio_u4_dr_o05",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Bitki ve hayvan hücrelerinde gerçekleşen mitoz bölünme süreçleri karşılaştırıldığında;\nI. İğ ipliklerinin sentrozom tarafından organize edilmesi\nII. Kardeş kromatitlerin zıt kutuplara çekilmesi\nIII. Sitokinezin hücre plağı (ara lamel) oluşumu ile gerçekleşmesi\nözelliklerinden hangileri YALNIZCA bitki hücresine aittir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız III",
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I ve III"
+    ],
+    "cevap": "Yalnız III",
+    "aciklama": "🧬 Bitki vs Hayvan Karşılaştırması:\n• I (Sentrozom): Hayvan hücresine aittir (gelişmiş bitkilerde sentrozom bulunmaz).\n• II (Kardeş kromatit ayrılması): Hem bitki hem hayvanda ortaktır.\n• III (Ara lamel oluşumu): YALNIZCA çeperi olan bitki hücresine aittir."
+  },
+  {
+    "id": "bio_u4_dr_o06",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Mayoz bölünmenin Mayoz-1 ve Mayoz-2 aşamaları karşılaştırıldığında aşağıdakilerden hangisi YALNIZCA Mayoz-2'de gerçekleşir?",
+    "gorsel": null,
+    "siklar": [
+      "Kardeş kromatitleri bir arada tutan sentromerlerin bölünmesi",
+      "Homolog kromozomların zıt kutuplara çekilmesi",
+      "Krossing-over olayının gerçekleşmesi",
+      "Tetrat ve sinapsis yapılarının gözlenmesi",
+      "Kromozom sayısının 2n'den n'e düşmesi"
+    ],
+    "cevap": "Kardeş kromatitleri bir arada tutan sentromerlerin bölünmesi",
+    "aciklama": "🧬 Mayoz-1 vs Mayoz-2:\n• Mayoz-1'de: Homolog kromozomlar ayrılır, krossing-over ve tetrat oluşur, kromozom sayısı yarıya iner. Sentromerler BÖLÜNMEZ (kromatitler birbirinden ayrılmaz).\n• Mayoz-2'de: Kardeş kromatitler ayrılır ve sentromerler ikiye bölünür!"
+  },
+  {
+    "id": "bio_u4_dr_o07",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "2n = 8 kromozomlu bir hayvan hücresinin mitoz bölünmesinin anafaz evresindeki kromatit sayısı ve geçici kromozom sayısı sırasıyla aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Kromatit: 0 (Ayrıldıkları için hepsi kromozomdur), Kromozom sayısı: 16",
+      "Kromatit: 8, Kromozom sayısı: 8",
+      "Kromatit: 16, Kromozom sayısı: 8",
+      "Kromatit: 16, Kromozom sayısı: 4",
+      "Kromatit: 8, Kromozom sayısı: 16"
+    ],
+    "cevap": "Kromatit: 0 (Ayrıldıkları için hepsi kromozomdur), Kromozom sayısı: 16",
+    "aciklama": "⭐ ÖSYM'nin En Klasik Kuralı:\nMetafazda 8 kromozom ve 16 kromatit vardır. Anafazda sentromerler bölünüp kromatitler birbirinden ayrıldığı anda her kromatit bağımsız bir 'kromozom' kabul edilir! Bu nedenle anafazda geçici olarak kromozom sayısı 2 katına çıkar (16 kromozom olur) ve hücrede artık bağlı kromatit kalmaz."
+  },
+  {
+    "id": "bio_u4_dr_o08",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki eşeysiz üreme örneklerinden hangisinde oluşan yeni bireylerin çevre şartlarındaki ani bir değişime karşı topluca yok olma riski EN YÜKSEKTİR?",
+    "gorsel": null,
+    "siklar": [
+      "Bir tarlaya tek bir üstün muz bitkisinin doku kültürüyle çoğaltılan kopyalarının ekilmesi",
+      "Doğal ortamda tohumla üreyen meşe ormanı",
+      "Karışık tozlaşma yapan yabani gül popülasyonu",
+      "Farklı anne-babalardan doğan koyun sürüsü",
+      "Eşeyli üreyen su piresi topluluğu"
+    ],
+    "cevap": "Bir tarlaya tek bir üstün muz bitkisinin doku kültürüyle çoğaltılan kopyalarının ekilmesi",
+    "aciklama": "🧬 Ekoloji & Üreme Bağlantısı:\nDoku kültürü (vejetatif üreme) ile üretilen tüm bitkiler aynı kalıtsal yapıdadır (klondur). Ortama ölümcül bir virüs veya mantar girdiğinde hiçbiri genetik olarak dirençli olmadığı için tarladaki tüm muzlar aynı anda yok olabilir. Eşeyli üreyenlerde ise çeşitlilik kurtarıcıdır."
+  },
+  {
+    "id": "bio_u4_dr_o09",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Tomurcuklanma ile üreyen bir hidrada oluşan yeni tomurcuk ana bireyden ayrılmayıp birlikte yaşamaya devam ederse aşağıdaki yapılardan hangisi oluşur?",
+    "gorsel": null,
+    "siklar": [
+      "Koloni",
+      "Gamet",
+      "Zigot",
+      "Spor",
+      "Medüz"
+    ],
+    "cevap": "Koloni",
+    "aciklama": "🧬 Biyolog Notu:\nHidra gibi canlılarda tomurcuklanma sonucu oluşan yavrular ana gövdeye bağlı kalırsa 'koloni' yapısı oluşur (örneğin mercan resifleri). Eğer ana gövdeden ayrılıp serbest yüzerse serbest yaşayan fertler (medüz/denizanası formu) meydana gelir."
+  },
+  {
+    "id": "bio_u4_dr_o10",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Mayoz bölünme sırasında gerçekleşen aşağıdaki olaylardan hangisi, krossing-over GERÇEKLEŞMESE BİLE oluşan gametlerin kalıtsal olarak birbirinden farklı olmasını ZORUNLU kılar?",
+    "gorsel": null,
+    "siklar": [
+      "Homolog kromozomların Anafaz-1'de kutuplara rastgele ve bağımsız dağılması",
+      "Kardeş kromatitlerin ayrılması",
+      "İğ ipliklerinin sentrozom tarafından üretilmesi",
+      "Sitokinezin boğumlanma ile gerçekleşmesi",
+      "Çekirdek zarının Profaz-1'de erimesi"
+    ],
+    "cevap": "Homolog kromozomların Anafaz-1'de kutuplara rastgele ve bağımsız dağılması",
+    "aciklama": "⭐ Mayozun Asıl Çeşitlilik Motoru:\nKrossing-over olmasa dahi, Anafaz-1 evresinde anne ve babadan gelen homolog kromozomların kutuplara hangi kombinasyonla gideceği tamamen şansa bağlıdır (bağımsız dağılım). İnsanda krossing-over hiç olmasa bile bu rastgele dağılım sayesinde 2²³ = 8,4 milyon farklı sperm veya yumurta oluşabilir!"
+  },
+  {
+    "id": "bio_u4_dr_o11",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Bir bitkinin hücre döngüsü sırasında mikroskop altında incelenen bir hücrede;\n- Kromozomların orta düzlemde sıralandığı,\n- Hücrede sentrozom organelinin bulunmadığı,\n- 6 adet kromozomun çift kromatitli halde tek sıra dizildiği\ngörülmüştür. Bu hücre ile ilgili hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "2n = 6 kromozomlu bir bitki hücresinin mitoz metafaz evresidir.",
+      "Mayoz-1 evresindeki bir hayvan hücresidir.",
+      "2n = 12 kromozomlu bir hücrenin anafaz evresidir.",
+      "Bölünme sonunda ara lamel yerine boğumlanma gerçekleşir.",
+      "Hücrede homolog kromozomlar karşılıklı çift sıra halinde dizilmiştir."
+    ],
+    "cevap": "2n = 6 kromozomlu bir bitki hücresinin mitoz metafaz evresidir.",
+    "aciklama": "🧬 Şekil ve Kriter Analizi:\n1) Sentrozom olmaması hücrenin gelişmiş bir BİTKİ hücresi olduğunu gösterir.\n2) 6 kromozomun ekvatoral düzlemde TEK SIRA dizilmesi MİTOZ METAFAZ olduğunu gösterir (çift sıra olsaydı Mayoz Metafaz-1 olurdu).\n3) Kromozom sayısı 6'dır."
+  },
+  {
+    "id": "bio_u4_dr_o12",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Halk arasında 'kalus' adı verilen farklılaşmamış hücre kümelerinin steril besi ortamında hormonlarla (oksin ve sitokinin) uyarılıp yeni bitkilere dönüştürüldüğü biyoteknolojik üreme tekniği hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Doku kültürü yöntemi",
+      "Aşılama yöntemi",
+      "Daldırma yöntemi",
+      "Sporla üreme",
+      "Partenogenez"
+    ],
+    "cevap": "Doku kültürü yöntemi",
+    "aciklama": "🧬 Biyoteknoloji & Üreme:\nBitkiden alınan kök/gövde ucu hücreleri steril besi ortamında çoğaltılarak farklılaşmamış hücre yığını olan 'KALUS' oluşturulur. Ardından oksin ve sitokinin hormonlarıyla kök ve gövde gelişimi sağlanır. Bu yöntem 'doku kültürü'dür."
+  },
+  {
+    "id": "bio_u4_dr_o13",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Kanser hücrelerinin normal vücut hücrelerinden temel farkı aşağıdakilerden hangisinde doğru açıklanmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Hücre döngüsünün kontrol noktalarındaki 'dur' sinyallerine uymayarak kontrolsüz ve sınırsız bölünmeleri",
+      "DNA replikasyonu yapamamaları",
+      "Mitoz bölünme yerine mayoz bölünme geçirmeleri",
+      "Hücrelerinde çekirdek zarı ve sentrozom bulundurmamaları",
+      "Enerji üretmek için ATP kullanamamaları"
+    ],
+    "cevap": "Hücre döngüsünün kontrol noktalarındaki 'dur' sinyallerine uymayarak kontrolsüz ve sınırsız bölünmeleri",
+    "aciklama": "🧬 Kanser Biyolojisi:\nNormal hücreler büyüme faktörleri bittiğinde veya doku dolduğunda 'dur' sinyali alarak bölünmeyi keser (kontakt inhibisyon). Kanser hücreleri ise kontrol mekanizmalarındaki gen mutasyonları nedeniyle bu sinyallere duyarsızlaşır ve kontrolsüzce çoğalarak tümörleri oluşturur."
+  },
+  {
+    "id": "bio_u4_dr_o14",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Hermafrodit (hem dişi hem erkek üreme organı bulunduran) bir parazit solucan türü kendi kendini dölleyebildiği gibi, başka bir bireyle karşılıklı çiftleşerek de döllenebilmektedir.\nBuna göre, 'karşılıklı döllenme' yapıldığında kendi kendini döllemeye kıyasla ne gibi bir avantaj sağlanır?",
+    "gorsel": null,
+    "siklar": [
+      "Farklı iki bireyin genetik materyali birleştiği için genetik çeşitlilik ve adaptasyon gücü çok daha yüksek olur.",
+      "Yavruların hepsi annenin birebir kopyası olur.",
+      "Mayoz bölünmeye olan ihtiyaç ortadan kalkar.",
+      "Yumurta sayısı yarıya iner.",
+      "Kromozom sayısı nesilden nesile iki katına çıkar."
+    ],
+    "cevap": "Farklı iki bireyin genetik materyali birleştiği için genetik çeşitlilik ve adaptasyon gücü çok daha yüksek olur.",
+    "aciklama": "🧬 Hermafroditlik Mantığı:\nHermafrodit canlı kendi kendini döllerse mayoz geçirdiği için bir miktar çeşitlilik olur; ancak yine de kendi genlerini kombine eder. İki farklı hermafrodit birey karşılaşıp sperm alışverişi yaptığında (karşılıklı döllenme), iki farklı canlıdan genler geleceği için kalıtsal çeşitlilik ve hayatta kalma şansı kat kat artar."
+  },
+  {
+    "id": "bio_u4_palme_o01",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Tatlı su kabuklularından olan Daphnia (su piresi) türleri, ortam koşulları kararlı ve besin bol olduğunda eşeysiz (partenogenezle), ancak kış yaklaşırken su sıcaklığı düştüğünde ve besin azaldığında eşeyli üremeyi tercih etmektedir.\nBu canlıların kış koşullarında eşeyli üremeyi tercih etmelerinin temel biyolojik sebebi nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Değişen zorlu kış koşullarına dayanıklı, genetik varyasyonu yüksek yavrular ve kışlık yumurtalar oluşturmak",
+      "Birey sayısını katlanarak çok daha hızlı artırmak",
+      "Enerji tasarrufu sağlamak",
+      "Döllenme ihtiyacını ortadan kaldırmak",
+      "Tüm popülasyonun genetik yapısını homojen hale getirmek"
+    ],
+    "cevap": "Değişen zorlu kış koşullarına dayanıklı, genetik varyasyonu yüksek yavrular ve kışlık yumurtalar oluşturmak",
+    "aciklama": "🧬 Evrimsel Strateji:\nOrtam dengeliyken eşeysiz üreme hızlıdır ve avantajlıdır. Ancak çevre şartları bozulduğunda ve soğuk kış geldiğinde çeşitlilik şarttır. Eşeyli üreme ile gen havuzu karıştırılır ve zorlu koşullara dayanıklı döllenmiş 'kış yumurtaları' üretilir."
+  },
+  {
+    "id": "bio_u4_palme_o02",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Mayoz bölünmenin Metafaz-1 evresinde hücrenin ekvatoral düzlemine 20 adet tetratın dizildiği bilinmektedir.\nBuna göre, bu hücrenin Mayoz-1 ve Mayoz-2 bölünmeleri sonucunda oluşacak bir gametindeki kromozom sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "20",
+      "10",
+      "40",
+      "80",
+      "5"
+    ],
+    "cevap": "20",
+    "aciklama": "🧬 Tetrat = Haploit Kromozom Sayısı:\n1 Tetrat = 1 çift homolog kromozomdur.\n20 tetrat varsa n = 20'dir (hücrenin 2n kromozom sayısı 40'tır).\nMayoz bölünme sonucunda oluşacak gametler 'n' kromozomlu olduğuna göre bir gamette 20 kromozom bulunur."
+  },
+  {
+    "id": "bio_u4_palme_o03",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Gametlerindeki kromozom sayısı n = 23 olan insana ait;\nI. Karaciğer hücresi\nII. Sperm ana hücresi\nIII. Olgun yumurta hücresi\nhücrelerinin kromozom sayıları hangisinde doğru eşleştirilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "I: 46, II: 46, III: 23",
+      "I: 23, II: 46, III: 23",
+      "I: 46, II: 23, III: 23",
+      "I: 46, II: 92, III: 23",
+      "I: 23, II: 23, III: 46"
+    ],
+    "cevap": "I: 46, II: 46, III: 23",
+    "aciklama": "⭐ 'Ana' Hücre Tuzağı:\n• Vücut hücresi (Karaciğer): 2n = 46\n• Üreme ANA hücresi (Sperm ana hücresi): 2n = 46 (Henüz mayoz geçirmemiştir! İçinde 'ana' kelimesi olan hücreler 2n'dir).\n• Gamet (Yumurta hücresi): n = 23."
+  },
+  {
+    "id": "bio_u4_palme_o04",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Bir bitki hücresinde sitokinez sırasında ara lamel oluşumu gerçekleşirken aşağıdaki organellerden hangisinin salgı ve vezikül aktivitesi doğrudan rol oynar?",
+    "gorsel": null,
+    "siklar": [
+      "Golgi cisimciği",
+      "Lizozom",
+      "Mitokondri",
+      "Sentrozom",
+      "Kloroplast"
+    ],
+    "cevap": "Golgi cisimciği",
+    "aciklama": "🧬 Biyolog Notu:\nBitkilerde sitokinez sırasında pektin ve selüloz öncülü maddeler içeren kesecikleri GOLGİ cisimciği üretir. Bu kesecikler ekvatoral düzlemde birikip kaynaşarak ara lameli (hücre plağını) oluşturur."
+  },
+  {
+    "id": "bio_u4_palme_o05",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Hayvan hücresinde sitoplazma bölünmesini (boğumlanmayı) sağlayan hücre iskeleti elemanı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Mikroflamentler (Aktin iplikçikleri)",
+      "Mikrotübüller (Tübülin)",
+      "Ara flamentler (Keratin)",
+      "Sentriyoller",
+      "Kinetokorlar"
+    ],
+    "cevap": "Mikroflamentler (Aktin iplikçikleri)",
+    "aciklama": "🧬 Hücre İskeleti Görev Dağılımı:\n• İğ iplikleri: Mikrotübüllerden oluşur.\n• Hayvan hücresi sitokinezi (boğumlanma halkası): Mikroflamentler (aktin) tarafından oluşturulur.\n• Çekirdeğin sabitlenmesi: Ara flamentler."
+  },
+  {
+    "id": "bio_u4_palme_o06",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Bakterilerde görülen konjugasyon, transformasyon ve transdüksiyon olayları ile ilgili aşağıdakilerden hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Bakterilerde genetik çeşitliliği sağlarlar ancak birey sayısını artırmadıkları için üreme değildirler.",
+      "Mayoz bölünme ve döllenmeye dayanan birer eşeyli üreme çeşididirler.",
+      "Bölünme sırasında iğ iplikleri ve sentrozom görev alır.",
+      "Kromozom sayısının 2n'den n'e düşmesini sağlarlar.",
+      "Sadece endospor oluşturan bakterilerde gözlenirler."
+    ],
+    "cevap": "Bakterilerde genetik çeşitliliği sağlarlar ancak birey sayısını artırmadıkları için üreme değildirler.",
+    "aciklama": "⭐ ÖSYM'nin Çok Sevdiği Soru:\nBakterilerde konjugasyon (plazmit aktarımı) genetik çeşitlilik sağlar; fakat birey sayısını artırmaz. Bu yüzden bakterilerde konjugasyon bir ÜREME ŞEKLİ DEĞİLDİR, sadece gen aktarımıdır. Bakteriler ikiye bölünerek ürer."
+  },
+  {
+    "id": "bio_u4_palme_o07",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Homolog kromozomlar ile ilgili olarak aşağıda verilen ifadelerden hangisi YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Biri anneden diğeri babadan gelen homolog kromozomların üzerindeki genlerin nükleotit dizilimleri her zaman birbiriyle tamamen aynıdır.",
+      "Biri anneden diğeri babadan gelir.",
+      "Şekil ve büyüklükleri birbirine benzerdir.",
+      "Aynı karaktere etki eden genleri (alelleri) aynı lokuslarda taşırlar.",
+      "Mayoz bölünmenin Profaz-1 evresinde yan yana gelerek tetratları oluştururlar."
+    ],
+    "cevap": "Biri anneden diğeri babadan gelen homolog kromozomların üzerindeki genlerin nükleotit dizilimleri her zaman birbiriyle tamamen aynıdır.",
+    "aciklama": "🧬 Homolog Kromozomun Tanımı:\nHomolog kromozomlar aynı karaktere etki eden alelleri taşır; ancak bu aleller AYNİ olmak zorunda değildir! Örneğin biri kahverengi göz genini (A) taşırken diğeri mavi göz genini (a) taşıyabilir. Kardeş kromatitlerin nükleotit dizilimi tamamen aynıdır, homolog kromozomların değil!"
+  },
+  {
+    "id": "bio_u4_palme_o08",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Mitoz bölünme geçiren 2n = 4 kromozomlu bir hayvan hücresinin Metafaz evresi ile Mayoz-2 Metafazı (Metafaz-2) arasındaki temel fark nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Mitoz metafazında ekvatoral düzlemde 4 kromozom tek sıra dizilirken, Metafaz-2'de n = 2 kromozom tek sıra dizilir.",
+      "Mitoz metafazında homolog kromozomlar çift sıra dizilir.",
+      "Metafaz-2'de krossing-over gerçekleşir.",
+      "Mitoz metafazında iğ iplikleri bulunmaz.",
+      "Metafaz-2'de sentromer ayrılması gerçekleşir."
+    ],
+    "cevap": "Mitoz metafazında ekvatoral düzlemde 4 kromozom tek sıra dizilirken, Metafaz-2'de n = 2 kromozom tek sıra dizilir.",
+    "aciklama": "🧬 Hücre Görseli Ayırt Etme Kuralı:\nHer ikisinde de kromozomlar tek sıra dizilir. Ancak:\n• 2n = 4 mitoz metafazında 4 adet kromozom görürsünüz.\n• 2n = 4 bir hücrenin Mayoz-2 metafazında ise kromozom sayısı yarıya indiği için hücrede sadece n = 2 adet kromozom tek sıra dizilmiş olur."
+  },
+  {
+    "id": "bio_u4_palme_o09",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Bir araştırmacı bölünmekte olan bir hücreyi mikroskopta incelemiş ve 'sentromerlerin yarılarak kardeş kromatitlerin ayrıldığını' gözlemlemiştir.\nBu gözlem hücrenin hangi bölünme evrelerine ait olabilir?\nI. Mitoz Anafaz\nII. Mayoz Anafaz-1\nIII. Mayoz Anafaz-2",
+    "gorsel": null,
+    "siklar": [
+      "I ve III",
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I ve III",
+    "aciklama": "🧬 Altın Bilgi:\nKardeş kromatitlerin ayrılması ve sentromer yarılması:\n1) Mitozun Anafazında görülür.\n2) Mayozun Anafaz-2 evresinde görülür.\nMayoz Anafaz-1'de ise homolog kromozomlar ayrılır, sentromerler bölünmez!"
+  },
+  {
+    "id": "bio_u4_palme_o10",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Bir organizmanın hücre döngüsünde profaz evresindeki kromatit sayısı 32 olarak sayılmıştır.\nBuna göre bu organizmanın normal bir vücut hücresindeki kromozom sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "16",
+      "8",
+      "32",
+      "64",
+      "4"
+    ],
+    "cevap": "16",
+    "aciklama": "🧬 Formül:\nProfaz evresinde DNA eşlenmiş haldedir ve her 1 kromozom 2 kromatitten oluşur.\nKromatit sayısı = 2 x Kromozom sayısı\n32 = 2 x Kromozom sayısı => Kromozom sayısı = 16'dır."
+  },
+  {
+    "id": "bio_u4_palme_o11",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Bitkilerde tarımsal üretimde kullanılan 'aşılama' yöntemi ile ilgili aşağıdakilerden hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Aşılanan parçadan gelişen meyvelerin kalıtsal özellikleri aşıyı veren üst bitki ile aynıdır.",
+      "Aşılama tohum oluşumunu sağlayarak genetik çeşitliliği artırır.",
+      "Aşılanan bitkinin kökü ile meyvesinin genetik yapısı her zaman tamamen aynıdır.",
+      "Aşılama sadece tek çenekli otsu bitkilerde uygulanabilir.",
+      "Aşılama sürecinde mayoz bölünme gerçekleşir."
+    ],
+    "cevap": "Aşılanan parçadan gelişen meyvelerin kalıtsal özellikleri aşıyı veren üst bitki ile aynıdır.",
+    "aciklama": "🧬 Aşılama Mantığı:\nAşılama bir vejetatif üreme yöntemidir. Kökü sağlayan bitkiye 'anaç', üzerine eklenen kaliteli dala 'aşı' denir. Aşı dalından büyüyen sürgünden çıkan meyveler, aşı alınan ağacın genetik özelliklerini taşır (anaç bitkinin değil)."
+  },
+  {
+    "id": "bio_u4_palme_o12",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Mayoz bölünme sırasında gerçekleşen krossing-over olayı ile ilgili;\nI. Kardeş olmayan kromatitler arasında parça değişimi olur.\nII. Genlerin kromozom üzerindeki dizilim sırası değişebilir.\nIII. Yeni alel çeşitleri (yeni genler) ortaya çıkarır.\nyargılarından hangileri YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız III",
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III"
+    ],
+    "cevap": "Yalnız III",
+    "aciklama": "⭐ ÖSYM'nin En Büyük Aldatmacası:\nKrossing-over YENİ GEN veya YENİ ALEL oluşturmaz! Sadece var olan genlerin kombinasyonunu değiştirir. Yeni gen veya yeni alel oluşturan tek olay MUTASYONDUR. Dolayısıyla III kesinlikle yanlıştır."
+  },
+  {
+    "id": "bio_u4_palme_o13",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Hücre döngüsünün evrelerinin süreleri incelendiğinde, döngünün yaklaşık %90'ını kapsayan ve en uzun süren evre hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "İnterfaz",
+      "Profaz",
+      "Metafaz",
+      "Anafaz",
+      "Sitokinez"
+    ],
+    "cevap": "İnterfaz",
+    "aciklama": "🧬 Süre Analizi:\nHücre döngüsünün ezici çoğunluğu (~%90'ı) hazırlık evresi olan İNTERFAZ'dır. Mitotik evre (Mitoz ve Sitokinez) ise döngünün çok kısa bir zaman diliminde tamamlanır."
+  },
+  {
+    "id": "bio_u4_palme_o14",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki olaylardan hangisi bir hücrenin mayoz bölünme geçirmekte olduğunun KESİN bir kanıtıdır?",
+    "gorsel": null,
+    "siklar": [
+      "Hücrede tetrat ve sinapsis oluşumunun gözlenmesi",
+      "İğ ipliklerinin kinetokorlara tutunması",
+      "Kromatin ipliklerin kromozomlara yoğunlaşması",
+      "Çekirdek zarının erimesi",
+      "Sitoplazmanın boğumlanarak bölünmesi"
+    ],
+    "cevap": "Hücrede tetrat ve sinapsis oluşumunun gözlenmesi",
+    "aciklama": "🧬 Kesinlik Sorusu:\nİğ ipliği, kromatin yoğunlaşması, çekirdek erimesi ve boğumlanma MİTOZDA DA görülür. Ancak tetrat, sinapsis, kiyazma ve krossing-over SADECE ve SADECE mayoz bölünmeye özgüdür."
+  },
+  {
+    "id": "bio_u4_dr_z01",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "2n = 48 kromozomlu bir üreme ana hücresinin art arda 3 mitoz bölünme geçirdiği bilinmektedir.\nBuna göre bölünmeler sonucunda:\nI. Oluşan toplam hücre sayısı (X)\nII. Oluşan bir hücrenin interfaz sonundaki kromozom sayısı (Y)\nIII. Mitozlardan birinin anafaz evresindeki geçici kromozom sayısı (Z)\naşağıdakilerin hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "X: 8, Y: 48, Z: 96",
+      "X: 8, Y: 24, Z: 48",
+      "X: 6, Y: 48, Z: 96",
+      "X: 8, Y: 48, Z: 48",
+      "X: 16, Y: 24, Z: 96"
+    ],
+    "cevap": "X: 8, Y: 48, Z: 96",
+    "aciklama": "🧬 Sayısal Analiz Adımları:\n1) 3 mitoz bölünme sonucu: 2³ = 8 hücre oluşur (X = 8).\n2) Mitozda kromozom sayısı DEĞİŞMEZ: Hücre 2n = 48 kromozomlu kalır (Y = 48).\n3) Anafaz evresinde kardeş kromatitler ayrıldığı anda her kromatit bağımsız bir kromozom sayılır! Dolayısıyla anafazda geçici olarak kromozom sayısı iki katına çıkar: 48 x 2 = 96 kromozom (Z = 96)."
+  },
+  {
+    "id": "bio_u4_dr_z02",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "Bir hayvan hücresinin mayoz bölünmesi sırasında Metafaz-2 evresinde toplam 22 adet kromatit sayılmıştır.\nBuna göre, bu hücrenin Mayoz-1 Profaz-1 evresindeki;\nI. Tetrat sayısı\nII. Kromozom sayısı\nIII. Sentromer sayısı\ndeğerleri aşağıdakilerden hangisinde doğru eşleştirilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "I: 11, II: 22, III: 22",
+      "I: 22, II: 22, III: 11",
+      "I: 11, II: 44, III: 22",
+      "I: 22, II: 44, III: 44",
+      "I: 11, II: 11, III: 22"
+    ],
+    "cevap": "I: 11, II: 22, III: 22",
+    "aciklama": "🧬 Detaylı Çözüm Adımları:\n1) Metafaz-2 evresindeki bir hücre haploittir (n). Kromatit sayısı 22 ise, kromozomlar henüz ikişer kromatitli olduğundan Metafaz-2'de 11 kromozom (n = 11) vardır.\n2) Hücre haploitken n = 11 olduğuna göre, başlangıçtaki diploit hücre 2n = 22 kromozomludur.\n3) Profaz-1'de:\n• Tetrat sayısı = n = 11'dir.\n• Kromozom sayısı = 2n = 22'dir.\n• Sentromer sayısı = Kromozom sayısı = 22'dir (Her kromozomda 1 sentromer bulunur)."
+  },
+  {
+    "id": "bio_u4_dr_z03",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "Hücre bölünmesini durdurucu bir kimyasal olan 'kolşisin' (colchicine), mikrotübüllerin birleşmesini engelleyerek iğ ipliklerinin oluşumunu tamamen durdurmaktadır.\nBölünmekte olan 2n = 14 kromozomlu bir bitki hücresine metafaz evresindeyken kolşisin uygulandığında ve hücre kültürde yaşamaya devam ettiğinde aşağıdakilerden hangisinin gerçekleşmesi beklenir?",
+    "gorsel": null,
+    "siklar": [
+      "İğ iplikleri oluşamadığı için anafazda kromatitler kutuplara çekilemez ve çekirdek zarı tüm kromatitleri birlikte çevreleyerek 4n = 28 kromozomlu poliploid bir hücre oluşur.",
+      "Hücre anafazı atlayarak doğrudan iki adet haploit yavru hücreye bölünür.",
+      "Kromozomlar derhal parçalanır ve hücre lizozom aktivitesiyle patlar.",
+      "Hücrede homolog kromozomlar arasında krossing-over başlar.",
+      "Hücrenin sitoplazmasında aşırı miktarda ara lamel üretilir."
+    ],
+    "cevap": "İğ iplikleri oluşamadığı için anafazda kromatitler kutuplara çekilemez ve çekirdek zarı tüm kromatitleri birlikte çevreleyerek 4n = 28 kromozomlu poliploid bir hücre oluşur.",
+    "aciklama": "🧬 Biyoteknoloji & Poliploidi:\nKolşisin iğ ipliklerini felç eder. Eşlenmiş kromozomlar zıt kutuplara ayrılamaz. Hücre döngüsü bir süre sonra telofaza geçer ve çekirdek zarı tüm kromatitlerin etrafını sarar. Sonuçta hücrenin kromozom sayısı iki katına çıkar (2n = 14 -> 4n = 28, yani poliploidi). Tarımda iri meyveli poliploid bitkiler bu yöntemle üretilir."
+  },
+  {
+    "id": "bio_u4_dr_z04",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "Bal arısı popülasyonundaki genetik ilişkiler analiz edildiğinde;\nI. Aynı kovan içerisindeki işçi arıların anneleri ile genetik benzerlik oranı %50'dir.\nII. Aynı kovandaki erkek arıların tüm spermleri genetik olarak birbiriyle %100 özdeştir.\nIII. Aynı kovan içerisindeki işçi arıların birbirleriyle genetik benzerlik oranı ortalama %75'tir.\nyargılarından hangileri DOĞRUDUR? (Kraliçe arının tek bir erkek arı ile çiftleştiği varsayılacaktır.)",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız II"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Arılarda Efsane Genetik Soru:\n1) Erkek arı (n) spermlerini MİTOZLA üretir. Bu yüzden babadan gelen spermlerin hepsi %100 aynı genleri taşır.\n2) Kraliçe arı (2n) mayozla yumurta ürettiği için anneden %50 oranında genetik benzerlik gelir.\n3) İşçi arılar babadan %50'lik payı ortak ve özdeş alır (baba etkisi %50 x 1.0 = %50). Anneden ise %50'lik payın yarısını ortak paylaşır (%50 x 0.5 = %25). Toplamda aralarındaki benzerlik: %50 + %25 = %75 olur!"
+  },
+  {
+    "id": "bio_u4_dr_z05",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "G1 evresinde DNA miktarı 2C ve kromozom sayısı 2n = 4 olan bir memeli hücresinin hücre döngüsü basamaklarındaki DNA miktarı ve kromozom sayıları tablosu aşağıdakilerden hangisinde EKSİKSİZ ve DOĞRU verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "G2 evresi: 4C DNA, 4 kromozom / Anafaz: 4C DNA, 8 kromozom / Telofaz sonrası yeni yavru hücre: 2C DNA, 4 kromozom",
+      "G2 evresi: 2C DNA, 4 kromozom / Anafaz: 4C DNA, 4 kromozom / Telofaz sonrası yeni yavru hücre: C DNA, 2 kromozom",
+      "G2 evresi: 4C DNA, 8 kromozom / Anafaz: 4C DNA, 8 kromozom / Telofaz sonrası yeni yavru hücre: 2C DNA, 2 kromozom",
+      "G2 evresi: 4C DNA, 4 kromozom / Anafaz: 2C DNA, 4 kromozom / Telofaz sonrası yeni yavru hücre: 2C DNA, 4 kromozom",
+      "G2 evresi: 2C DNA, 8 kromozom / Anafaz: 4C DNA, 8 kromozom / Telofaz sonrası yeni yavru hücre: 2C DNA, 8 kromozom"
+    ],
+    "cevap": "G2 evresi: 4C DNA, 4 kromozom / Anafaz: 4C DNA, 8 kromozom / Telofaz sonrası yeni yavru hücre: 2C DNA, 4 kromozom",
+    "aciklama": "🧬 DNA Miktarı ve Kromozom Değişim Matriksi:\n• G1: 2C DNA, 4 kromozom\n• S ve G2: DNA eşlendiği için 4C DNA, henüz kromatitler ayrılmadığı için 4 kromozom\n• Anafaz: Kardeş kromatitler ayrıldığı an her biri kromozom sayılır! 4C DNA, 8 kromozom\n• Sitokinez sonrası: Hücre ikiye bölünür, yavru hücrede 2C DNA ve 4 kromozom bulunur."
+  },
+  {
+    "id": "bio_u4_dr_z06",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "Sağlıklı bir erkekte 2n = 46 kromozomlu sperm ana hücresinin mayoz bölünmesi sırasında, Mayoz-1 Anafaz-1 evresinde 1 çift otozom kromozomun birbirinden ayrılmayarak aynı kutba gittiği tespit edilmiştir.\nBuna göre, mayoz bölünme eksiksiz tamamlandığında oluşacak 4 adet spermin kromozom sayıları aşağıdakilerden hangisi gibi olur?",
+    "gorsel": null,
+    "siklar": [
+      "İki tanesi n+1 (24), iki tanesi n-1 (22)",
+      "Dört tanesi de n+1 (24)",
+      "İki tanesi normal n (23), bir tanesi n+1 (24), bir tanesi n-1 (22)",
+      "Dört tanesi de normal n (23)",
+      "Üç tanesi n (23), bir tanesi n+2 (25)"
+    ],
+    "cevap": "İki tanesi n+1 (24), iki tanesi n-1 (22)",
+    "aciklama": "⭐ Mayoz-1'de Ayrılmama Kuralı:\nMayoz-1'de bir homolog çift ayrılmazsa:\nBir kutba 23 + 1 = 24 kromozom gider.\nDiğer kutba 23 - 1 = 22 kromozom gider.\nMayoz-2 normal gerçekleşeceğinden 24'lük hücreden iki tane n+1 (24) sperm, 22'lik hücreden ise iki tane n-1 (22) sperm oluşur. Normal (23) sperm HİÇ oluşmaz!"
+  },
+  {
+    "id": "bio_u4_dr_z07",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "Erken embriyonik dönemdeki hücre bölünmeleri (segmentasyon) ile yetişkin bir insanın deri epitel hücresindeki hücre döngüsü karşılaştırıldığında;\nI. Embriyonik hücrelerde interfazın G1 ve G2 evreleri görülmez, sadece S ve M evreleri ardışık gerçekleşir.\nII. Segmentasyon sırasında hücrelerin toplam kütlesi artmaz, hücreler büyümek için zaman bulamadan hızla bölünür.\nIII. Embriyonik bölünmeler sırasında DNA replikasyonunda hata oranı yetişkin hücrelerden çok daha fazladır.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "🧬 Embriyo Biyolojisi (ÖSYM Klasiği):\nZigotun ilk bölünmelerinde (segmentasyon) hücre büyümesine vakit yoktur; sadece DNA eşlenir (S) ve bölünür (M). Bu yüzden G1 ve G2 evreleri atlanır. Hücreler küçülür, embriyonun toplam kütlesi artmaz, hatta enerji harcandığı için hafifçe azalır. Replikasyonun kontrollü yapılması hata oranını artırmaz (III yanlıştır)."
+  },
+  {
+    "id": "bio_u4_dr_z08",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "Genotipi AaBbDd olan diploit bir canlıda A ile B genleri aynı kromozom üzerinde bağlı, d geni ise bağımsızdır.\nBu bireyin üreme ana hücresinde krossing-over GERÇEKLEŞMEDİĞİ durumda oluşabilecek gamet çeşidi sayısı (X) ile krossing-over GERÇEKLEŞTİĞİ durumda oluşabilecek maksimum gamet çeşidi sayısı (Y) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "X: 4, Y: 8",
+      "X: 2, Y: 8",
+      "X: 4, Y: 6",
+      "X: 8, Y: 8",
+      "X: 2, Y: 4"
+    ],
+    "cevap": "X: 4, Y: 8",
+    "aciklama": "🧬 Gamet Çeşidi Hesabı:\n• Krossing-over YOKSA:\nBağlı genler (AB ve ab) tek bir birim gibi hareket eder (1 heterozigot sayılır). Dd bağımsızdır (1 heterozigot). Toplam n = 2 heterozigot çifti gibi davranır: 2² = 4 çeşit gamet (X = 4).\n• Krossing-over VARSA:\nBağlı genler bağımsız gibi ayrılır. 3 heterozigot karakter vardır (Aa, Bb, Dd): 2³ = 8 çeşit gamet oluşur (Y = 8)."
+  },
+  {
+    "id": "bio_u4_dr_z09",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "Bir hayvan türünde çizgili kas hücrelerinin çok çekirdekli olmasının ve bazı mantar hiflerinde çok sayıda çekirdek bulunmasının temel nedeni aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Karyokinezin (çekirdek bölünmesi) art arda gerçekleşmesine rağmen sitokinezin (sitoplazma bölünmesi) gerçekleşmemesi",
+      "Hücrelerin interfazın S evresinde takılı kalması",
+      "Sentromerlerin bölünememesi sonucu kromatitlerin ayrılmaması",
+      "Mayoz bölünmenin Mayoz-2 evresinin atlanması",
+      "Hücrelerin dışarıdan yabancı çekirdekleri fagositozla içine alması"
+    ],
+    "cevap": "Karyokinezin (çekirdek bölünmesi) art arda gerçekleşmesine rağmen sitokinezin (sitoplazma bölünmesi) gerçekleşmemesi",
+    "aciklama": "🧬 Çekirdek & Sitokinez Ayrımı:\nEğer bir hücrede çekirdek bölünmesi (karyokinez) gerçekleşir fakat sitoplazma bölünmesi (sitokinez) olmazsa, tek bir sitoplazma içinde çok sayıda çekirdek kalır (çizgili kas, paramesyumun makronükleusu, bazı cıvık mantarlar ve polen tüpü çekirdekleri)."
+  },
+  {
+    "id": "bio_u4_dr_z10",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "Mayoz bölünme geçirmekte olan 2n = 4 kromozomlu bir hayvan hücresinde;\nI. Anafaz-1'de kutuplara çekilen her bir kromozomun 2 kromatitli olması\nII. Anafaz-2'de kutuplara çekilen yapıların tek bir kromatitten oluşması\nIII. Telofaz-1 sonunda oluşan hücrelerin haploit (n = 2) olması\ndurumlarından hangileri 'kromozom sayısının Mayoz-1'de yarıya indiğini, Mayoz-2'de ise kromozom sayısının değişmediğini' kanıtlar?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Mayozun Mantığı:\nAnafaz-1'de homolog kromozomlar ayrıldığı için her kutba 2 kromatitli tam kromozomlar gider ve Telofaz-1 sonunda hücreler n = 2 olur (yarıya iner). Anafaz-2'de ise bu kromatitler ayrılır, kromatit ayrılması kromozom sayısını kalıcı olarak yarıya düşürmez, DNA miktarını yarıya indirir. Bu üç olgu sürecin kusursuz kanıtıdır."
+  },
+  {
+    "id": "bio_u4_dr_z11",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "Bir biyoloji öğretmeni tahtaya şu bilgiyi yazıyor:\n'Bir hücre döngüsünde kinetokorlara iğ ipliklerinin bağlanması gerçekleşmezse M kontrol noktası bölünmeyi Anafaz evresine geçirmez.'\nBuna göre hücrenin bu kontrol mekanizmasını çalıştırmasındaki TEMEL amaç nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Oluşacak yavru hücrelere kromozomların eşit ve eksiksiz dağıtılmasını sağlayarak anöploidi (eksik veya fazla kromozom) oluşumunu engellemek",
+      "DNA replikasyonunun hızını artırmak",
+      "Sitokinezin boğumlanma yerine ara lamel ile yapılmasını sağlamak",
+      "Hücrenin ATP üretimini durdurmak",
+      "Sentriyollerin sayısını dörde katlamak"
+    ],
+    "cevap": "Oluşacak yavru hücrelere kromozomların eşit ve eksiksiz dağıtılmasını sağlayarak anöploidi (eksik veya fazla kromozom) oluşumunu engellemek",
+    "aciklama": "⭐ Hücre Döngüsü Güvenlik Sistemi:\nM kontrol noktasında 'dur' sinyali verilir. Eğer tek bir kromozom bile iğ ipliğine tutunmamışsa anafaza geçilmez. Çünkü tutunmayan kromatit rastgele bir kutba sürüklenir veya kaybolur, bu da yavruların birinde Down sendromu gibi eksik veya fazla kromozomlu (anöploidi) anomalilere yol açar."
+  },
+  {
+    "id": "bio_u4_palme_z01",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "Sağlıklı diploit bir canlı türünün vücut hücrelerindeki otozom sayısı 44'tür.\nBuna göre bu türe ait sağlıklı bir bireyin;\nI. Sperm ana hücresindeki gonozom sayısı\nII. Yumurta hücresindeki toplam kromozom sayısı\nIII. Mayoz bölünmenin Anafaz-1 evresindeki toplam kromatit sayısı\naşağıdakilerin hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "I: 2, II: 23, III: 92",
+      "I: 1, II: 22, III: 46",
+      "I: 2, II: 22, III: 92",
+      "I: 44, II: 23, III: 46",
+      "I: 2, II: 23, III: 46"
+    ],
+    "cevap": "I: 2, II: 23, III: 92",
+    "aciklama": "🧬 Otozom & Gonozom Hesabı:\n• Vücut hücresinde 44 otozom varsa: 44 + 2 = 46 toplam kromozom vardır (2n = 46).\n• Sperm ana hücresi diploittir (2n), 2 gonozom taşır (XY) (I = 2).\n• Yumurta hücresi gamettir (n = 23 kromozom) (II = 23).\n• Anafaz-1'de henüz sitokinez olmamıştır; 46 kromozomun her biri 2 kromatitli olduğundan toplam 46 x 2 = 92 kromatit bulunur (III = 92)."
+  },
+  {
+    "id": "bio_u4_palme_z02",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "Bilim insanları hücre kültüründe çoğalan memeli hücrelerine radyoaktif olarak işaretlenmiş timidin bazı (³H-timidin) eklemiş ve hücrelerin DNA'larındaki ışıma yoğunluğunu zamana bağlı olarak ölçmüştür.\nBuna göre hücre döngüsünün hangi evresinde hücredeki radyoaktif ışıma miktarında ANİ VE BELİRGİN BİR ARTIŞ gözlenir?",
+    "gorsel": null,
+    "siklar": [
+      "İnterfazın S evresi",
+      "İnterfazın G1 evresi",
+      "Mitozun Metafaz evresi",
+      "Mitozun Anafaz evresi",
+      "Sitokinez evresi"
+    ],
+    "cevap": "İnterfazın S evresi",
+    "aciklama": "🧬 Moleküler Deney Analizi:\nTimidin bazı YALNIZCA DNA'nın yapısına katılır (RNA'da urasil vardır). Hücrede yeni DNA sentezinin (replikasyonunun) yapıldığı tek evre İnterfazın S evresidir. Bu nedenle radyoaktif timidin sadece S evresinde DNA molekülüne dahil edilerek ışıma artışı gösterir."
+  },
+  {
+    "id": "bio_u4_palme_z03",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "İnsan vücudunda gerçekleşen bir mayoz bölünme sürecinde Mayoz-2 evresinde kardeş kromatitlerin ayrılmaması (nondisjunction) olayı tek bir kromatit çiftinde meydana gelirse, bölünme sonucunda oluşacak 4 gametin kromozom formülleri hangisi olur?",
+    "gorsel": null,
+    "siklar": [
+      "İki tanesi n (23), bir tanesi n+1 (24), bir tanesi n-1 (22)",
+      "İki tanesi n+1 (24), iki tanesi n-1 (22)",
+      "Dört tanesi de n+1 (24)",
+      "Dört tanesi de n (23)",
+      "Bir tanesi n (23), üç tanesi n+1 (24)"
+    ],
+    "cevap": "İki tanesi n (23), bir tanesi n+1 (24), bir tanesi n-1 (22)",
+    "aciklama": "⭐ Mayoz-1 vs Mayoz-2 Ayrılmaması Farkı:\n• Mayoz-1'de ayrılmama olursa: Gametlerin TÜMÜ anormal olur (2 adet n+1, 2 adet n-1).\n• Mayoz-2'de ayrılmama olursa: Hücrelerden biri normal bölünür ve 2 adet NORMAL n (23) gamet verir. Ayrılmama yaşayan diğer hücreden ise 1 adet n+1 (24) ve 1 adet n-1 (22) gamet oluşur!"
+  },
+  {
+    "id": "bio_u4_palme_z04",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "Bir bitki hücresi ile hayvan hücresinin hücre döngüsünde iğ ipliklerinin kinetokorlara bağlanıp kromozomları hareket ettirmesi mekanizması ile ilgili aşağıdakilerden hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Kinetokora bağlı iğ iplikleri kromatitleri kutuplara çekerken kinetokor ucundan tübülin proteinlerinin depolimerizasyonu (çözünmesi) ile kısalırlar.",
+      "İğ iplikleri zıt kutuplardan birbirini çekerek hücre zarını boğumlar.",
+      "İğ ipliklerinin hareketi sırasında ATP enerjisi harcanmaz.",
+      "Bitki hücrelerinde iğ iplikleri sentrozom tarafından organize edilir.",
+      "İğ iplikleri sadece profaz evresinde kromatin iplikleri kesmek için görev yapar."
+    ],
+    "cevap": "Kinetokora bağlı iğ iplikleri kromatitleri kutuplara çekerken kinetokor ucundan tübülin proteinlerinin depolimerizasyonu (çözünmesi) ile kısalırlar.",
+    "aciklama": "🧬 Moleküler Mekanizma:\nİğ iplikleri mikrotübül proteinleridir. Anafazda kromatitler kutuplara doğru çekilirken kinetokor bölgesindeki motor proteinler ATP harcar ve mikrotübüller kinetokor ucundan parçalanarak (depolimerize olarak) kısalır. Böylece kromatitler kutuplara doğru çekilmiş olur."
+  },
+  {
+    "id": "bio_u4_palme_z05",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "Tarımsal üretimde çekirdeksiz karpuz eldesinde uygulanan biyolojik yöntem şöyledir:\nNormal diploit (2n) karpuz bitkisi kolşisin ile muamele edilerek tetraploit (4n) bitki elde edilir. Daha sonra bu 4n bitki normal 2n bitki ile çaprazlanarak triploit (3n) karpuz tohumları üretilir. Bu 3n tohumlar ekildiğinde oluşan bitkilerin çekirdeksiz meyve vermesinin temel nedeni nedir?",
+    "gorsel": null,
+    "siklar": [
+      "3n kromozomlu üreme hücrelerinde homolog kromozomlar mayoz sırasında 3'lü eşleşemediği için mayoz bölünmenin aksaması ve tohum oluşamaması",
+      "Bitkinin fotosentez yapamaması",
+      "Mitoz bölünmenin durması",
+      "Bitkide çiçek organlarının hiç gelişmemesi",
+      "Çeper kalınlaşması yüzünden meyvenin büyümemesi"
+    ],
+    "cevap": "3n kromozomlu üreme hücrelerinde homolog kromozomlar mayoz sırasında 3'lü eşleşemediği için mayoz bölünmenin aksaması ve tohum oluşamaması",
+    "aciklama": "🧬 Triploidi & Çekirdeksizlik:\nTriploit (3n) canlılarda kromozomlar çiftler halinde (homolog çift) bulunamaz, üçerli bulunur. Mayoz bölünmede homologlar düzgün eşleşemez ve sinapsis çöker; fonksiyonel gamet ve tohum üretilemez. Tohum oluşmadığı için meyve çekirdeksiz olur!"
+  },
+  {
+    "id": "bio_u4_palme_z06",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "Hücre döngüsü sırasında gerçekleşen olaylar ve evreleri ile ilgili aşağıdaki eşleştirmelerden hangisi KESİNLİKLE YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Sentromer ayrılması - İnterfaz S evresi",
+      "DNA replikasyonu - İnterfaz S evresi",
+      "Karyotip analizi - Metafaz evresi",
+      "Kardeş kromatit ayrılması - Anafaz evresi",
+      "Çekirdek zarının yeniden oluşması - Telofaz evresi"
+    ],
+    "cevap": "Sentromer ayrılması - İnterfaz S evresi",
+    "aciklama": "⭐ Dikkat Edilmesi Gereken Ayrım:\nİnterfazın S evresinde DNA eşlenir ve sentrozom eşlenir. Ancak SENTROMER AYRILMASI (yarılması) asla interfazda olmaz! Sentromerler mitozun Anafazında veya mayozun Anafaz-2 evresinde kromatitler ayrılırken yarılır."
+  },
+  {
+    "id": "bio_u4_palme_z07",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "2n = 20 kromozomlu bir hayvan türünün spermatogenez (sperm oluşumu) sürecinde profaz-1 evresindeki tetrat sayısı (A), anafaz-1 evresindeki kromatit sayısı (B) ve anafaz-2 evresindeki geçici kromozom sayısı (C) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A: 10, B: 40, C: 20",
+      "A: 20, B: 40, C: 10",
+      "A: 10, B: 20, C: 20",
+      "A: 5, B: 20, C: 10",
+      "A: 10, B: 40, C: 40"
+    ],
+    "cevap": "A: 10, B: 40, C: 20",
+    "aciklama": "🧬 Sayısal Adım Adım Çözüm:\n• 2n = 20 ise n = 10'dur.\n• A (Tetrat sayısı): n = 10'dur.\n• B (Anafaz-1 kromatit): 20 kromozom x 2 kromatit = 40 kromatit vardır.\n• C (Anafaz-2 kromozom): Mayoz-2 başında hücre n = 10'dur. Anafaz-2'de kromatitler ayrılınca her biri geçici olarak kromozom sayılır ve kromozom sayısı 10 x 2 = 20 olur!"
+  },
+  {
+    "id": "bio_u4_palme_z08",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "Canlılarda genetik çeşitliliğin oluşum mekanizmaları düşünüldüğünde;\nI. Bakterilerde plazmit aktarımı (konjugasyon)\nII. Paramesyumda çekirdek aktarımı ile konjugasyon\nIII. İnsanda mayoz bölünme ve döllenme\nIV. Planaryanın ikiye bölünerek üremesi\nverilen olaylardan hangilerinde yeni gen kombinasyonları (kalıtsal varyasyon) ORTAYA ÇIKAR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "III ve IV",
+      "I ve III",
+      "II, III ve IV",
+      "I, II, III ve IV"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Çeşitlilik Analizi:\n• I (Bakteri konjugasyonu): Plazmit genleri aktarılır, çeşitlilik artar.\n• II (Paramesyum konjugasyonu): Mayoz ve mikronükleus değişimi olur, çeşitlilik artar.\n• III (Mayoz ve döllenme): Eşeyli üreme çeşitliliğin temelidir.\n• IV (Planaryanın bölünmesi): Mitoz ve rejenerasyona dayalı eşeysiz üremedir, mutasyon yoksa çeşitlilik oluşturmaz."
+  },
+  {
+    "id": "bio_u4_palme_z09",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "Aşağıdaki grafiklerden hangisi mitoz bölünme geçiren 2n kromozomlu bir hücrenin profazdan sitokineze kadar olan süreçteki KROMOZOM SAYISI değişimini doğru gösterir?",
+    "gorsel": null,
+    "siklar": [
+      "Profaz ve Metafazda 2n, Anafaz ve Telofazda geçici olarak 4n, Sitokinez tamamlanınca tekrar 2n",
+      "Profazdan Sitokineze kadar kesintisiz sürekli 2n",
+      "Profazda 4n, Metafazda 2n, Anafazda n",
+      "Profazda n, Metafazda 2n, Anafazda 4n",
+      "Profazda 2n, Anafazda n, Sitokinezde 2n"
+    ],
+    "cevap": "Profaz ve Metafazda 2n, Anafaz ve Telofazda geçici olarak 4n, Sitokinez tamamlanınca tekrar 2n",
+    "aciklama": "⭐ ÖSYM Grafik Tuzağı:\nBirçok öğrenci kromozom sayısının mitozda hep 'sabit 2n' kaldığını zanneder. Oysa Anafaz evresinde sentromer yarılmasıyla kardeş kromatitler birbirinden ayrıldığı anda kromozom sayısı geçici olarak 4n'e fırlar! Telofaz boyunca 4n kalır, ardından sitoplazma ikiye bölününce (sitokinez) yeni yavru hücrelerin her birinde tekrar 2n olur."
+  },
+  {
+    "id": "bio_u4_palme_z10",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "Bir hayvan hücresinde sitokinez sırasında aktin flamentlerinin oluşturduğu kasılma halkasının çalışmasını engelleyen bir toksin (örneğin sitokalazin B) ortama eklenirse hücrede ne gibi bir durum ortaya çıkar?",
+    "gorsel": null,
+    "siklar": [
+      "Çekirdek bölünmesi tamamlanır ancak sitoplazma bölünemez ve iki çekirdekli tek bir hücre meydana gelir.",
+      "DNA replikasyonu hiç başlayamaz.",
+      "Kardeş kromatitler ekvator düzlemine dizilemez.",
+      "Hücre anında ara lamel oluşturmaya başlar.",
+      "Çekirdek zarı eriyemez."
+    ],
+    "cevap": "Çekirdek bölünmesi tamamlanır ancak sitoplazma bölünemez ve iki çekirdekli tek bir hücre meydana gelir.",
+    "aciklama": "🧬 İlaç ve Toksin Etkisi:\nSitokalazin B mikroflamentleri felç eder. Mikroflamentler hayvan hücresinde sitokinez boğumlanma halkasını oluşturur. Bu halka çalışamazsa karyokinez normal tamamlandığı halde sitoplazma bölünemez ve hücre iki çekirdekli (çift çekirdekli) olarak kalır."
+  },
+  {
+    "id": "bio_u4_palme_z11",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "Zor",
+    "soru": "Mayoz bölünmenin Profaz-1 evresindeki krossing-over olasılığı ile ilgili;\nI. İki gen arasındaki mesafe arttıkça aralarında krossing-over gerçekleşme ihtimali artar.\nII. Krossing-over bağlı genlerin birbirinden bağımsız gibi ayrılabilmesini sağlar.\nIII. Krossing-over sıklığı genlerin kromozom üzerindeki haritasının çıkarılmasında kullanılır.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız II"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Genetik Haritalama Kuralı (Morgan Deneyleri):\nİki gen kromozom üzerinde birbirine ne kadar uzaksa, aralarındaki krossing-over ihtimali o kadar yüksektir (mesafe ile krossing-over doğru orantılıdır). Bu prensip kullanılarak genlerin kromozom üzerindeki dizilim sırası ve gen haritaları hesaplanır. Verilenlerin tümü doğrudur."
+  },
+  {
+    "id": "bio_u4_dr_osym01",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir araştırmacı mikroskopta bölünmekte olan bir hayvan hücresini incelemiş ve şu gözlemleri kaydetmiştir:\n- Homolog kromozomlar ekvatoral düzlemde karşılıklı (çift sıra halinde) dizilmiştir.\n- İğ iplikleri her bir tetratın kinetokorlarına tutunmuştur.\n- Kardeş olmayan kromatitler arasında parça değişimi tamamlanmıştır.\nAraştırmacının incelediği bu bölünme evresi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Mayoz-1 Metafaz-1",
+      "Mitoz Metafaz",
+      "Mayoz-2 Metafaz-2",
+      "Mayoz-1 Profaz-1",
+      "Mitoz Anafaz"
+    ],
+    "cevap": "Mayoz-1 Metafaz-1",
+    "aciklama": "⭐ ÖSYM Şifresi:\n• Kromozomlar tek sıra yan yana dizilirse: MİTOZ Metafaz veya MAYOZ-2 Metafaz-2'dir.\n• Homolog kromozomlar karşılıklı ÇİFT SIRA halinde (tetratlar) ekvatoral düzlemde dizilirse: Bu KESİNLİKLE MAYOZ-1 METAFAZ-1 evresidir!"
+  },
+  {
+    "id": "bio_u4_dr_osym02",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "2n = 46 kromozomlu sağlıklı bir erkeğin sperm ana hücresinde gerçekleşen mayoz bölünme sürecinde;\nI. Profaz-1 evresinde oluşan tetrat sayısı: 23'tür.\nII. Anafaz-1 evresinde her bir kutba çekilen kromozom sayısı: 23'tür.\nIII. Metafaz-2 evresindeki bir hücrede bulunan kromatit sayısı: 46'dır.\naçıklamalarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız II"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "⭐ ÖSYM'nin Sayısal Soru Tipi:\n• I: Tetrat sayısı = n = 46/2 = 23'tür (Doğru).\n• II: Anafaz-1'de homolog kromozomlar ayrılır, her kutba 23 kromozom çekilir (Doğru).\n• III: Mayoz-1 sonunda oluşan hücre n = 23 kromozomludur. Her kromozom henüz 2 kromatitli olduğu için Metafaz-2'de hücrede 23 x 2 = 46 kromatit bulunur (Doğru)."
+  },
+  {
+    "id": "bio_u4_dr_osym03",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdaki mitoz bölünme evresi çiftlerinin hangisinde hücredeki KROMOZOM SAYISI BİRBİRİNE EŞİTTİR?",
+    "gorsel": null,
+    "siklar": [
+      "Profaz ile Metafaz",
+      "Metafaz ile Anafaz",
+      "Profaz ile Anafaz",
+      "İnterfaz ile Anafaz",
+      "Metafaz ile Telofaz"
+    ],
+    "cevap": "Profaz ile Metafaz",
+    "aciklama": "⭐ ÖSYM Tuzağı:\n• Profaz ve Metafazda kromozom sayısı eşittir (örneğin 2n = 4).\n• Ancak Anafazda sentromerler bölünüp kromatitler ayrıldığı an kromozom sayısı geçici olarak 2 katına çıkar (4n = 8). Bu durum Telofazda da devam eder.\nDolayısıyla Metafaz ile Anafazın kromozom sayıları eşit DEĞİLDİR; Profaz ile Metafazın kromozom sayıları eşittir."
+  },
+  {
+    "id": "bio_u4_dr_osym04",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bitki hücrelerinde sitoplazma bölünmesi (sitokinez) ile ilgili;\nI. Hücre çeperi esnek olmadığı için boğumlanma gerçekleşemez.\nII. Golgi cisimciğinden ayrılan kesecikler hücrenin merkezinde toplanarak içten dışa doğru ara lameli (hücre plağını) oluşturur.\nIII. Ara lamel oluşumu tamamlandığında komşu iki yavru hücre arasında plazmodezma adı verilen sitoplazmik geçitler kalabilir.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız II"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Bitki Sitokinezi Detayı:\n1) Hücre çeperi serttir, boğumlanamaz.\n2) Golgi vezikülleri içten dışa (merkezden hücre zarına doğru) birleşir.\n3) Çeper tamamen kapanırken hücreler arasında madde iletimini sağlayan plazmodezma kanalları bırakılır. Öncüllerin hepsi doğrudur."
+  },
+  {
+    "id": "bio_u4_dr_osym05",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bal arılarında üreme sürecini inceleyen bir öğrenci şu şemayı oluşturuyor:\n- Kraliçe arı (2n) -> Olay-I -> Yumurtalar (n)\n- Yumurta (n) -> Olay-II -> Erkek Arı (n)\n- Erkek Arı (n) -> Olay-III -> Spermler (n)\n- Sperm (n) + Yumurta (n) -> Olay-IV -> Zigot (2n)\nBuna göre numaralandırılmış olaylarla ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Olay-III sırasında homolog kromozomlar zıt kutuplara çekilir.",
+      "Olay-I mayoz bölünme olup kalıtsal çeşitlilik sağlar.",
+      "Olay-II döllenme olmadan gerçekleşen partenogenezdir (mitoz bölünmelere dayanır).",
+      "Olay-III mitoz bölünme olduğu için bir erkek arının tüm spermleri genetik olarak aynıdır.",
+      "Olay-IV döllenme olup tür içi kromozom sayısının 2n olarak korunmasını sağlar."
+    ],
+    "cevap": "Olay-III sırasında homolog kromozomlar zıt kutuplara çekilir.",
+    "aciklama": "⭐ ÖSYM'nin En Sevdiği Arı Kuralı:\nErkek arı n kromozomludur. Olay-III sperm oluşumudur ve MİTOZLA gerçekleşir! Mitozda asla homolog kromozom ayrılması OLMAZ. Homolog kromozom ayrılması sadece Mayoz-1'e özgüdür. Bu nedenle A seçeneği kesinlikle yanlıştır."
+  },
+  {
+    "id": "bio_u4_dr_osym06",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Kanser tedavisinde kullanılan bazı kemoterapi ilaçları, hücre bölünmesinde mikrotübüllerin uzayıp kısalmasını engelleyerek hücre döngüsünü durdurmaktadır.\nBuna göre bu ilaçların uygulandığı kanserli hücrelerde hücre döngüsü EN ÇOK hangi kontrol noktasında takılarak bölünmeyi durdurur?",
+    "gorsel": null,
+    "siklar": [
+      "M kontrol noktası",
+      "G1 kontrol noktası",
+      "G2 kontrol noktası",
+      "S kontrol noktası",
+      "G0 kontrol noktası"
+    ],
+    "cevap": "M kontrol noktası",
+    "aciklama": "🧬 Farmakoloji & Kanser Mantığı:\nMikrotübüller iğ ipliklerini oluşturur. İğ iplikleri kinetokorlara düzgün tutunamazsa M kontrol noktası devreye girer ve 'DUR' sinyali vererek hücrenin Anafaz evresine geçişini kilitler. Hücre metafazda takılı kalarak apoptozise (programlı hücre ölümüne) sürüklenir."
+  },
+  {
+    "id": "bio_u4_dr_osym07",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir hayvan hücresinde gerçekleşen mayoz bölünme sırasında 'sentromer yarılması' aşağıdaki evrelerin hangisinde gerçekleşir?",
+    "gorsel": null,
+    "siklar": [
+      "Anafaz-2",
+      "Anafaz-1",
+      "Metafaz-1",
+      "Profaz-1",
+      "Telofaz-1"
+    ],
+    "cevap": "Anafaz-2",
+    "aciklama": "⭐ ÖSYM'nin Net Kazanım Sorusu:\nSentromer yarılması kardeş kromatitlerin ayrıldığı evrede gerçekleşir. Mayoz bölünmede kardeş kromatitler Mayoz-2'nin Anafaz-2 evresinde ayrılır. Anafaz-1'de ise sentromerler bölünmez, homolog kromozomlar ayrılır!"
+  },
+  {
+    "id": "bio_u4_dr_osym08",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir biyolog doğada nesli tükenmekte olan endemik bir orkide türünün yaprak hücrelerinden doku kültürü yöntemiyle laboratuvarda 1000 adet yeni orkide fidesi üretmiştir.\nBu üretilen yeni orkidelerle ilgili;\nI. Hepsi ata orkidenin genetik kopyasıdır.\nII. Üretim sürecinde mayoz bölünme ve döllenme gerçekleşmemiştir.\nIII. Bitkilerin çiçek rengi ve taç yaprak genotipleri ata bitki ile tamamen aynıdır.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Doku Kültürü = Eşeysiz Üreme:\nDoku kültürü mitoz temelli bir vejetatif üremedir. Ata bitkiden alınan somatik hücreler çoğaltıldığı için tüm yavrular genetik klondur. Çiçek özellikleri, genotipleri ve enzim yapıları ata bitki ile birebir aynıdır."
+  },
+  {
+    "id": "bio_u4_dr_osym09",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bakterilerin bölünmesi ile ökaryot bir amibin bölünmesi karşılaştırıldığında aşağıdakilerden hangisi HER İKİSİ İÇİN DE ORTAKTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Bölünme öncesinde DNA replikasyonunun gerçekleşmesi",
+      "İğ ipliklerinin sentrozom tarafından oluşturulması",
+      "Karyokinezin (çekirdek bölünmesi) gerçekleşmesi",
+      "Kromatin ipliklerin kromozomlara yoğunlaşması",
+      "Çekirdek zarının eriyip tekrar oluşması"
+    ],
+    "cevap": "Bölünme öncesinde DNA replikasyonunun gerçekleşmesi",
+    "aciklama": "⭐ Ökaryot - Prokaryot Karşılaştırması:\nBakteri prokaryottur; çekirdeği, çekirdek zarı, iğ ipliği ve sentrozomu YOKTUR. Bu yüzden karyokinez veya mitoz evreleri bakteride gerçekleşemez. Ancak ister bakteri olsun ister amip, her hücre bölünmeden önce mutlaka genetik materyalini (DNA'sını) kopyalamak (replike etmek) zorundadır."
+  },
+  {
+    "id": "bio_u4_dr_osym10",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Eşeyli üreyen canlılarda tür içi kromozom sayısının nesiller boyunca sabit kalmasını sağlayan iki temel biyolojik olay aşağıdakilerden hangisinde birlikte verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "Mayoz bölünme ve Döllenme",
+      "Mitoz bölünme ve Replikasyon",
+      "Krossing-over ve Mutasyon",
+      "Partenogenez ve Vejetatif üreme",
+      "Sitokinez ve Karyokinez"
+    ],
+    "cevap": "Mayoz bölünme ve Döllenme",
+    "aciklama": "🧬 Biyolojinin En Temel Dengesi:\n• Mayoz bölünme: Kromozom sayısını 2n'den n'e düşürür.\n• Döllenme: n kromozomlu yumurta ve spermi birleştirerek tekrar 2n yapar.\nBu iki mekanizma el ele vererek türün kromozom sayısının nesiller boyu sabit kalmasını sağlar."
+  },
+  {
+    "id": "bio_u4_dr_osym11",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir canlının üreme sürecinde kalıtsal çeşitlilik oluşumuna katkı sağlayan faktörler düşünüldüğünde;\nI. Mayoz-1'de homolog kromozomların kutuplara rastgele çekilmesi\nII. Profaz-1'de krossing-over gerçekleşmesi\nIII. Milyonlarca sperm arasından rastgele birinin yumurtayı döllemesi\nIV. İnterfaz evresinde DNA'nın kendini yarı korunumlu eşlemesi\nolaylarından hangileri kalıtsal varyasyonu ARTIRAN faktörlerdendir?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "III ve IV",
+      "I, II, III ve IV"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Varyasyon Kaynakları:\n• Homolog kromozomların bağımsız dağılımı (I) çeşitlilik sağlar.\n• Krossing-over (II) çeşitlilik sağlar.\n• Rastgele döllenme (III) çeşitlilik sağlar.\n• DNA'nın yarı korunumlu eşlenmesi (IV) ise var olan genetik kopyayı hatasız aktarmaya yöneliktir, çeşitlilik kaynağı değildir (çeşitlilik ancak eşlenme sırasında mutasyon olursa ortaya çıkar)."
+  },
+  {
+    "id": "bio_u4_palme_osym01",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir memeli hayvanın testislerinde gerçekleşen spermatogenez sürecinde tek bir sperm ana hücresinden (2n) oluşan 4 adet spermin dördünün de genetik olarak BİRBİRİNDEN FARKLI olmasında;\nI. Anafaz-1'de homolog kromozomların kutuplara rastgele ayrılması\nII. Profaz-1'de krossing-over gerçekleşmesi\nIII. Sitokinezin boğumlanma ile yapılması\nfaktörlerinden hangileri etkilidir?",
+    "gorsel": null,
+    "siklar": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "⭐ ÖSYM Analiz Sorusu:\nTek bir hücreden çıkan 4 spermin genetik olarak tamamen farklı olmasını sağlayan olaylar:\n1) Homolog kromozomların bağımsız ayrılması (Anafaz-1)\n2) Krossing-over ile kromatitlerin genetik yapısının farklılaşması (Profaz-1)\nBoğumlanma sitoplazmanın mekanik bölünmesidir, kalıtsal bilgiye etki etmez."
+  },
+  {
+    "id": "bio_u4_palme_osym02",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdaki olaylardan hangisinin gerçekleşmesi bir hücre bölünmesinin KESİNLİKLE 'MİTOZ' DEĞİL 'MAYOZ' olduğunu kanıtlar?",
+    "gorsel": null,
+    "siklar": [
+      "Ekvatoral düzleme dizilen kromozomların çift sıra halinde (homolog çiftler olarak) dizilmesi",
+      "İğ ipliklerinin sentriyollerden köken alması",
+      "Kardeş kromatitlerin zıt kutuplara çekilmesi",
+      "Sitoplazmanın boğumlanması",
+      "Kromatin ipliğin kısalıp kalınlaşarak kromozom oluşturması"
+    ],
+    "cevap": "Ekvatoral düzleme dizilen kromozomların çift sıra halinde (homolog çiftler olarak) dizilmesi",
+    "aciklama": "🧬 Görsel Ayırt Etme Sınavı:\nMitoz metafazında kromozomlar ekvatora TEK SIRA dizilir. Mayoz-1 Metafaz-1'de ise homolog çiftler karşılıklı ÇİFT SIRA dizilir. Çift sıra dizilim görüyorsanız bu istisnasız Mayoz-1'dir."
+  },
+  {
+    "id": "bio_u4_palme_osym03",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir insanın karaciğer epitel hücresinin hücre döngüsünde DNA miktarı grafiği incelendiğinde;\n- Başlangıçta (G1) DNA miktarı: 7 x 10⁻¹² g\nBuna göre bu hücrenin G2 evresindeki ve anafaz evresindeki DNA miktarı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "G2'de 14 x 10⁻¹² g, Anafazda 14 x 10⁻¹² g",
+      "G2'de 7 x 10⁻¹² g, Anafazda 14 x 10⁻¹² g",
+      "G2'de 14 x 10⁻¹² g, Anafazda 28 x 10⁻¹² g",
+      "G2'de 14 x 10⁻¹² g, Anafazda 7 x 10⁻¹² g",
+      "G2'de 7 x 10⁻¹² g, Anafazda 7 x 10⁻¹² g"
+    ],
+    "cevap": "G2'de 14 x 10⁻¹² g, Anafazda 14 x 10⁻¹² g",
+    "aciklama": "🧬 DNA Miktarı Takibi:\n• G1: 7 x 10⁻¹² g\n• S evresi: DNA eşlenir ve iki katına çıkar: 14 x 10⁻¹² g\n• G2, Profaz, Metafaz ve Anafaz: DNA henüz sitoplazma ile ayrılmadığı için aynı hücre içinde 14 x 10⁻¹² g olarak kalır!\n(DNA miktarı ancak Sitokinez tamamlanıp hücre ikiye bölündüğünde tekrar yavru hücre başına 7 x 10⁻¹² g'a düşer)."
+  },
+  {
+    "id": "bio_u4_palme_osym04",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bitkilerde vejetatif üreme yöntemleri ile ilgili;\nI. Patates yumrusu üzerindeki 'göz' adı verilen nodüllerden yeni sürgünlerin çıkması\nII. Menekşeden koparılan bir yaprağın suda köklendirilip saksıya dikilmesi\nIII. Elma tohumlarının toprağa ekilerek yeni elma fidanlarının yetiştirilmesi\nörneklerinden hangileri 'vejetatif üreme' kapsamında DEĞERLENDİRİLEMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız III",
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III"
+    ],
+    "cevap": "Yalnız III",
+    "aciklama": "⭐ ÖSYM'nin En Sevdiği Ayrım:\nTohum çiçekli bitkilerin eşeyli üreme organıdır (tozlaşma + çifte döllenme ile oluşur). Bu yüzden tohumla üreme EŞEYLİ ÜREMEDİR! Patates yumrusu ve menekşe yaprağı ise bitkinin vejetatif organlarıdır ve mitoza dayalı eşeysiz üremedir."
+  },
+  {
+    "id": "bio_u4_palme_osym05",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Hücre döngüsünün G1 kontrol noktasında görev yapan ve 'genomun koruyucusu' olarak bilinen p53 proteini, DNA'da bir hasar veya mutasyon tespit ettiğinde;\nI. Hücre döngüsünü durdurarak DNA onarım enzimlerine zaman kazandırır.\nII. Hasar onarılamayacak kadar büyükse hücreyi apoptozise (programlanmış intihara) yönlendirir.\nIII. Eğer p53 geni mutasyona uğrayıp işlevini yitirirse hasarlı DNA'ya sahip hücreler kontrolsüz bölünerek tümör oluşturabilir.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Moleküler Onkoloji:\np53 tümör baskılayıcı bir proteindir. DNA kırıklarını görünce hücreyi G1'de kilitler. Onarılırsa devam ettirir, onarılamazsa hücreyi öldürür. İnsan kanserlerinin yarısından fazlasında p53 geni mutasyonludur. Öncüllerin tümü doğrudur."
+  },
+  {
+    "id": "bio_u4_palme_osym06",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Eşeyli üreme ile çoğalan bir omurgalı hayvan popülasyonunda;\nI. Kardeşlerin fenotiplerinin birbirinden farklı olması\nII. Ebeveynlerin sahip olmadığı bazı çekinik özelliklerin yavrularda ortaya çıkabilmesi\nIII. Bireylerin değişen iklim ve hastalık koşullarına hayatta kalma toleranslarının farklı olması\ndurumlarından hangileri mayoz ve döllenmenin popülasyona sağladığı çeşitlilik ile açıklanır?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Eşeyli Üremenin Popülasyona Katkısı:\nMayoz ve döllenme genleri sürekli yeniden harmanlar (rekombinasyon). Kardeşlerin farklı olması, çekinik alellerin döllenmeyle bir araya gelmesi ve popülasyonun salgınlara karşı direnç çeşitliliği kazanması bu mekanizmanın doğal sonucudur."
+  },
+  {
+    "id": "bio_u4_palme_osym07",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir öğrenci 'Mitoz ve Mayoz Bölünmenin Özellikleri' tablosunu hazırlarken bir satırda hata yapmıştır. Öğrencinin hazırladığı hangi satırdaki bilgi YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Mitozda sadece 2n hücreler bölünürken, Mayozda hem n hem 2n hem de 3n hücreler bölünebilir.",
+      "Mitozda tek bir sitokinez olurken, Mayozda iki kez sitokinez gerçekleşir.",
+      "Mitozda oluşan hücrelerin genetik yapısı ata hücre ile aynıyken, Mayozda çeşitlilik oluşur.",
+      "Mitozda krossing-over görülmezken, Mayozda krossing-over görülebilir.",
+      "Mitozda 2 yeni hücre oluşurken, Mayoz tamamlandığında 4 yeni hücre oluşur."
+    ],
+    "cevap": "Mitozda sadece 2n hücreler bölünürken, Mayozda hem n hem 2n hem de 3n hücreler bölünebilir.",
+    "aciklama": "⭐ Tam Tersi Kural:\nMitoz n, 2n veya 3n kromozomlu her türlü hücrede görülebilir (örneğin n kromozomlu erkek arı hücresi mitoz geçirir). Ancak MAYOZ BÖLÜNME SADECE VE SADECE 2n (DİPLOİT) HÜCRELERDE GÖRÜLÜR! Çünkü homolog kromozom çiftlerinin bulunması şarttır. Bu nedenle A seçeneğindeki ifade taban tabana zıttır ve yanlıştır."
+  },
+  {
+    "id": "bio_u4_palme_osym08",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir hücre döngüsü sırasında mikroskopta incelenen bir evrede kardeş kromatitlerin zıt kutuplara çekildiği ve kutuplara çekilen her bir yapının artık bağımsız birer kromozom olduğu saptanmıştır.\nBu evredeki hücre için aşağıdakilerden hangisi SÖYLENEMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "Hücrede homolog kromozomlar birbirinden ayrılmaktadır.",
+      "İğ iplikleri kısalmaktadır.",
+      "Sentromer bölgeleri yarılmıştır.",
+      "Kromozom sayısı geçici olarak iki katına çıkmıştır.",
+      "Hücre anafaz evresindedir."
+    ],
+    "cevap": "Hücrede homolog kromozomlar birbirinden ayrılmaktadır.",
+    "aciklama": "🧬 Kardeş Kromatit vs Homolog Ayrımı:\nKardeş kromatitlerin ayrıldığı evre Mitoz Anafaz veya Mayoz Anafaz-2'dir. Bu evrede KESİNLİKLE homolog kromozomlar ayrılmaz! Homolog kromozomların ayrılması Mayoz-1'in Anafaz-1 evresine özgüdür."
+  },
+  {
+    "id": "bio_u4_palme_osym09",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "4. Hücre Bölünmeleri ve Üreme",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Çiçekli bir bitkide çelikle üretim (vejetatif) ile tohumla üretim (eşeyli) karşılaştırıldığında;\nI. Çelikle üretilen bitkiler tohumla üretilenlere göre çok daha erken meyve vermeye başlar.\nII. Çelikle üretilen bitkilerin kuraklığa direnci tohumla üretilenlere göre her zaman daha yüksektir.\nIII. Tohumla üretimde tozlaşma ve döllenme gerçekleştiği için yeni gen kombinasyonları oluşur.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I ve III",
+      "Yalnız I",
+      "Yalnız II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve III",
+    "aciklama": "🧬 Tarımsal Avantajlar:\n1) Çelikle üretimde bitki zaten olgun bir daldan geliştiği için tohumun çimlenip fide olmasına kıyasla çok daha hızlı büyür ve erken meyve verir (I doğru).\n2) Tohumla üretim eşeylidir, genetik çeşitlilik sağlar (III doğru).\n3) Çelikle üretilenlerin kuraklığa direncinin her zaman daha yüksek olduğu söylenemez; eğer ata bitki kuraklığa hassassa tüm yavrular da hassas olur (II yanlış)."
+  }
+]

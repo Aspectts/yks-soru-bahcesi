@@ -1,0 +1,1651 @@
+[
+  {
+    "id": "mat_21_3d_001",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi polinom değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) P(x) = 3",
+      "B) P(x) = x² + 4",
+      "C) P(x) = √3·x",
+      "D) P(x) = √2·x² + x + 1",
+      "E) P(x) = (x² + 1)/(x + 1)"
+    ],
+    "cevap": "E) P(x) = (x² + 1)/(x + 1)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir ifadenin polinom olabilmesi için tüm terimlerdeki değişken (x) üslerinin doğal sayı (0, 1, 2, ...) ve katsayıların gerçek sayı olması gerekir.\n2) A şıkkında P(x) = 3 = 3·x⁰ sabit polinomdur.\n3) B, C ve D şıklarında katsayılar gerçek sayı (√3 ve √2 gerçek sayılardır) ve x'in üsleri 2, 1, 0 doğal sayılarıdır; dolayısıyla hepsi polinomdur.\n4) E şıkkında (x² + 1)/(x + 1) ifadesi sadeleşmeyen rasyonel bir ifadedir ve x = -1 için tanımsızdır (paydada x + 1 bulunduğundan x'in doğal sayı kuvvetleri biçiminde yazılamaz). Dolayısıyla polinom değildir."
+  },
+  {
+    "id": "mat_21_3d_002",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x) = x³ - x + 3\npolinomunun x - 2 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 7",
+      "C) 8",
+      "D) 9",
+      "E) 10"
+    ],
+    "cevap": "D) 9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir P(x) polinomunun x - 2 ile bölümünden kalanı bulmak için bölen sıfıra eşitlenir: x - 2 = 0 ⇒ x = 2.\n2) Bulunan değer polinomda yerine yazılır: Kalan = P(2).\n3) P(2) = 2³ - 2 + 3 = 8 - 2 + 3 = 9 bulunur."
+  },
+  {
+    "id": "mat_21_3d_003",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x) = x³ - x + 2\nQ(x) = 2x² + 3\nolduğuna göre, der(P²(x) · Q(x)) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 7",
+      "C) 8",
+      "D) 9",
+      "E) 10"
+    ],
+    "cevap": "C) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Polinomların derecelerini belirleyelim: der(P(x)) = 3 ve der(Q(x)) = 2.\n2) Bir polinomun kuvvetinin derecesi, derece ile kuvvetin çarpımına eşittir: der(P²(x)) = 2 · der(P(x)) = 2 · 3 = 6.\n3) İki polinomun çarpımının derecesi, derecelerinin toplamına eşittir: der(P²(x) · Q(x)) = der(P²(x)) + der(Q(x)) = 6 + 2 = 8 bulunur."
+  },
+  {
+    "id": "mat_21_3d_004",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x) = (2x⁴ + mx² - mx + 3)ᵐ⁻⁷\npolinomunun katsayıları toplamı 125 olduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 11",
+      "C) 10",
+      "D) 9",
+      "E) 8"
+    ],
+    "cevap": "C) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir P(x) polinomunun katsayıları toplamı P(1) değerine eşittir.\n2) x = 1 yazarsak: P(1) = (2·1⁴ + m·1² - m·1 + 3)ᵐ⁻⁷ = (2 + m - m + 3)ᵐ⁻⁷ = 5ᵐ⁻⁷.\n3) Soruda katsayılar toplamı 125 verildiğinden: 5ᵐ⁻⁷ = 125 = 5³.\n4) Tabanlar eşit olduğu için üsler de eşittir: m - 7 = 3 ⇒ m = 10 bulunur."
+  },
+  {
+    "id": "mat_21_3d_005",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x) = x³ + xᵐ⁻² + 2x²⁻ᵐ + 4\nifadesi polinom olduğuna göre, P(2) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 14",
+      "B) 15",
+      "C) 16",
+      "D) 17",
+      "E) 18"
+    ],
+    "cevap": "B) 15",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) ifadesinin polinom olabilmesi için x'in tüm üslerinin doğal sayı (≥ 0 tam sayı) olması gerekir.\n2) m - 2 ≥ 0 ⇒ m ≥ 2 ve 2 - m ≥ 0 ⇒ m ≤ 2 şartları aynı anda sağlanmalıdır. Bu durumda m = 2 olur.\n3) m = 2 değerini polinomda yerine yazarsak: P(x) = x³ + x⁰ + 2x⁰ + 4 = x³ + 1 + 2 + 4 = x³ + 7.\n4) P(2) = 2³ + 7 = 8 + 7 = 15 bulunur."
+  },
+  {
+    "id": "mat_21_3d_006",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x) bir sabit polinomdur.\n2P(3x + 1) + P(x) = 12\nolduğuna göre, P³(10) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 16",
+      "C) 27",
+      "D) 64",
+      "E) 125"
+    ],
+    "cevap": "D) 64",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sabit polinom x değişkenine bağlı olmaksızın her girdi için aynı c sabit değerini alır: P(x) = c.\n2) Buna göre P(3x + 1) = c olur. Denklemde yerine yazarsak: 2c + c = 12 ⇒ 3c = 12 ⇒ c = 4.\n3) Yani her x için P(x) = 4'tür. Bu durumda P(10) = 4 ve P³(10) = 4³ = 64 bulunur."
+  },
+  {
+    "id": "mat_21_3d_007",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x) = x² + 3x + 4\nolduğuna göre, P(x + 1) + P(x - 1) toplamı aşağıdakilerden hangisine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2x² + 6x + 10",
+      "B) x² + 3x + 10",
+      "C) 2x² - 6x + 10",
+      "D) x² - 3x + 10",
+      "E) 2x² + 6x + 8"
+    ],
+    "cevap": "A) 2x² + 6x + 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x + 1) ifadesini bulmak için x yerine (x + 1) yazalım:\n   P(x + 1) = (x + 1)² + 3(x + 1) + 4 = (x² + 2x + 1) + (3x + 3) + 4 = x² + 5x + 8.\n2) P(x - 1) ifadesini bulmak için x yerine (x - 1) yazalım:\n   P(x - 1) = (x - 1)² + 3(x - 1) + 4 = (x² - 2x + 1) + (3x - 3) + 4 = x² + x + 2.\n3) İkisini toplarsak: P(x + 1) + P(x - 1) = (x² + 5x + 8) + (x² + x + 2) = 2x² + 6x + 10 bulunur."
+  },
+  {
+    "id": "mat_21_3d_008",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a bir tam sayı olmak üzere, P(x) polinomunun x - a ile bölümünden kalan olan P(a),\nP(a) < 0\neşitsizliğini sağlıyorsa a sayısına P(x) polinomunun negatifi denir.\nBaşkatsayısı 2 olan ikinci dereceden P(x) polinomunun çarpanlarından biri x - 2 dir.\nP(x) polinomunun 7 tane negatifi olduğuna göre, P(x - 1) polinomunun x - 5 ile bölümünden kalan en fazla kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 40",
+      "B) 36",
+      "C) 32",
+      "D) 24",
+      "E) 20"
+    ],
+    "cevap": "A) 40",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci dereceden, başkatsayısı 2 ve bir çarpanı (x - 2) olan polinom P(x) = 2(x - 2)(x - r) biçimindedir (r gerçek sayı).\n2) P(x - 1) polinomunun x - 5 ile bölümünden kalan, x = 5 yazılarak P(5 - 1) = P(4) olarak bulunur.\n3) P(a) < 0 şartını sağlayan tam sayılar 2 ile r arasındaki tam sayılardır ve 7 tane olmalıdır:\n   • 1. Durum (r > 2): 2 ile r arasındaki 7 tam sayı 3, 4, 5, 6, 7, 8, 9 olur (9 < r ≤ 10). Bu durumda r > 9 olduğu için P(4) = 2(4 - 2)(4 - r) = 4(4 - r) < 0 (negatif) çıkar.\n   • 2. Durum (r < 2): r ile 2 arasındaki 7 tam sayı 1, 0, -1, -2, -3, -4, -5 olur. -6 sayısının negatif olmaması için P(-6) ≥ 0 yani -6 ≤ r < -5 olmalıdır.\n4) P(4) = 4(4 - r) değerini en büyük yapmak için r en küçük seçilmelidir: r = -6.\n5) r = -6 için P(4) = 4(4 - (-6)) = 4 · 10 = 40 bulunur."
+  },
+  {
+    "id": "mat_21_3d_009",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "Bir matematik öğretmeni Ahmet ve Cengiz isimli iki öğrenciye birer polinomu inceleme ödevi veriyor.\nİnceleme sonucunda öğretmen tahtaya kaldırdığı Ahmet ve Cengiz sınıfa aşağıdaki konuşmaları yapıyor.\nAhmet : Benim polinomum ikinci dereceden, başkatsayı 3, sabit terimi 2 ve katsayılar toplamı 7 olan bir polinomdur.\nCengiz : Benim polinomum birinci dereceden, başkatsayısı 2 olan ve x - 3 ile tam bölünebilen bir polinomdur.\nÖğretmen : Peki arkadaşlar Ahmet'in polinomu P(x), Cengiz'in polinomu Q(x) olsun. O halde P(3) + Q(2) kaçtır?\nBuna göre, öğrencilerin vereceği doğru yanıt aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 30",
+      "B) 33",
+      "C) 35",
+      "D) 37",
+      "E) 39"
+    ],
+    "cevap": "B) 33",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ahmet'in polinomu ikinci dereceden, başkatsayısı 3 ve sabit terimi 2 olduğundan P(x) = 3x² + bx + 2 biçimindedir.\n2) P(x)'in katsayılar toplamı P(1) = 7 verilmiştir: 3(1)² + b(1) + 2 = 7 ⇒ 5 + b = 7 ⇒ b = 2. Yani P(x) = 3x² + 2x + 2.\n3) Cengiz'in polinomu birinci dereceden, başkatsayısı 2 ve (x - 3) ile tam bölünebildiğinden Q(x) = 2(x - 3) = 2x - 6 olur.\n4) Değerleri hesaplayalım:\n   P(3) = 3(3)² + 2(3) + 2 = 27 + 6 + 2 = 35.\n   Q(2) = 2(2) - 6 = 4 - 6 = -2.\n5) P(3) + Q(2) = 35 + (-2) = 33 bulunur."
+  },
+  {
+    "id": "mat_21_3d_010",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) polinomunun katsayılar toplamı Q(x + 1) polinomunun x - 2 ile bölümünden kalanın 2 katına eşittir.\nx · P(x - 3) + Q(x - 1)\npolinomunun x - 4 ile bölümünden kalan 36 olduğuna göre, P(x - 2) polinomunun x - 3 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 8",
+      "B) 9",
+      "C) 10",
+      "D) 11",
+      "E) 12"
+    ],
+    "cevap": "A) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) polinomunun katsayılar toplamı P(1)'dir. Q(x + 1) polinomunun x - 2 ile bölümünden kalan ise x = 2 yazılarak Q(3) bulunur. Soruya göre: P(1) = 2 · Q(3).\n2) x · P(x - 3) + Q(x - 1) polinomunun x - 4 ile bölümünden kalan için x = 4 yazılır:\n   4 · P(4 - 3) + Q(4 - 1) = 36 ⇒ 4 · P(1) + Q(3) = 36.\n3) P(1) = 2 · Q(3) eşitliğini yerine yazalım:\n   4 · (2 · Q(3)) + Q(3) = 36 ⇒ 9 · Q(3) = 36 ⇒ Q(3) = 4.\n4) Buradan P(1) = 2 · 4 = 8 bulunur.\n5) İstenen ifade P(x - 2) polinomunun x - 3 ile bölümünden kalandır; x = 3 yazılırsa P(3 - 2) = P(1) = 8 bulunur."
+  },
+  {
+    "id": "mat_21_3d_011",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Zor",
+    "soru": "a ve b gerçek sayılardır.\nP(x) = (2a - 3)⁴√x + xᵇ + x²\npolinom olduğuna göre, a'nın alabileceği değerlerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 7/2",
+      "B) 5/2",
+      "C) 2",
+      "D) 3/2",
+      "E) 1"
+    ],
+    "cevap": "B) 5/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) ⁴√x = x¹/⁴ ifadesinin üssü doğal sayı olmadığından, P(x)'in polinom olması için x¹/⁴ içeren terimin yok olması (katsayısının 0 olması) gerekir.\n2) 1. Durum: b ≠ 1/4 ise (b doğal sayıdır), ⁴√x terimi tek başına kalır ve katsayısı 0 olmalıdır:\n   2a - 3 = 0 ⇒ a = 3/2.\n3) 2. Durum: a ve b gerçek sayılar olduğundan b = 1/4 seçilebilir! Bu durumda xᵇ = x¹/⁴ = ⁴√x olur ve iki köklü terim toplanabilir:\n   P(x) = (2a - 3)⁴√x + ⁴√x + x² = (2a - 2)⁴√x + x².\n   Bu ifadenin polinom olması için ⁴√x'in katsayısı sıfırlanmalıdır: 2a - 2 = 0 ⇒ a = 1.\n4) a'nın alabileceği değerlerin toplamı: 3/2 + 1 = 5/2 bulunur."
+  },
+  {
+    "id": "mat_21_3d_012",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Katsayıları pozitif tam sayılar olan üçüncü dereceden P(x) polinomu için aşağıdaki bilgiler veriliyor:\n• Terim sayısı 3'tür.\n• Katsayıları toplamı 7'den büyüktür.\n• x ile tam bölünebilmektedir.\nBuna göre, P(x) polinomunun x - 2 ile bölümünden kalan en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 21",
+      "C) 22",
+      "D) 23",
+      "E) 24"
+    ],
+    "cevap": "E) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Üçüncü dereceden bir P(x) polinomu P(x) = ax³ + bx² + cx + d biçimindedir.\n2) x ile tam bölünebildiği için P(0) = 0 yani sabit terim d = 0'dır.\n3) Terim sayısı 3 olduğundan a, b, c katsayılarının üçü de sıfırdan farklı olmalıdır. Katsayılar pozitif tam sayılar olduğu için a, b, c ≥ 1 tam sayılarıdır.\n4) Katsayılar toplamı 7'den büyük olduğundan a + b + c > 7 ⇒ a + b + c ≥ 8 olmalıdır.\n5) P(x)'in x - 2 ile bölümünden kalan P(2) = 8a + 4b + 2c değerini en küçük yapmak için katsayısı en büyük olan a ve b'yi en küçük değerlerinde (a = 1, b = 1), kalan toplamı c'ye veririz (c = 6; çünkü 1 + 1 + 6 = 8).\n6) Bu durumda P(2) = 8(1) + 4(1) + 2(6) = 8 + 4 + 12 = 24 bulunur."
+  },
+  {
+    "id": "mat_21_3d_013",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x³ + 1) = 2x⁹ + x³ + 4\nder(Q(x²)) = 6\nolduğuna göre, der(P(x) + Q(x)) ifadesinin alabileceği değerlerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 8",
+      "C) 7",
+      "D) 6",
+      "E) 5"
+    ],
+    "cevap": "D) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x³ + 1) = 2(x³)³ + x³ + 4 ifadesinde x³ + 1 = t dönüşümü yaparsak x³ = t - 1 olur:\n   P(t) = 2(t - 1)³ + (t - 1) + 4 ⇒ P(x)'in derecesi 3 ve başkatsayısı 2'dir.\n2) der(Q(x²)) = 2 · der(Q(x)) = 6 olduğundan der(Q(x)) = 3 bulunur.\n3) Hem P(x) hem Q(x) üçüncü dereceden polinomlar olduğundan, toplamları P(x) + Q(x) polinomunun derecesi:\n   • En büyük dereceli terimler birbirini götürmezse 3 olabilir.\n   • Başkatsayılar toplamı sıfırsa (Q(x)'in başkatsayısı -2 ise) x³ terimi yok olur ve derece 2, 1 veya 0 olabilir (sıfır polinomunun derecesi tanımsızdır).\n4) Dolayısıyla der(P(x) + Q(x)) değerleri 3, 2, 1, 0 olabilir; toplamları 3 + 2 + 1 + 0 = 6 bulunur."
+  },
+  {
+    "id": "mat_21_3d_014",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x + 3) polinomunun x – 2 ile bölümünden kalan 5 olduğuna göre, aşağıdaki polinomlardan hangisi x – 1 ile tam bölünür?",
+    "gorsel": null,
+    "siklar": [
+      "A) P(x – 3)",
+      "B) P(x – 2) + x",
+      "C) P(x + 3) + 3",
+      "D) P(6x – 1) – 5x",
+      "E) P(6x – 1)"
+    ],
+    "cevap": "D) P(6x – 1) – 5x",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x + 3) polinomunun x – 2 ile bölümünden kalan 5 olduğundan x – 2 = 0 → x = 2 değerini P(x + 3) içinde yerine yazarız: P(2 + 3) = P(5) = 5 olur.\n2) Bir polinomun x – 1 ile tam bölünmesi için x – 1 = 0 → x = 1 değeri yazıldığında sonucun 0 çıkması gerekir.\n3) Şıklarda x = 1 koyalım:\n   • A) P(1 – 3) = P(–2)\n   • B) P(1 – 2) + 1 = P(–1) + 1\n   • C) P(1 + 3) + 3 = P(4) + 3\n   • D) P(6 · 1 – 1) – 5 · 1 = P(5) – 5 = 5 – 5 = 0\n   • E) P(6 · 1 – 1) = P(5) = 5\n4) Sonucu 0 olan seçenek D'dir."
+  },
+  {
+    "id": "mat_21_3d_015",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "der(P³(x)) = 6 olduğuna göre, der(P(x²)) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 6"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) polinomunun derecesine n diyelim: der(P(x)) = n.\n2) P³(x) polinomunun derecesi 3 · n olur. Verilen eşitlikten 3n = 6 → n = 2 bulunur.\n3) P(x²) polinomunda x yerine x² yazıldığı için derece 2 ile çarpılır: der(P(x²)) = 2 · n = 2 · 2 = 4 olur."
+  },
+  {
+    "id": "mat_21_3d_016",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x) = 3(x – 2) · (x – 4) polinomunun x – 2 ile bölümünden elde edilen bölüm B(x) polinomudur. Buna göre, B(7) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 10",
+      "C) 11",
+      "D) 12",
+      "E) 13"
+    ],
+    "cevap": "A) 9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) polinomu x – 2 ile tam bölünebildiği için bölme özdeşliği P(x) = (x – 2) · B(x) biçimindedir.\n2) P(x) = 3(x – 2) · (x – 4) = (x – 2) · [3(x – 4)] olduğundan bölüm polinomu B(x) = 3(x – 4) olarak bulunur.\n3) x = 7 yazarsak B(7) = 3 · (7 – 4) = 3 · 3 = 9 elde edilir."
+  },
+  {
+    "id": "mat_21_3d_017",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x – 3) = x⁴ – 2x³ + a olmak üzere P(x – 1) polinomunun x + 1 ile bölümünden kalan 4'tür. Buna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3",
+      "B) 4",
+      "C) 5",
+      "D) 6",
+      "E) 7"
+    ],
+    "cevap": "C) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x – 1) polinomunun x + 1 ile bölümünden kalan 4 olduğundan x + 1 = 0 → x = –1 değerini yerine yazarız: P(–1 – 1) = P(–2) = 4.\n2) Verilen P(x – 3) = x⁴ – 2x³ + a eşitliğinde parantez içini –2 yapmak için x – 3 = –2 → x = 1 yazarız.\n3) P(1 – 3) = P(–2) = 1⁴ – 2 · 1³ + a = 1 – 2 + a = a – 1 olur.\n4) a – 1 = 4 eşitliğinden a = 5 bulunur."
+  },
+  {
+    "id": "mat_21_3d_018",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "2P(x + 1) + 3P(x) = 10x + 9 olduğuna göre, P(x) polinomunun katsayılar toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 4",
+      "C) 3",
+      "D) 2",
+      "E) 1"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitliğin sağ tarafı 1. dereceden (10x + 9) olduğundan P(x) de 1. dereceden bir polinom olmalıdır: P(x) = ax + b diyelim.\n2) Bu durumda P(x + 1) = a(x + 1) + b = ax + a + b olur.\n3) Eşitlikte yerine yazalım: 2(ax + a + b) + 3(ax + b) = 5ax + 2a + 5b = 10x + 9.\n4) Polinom eşitliğinden 5a = 10 → a = 2 ve 2a + 5b = 9 → 4 + 5b = 9 → b = 1 bulunur. Yani P(x) = 2x + 1'dir.\n5) P(x) polinomunun katsayılar toplamı P(1) = 2 · 1 + 1 = 3 olur."
+  },
+  {
+    "id": "mat_21_3d_019",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x) = (x² – 3x + 4)² · (x^b + c)⁴ polinomunun derecesi 24 olduğuna göre, b kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3",
+      "B) 4",
+      "C) 5",
+      "D) 6",
+      "E) 7"
+    ],
+    "cevap": "C) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlk çarpan (x² – 3x + 4)² polinomunun derecesi 2 · 2 = 4'tür.\n2) İkinci çarpan (x^b + c)⁴ polinomunun derecesi 4 · b olur (b ≥ 1).\n3) Çarpım polinomunun derecesi çarpanların dereceleri toplamına eşittir: 4 + 4b = 24.\n4) Buradan 4b = 20 → b = 5 bulunur."
+  },
+  {
+    "id": "mat_21_3d_020",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "(x – 1) · P(x) = (x² + a)³ – 8 eşitliğinde P(x) bir polinom olduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 4",
+      "C) 3",
+      "D) 2",
+      "E) 1"
+    ],
+    "cevap": "E) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) bir polinom olduğuna göre her x reel sayısı için tanımlıdır; özellikle x = 1 için eşitliğin sol tarafı 0 olur.\n2) Sağ taraf da x = 1 için 0 olmalıdır: (1² + a)³ – 8 = 0.\n3) Buradan (1 + a)³ = 8 = 2³ elde edilir.\n4) Gerçek sayılarda 1 + a = 2 → a = 1 bulunur."
+  },
+  {
+    "id": "mat_21_3d_021",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) ve Q(x) polinomları için der[P²(x) · Q(x)] = 11 ve der[Q(x³) · P(x)] = 13 olduğuna göre, der[Q(x)] kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5",
+      "E) 6"
+    ],
+    "cevap": "B) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) der[P(x)] = p ve der[Q(x)] = q diyelim.\n2) İlk eşitlikten: der[P²(x)] + der[Q(x)] = 2p + q = 11.\n3) İkinci eşitlikten: der[Q(x³)] + der[P(x)] = 3q + p = 13.\n4) İkinci denklemden p = 13 – 3q yazıp ilk denklemde yerine koyalım: 2(13 – 3q) + q = 11 → 26 – 5q = 11.\n5) 5q = 15 → q = 3 bulunur. Yani der[Q(x)] = 3'tür."
+  },
+  {
+    "id": "mat_21_3d_022",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) polinomunun çift dereceli katsayılar toplamı Q(1), tek dereceli katsayılar toplamı Q(–1) dir. P(x + 3) polinomunun x + 4 ile bölümünden kalan 6 olduğuna göre, Q(x) polinomunun tek dereceli katsayılar toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 6",
+      "E) 12"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) polinomunun çift dereceli katsayılar toplamı: Q(1) = [P(1) + P(–1)] ÷ 2.\n2) P(x) polinomunun tek dereceli katsayılar toplamı: Q(–1) = [P(1) – P(–1)] ÷ 2.\n3) P(x + 3) polinomunun x + 4 ile bölümünden kalan 6 olduğundan x = –4 yazılır: P(–4 + 3) = P(–1) = 6.\n4) Bizden istenen Q(x) polinomunun tek dereceli katsayılar toplamı [Q(1) – Q(–1)] ÷ 2 ifadesidir.\n5) Q(1) – Q(–1) = [P(1) + P(–1)] ÷ 2 – [P(1) – P(–1)] ÷ 2 = P(–1) = 6 olur.\n6) Sonuç: [Q(1) – Q(–1)] ÷ 2 = 6 ÷ 2 = 3 bulunur."
+  },
+  {
+    "id": "mat_21_3d_023",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Zor",
+    "soru": "P(x + 2) polinomunun P(x – 1) ile bölümünden kalan 2'dir. P(x) polinomunun x – 4 ile bölümünden kalan 7'dir. Buna göre, P(x) polinomunun x – 7 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 6",
+      "C) 7",
+      "D) 8",
+      "E) 9"
+    ],
+    "cevap": "E) 9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x + 2) ile P(x – 1) polinomlarının dereceleri ve başkatsayıları aynıdır. Bu nedenle P(x + 2) polinomu P(x – 1) ile bölündüğünde bölüm kesinlikle 1 olur.\n2) Bölme özdeşliğini yazarsak: P(x + 2) = 1 · P(x – 1) + 2.\n3) P(x) polinomunun x – 4 ile bölümünden kalan 7 olduğundan P(4) = 7'dir. Bizden x – 7 ile bölümünden kalan yani P(7) istenmektedir.\n4) Özdeşlikte x = 5 yazarsak: P(5 + 2) = P(5 – 1) + 2 → P(7) = P(4) + 2.\n5) P(7) = 7 + 2 = 9 bulunur."
+  },
+  {
+    "id": "mat_21_3d_024",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) bir polinom olmak üzere, P(x⁵) = 2 · x¹⁵ + (a – 4)x¹² + x¹⁰ – (a – b)x⁴ + c olarak veriliyor. P(x) polinomunun x + 1 ile bölümünden kalan 7 olduğuna göre, P(a + b – 6) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 23",
+      "B) 24",
+      "C) 26",
+      "D) 28",
+      "E) 30"
+    ],
+    "cevap": "D) 28",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) bir polinom olduğundan P(x⁵) ifadesinde yalnızca x'in üssü 5'in katı olan terimler bulunabilir. Üssü 5'in katı olmayan terimlerin katsayıları 0 olmalıdır.\n2) x¹² teriminin katsayısı: a – 4 = 0 → a = 4.\n3) x⁴ teriminin katsayısı: –(a – b) = 0 → b = a = 4.\n4) Kalan terimlerle P(x⁵) = 2 · (x⁵)³ + (x⁵)² + c olduğundan P(x) = 2x³ + x² + c olur.\n5) P(x) polinomunun x + 1 ile bölümünden kalan 7 ise P(–1) = 7'dir: 2(–1)³ + (–1)² + c = –2 + 1 + c = 7 → c = 8.\n6) Böylece P(x) = 2x³ + x² + 8 olur. İstenen değer P(a + b – 6) = P(4 + 4 – 6) = P(2) = 2 · 2³ + 2² + 8 = 16 + 4 + 8 = 28'dir."
+  },
+  {
+    "id": "mat_21_3d_025",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) = (√x)ⁿ + 3x^((n + 120)/n) – x^(n – 7) + 1 ifadesi bir polinom olduğuna göre, n kaç farklı değer alabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 8",
+      "B) 9",
+      "C) 10",
+      "D) 11",
+      "E) 12"
+    ],
+    "cevap": "B) 9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) ifadesinin bir polinom olması için x'in bütün üsleri doğal sayı (0, 1, 2, ...) olmalıdır.\n2) (√x)ⁿ = x^(n/2) olduğundan n/2 doğal sayı yani n çift bir tam sayı olmalıdır.\n3) n – 7 ≥ 0 olması gerektiğinden n ≥ 7 koşulu sağlanmalıdır.\n4) (n + 120)/n = 1 + 120/n ifadesinin doğal sayı olması için n, 120'nin pozitif bir böleni olmalıdır.\n5) 120'nin pozitif bölenleri: 1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 24, 30, 40, 60, 120.\n6) Bu bölenlerden çift ve ≥ 7 olanlar: 8, 10, 12, 20, 24, 30, 40, 60, 120 olmak üzere toplam 9 tanedir."
+  },
+  {
+    "id": "mat_21_3d_026",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) beşinci dereceden bir polinomdur.\n• P(2) = P(1) = P(–1) = P(–2) = P(4) = 0\n• P³(x) polinomunun başkatsayısı 125'tir.\nBuna göre, P(x) polinomunun x – 3 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) –120",
+      "B) –150",
+      "C) –180",
+      "D) –200",
+      "E) –240"
+    ],
+    "cevap": "D) –200",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) 5. dereceden bir polinom ve 5 farklı kökü 2, 1, –1, –2, 4 olduğuna göre başkatsayısı a olmak üzere:\n   P(x) = a · (x – 2)(x – 1)(x + 1)(x + 2)(x – 4) biçimindedir.\n2) P³(x) polinomunun başkatsayısı a³ = 125 olduğundan a = 5 bulunur.\n3) x – 3 ile bölümünden kalan P(3) değeridir.\n4) P(3) = 5 · (3 – 2)(3 – 1)(3 + 1)(3 + 2)(3 – 4) = 5 · 1 · 2 · 4 · 5 · (–1) = –200 elde edilir."
+  },
+  {
+    "id": "mat_21_3d_027",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "(x - 1) · P(x) = x² + 3x - 4 olduğuna göre, P(x) polinomunun katsayılar toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5",
+      "E) 6"
+    ],
+    "cevap": "D) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir P(x) polinomunun katsayılar toplamını bulmak için x yerine 1 yazılır, yani P(1) değeri aranır.\n2) Verilen eşitlikte sağ tarafı çarpanlarına ayıralım: x² + 3x - 4 = (x - 1) · (x + 4).\n3) Eşitlik (x - 1) · P(x) = (x - 1) · (x + 4) hâline gelir. Her iki taraftaki (x - 1) çarpanlarını sadeleştirirsek P(x) = x + 4 bulunur.\n4) Katsayılar toplamı için x = 1 yazarsak P(1) = 1 + 4 = 5 olur."
+  },
+  {
+    "id": "mat_21_3d_028",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "der(P(x)) = 7 ve der(Q(x)) = 6 olmak üzere, P(x) polinomunun Q(x) polinomuna bölümünden elde edilen bölüm H(x) polinomudur.\n• H(x) polinomunun x - 1 ile bölümünden kalan 7'dir.\n• H(x - 1) polinomunun x - 3 ile bölümünden kalan 10'dur.\nBuna göre, H(3) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 13",
+      "C) 14",
+      "D) 15",
+      "E) 16"
+    ],
+    "cevap": "B) 13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bölme işleminde bölüm polinomunun derecesi, bölünen ile bölenin dereceleri farkına eşittir: der(H(x)) = der(P(x)) - der(Q(x)) = 7 - 6 = 1.\n2) Birinci dereceden olduğu için H(x) = ax + b şeklinde yazılabilir.\n3) İlk koşuldan: x - 1 = 0 ⇒ x = 1 için H(1) = 7 olur, yani a + b = 7.\n4) İkinci koşuldan: x - 3 = 0 ⇒ x = 3 için H(3 - 1) = H(2) = 10 olur, yani 2a + b = 10.\n5) İkinci denklemden birinci denklemi çıkarırsak a = 3 ve buradan b = 4 bulunur. Böylece H(x) = 3x + 4 elde edilir.\n6) H(3) = 3 · 3 + 4 = 13 olur."
+  },
+  {
+    "id": "mat_21_3d_029",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x + 1) = x⁴ - 3ax² + 4ax + 3 olmak üzere, P(x) polinomunun çarpanlarından biri x - 2 olduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -7",
+      "B) -6",
+      "C) -5",
+      "D) -4",
+      "E) -3"
+    ],
+    "cevap": "D) -4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) polinomunun çarpanlarından biri x - 2 ise P(x), x - 2 ile tam bölünür; dolayısıyla P(2) = 0 olur.\n2) Verilen P(x + 1) ifadesinde parantez içini 2 yapmak için x + 1 = 2 ⇒ x = 1 yazmalıyız.\n3) x = 1 için: P(2) = 1⁴ - 3a · 1² + 4a · 1 + 3 = 1 - 3a + 4a + 3 = a + 4.\n4) P(2) = 0 olduğundan a + 4 = 0 ⇒ a = -4 bulunur."
+  },
+  {
+    "id": "mat_21_3d_030",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x + P(x - 2)) = 2x³ + 4 olmak üzere, P(x) polinomunun sabit terimi 2'dir. Buna göre, P(x) polinomunun x - 4 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 18",
+      "B) 19",
+      "C) 20",
+      "D) 21",
+      "E) 22"
+    ],
+    "cevap": "C) 20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) polinomunun sabit terimi 2 olduğuna göre P(0) = 2'dir.\n2) P(x) polinomunun x - 4 ile bölümünden kalan P(4) değerine eşittir.\n3) Verilen eşitlikte P(0) bilgisini kullanabilmek için x - 2 = 0 ⇒ x = 2 yazalım.\n4) x = 2 için eşitlik: P(2 + P(0)) = 2 · 2³ + 4 hâline gelir.\n5) P(0) = 2 olduğu için P(2 + 2) = 2 · 8 + 4 ⇒ P(4) = 20 bulunur."
+  },
+  {
+    "id": "mat_21_3d_031",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x) = (2x² + ax + b) / (3x² + 6x + a + 5) ifadesi sabit polinom olduğuna göre, b kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5",
+      "E) 6"
+    ],
+    "cevap": "E) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kesirli bir polinom ifadesinin sabit polinom olabilmesi için pay ve paydadaki aynı dereceli terimlerin katsayıları oranı birbirine eşit olmalıdır.\n2) Katsayı oranlarını eşitleyelim: 2 / 3 = a / 6 = b / (a + 5).\n3) İlk iki orandan 2 / 3 = a / 6 ⇒ 3a = 12 ⇒ a = 4 bulunur.\n4) a = 4 değerini son oranda yerine yazarsak 2 / 3 = b / (4 + 5) = b / 9 olur.\n5) Buradan 3b = 18 ⇒ b = 6 elde edilir."
+  },
+  {
+    "id": "mat_21_3d_032",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x) ve Q(x) birer polinom olmak üzere, (x - 2) · P(x) = Q(x + 1) - x³ + x² olduğuna göre, Q(3) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen eşitlikte P(x) polinomunu yok etmek ve aynı zamanda Q(3) değerini elde etmek için x = 2 yazalım.\n2) x = 2 için: (2 - 2) · P(2) = Q(2 + 1) - 2³ + 2².\n3) Sol taraf 0 olur: 0 = Q(3) - 8 + 4 ⇒ 0 = Q(3) - 4.\n4) Buradan Q(3) = 4 bulunur."
+  },
+  {
+    "id": "mat_21_3d_033",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) polinomunun (x - 1) · (x - 2) · (x - 3) ile bölümünden kalan (x + 1) · (x + 2) dir. Buna göre, P(x - 1) polinomunun x - 4 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 12",
+      "C) 15",
+      "D) 18",
+      "E) 20"
+    ],
+    "cevap": "E) 20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x - 1) polinomunun x - 4 ile bölümünden kalanı bulmak için x - 4 = 0 ⇒ x = 4 yazılır; yani P(4 - 1) = P(3) aranmaktadır.\n2) Bölme algoritmasını yazalım: P(x) = (x - 1) · (x - 2) · (x - 3) · B(x) + (x + 1) · (x + 2).\n3) Bu eşitlikte x = 3 yazarsak ilk terim sıfırlanır: P(3) = 0 + (3 + 1) · (3 + 2).\n4) Buradan P(3) = 4 · 5 = 20 bulunur."
+  },
+  {
+    "id": "mat_21_3d_034",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) polinomunun x² - 4x + 4 ile bölümünde, bölüm Q(x), kalan 2x - 3'tür. Buna göre, P(x) polinomunun x - 2 ile bölündüğünde elde edilen bölüm aşağıdakilerden hangisi olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) xQ(x) - 2",
+      "B) (x + 2)Q(x) + 2",
+      "C) xQ(x) + 2",
+      "D) (x - 2)Q(x)",
+      "E) (x - 2)Q(x) + 2"
+    ],
+    "cevap": "E) (x - 2)Q(x) + 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x² - 4x + 4 = (x - 2)² olduğundan bölme özdeşliğini P(x) = (x - 2)² · Q(x) + 2x - 3 olarak yazabiliriz.\n2) Kalan olan 2x - 3 ifadesini (x - 2) cinsinden düzenleyelim: 2x - 3 = 2(x - 2) + 1.\n3) Bunu P(x) ifadesinde yerine yazıp (x - 2) parantezine alalım: P(x) = (x - 2) · [(x - 2)Q(x) + 2] + 1.\n4) P(x)'in x - 2 ile bölümünden kalan 1, bölüm ise (x - 2)Q(x) + 2 olarak bulunur."
+  },
+  {
+    "id": "mat_21_3d_035",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x - 3) - P(x - 5) = x⁴ - 4x³ + 4x + 4 olduğuna göre, P(x) polinomunun tek dereceli katsayılarının toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 15",
+      "B) 12",
+      "C) 10",
+      "D) 8",
+      "E) 6"
+    ],
+    "cevap": "C) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir P(x) polinomunun tek dereceli terimlerinin katsayıları toplamı [P(1) - P(-1)] ÷ 2 formülü ile bulunur.\n2) Verilen eşitlikte x - 3 = 1 ve x - 5 = -1 olacak şekilde x = 4 değerini seçebiliriz.\n3) x = 4 yazarsak: P(4 - 3) - P(4 - 5) = 4⁴ - 4 · 4³ + 4 · 4 + 4.\n4) Sağ tarafta 4⁴ - 4⁴ = 0 sadeleşir ve P(1) - P(-1) = 16 + 4 = 20 bulunur.\n5) Tek dereceli katsayıların toplamı 20 ÷ 2 = 10 olur."
+  },
+  {
+    "id": "mat_21_3d_036",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Zor",
+    "soru": "P(x) bir polinom olmak üzere, P(x) · P(-x) · P(2x) = -128x³ olduğuna göre, P(x - 2) polinomunun x - 3 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 4",
+      "C) 6",
+      "D) 8",
+      "E) 12"
+    ],
+    "cevap": "B) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) polinomunun derecesine d dersek P(-x) ve P(2x) polinomlarının dereceleri de d olur. Çarpımın derecesi 3d = 3 olduğundan d = 1 bulunur.\n2) Yani P(x) = ax + b şeklinde birinci dereceden bir polinomdur.\n3) Verilen eşitlikte x = 0 yazarsak P(0)³ = 0 ⇒ P(0) = 0 ⇒ b = 0 olur. O hâlde P(x) = ax'tir.\n4) Yerine yazarsak: (ax) · (-ax) · (2ax) = -2a³x³ = -128x³.\n5) Buradan -2a³ = -128 ⇒ a³ = 64 ⇒ a = 4 ve P(x) = 4x elde edilir.\n6) P(x - 2) polinomunun x - 3 ile bölümünden kalan için x = 3 yazılır: P(3 - 2) = P(1) = 4 · 1 = 4."
+  },
+  {
+    "id": "mat_21_3d_037",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) = x² - 2x + 3\nQ(x) = x² + 1\npolinomları veriliyor.\nP(x) · Q(x) + [ax⁴ + bx³ + cx² + dx]\npolinomu sabit polinom olduğuna göre, a + b + c · d ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -8",
+      "B) -7",
+      "C) -6",
+      "D) -5",
+      "E) -4"
+    ],
+    "cevap": "B) -7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce P(x) · Q(x) çarpımını hesaplayalım: (x² - 2x + 3) · (x² + 1) = x⁴ + x² - 2x³ - 2x + 3x² + 3 = x⁴ - 2x³ + 4x² - 2x + 3.\n2) Bu ifadeye ax⁴ + bx³ + cx² + dx eklendiğinde sonuç sabit polinom oluyorsa x⁴, x³, x² ve x terimlerinin katsayıları 0 olmalıdır.\n3) Katsayıları sıfırlayalım:\n   a + 1 = 0 ⇒ a = -1\n   b - 2 = 0 ⇒ b = 2\n   c + 4 = 0 ⇒ c = -4\n   d - 2 = 0 ⇒ d = 2\n4) İstenen ifade: a + b + c · d = -1 + 2 + (-4) · 2 = 1 - 8 = -7 bulunur."
+  },
+  {
+    "id": "mat_21_3d_038",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "P(x) polinomunun x - a ile bölümünden kalan P(a) dır.\nb bir gerçek sayı olmak üzere, P(x) polinomunda P(b) = 0 eşitliğini sağlayan b değerine P(x) polinomunun sıfırı denir.\nİkinci dereceden P(x + 1) polinomunun x - 3 ile bölümünden kalan 12'dir.\n-2 ve 3 sayıları P(x) polinomunun sıfırları olduğuna göre, P(2) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -12",
+      "B) -8",
+      "C) -6",
+      "D) 6",
+      "E) 8"
+    ],
+    "cevap": "B) -8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) ikinci dereceden bir polinomdur ve sıfırları -2 ile 3 olduğundan P(x) = a · (x + 2) · (x - 3) şeklinde yazılabilir.\n2) P(x + 1) polinomunun x - 3 ile bölümünden kalan P(3 + 1) = P(4) = 12'dir.\n3) P(4) = a · (4 + 2) · (4 - 3) = 6a = 12 ⇒ a = 2 bulunur.\n4) Böylece P(x) = 2 · (x + 2) · (x - 3) olur.\n5) P(2) = 2 · (2 + 2) · (2 - 3) = 2 · 4 · (-1) = -8 olarak hesaplanır."
+  },
+  {
+    "id": "mat_21_3d_039",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Zor",
+    "soru": "n bir pozitif tam sayı olmak üzere, P(x) = (2x²ⁿ⁻⁶ + 2)ⁿ⁻⁴ ifadesi sabit polinomdur. Buna göre, P(3)'ün alabileceği değerlerin toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5/4",
+      "B) 4/3",
+      "C) 1",
+      "D) 1/4",
+      "E) 1/6"
+    ],
+    "cevap": "A) 5/4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İfadenin bir polinom olması için x'in kuvveti doğal sayı (2n - 6 ≥ 0 ⇒ n ≥ 3) veya dıştaki üs 0 olmalıdır.\n2) Sabit polinom olması için iki durum vardır:\n   • 1. Durum: Dıştaki üs sıfır olursa (n - 4 = 0 ⇒ n = 4), taban sıfırdan farklı olduğundan P(x) = (2x² + 2)⁰ = 1 sabit polinomu oluşur. Buradan P(3) = 1.\n   • 2. Durum: x'in kuvveti sıfır olursa (2n - 6 = 0 ⇒ n = 3), P(x) = (2x⁰ + 2)³⁻⁴ = 4⁻¹ = 1/4 sabit polinomu oluşur. Buradan P(3) = 1/4.\n3) n = 1 veya n = 2 değerlerinde x'in üssü negatif olur ve parantez üssü sıfır olmadığı için ifade polinom belirtmez.\n4) P(3)'ün alabileceği değerler toplamı: 1 + 1/4 = 5/4 olur."
+  },
+  {
+    "id": "mat_21_3d_040",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "• P(x - 7) polinomunun x - 5 ile bölümünden kalan, x - 13 ile bölümünden kalana eşittir.\n• P(-2) · P(6) = 4 · P(-2) - 4\nBuna göre, P(x + 5) polinomunun katsayıları toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x - 7) polinomunun x - 5 ile bölümünden kalan için x = 5 yazılır: P(5 - 7) = P(-2).\n2) Aynı polinomun x - 13 ile bölümünden kalan için x = 13 yazılır: P(13 - 7) = P(6).\n3) İlk bilgiden P(-2) = P(6) eşitliği elde edilir.\n4) İkinci denklemde P(6) yerine P(-2) yazarsak: [P(-2)]² = 4 · P(-2) - 4 ⇒ [P(-2)]² - 4 · P(-2) + 4 = 0 ⇒ [P(-2) - 2]² = 0.\n5) Buradan P(-2) = 2 ve dolayısıyla P(6) = 2 bulunur.\n6) P(x + 5) polinomunun katsayıları toplamı için x = 1 yazılır: P(1 + 5) = P(6) = 2 olur."
+  },
+  {
+    "id": "mat_21_3d_041",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen polinomlardan hangisi x - 3 ile tam bölünemez?",
+    "gorsel": null,
+    "siklar": [
+      "A) P(x) = x² - 3x",
+      "B) P(x) = x² - 4x + 3",
+      "C) P(x) = x³ - 2x² - 9",
+      "D) P(x) = (x - 1)⁴ - 16",
+      "E) P(x) = x³ - 3x² + x"
+    ],
+    "cevap": "E) P(x) = x³ - 3x² + x",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir P(x) polinomunun x - 3 ile tam bölünebilmesi için x - 3 = 0 ⇒ x = 3 yazılınca P(3) = 0 olmalıdır.\n2) Şıkları tek tek inceleyelim:\n   • A) P(3) = 3² - 3·3 = 9 - 9 = 0 (tam bölünür).\n   • B) P(3) = 3² - 4·3 + 3 = 9 - 12 + 3 = 0 (tam bölünür).\n   • C) P(3) = 3³ - 2·3² - 9 = 27 - 18 - 9 = 0 (tam bölünür).\n   • D) P(3) = (3 - 1)⁴ - 16 = 2⁴ - 16 = 16 - 16 = 0 (tam bölünür).\n   • E) P(3) = 3³ - 3·3² + 3 = 27 - 27 + 3 = 3 ≠ 0.\n3) P(3) ≠ 0 olduğu için E şıkkındaki polinom x - 3 ile tam bölünemez."
+  },
+  {
+    "id": "mat_21_3d_042",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P³(x) polinomunun x - 1 ile bölümünden kalan 8'dir.\nBuna göre,\nx² · P(x - 1)\npolinomunun x - 2 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 8",
+      "C) 16",
+      "D) 32",
+      "E) 64"
+    ],
+    "cevap": "B) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P³(x) polinomunun x - 1 ile bölümünden kalan 8 olduğuna göre x = 1 yazarsak:\n   P³(1) = 8 ⇒ P(1) = 2 bulunur.\n2) x² · P(x - 1) polinomunun x - 2 ile bölümünden kalanı bulmak için x = 2 yazarız:\n   2² · P(2 - 1) = 4 · P(1).\n3) P(1) = 2 değerini yerine koyarsak:\n   4 · 2 = 8 elde edilir."
+  },
+  {
+    "id": "mat_21_3d_043",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x) polinomunun x - 1 ile bölümünden kalan 2, Q(x - 2) polinomunun x - 3 ile bölümünden kalan 4'tür.\nQ(2x - 1) / P(x) = x + m - 2\nolduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) polinomunun x - 1 ile bölümünden kalan 2 ise x = 1 için P(1) = 2'dir.\n2) Q(x - 2) polinomunun x - 3 ile bölümünden kalan 4 ise x = 3 için Q(3 - 2) = Q(1) = 4'tür.\n3) Verilen Q(2x - 1) / P(x) = x + m - 2 eşitliğinde x = 1 yazalım:\n   Q(2·1 - 1) / P(1) = 1 + m - 2\n   Q(1) / P(1) = m - 1.\n4) Bulduğumuz değerleri yerine yazalım:\n   4 / 2 = m - 1 ⇒ 2 = m - 1 ⇒ m = 3 bulunur."
+  },
+  {
+    "id": "mat_21_3d_044",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x) = 2x - 3\nolduğuna göre,\nP(m - 1) + P(m + 1) = 14\ndenklemini sağlayan m değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3",
+      "B) 4",
+      "C) 5",
+      "D) 6",
+      "E) 7"
+    ],
+    "cevap": "C) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) = 2x - 3 kuralında x yerine m - 1 ve m + 1 yazalım:\n   P(m - 1) = 2(m - 1) - 3 = 2m - 5\n   P(m + 1) = 2(m + 1) - 3 = 2m - 1.\n2) Verilen toplam denklemine yerleştirelim:\n   (2m - 5) + (2m - 1) = 14\n   4m - 6 = 14.\n3) Denklemi çözelim:\n   4m = 20 ⇒ m = 5 bulunur."
+  },
+  {
+    "id": "mat_21_3d_045",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x + 4) = x² + 4x + a\nQ(x + 2) = x² + 4\nP(x + 2) = Q(x + 2)\nolduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 7",
+      "C) 8",
+      "D) 9",
+      "E) 10"
+    ],
+    "cevap": "C) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x + 4) = x² + 4x + a eşitliğinde x yerine x - 2 yazarak P(x + 2) polinomunu elde edelim:\n   P((x - 2) + 4) = (x - 2)² + 4(x - 2) + a\n   P(x + 2) = x² - 4x + 4 + 4x - 8 + a = x² + a - 4.\n2) Soruda P(x + 2) = Q(x + 2) = x² + 4 verildiği için iki ifadeyi eşitleyelim:\n   x² + a - 4 = x² + 4.\n3) Sabit terimleri eşitlersek:\n   a - 4 = 4 ⇒ a = 8 bulunur."
+  },
+  {
+    "id": "mat_21_3d_046",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "I. P(x) polinomunun derecesi 2 ise P(x² + 3) polinomunun derecesi 4'tür.\nII. P(x³) polinomunun P(2x) polinomuna bölümünden elde edilen bölümün derecesi 2'dir.\nIII. der(P(2x + 3)) = 4 ise der(P(x)) = 2'dir.\nifadelerinden hangileri daima doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. ifade: der(P(x)) = 2 ise P(x² + 3) polinomunda en büyük dereceli terim (x²)² = x⁴ olacağından der(P(x² + 3)) = 2·2 = 4 olur. Daima doğrudur.\n2) II. ifade: der(P(x)) = n olsun. Bu durumda der(P(x³)) = 3n ve der(P(2x)) = n olur. Bölümün derecesi 3n - n = 2n'dir. Ancak n'nin 1 olduğu bilinmediğinden (örneğin n = 2 ise bölümün derecesi 4 olur) daima 2'dir diyemeyiz. Yanlıştır.\n3) III. ifade: Doğrusal iç dönüşüm dereceyi değiştirmez, yani der(P(2x + 3)) = der(P(x)) = 4 olur; 2 değildir. Yanlıştır.\n4) Dolayısıyla yalnız I daima doğrudur."
+  },
+  {
+    "id": "mat_21_3d_047",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) = x(x - 8) polinomu veriliyor.\nBuna göre,\nP(x² + 3x) + 16\npolinomunun çarpanlarından biri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) x + 1",
+      "B) x - 2",
+      "C) 1 - x",
+      "D) (x - 4)²",
+      "E) (x - 3)²"
+    ],
+    "cevap": "C) 1 - x",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) = x(x - 8) polinomunda x yerine x² + 3x yazalım:\n   P(x² + 3x) + 16 = (x² + 3x)(x² + 3x - 8) + 16.\n2) İşlemi kolaylaştırmak için u = x² + 3x diyelim:\n   u(u - 8) + 16 = u² - 8u + 16 = (u - 4)².\n3) u yerine tekrar x² + 3x yazıp çarpanlara ayıralım:\n   (x² + 3x - 4)² = [(x + 4)(x - 1)]² = (x + 4)² · (x - 1)².\n4) (x - 1)² = (1 - x)² olduğundan, 1 - x ifadesi bu polinomun bir çarpanıdır."
+  },
+  {
+    "id": "mat_21_3d_048",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x) bir polinom olmak üzere, P(m) = 0 eşitliğini sağlayan m sayısına bu polinomun bir kökü denir.\nİkinci dereceden P(x) polinomunun kökleri -2 ve 3'tür.\nR(x) = P(x + 2)\nolduğuna göre,\nI. -4\nII. 0\nIII. 1\nsayılarından hangileri R(x) polinomunun köküdür?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) polinomunun kökleri -2 ve 3 olduğuna göre P(-2) = 0 ve P(3) = 0'dır.\n2) R(x) = P(x + 2) polinomunun köklerini bulmak için R(x) = 0 denklemini çözeriz:\n   P(x + 2) = 0.\n3) P'nin içindeki değer -2 veya 3 olmalıdır:\n   • x + 2 = -2 ⇒ x = -4\n   • x + 2 = 3 ⇒ x = 1.\n4) Böylece R(x) polinomunun kökleri -4 ve 1 olduğundan I ve III doğrudur."
+  },
+  {
+    "id": "mat_21_3d_049",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "İkinci dereceden bir P(x) polinomu ile ilgili aşağıdakiler bilinmektedir.\n• x - 1 ile bölümünden kalan ile x + 2 ile bölümünden kalan birbirine eşittir.\n• Sabit terimi başkatsayısının 2 katıdır.\nBuna göre, P(4) / P(2) oranı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 11/4",
+      "B) 3",
+      "C) 13/4",
+      "D) 15/4",
+      "E) 4"
+    ],
+    "cevap": "A) 11/4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci dereceden polinomu P(x) = ax² + bx + c (a ≠ 0) şeklinde yazalım.\n2) Sabit terim c, başkatsayı a'nın 2 katı olduğundan c = 2a'dır.\n3) x - 1 ve x + 2 ile bölümünden kalanlar eşitse P(1) = P(-2) olur:\n   a(1)² + b(1) + c = a(-2)² + b(-2) + c\n   a + b + c = 4a - 2b + c ⇒ 3b = 3a ⇒ b = a.\n4) Polinom P(x) = ax² + ax + 2a = a(x² + x + 2) olur.\n5) P(4) = a(16 + 4 + 2) = 22a ve P(2) = a(4 + 2 + 2) = 8a bulunur.\n6) Oran: P(4) / P(2) = 22a / 8a = 11/4 olur."
+  },
+  {
+    "id": "mat_21_3d_050",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) polinomunun x - n ile bölümünden kalan P(n) dir.\nP(x) = \"x³ - 1 polinomunun x - 1 ile bölümünden elde edilen bölüm\"\nolarak tanımlanıyor.\nBuna göre, P(P(x)) polinomunun x - 1 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 11",
+      "C) 13",
+      "D) 15",
+      "E) 17"
+    ],
+    "cevap": "C) 13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Küp farkı özdeşliğinden x³ - 1 = (x - 1)(x² + x + 1) yazılır.\n2) Bu durumda x³ - 1 polinomunun x - 1 ile bölümünden elde edilen bölüm P(x) = x² + x + 1'dir.\n3) P(P(x)) polinomunun x - 1 ile bölümünden kalanı bulmak için x = 1 yazarız; aranan değer P(P(1))'dir.\n4) Önce P(1) = 1² + 1 + 1 = 3 bulunur.\n5) Ardından P(P(1)) = P(3) = 3² + 3 + 1 = 9 + 3 + 1 = 13 elde edilir."
+  },
+  {
+    "id": "mat_21_3d_051",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) bir polinom ve a > 0 olmak üzere\n• P(x) + (x - a) · P(x + 3) = x² + 3x - 13\n• P(x + 1) polinomunun x - a + 1 ile bölümünden kalan a + 2'dir.\nBuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İkinci bilgide x - a + 1 = 0 ⇒ x = a - 1 değerini P(x + 1) polinomunda yerine yazarsak:\n   P((a - 1) + 1) = P(a) = a + 2 olur.\n2) İlk denklemde x yerine a yazarak (x - a) çarpanını sıfırlayalım:\n   P(a) + (a - a) · P(a + 3) = a² + 3a - 13\n   P(a) = a² + 3a - 13.\n3) P(a) = a + 2 eşitliğini kullanalım:\n   a + 2 = a² + 3a - 13\n   a² + 2a - 15 = 0 ⇒ (a + 5)(a - 3) = 0.\n4) a > 0 verildiği için a = 3 bulunur."
+  },
+  {
+    "id": "mat_21_3d_052",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "Derecesi 4 olan P(x) polinomu, x³ - 16x ve x³ + 5x² + 4x polinomları ile tam bölünmektedir.\nP(3) = 84\nolduğuna göre, P(-2) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 32",
+      "B) 30",
+      "C) 28",
+      "D) 26",
+      "E) 24"
+    ],
+    "cevap": "E) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bölen polinomları çarpanlarına ayıralım:\n   • x³ - 16x = x(x² - 16) = x(x - 4)(x + 4)\n   • x³ + 5x² + 4x = x(x² + 5x + 4) = x(x + 1)(x + 4).\n2) P(x) her ikisine de tam bölündüğünden ortak katları olan x(x - 4)(x + 4)(x + 1) polinomuna tam bölünür. Bu çarpım 4. dereceden ve P(x) de 4. dereceden olduğu için:\n   P(x) = a · x(x - 4)(x + 4)(x + 1).\n3) P(3) = 84 bilgisinden başkatsayı a'yı bulalım:\n   a · 3 · (3 - 4) · (3 + 4) · (3 + 1) = 84\n   a · 3 · (-1) · 7 · 4 = 84 ⇒ -84a = 84 ⇒ a = -1.\n4) P(-2) değerini hesaplayalım:\n   P(-2) = -1 · (-2) · (-2 - 4) · (-2 + 4) · (-2 + 1) = 2 · (-6) · 2 · (-1) = 24."
+  },
+  {
+    "id": "mat_21_3d_053",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) üçüncü dereceden başkatsayısı 2 olan bir polinomdur.\nP(4) = 10\nP(2) = 10\nP(1) = 10\nolduğuna göre, P(3) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 8",
+      "B) 7",
+      "C) 6",
+      "D) 5",
+      "E) 4"
+    ],
+    "cevap": "C) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(4) = P(2) = P(1) = 10 olduğundan P(x) - 10 polinomunun kökleri 4, 2 ve 1'dir.\n2) P(x) üçüncü dereceden ve başkatsayısı 2 olduğundan polinomu şöyle yazabiliriz:\n   P(x) = 2(x - 4)(x - 2)(x - 1) + 10.\n3) x = 3 yazarak P(3) değerini bulalım:\n   P(3) = 2(3 - 4)(3 - 2)(3 - 1) + 10 = 2 · (-1) · 1 · 2 + 10 = -4 + 10 = 6."
+  },
+  {
+    "id": "mat_21_3d_054",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Zor",
+    "soru": "Başkatsayısı -3 olan dördüncü dereceden P(x) polinomunun x² - 2x - 3 ile bölümünden kalan x + 2 dir.\nP(x) polinomunun sabit terimi -7, katsayılar toplamı -5 olduğuna göre, x - 2 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 19",
+      "B) 16",
+      "C) 10",
+      "D) 8",
+      "E) 6"
+    ],
+    "cevap": "A) 19",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) dördüncü dereceden ve başkatsayısı -3 olduğundan, x² - 2x - 3 ile bölümünde bölüm ikinci dereceden ve başkatsayısı -3 olan Q(x) = -3x² + ax + b polinomu olur:\n   P(x) = (x² - 2x - 3)(-3x² + ax + b) + x + 2.\n2) Sabit terim P(0) = -7 bilgisini kullanalım:\n   (-3) · b + 2 = -7 ⇒ -3b = -9 ⇒ b = 3.\n3) Katsayılar toplamı P(1) = -5 bilgisini kullanalım:\n   (1 - 2 - 3)(-3 + a + 3) + 1 + 2 = -5\n   (-4) · a + 3 = -5 ⇒ -4a = -8 ⇒ a = 2.\n4) Böylece Q(x) = -3x² + 2x + 3 elde edilir. x - 2 ile bölümünden kalan P(2)'dir:\n   P(2) = (2² - 2·2 - 3)(-3·2² + 2·2 + 3) + 2 + 2\n   P(2) = (-3)(-12 + 4 + 3) + 4 = (-3)(-5) + 4 = 15 + 4 = 19."
+  },
+  {
+    "id": "mat_21_3d_055",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Zor",
+    "soru": "P(x) bir polinom olmak üzere,\nP(x + 1) · P(x) = P(2x) + 20\nolduğuna göre, P(10) aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "E) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) polinomunun derecesi n olsun. Eşitliğin sol tarafındaki P(x + 1) · P(x) çarpımının derecesi n + n = 2n, sağ tarafındaki P(2x) + 20 ifadesinin derecesi ise n olur.\n2) İki tarafın derecesi eşit olmalı, yani 2n = n ⇒ n = 0 olmalıdır. Bu da P(x)'in sabit bir polinom olduğunu gösterir.\n3) P(x) = c (sabit) alınırsa denklem:\n   c · c = c + 20 ⇒ c² - c - 20 = 0.\n4) Çarpanlara ayıralım:\n   (c - 5)(c + 4) = 0 ⇒ c = 5 veya c = -4.\n5) Sabit polinom olduğundan P(10) = c değeri 5 veya -4 olabilir. Şıklarda 5 mevcuttur."
+  },
+  {
+    "id": "mat_21_3d_056",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(4x - 2) = 12x + 5 olduğuna göre, P(x) polinomu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3x - 1",
+      "B) 2x + 5",
+      "C) x + 6",
+      "D) 3x + 11",
+      "E) 3x + 4"
+    ],
+    "cevap": "D) 3x + 11",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) polinomunu bulmak için parantez içindeki 4x - 2 ifadesinin yerine x yazabilmek amacıyla değişken değiştirme yapalım: 4t - 2 = x olsun.\n2) Buradan t'yi çekersek 4t = x + 2 ve t = (x + 2) / 4 olur.\n3) Verilen eşitlikte x yerine (x + 2) / 4 yazalım: P(x) = 12 · ((x + 2) / 4) + 5.\n4) Sadeleştirirsek P(x) = 3 · (x + 2) + 5 = 3x + 6 + 5 = 3x + 11 bulunur."
+  },
+  {
+    "id": "mat_21_3d_057",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x) = (a - 2)√x + (a - 3)x + a ifadesi polinom olduğuna göre, P(3) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -1",
+      "B) 0",
+      "C) 1",
+      "D) 2",
+      "E) 3"
+    ],
+    "cevap": "A) -1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir ifadenin polinom olabilmesi için x değişkeninin tüm kuvvetlerinin doğal sayı (0, 1, 2, ...) olması gerekir.\n2) √x = x^(1/2) olduğundan kuvveti doğal sayı değildir. Bu terimin yok olması için katsayısı sıfır olmalıdır: a - 2 = 0 ⇒ a = 2.\n3) a = 2 değerini polinomda yerine yazarsak P(x) = 0·√x + (2 - 3)x + 2 = -x + 2 elde edilir.\n4) P(3) değerini bulmak için x = 3 yazarız: P(3) = -3 + 2 = -1 olur."
+  },
+  {
+    "id": "mat_21_3d_058",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(2ˣ + 1) = 8ˣ - 2ˣ olduğuna göre, P(4) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 24",
+      "B) 21",
+      "C) 18",
+      "D) 16",
+      "E) 12"
+    ],
+    "cevap": "A) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(4) değerini bulmak için parantez içindeki 2ˣ + 1 ifadesini 4'e eşitleriz: 2ˣ + 1 = 4 ⇒ 2ˣ = 3.\n2) Eşitliğin sağ tarafını 2ˣ cinsinden yazalım: 8ˣ = (2³)ˣ = (2ˣ)³.\n3) 2ˣ = 3 değerini sağ tarafta yerine koyarsak P(4) = 3³ - 3 = 27 - 3 = 24 bulunur."
+  },
+  {
+    "id": "mat_21_3d_059",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "(x³ - 2x + a) / (x - 2) ifadesi bir polinom olduğuna göre, a kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -4",
+      "B) -2",
+      "C) 0",
+      "D) 2",
+      "E) 4"
+    ],
+    "cevap": "A) -4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kesirli ifadenin bir polinom belirtebilmesi için paydaki x³ - 2x + a polinomunun paydadaki (x - 2) ifadesine tam bölünmesi gerekir.\n2) Tam bölünme koşuluna göre x - 2 = 0 ⇒ x = 2 değeri payı sıfır yapmalıdır.\n3) Payda x = 2 yazarsak: 2³ - 2·2 + a = 0 ⇒ 8 - 4 + a = 0 ⇒ 4 + a = 0 ⇒ a = -4 bulunur."
+  },
+  {
+    "id": "mat_21_3d_060",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "der(EBOB(P(x), Q(x))) = 0 olan P(x) ve Q(x) polinom ikililerine aralarında asal polinomlar denir.\nBuna göre, aşağıdaki polinom çiftlerinden hangileri aralarında asaldır?",
+    "gorsel": null,
+    "siklar": [
+      "A) P(x) = x² - 2x, Q(x) = x² - 4x",
+      "B) P(x) = x² - 2x - 3, Q(x) = x² - 9",
+      "C) P(x) = (x - 2)² · x, Q(x) = x² - 10x + 16",
+      "D) P(x) = x⁴ - 16, Q(x) = x³ + 4x",
+      "E) P(x) = x² - 4x - 5, Q(x) = x² - 3x + 2"
+    ],
+    "cevap": "E) P(x) = x² - 4x - 5, Q(x) = x² - 3x + 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) der(EBOB(P(x), Q(x))) = 0 olması, iki polinomun ortak çarpanının sabit (derecesi 0) olması, yani x'li ortak bir çarpanının bulunmaması demektir.\n2) Şıkları çarpanlarına ayıralım:\n   - A) P(x) = x(x - 2), Q(x) = x(x - 4) → Ortak çarpan: x (derecesi 1).\n   - B) P(x) = (x - 3)(x + 1), Q(x) = (x - 3)(x + 3) → Ortak çarpan: (x - 3).\n   - C) P(x) = (x - 2)²·x, Q(x) = (x - 2)(x - 8) → Ortak çarpan: (x - 2).\n   - D) P(x) = (x² - 4)(x² + 4), Q(x) = x(x² + 4) → Ortak çarpan: (x² + 4).\n   - E) P(x) = (x - 5)(x + 1), Q(x) = (x - 1)(x - 2) → Ortak çarpan yoktur; EBOB'u 1 olup derecesi 0'dır.\n3) Dolayısıyla E şıkkındaki polinomlar aralarında asaldır."
+  },
+  {
+    "id": "mat_21_3d_061",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) / (x - 3) = x · Q(x - 2) + x² - 13 olmak üzere, P(x + 1) polinomunun x - 3 ile bölümünden kalan 31'dir.\nBuna göre, Q(x) polinomunun x - 2 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 7",
+      "B) 8",
+      "C) 9",
+      "D) 10",
+      "E) 11"
+    ],
+    "cevap": "A) 7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x + 1) polinomunun x - 3 ile bölümünden kalan 31 olduğuna göre x - 3 = 0 ⇒ x = 3 yazarız: P(3 + 1) = P(4) = 31.\n2) Q(x) polinomunun x - 2 ile bölümünden kalan sorulduğundan x - 2 = 0 ⇒ x = 2 için Q(2) değeri istenmektedir.\n3) Verilen denklemde x = 4 yazarsak: P(4) / (4 - 3) = 4 · Q(4 - 2) + 4² - 13.\n4) P(4) = 31 değerini yerine koyalım: 31 / 1 = 4 · Q(2) + 16 - 13 ⇒ 31 = 4 · Q(2) + 3.\n5) Buradan 4 · Q(2) = 28 ⇒ Q(2) = 7 bulunur."
+  },
+  {
+    "id": "mat_21_3d_062",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x - 2) + P(x) = Q(x - 4) + 6x + b + 3 olmak üzere, P(x) polinomunun sabit terimi 4 tür ve P(x - 3) polinomunun katsayılar toplamı Q(x - 4) polinomunun sabit terimine eşittir.\nBuna göre, b kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3",
+      "E) 4"
+    ],
+    "cevap": "B) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) polinomunun sabit terimi 4 olduğundan x = 0 için P(0) = 4 olur.\n2) P(x - 3) polinomunun katsayılar toplamı x = 1 yazılarak bulunur: P(1 - 3) = P(-2).\n3) Q(x - 4) polinomunun sabit terimi x = 0 yazılarak bulunur: Q(0 - 4) = Q(-4).\n4) Soruda bu iki değerin eşit olduğu verildiğinden P(-2) = Q(-4) olur.\n5) Ana denklemde x = 0 yazalım: P(-2) + P(0) = Q(-4) + 6·0 + b + 3.\n6) P(-2) = Q(-4) olduğundan eşitliğin iki yanından birbirini götürür; geriye P(0) = b + 3 kalır.\n7) P(0) = 4 olduğu için 4 = b + 3 ⇒ b = 1 bulunur."
+  },
+  {
+    "id": "mat_21_3d_063",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "a bir gerçek sayı olmak üzere P(a) = 0 eşitliğini sağlayan a sayısına P(x) polinomunun sıfırı denir.\nm bir gerçek sayı olmak üzere, P(x) = x² - mx + m + 1 polinomunun sıfırı 3'tür.\nBuna göre, R(x) = x² - mx polinomunun sıfırlarından biri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) -2",
+      "B) -1",
+      "C) 1",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "E) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) polinomunun sıfırı 3 olduğuna göre P(3) = 0 olmalıdır.\n2) P(3) = 3² - m·3 + m + 1 = 0 ⇒ 9 - 2m + 1 = 0 ⇒ 10 - 2m = 0 ⇒ m = 5 bulunur.\n3) m = 5 değerini R(x) polinomunda yerine yazarsak: R(x) = x² - 5x = x(x - 5).\n4) R(x) = 0 denkleminin kökleri x = 0 ve x = 5'tir. Şıklarda 5 bulunmaktadır."
+  },
+  {
+    "id": "mat_21_3d_064",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "ax² + bx + c = 0 ikinci dereceden denklemin kökleri olan x₁ ve x₂ için x₁ + x₂ = -b/a, x₁ · x₂ = c/a bağıntıları veriliyor.\nP(x) polinomunda P(a) = 0 eşitliğini sağlayan a gerçek sayısına P(x) polinomunun sıfırı denir.\nBuna göre, P(x) = (x - 3) · (x + 2) - 3x polinomunun sıfırlarının toplamı, R(x) = (x - 1) · (x + 4) - (x + 1) polinomunun sıfırlarının çarpımından kaç fazladır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 8",
+      "C) 7",
+      "D) 6",
+      "E) 5"
+    ],
+    "cevap": "A) 9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce P(x) polinomunu düzenleyelim: P(x) = (x² - x - 6) - 3x = x² - 4x - 6.\n2) P(x) = 0 denkleminin diskriminantı Δ = (-4)² - 4·1·(-6) = 40 > 0 olduğundan gerçek sıfırları vardır. Sıfırlarının toplamı x₁ + x₂ = -(-4)/1 = 4 olur.\n3) Şimdi R(x) polinomunu düzenleyelim: R(x) = (x² + 3x - 4) - x - 1 = x² + 2x - 5.\n4) R(x) = 0 denkleminin diskriminantı Δ = 2² - 4·1·(-5) = 24 > 0 olduğundan gerçek sıfırları vardır. Sıfırlarının çarpımı x₁ · x₂ = -5/1 = -5 olur.\n5) İstenen fark: 4 - (-5) = 4 + 5 = 9 bulunur."
+  },
+  {
+    "id": "mat_21_3d_065",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) = ax² + bx + c ikinci dereceden polinomunda tepe noktası r = -b/(2a) olmak üzere T(r, P(r)) dir.\nd bir gerçek sayı olmak üzere P(d) = 0 eşitliğini sağlayan d sayılarına P(x) polinomunun sıfırları denir.\nİkinci dereceden başkatsayısı 2 olan P(x) polinomunun sıfırları -2 ve -4'tür.\nBuna göre, P(x) polinomunun tepe noktasının ordinat değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -2",
+      "B) -1",
+      "C) 0",
+      "D) 1",
+      "E) 2"
+    ],
+    "cevap": "A) -2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başkatsayısı 2 ve sıfırları -2 ile -4 olan ikinci dereceden polinom: P(x) = 2 · (x - (-2)) · (x - (-4)) = 2(x + 2)(x + 4) şeklinde yazılır.\n2) İfade açılırsa P(x) = 2(x² + 6x + 8) = 2x² + 12x + 16 olur.\n3) Tepe noktasının apsisi r = -b/(2a) = -12 / (2 · 2) = -3 bulunur (veya köklerin aritmetik ortalaması (-2 + (-4))/2 = -3'tür).\n4) Tepe noktasının ordinatı P(r) = P(-3) değeridir: P(-3) = 2(-3 + 2)(-3 + 4) = 2 · (-1) · 1 = -2 bulunur."
+  },
+  {
+    "id": "mat_21_3d_066",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) ve Q(x) birer polinomdur.\n(x - 2) · Q(x) = P(x) · (x² - 2x - 1)\nolduğuna göre, P(x) polinomu aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) x + 1",
+      "B) x² - 1",
+      "C) x² + 2x - 8",
+      "D) x³ + 8",
+      "E) 2"
+    ],
+    "cevap": "C) x² + 2x - 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen (x - 2) · Q(x) = P(x) · (x² - 2x - 1) eşitliğinde x = 2 yazarsak sol taraf sıfır olur: 0 = P(2) · (2² - 2·2 - 1) = P(2) · (-1).\n2) Buradan P(2) = 0 olması gerektiği görülür; yani P(x) polinomu (x - 2) çarpanını içermelidir.\n3) Şıklarda x = 2 yazdığımızda 0 sonucunu veren ifadeyi arayalım:\n   - A) 2 + 1 = 3 ≠ 0\n   - B) 2² - 1 = 3 ≠ 0\n   - C) 2² + 2·2 - 8 = 4 + 4 - 8 = 0 (ayrıca x² + 2x - 8 = (x - 2)(x + 4) olduğundan Q(x) = (x + 4)(x² - 2x - 1) bir polinom olur)\n   - D) 2³ + 8 = 16 ≠ 0\n   - E) 2 ≠ 0\n4) Dolayısıyla P(x) polinomu x² + 2x - 8 olabilir."
+  },
+  {
+    "id": "mat_21_3d_067",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Zor",
+    "soru": "P(x) bir polinom olmak üzere\n(x - 4) · P(2x) = 4 · (x - 1) · P(x)\nolarak veriliyor.\nP(0) ≠ 0 olduğuna göre, der(P(x)) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3",
+      "E) 4"
+    ],
+    "cevap": "C) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) polinomunun derecesi n ve başkatsayısı a (a ≠ 0) olsun; yani P(x) = axⁿ + ... şeklindedir.\n2) Bu durumda P(2x) = a(2x)ⁿ + ... = a · 2ⁿ · xⁿ + ... olur.\n3) Verilen eşitliğin iki tarafındaki en yüksek dereceli terimleri (başterimleri) eşitleyelim:\n   - Sol tarafın başterimi: x · (a · 2ⁿ · xⁿ) = a · 2ⁿ · xⁿ⁺¹\n   - Sağ tarafın başterimi: 4 · x · (a · xⁿ) = 4a · xⁿ⁺¹\n4) Polinom eşitliğinden başterimlerin katsayıları eşit olmalıdır: a · 2ⁿ = 4a.\n5) a ≠ 0 olduğundan sadeleştirirsek 2ⁿ = 4 ⇒ n = 2 elde edilir (kontrol: P(x) = k(x - 2)(x - 4) eşitliği sağlar ve P(0) = 8k ≠ 0 olur)."
+  },
+  {
+    "id": "mat_21_3d_068",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "(x - 2) · P(2x - 1) = P(x + 3) + x² - 2 olduğuna göre, P(x) polinomunun x - 6 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -10",
+      "B) -9",
+      "C) -8",
+      "D) -7",
+      "E) -6"
+    ],
+    "cevap": "B) -9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) polinomunun x - 6 ile bölümünden kalan P(6) değeridir.\n2) Öncelikle (x - 2) çarpanını sıfırlamak için denklemde x = 2 yazalım:\n   (2 - 2) · P(3) = P(2 + 3) + 2² - 2 ⇒ 0 = P(5) + 4 - 2 ⇒ P(5) = -2 bulunur.\n3) Şimdi P(6) değerine ulaşmak için P(x + 3) ifadesinin içini 6 yapan x = 3 değerini denklemde yazalım:\n   (3 - 2) · P(2·3 - 1) = P(3 + 3) + 3² - 2 ⇒ 1 · P(5) = P(6) + 9 - 2.\n4) P(5) = -2 değerini yerine yazarsak: -2 = P(6) + 7 ⇒ P(6) = -9 bulunur."
+  },
+  {
+    "id": "mat_21_3d_069",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x) = (√a - 2)x² + (∛b - a/2)x + c - 1\npolinomu sıfır polinomu olduğuna göre, b + c kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 10",
+      "C) 11",
+      "D) 12",
+      "E) 13"
+    ],
+    "cevap": "A) 9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sıfır polinomunda tüm terimlerin katsayıları ve sabit terim 0'a eşittir.\n2) x² teriminin katsayısından: √a - 2 = 0 ⇒ √a = 2 ⇒ a = 4.\n3) x teriminin katsayısından: ∛b - a/2 = 0 ⇒ ∛b - 4/2 = 0 ⇒ ∛b = 2 ⇒ b = 8.\n4) Sabit terimden: c - 1 = 0 ⇒ c = 1.\n5) Buna göre b + c = 8 + 1 = 9 bulunur."
+  },
+  {
+    "id": "mat_21_3d_070",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x - 2) = x³ + 2\nolduğuna göre, P(x² + 2x + 1) polinomunun x + 2 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 27",
+      "B) 29",
+      "C) 30",
+      "D) 32",
+      "E) 35"
+    ],
+    "cevap": "B) 29",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x + 2 ile bölümünden kalanı bulmak için x + 2 = 0 ⇒ x = -2 değerini P(x² + 2x + 1) ifadesinde yazarız.\n2) Kalan = P((-2)² + 2·(-2) + 1) = P(4 - 4 + 1) = P(1) olur.\n3) P(1) değerini bulmak için P(x - 2) = x³ + 2 eşitliğinde x - 2 = 1 ⇒ x = 3 yazarız.\n4) P(1) = 3³ + 2 = 27 + 2 = 29 bulunur."
+  },
+  {
+    "id": "mat_21_3d_071",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x - 3) = x⁴ + 4\nolmak üzere P(x) polinomunun katsayılar toplamı, P(x - 1) polinomunun sabit teriminin kaç katıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 11",
+      "C) 12",
+      "D) 13",
+      "E) 14"
+    ],
+    "cevap": "D) 13",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) polinomunun katsayılar toplamı x = 1 yazılarak P(1) olarak bulunur.\n2) P(x - 3) = x⁴ + 4 eşitliğinde x - 3 = 1 ⇒ x = 4 yazılırsa P(1) = 4⁴ + 4 = 256 + 4 = 260 olur.\n3) P(x - 1) polinomunun sabit terimi x = 0 yazılarak P(-1) olarak bulunur.\n4) P(x - 3) = x⁴ + 4 eşitliğinde x - 3 = -1 ⇒ x = 2 yazılırsa P(-1) = 2⁴ + 4 = 16 + 4 = 20 olur.\n5) İstenen oran: P(1) ÷ P(-1) = 260 ÷ 20 = 13 bulunur."
+  },
+  {
+    "id": "mat_21_3d_072",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x + 1) = x⁵ + 2mx + 3\nolmak üzere, P(x - 1) polinomunun katsayılar toplamı 12 olduğuna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -7",
+      "B) -5",
+      "C) 2",
+      "D) 5",
+      "E) 7"
+    ],
+    "cevap": "B) -5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x - 1) polinomunun katsayılar toplamı x = 1 yazılarak P(1 - 1) = P(0) olur. Verilene göre P(0) = 12'dir.\n2) P(x + 1) = x⁵ + 2mx + 3 eşitliğinde x + 1 = 0 ⇒ x = -1 yazılır.\n3) P(0) = (-1)⁵ + 2m·(-1) + 3 = -1 - 2m + 3 = 2 - 2m = 12.\n4) Buradan -2m = 10 ⇒ m = -5 bulunur."
+  },
+  {
+    "id": "mat_21_3d_073",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) = (x² + 2)³ · (x³ + 1)\npolinomunun çift dereceli terimlerinin katsayılar toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 15",
+      "B) 20",
+      "C) 24",
+      "D) 27",
+      "E) 30"
+    ],
+    "cevap": "D) 27",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir P(x) polinomunun çift dereceli terimlerinin katsayılar toplamı [P(1) + P(-1)] ÷ 2 formülüyle bulunur.\n2) P(1) = (1² + 2)³ · (1³ + 1) = 3³ · 2 = 27 · 2 = 54.\n3) P(-1) = ((-1)² + 2)³ · ((-1)³ + 1) = 3³ · 0 = 0.\n4) Çift dereceli terimlerin katsayılar toplamı = (54 + 0) ÷ 2 = 27 bulunur."
+  },
+  {
+    "id": "mat_21_3d_074",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "der(P(x)) = 2\nder(Q(x)) = 3\nolduğuna göre, der(P(x + 1) + Q(x + 2)) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 5",
+      "D) 6",
+      "E) 8"
+    ],
+    "cevap": "B) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Polinomda x yerine x + a yazmak polinomun derecesini değiştirmez; dolayısıyla der(P(x + 1)) = 2 ve der(Q(x + 2)) = 3 olur.\n2) Farklı dereceli iki polinomun toplamının derecesi, derecesi büyük olan polinomun derecesine eşittir.\n3) Buna göre der(P(x + 1) + Q(x + 2)) = 3 bulunur."
+  },
+  {
+    "id": "mat_21_3d_075",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "Kısa kenarı (x + 3) birim, uzun kenarı (3x + 2) birim olan dikdörtgensel bahçenin alanı P(x), çevresi B(x) polinomu ile ifade edilmektedir.\nBuna göre, P(x) - B(x) polinomunun x - 2 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 11",
+      "C) 12",
+      "D) 13",
+      "E) 14"
+    ],
+    "cevap": "E) 14",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Dikdörtgenin alanı: P(x) = (x + 3) · (3x + 2).\n2) Dikdörtgenin çevresi: B(x) = 2 · [(x + 3) + (3x + 2)] = 2 · (4x + 5) = 8x + 10.\n3) P(x) - B(x) polinomunun x - 2 ile bölümünden kalan x = 2 yazılarak P(2) - B(2) olarak bulunur.\n4) P(2) = (2 + 3) · (3·2 + 2) = 5 · 8 = 40 ve B(2) = 8·2 + 10 = 26.\n5) Kalan = 40 - 26 = 14 bulunur."
+  },
+  {
+    "id": "mat_21_3d_076",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) = x⁵ - 4x³ - 2x + 3\npolinomu veriliyor.\nBuna göre, P[P(x) + 4] polinomunun P(x) + 5 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 8",
+      "C) 7",
+      "D) 6",
+      "E) 5"
+    ],
+    "cevap": "B) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) + 5 ile bölümünden kalanı bulmak için P(x) + 5 = 0 ⇒ P(x) = -5 eşitliği kullanılır.\n2) P[P(x) + 4] ifadesinde P(x) yerine -5 yazıldığında kalan P(-5 + 4) = P(-1) olur.\n3) P(x) = x⁵ - 4x³ - 2x + 3 polinomunda x = -1 yazılır.\n4) P(-1) = (-1)⁵ - 4·(-1)³ - 2·(-1) + 3 = -1 + 4 + 2 + 3 = 8 bulunur."
+  },
+  {
+    "id": "mat_21_3d_077",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Kolay",
+    "soru": "P(x) bir polinom olmak üzere, P(x) = 0 eşitliğini sağlayan x değerlerine P(x) polinomunun kökleri denir.\nP(x) = x - 2\nB(x) = x² - 2x\nolduğuna göre,\nI. -1\nII. 2\nIII. 1\nsayılarından hangileri P(x) + B(x) polinomunun köklerindendir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) + B(x) = (x - 2) + (x² - 2x) = x² - x - 2 polinomunu elde ederiz.\n2) Çarpanlarına ayırırsak: x² - x - 2 = (x - 2)(x + 1) = 0.\n3) Kökler x = 2 ve x = -1'dir. x = 1 için 1² - 1 - 2 = -2 ≠ 0 olduğundan 1 kök değildir.\n4) Dolayısıyla I ve II doğrudur."
+  },
+  {
+    "id": "mat_21_3d_078",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x² + x + 7) = 14 - 3x² - 3x\nolduğuna göre, P(x) polinomu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) -3x + 15",
+      "B) -3x + 20",
+      "C) -3x + 25",
+      "D) -3x + 30",
+      "E) -3x + 35"
+    ],
+    "cevap": "E) -3x + 35",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitliğin sağ tarafını x² + x + 7 ifadesine benzeterek düzenleyelim: 14 - 3x² - 3x = 14 - 3(x² + x).\n2) x² + x + 7 = t dersek x² + x = t - 7 olur.\n3) P(t) = 14 - 3(t - 7) = 14 - 3t + 21 = -3t + 35.\n4) t yerine x yazılırsa P(x) = -3x + 35 bulunur."
+  },
+  {
+    "id": "mat_21_3d_079",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) = x⁷ - 5x⁶ - x⁵ + 5x⁴ + x + 1\npolinomunun x - 5 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 6",
+      "C) 8",
+      "D) 10",
+      "E) 12"
+    ],
+    "cevap": "B) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) x - 5 ile bölümünden kalan x = 5 yazılarak P(5) ile bulunur.\n2) P(x) = x⁶(x - 5) - x⁴(x - 5) + x + 1 biçiminde gruplandırılabilir.\n3) x = 5 yazılırsa: P(5) = 5⁶·(5 - 5) - 5⁴·(5 - 5) + 5 + 1 = 0 - 0 + 6 = 6 bulunur."
+  },
+  {
+    "id": "mat_21_3d_080",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) bir polinom olmak üzere,\nP(x - 1) = (x + 1) ÷ P(2)\nolduğuna göre, P(4) · P(6) çarpımının sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 8",
+      "C) 10",
+      "D) 12",
+      "E) 15"
+    ],
+    "cevap": "D) 12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(2) sıfırdan farklı bir sabit sayıdır. Eşitlikte x - 1 = 2 ⇒ x = 3 yazarak P(2) değerini bulalım.\n2) P(2) = (3 + 1) ÷ P(2) ⇒ [P(2)]² = 4 ⇒ P(2) = 2 veya P(2) = -2 olur.\n3) P(2) = 2 ise P(x - 1) = (x + 1) ÷ 2 olur; x = 5 için P(4) = 6 ÷ 2 = 3 ve x = 7 için P(6) = 8 ÷ 2 = 4 ⇒ P(4) · P(6) = 3 · 4 = 12.\n4) P(2) = -2 ise P(4) = -3 ve P(6) = -4 olur; yine P(4) · P(6) = (-3) · (-4) = 12 bulunur."
+  },
+  {
+    "id": "mat_21_3d_081",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Orta",
+    "soru": "P(x) polinomunun derecesi Q(x) polinomunun derecesinden 1 fazladır.\nder(P(x²) · Q(x³)) = 37\nolduğuna göre, der(P(x)) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 7",
+      "C) 8",
+      "D) 9",
+      "E) 10"
+    ],
+    "cevap": "C) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) der(Q(x)) = n dersek, der(P(x)) = n + 1 olur.\n2) Bileşkede x yerine x² ve x³ yazıldığında: der(P(x²)) = 2(n + 1) = 2n + 2 ve der(Q(x³)) = 3n olur.\n3) Çarpımın derecesi dereceler toplamına eşittir: (2n + 2) + 3n = 37 ⇒ 5n + 2 = 37 ⇒ 5n = 35 ⇒ n = 7.\n4) Buna göre der(P(x)) = n + 1 = 7 + 1 = 8 bulunur."
+  },
+  {
+    "id": "mat_21_3d_082",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "Zor",
+    "soru": "P(x) derecesi 3 olan bir polinomdur.\nP(2x + 2) polinomunun P(x) polinomuna bölünmesiyle elde edilen bölüm k(x) polinomu olduğuna göre, k(1) + k(2) + k(3) toplamının değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 18",
+      "C) 24",
+      "D) 36",
+      "E) 48"
+    ],
+    "cevap": "C) 24",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) der(P(x)) = 3 olduğundan P(x) = a·x³ + b·x² + c·x + d (a ≠ 0) şeklinde yazılabilir.\n2) x yerine 2x + 2 yazıldığında P(2x + 2) polinomunun en büyük dereceli terimi a·(2x)³ = 8a·x³ olur.\n3) Aynı dereceli P(2x + 2) polinomu P(x) polinomuna bölündüğünde bölüm başkatsayıların oranına eşit bir sabit polinomdur: k(x) = 8a ÷ a = 8.\n4) Sabit polinom olduğundan k(1) + k(2) + k(3) = 8 + 8 + 8 = 24 bulunur."
+  },
+  {
+    "id": "mat_21_3d_083",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Beşinci dereceden bir P(x) polinomuyla ilgili aşağıdaki bilgiler veriliyor:\n• Başkatsayısı 4 ve katsayılar toplamı 102'dir.\n• (x² + 3)² ile bölündüğünde elde edilen bölüm ile kalan birbirine eşittir.\nBuna göre, P(x + 1) polinomunun x + 1 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 16",
+      "B) 20",
+      "C) 21",
+      "D) 24",
+      "E) 27"
+    ],
+    "cevap": "B) 20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bölen (x² + 3)² polinomu 4. dereceden ve başkatsayısı 1'dir. P(x) 5. dereceden ve başkatsayısı 4 olduğundan bölüm 1. dereceden ve başkatsayısı 4 olan 4x + c biçiminde bir polinomdur.\n2) Kalan da bölüme eşit olduğundan K(x) = 4x + c olur (derecesi 1 < 4 olduğu için geçerlidir).\n3) Bölme özdeşliğinden P(x) = (x² + 3)² · (4x + c) + (4x + c) = [(x² + 3)² + 1] · (4x + c).\n4) Katsayılar toplamı P(1) = 102 verilmiştir: [(1² + 3)² + 1] · (4·1 + c) = 17 · (4 + c) = 102 ⇒ 4 + c = 6 ⇒ c = 2.\n5) P(x + 1) polinomunun x + 1 ile bölümünden kalan x = -1 yazılarak P(0) olarak bulunur: P(0) = [(0² + 3)² + 1] · (4·0 + 2) = 10 · 2 = 20."
+  },
+  {
+    "id": "mat_21_3d_084",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "P(6/x) - 2x = 4x² - P(x/6) olduğuna göre, P(1) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 70",
+      "B) 74",
+      "C) 76",
+      "D) 78",
+      "E) 80"
+    ],
+    "cevap": "D) 78",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x/6) ifadesini eşitliğin sol tarafına, -2x ifadesini sağ tarafına alalım: P(6/x) + P(x/6) = 4x² + 2x.\n2) P(1) değerini bulmak için x = 6 yazalım: P(6/6) + P(6/6) = 4 · 6² + 2 · 6.\n3) 2 · P(1) = 4 · 36 + 12 = 144 + 12 = 156.\n4) Her iki tarafı 2'ye bölersek P(1) = 78 bulunur."
+  },
+  {
+    "id": "mat_21_3d_085",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "der(Q²(x⁴)) = 48 ve der(P(x²)) = 6 olduğuna göre, der(P(x) · x + Q(x) · x²) ifadesinin değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 7",
+      "C) 8",
+      "D) 9",
+      "E) 10"
+    ],
+    "cevap": "C) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) der(P(x)) = p ve der(Q(x)) = q olsun.\n2) der(P(x²)) = 2p = 6 olduğundan p = 3 bulunur.\n3) der(Q²(x⁴)) = 2 · (4q) = 8q = 48 olduğundan q = 6 bulunur.\n4) der(P(x) · x) = p + 1 = 3 + 1 = 4 ve der(Q(x) · x²) = q + 2 = 6 + 2 = 8 olur.\n5) İki polinomun toplamının derecesi büyük olan dereceye eşit olduğundan sonuç 8 olur."
+  },
+  {
+    "id": "mat_21_3d_086",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "P(x) = (x⁶ + 4x³)^(n/3) · (x³ + 1)^(3n+4) polinomunun derecesi en az kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 12",
+      "B) 15",
+      "C) 18",
+      "D) 21",
+      "E) 24"
+    ],
+    "cevap": "A) 12",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) bir polinom olduğundan üsler doğal sayı (0, 1, 2, ...) olmalıdır.\n2) n/3 ∈ ℕ ve 3n + 4 ∈ ℕ koşullarını sağlayan en küçük değer n = 0'dır.\n3) n = 0 için P(x) = (x⁶ + 4x³)⁰ · (x³ + 1)⁴ = (x³ + 1)⁴ olur.\n4) Bu polinomun derecesi 3 · 4 = 12 olduğundan en az değer 12'dir."
+  },
+  {
+    "id": "mat_21_3d_087",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "P(x) = x³ - x - m + 1 olmak üzere, P(x - 1) polinomunun x + 1 ile bölümünden kalan m - 1'dir. Buna göre, m kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -1",
+      "B) -2",
+      "C) -3",
+      "D) -4",
+      "E) -5"
+    ],
+    "cevap": "B) -2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Böleni sıfıra eşitlersek x + 1 = 0 ⇒ x = -1 olur.\n2) P(x - 1) polinomunda x = -1 yazıldığında kalan P(-1 - 1) = P(-2) = m - 1 olur.\n3) P(x) denkleminde x = -2 yazalım: P(-2) = (-2)³ - (-2) - m + 1 = -8 + 2 - m + 1 = -5 - m.\n4) -5 - m = m - 1 ⇒ 2m = -4 ⇒ m = -2 bulunur."
+  },
+  {
+    "id": "mat_21_3d_088",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Başkatsayısı 2 olan ikinci dereceden bir P(x) polinomu için P(1) - P(0) = 3 olduğuna göre, P(2) - P(1) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 5",
+      "C) 6",
+      "D) 7",
+      "E) 8"
+    ],
+    "cevap": "D) 7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Başkatsayısı 2 ve ikinci dereceden olduğu için P(x) = 2x² + bx + c yazalım.\n2) P(1) - P(0) = (2 + b + c) - c = 2 + b = 3 olduğundan b = 1 bulunur.\n3) P(x) = 2x² + x + c olur. P(2) = 2 · 2² + 2 + c = 10 + c ve P(1) = 2 + 1 + c = 3 + c'dir.\n4) P(2) - P(1) = (10 + c) - (3 + c) = 7 bulunur."
+  },
+  {
+    "id": "mat_21_3d_089",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "m ve n birer pozitif tam sayı olmak üzere, P(x) = (x² + m) · (x² + n) polinomunun katsayılarının toplamı 21 olduğuna göre, m + n toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 9",
+      "C) 8",
+      "D) 7",
+      "E) 6"
+    ],
+    "cevap": "C) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir polinomun katsayılar toplamı P(1) değerine eşittir: P(1) = (1 + m) · (1 + n) = 21.\n2) m ve n pozitif tam sayılar olduğu için 1 + m ≥ 2 ve 1 + n ≥ 2 olur.\n3) 21 sayısının 1'den büyük iki çarpanı 3 ve 7 olduğundan {1 + m, 1 + n} = {3, 7} ve {m, n} = {2, 6} olur.\n4) Buradan m + n = 2 + 6 = 8 bulunur."
+  },
+  {
+    "id": "mat_21_3d_090",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Başkatsayısı 3 ve sabit terimi 2 olan üçüncü dereceden bir P(x) polinomu ile ilgili aşağıdaki bilgiler veriliyor:\n• P(x + 2) polinomunun (x + 1) ile bölümünden kalan 8'dir.\n• P(x/2) polinomunun x - 4 ile bölümünden kalan 34'tür.\nBuna göre, P(x) polinomunun x + 1 ile bölümünden kalan kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -2",
+      "B) -1",
+      "C) 0",
+      "D) 1",
+      "E) 2"
+    ],
+    "cevap": "A) -2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen bilgilere göre P(x) = 3x³ + ax² + bx + 2 yazılır.\n2) İlk bilgiden x = -1 için P(1) = 8 olur: 3 + a + b + 2 = 8 ⇒ a + b = 3.\n3) İkinci bilgiden x = 4 için P(2) = 34 olur: 3 · 8 + 4a + 2b + 2 = 34 ⇒ 4a + 2b = 8 ⇒ 2a + b = 4.\n4) İki denklemi çözersek a = 1 ve b = 2 bulunur; yani P(x) = 3x³ + x² + 2x + 2'dir.\n5) P(x) polinomunun x + 1 ile bölümünden kalan P(-1) = 3(-1)³ + (-1)² + 2(-1) + 2 = -3 + 1 - 2 + 2 = -2 olur."
+  },
+  {
+    "id": "mat_21_3d_091",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Başkatsayısı 1 olan üçüncü dereceden bir P(x) polinomu x² + 6 ile kalansız bölünebilmektedir. P(4x) polinomunun 4x - 3 ile bölümünden elde edilen kalan 45'tir. Buna göre, P(2) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 32",
+      "B) 30",
+      "C) 28",
+      "D) 24",
+      "E) 20"
+    ],
+    "cevap": "E) 20",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) başkatsayısı 1 olan 3. dereceden bir polinom ve x² + 6 ile tam bölündüğüne göre P(x) = (x² + 6) · (x + k) biçimindedir.\n2) 4x - 3 = 0 ⇒ x = 3/4 değeri P(4x) içinde yazılırsa P(3) = 45 bulunur.\n3) P(3) = (3² + 6) · (3 + k) = 15 · (3 + k) = 45 ⇒ 3 + k = 3 ⇒ k = 0 olur.\n4) P(x) = x(x² + 6) olduğundan P(2) = 2 · (2² + 6) = 2 · 10 = 20 bulunur."
+  },
+  {
+    "id": "mat_21_3d_092",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "P(x) = x² - 4x + a ve Q(x) = x² + 5x + b polinomları veriliyor. Bu iki polinom ortak bir köke sahip ve P(x) polinomunun kökleri birbirine eşittir. Buna göre, a · b çarpımının sonucu kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -36",
+      "B) -48",
+      "C) -52",
+      "D) -56",
+      "E) -60"
+    ],
+    "cevap": "D) -56",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) = x² - 4x + a polinomunun kökleri birbirine eşit olduğundan tam karedir: P(x) = (x - 2)² = x² - 4x + 4.\n2) Buradan a = 4 ve P(x)'in tek kökü x = 2 bulunur.\n3) Ortak kök x = 2, Q(x) polinomunu da sıfırlayacağından Q(2) = 0 olmalıdır: 2² + 5 · 2 + b = 0 ⇒ 14 + b = 0 ⇒ b = -14.\n4) Buna göre a · b = 4 · (-14) = -56 olur."
+  },
+  {
+    "id": "mat_21_3d_093",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "P(x) bir polinom olmak üzere P(x) · (x² + 1) + x + 2 = 3x³ + 2x² + ax + b olduğuna göre, a · b çarpımı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 16",
+      "B) 15",
+      "C) 12",
+      "D) 10",
+      "E) 9"
+    ],
+    "cevap": "A) 16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Eşitliğin sağ tarafı 3. dereceden olduğundan P(x) = mx + n şeklinde 1. dereceden bir polinom olmalıdır.\n2) (mx + n)(x² + 1) + x + 2 = mx³ + nx² + (m + 1)x + (n + 2) = 3x³ + 2x² + ax + b.\n3) Polinom eşitliğinden m = 3 ve n = 2 bulunur.\n4) Buradan a = m + 1 = 4 ve b = n + 2 = 4 olur. Böylece a · b = 4 · 4 = 16 bulunur."
+  },
+  {
+    "id": "mat_21_3d_094",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Gerçel katsayılı ve başkatsayısı 1 olan 4. dereceden bir P(x) polinomu her x gerçel sayısı için P(x) = P(-x) eşitliğini sağlamaktadır. P(1) = P(3) = 0 olduğuna göre, P(0) kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 9",
+      "B) 18",
+      "C) 24",
+      "D) 30",
+      "E) 36"
+    ],
+    "cevap": "A) 9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x) = P(-x) olduğundan P(1) = 0 ⇒ P(-1) = 0 ve P(3) = 0 ⇒ P(-3) = 0 olur.\n2) Polinom 4. dereceden ve başkatsayısı 1 olduğu için kökleri -3, -1, 1 ve 3'tür: P(x) = (x - 1)(x + 1)(x - 3)(x + 3).\n3) x = 0 yazarsak P(0) = (-1) · 1 · (-3) · 3 = 9 bulunur."
+  },
+  {
+    "id": "mat_21_3d_095",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "a ve b sıfırdan farklı gerçel sayılar olmak üzere, gerçel sayılar kümesi üzerinde tanımlı bir f fonksiyonu f(ax - b) = x ve f(a) = 2b/a eşitliklerini sağlamaktadır. Buna göre, f(0) değeri kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) -1/2",
+      "B) -1/3",
+      "C) -2/3",
+      "D) 1",
+      "E) 2"
+    ],
+    "cevap": "D) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) f(ax - b) = x eşitliğinde iç ifadeyi a'ya eşitleyelim: ax - b = a ⇒ x = (a + b)/a.\n2) Bu durumda f(a) = (a + b)/a olur. Soruda f(a) = 2b/a verildiğinden (a + b)/a = 2b/a ⇒ a + b = 2b ⇒ a = b bulunur.\n3) f(0) değerini bulmak için ax - b = 0 ⇒ x = b/a yazalım.\n4) a = b ve a ≠ 0 olduğu için f(0) = b/a = 1 bulunur."
+  },
+  {
+    "id": "mat_21_3d_096",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "P(x) bir polinom olmak üzere, P(a) = 0 eşitliğini sağlayan a sayısına bu polinomun kökü denir. P(x) ve R(x) polinomları için, P(x) = x² - 4 ve R(x) = P(P(x)) eşitlikleri veriliyor. Buna göre,\nI. -1\nII. -√6\nIII. √2\nsayılarından hangileri R(x) polinomunun köküdür?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) R(x) = P(P(x)) = (x² - 4)² - 4 = 0 denklemini çözelim.\n2) (x² - 4)² = 4 ⇒ x² - 4 = 2 veya x² - 4 = -2 olur.\n3) x² = 6 için x = ±√6 (II. -√6 köktür), x² = 2 için x = ±√2 (III. √2 köktür).\n4) x = -1 için R(-1) = ((-1)² - 4)² - 4 = 9 - 4 = 5 ≠ 0 olduğundan I. kök değildir. Doğru cevap II ve III'tür."
+  },
+  {
+    "id": "mat_21_3d_097",
+    "kaynak": "3D Yayınları TYT",
+    "konu": "21. Polinomlar",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Gerçel katsayılı P(x), Q(x) ve R(x) polinomları veriliyor. Sabit terimi sıfırdan farklı P(x) polinomu için P(x) = Q(x + 2) · R(x + 1) eşitliği sağlanıyor. P(x + 2) polinomunun x + 2 ile bölümünden kalan, Q(x) polinomunun x - 2 ile bölümünden kalanın 3 katıdır. Buna göre, R(x) polinomunun katsayıları toplamı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3",
+      "B) 2",
+      "C) 1",
+      "D) 1/3",
+      "E) 1/21"
+    ],
+    "cevap": "A) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) P(x + 2) polinomunun x + 2 ile bölümünden kalan (x = -2 için) P(0)'dır. Q(x) polinomunun x - 2 ile bölümünden kalan (x = 2 için) Q(2)'dir.\n2) Verilen bilgiye göre P(0) = 3 · Q(2) olur.\n3) P(x) = Q(x + 2) · R(x + 1) eşitliğinde x = 0 yazarsak P(0) = Q(2) · R(1) elde edilir.\n4) P(0) ≠ 0 olduğu için Q(2) ≠ 0'dır. 3 · Q(2) = Q(2) · R(1) eşitliğinden R(1) = 3 bulunur. R(x)'in katsayıları toplamı R(1) = 3'tür."
+  }
+]

@@ -1,0 +1,15 @@
+# Kişisel öğrenci ilerlemesi ve veritabanı (Git'e gönderilmez, güncellemede korunur)
+yks_study.db
+yks_study.db-shm
+yks_study.db-wal
+*.db
+*.db-shm
+*.db-wal
+
+# Kullanıcının kendi yüklediği PDF'ler
+uploads/
+
+# Python ve macOS sistem dosyaları
+__pycache__/
+*.pyc
+.DS_Store

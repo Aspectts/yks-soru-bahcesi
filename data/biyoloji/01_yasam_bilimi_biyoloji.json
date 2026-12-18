@@ -1,0 +1,3696 @@
+[
+  {
+    "id": "yb_k_01",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Canlılarda görülen karakteristik özellikler ile ilgili,\nI. Hücresel yapıya sahiptir.\nII. Hareket edip yer değişikliği yapar.\nIII. Solunumda kullanacağı besini dışarıdan hazır alır.\nIV. Metabolik faaliyetleri sırasında enzim kullanılır.\nyargılarından hangileri tüm canlılar için doğru değildir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız II",
+      "Yalnız III",
+      "II ve III",
+      "II ve IV",
+      "II, III ve IV"
+    ],
+    "cevap": "II ve III",
+    "biyologNotu": "Bitkiler aktif yer değiştirme (II) yapamaz, durum değiştirme hareketi yapar. Ototrof canlılar ise besinini kendi üretir, dışarıdan hazır almaz (III).",
+    "aciklama": "🧬 Biyolog Notu:\nBitkiler aktif yer değiştirme (II) yapamaz, durum değiştirme hareketi yapar. Ototrof canlılar ise besinini kendi üretir, dışarıdan hazır almaz (III)."
+  },
+  {
+    "id": "yb_k_02",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "I. n (amino asit) → Protein + (n-1)H₂O\nII. Glukoz + O₂ → CO₂ + H₂O\nIII. ATP → ADP + Pi\nIV. Glukoz + O₂ → CO₂ + H₂O + ATP\nYukarıda verilen metabolik reaksiyonlardan hangileri tüm canlılarda ortak olarak görülür?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "I, III ve IV"
+    ],
+    "cevap": "I ve III",
+    "biyologNotu": "Protein sentezi (I) ve ATP hidrolizi/defosforilasyon (III) tüm canlılarda ortaktır. Oksijenli solunum (II ve IV) sadece oksijenli solunum yapan canlılarda görülür.",
+    "aciklama": "🧬 Biyolog Notu:\nProtein sentezi (I) ve ATP hidrolizi/defosforilasyon (III) tüm canlılarda ortaktır. Oksijenli solunum (II ve IV) sadece oksijenli solunum yapan canlılarda görülür."
+  },
+  {
+    "id": "yb_k_03",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "I. Öglenanın hücre yüzeylerinden NH₃'ü dışarı atması\nII. Bitkilerde yaprak dökümünün yaşanması\nIII. Memelilerin terleme ile fazla suyu ve minerali vücut dışına atması\nYukarıdaki ifadelerden hangileri canlılarda görülen boşaltım olaylarına örnektir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Tek hücrelilerde yüzeyden difüzyonla atık atımı, bitkilerde yaprak dökümü ve memelilerde terleme birer boşaltım örneğidir.",
+    "aciklama": "🧬 Biyolog Notu:\nTek hücrelilerde yüzeyden difüzyonla atık atımı, bitkilerde yaprak dökümü ve memelilerde terleme birer boşaltım örneğidir."
+  },
+  {
+    "id": "yb_k_04",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "İnorganik bileşikler ile ilgili aşağıda verilen ifadelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Enzimlerin yapısına katılıp düzenleyici rol alır.",
+      "Vücutta osmotik basıncın ayarlanmasında görev alır.",
+      "Çoğu, bir araya gelip polimerleşebilir.",
+      "Sindirime uğramadan hücre zarından direkt geçer.",
+      "Kan ve doku sıvısının pH'sini düzenlemede rol oynar."
+    ],
+    "cevap": "Çoğu, bir araya gelip polimerleşebilir.",
+    "biyologNotu": "İnorganik bileşikler küçük moleküllerdir; hiçbir zaman dehidrasyonla polimerleşmezler ve sindirilmeden hücre zarından geçerler.",
+    "aciklama": "🧬 Biyolog Notu:\nİnorganik bileşikler küçük moleküllerdir; hiçbir zaman dehidrasyonla polimerleşmezler ve sindirilmeden hücre zarından geçerler."
+  },
+  {
+    "id": "yb_k_05",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Kalsiyum, Magnezyum, Potasyum ve Fosfat minerallerinin görevleri aşağıdaki seçeneklerle eşleştirildiğinde hangisi dışarıda kalır?",
+    "gorsel": null,
+    "siklar": [
+      "Sinirsel iletimde görev alır.",
+      "Nükleik asit, hücre zarı ve ATP'nin yapısına katılır.",
+      "Alyuvarda bulunan hemoglobinin yapısına katılır.",
+      "Bitkilerde ışığı soğuran klorofilin yapısına katılır.",
+      "Kanın pıhtılaşmasında görev alır."
+    ],
+    "cevap": "Alyuvarda bulunan hemoglobinin yapısına katılır.",
+    "biyologNotu": "Hemoglobinin yapısına katılan mineral Demir (Fe)'dir. Potasyum sinirsel iletimde, Fosfat ATP/DNA'da, Magnezyum klorofilde, Kalsiyum pıhtılaşmada görev alır.",
+    "aciklama": "🧬 Biyolog Notu:\nHemoglobinin yapısına katılan mineral Demir (Fe)'dir. Potasyum sinirsel iletimde, Fosfat ATP/DNA'da, Magnezyum klorofilde, Kalsiyum pıhtılaşmada görev alır."
+  },
+  {
+    "id": "yb_k_06",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "( ) Asitler sulu çözeltilere OH⁻ iyonu verir.\n( ) Bazlar saf suyun pH'sini artırır.\n( ) Bazlar mavi turnusol kâğıdını kırmızıya dönüştürür.\n( ) Asitli besinlerin tatları genellikle ekşidir.\nAsit ve bazlarla ilgili yukarıda verilen ifadelerin doğru (D) veya yanlış (Y) olmalarına göre sıralanışı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Y - D - Y - D",
+      "Y - D - D - Y",
+      "D - Y - D - Y",
+      "Y - D - D - D",
+      "D - Y - Y - D"
+    ],
+    "cevap": "Y - D - Y - D",
+    "biyologNotu": "Asitler sulu çözeltilere H⁺ iyonu verir (Y). Bazlar pH'yi 7'nin üzerine çıkarır (D), turnusol kâğıdını kırmızıdan maviye çevirir (Y). Asitlerin tadı ekşidir (D).",
+    "aciklama": "🧬 Biyolog Notu:\nAsitler sulu çözeltilere H⁺ iyonu verir (Y). Bazlar pH'yi 7'nin üzerine çıkarır (D), turnusol kâğıdını kırmızıdan maviye çevirir (Y). Asitlerin tadı ekşidir (D)."
+  },
+  {
+    "id": "yb_k_07",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Su molekülü ve oluşturdukları kuvvetler ile ilgili,\nI. Kohezyon kuvveti ile köklerle alınan su ve mineraller yapraklara kadar taşınır.\nII. İki su molekülü arasında kurulan hidrojen bağları sayesinde su üstünde yüzey gerilimi oluşur.\nIII. Suyun oluşturduğu turgor basıncı sayesinde bitkide stomalar açılabilir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Su moleküllerinin birbirini çekmesi (kohezyon) su sütununun kopmadan taşınmasını ve yüzey gerilimini sağlar; turgor basıncı ise stomaların açılmasını tetikler.",
+    "aciklama": "🧬 Biyolog Notu:\nSu moleküllerinin birbirini çekmesi (kohezyon) su sütununun kopmadan taşınmasını ve yüzey gerilimini sağlar; turgor basıncı ise stomaların açılmasını tetikler."
+  },
+  {
+    "id": "yb_k_08",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Su molekülü, iki hidrojen atomunun bir oksijen atomuna bağlanmasıyla oluşur. İnsan vücudunun %70-95'i sudan oluşur. Metabolizmanın düzenlenmesi gibi birçok olay için su gereklidir.\nBuna göre aşağıda verilenlerden hangisi suyun insan vücudundaki görevlerinden biri değildir?",
+    "gorsel": null,
+    "siklar": [
+      "Hormonların yapısına katılıp düzenleyici olarak görev yapar.",
+      "Kimyasal sindirim sırasında büyük moleküllerin küçük moleküllere parçalanmasını sağlar.",
+      "Kanın yapısına katılarak taşıyıcı ortam olarak görev yapar.",
+      "Çözücülük özelliği sayesinde hücredeki kimyasal reaksiyonların gerçekleşmesine olanak sağlar.",
+      "Vücutta oluşan birçok zararlı atığın seyreltilmesini ve atılmasını sağlar."
+    ],
+    "cevap": "Hormonların yapısına katılıp düzenleyici olarak görev yapar.",
+    "biyologNotu": "Su enzimlerin çalışması için uygun ortam sağlar ama hormonların (protein, steroit veya amino asit yapılıdır) yapı taşına katılmaz.",
+    "aciklama": "🧬 Biyolog Notu:\nSu enzimlerin çalışması için uygun ortam sağlar ama hormonların (protein, steroit veya amino asit yapılıdır) yapı taşına katılmaz."
+  },
+  {
+    "id": "yb_k_09",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Karbohidratlar ile ilgili,\nI. Karbohidratlar şeker sayılarına göre, monosakkaritler ise karbon sayılarına göre ayrılır.\nII. Monosakkaritler özümleme reaksiyonu ile üretilirken disakkaritler ve polisakkaritler dehidrasyon reaksiyonu ile üretilir.\nIII. Monosakkaritler hücre zarından direkt geçerken polisakkaritler direkt geçemez.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Monosakkaritler (3C-7C) fotosentez/kemosentez (özümleme) ile üretilir ve sindirilmeden zardan geçer; disakkarit ve polisakkaritler dehidrasyonla sentezlenen büyük moleküllerdir.",
+    "aciklama": "🧬 Biyolog Notu:\nMonosakkaritler (3C-7C) fotosentez/kemosentez (özümleme) ile üretilir ve sindirilmeden zardan geçer; disakkarit ve polisakkaritler dehidrasyonla sentezlenen büyük moleküllerdir."
+  },
+  {
+    "id": "yb_k_10",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Laktoz + H₂O —(X)→ Glukoz + Galaktoz\nn(Glukoz) —(Y)→ Glikojen + (n-1)H₂O\nYukarıda verilen tepkimeler ile ilgili,\nI. X hidroliz tepkimesi, Y ise dehidrasyon tepkimesidir.\nII. Glikozit bağı X tepkimesinde yıkılırken Y tepkimesinde kurulur.\nIII. X tepkimesinde ATP açığa çıkarken Y tepkimesinde ATP harcanır.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "biyologNotu": "Dikkat! Hidroliz (X) tepkimelerinde ATP üretilmez ve harcanmaz (vücut ısısı kullanılır). Dehidrasyon (Y) tepkimelerinde ise ATP harcanır.",
+    "aciklama": "🧬 Biyolog Notu:\nDikkat! Hidroliz (X) tepkimelerinde ATP üretilmez ve harcanmaz (vücut ısısı kullanılır). Dehidrasyon (Y) tepkimelerinde ise ATP harcanır."
+  },
+  {
+    "id": "yb_k_11",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Karbohidratların yapı taşına monosakkarit denir. Monosakkaritler ile ilgili aşağıda verilen ifadelerden hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "5C'lular solunumda enerji verici olarak kullanılır.",
+      "6C'luları bitki veya hayvan hücreleri üretir.",
+      "Yapılarında bir tane glikozit bağı bulundurur.",
+      "Hidrolize uğradıktan sonra hücre zarından geçebilir.",
+      "Yapılarında karbon, hidrojen ve oksijen atomlarını bulundurur."
+    ],
+    "cevap": "Yapılarında karbon, hidrojen ve oksijen atomlarını bulundurur.",
+    "biyologNotu": "5C'lu pentozlar (riboz, deoksiriboz) yapısaldır, enerji vermez. Hayvan hücreleri 6C'lu glukozu üretemez, monosakkaritlerde glikozit bağı bulunmaz ve hidrolize uğramazlar.",
+    "aciklama": "🧬 Biyolog Notu:\n5C'lu pentozlar (riboz, deoksiriboz) yapısaldır, enerji vermez. Hayvan hücreleri 6C'lu glukozu üretemez, monosakkaritlerde glikozit bağı bulunmaz ve hidrolize uğramazlar."
+  },
+  {
+    "id": "yb_k_12",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Fosfolipitler ile ilgili,\nI. Yapısında C, H, O atomlarına ek olarak P de bulundurur.\nII. Yapısına üç yağ asidi ile bir tane gliserol katılır.\nIII. Hidrofilik ve hidrofobik bölümleri sayesinde hücre zarında düzenli bir dizilim oluşturur.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve III",
+    "biyologNotu": "Trigliseritlerde 3 yağ asidi bulunurken, fosfolipitlerin yapısında 2 yağ asidi, 1 gliserol ve 1 fosfat grubu bulunur.",
+    "aciklama": "🧬 Biyolog Notu:\nTrigliseritlerde 3 yağ asidi bulunurken, fosfolipitlerin yapısında 2 yağ asidi, 1 gliserol ve 1 fosfat grubu bulunur."
+  },
+  {
+    "id": "yb_k_13",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Yağların yapı taşları oksijenli solunumda yakıldıkları zaman karbohidrat ve protein monomerlerine göre daha fazla enerji verir.\nBu durum aşağıda verilen elementlerden hangisine daha fazla miktarda sahip olmalarından kaynaklanır?",
+    "gorsel": null,
+    "siklar": [
+      "Oksijen",
+      "Karbon",
+      "Hidrojen",
+      "Azot",
+      "Fosfat"
+    ],
+    "cevap": "Hidrojen",
+    "biyologNotu": "Yağ asitlerinin yapısında çok sayıda hidrojen (H) atomu bulunur; oksijenli solunumda bu hidrojenlerin ETS'ye aktarılmasıyla bol miktarda ATP ve metabolik su açığa çıkar.",
+    "aciklama": "🧬 Biyolog Notu:\nYağ asitlerinin yapısında çok sayıda hidrojen (H) atomu bulunur; oksijenli solunumda bu hidrojenlerin ETS'ye aktarılmasıyla bol miktarda ATP ve metabolik su açığa çıkar."
+  },
+  {
+    "id": "yb_k_14",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Steroitler hücrede bazı moleküllere çevrilerek düzenleyici rol oynar.\nBuna göre,\nI. kolesterol,\nII. D vitamini,\nIII. östrojen hormonu,\nIV. lipaz enzimi\nyapılarının hangileri steroitlerden sentezlenir?",
+    "gorsel": null,
+    "siklar": [
+      "I ve II",
+      "I ve III",
+      "II ve IV",
+      "I, II ve III",
+      "I, II, III ve IV"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Kolesterol, D vitamini, safra tuzları ile östrojen/testosteron hormonları steroit yapılıdır; lipaz enzimi ise protein yapılıdır.",
+    "aciklama": "🧬 Biyolog Notu:\nKolesterol, D vitamini, safra tuzları ile östrojen/testosteron hormonları steroit yapılıdır; lipaz enzimi ise protein yapılıdır."
+  },
+  {
+    "id": "yb_k_15",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "• Yaraların geç iyileşmesi\n• Bağışıklıkta zayıflama\n• Ödem oluşumu\n• Çocuklarda büyüme ve gelişme aksaklıkları\nYukarıda verilen rahatsızlıkların ortaya çıkmasında hangi molekülün eksikliği etkili olmuştur?",
+    "gorsel": null,
+    "siklar": [
+      "Steroit",
+      "Nişasta",
+      "Karbohidrat",
+      "Protein",
+      "Trigliserit"
+    ],
+    "cevap": "Protein",
+    "biyologNotu": "Antikorlar, kan ozmotik basıncını dengeleyen albümin/globülin ve doku onarımı doğrudan proteinlere bağlıdır; eksikliğinde ödem ve bağışıklık düşüşü görülür.",
+    "aciklama": "🧬 Biyolog Notu:\nAntikorlar, kan ozmotik basıncını dengeleyen albümin/globülin ve doku onarımı doğrudan proteinlere bağlıdır; eksikliğinde ödem ve bağışıklık düşüşü görülür."
+  },
+  {
+    "id": "yb_k_16",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Proteinlerin yüksek sıcaklık, ani pH ve tuz derişiminden etkilenerek doğal yapılarının bozulmasına denatürasyon denir.\nBuna göre denatüre olmuş bir proteinde,\nI. üç boyutlu yapı,\nII. amino asit sayısı,\nIII. amino aside ait radikal grup\nniceliklerinin hangilerinde değişiklik olması beklenir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I ve III"
+    ],
+    "cevap": "Yalnız I",
+    "biyologNotu": "Denatürasyonda peptit bağları kopmaz; bu yüzden amino asit sayısı, dizilimi ve çeşitleri değişmez, sadece proteinin katlanmaları (üç boyutlu yapısı) bozulur.",
+    "aciklama": "🧬 Biyolog Notu:\nDenatürasyonda peptit bağları kopmaz; bu yüzden amino asit sayısı, dizilimi ve çeşitleri değişmez, sadece proteinin katlanmaları (üç boyutlu yapısı) bozulur."
+  },
+  {
+    "id": "yb_k_17",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "I. Turşunun sulandırılması\nII. Sebzelerin kurutulması\nIII. Yaprağın salamura edilmesi\nIV. Sütün kaynatılması\nNumaralanmış uygulamalardan hangileri enzimin etkinliğini azaltır?",
+    "gorsel": null,
+    "siklar": [
+      "I ve IV",
+      "II ve III",
+      "I, II ve III",
+      "II, III ve IV",
+      "I, II, III ve IV"
+    ],
+    "cevap": "II, III ve IV",
+    "biyologNotu": "Kurutma (suyu %15'in altına düşürme), salamura (aşırı tuz/ozmotik basınç) ve kaynatma (yüksek sıcaklık) enzim çalışmasını durdurur; turşuyu sulandırmak ise su oranını artırıp enzim etkinliğini hızlandırır.",
+    "aciklama": "🧬 Biyolog Notu:\nKurutma (suyu %15'in altına düşürme), salamura (aşırı tuz/ozmotik basınç) ve kaynatma (yüksek sıcaklık) enzim çalışmasını durdurur; turşuyu sulandırmak ise su oranını artırıp enzim etkinliğini hızlandırır."
+  },
+  {
+    "id": "yb_k_18",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Yönetici moleküllerle ilgili,\nI. DNA ve RNA tüm canlılarda sitoplazmada bulunur.\nII. Yapısında bulunan 6 karbonlu şekere göre adlandırılır.\nIII. Nükleotitlerin fosfodiester bağıyla bağlanması ile oluşur.\nIV. Hücrede baz ve şekere göre 8 çeşit nükleotit vardır.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız III",
+    "biyologNotu": "Ökaryotlarda DNA çekirdekte bulunur (I yanlış), şekerleri 5 karbonludur (II yanlış). Soruda tüm nükleik asitler birlikte dendiği için fosfodiester bağıyla oluşmaları (III) kesin doğrudur.",
+    "aciklama": "🧬 Biyolog Notu:\nÖkaryotlarda DNA çekirdekte bulunur (I yanlış), şekerleri 5 karbonludur (II yanlış). Soruda tüm nükleik asitler birlikte dendiği için fosfodiester bağıyla oluşmaları (III) kesin doğrudur."
+  },
+  {
+    "id": "yb_k_19",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Nükleozit ve nükleotidin yapısında;\nI. adenin bazı,\nII. ester bağı,\nIII. 5 C'lu şeker,\nIV. fosfat grubu\nmoleküllerinden hangileri ortak olarak bulunabilir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve IV",
+      "II, III ve IV"
+    ],
+    "cevap": "I ve III",
+    "biyologNotu": "Nükleozit = Azotlu organik baz + 5C'lu şeker. Nükleozite ester bağıyla bir fosfat grubu eklendiğinde nükleotit oluşur.",
+    "aciklama": "🧬 Biyolog Notu:\nNükleozit = Azotlu organik baz + 5C'lu şeker. Nükleozite ester bağıyla bir fosfat grubu eklendiğinde nükleotit oluşur."
+  },
+  {
+    "id": "yb_k_20",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "1. Baz   2. Nükleozit   3. DNA   4. Gen   5. Nükleotit   6. Kromozom\nYukarıda verilen yapısal moleküllerin basitten karmaşığa organizasyon sırası aşağıdakilerin hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "1, 5, 2, 4, 3, 6",
+      "1, 2, 5, 3, 4, 6",
+      "1, 2, 5, 4, 3, 6",
+      "1, 2, 5, 6, 3, 4",
+      "1, 2, 3, 4, 5, 6"
+    ],
+    "cevap": "1, 2, 5, 4, 3, 6",
+    "biyologNotu": "Küçükten büyüğe sıralama: Baz → Nükleozit → Nükleotit → Gen (anlamlı DNA parçası) → DNA → Kromozom şeklindedir.",
+    "aciklama": "🧬 Biyolog Notu:\nKüçükten büyüğe sıralama: Baz → Nükleozit → Nükleotit → Gen (anlamlı DNA parçası) → DNA → Kromozom şeklindedir."
+  },
+  {
+    "id": "yb_k_21",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Vücudumuzda özelleşmiş hücre grupları tarafından üretilip kana salgılanan kimyasal maddelere hormon denir. Hormonlar ile ilgili,\nI. Düzenleyici moleküllerdir.\nII. Bazıları steroit bazıları protein yapıdadır.\nIII. Eksiklikleri veya salgı mekanizmalarının bozulması vücutta sorun teşkil etmez.\naçıklamalarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "biyologNotu": "Hormonlar homeostaziyi sağlayan düzenleyicilerdir; az veya çok salgılanmaları devlik, cücelik, şeker hastalığı gibi metabolik bozukluklara yol açar.",
+    "aciklama": "🧬 Biyolog Notu:\nHormonlar homeostaziyi sağlayan düzenleyicilerdir; az veya çok salgılanmaları devlik, cücelik, şeker hastalığı gibi metabolik bozukluklara yol açar."
+  },
+  {
+    "id": "yb_k_22",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Vitaminler ile ilgili,\nI. Solunumda ham madde olarak kullanılmaz.\nII. Yağda çözünenler depo edilemez.\nIII. Enzimlerin yapısına katıldıkları için düzenleyicidir.\nifadelerinden hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "biyologNotu": "Yağda çözünen A, D, E, K vitaminlerinin fazlası karaciğerde depo edilir; suda çözünen B ve C vitaminleri depo edilmez.",
+    "aciklama": "🧬 Biyolog Notu:\nYağda çözünen A, D, E, K vitaminlerinin fazlası karaciğerde depo edilir; suda çözünen B ve C vitaminleri depo edilmez."
+  },
+  {
+    "id": "yb_k_23",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Canlı hücreler metabolik aktiviteleri gerçekleştirmek için ATP molekülüne ihtiyaç duyar. ATP molekülü canlıların kullandığı evrensel enerji molekülüdür.\nBuna göre ATP ile ilgili,\nI. Nükleotit yapılı bir moleküldür.\nII. Kararsız olduğu için yapısında bulunan son inorganik fosfat molekülünü çok güçlü çekemez ve ADP'ye dönüşür.\nIII. İnsanlarda hücre dışına gönderilebilir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "biyologNotu": "ATP hücre zarından geçemez, bu yüzden hiçbir canlıda hücre dışına gönderilemez; her hücre kendi ATP'sini üretir ve tüketir.",
+    "aciklama": "🧬 Biyolog Notu:\nATP hücre zarından geçemez, bu yüzden hiçbir canlıda hücre dışına gönderilemez; her hücre kendi ATP'sini üretir ve tüketir."
+  },
+  {
+    "id": "yb_k_24",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "İnsan kalın bağırsağında B ve K vitamini sentezleyen bakteriler bulunur.\nBuna göre;\nI. suda çözünebilme,\nII. fazlasının depolanabilmesi,\nIII. idrar ya da ter ile atılabilme,\nIV. yağda çözünebilme\nözellikleri B ve K vitamini ile eşleştirildiğinde aşağıdakilerden hangisi doğru olur?",
+    "gorsel": null,
+    "siklar": [
+      "B: I ve III / K: II ve IV",
+      "B: I ve II / K: III ve IV",
+      "B: II ve IV / K: I ve III",
+      "B: I ve IV / K: II ve III",
+      "B: I, II ve III / K: IV"
+    ],
+    "cevap": "B: I ve III / K: II ve IV",
+    "biyologNotu": "B vitamini suda çözünür ve fazlası idrar/terle atılır (I, III); K vitamini yağda çözünür ve fazlası karaciğerde depolanır (II, IV).",
+    "aciklama": "🧬 Biyolog Notu:\nB vitamini suda çözünür ve fazlası idrar/terle atılır (I, III); K vitamini yağda çözünür ve fazlası karaciğerde depolanır (II, IV)."
+  },
+  {
+    "id": "yb_k_25",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Memeli bir canlının nişastalı besinler yemesinden sonra vücudunda gerçekleşen olaylar aşağıda verilmiştir.\nBuna göre hangisinin gerçekleşmesi hücrelerin ihtiyacı olan enerjinin açığa çıktığını gösterir?",
+    "gorsel": null,
+    "siklar": [
+      "Glikozit bağlarının kopartılması",
+      "Karbon dioksidin açığa çıkması",
+      "Glukozun oluşması",
+      "Maltozun oluşması",
+      "H₂O kullanılması"
+    ],
+    "cevap": "Karbon dioksidin açığa çıkması",
+    "biyologNotu": "Maltoz ve glukoz oluşumu sindirim (hidroliz) olaylarıdır ve ATP üretmez. Glukozun hücresel solunumla parçalanıp CO₂ açığa çıkarması ise enerji (ATP) üretildiğini kanıtlar.",
+    "aciklama": "🧬 Biyolog Notu:\nMaltoz ve glukoz oluşumu sindirim (hidroliz) olaylarıdır ve ATP üretmez. Glukozun hücresel solunumla parçalanıp CO₂ açığa çıkarması ise enerji (ATP) üretildiğini kanıtlar."
+  },
+  {
+    "id": "yb_k_26",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Yönetici moleküllerin yapısında bulunan bazı maddelerle ilgili,\nI. Pürin grubu bazlar adenin ve guanin bazlarıdır.\nII. Timin, pirimidin bazı olup RNA'nın yapısında bulunur.\nIII. Yönetici moleküllerin yapılarındaki 5C'lu şeker riboz şekeridir.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+    ],
+    "cevap": "II ve III",
+    "biyologNotu": "Timin RNA'da değil DNA'da bulunur (II yanlış). Yönetici moleküllerden RNA'da riboz, DNA'da ise deoksiriboz şekeri bulunur (III yanlış).",
+    "aciklama": "🧬 Biyolog Notu:\nTimin RNA'da değil DNA'da bulunur (II yanlış). Yönetici moleküllerden RNA'da riboz, DNA'da ise deoksiriboz şekeri bulunur (III yanlış)."
+  },
+  {
+    "id": "yb_k_27",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Kıvırcık saçlı olan insanlarda yıkanınca düzleşen saçlar kurudukça tekrar eski hâline döner. Anlatılan bu olayın sebebi aşağıdakilerden hangisi ile açıklanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "Yıkama sırasında kullanılan sabun ve benzeri maddeler saçın yapısını değiştirmiştir.",
+      "Yıkama sırasında saçı oluşturan proteinler su ile parçalanmıştır.",
+      "Suyun sıvı olması saçların nemlenmesini ve yumuşamasını sağlamıştır.",
+      "Yıkama sırasında saçı oluşturan moleküller su alarak kalınlaşmıştır.",
+      "Saçı oluşturan proteinler suyla temas edince üç boyutlu yapısını kaybetmiş, kuruma sırasında su buharlaştıkça eski yapısını kazanmıştır."
+    ],
+    "cevap": "Saçı oluşturan proteinler suyla temas edince üç boyutlu yapısını kaybetmiş, kuruma sırasında su buharlaştıkça eski yapısını kazanmıştır.",
+    "biyologNotu": "Hafif etkenlerle üç boyutlu yapısı bozulan proteinlerin etken ortadan kalkınca tekrar eski haline dönmesine renatürasyon denir.",
+    "aciklama": "🧬 Biyolog Notu:\nHafif etkenlerle üç boyutlu yapısı bozulan proteinlerin etken ortadan kalkınca tekrar eski haline dönmesine renatürasyon denir."
+  },
+  {
+    "id": "yb_k_28",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aynı türe ait canlıların DNA'ları incelendiğinde;\nI. DNA'larında bulunan baz çeşitleri,\nII. DNA'ların içerdiği 5C'lu şeker çeşidi,\nIII. DNA uzunlukları ve şifreleri,\nIV. pürin bazlarının pirimidin bazlarına oranı\nbilgilerinden hangilerinin aynı olması beklenir?",
+    "gorsel": null,
+    "siklar": [
+      "I ve III",
+      "I ve IV",
+      "II ve III",
+      "I, II ve IV",
+      "I, III ve IV"
+    ],
+    "cevap": "I, II ve IV",
+    "biyologNotu": "Tek yumurta ikizleri hariç aynı tür bireylerin DNA şifreleri ve nükleotit dizilimleri farklıdır; ancak baz çeşitleri (A,T,G,S), şeker çeşidi (deoksiriboz) ve Pürin/Pirimidin oranı (=1) aynıdır.",
+    "aciklama": "🧬 Biyolog Notu:\nTek yumurta ikizleri hariç aynı tür bireylerin DNA şifreleri ve nükleotit dizilimleri farklıdır; ancak baz çeşitleri (A,T,G,S), şeker çeşidi (deoksiriboz) ve Pürin/Pirimidin oranı (=1) aynıdır."
+  },
+  {
+    "id": "yb_k_29",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen olaylardan hangisi tüm canlılarda ortak olarak gözlenmez?",
+    "gorsel": null,
+    "siklar": [
+      "RNA sentezi",
+      "Protein sentezi",
+      "Enzim sentezi",
+      "Glukoz sentezi",
+      "Defosforilasyon"
+    ],
+    "cevap": "Glukoz sentezi",
+    "biyologNotu": "İnorganik maddelerden glukoz sentezi (fotosentez/kemosentez) sadece ototrof canlılarda görülür; heterotroflar glukozu dışarıdan hazır alır.",
+    "aciklama": "🧬 Biyolog Notu:\nİnorganik maddelerden glukoz sentezi (fotosentez/kemosentez) sadece ototrof canlılarda görülür; heterotroflar glukozu dışarıdan hazır alır."
+  },
+  {
+    "id": "yb_k_30",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Ayşe Hanım, fazla miktarda antibiyotik kullanarak kalın bağırsağında yaşayan B ve K vitamini üreten bakterilerin ölmesine sebep olmuştur.\nBu duruma bağlı olarak,\nI. kanın geç pıhtılaşması,\nII. sinirsel iletim ve zihinsel faaliyetin aksaması,\nIII. B ve K vitamini eksikliğinin D vitamini tarafından giderilmesi\nolaylarından hangilerinin gözlenmesi beklenir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "biyologNotu": "K vitamini kanın pıhtılaşmasında, B vitaminleri sinir sistemi ve enerji metabolizmasında görev alır; hiçbir vitamin bir başka vitaminin eksikliğini gideremez.",
+    "aciklama": "🧬 Biyolog Notu:\nK vitamini kanın pıhtılaşmasında, B vitaminleri sinir sistemi ve enerji metabolizmasında görev alır; hiçbir vitamin bir başka vitaminin eksikliğini gideremez."
+  },
+  {
+    "id": "yb_k_31",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Kış uykusuna yatan, çölde yaşayan ve uzun göç yollarını kullanan hayvanların vücudunda bol miktarda yağ depo edilmesinin nedenleri arasında;\nI. Yağ asitlerinin solunumda kullanılması sonucu bol miktarda metabolik su açığa çıkar.\nII. Deri altında depolanarak ısı kaybı önlenir.\nIII. Solunumda kullanılması sonucu bol miktarda enerji açığa çıkar.\nözelliklerinden hangileri yer alır?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Yağlar hafif olmalarına rağmen yüksek enerji vermeleri, ısı yalıtımı sağlamaları ve parçalandıklarında bol metabolik su üretmeleri nedeniyle göçmen ve çöl hayvanları için idealdir.",
+    "aciklama": "🧬 Biyolog Notu:\nYağlar hafif olmalarına rağmen yüksek enerji vermeleri, ısı yalıtımı sağlamaları ve parçalandıklarında bol metabolik su üretmeleri nedeniyle göçmen ve çöl hayvanları için idealdir."
+  },
+  {
+    "id": "yb_k_32",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Karbohidrat gruplarından K: 6 karbonlu monosakkarit, L: 5 karbonlu monosakkarit, M: Disakkarit olarak harflendirilmiştir.\nBuna göre K, L ve M molekülleri ile ilgili aşağıda verilenlerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "M molekülü hidroliz edilirse yapı birimlerine ayrılır.",
+      "Üç molekül de bitki hücrelerinde sentezlenebilir.",
+      "L molekülü DNA veya RNA'nın yapısına katılır.",
+      "Üç molekülde de C, H, O elementleri bulunur.",
+      "L molekülü enerji verici olarak kullanılır."
+    ],
+    "cevap": "L molekülü enerji verici olarak kullanılır.",
+    "biyologNotu": "5 karbonlu monosakkaritler (riboz ve deoksiriboz) nükleik asitlerin ve ATP'nin yapısına katılır; hücresel solunumda enerji verici olarak kullanılmazlar.",
+    "aciklama": "🧬 Biyolog Notu:\n5 karbonlu monosakkaritler (riboz ve deoksiriboz) nükleik asitlerin ve ATP'nin yapısına katılır; hücresel solunumda enerji verici olarak kullanılmazlar."
+  },
+  {
+    "id": "yb_k_33",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi canlıların tamamında gerçekleşen biyolojik olaylardan biri değildir?",
+    "gorsel": null,
+    "siklar": [
+      "Amino asitlerden protein üretilmesi",
+      "ATP molekülünden fosfat koparma",
+      "İnorganik maddelerden organik madde sentezlenmesi",
+      "Dehidrasyon sentezi yapma",
+      "Nükleotitlerden nükleik asitlerin sentezlenmesi"
+    ],
+    "cevap": "İnorganik maddelerden organik madde sentezlenmesi",
+    "biyologNotu": "İnorganik maddelerden organik besin sentezi (ototrof beslenme) sadece üretici canlılara özgüdür; insanlar ve mantarlar gibi tüketiciler bunu yapamaz.",
+    "aciklama": "🧬 Biyolog Notu:\nİnorganik maddelerden organik besin sentezi (ototrof beslenme) sadece üretici canlılara özgüdür; insanlar ve mantarlar gibi tüketiciler bunu yapamaz."
+  },
+  {
+    "id": "yb_k_34",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Göl, nehir, deniz gibi ortamların etrafındaki yerleşim bölgelerinde ılıman iklim oluşumu ve mevsim geçişlerinin sert yaşanmaması suyun hangi özelliği ile ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "Kohezyon kuvveti",
+      "Özgül ısı yüksekliği",
+      "Adhezyon kuvveti",
+      "Çözücü özelliği",
+      "Katısının sıvısında yüzmesi"
+    ],
+    "cevap": "Özgül ısı yüksekliği",
+    "biyologNotu": "Suyun özgül ısısı yüksek olduğu için geç ısınıp geç soğur; bu sayede su kütleleri çevresindeki iklimi yumuşatarak ani sıcaklık değişimlerini önler.",
+    "aciklama": "🧬 Biyolog Notu:\nSuyun özgül ısısı yüksek olduğu için geç ısınıp geç soğur; bu sayede su kütleleri çevresindeki iklimi yumuşatarak ani sıcaklık değişimlerini önler."
+  },
+  {
+    "id": "yb_k_35",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Yazın hava sıcaklıkları yükseldiğinde denizler çok ısı soğurmasına rağmen suyun sıcaklığı çok artış göstermez.\nBuna göre;\nI. su moleküllerinin birbirine zayıf H bağı ile bağlı olması,\nII. suyun gaz hâlden sıvı hâle geçmesi,\nIII. suyun özgül ısısının yüksek olması\nifadelerinden hangileri bu durumun nedenini açıklar?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve III",
+      "II ve III"
+    ],
+    "cevap": "I ve III",
+    "biyologNotu": "Su molekülleri arasındaki zayıf hidrojen bağları verilen ısı enerjisinin bir kısmını soğurur; bu da suya yüksek özgül ısı kazandırarak sıcaklık artışını sınırlar.",
+    "aciklama": "🧬 Biyolog Notu:\nSu molekülleri arasındaki zayıf hidrojen bağları verilen ısı enerjisinin bir kısmını soğurur; bu da suya yüksek özgül ısı kazandırarak sıcaklık artışını sınırlar."
+  },
+  {
+    "id": "yb_k_36",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "\"Canlıların arasındaki protein benzerliğine bakılarak sınıflandırma yapılır.\" hipotezini ileri süren bir bilim insanı, proteinlerin;\nI. düzenleyici molekül olması,\nII. gen kontrolünde sentezlenmeleri,\nIII. hücre zarında bol miktarda bulunması\nözelliklerinden hangilerine dayandırarak hipotezini açıklayabilir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "biyologNotu": "Proteinler doğrudan DNA'daki gen şifrelerine göre sentezlendiği için iki canlının protein benzerliği doğrudan genetik akrabalık derecelerini gösterir.",
+    "aciklama": "🧬 Biyolog Notu:\nProteinler doğrudan DNA'daki gen şifrelerine göre sentezlendiği için iki canlının protein benzerliği doğrudan genetik akrabalık derecelerini gösterir."
+  },
+  {
+    "id": "yb_k_37",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Canlı vücudunda bulunan başlıca organik molekül grupları şunlardır: Proteinler, Lipitler, Karbohidratlar, Nükleik asitler, Vitaminler.\nBuna göre bu organik molekül grupları ile ilgili,\nI. Tümü C, H ve O bulundurur.\nII. Protein ve nükleik asitlerde azot atomu bulunur.\nIII. Lipitler suda çözünen moleküllerdir.\nIV. Tümü polimer yapı gösteren örnekler bulundurur.\nyargılarından hangileri söylenemez?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve IV",
+      "II ve III",
+      "III ve IV",
+      "I, II ve III"
+    ],
+    "cevap": "III ve IV",
+    "biyologNotu": "Lipitler suda çözünmez (eter, alkol gibi organik çözücülerde çözünür). Ayrıca lipitler ve vitaminler polimer yapı göstermez.",
+    "aciklama": "🧬 Biyolog Notu:\nLipitler suda çözünmez (eter, alkol gibi organik çözücülerde çözünür). Ayrıca lipitler ve vitaminler polimer yapı göstermez."
+  },
+  {
+    "id": "yb_k_38",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Bazı eklem bacaklıların su üzerinde durması ve yürüyebilmesi, suyun hangi özelliğine kanıt gösterilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "Molekülleri arasında hidrojen bağı olması",
+      "Özgül ısısının yüksek olması",
+      "Çözücü özelliğinin güçlü olması",
+      "+4 °C'de yoğunluğunun maksimum olması",
+      "Katı, sıvı ve gaz formda bulunması"
+    ],
+    "cevap": "Molekülleri arasında hidrojen bağı olması",
+    "biyologNotu": "Su molekülleri arasındaki hidrojen bağları kohezyon kuvvetini ve yüzey gerilimini oluşturur; bu gerilim hafif böceklerin su yüzeyinde batmadan yürümesini sağlar.",
+    "aciklama": "🧬 Biyolog Notu:\nSu molekülleri arasındaki hidrojen bağları kohezyon kuvvetini ve yüzey gerilimini oluşturur; bu gerilim hafif böceklerin su yüzeyinde batmadan yürümesini sağlar."
+  },
+  {
+    "id": "yb_k_39",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "• X proteini → Metiyonin + Lösin + Valin\n• Y proteini → Metiyonin + Valin + Valin\n• Z proteini → Metiyonin + Lösin + Lösin\nYukarıda üç farklı proteinin amino asit dizilimleri verilmiştir. Buna göre,\nI. X, Y ve Z proteinlerinin sentezlendiği gen bölgeleri farklıdır.\nII. X, Y ve Z proteinleri aynı sayı ve aynı çeşit amino asitler içerir.\nIII. X, Y ve Z proteinlerindeki farklılık amino asit sayısından kaynaklanmaktadır.\nIV. X, Y ve Z farklı proteinler olmasına rağmen eşit sayıda peptit bağı içerir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "I ve IV",
+      "I, II ve IV"
+    ],
+    "cevap": "I ve IV",
+    "biyologNotu": "Üç protein de 3'er amino asitten oluştuğu için (n-1 = 2) eşit sayıda peptit bağı içerir ve farklı genlerden sentezlenmiştir; ancak amino asit çeşitleri farklıdır.",
+    "aciklama": "🧬 Biyolog Notu:\nÜç protein de 3'er amino asitten oluştuğu için (n-1 = 2) eşit sayıda peptit bağı içerir ve farklı genlerden sentezlenmiştir; ancak amino asit çeşitleri farklıdır."
+  },
+  {
+    "id": "yb_k_40",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "HCl (a) + NaOH (b) → NaCl (c) + H₂O\nYukarıda verilen tepkime ile ilgili,\nI. a asit, b baz, c tuzdur.\nII. Nötralleşme tepkimesine örnektir.\nIII. Tepkime tamamlanınca ortamın pH'si değişmiştir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Kuvvetli asit (HCl) ile kuvvetli bazın (NaOH) birleşerek tuz (NaCl) ve su oluşturması bir nötralleşme tepkimesidir ve ortamın pH değerini değiştirir.",
+    "aciklama": "🧬 Biyolog Notu:\nKuvvetli asit (HCl) ile kuvvetli bazın (NaOH) birleşerek tuz (NaCl) ve su oluşturması bir nötralleşme tepkimesidir ve ortamın pH değerini değiştirir."
+  },
+  {
+    "id": "yb_k_41",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "I. Kendine özgü organik madde sentezleme\nII. İnorganik moleküllerden organik besin sentezleme\nIII. Laktik asit üretme\nIV. Organik besin monomerlerini inorganik besinlere parçalama\nYukarıda verilen metabolik olaylardan hangileri tüm canlılar tarafından gerçekleştirilir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "III ve IV",
+      "I, III ve IV",
+      "I, II, III ve IV"
+    ],
+    "cevap": "Yalnız I",
+    "biyologNotu": "Tüm canlılar kendi DNA şifrelerine göre protein sentezler (I). Ototrof beslenme (II), laktik asit fermantasyonu (III) ve oksijenli solunum (IV) tüm canlılarda ortak değildir.",
+    "aciklama": "🧬 Biyolog Notu:\nTüm canlılar kendi DNA şifrelerine göre protein sentezler (I). Ototrof beslenme (II), laktik asit fermantasyonu (III) ve oksijenli solunum (IV) tüm canlılarda ortak değildir."
+  },
+  {
+    "id": "yb_k_42",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "DNA molekülü ile ilgili,\nI. Pürin bazları ile pirimidin bazları arasında zayıf H bağları vardır.\nII. Tek zincirinde bulunan nükleotitler birbirine fosfodiester bağı ile bağlıdır.\nIII. Prokaryotlarda nükleoit denilen bölgede, ökaryotlarda çekirdekte bulunur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "DNA'nın iki zincirini karşılıklı bazlar arasındaki zayıf hidrojen bağları, aynı zincirdeki nükleotitleri ise fosfodiester bağları bir arada tutar.",
+    "aciklama": "🧬 Biyolog Notu:\nDNA'nın iki zincirini karşılıklı bazlar arasındaki zayıf hidrojen bağları, aynı zincirdeki nükleotitleri ise fosfodiester bağları bir arada tutar."
+  },
+  {
+    "id": "yb_k_43",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Endüstriyel süreçlerle sentetik trans yağlar (margarinler) elde edilir. Trans yağlar;\nI. yağların karbohidratlarla birleştirilmesi,\nII. sıvı bitkisel yağların hidrojenle doyurularak katı hâle getirilmesi,\nIII. katı hayvansal yağların hidrojen koparılmasıyla sıvı hâle getirilmesi\nuygulamalarından hangileriyle üretilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "biyologNotu": "Doymamış sıvı bitkisel yağların laboratuvar ortamında yüksek basınç altında hidrojenle doyurulması sonucu margarin (trans yağ) elde edilir.",
+    "aciklama": "🧬 Biyolog Notu:\nDoymamış sıvı bitkisel yağların laboratuvar ortamında yüksek basınç altında hidrojenle doyurulması sonucu margarin (trans yağ) elde edilir."
+  },
+  {
+    "id": "yb_k_44",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Canlılığın devam etmesi için gerçekleşen yaşamsal olaylardan biri de boşaltımdır. Buna göre farklı canlılardaki boşaltım olaylarıyla ilgili,\nI. Bir hücreli canlılar atık maddeleri hücre yüzeyinden dışarı atar.\nII. Tatlı sularda yaşayan amip, öglena ve paramesyum gibi bir hücreliler fazla suyu kontraktil kofuluyla hücreden uzaklaştırır.\nIII. Bitkilerde gövdeden gelen fazla su, yaprak uçlarından damlama yolu ile atılabilir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Kontraktil koful fazla suyu ATP harcayarak dışarı atar; bitkilerde ise nemin yüksek olduğu zamanlarda hidatotlardan damlama (gutasyon) ile fazla su ve tuz atılır.",
+    "aciklama": "🧬 Biyolog Notu:\nKontraktil koful fazla suyu ATP harcayarak dışarı atar; bitkilerde ise nemin yüksek olduğu zamanlarda hidatotlardan damlama (gutasyon) ile fazla su ve tuz atılır."
+  },
+  {
+    "id": "yb_k_45",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "D vitamininin eksikliği B vitamininin eksikliğine göre daha geç ortaya çıkar. Bu durum;\nI. D vitamininin provitamin olarak alınabilmesi,\nII. D vitamininin daha çok hayvansal kaynaklı olması,\nIII. D vitamininin fazlasının karaciğerde depolanması\nnedenlerinden hangileri ile açıklanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız III",
+    "biyologNotu": "Eksikliğin geç ortaya çıkmasının temel sebebi D vitamininin yağda çözünmesi ve fazlasının karaciğerde depolanabilmesidir; B vitamini ise depolanmadığı için eksikliği hemen hissedilir.",
+    "aciklama": "🧬 Biyolog Notu:\nEksikliğin geç ortaya çıkmasının temel sebebi D vitamininin yağda çözünmesi ve fazlasının karaciğerde depolanabilmesidir; B vitamini ise depolanmadığı için eksikliği hemen hissedilir."
+  },
+  {
+    "id": "yb_k_46",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Bir insanda;\nI. Katabolizma reaksiyonları düşüktür.\nII. Anabolizma reaksiyonları yüksektir.\nIII. Katabolizma ve anabolizma olayları birbirine denktir.\ndurumlarından hangileri birlikte düşünüldüğünde bireyin çocuk yaşta olduğu söylenebilir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "biyologNotu": "Büyüme çağındaki çocuklarda yapım (anabolizma) hızı yıkım (katabolizma) hızından büyüktür. Yetişkinlerde denge vardır, yaşlılarda ise yıkım öne geçer.",
+    "aciklama": "🧬 Biyolog Notu:\nBüyüme çağındaki çocuklarda yapım (anabolizma) hızı yıkım (katabolizma) hızından büyüktür. Yetişkinlerde denge vardır, yaşlılarda ise yıkım öne geçer."
+  },
+  {
+    "id": "yb_k_47",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Mineraller canlıların yaşaması için gerekli inorganik maddelerdir. Buna göre minerallerle ilgili,\nI. Ototrof canlılar mineralleri dışarıdan hazır almak zorunda değildir.\nII. Hayvanlar bol su içerek mineral ihtiyacının tamamını karşılayabilir.\nIII. Heterotrof canlıların ihtiyaç duyduğu mineral miktarı, dışarıdan almak zorunda olduğu besin miktarından fazladır.\nyargılarından hangileri söylenemez?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Hiçbir canlı mineral sentezleyemez; ototrof da olsa heterotrof da olsa tüm canlılar mineralleri doğadan hazır almak zorundadır.",
+    "aciklama": "🧬 Biyolog Notu:\nHiçbir canlı mineral sentezleyemez; ototrof da olsa heterotrof da olsa tüm canlılar mineralleri doğadan hazır almak zorundadır."
+  },
+  {
+    "id": "yb_k_48",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Vücuttaki yağ oranının artmasına şişmanlık, tıptaki adıyla obezite denir. Obezite vücutta sağlığı tehlikeye sokacak ölçüde fazla miktarda yağ birikmesi sonucu ortaya çıkan bir hastalıktır. Obezite, genetik ve çevresel etkilere bağlı olarak meydana gelir ve hayatı tehdit eden sonuçlar doğurur.\nBuna göre obezite ile ilgili,\nI. Hareketin çok az olduğu yaşam tarzı obeziteyi hızlandırır.\nII. Obezite ile ülkelerin gelişmişliği arasında ters orantı vardır.\nIII. Obezite ile mücadele etmek için hazır gıdalardan uzak durulmalıdır.\nyargılarından hangileri söylenemez?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "biyologNotu": "Hareketsiz yaşam ve fast-food (hazır gıda) tüketimi obeziteyi tetikler; gelişmişlik düzeyi arttıkça hareketsizlik ve işlenmiş gıda tüketimi arttığından obezite oranları da yükselmektedir.",
+    "aciklama": "🧬 Biyolog Notu:\nHareketsiz yaşam ve fast-food (hazır gıda) tüketimi obeziteyi tetikler; gelişmişlik düzeyi arttıkça hareketsizlik ve işlenmiş gıda tüketimi arttığından obezite oranları da yükselmektedir."
+  },
+  {
+    "id": "yb_k_49",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "I. Enzim   II. Hormon   III. DNA   IV. İnterferon   V. Hemoglobin\nYukarıda verilenlerden hangisinin yapısında amino aside rastlanmaz?",
+    "gorsel": null,
+    "siklar": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "cevap": "III",
+    "biyologNotu": "DNA nükleotitlerden oluşan bir nükleik asittir, yapısında amino asit bulunmaz. Enzim, interferon, hemoglobin ve birçok hormon protein yapılıdır.",
+    "aciklama": "🧬 Biyolog Notu:\nDNA nükleotitlerden oluşan bir nükleik asittir, yapısında amino asit bulunmaz. Enzim, interferon, hemoglobin ve birçok hormon protein yapılıdır."
+  },
+  {
+    "id": "yb_k_50",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Canlıların bulundukları çevrede yaşamasını sağlayan kalıtsal, yapısal veya davranışsal değişikliklere \"adaptasyon\" denir.\nBuna göre;\nI. kutup bölgelerinde yaşayan hayvanların kalın bir yağ tabakasına sahip olması,\nII. yunusun memeli bir canlı olmasına rağmen balık şeklinde olması,\nIII. sürüngenlerin boşaltım atığı olarak ürik asit atması\ndurumlarından hangileri adaptasyona örnektir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Üç özellik de canlının yaşadığı ortama uyum sağlamasını ve hayatta kalma/üreme şansını artıran kalıtsal adaptasyonlardır.",
+    "aciklama": "🧬 Biyolog Notu:\nÜç özellik de canlının yaşadığı ortama uyum sağlamasını ve hayatta kalma/üreme şansını artıran kalıtsal adaptasyonlardır."
+  },
+  {
+    "id": "yb_k_51",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıda bazı mineraller ve eksikliklerinde görülen rahatsızlıklar karışık olarak verilmiştir:\nI. Guatr — a. Demir\nII. Kemik erimesi — b. Kalsiyum\nIII. Kansızlık — c. İyot\nIV. Dişlerde çürüme — d. Flor\nBu mineraller ve eksikliklerinde görülen rahatsızlıklar aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "I → a, II → b, III → c, IV → d",
+      "I → a, II → c, III → d, IV → b",
+      "I → c, II → b, III → a, IV → d",
+      "I → b, II → a, III → c, IV → d",
+      "I → a, II → c, III → b, IV → d"
+    ],
+    "cevap": "I → c, II → b, III → a, IV → d",
+    "biyologNotu": "İyot eksikliği tiroit bezinin büyümesine (guatr), kalsiyum kemik erimesine, demir kansızlığa (anemi), flor ise diş çürümelerine yol açar.",
+    "aciklama": "🧬 Biyolog Notu:\nİyot eksikliği tiroit bezinin büyümesine (guatr), kalsiyum kemik erimesine, demir kansızlığa (anemi), flor ise diş çürümelerine yol açar."
+  },
+  {
+    "id": "yb_k_52",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Homeostazi, kararlı iç denge demektir. Canlıların yaşamlarını devam ettirebilmeleri için iç dengelerini sağlamaları ve bunu korumaları gerekir.\nBuna göre insanda;\nI. kanın pH derecesinin 7,4'te tutulması,\nII. vücut atıklarının boşaltım yoluyla uzaklaştırılması,\nIII. vücut sıcaklığının 36,5 °C'ye yakın tutulması\ndurumlarından hangileri homeostazi için gereklidir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Kan pH'sinin korunması, zararlı atıkların uzaklaştırılması ve vücut sıcaklığının sabit tutulması kararlı iç dengenin (homeostazi) temel şartlarıdır.",
+    "aciklama": "🧬 Biyolog Notu:\nKan pH'sinin korunması, zararlı atıkların uzaklaştırılması ve vücut sıcaklığının sabit tutulması kararlı iç dengenin (homeostazi) temel şartlarıdır."
+  },
+  {
+    "id": "yb_k_53",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "A + B —(ATP)→ C + H₂O\nYukarıda verilen tepkime ile ilgili,\nI. Dehidrasyon tepkimesidir.\nII. Endergoniktir.\nIII. A ile B arasındaki bağ çeşidi C'nin karbohidrat veya protein olduğunun bilinmesinde etkilidir.\nyorumlarından hangileri doğru olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Küçük moleküllerin ATP harcanarak (endergonik) birleşip su açığa çıkarması dehidrasyondur. Glikozit bağı karbohidratı, peptit bağı ise proteini işaret eder.",
+    "aciklama": "🧬 Biyolog Notu:\nKüçük moleküllerin ATP harcanarak (endergonik) birleşip su açığa çıkarması dehidrasyondur. Glikozit bağı karbohidratı, peptit bağı ise proteini işaret eder."
+  },
+  {
+    "id": "yb_k_54",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "I. Işık enerjisini kullanarak organik besin sentezleme\nII. Organik moleküllerin inorganik maddelere kadar parçalanması\nIII. DNA'daki şifreye göre organik madde sentezleme\nIV. Proteinlerden amino asit elde etme\nYukarıdaki anabolik ve katabolik olaylar eşleştirildiğinde aşağıdakilerden hangisi doğru olur?",
+    "gorsel": null,
+    "siklar": [
+      "Anabolizma: I ve III / Katabolizma: II ve IV",
+      "Anabolizma: Yalnız I / Katabolizma: II, III ve IV",
+      "Anabolizma: Yalnız III / Katabolizma: I, II ve IV",
+      "Anabolizma: II ve III / Katabolizma: I ve IV",
+      "Anabolizma: I ve II / Katabolizma: III ve IV"
+    ],
+    "cevap": "Anabolizma: I ve III / Katabolizma: II ve IV",
+    "biyologNotu": "Fotosentez (I) ve protein sentezi (III) yapım (anabolizma); hücresel solunum (II) ve hidroliz/sindirim (IV) yıkım (katabolizma) olaylarıdır.",
+    "aciklama": "🧬 Biyolog Notu:\nFotosentez (I) ve protein sentezi (III) yapım (anabolizma); hücresel solunum (II) ve hidroliz/sindirim (IV) yıkım (katabolizma) olaylarıdır."
+  },
+  {
+    "id": "yb_k_55",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Canlının hayatını devam ettirebilmesi için;\nI. homeostasi,\nII. üreme,\nIII. boşaltım\nolaylarından hangilerini gerçekleştirmesi zorunludur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve III",
+    "biyologNotu": "Üreme bireyin kendi yaşamı için değil, neslinin devamı için zorunludur. Homeostasi ve boşaltım ise bireysel yaşamın devamı için şarttır.",
+    "aciklama": "🧬 Biyolog Notu:\nÜreme bireyin kendi yaşamı için değil, neslinin devamı için zorunludur. Homeostasi ve boşaltım ise bireysel yaşamın devamı için şarttır."
+  },
+  {
+    "id": "yb_k_56",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "I. Kas hücresi   II. Kas doku   III. Kalp   IV. Organizma   V. Kas proteini\nBazı canlılarda görülen numaralandırılmış biyolojik organizasyon örnekleri basitten gelişmişe doğru sıralandığında hangisi baştan ikinci olur?",
+    "gorsel": null,
+    "siklar": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "cevap": "I",
+    "biyologNotu": "Basitten gelişmişe sıralama: Kas proteini (V - molekül) → Kas hücresi (I - hücre) → Kas doku (II - doku) → Kalp (III - organ) → Organizma (IV). Baştan ikinci Kas hücresi (I) olur.",
+    "aciklama": "🧬 Biyolog Notu:\nBasitten gelişmişe sıralama: Kas proteini (V - molekül) → Kas hücresi (I - hücre) → Kas doku (II - doku) → Kalp (III - organ) → Organizma (IV). Baştan ikinci Kas hücresi (I) olur."
+  },
+  {
+    "id": "yb_k_57",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "İnsanda mide öz suyunun pH'si yaklaşık 2'dir. İnsanlarda idrarın normal pH'si 4-8 arasında değişmekle birlikte ortalama 6 olduğu söylenebilir.\nBuna göre mide öz suyu ile ortalama bir idrar karşılaştırılacak olursa,\nI. Mide öz suyundaki H⁺ iyonu derişimi idrara göre çok fazladır.\nII. Mide öz suyunda bazik ortamda çalışan enzimler daha hızlı çalışır.\nIII. İnsan vücudunda farklı pH'de sıvılar mevcuttur.\nyorumlarından hangileri yapılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve III",
+    "biyologNotu": "pH değeri küçüldükçe ortamdaki H⁺ iyonu derişimi ve asitlik artar. Mide öz suyu kuvvetli asidiktir ve burada asidik ortam enzimleri (örneğin pepsin) çalışır.",
+    "aciklama": "🧬 Biyolog Notu:\npH değeri küçüldükçe ortamdaki H⁺ iyonu derişimi ve asitlik artar. Mide öz suyu kuvvetli asidiktir ve burada asidik ortam enzimleri (örneğin pepsin) çalışır."
+  },
+  {
+    "id": "yb_k_58",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Nötral yağlarla (trigliseritlerle) ilgili,\nI. İnsan vücudunda dışarıdan alınan besinin fazlasını depolamak için kullanılan başlıca moleküldür.\nII. Eklem bölgelerinde bulunarak ya da organların etrafını sararak sürtünmeyi azaltır.\nIII. Ökaryot hücre yapısına sahip canlılarda hücre duvarının temel bileşenidir.\nIV. Oksijenli solunumda kullanıldığında aynı miktarda karbohidratlara göre iki kat daha fazla enerji verir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız II",
+      "I ve IV",
+      "II ve IV",
+      "I, II ve IV",
+      "I, II, III ve IV"
+    ],
+    "cevap": "I, II, III ve IV",
+    "biyologNotu": "Nötral yağlar yüksek enerji deposudur ve iç organları darbelere karşı korur. (Not: Kaynak cevap anahtarı E şıkkını esas almıştır; ancak YKS müfredatında hücre duvarının temel bileşeni bitkilerde selüloz, mantarlarda kitindir.)",
+    "aciklama": "🧬 Biyolog Notu:\nNötral yağlar yüksek enerji deposudur ve iç organları darbelere karşı korur. (Not: Kaynak cevap anahtarı E şıkkını esas almıştır; ancak YKS müfredatında hücre duvarının temel bileşeni bitkilerde selüloz, mantarlarda kitindir.)"
+  },
+  {
+    "id": "yb_k_59",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Bir ATP molekülünün yapısı düşünüldüğünde aşağıdaki kavramlardan hangisi \"Adenozin\" ifadesinin karşılığı olacaktır?",
+    "gorsel": null,
+    "siklar": [
+      "Adenin + Riboz",
+      "Adenin + Fosfat",
+      "Adenin + Riboz + Fosfat",
+      "Adenin + Riboz + Fosfat + Fosfat",
+      "Adenin + Riboz + Fosfat + Fosfat + Fosfat"
+    ],
+    "cevap": "Adenin + Riboz",
+    "biyologNotu": "Adenin bazı ile 5 karbonlu riboz şekerinin glikozit bağıyla birleşmesiyle oluşan nükleozit yapıya Adenozin denir.",
+    "aciklama": "🧬 Biyolog Notu:\nAdenin bazı ile 5 karbonlu riboz şekerinin glikozit bağıyla birleşmesiyle oluşan nükleozit yapıya Adenozin denir."
+  },
+  {
+    "id": "yb_k_60",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi ototrof bir organizmanın kendine özgü reaksiyonları ile üretemeyeceği bir maddedir?",
+    "gorsel": null,
+    "siklar": [
+      "Glukoz",
+      "Madensel tuz",
+      "ATP",
+      "Amino asit",
+      "Yağ asidi"
+    ],
+    "cevap": "Madensel tuz",
+    "biyologNotu": "Madensel tuzlar (mineraller) inorganik maddelerdir. Ototrof canlılar organik besinleri sentezleyebilir ama mineralleri dışarıdan hazır almak zorundadır.",
+    "aciklama": "🧬 Biyolog Notu:\nMadensel tuzlar (mineraller) inorganik maddelerdir. Ototrof canlılar organik besinleri sentezleyebilir ama mineralleri dışarıdan hazır almak zorundadır."
+  },
+  {
+    "id": "yb_k_61",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Bir su damlasının damlamadan önceki son anına kadar çeşmeye tutunmasını sağlayan kuvvet .......... kuvveti iken damlanın kendine özgü şeklinin oluşmasını sağlayan kuvvet .......... kuvvetidir ve bu kuvvetin oluşmasında .......... en etkin rolü oynar.\nBu cümlede boş bırakılan yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?",
+    "gorsel": null,
+    "siklar": [
+      "kohezyon - adezyon - hidrojen bağı",
+      "adezyon - kohezyon - kovalent bağ",
+      "çekim - yapışma - hidrojen bağı",
+      "adezyon - kohezyon - hidrojen bağı",
+      "yapışma - çekim - iyonik bağ"
+    ],
+    "cevap": "adezyon - kohezyon - hidrojen bağı",
+    "biyologNotu": "Suyun farklı bir yüzeye (çeşmeye) tutunması adezyon, su moleküllerinin birbirini çekerek küresel damla oluşturması ise hidrojen bağlarının sağladığı kohezyon kuvvetidir.",
+    "aciklama": "🧬 Biyolog Notu:\nSuyun farklı bir yüzeye (çeşmeye) tutunması adezyon, su moleküllerinin birbirini çekerek küresel damla oluşturması ise hidrojen bağlarının sağladığı kohezyon kuvvetidir."
+  },
+  {
+    "id": "yb_k_62",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Doğada bulunan inorganik maddelerin canlılık için çok sayıda görevleri bulunmaktadır. Bunlardan bazıları hormonların yapısına katılma, hücre zarının ana iskeletini oluşturma, bileşik enzimlere kofaktör olarak katılmadır.\nBu parçada inorganik maddelerin;\nI. solunumda enerji verici olma,\nII. yapısal olma,\nIII. düzenleyici olma\ngörevlerinden hangilerine değinilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve III",
+      "II ve III"
+    ],
+    "cevap": "II ve III",
+    "biyologNotu": "İnorganik maddeler solunumda kesinlikle enerji verici olarak kullanılmaz. Hücre zarına katılma yapısal (II), hormon ve enzimlere katılma düzenleyici (III) görevdir.",
+    "aciklama": "🧬 Biyolog Notu:\nİnorganik maddeler solunumda kesinlikle enerji verici olarak kullanılmaz. Hücre zarına katılma yapısal (II), hormon ve enzimlere katılma düzenleyici (III) görevdir."
+  },
+  {
+    "id": "yb_k_63",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Sırası ile aşağıdaki minerallerden hangilerinin eksikliğinde kişide anemi, guatr ve bağışıklık sisteminde zayıflama görülür?",
+    "gorsel": null,
+    "siklar": [
+      "Fe - I - Zn",
+      "Fe - Ca - P",
+      "Ca - P - N",
+      "Na - Mg - Fe",
+      "P - I - Ca"
+    ],
+    "cevap": "Fe - I - Zn",
+    "biyologNotu": "Demir (Fe) eksikliğinde kansızlık (anemi), İyot (I) eksikliğinde basit guatr, Çinko (Zn) eksikliğinde ise bağışıklık sisteminde zayıflama ve yaraların geç iyileşmesi görülür.",
+    "aciklama": "🧬 Biyolog Notu:\nDemir (Fe) eksikliğinde kansızlık (anemi), İyot (I) eksikliğinde basit guatr, Çinko (Zn) eksikliğinde ise bağışıklık sisteminde zayıflama ve yaraların geç iyileşmesi görülür."
+  },
+  {
+    "id": "yb_k_64",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Canlılarda;\nI. protein sentezleme,\nII. ATP harcama,\nIII. hücresel yapıya sahip olma\nözelliklerinden hangileri evrenseldir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Prokaryot veya ökaryot ayrımı olmaksızın yeryüzündeki tüm canlı hücreler ribozomda protein sentezler, ATP üretip harcar ve hücresel yapı gösterir.",
+    "aciklama": "🧬 Biyolog Notu:\nProkaryot veya ökaryot ayrımı olmaksızın yeryüzündeki tüm canlı hücreler ribozomda protein sentezler, ATP üretip harcar ve hücresel yapı gösterir."
+  },
+  {
+    "id": "yb_k_65",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Bir hayvan hücresinde protein sentezi sırasında aşağıdaki moleküllerden hangisinin miktarı artar?",
+    "gorsel": null,
+    "siklar": [
+      "ATP",
+      "Amino asit",
+      "Ribozom",
+      "Su",
+      "Enzim"
+    ],
+    "cevap": "Su",
+    "biyologNotu": "Protein sentezi bir dehidrasyon tepkimesidir: n(Amino asit) → Protein + (n-1)H₂O. Bu sırada ATP ve amino asit azalır, enzim ve ribozom miktarı sabit kalır, su artar.",
+    "aciklama": "🧬 Biyolog Notu:\nProtein sentezi bir dehidrasyon tepkimesidir: n(Amino asit) → Protein + (n-1)H₂O. Bu sırada ATP ve amino asit azalır, enzim ve ribozom miktarı sabit kalır, su artar."
+  },
+  {
+    "id": "yb_k_66",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Sağlıklı bir insanda aşağıda verilen hücrelerden hangisi ATP üretmek için mitokondrilerini kullanamaz?",
+    "gorsel": null,
+    "siklar": [
+      "Sperm",
+      "Yumurta",
+      "Nöron",
+      "Epitel",
+      "Dolaşımdaki alyuvar"
+    ],
+    "cevap": "Dolaşımdaki alyuvar",
+    "biyologNotu": "Memelilerin olgun alyuvar hücreleri daha fazla oksijen taşıyabilmek için çekirdek ve mitokondri dahil tüm organellerini kaybeder; ATP'yi sadece glikoliz (laktik asit fermantasyonu) ile üretirler.",
+    "aciklama": "🧬 Biyolog Notu:\nMemelilerin olgun alyuvar hücreleri daha fazla oksijen taşıyabilmek için çekirdek ve mitokondri dahil tüm organellerini kaybeder; ATP'yi sadece glikoliz (laktik asit fermantasyonu) ile üretirler."
+  },
+  {
+    "id": "yb_k_67",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Bütün canlı hücrelerde;\nI. mineral kullanma,\nII. su tüketme,\nIII. kendine özgü molekül sentezleme\nolaylarından hangileri ortak olarak gerçekleşir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Bütün canlı hücreler metabolik faaliyetleri için suya ve minerallere ihtiyaç duyar; ayrıca kendi genlerine özgü protein/enzim sentezi gerçekleştirir.",
+    "aciklama": "🧬 Biyolog Notu:\nBütün canlı hücreler metabolik faaliyetleri için suya ve minerallere ihtiyaç duyar; ayrıca kendi genlerine özgü protein/enzim sentezi gerçekleştirir."
+  },
+  {
+    "id": "yb_k_68",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "İnsan vücudunda görev alan minerallerle,\n• Kas sisteminin çalışmasında görev alır.\n• Mide öz suyunun üretiminde görev alır.\n• Kanın pıhtılaşma reaksiyonlarında görev alır.\n• Kanın osmotik basıncı için öncelikli ve önemlidir.\nbilgileri eşleştirildiğinde aşağıdaki minerallerden hangisinin dışarıda kalması beklenir?",
+    "gorsel": null,
+    "siklar": [
+      "Klor",
+      "Sodyum",
+      "Magnezyum",
+      "Kalsiyum",
+      "Bakır"
+    ],
+    "cevap": "Bakır",
+    "biyologNotu": "Magnezyum kas çalışmasında, Klor mide asidi (HCl) üretiminde, Kalsiyum kanın pıhtılaşmasında, Sodyum ise kanın ozmotik basıncında görev alır; Bakır dışarıda kalır.",
+    "aciklama": "🧬 Biyolog Notu:\nMagnezyum kas çalışmasında, Klor mide asidi (HCl) üretiminde, Kalsiyum kanın pıhtılaşmasında, Sodyum ise kanın ozmotik basıncında görev alır; Bakır dışarıda kalır."
+  },
+  {
+    "id": "yb_k_69",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Yapısal bir polisakkarit olan kitin ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Birçok mantarın hücre zarının yapısına katılır.",
+      "Böceklerin dış iskeletlerinde bulunur.",
+      "Kalsiyum karbonat ile birleşince sertleşir.",
+      "Diğer polisakkaritlerden farklı olarak azot içerir.",
+      "Ameliyat ipliği yapımında kullanılır."
+    ],
+    "cevap": "Birçok mantarın hücre zarının yapısına katılır.",
+    "biyologNotu": "Kitin mantarların hücre zarının değil, hücre duvarının (çeperinin) yapısına katılır.",
+    "aciklama": "🧬 Biyolog Notu:\nKitin mantarların hücre zarının değil, hücre duvarının (çeperinin) yapısına katılır."
+  },
+  {
+    "id": "yb_k_70",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Canlıların karakteristik özelliklerinden bazıları şunlardır: Boşaltım, Hareket, Solunum, Üreme, Adaptasyon.\nBuna göre;\nI. kum tilkisinin postunun üst kısmının kahverengi alt kısmının beyaz renkli olması,\nII. memelilerin azotlu artıkları vücutlarından atması,\nIII. bitkilerin ışığa doğru yönelmesi,\nIV. metabolik enerji ihtiyacının karşılanması\nörneklerinin karakteristik özelliklerle eşleştirilmeleri durumunda aşağıdakilerden hangisi açıkta kalır?",
+    "gorsel": null,
+    "siklar": [
+      "Üreme",
+      "Adaptasyon",
+      "Solunum",
+      "Hareket",
+      "Boşaltım"
+    ],
+    "cevap": "Üreme",
+    "biyologNotu": "I → Adaptasyon, II → Boşaltım, III → Hareket (yönelim/tropizma), IV → Solunum ile eşleşir; Üreme dışarıda kalır.",
+    "aciklama": "🧬 Biyolog Notu:\nI → Adaptasyon, II → Boşaltım, III → Hareket (yönelim/tropizma), IV → Solunum ile eşleşir; Üreme dışarıda kalır."
+  },
+  {
+    "id": "yb_k_71",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Bir DNA molekülünde meydana gelen değişim aşağıdaki moleküllerden hangisinin yapısını doğrudan etkiler?",
+    "gorsel": null,
+    "siklar": [
+      "Polisakkarit",
+      "Disakkarit",
+      "Trigliserit",
+      "Polipeptit",
+      "Vitamin"
+    ],
+    "cevap": "Polipeptit",
+    "biyologNotu": "Proteinler (polipeptitler) doğrudan DNA'daki nükleotit şifresine göre sentezlendiği için DNA'daki bir mutasyon doğrudan polipeptit yapısını etkiler.",
+    "aciklama": "🧬 Biyolog Notu:\nProteinler (polipeptitler) doğrudan DNA'daki nükleotit şifresine göre sentezlendiği için DNA'daki bir mutasyon doğrudan polipeptit yapısını etkiler."
+  },
+  {
+    "id": "yb_k_72",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "mRNA için verilen aşağıdaki ifadelerden hangisi her zaman doğru değildir?",
+    "gorsel": null,
+    "siklar": [
+      "G/S oranı 1'e eşittir.",
+      "Riboz / Fosfat oranı 1'e eşittir.",
+      "Riboz / Nükleotit oranı 1'e eşittir.",
+      "Fosfat / Nükleotit oranı 1'e eşittir.",
+      "Toplam baz / Toplam şeker oranı 1'e eşittir."
+    ],
+    "cevap": "G/S oranı 1'e eşittir.",
+    "biyologNotu": "mRNA tek zincirli bir nükleik asit olduğu için karşılıklı baz eşleşmesi bulunmaz; bu nedenle Guanin sayısı Sitozin sayısına eşit olmak zorunda değildir.",
+    "aciklama": "🧬 Biyolog Notu:\nmRNA tek zincirli bir nükleik asit olduğu için karşılıklı baz eşleşmesi bulunmaz; bu nedenle Guanin sayısı Sitozin sayısına eşit olmak zorunda değildir."
+  },
+  {
+    "id": "yb_k_73",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "İnsan hücrelerinde bulunan;\nI. mineral,\nII. vitamin,\nIII. temel amino asit\nmoleküllerinden hangilerinin solunumda kullanılması sonucu ATP üretilemez?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "biyologNotu": "Mineraller ve vitaminler hücresel solunumda substrat olarak kullanılmaz, yani enerji vermezler; amino asitler ise zorunlu durumlarda solunuma katılarak ATP üretebilir.",
+    "aciklama": "🧬 Biyolog Notu:\nMineraller ve vitaminler hücresel solunumda substrat olarak kullanılmaz, yani enerji vermezler; amino asitler ise zorunlu durumlarda solunuma katılarak ATP üretebilir."
+  },
+  {
+    "id": "yb_k_74",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "I. Saprotrof bakteri   II. Mantar   III. Tam parazit olmayan bitki\nYukarıdaki canlılardan hangileri ihtiyaç duyduğu vitaminleri ışık enerjisi ile sentezleyebilir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız III",
+    "biyologNotu": "Fotosentez yaparak ışık enerjisini kimyasal bağ enerjisine çeviren ve kendi organik besinlerini (vitamin dahil) üreten tek grup yeşil bitkilerdir.",
+    "aciklama": "🧬 Biyolog Notu:\nFotosentez yaparak ışık enerjisini kimyasal bağ enerjisine çeviren ve kendi organik besinlerini (vitamin dahil) üreten tek grup yeşil bitkilerdir."
+  },
+  {
+    "id": "yb_k_75",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Asitlerle ilgili aşağıda verilen ifadelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "pH değeri 7'nin altındadır.",
+      "Sulu çözeltilerine hidrojen iyonu verir.",
+      "Tamamı inorganik yapılıdır.",
+      "Bazlarla birleşerek tuzları oluşturur.",
+      "Tatları ekşidir."
+    ],
+    "cevap": "Tamamı inorganik yapılıdır.",
+    "biyologNotu": "HCl gibi inorganik asitlerin yanında amino asit, yağ asidi, laktik asit ve sitrik asit gibi organik yapılı asitler de vardır.",
+    "aciklama": "🧬 Biyolog Notu:\nHCl gibi inorganik asitlerin yanında amino asit, yağ asidi, laktik asit ve sitrik asit gibi organik yapılı asitler de vardır."
+  },
+  {
+    "id": "yb_k_76",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen olaylardan hangisi gerçekleştiği sırada ATP üretimine neden olur?",
+    "gorsel": null,
+    "siklar": [
+      "Glukozlardan polimer sentezi",
+      "Proteinlerin amino aside yıkımı",
+      "DNA replikasyonu",
+      "Yağ asitlerinin karbon dioksite kadar yıkımı",
+      "Hücrenin dış ortamdan su alması"
+    ],
+    "cevap": "Yağ asitlerinin karbon dioksite kadar yıkımı",
+    "biyologNotu": "Yağ asitlerinin CO₂ ve H₂O'ya kadar parçalanması oksijenli solunumdur ve yüksek miktarda ATP üretimi sağlar.",
+    "aciklama": "🧬 Biyolog Notu:\nYağ asitlerinin CO₂ ve H₂O'ya kadar parçalanması oksijenli solunumdur ve yüksek miktarda ATP üretimi sağlar."
+  },
+  {
+    "id": "yb_k_77",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Birbirlerine bağlı çok sayıda benzer ya da özdeş monomerden meydana gelmiş uzun moleküllere polimer denir.\nBuna göre, aşağıdaki makromoleküllerden hangisi polimer değildir?",
+    "gorsel": null,
+    "siklar": [
+      "Nötral yağ",
+      "Protein",
+      "Glikojen",
+      "DNA",
+      "Nişasta"
+    ],
+    "cevap": "Nötral yağ",
+    "biyologNotu": "Nötral yağlar (trigliseritler) büyük moleküller olmalarına rağmen çok sayıda benzer monomerin uç uca eklenmesiyle oluşmadıkları için polimer kabul edilmezler.",
+    "aciklama": "🧬 Biyolog Notu:\nNötral yağlar (trigliseritler) büyük moleküller olmalarına rağmen çok sayıda benzer monomerin uç uca eklenmesiyle oluşmadıkları için polimer kabul edilmezler."
+  },
+  {
+    "id": "yb_k_78",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Canlılara ait karakteristik özelliklerden bazıları şunlardır:\n• Organik maddelerden enerji üretme\n• Değişen çevre şartlarına uyum gösterme\n• Metabolik atıkları vücuttan uzaklaştırma\n• Neslin devamını sağlama\nBu metinde aşağıdaki kavramlardan hangisinin tanımına yer verilmemiştir?",
+    "gorsel": null,
+    "siklar": [
+      "Solunum",
+      "Boşaltım",
+      "Adaptasyon",
+      "Üreme",
+      "Homeostasi"
+    ],
+    "cevap": "Homeostasi",
+    "biyologNotu": "Sırasıyla solunum, adaptasyon, boşaltım ve üreme tanımlanmıştır; kararlı iç denge anlamına gelen homeostasi metinde yer almaz.",
+    "aciklama": "🧬 Biyolog Notu:\nSırasıyla solunum, adaptasyon, boşaltım ve üreme tanımlanmıştır; kararlı iç denge anlamına gelen homeostasi metinde yer almaz."
+  },
+  {
+    "id": "yb_k_79",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilenlerden hangisi tüm canlılarda gerçekleştirilir?",
+    "gorsel": null,
+    "siklar": [
+      "Defosforilasyon",
+      "CO₂ özümlemesi",
+      "Oksijenli solunum",
+      "Eşeysiz üreme",
+      "Organik besin sentezleme"
+    ],
+    "cevap": "Defosforilasyon",
+    "biyologNotu": "ATP'nin hidroliz edilerek enerjisinin açığa çıkarılması (defosforilasyon) tüm canlı hücrelerin ortak yaşamsal faaliyetidir.",
+    "aciklama": "🧬 Biyolog Notu:\nATP'nin hidroliz edilerek enerjisinin açığa çıkarılması (defosforilasyon) tüm canlı hücrelerin ortak yaşamsal faaliyetidir."
+  },
+  {
+    "id": "yb_k_80",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki minerallerden hangisi canlılar için en önemli enerji moleküllerinin yapısına katılır?",
+    "gorsel": null,
+    "siklar": [
+      "K",
+      "P",
+      "Cl",
+      "Fe",
+      "F"
+    ],
+    "cevap": "P",
+    "biyologNotu": "Fosfor (P), hücrenin evrensel enerji molekülü olan ATP'nin (Adenozin Trifosfat) yapısındaki 3 fosfat grubunun temel elementidir.",
+    "aciklama": "🧬 Biyolog Notu:\nFosfor (P), hücrenin evrensel enerji molekülü olan ATP'nin (Adenozin Trifosfat) yapısındaki 3 fosfat grubunun temel elementidir."
+  },
+  {
+    "id": "yb_k_81",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Aşağıda hayvanlarda bazı minerallerin kullanım yerleri verilmiştir:\nI. Azot: DNA molekülünün yapısı\nII. Fosfor: ATP molekülünün yapısı\nIII. Demir: Klorofil pigmentinin yapısı\nIV. Kükürt: Proteinlerin yapısı\nV. İyot: Hormonların yapısı\nBuna göre eşleştirmelerden hangisinde hata yapılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "cevap": "III",
+    "biyologNotu": "Klorofil pigmentinin yapısına Demir (Fe) değil Magnezyum (Mg) katılır; Demir klorofil sentezi için gerekli enzimin kofaktörüdür ve hemoglobinin yapısına katılır.",
+    "aciklama": "🧬 Biyolog Notu:\nKlorofil pigmentinin yapısına Demir (Fe) değil Magnezyum (Mg) katılır; Demir klorofil sentezi için gerekli enzimin kofaktörüdür ve hemoglobinin yapısına katılır."
+  },
+  {
+    "id": "yb_k_82",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Su ile ilgili bazı sorular ve cevapları şu şekildedir:\nSorular: I. Enzimler için önemi nedir? / II. Göl çevresinin ılıman olması suyun hangi özelliği ile ilgilidir? / III. Böceklerin su üzerinde durabilmesi suyun hangi özelliği ile sağlanır? / IV. Buzul çağlarında sudaki canlılığın son bulmamasını suyun hangi özelliğine bağlayabiliriz? / V. Fotosentez reaksiyonlarında oksijen nasıl açığa çıkar?\nCevaplar: Metabolik olaylar için ortam yaratır. / Katı hâli sıvısında yüzer. / Kohezyon kuvvetini oluşturur. / Yüksek özgül ısı değerine sahiptir.\nNumaralanmış sorularla cevaplar eşleştirildiğinde verilen sorulardan hangisi açıkta kalır?",
+    "gorsel": null,
+    "siklar": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "cevap": "V",
+    "biyologNotu": "I → Metabolik ortam, II → Yüksek özgül ısı, III → Kohezyon kuvveti, IV → Katı halinin sıvısında yüzmesi (buzun üste çıkması) ile eşleşir; fotolizle ilgili olan V açıkta kalır.",
+    "aciklama": "🧬 Biyolog Notu:\nI → Metabolik ortam, II → Yüksek özgül ısı, III → Kohezyon kuvveti, IV → Katı halinin sıvısında yüzmesi (buzun üste çıkması) ile eşleşir; fotolizle ilgili olan V açıkta kalır."
+  },
+  {
+    "id": "yb_k_83",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Üç farklı proteinin amino asit dizilimleri verilmiştir:\n• A proteini: Metiyonin - Lösin - Lizin - Valin - İzolösin\n• B proteini: Metiyonin - Fenilalanin - Triptofan - Serin\n• C proteini: Metiyonin - Lizin - Lösin - İzolösin - Valin\nBuna göre,\nI. İki proteinin birbirinden farklı olması için kesinlikle içerdiği amino asit çeşidinin farklı olması gereklidir.\nII. Proteinlerin birbirinden farklı olmasının temel bir nedeni de amino asitlerin birbirine bağlanma biçimidir.\nIII. İki proteinin birbirinden farklı olmasını sağlayan en temel durum içeriğinde bulunan amino asit sayısıdır.\nifadelerinden hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "A ve C proteinlerinin amino asit sayıları ve çeşitleri aynıdır ama dizilişleri farklı olduğu için farklı proteinlerdir (I ve III yanlış). Tüm amino asitler peptit bağıyla aynı şekilde bağlanır (II yanlış).",
+    "aciklama": "🧬 Biyolog Notu:\nA ve C proteinlerinin amino asit sayıları ve çeşitleri aynıdır ama dizilişleri farklı olduğu için farklı proteinlerdir (I ve III yanlış). Tüm amino asitler peptit bağıyla aynı şekilde bağlanır (II yanlış)."
+  },
+  {
+    "id": "yb_k_84",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "ATP ile ilgili aşağıda verilen ifadelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "RNA sentezine doğrudan katılabilir.",
+      "Sentezine fosforilasyon denir.",
+      "Hücrelerde depolanarak enerji ihtiyacını karşılar.",
+      "Bir hücreden dış ortama atılamaz.",
+      "Sentezi sırasında su molekülü oluşur."
+    ],
+    "cevap": "Hücrelerde depolanarak enerji ihtiyacını karşılar.",
+    "biyologNotu": "ATP çok kararsız bir molekül olduğu için hücre içinde depolanamaz; anlık olarak üretilir ve tüketilir.",
+    "aciklama": "🧬 Biyolog Notu:\nATP çok kararsız bir molekül olduğu için hücre içinde depolanamaz; anlık olarak üretilir ve tüketilir."
+  },
+  {
+    "id": "yb_k_85",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Su ile ilgili bazı sorular yer almaktadır:\na. Bitkilerin gövdesinde yer çekimine zıt yönde taşınmasında suyun hangi özelliği kullanılır?\nb. Suyun konsantrasyonu %15'in altına düşünce enzimler neden olumsuz etkilenir?\nc. Vücuda zarar veren maddelerin idrarla uzaklaştırılmasında suyun hangi özelliği kullanılır?\nd. Göl ve deniz kenarlarındaki ekosistemlerde ılıman bir iklimin oluşmasında suyun hangi özelliği etkindir?\nBuna göre aşağıda verilenlerden hangisi bu sorulardan birinin cevabı olamaz?",
+    "gorsel": null,
+    "siklar": [
+      "Kohezyon kuvveti oluşturması",
+      "Reaksiyonlar için uygun ortam oluşturması",
+      "+4 °C'de yoğunluğunun maksimum olması",
+      "Özgül ısısının yüksek olması",
+      "Çözücü özelliğinin güçlü olması"
+    ],
+    "cevap": "+4 °C'de yoğunluğunun maksimum olması",
+    "biyologNotu": "a → Kohezyon, b → Uygun reaksiyon ortamı, c → Çözücü özellik, d → Yüksek özgül ısı ile eşleşir; suyun +4 °C yoğunluk özelliği yukarıdaki sorularda sorulmamıştır.",
+    "aciklama": "🧬 Biyolog Notu:\na → Kohezyon, b → Uygun reaksiyon ortamı, c → Çözücü özellik, d → Yüksek özgül ısı ile eşleşir; suyun +4 °C yoğunluk özelliği yukarıdaki sorularda sorulmamıştır."
+  },
+  {
+    "id": "yb_k_86",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Bir DNA molekülü için aşağıdaki matematiksel ifadelerden hangisinin cevabı her zaman 1'e eşit değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A/T",
+      "(A+G)/(T+S)",
+      "Deoksiriboz/Fosfat",
+      "(A+S)/(T+G)",
+      "(A+T)/(G+S)"
+    ],
+    "cevap": "(A+T)/(G+S)",
+    "biyologNotu": "Çift zincirli DNA'da A=T ve G=S olduğu için pürin/pirimidin oranı her zaman 1'dir; ancak (A+T)/(G+S) oranı türe özgüdür ve her zaman 1'e eşit değildir.",
+    "aciklama": "🧬 Biyolog Notu:\nÇift zincirli DNA'da A=T ve G=S olduğu için pürin/pirimidin oranı her zaman 1'dir; ancak (A+T)/(G+S) oranı türe özgüdür ve her zaman 1'e eşit değildir."
+  },
+  {
+    "id": "yb_k_87",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerin hangisinde verilen canlı karşısındaki olayı gerçekleştiremez?",
+    "gorsel": null,
+    "siklar": [
+      "Hayvan → Glikojen sentezi",
+      "Mantar → Kitin sentezi",
+      "Bakteri → Embriyonik gelişim",
+      "Arke → Ekstrem koşullarda yaşama",
+      "Bitki → Protein sentezi"
+    ],
+    "cevap": "Bakteri → Embriyonik gelişim",
+    "biyologNotu": "Bakteriler tek hücreli prokaryot canlılardır; bölünerek çoğalırlar ve çok hücrelilere özgü olan embriyonik gelişim evreleri göstermezler.",
+    "aciklama": "🧬 Biyolog Notu:\nBakteriler tek hücreli prokaryot canlılardır; bölünerek çoğalırlar ve çok hücrelilere özgü olan embriyonik gelişim evreleri göstermezler."
+  },
+  {
+    "id": "yb_k_88",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Bazı bileşiklerin kapalı formülleri şu şekildedir:\nI. H₂O   II. C₅H₁₀O₄   III. C₂H₅OH   IV. NH₃\nBuna göre verilen bileşiklerin İnorganik ve Organik olarak sınıflandırılması aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "İnorganik: I ve II / Organik: III ve IV",
+      "İnorganik: I ve IV / Organik: II ve III",
+      "İnorganik: II ve III / Organik: I ve IV",
+      "İnorganik: II / Organik: I, III ve IV",
+      "İnorganik: III / Organik: I, II ve IV"
+    ],
+    "cevap": "İnorganik: I ve IV / Organik: II ve III",
+    "biyologNotu": "H₂O (su) ve NH₃ (amonyak) inorganik; C₅H₁₀O₄ (deoksiriboz şekeri) ve C₂H₅OH (etil alkol) ise C ve H iskeletine sahip organik bileşiklerdir.",
+    "aciklama": "🧬 Biyolog Notu:\nH₂O (su) ve NH₃ (amonyak) inorganik; C₅H₁₀O₄ (deoksiriboz şekeri) ve C₂H₅OH (etil alkol) ise C ve H iskeletine sahip organik bileşiklerdir."
+  },
+  {
+    "id": "yb_k_89",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Canlılar hareket, solunum, beslenme, boşaltım ve etkiye tepki verme gibi ortak özelliklere sahiptir. Buna göre bakterilerde görülebilen aşağıdaki reaksiyonlardan hangisinin insanlarda gözlenmesi beklenmez?",
+    "gorsel": null,
+    "siklar": [
+      "CO₂ özümlemesi",
+      "Oksijenli solunum",
+      "DNA replikasyonu",
+      "Protein sentezi",
+      "Glukoz tüketimi"
+    ],
+    "cevap": "CO₂ özümlemesi",
+    "biyologNotu": "CO₂ özümlemesi (fotosentez ve kemosentez ile organik besin üretimi) bazı ototrof bakterilerde görülürken, heterotrof olan insanlarda gerçekleşmez.",
+    "aciklama": "🧬 Biyolog Notu:\nCO₂ özümlemesi (fotosentez ve kemosentez ile organik besin üretimi) bazı ototrof bakterilerde görülürken, heterotrof olan insanlarda gerçekleşmez."
+  },
+  {
+    "id": "yb_k_90",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Glukoz ve Fe minerali ile ilgili;\nI. hücre zarından geçebilme,\nII. hücresel solunumda enerji verme,\nIII. polimerleşme tepkimesine katılma,\nIV. bitki hücrelerinde sentezlenebilme\nözelliklerinden hangileri ortaktır?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve IV",
+      "I, II, III ve IV"
+    ],
+    "cevap": "Yalnız I",
+    "biyologNotu": "Hem glukoz (monomer) hem de demir (mineral) küçük yapılı oldukları için sindirilmeden hücre zarından doğrudan geçebilir; diğer özellikler sadece glukoza aittir.",
+    "aciklama": "🧬 Biyolog Notu:\nHem glukoz (monomer) hem de demir (mineral) küçük yapılı oldukları için sindirilmeden hücre zarından doğrudan geçebilir; diğer özellikler sadece glukoza aittir."
+  },
+  {
+    "id": "yb_k_91",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "I. Ester bağı içermek\nII. Gliserol içermek\nIII. Yağ asidi içermek\nYukarıda verilen özelliklerden hangileri fosfolipitlerin ve nötral yağların ortak özelliğidir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Nötral yağlarda 1 gliserol + 3 yağ asidi (3 ester bağı), fosfolipitlerde ise 1 gliserol + 2 yağ asidi + fosfat grubu (ester bağlarıyla bağlı) bulunur.",
+    "aciklama": "🧬 Biyolog Notu:\nNötral yağlarda 1 gliserol + 3 yağ asidi (3 ester bağı), fosfolipitlerde ise 1 gliserol + 2 yağ asidi + fosfat grubu (ester bağlarıyla bağlı) bulunur."
+  },
+  {
+    "id": "yb_k_92",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Glikojen, kitin, nişasta molekülleri ile ilgili;\nI. hücre içerisinde depolanma,\nII. benzer molekülün tekrarı ile oluşma,\nIII. yapı maddesi olarak görev alma\nözelliklerinden hangileri ortaktır?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "biyologNotu": "Üçü de çok sayıda glukoz monomerinin glikozit bağlarıyla birleşmesiyle oluşan polisakkaritlerdir; nişasta ve glikojen depo, kitin ise yapısaldır.",
+    "aciklama": "🧬 Biyolog Notu:\nÜçü de çok sayıda glukoz monomerinin glikozit bağlarıyla birleşmesiyle oluşan polisakkaritlerdir; nişasta ve glikojen depo, kitin ise yapısaldır."
+  },
+  {
+    "id": "yb_k_93",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki ifadelerden hangisi asit ve bazlar için söylenemez?",
+    "gorsel": null,
+    "siklar": [
+      "Bazı bazlar ortama OH⁻ iyonu vermeyebilir.",
+      "Asit ve bazlar nötrleşme reaksiyonu gerçekleştirebilir.",
+      "Asitlerin tatları ekşidir.",
+      "Bazlar turnusol kâğıdını mavi-mora çevirir.",
+      "Tamamı inorganik yapılıdır."
+    ],
+    "cevap": "Tamamı inorganik yapılıdır.",
+    "biyologNotu": "Karboksil grubu içeren organik asitler (yağ asitleri, amino asitler) ve azotlu organik bazlar (adenin, guanin vb.) organik yapılıdır.",
+    "aciklama": "🧬 Biyolog Notu:\nKarboksil grubu içeren organik asitler (yağ asitleri, amino asitler) ve azotlu organik bazlar (adenin, guanin vb.) organik yapılıdır."
+  },
+  {
+    "id": "yb_k_94",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Yeni toplanmış sebzelerin şeker oranı yüksek olup ağızda tatlı bir tat bırakır. Ancak toplandıktan birkaç gün sonra şeker büyük oranda depo molekülü nişastaya dönüştüğü için sebze tatlı tadını kaybeder. Yeni kopartılmış sebzeler kısa bir süre kaynar suya daldırılıp sonra soğuk ortamda saklanırsa tatlılıklarını korur.\nBu yöntemin başarısının temel nedeni enzimin aşağıdaki özelliklerinden hangisine dayandırılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "Reaksiyonlardan etkilenmemesi",
+      "Yapısının yüksek sıcaklıkta bozulması",
+      "Substratlarına özgü olması",
+      "Belirli pH aralıklarında çalışması",
+      "İnhibitörlerden olumsuz etkilenmesi"
+    ],
+    "cevap": "Yapısının yüksek sıcaklıkta bozulması",
+    "biyologNotu": "Kaynar suya daldırma işlemi, glukozu nişastaya çeviren enzimlerin protein yapısını yüksek sıcaklıkla denatüre ederek bozar ve şekerin dönüşümünü durdurur.",
+    "aciklama": "🧬 Biyolog Notu:\nKaynar suya daldırma işlemi, glukozu nişastaya çeviren enzimlerin protein yapısını yüksek sıcaklıkla denatüre ederek bozar ve şekerin dönüşümünü durdurur."
+  },
+  {
+    "id": "yb_k_95",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Vitaminlerle ilgili,\nI. Vücudun önemli bir enerji deposudur.\nII. Bazıları insanlarda öncüllerden sentezlenebilir.\nIII. Depo edilen türlerinin fazlası zararlı etki yaratmaz.\nIV. Bazıları koenzim olarak iş görebilir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız III",
+      "I ve II",
+      "I ve IV",
+      "II ve IV",
+      "II, III ve IV"
+    ],
+    "cevap": "II ve IV",
+    "biyologNotu": "Provitamin A ve D insan vücudunda aktif vitaminlere dönüştürülebilir (II) ve B grubu gibi vitaminler enzimlere koenzim olarak katılır (IV). Yağda çözünenlerin aşırı birikimi ise toksik etki yapar.",
+    "aciklama": "🧬 Biyolog Notu:\nProvitamin A ve D insan vücudunda aktif vitaminlere dönüştürülebilir (II) ve B grubu gibi vitaminler enzimlere koenzim olarak katılır (IV). Yağda çözünenlerin aşırı birikimi ise toksik etki yapar."
+  },
+  {
+    "id": "yb_k_96",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Trigliseritlerle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Çeşitliliğini yapısındaki yağ asitleri sağlar.",
+      "Yapısındaki yağ asitlerinin tamamı insan vücudunda sentezlenebilir.",
+      "Sadece bir adet gliserol molekülü içerir.",
+      "Oluşumu sırasında üç molekül su açığa çıkar.",
+      "Yapısında üç adet ester bağı bulunur."
+    ],
+    "cevap": "Yapısındaki yağ asitlerinin tamamı insan vücudunda sentezlenebilir.",
+    "biyologNotu": "İnsan vücudunda sentezlenemeyen ve besinlerle dışarıdan hazır alınması zorunlu olan yağ asitlerine temel (esansiyel) yağ asitleri (örneğin omega-3) denir.",
+    "aciklama": "🧬 Biyolog Notu:\nİnsan vücudunda sentezlenemeyen ve besinlerle dışarıdan hazır alınması zorunlu olan yağ asitlerine temel (esansiyel) yağ asitleri (örneğin omega-3) denir."
+  },
+  {
+    "id": "yb_k_97",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Suyun aşağıdaki özelliklerinden hangisi, bitkilerin gövdesinde yer çekimine zıt yönde taşınmasına yardımcı olur?",
+    "gorsel": null,
+    "siklar": [
+      "Özgül ısısının yüksek olması",
+      "Çözücü özelliğinin güçlü olması",
+      "Molekülleri arasında hidrojen bağı olması",
+      "Katı hâlinin sıvı hâlinden daha az yoğun olması",
+      "Fotosentezde elektron kaynağı olarak kullanılması"
+    ],
+    "cevap": "Molekülleri arasında hidrojen bağı olması",
+    "biyologNotu": "Su molekülleri arasındaki zayıf hidrojen bağları kohezyon kuvvetini oluşturarak suyun odun borularında kopmayan bir sütun halinde yukarı çekilmesini sağlar.",
+    "aciklama": "🧬 Biyolog Notu:\nSu molekülleri arasındaki zayıf hidrojen bağları kohezyon kuvvetini oluşturarak suyun odun borularında kopmayan bir sütun halinde yukarı çekilmesini sağlar."
+  },
+  {
+    "id": "yb_k_98",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Canlılarda gözlenen;\nI. eşeysiz üreme,\nII. enerji tüketimi,\nIII. oksijensiz solunum\nfaaliyetlerinden hangileri tüm canlılar tarafından gerçekleştirilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "biyologNotu": "Metabolik faaliyetlerini sürdürebilmek için enerji (ATP) üretmek ve tüketmek tüm canlıların ortak özelliğidir.",
+    "aciklama": "🧬 Biyolog Notu:\nMetabolik faaliyetlerini sürdürebilmek için enerji (ATP) üretmek ve tüketmek tüm canlıların ortak özelliğidir."
+  },
+  {
+    "id": "yb_k_99",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Canlıların karakteristik özellikleri düşünüldüğünde \"iş bölümü\" ifadesi aşağıdaki kavramlardan hangisine karşılık gelir?",
+    "gorsel": null,
+    "siklar": [
+      "Homeostasi",
+      "Adaptasyon",
+      "Metabolizma",
+      "Organizasyon",
+      "Etkiye tepki gösterme"
+    ],
+    "cevap": "Organizasyon",
+    "biyologNotu": "Çok hücrelilerde hücre → doku → organ → sistem hiyerarşisiyle yürütülen uyumlu iş bölümüne organizasyon denir (tek hücrelilerde ise organeller arasında görülür).",
+    "aciklama": "🧬 Biyolog Notu:\nÇok hücrelilerde hücre → doku → organ → sistem hiyerarşisiyle yürütülen uyumlu iş bölümüne organizasyon denir (tek hücrelilerde ise organeller arasında görülür)."
+  },
+  {
+    "id": "yb_k_100",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir vitaminin eksikliğinin bir başkası ile giderilememesinin temel nedeni aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Bazılarının depo edilip bazılarının idrar ile atılması",
+      "Bazılarının suda, bazılarının yağda çözünmesi",
+      "Her vitaminin kendine özgü reaksiyonda rol alması",
+      "Bazılarının öncüllerinden sentezlenebilmesi",
+      "Heterotroflar tarafından sentezlenememeleri"
+    ],
+    "cevap": "Her vitaminin kendine özgü reaksiyonda rol alması",
+    "biyologNotu": "Her vitamin belirli bir enzimin koenzim kısmını oluşturur ve kendine özgü bir biyokimyasal tepkimede görev alır; bu yüzden biri diğerinin yerini tutamaz.",
+    "aciklama": "🧬 Biyolog Notu:\nHer vitamin belirli bir enzimin koenzim kısmını oluşturur ve kendine özgü bir biyokimyasal tepkimede görev alır; bu yüzden biri diğerinin yerini tutamaz."
+  },
+  {
+    "id": "yb_k_101",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdakilerden hangisi DNA ve RNA moleküllerinin ortak özelliklerinden biri değildir?",
+    "gorsel": null,
+    "siklar": [
+      "5C'lu şeker içerme",
+      "Nükleotit polimeri olma",
+      "Çekirdek içinde bulunabilme",
+      "Pürin bazlar içerme",
+      "Transkripsiyonla sentezlenme"
+    ],
+    "cevap": "Transkripsiyonla sentezlenme",
+    "biyologNotu": "DNA üzerinden RNA sentezlenmesine transkripsiyon denir. DNA ise transkripsiyonla değil, kendi kendini eşleyerek (replikasyon ile) sentezlenir.",
+    "aciklama": "🧬 Biyolog Notu:\nDNA üzerinden RNA sentezlenmesine transkripsiyon denir. DNA ise transkripsiyonla değil, kendi kendini eşleyerek (replikasyon ile) sentezlenir."
+  },
+  {
+    "id": "yb_k_102",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "RNA çeşitlerine ait;\nI. DNA üzerinden sentezlenme,\nII. protein sentezinde görev alma,\nIII. riboz şeker içerme\nözelliklerinden hangileri mRNA, tRNA ve rRNA çeşitleri için ortaktır?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Üç RNA çeşidi de DNA'nın anlamlı zincirinden transkripsiyonla üretilir, yapılarında riboz şekeri bulundurur ve protein sentezinde birlikte görev alır.",
+    "aciklama": "🧬 Biyolog Notu:\nÜç RNA çeşidi de DNA'nın anlamlı zincirinden transkripsiyonla üretilir, yapılarında riboz şekeri bulundurur ve protein sentezinde birlikte görev alır."
+  },
+  {
+    "id": "yb_k_103",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "DNA ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Canlılara özgü şifre içerir.",
+      "Replikasyon ile sayısını artırır.",
+      "Ökaryotlarda sadece çekirdek içinde bulunur.",
+      "Genetik bilginin aktarımını sağlar.",
+      "Yapısında genler bulunur."
+    ],
+    "cevap": "Ökaryotlarda sadece çekirdek içinde bulunur.",
+    "biyologNotu": "Ökaryot hücrelerde DNA çekirdeğin yanı sıra mitokondri ve kloroplast organellerinin içinde de halkasal yapıda bulunur.",
+    "aciklama": "🧬 Biyolog Notu:\nÖkaryot hücrelerde DNA çekirdeğin yanı sıra mitokondri ve kloroplast organellerinin içinde de halkasal yapıda bulunur."
+  },
+  {
+    "id": "yb_k_104",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Selülozun insanlar tarafından sindirilmemesine rağmen diyetin önemli bir kısmını oluşturması gerekliliğinin temel nedeni aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Suda çözünme özelliğinin olmaması",
+      "Doğada en bol bulunan polisakkarit olması",
+      "İnsan kan şekerini hızlı yükseltmesi",
+      "Bağırsakların mukus salgısını artırması",
+      "İnsan vücudunda hidrolize uğramaması"
+    ],
+    "cevap": "Bağırsakların mukus salgısını artırması",
+    "biyologNotu": "Bitkisel lifli besinlerdeki selüloz bağırsak duvarını uyararak mukus salgısını artırır ve sindirim atıklarının bağırsakta kolayca ilerlemesini sağlar.",
+    "aciklama": "🧬 Biyolog Notu:\nBitkisel lifli besinlerdeki selüloz bağırsak duvarını uyararak mukus salgısını artırır ve sindirim atıklarının bağırsakta kolayca ilerlemesini sağlar."
+  },
+  {
+    "id": "yb_k_105",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdakilerden hangisi D ve E vitaminlerinin ortak özelliklerindendir?",
+    "gorsel": null,
+    "siklar": [
+      "Kemiklerde Ca²⁺ tutulumunda görev alma",
+      "Antioksidan etkiye sahip olma",
+      "Öncül molekülünden deride dönüştürülme",
+      "Bağırsak bakterileri tarafından üretilme",
+      "Karaciğerde depo edilme"
+    ],
+    "cevap": "Karaciğerde depo edilme",
+    "biyologNotu": "D ve E vitaminleri yağda çözünen (ADEK) vitamin grubundandır ve her ikisinin de fazlası karaciğerde depolanır.",
+    "aciklama": "🧬 Biyolog Notu:\nD ve E vitaminleri yağda çözünen (ADEK) vitamin grubundandır ve her ikisinin de fazlası karaciğerde depolanır."
+  },
+  {
+    "id": "yb_k_106",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Vücut sıcaklığı yükseldiğinde ter bezlerinden salgılanan ter ile sıcaklık düşürülür. Bu fizyolojik durum düşünüldüğünde ter içindeki suyun hangi özelliğinden yararlanıldığı söylenir?",
+    "gorsel": null,
+    "siklar": [
+      "+4 °C'de yoğunluğunun maksimum olmasından",
+      "Nükleotit yapılı olmasından",
+      "Buharlaşma ısısının yüksek olmasından",
+      "İyi bir çözücü olmasından",
+      "Katı yoğunluğunun sıvısından düşük olmasından"
+    ],
+    "cevap": "Buharlaşma ısısının yüksek olmasından",
+    "biyologNotu": "Suyun buharlaşma ısısı yüksek olduğu için deriden buharlaşırken vücuttan yüksek miktarda ısı enerjisi çeker ve vücut sıcaklığını dengeler.",
+    "aciklama": "🧬 Biyolog Notu:\nSuyun buharlaşma ısısı yüksek olduğu için deriden buharlaşırken vücuttan yüksek miktarda ısı enerjisi çeker ve vücut sıcaklığını dengeler."
+  },
+  {
+    "id": "yb_k_107",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Canlılarda enerji molekülü olarak işlev gören ATP için aşağıda verilen ifadelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Yıkımına defosforilasyon denir.",
+      "Nükleotit yapılıdır.",
+      "Endotermik reaksiyonlarda kullanılır.",
+      "Karaciğer ve kaslarda kullanılmak üzere depolanır.",
+      "Sentezi endotermik, yıkımı ekzotermiktir."
+    ],
+    "cevap": "Karaciğer ve kaslarda kullanılmak üzere depolanır.",
+    "biyologNotu": "Karaciğer ve kaslarda depolanan enerji kaynağı glikojendir; ATP hiçbir hücre veya organda depolanmaz.",
+    "aciklama": "🧬 Biyolog Notu:\nKaraciğer ve kaslarda depolanan enerji kaynağı glikojendir; ATP hiçbir hücre veya organda depolanmaz."
+  },
+  {
+    "id": "yb_k_g01",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Tüm canlılar hücre veya hücrelerden oluşur. Canlılar hücre yapılarına göre sınıflandırılır.\nÖrneklendirilmesi yapılan a ve b canlılarında;\nI. hücre zarı,\nII. çekirdek zarı,\nIII. organel zarı\nyapılarından hangileri ortak olarak bulunur?",
+    "gorsel": "img/yb_k_gorsel_01.png",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız I",
+    "biyologNotu": "Prokaryot ve ökaryot tüm canlı hücrelerde hücre zarı ortak olarak bulunur; çekirdek zarı ve zarlı organeller ise yalnızca ökaryotlarda vardır.",
+    "aciklama": "🧬 Biyolog Notu:\nProkaryot ve ökaryot tüm canlı hücrelerde hücre zarı ortak olarak bulunur; çekirdek zarı ve zarlı organeller ise yalnızca ökaryotlarda vardır."
+  },
+  {
+    "id": "yb_k_g02",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Yukarıdaki tabloda çok hücreli canlılarda görülen organizasyon basamaklarından hangileri, tek hücreli olan paramesyumda da görülebilir?",
+    "gorsel": "img/yb_k_gorsel_02.png",
+    "siklar": [
+      "1, 2 ve 3",
+      "1, 3 ve 4",
+      "1, 3 ve 5",
+      "2, 3 ve 4",
+      "3, 4 ve 6"
+    ],
+    "cevap": "1, 3 ve 4",
+    "biyologNotu": "Tek hücreli canlılarda doku, organ ve sistem basamakları bulunmaz; atom, molekül, organel ve hücre basamaklarıyla organizasyon tamamlanır.",
+    "aciklama": "🧬 Biyolog Notu:\nTek hücreli canlılarda doku, organ ve sistem basamakları bulunmaz; atom, molekül, organel ve hücre basamaklarıyla organizasyon tamamlanır."
+  },
+  {
+    "id": "yb_k_g03",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Bitki ve hayvan hücrelerine ait özelliklerin gösterildiği Venn şeması verilmiştir.\nBu özellikler ile ilgili,\nI. K → Kloroplastları sayesinde inorganik maddeyi organik maddeye çevirme\nII. L → Metabolik atıkları vücuttan uzaklaştırma\nIII. L → Etkiye karşı tepki oluşturma\nIV. M → Hücre çeperi bulundurmama\neşleştirmelerinden hangileri doğrudur?",
+    "gorsel": "img/yb_k_gorsel_03.png",
+    "siklar": [
+      "I ve II",
+      "I ve IV",
+      "II ve III",
+      "II, III ve IV",
+      "I, II, III ve IV"
+    ],
+    "cevap": "I, II, III ve IV",
+    "biyologNotu": "Kloroplast bitkiye (K), hücre çeperi bulundurmama hayvana (M) özgüdür; boşaltım ve uyaranlara tepki ise her iki grupta ortak (L) görülür.",
+    "aciklama": "🧬 Biyolog Notu:\nKloroplast bitkiye (K), hücre çeperi bulundurmama hayvana (M) özgüdür; boşaltım ve uyaranlara tepki ise her iki grupta ortak (L) görülür."
+  },
+  {
+    "id": "yb_k_g04",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Minerallerin görevleri ile ilgili;\nI. vücudun osmotik basıncını ayarlama,\nII. solunum tepkimelerinde enerji verme,\nIII. hücre zarının yapısına katılma\nifadelerinden hangileri doğrudur?",
+    "gorsel": "img/yb_k_gorsel_04.png",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız I",
+    "biyologNotu": "Mineraller inorganik bileşiklerdir; kesinlikle enerji vermezler ve vücut sıvılarının ozmotik basıncını dengelemede görev alırlar.",
+    "aciklama": "🧬 Biyolog Notu:\nMineraller inorganik bileşiklerdir; kesinlikle enerji vermezler ve vücut sıvılarının ozmotik basıncını dengelemede görev alırlar."
+  },
+  {
+    "id": "yb_k_g05",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Glukozun yapısına katıldığı bazı besinler verilmiştir.\nBu besinler ile ilgili,\nI. a ve b besinleri bitkisel kaynaklı iken c ve d besinleri hayvansal kaynaklıdır.\nII. c yapısal, d ise deposal besindir.\nIII. Diğer besinlerden farklı olarak b'nin yapısında früktoz bulunurken c'nin yapısında azot molekülü bulunur.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/yb_k_gorsel_05.png",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Nişasta ve sükroz bitkisel, kitin (yapısal ve azotlu) ve glikojen (deposal) ise hayvansal kaynaklı karbonhidratlardır.",
+    "aciklama": "🧬 Biyolog Notu:\nNişasta ve sükroz bitkisel, kitin (yapısal ve azotlu) ve glikojen (deposal) ise hayvansal kaynaklı karbonhidratlardır."
+  },
+  {
+    "id": "yb_k_g06",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Yukarıdaki tabloda örnekleri verilen yağ asitleri ile ilgili,\nI. Doymuş yağ asitlerinin tamamı oda sıcaklığında sıvıdır.\nII. Doymuş yağ asitlerinin karbonları arasında çoklu bağ bulunmaz.\nIII. Doymamış yağ asitleri yüksek sıcaklık ve basınç altında hidrojenle doyurulup çiftli bağdan kurtarılırsa margarinler elde edilir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": "img/yb_k_gorsel_06.png",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "II ve III",
+    "biyologNotu": "Doymuş yağ asitleri oda sıcaklığında katıdır (I yanlış); karbon zincirlerinde çift bağ yoktur ve sıvı yağların hidrojenle doyurulmasıyla margarin elde edilir.",
+    "aciklama": "🧬 Biyolog Notu:\nDoymuş yağ asitleri oda sıcaklığında katıdır (I yanlış); karbon zincirlerinde çift bağ yoktur ve sıvı yağların hidrojenle doyurulmasıyla margarin elde edilir."
+  },
+  {
+    "id": "yb_k_g07",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Bir fosfolipit molekülünün baş ve kuyruk kısımları ile ilgili,\nI. Baş kısmında gliserol ve fosfat grubu bulundurur.\nII. Yağ asitlerini bulunduran kuyruk kısmı hidrofobiktir.\nIII. Hücre zarının ve organel zarlarının yapısına katılır.\nIV. Yapısına sadece doymuş yağ asitleri katılır.\nifadelerinden hangileri doğrudur?",
+    "gorsel": "img/yb_k_gorsel_07.png",
+    "siklar": [
+      "I ve II",
+      "I ve III",
+      "II ve IV",
+      "I, II ve III",
+      "I, II, III ve IV"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Fosfolipitlerin hidrofilik baş kısmında gliserol ve fosfat, hidrofobik kuyruk kısmında ise biri doymuş diğeri doymamış iki yağ asidi bulunur.",
+    "aciklama": "🧬 Biyolog Notu:\nFosfolipitlerin hidrofilik baş kısmında gliserol ve fosfat, hidrofobik kuyruk kısmında ise biri doymuş diğeri doymamış iki yağ asidi bulunur."
+  },
+  {
+    "id": "yb_k_g08",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdaki tabloda üç ayrı proteinin içerdiği farklı amino asit çeşitleri ve kurulan bağ sayıları verilmiştir.\nBu bilgilere göre X, Y ve Z proteinleri ile ilgili aşağıdaki yorumlardan hangisi yapılamaz?",
+    "gorsel": "img/yb_k_gorsel_08.png",
+    "siklar": [
+      "Y proteininin yapısında 41 tane amino asit bulunur.",
+      "İçerdikleri amino asit çeşitleri farklılık gösterir.",
+      "En uzun polipeptit zinciri X proteinine aittir.",
+      "Proteinler farklı genlerden sentezlenir.",
+      "En fazla amino asit çeşidi Z proteinine aittir."
+    ],
+    "cevap": "En uzun polipeptit zinciri X proteinine aittir.",
+    "biyologNotu": "Polipeptit zincirinin uzunluğunu amino asit çeşidi değil, toplam amino asit (peptit bağı + 1) sayısı belirler.",
+    "aciklama": "🧬 Biyolog Notu:\nPolipeptit zincirinin uzunluğunu amino asit çeşidi değil, toplam amino asit (peptit bağı + 1) sayısı belirler."
+  },
+  {
+    "id": "yb_k_g09",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Amino asit metabolizmasına ait olaylar şematize edilmiştir.\nBuna göre aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/yb_k_gorsel_09.png",
+    "siklar": [
+      "Amino asit yetersizliğinde sinir sisteminde aksaklıklar görülebilir.",
+      "Amino asitler farklı görevlere sahip moleküllerin sentezinde kullanılabilir.",
+      "Amino asitlerin yıkımı sonucu ortaya çıkan amonyak hayvanlarda enerji eldesinde kullanılır.",
+      "Beslenme yoluyla vücuda amino asit alınmaması durumunda bir süre vücuttaki proteinlerden amino asit ihtiyacı karşılanabilir.",
+      "Amino asitlerden protein sentezlenmesi olayı hücre içinde gerçekleşir."
+    ],
+    "cevap": "Amino asitlerin yıkımı sonucu ortaya çıkan amonyak hayvanlarda enerji eldesinde kullanılır.",
+    "biyologNotu": "Amonyak (NH₃) hayvanlar için zehirli bir metabolik atıktır; enerji eldesinde kullanılmaz, boşaltım sistemiyle uzaklaştırılır.",
+    "aciklama": "🧬 Biyolog Notu:\nAmonyak (NH₃) hayvanlar için zehirli bir metabolik atıktır; enerji eldesinde kullanılmaz, boşaltım sistemiyle uzaklaştırılır."
+  },
+  {
+    "id": "yb_k_g10",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Amino asitlerin genel yapısı ve bazı amino asit çeşitleri verilmiştir.\nBuna göre;\nI. İkinci amino asit, birinci amino asidin karboksil ucuna bağlanır.\nII. Amino aside çeşitlilik kazandıran radikal gruptur.\nIII. Her amino asidin birbirine bağlanma şekli farklıdır.\nIV. İki farklı amino asidin radikal grupları aynıdır.\nyargılarından hangileri yanlıştır?",
+    "gorsel": "img/yb_k_gorsel_10.png",
+    "siklar": [
+      "Yalnız I",
+      "I ve III",
+      "II ve III",
+      "II ve IV",
+      "III ve IV"
+    ],
+    "cevap": "III ve IV",
+    "biyologNotu": "Tüm amino asitler birbirine aynı şekilde peptit bağıyla bağlanır (III yanlış) ve her farklı amino asidin radikal (R) grubu farklıdır (IV yanlış).",
+    "aciklama": "🧬 Biyolog Notu:\nTüm amino asitler birbirine aynı şekilde peptit bağıyla bağlanır (III yanlış) ve her farklı amino asidin radikal (R) grubu farklıdır (IV yanlış)."
+  },
+  {
+    "id": "yb_k_g11",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Enzimler yapılarına göre basit ve bileşik enzim olarak ikiye ayrılır.\nBuna göre,\nI. A kısmı protein olup amino asit içermektedir.\nII. B kısmı yardımcı grup olup organik ya da inorganik madde olabilir.\nIII. Bileşik enzimlerde substratı A tanır, asıl işi B kısmı gerçekleştirir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": "img/yb_k_gorsel_11.png",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Bileşik enzimlerde (holoenzim) protein yapılı apoenzim (A) substratı tanır; organik (koenzim) veya inorganik (kofaktör) yardımcı kısım (B) reaksiyonu gerçekleştirir.",
+    "aciklama": "🧬 Biyolog Notu:\nBileşik enzimlerde (holoenzim) protein yapılı apoenzim (A) substratı tanır; organik (koenzim) veya inorganik (kofaktör) yardımcı kısım (B) reaksiyonu gerçekleştirir."
+  },
+  {
+    "id": "yb_k_g12",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Buna göre tablo incelendiğinde aşağıda verilenlerden hangisine ulaşılamaz?",
+    "gorsel": "img/yb_k_gorsel_12.png",
+    "siklar": [
+      "C vitamini genellikle bitkisel kaynaklıdır.",
+      "K vitamini eksikliği kanamalarda sorun yaşamamıza neden olur.",
+      "E vitamininin yeterli miktarda alınmasıyla hastalıklardan korunmuş oluruz.",
+      "C vitamininin eksikliği, E vitamini ile giderilebilir.",
+      "E vitamini eksikliği kansızlığa neden olabilir."
+    ],
+    "cevap": "C vitamininin eksikliği, E vitamini ile giderilebilir.",
+    "biyologNotu": "Her vitamin kendine özgü bir biyokimyasal reaksiyonda koenzim olarak görev yapar; bu nedenle bir vitaminin eksikliği başka bir vitaminle giderilemez.",
+    "aciklama": "🧬 Biyolog Notu:\nHer vitamin kendine özgü bir biyokimyasal reaksiyonda koenzim olarak görev yapar; bu nedenle bir vitaminin eksikliği başka bir vitaminle giderilemez."
+  },
+  {
+    "id": "yb_k_g13",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Vitamin ve eksikliğinde görülen rahatsızlık için yapılan eşleştirmelerden hangisinde bir yanlışlık yapılmıştır?",
+    "gorsel": "img/yb_k_gorsel_13.png",
+    "siklar": [
+      "V",
+      "IV",
+      "III",
+      "II",
+      "I"
+    ],
+    "cevap": "V",
+    "biyologNotu": "Vitamin eksikliklerinde ortaya çıkan spesifik hastalık eşleştirmelerinde V numaralı eşleştirme hatalı verilmiştir.",
+    "aciklama": "🧬 Biyolog Notu:\nVitamin eksikliklerinde ortaya çıkan spesifik hastalık eşleştirmelerinde V numaralı eşleştirme hatalı verilmiştir."
+  },
+  {
+    "id": "yb_k_g14",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Yukarıdaki grafikte insan vücudundaki bazı elementlerin ortalama oranları verilmiştir.\nBuna göre aşağıdaki yorumlardan hangisi yapılamaz?",
+    "gorsel": "img/yb_k_gorsel_14.png",
+    "siklar": [
+      "Oksijenin oranı verilen diğer elementlerden daha fazladır.",
+      "Bu elementler vücuda dışarıdan hazır alınır.",
+      "Fosfor elementinin yokluğu insan vücudunu etkilemez.",
+      "Bu verilere göre insan vücudunun en az ihtiyaç duyduğu element fosfordur.",
+      "Elementler inorganik yapıdadır."
+    ],
+    "cevap": "Fosfor elementinin yokluğu insan vücudunu etkilemez.",
+    "biyologNotu": "Vücutta az oranda bulunması önemsiz olduğu anlamına gelmez; fosfor DNA, RNA, ATP ve hücre zarının temel yapı taşıdır.",
+    "aciklama": "🧬 Biyolog Notu:\nVücutta az oranda bulunması önemsiz olduğu anlamına gelmez; fosfor DNA, RNA, ATP ve hücre zarının temel yapı taşıdır."
+  },
+  {
+    "id": "yb_k_g15",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Enzimatik bir tepkime mekanizması gösterilmiştir.\nBuna göre enzimlerle ilgili olarak aşağıdaki ifadelerden hangisi söylenemez?",
+    "gorsel": "img/yb_k_gorsel_15.png",
+    "siklar": [
+      "Enzimler tepkimelerden değişmeden çıkar.",
+      "Substrat yüzeyi artsa da tepkime hızı değişmez.",
+      "Substratlarıyla anahtar-kilit uyumu içerisindedir.",
+      "Enzimler tekrar tekrar kullanılabilir.",
+      "Tepkime sonunda substrat ürüne dönüşür."
+    ],
+    "cevap": "Substrat yüzeyi artsa da tepkime hızı değişmez.",
+    "biyologNotu": "Enzimler substrata dış yüzeyinden etki etmeye başlar; bu yüzden substrat yüzeyi arttıkça birim zamandaki tepkime hızı da artar.",
+    "aciklama": "🧬 Biyolog Notu:\nEnzimler substrata dış yüzeyinden etki etmeye başlar; bu yüzden substrat yüzeyi arttıkça birim zamandaki tepkime hızı da artar."
+  },
+  {
+    "id": "yb_k_g16",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Hazırlanan deney düzeneğinde deney tüplerine X ve Y vitaminleri konulmuştur.\nBuna göre X ve Y vitaminleri ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "gorsel": "img/yb_k_gorsel_16.png",
+    "siklar": [
+      "X vitamini K vitamini olabilir.",
+      "Y vitamini yağda çözünen vitaminlerdendir.",
+      "X vitamini II. deney tüpüne konulursa çözünebilir.",
+      "Y vitamini karaciğerde depo edilebilir.",
+      "X vitamininin fazlası idrarla dışarı atılabilir."
+    ],
+    "cevap": "X vitamininin fazlası idrarla dışarı atılabilir.",
+    "biyologNotu": "Yağda çözünen (ADEK) vitaminler idrarla dışarı atılmaz, fazlası karaciğerde depo edilir; idrarla atılanlar suda çözünen B ve C vitaminleridir.",
+    "aciklama": "🧬 Biyolog Notu:\nYağda çözünen (ADEK) vitaminler idrarla dışarı atılmaz, fazlası karaciğerde depo edilir; idrarla atılanlar suda çözünen B ve C vitaminleridir."
+  },
+  {
+    "id": "yb_k_g17",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Metabolizma iki ana başlıkta şematize edilmiştir.\nBuna göre aşağıdaki yorumlardan hangisi yanlıştır?",
+    "gorsel": "img/yb_k_gorsel_17.png",
+    "siklar": [
+      "X olayı basit moleküllerden karmaşık moleküller sentezlenirken enerji kullanılan süreçlerdir.",
+      "Y olayı katabolik süreçleri içerir ve enerji üretilir.",
+      "X olayı yapım reaksiyonlarından oluşmaktadır.",
+      "Y olayları sırasında ATP ve enzimler harcanır.",
+      "Yapısal birimlerden solunum reaksiyonu ile ATP üretilir."
+    ],
+    "cevap": "Y olayları sırasında ATP ve enzimler harcanır.",
+    "biyologNotu": "Enzimler kimyasal tepkimelerden değişmeden çıkar ve tekrar tekrar kullanılır, yani tepkime sırasında harcanmazlar.",
+    "aciklama": "🧬 Biyolog Notu:\nEnzimler kimyasal tepkimelerden değişmeden çıkar ve tekrar tekrar kullanılır, yani tepkime sırasında harcanmazlar."
+  },
+  {
+    "id": "yb_k_g18",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Bir amino asidin moleküler yapısı gösterilmiştir.\nBuna göre,\nI. a kısmı amino grubu olup amino asitlere bazik özellik kazandırır.\nII. b grubu amino asitlerde çeşitliliği sağlar.\nIII. a ve c kısmından dolayı amino asitler amfoter özellik gösterir.\nifadelerinden hangileri söylenebilir?",
+    "gorsel": "img/yb_k_gorsel_18.png",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Amino asitler bazik amino grubu (-NH₂) ve asidik karboksil grubu (-COOH) sayesinde hem asitlerle hem bazlarla tepkimeye giren amfoter özellik gösterir.",
+    "aciklama": "🧬 Biyolog Notu:\nAmino asitler bazik amino grubu (-NH₂) ve asidik karboksil grubu (-COOH) sayesinde hem asitlerle hem bazlarla tepkimeye giren amfoter özellik gösterir."
+  },
+  {
+    "id": "yb_k_g19",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Bileşik enzimlerin genel yapısı gösterilmiştir.\nBuna göre enzimlerin yapılarıyla ilgili aşağıda verilenlerden hangisi yanlıştır?",
+    "gorsel": "img/yb_k_gorsel_19.png",
+    "siklar": [
+      "Aktifleştirici kısım organik veya inorganik moleküllerden oluşabilir.",
+      "II numaralı kısım B vitamini olabilir.",
+      "I ve II numaralı kısımlar birlikte holoenzim adını alır.",
+      "II numaralı kısım başka enzimlere de bağlanabilir.",
+      "I numaralı kısım hidroliz edildiğinde amino asit ve glukoz oluşur."
+    ],
+    "cevap": "I numaralı kısım hidroliz edildiğinde amino asit ve glukoz oluşur.",
+    "biyologNotu": "I numaralı kısım (apoenzim) tamamen protein yapılıdır; hidroliz edildiğinde yalnızca amino asitler oluşur, glukoz oluşmaz.",
+    "aciklama": "🧬 Biyolog Notu:\nI numaralı kısım (apoenzim) tamamen protein yapılıdır; hidroliz edildiğinde yalnızca amino asitler oluşur, glukoz oluşmaz."
+  },
+  {
+    "id": "yb_k_g20",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "ATP üretim ve tüketim döngüsü verilmiştir.\nBuna göre,\nI. 1 numaralı olay defosforilasyon, 2 numaralı olay fosforilasyondur.\nII. 1 numaralı olay aktif taşıma, sinirsel iletim ve dönüşüm tepkimelerinde görülür.\nIII. 2 numaralı olay oksijenli ve oksijensiz solunum tepkimelerinde görülür.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/yb_k_gorsel_20.png",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "ATP'den fosfat koparılması (1) defosforilasyon olup enerji gerektiren tüm yaşamsal olaylarda kullanılır; ADP'ye fosfat eklenmesi (2) ise fosforilasyondur.",
+    "aciklama": "🧬 Biyolog Notu:\nATP'den fosfat koparılması (1) defosforilasyon olup enerji gerektiren tüm yaşamsal olaylarda kullanılır; ADP'ye fosfat eklenmesi (2) ise fosforilasyondur."
+  },
+  {
+    "id": "yb_k_g21",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Nükleotitler azotlu organik baz, beş karbonlu şeker ve fosfat moleküllerinden oluşur.\nYukarıda numaralanmış moleküllerden hangilerinin bir araya gelmesiyle deoksiribonükleotit molekülü oluşur?",
+    "gorsel": "img/yb_k_gorsel_21.png",
+    "siklar": [
+      "1 - 6 - 8",
+      "2 - 4 - 6",
+      "3 - 7 - 8",
+      "5 - 6 - 8",
+      "4 - 7 - 8"
+    ],
+    "cevap": "3 - 7 - 8",
+    "biyologNotu": "Bir deoksiribonükleotit yapısında DNA'ya özgü bir organik baz, 5 karbonlu deoksiriboz şekeri ve inorganik fosfat grubu bulunur.",
+    "aciklama": "🧬 Biyolog Notu:\nBir deoksiribonükleotit yapısında DNA'ya özgü bir organik baz, 5 karbonlu deoksiriboz şekeri ve inorganik fosfat grubu bulunur."
+  },
+  {
+    "id": "yb_k_g22",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Tabloda verilen bilgilere göre;\nI. Fındık, şeker hastaları için daha güvenli bir besindir.\nII. Peptit bağını en fazla içeren besin bademdir.\nIII. Enerji verimi en çok olan besini en fazla bulunduran pirinçtir.\nIV. Uzun süreli açlık durumunda ilk sırada kullanılan besin en fazla pirinçte bulunur.\nyorumlarından hangileri yapılabilir?",
+    "gorsel": "img/yb_k_gorsel_22.png",
+    "siklar": [
+      "Yalnız I",
+      "I ve III",
+      "III ve IV",
+      "I, II ve IV",
+      "I, II, III ve IV"
+    ],
+    "cevap": "I, II ve IV",
+    "biyologNotu": "Açlıkta ilk sırada karbonhidratlar kullanılır (en çok pirinçte); en fazla enerji veren lipitler ise pirinçte değil yağlı tohumlarda yüksektir.",
+    "aciklama": "🧬 Biyolog Notu:\nAçlıkta ilk sırada karbonhidratlar kullanılır (en çok pirinçte); en fazla enerji veren lipitler ise pirinçte değil yağlı tohumlarda yüksektir."
+  },
+  {
+    "id": "yb_k_g23",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Yüzey gerilimi sayesinde bazı böcekler su üzerinde durabilir ve yürüyebilir.\nBu olaya suyun;\nI. özgül ısısının yüksek olması,\nII. kohezyon kuvvetine sahip olması,\nIII. iyi bir çözücü olması\nözelliklerinden hangileri neden olur?",
+    "gorsel": "img/yb_k_gorsel_23.png",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "biyologNotu": "Su molekülleri arasındaki zayıf hidrojen bağları kohezyon kuvvetini oluşturur ve bu kuvvet su yüzeyinde gerilim yaratarak hafif canlıları taşır.",
+    "aciklama": "🧬 Biyolog Notu:\nSu molekülleri arasındaki zayıf hidrojen bağları kohezyon kuvvetini oluşturur ve bu kuvvet su yüzeyinde gerilim yaratarak hafif canlıları taşır."
+  },
+  {
+    "id": "yb_k_g24",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Sağlıklı bir insanın günlük aldığı vitamin miktarı ile ihtiyaç duyduğu vitamin miktarı grafikte karşılaştırılmıştır.\nBu verilere bakılarak aşağıdaki yorumlardan hangisi yapılamaz?",
+    "gorsel": "img/yb_k_gorsel_24.png",
+    "siklar": [
+      "Birey uzun süre D vitamini alamazsa osteomalazi görülebilir.",
+      "Birey B ve C vitaminlerinin fazlasını idrarla atar.",
+      "Bireyin A ve D vitaminlerinden bir miktar daha alması gerekir.",
+      "Birey A vitaminini ihtiyacından fazla almıştır.",
+      "Birey D vitamininin eksikliğini geç fark eder."
+    ],
+    "cevap": "Birey A vitaminini ihtiyacından fazla almıştır.",
+    "biyologNotu": "Grafik verilerine göre bireyin aldığı A vitamini miktarı günlük ihtiyacının altındadır.",
+    "aciklama": "🧬 Biyolog Notu:\nGrafik verilerine göre bireyin aldığı A vitamini miktarı günlük ihtiyacının altındadır."
+  },
+  {
+    "id": "yb_k_g25",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Tablodaki bilgilere göre,\nI. Light peynirin besin ve mineral içeriklerinin tamamı tam yağlı beyaz peynire göre çok düşük seviyededir.\nII. Tam yağlı beyaz peynirin yağ miktarı, light peynire göre fazladır.\nIII. Tam yağlı beyaz peynirin kemik gelişimi üzerine etkisi light peynire göre daha azdır.\nyorumlarından hangileri yapılabilir?",
+    "gorsel": "img/yb_k_gorsel_25.png",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "biyologNotu": "Light ürünlerde yağ oranı azaltılırken protein ve kalsiyum gibi mineral değerleri korunabilir; tam yağlı peynirin yağ içeriği daha yüksektir.",
+    "aciklama": "🧬 Biyolog Notu:\nLight ürünlerde yağ oranı azaltılırken protein ve kalsiyum gibi mineral değerleri korunabilir; tam yağlı peynirin yağ içeriği daha yüksektir."
+  },
+  {
+    "id": "yb_k_g26",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Bir DNA'nın iki ipliğine ait baz diziliminin bir kısmı verilmiştir.\nBuna göre bu DNA parçası ile ilgili,\nI. Pürin bazlarının sayısı pirimidinlere eşittir.\nII. 3'lü hidrojen bağlarının sayısı 2'li hidrojen bağlarının sayısından fazladır.\nIII. Tek zincirdeki fosfat sayısı, karşı zincirdeki şeker sayısına eşittir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": "img/yb_k_gorsel_26.png",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Çift zincirli DNA'da Pürin=Pirimidin eşitliği her zaman geçerlidir; verilen dizilimde G≡S sayısı A=T sayısından fazladır ve iki zincir eşit nükleotit taşır.",
+    "aciklama": "🧬 Biyolog Notu:\nÇift zincirli DNA'da Pürin=Pirimidin eşitliği her zaman geçerlidir; verilen dizilimde G≡S sayısı A=T sayısından fazladır ve iki zincir eşit nükleotit taşır."
+  },
+  {
+    "id": "yb_k_g27",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Su molekülünün yapısı ile ilgili,\nI. İki H⁺ ve bir O⁻² atomundan oluşur.\nII. Su oluşurken H⁺ ve O⁻² arasında kovalent bağ kurulur.\nIII. İki su molekülü bağlanırken H ve O arasında hidrojen bağı kurulur.\nifadelerinden hangileri doğrudur?",
+    "gorsel": "img/yb_k_gorsel_27.png",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Su molekülü içinde hidrojen ile oksijen atomları polar kovalent bağlarla, farklı su molekülleri ise birbirine zayıf hidrojen bağlarıyla bağlanır.",
+    "aciklama": "🧬 Biyolog Notu:\nSu molekülü içinde hidrojen ile oksijen atomları polar kovalent bağlarla, farklı su molekülleri ise birbirine zayıf hidrojen bağlarıyla bağlanır."
+  },
+  {
+    "id": "yb_k_g28",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Bitkilerde köklerle alınan su molekülleri yapraklara kadar taşınır. Suyun bu şekilde taşınması kohezyon ve adhezyon kuvveti ile sağlanır.\nBuna göre,\nI. Su ve farklı cins moleküller arasındaki çekim kuvveti adhezyondur.\nII. Şelaleden akan suyun kesintisiz bir sütun oluşturması bu olaya örnektir.\nIII. Kohezyon kuvveti yüzey geriliminin oluşmasını sağlar.\nifadelerinden hangileri doğrudur?",
+    "gorsel": "img/yb_k_gorsel_28.png",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Suyun farklı yüzeylere tutunması adhezyon, kendi molekülleri arasındaki çekimle kopmadan sütun oluşturması ve yüzey gerilimi yaratması kohezyondur.",
+    "aciklama": "🧬 Biyolog Notu:\nSuyun farklı yüzeylere tutunması adhezyon, kendi molekülleri arasındaki çekimle kopmadan sütun oluşturması ve yüzey gerilimi yaratması kohezyondur."
+  },
+  {
+    "id": "yb_k_g29",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Enzimlerin üzerindeki inhibitörlerin etki mekanizması gösterilmiştir.\nBuna göre;\nI. 1. durumda inhibitör substrat taklidi yaparak enzim ve substratın birleşmesini engeller.\nII. 2. durumda inhibitör enzimin aktif bölgesini değiştirip enzim-substrat uyumunu bozar.\nIII. 1. durum yarışmalı, 2. durum yarışmasız inhibisyona örnektir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": "img/yb_k_gorsel_29.png",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Yarışmalı inhibitörler doğrudan aktif merkeze bağlanırken, yarışmasız inhibitörler enzimin başka bir bölgesine bağlanarak aktif merkezin şeklini bozar.",
+    "aciklama": "🧬 Biyolog Notu:\nYarışmalı inhibitörler doğrudan aktif merkeze bağlanırken, yarışmasız inhibitörler enzimin başka bir bölgesine bağlanarak aktif merkezin şeklini bozar."
+  },
+  {
+    "id": "yb_k_g30",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Bir nükleotidin yapı taşları numaralandırılarak verilmiştir.\nBuna göre,\nI. 1 numaralı yapı; ATP, DNA ve RNA'da ortak olarak bulunan pürin bazı olabilir.\nII. 2 numaralı yapı birbirinin izomeri olan glukoz veya deoksiribozdur.\nIII. ATP'de 3 numaralı moleküllerin arasında yüksek enerjili fosfat bağları bulunur.\nifadelerinden hangileri doğrudur?",
+    "gorsel": "img/yb_k_gorsel_30.png",
+    "siklar": [
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve III",
+    "biyologNotu": "Adenin bazı (1) ATP, DNA ve RNA'da ortaktır; şeker kısmı (2) 6 karbonlu glukoz değil 5 karbonlu pentozdur (riboz veya deoksiriboz).",
+    "aciklama": "🧬 Biyolog Notu:\nAdenin bazı (1) ATP, DNA ve RNA'da ortaktır; şeker kısmı (2) 6 karbonlu glukoz değil 5 karbonlu pentozdur (riboz veya deoksiriboz)."
+  },
+  {
+    "id": "yb_k_g31",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Bir canlının hareketine bağlı olarak tükettiği O₂ miktarının zamana bağlı değişimi grafikte verilmiştir.\nBu canlı ile ilgili,\nI. Mitokondri faaliyeti artmıştır.\nII. Hücreleri arası iletişimi artmıştır.\nIII. Çekirdek faaliyetleri artmıştır.\nbilgilerinden hangilerine ulaşılamaz?",
+    "gorsel": "img/yb_k_gorsel_31.png",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Canlı prokaryot (örneğin oksijenli solunum yapan tek hücreli bir bakteri) olabileceği için mitokondri, çekirdek ve çok hücreli iletişime kesin olarak ulaşılamaz.",
+    "aciklama": "🧬 Biyolog Notu:\nCanlı prokaryot (örneğin oksijenli solunum yapan tek hücreli bir bakteri) olabileceği için mitokondri, çekirdek ve çok hücreli iletişime kesin olarak ulaşılamaz."
+  },
+  {
+    "id": "yb_k_g32",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "Bir kimyasal tepkimenin enerji değişim grafiği verilmiştir.\nBuna göre tepkimenin a durumundan b durumuna geçmesine;\nI. daha fazla maddenin reaksiyona girmesi,\nII. enzimlerin görev alması,\nIII. daha az molekülün reaksiyona girmesi\ndurumlarından hangileri neden olmuş olabilir?",
+    "gorsel": "img/yb_k_gorsel_32.png",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "biyologNotu": "Tepkimenin başlaması için gereken aktivasyon enerjisi engelini düşüren tek biyolojik faktör enzimlerdir; madde miktarı aktivasyon enerjisini değiştirmez.",
+    "aciklama": "🧬 Biyolog Notu:\nTepkimenin başlaması için gereken aktivasyon enerjisi engelini düşüren tek biyolojik faktör enzimlerdir; madde miktarı aktivasyon enerjisini değiştirmez."
+  },
+  {
+    "id": "yb_k_g33",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Kolay",
+    "soru": "ATP'nin moleküler yapısı verilmiştir.\nBuna göre \"?\" ile gösterilen yapı aşağıdakilerden hangisidir?",
+    "gorsel": "img/yb_k_gorsel_33.png",
+    "siklar": [
+      "AMP",
+      "Nükleotit",
+      "Adenin",
+      "Adenozin",
+      "ADP"
+    ],
+    "cevap": "Adenozin",
+    "biyologNotu": "Adenin azotlu organik bazı ile 5 karbonlu riboz şekerinin glikozit bağıyla birleşerek oluşturduğu yapıya Adenozin denir.",
+    "aciklama": "🧬 Biyolog Notu:\nAdenin azotlu organik bazı ile 5 karbonlu riboz şekerinin glikozit bağıyla birleşerek oluşturduğu yapıya Adenozin denir."
+  },
+  {
+    "id": "yb_k_g34",
+    "kaynak": "PDF",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Canlıların yapısında bulunan organik maddelerin bir hücredeki yaklaşık oranları grafikte verilmiştir.\nBu verilere göre,\nI. Hücrede en fazla bulunan organik molekül çeşidi proteindir.\nII. Hücre içinde grafikte yer alanların dışında başka organik molekül yoktur.\nIII. Farklı hücrelerde farklı oranlarda lipit ya da protein bulunamaz.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/yb_k_gorsel_34.png",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız I",
+    "biyologNotu": "Hücre yapısına en yüksek oranda katılan organik molekül grubu proteinlerdir; farklı dokulardaki hücrelerin organik madde oranları ise birbirinden farklı olabilir.",
+    "aciklama": "🧬 Biyolog Notu:\nHücre yapısına en yüksek oranda katılan organik molekül grubu proteinlerdir; farklı dokulardaki hücrelerin organik madde oranları ise birbirinden farklı olabilir."
+  },
+  {
+    "id": "yb_o_01",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "I. n (amino asit) → Protein + (n-1)H₂O\nII. CO₂ + H₂O → Glukoz + O₂\nIII. ATP → ADP + Pi\nIV. Glukoz + O₂ → CO₂ + H₂O + ATP\nYukarıda verilen metabolik reaksiyonlardan hangileri tüm canlılarda ortak olarak görülür?",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "I, III ve IV"
+    ],
+    "cevap": "I ve III",
+    "biyologNotu": "Tüm canlılar ribozomlarında protein sentezi (I) ve yaşamsal faaliyetleri için ATP hidrolizi (III) gerçekleştirir; fotosentez ve oksijenli solunum ortak değildir.",
+    "aciklama": "🧬 Biyolog Notu:\nTüm canlılar ribozomlarında protein sentezi (I) ve yaşamsal faaliyetleri için ATP hidrolizi (III) gerçekleştirir; fotosentez ve oksijenli solunum ortak değildir."
+  },
+  {
+    "id": "yb_o_02",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Canlılarda bulunan temel bileşenler inorganik ve organik olmak üzere iki başlıkta incelenir.\nBuna göre;\nI. tepkimeleri hızlandıran biyolojik katalizörlerin yapısına katılma,\nII. bitkiler tarafından sentezlenebilme,\nIII. hücre zarından direkt geçebilme,\nIV. hücresel solunumda yıkıldığında enerji vermeme\nözelliklerinden hangileri, mineralleri sudan ayıran özelliklerdendir?",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve IV",
+      "II, III ve IV"
+    ],
+    "cevap": "Yalnız I",
+    "biyologNotu": "Mineraller bileşik enzimlerin yapısına kofaktör olarak katılırken su enzim yapısına katılmaz; ikisi de inorganiktir, sentezlenemez, enerji vermez ve zardan direkt geçer.",
+    "aciklama": "🧬 Biyolog Notu:\nMineraller bileşik enzimlerin yapısına kofaktör olarak katılırken su enzim yapısına katılmaz; ikisi de inorganiktir, sentezlenemez, enerji vermez ve zardan direkt geçer."
+  },
+  {
+    "id": "yb_o_03",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Laktoz + H₂O —(X)→ Glukoz + Galaktoz\nn(Glukoz) —(Y)→ Glikojen + (n-1)H₂O\nYukarıda verilen tepkimeler ile ilgili,\nI. X hidroliz tepkimesi, Y ise dehidrasyon tepkimesidir.\nII. Glikozit bağı X tepkimesinde yıkılırken Y tepkimesinde kurulur.\nIII. X tepkimesinde ATP açığa çıkarken Y tepkimesinde ATP harcanır.\nifadelerinden hangileri doğrudur?",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "biyologNotu": "X su kullanılarak yapılan bir hidroliz tepkimesidir ve ATP üretilmez; Y ise su açığa çıkaran ve ATP harcanan bir dehidrasyon sentezidir.",
+    "aciklama": "🧬 Biyolog Notu:\nX su kullanılarak yapılan bir hidroliz tepkimesidir ve ATP üretilmez; Y ise su açığa çıkaran ve ATP harcanan bir dehidrasyon sentezidir."
+  },
+  {
+    "id": "yb_o_04",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Bitki ve hayvan hücrelerinde gerçekleşen polisakkarit sentezi ile ilgili,\nI. Glukozun fazlası hayvan hücrelerinde glikojen olarak, bitki hücrelerinde ise selüloz olarak depolanır.\nII. Polisakkaritlerin yapısında monomer olarak glukoz bulunur.\nIII. Kullanılan monomer sayısı kadar glikozit bağı kurulur.\nyargılarından hangileri doğrudur?",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "biyologNotu": "Bitkilerde depo polisakkariti nişastadır (selüloz yapısaldır) ve n monomer birleştiğinde n-1 glikozit bağı kurulur.",
+    "aciklama": "🧬 Biyolog Notu:\nBitkilerde depo polisakkariti nişastadır (selüloz yapısaldır) ve n monomer birleştiğinde n-1 glikozit bağı kurulur."
+  },
+  {
+    "id": "yb_o_05",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir insanın yediği proteinleri kullanarak kendine özgü protein sentezleme sürecinde;\nI. peptit bağlarının kopartılması,\nII. proteinleri sindiren enzim salgılanması,\nIII. amino asitler arasında peptit bağı kurulması,\nIV. kendine özgü amino asit sentezlenmesi\nolaylarından hangileri gerçekleşir?",
+    "siklar": [
+      "Yalnız II",
+      "I ve III",
+      "II ve IV",
+      "III ve IV",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Besinle alınan proteinler sindirim enzimleriyle peptit bağları koparılarak amino asitlere ayrılır ve hücre içinde yeniden peptit bağı kurularak özgün protein sentezlenir.",
+    "aciklama": "🧬 Biyolog Notu:\nBesinle alınan proteinler sindirim enzimleriyle peptit bağları koparılarak amino asitlere ayrılır ve hücre içinde yeniden peptit bağı kurularak özgün protein sentezlenir."
+  },
+  {
+    "id": "yb_o_06",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Enzimlerin çalışmasını etkileyen faktörlerden biri de inhibitör maddelerdir. Bazı inhibitörler enzimin aktif merkezine bağlanmak için substrat ile rekabete girer.\nBuna göre reaksiyonun devam etmesi için;\nI. enzim konsantrasyonunu azaltma,\nII. reaksiyona su ilave etme,\nIII. substrat konsantrasyonunu artırma\nuygulamalarından hangileri yapılabilir?",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız III",
+    "biyologNotu": "Yarışmalı (rekabetçi) inhibitörlerin etkisini kırmak için ortama daha fazla substrat eklenerek enzimin substratla karşılaşma olasılığı artırılır.",
+    "aciklama": "🧬 Biyolog Notu:\nYarışmalı (rekabetçi) inhibitörlerin etkisini kırmak için ortama daha fazla substrat eklenerek enzimin substratla karşılaşma olasılığı artırılır."
+  },
+  {
+    "id": "yb_o_07",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Bir hücrede bulunan DNA molekülüyle ilgili,\nI. (A + G) / (T + S)\nII. Toplam nükleotit sayısı / Toplam baz sayısı\nIII. Pürin bazı sayısı / Toplam pentoz sayısı\ndeğerlerinden hangilerinin bütün canlılarda aynı olması beklenir?",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Çift zincirli DNA moleküllerinde I ve II oranları her zaman 1'e, pürin bazlarının toplam şeker sayısına oranı (III) ise her zaman 1/2'ye eşittir.",
+    "aciklama": "🧬 Biyolog Notu:\nÇift zincirli DNA moleküllerinde I ve II oranları her zaman 1'e, pürin bazlarının toplam şeker sayısına oranı (III) ise her zaman 1/2'ye eşittir."
+  },
+  {
+    "id": "yb_o_08",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "ATP + H₂O ⇌ (a: sağa / b: sola) ADP + P + Enerji + Isı\nYukarıda ATP molekülünün oluşum ve yıkım tepkimeleri verilmiştir.\nBuna göre,\nI. Tepkimenin a yönü egzergoniktir.\nII. Tepkimenin b yönünde hücrenin osmotik basıncı azalır.\nIII. a ve b aynı enzimle katalizlenir.\nIV. a hücre içinde, b ise hücre dışında gerçekleşen reaksiyonlardır.\nifadelerinden hangileri doğrudur?",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I, II ve III",
+      "I, II ve IV"
+    ],
+    "cevap": "I ve II",
+    "biyologNotu": "ATP hidrolizi (a) enerji açığa çıkaran egzergonik bir olaydır; ATP sentezi (b) sırasında su açığa çıktığı için hücrenin ozmotik basıncı azalır.",
+    "aciklama": "🧬 Biyolog Notu:\nATP hidrolizi (a) enerji açığa çıkaran egzergonik bir olaydır; ATP sentezi (b) sırasında su açığa çıktığı için hücrenin ozmotik basıncı azalır."
+  },
+  {
+    "id": "yb_o_09",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Bir ATP ve DNA'nın hidroliz edilmesi sürecinde;\nI. riboz şekeri,\nII. adenin nükleotidi,\nIII. fosfat molekülü,\nIV. guanin organik bazı\nmoleküllerinden hangileri ortak olarak oluşur?",
+    "siklar": [
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "III ve IV",
+      "I, III ve IV"
+    ],
+    "cevap": "Yalnız III",
+    "biyologNotu": "ATP'de riboz, DNA'da deoksiriboz şekeri bulunur ve tam hidrolizde nükleotitler de yapı taşlarına ayrılır; ortak oluşan molekül yalnızca inorganik fosfattır.",
+    "aciklama": "🧬 Biyolog Notu:\nATP'de riboz, DNA'da deoksiriboz şekeri bulunur ve tam hidrolizde nükleotitler de yapı taşlarına ayrılır; ortak oluşan molekül yalnızca inorganik fosfattır."
+  },
+  {
+    "id": "yb_o_10",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Kıvırcık saçlı olan insanlarda yıkanınca düzleşen saçlar kurudukça tekrar eski hâline döner.\nAnlatılan bu olayın sebebi aşağıdakilerden hangisi ile açıklanabilir?",
+    "siklar": [
+      "Yıkama sırasında kullanılan sabun ve benzeri maddeler saçın yapısını değiştirmiştir.",
+      "Yıkama sırasında saçı oluşturan proteinler su ile parçalanmıştır.",
+      "Suyun sıvı olması saçların nemlenmesini ve yumuşamasını sağlamıştır.",
+      "Yıkama sırasında saçı oluşturan moleküller su alarak kalınlaşmıştır.",
+      "Saçı oluşturan proteinler; suyla temas edince üç boyutlu yapısını kaybetmiş kuruma sırasında su buharlaştıkça eski yapısını kazanmıştır."
+    ],
+    "cevap": "Saçı oluşturan proteinler; suyla temas edince üç boyutlu yapısını kaybetmiş kuruma sırasında su buharlaştıkça eski yapısını kazanmıştır.",
+    "biyologNotu": "Su molekülleri saç keratinindeki zayıf bağları geçici olarak etkileyerek proteinin üç boyutlu kıvrımını değiştirir; su buharlaşınca bağlar yeniden kurulur.",
+    "aciklama": "🧬 Biyolog Notu:\nSu molekülleri saç keratinindeki zayıf bağları geçici olarak etkileyerek proteinin üç boyutlu kıvrımını değiştirir; su buharlaşınca bağlar yeniden kurulur."
+  },
+  {
+    "id": "yb_o_11",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aynı türe ait canlıların DNA'ları incelendiğinde;\nI. DNA'larında bulunan baz çeşitleri,\nII. DNA'ların içerdiği 5C'lu şeker çeşidi,\nIII. DNA uzunlukları ve şifreleri,\nIV. pürin bazlarının pirimidin bazlarına oranı\nbilgilerinden hangilerinin aynı olması beklenir?",
+    "siklar": [
+      "I ve III",
+      "I ve IV",
+      "II ve III",
+      "I, II ve IV",
+      "I, III ve IV"
+    ],
+    "cevap": "I, II ve IV",
+    "biyologNotu": "Aynı türün sağlıklı bireylerinde baz çeşitleri (A, T, G, S), şeker çeşidi (deoksiriboz) ve pürin/pirimidin oranı (1) aynıdır; nükleotit dizilimi (şifre) farklılık gösterir.",
+    "aciklama": "🧬 Biyolog Notu:\nAynı türün sağlıklı bireylerinde baz çeşitleri (A, T, G, S), şeker çeşidi (deoksiriboz) ve pürin/pirimidin oranı (1) aynıdır; nükleotit dizilimi (şifre) farklılık gösterir."
+  },
+  {
+    "id": "yb_o_12",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Bir kobaya, karbon atomları radyoaktif işaretli nişasta molekülü veriliyor.\nBuna göre işaretli karbon atomuna;\nI. temel yağ asiti,\nII. esansiyel amino asit,\nIII. glukoz,\nIV. laktoz\nmaddelerinden hangilerinde rastlanabilir?",
+    "siklar": [
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "III ve IV",
+      "I, II, III ve IV"
+    ],
+    "cevap": "III ve IV",
+    "biyologNotu": "Nişasta sindirilince işaretli glukoz oluşur ve memeli canlı glukozdan galaktoz üreterek laktoz sentezleyebilir; ancak temel (esansiyel) yağ asidi ve amino asit sentezleyemez.",
+    "aciklama": "🧬 Biyolog Notu:\nNişasta sindirilince işaretli glukoz oluşur ve memeli canlı glukozdan galaktoz üreterek laktoz sentezleyebilir; ancak temel (esansiyel) yağ asidi ve amino asit sentezleyemez."
+  },
+  {
+    "id": "yb_o_13",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "I. Nişasta\nII. Dipeptit\nIII. Sakkaroz\nIV. Fosfolipit\nNumaralanmış organik polimerlerin parçalanması sırasında kullanılan su miktarlarının sıralanışı aşağıdakilerin hangisinde doğru olarak verilmiştir?",
+    "siklar": [
+      "II > III > IV > I",
+      "I > IV > II = III",
+      "II = IV > III > I",
+      "II = III > I > IV",
+      "IV > III > II > I"
+    ],
+    "cevap": "I > IV > II = III",
+    "biyologNotu": "Nişasta çok sayıda bağ (n-1 su), fosfolipit 3 ester bağı (3 su), dipeptit 1 peptit bağı (1 su) ve sakkaroz 1 glikozit bağı (1 su) içerir.",
+    "aciklama": "🧬 Biyolog Notu:\nNişasta çok sayıda bağ (n-1 su), fosfolipit 3 ester bağı (3 su), dipeptit 1 peptit bağı (1 su) ve sakkaroz 1 glikozit bağı (1 su) içerir."
+  },
+  {
+    "id": "yb_o_14",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "İnsanda uzun süreli açlık durumunda;\nI. depo yağ,\nII. eşeysel proteinler,\nIII. kandaki glukoz,\nIV. karaciğerdeki glikojen\nmaddelerinin enerji verici olarak kullanım sırası aşağıdakilerden hangisi gibi olabilir?",
+    "siklar": [
+      "I, II, III, IV",
+      "III, I, IV, II",
+      "III, IV, I, II",
+      "III, IV, II, I",
+      "IV, III, I, II"
+    ],
+    "cevap": "III, IV, I, II",
+    "biyologNotu": "Açlıkta önce kandaki hazır glukoz tüketilir, ardından karaciğer glikojeni yıkılır, sonra depo yağlara ve en son yapısal proteinlere geçilir.",
+    "aciklama": "🧬 Biyolog Notu:\nAçlıkta önce kandaki hazır glukoz tüketilir, ardından karaciğer glikojeni yıkılır, sonra depo yağlara ve en son yapısal proteinlere geçilir."
+  },
+  {
+    "id": "yb_o_15",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Hücrede işlev gösteren K, L, M enzimleriyle ilgili şu bilgiler verilmiştir:\n- K: pH=2'de en iyi çalışır. Protein monomerleri arasındaki peptit bağlarını parçalar.\n- L: pH=7,4'te en iyi çalışır. Nişastayı parçalar, pH'si 4'ün altında olan ortamlarda denatüre olur.\n- M: pH=8,2'de en iyi çalışır. Yağları yapı taşlarına kadar parçalar. pH'si 5'in altında olan ortamlarda denatüre olur.\nİçinde karbohidrat, yağ ve protein bulunan, pH'si 2,5 olan bir deney tüpüne sırasıyla üç enzim de ilave edilmiş ve tüplerde oluşan moleküller analiz edilmiştir.\nBuna göre deney sonucunda tüplerde;\nI. glukoz,\nII. yağ asidi,\nIII. amino asit\nmoleküllerinden hangileri oluşur?",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız III",
+    "biyologNotu": "Tüpün pH değeri 2,5 olduğu için L ve M enzimleri asidik ortamda denatüre olur; yalnızca K enzimi aktif kalarak proteini amino asitlere parçalar.",
+    "aciklama": "🧬 Biyolog Notu:\nTüpün pH değeri 2,5 olduğu için L ve M enzimleri asidik ortamda denatüre olur; yalnızca K enzimi aktif kalarak proteini amino asitlere parçalar."
+  },
+  {
+    "id": "yb_o_16",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Bir bitkiye işaretli CO₂ molekülü verilip izlendiğinde, işaretli karbona önce yapraktaki glukoz ve sükrozun yapısında, daha sonra köklerindeki bir protein molekülünün yapısında rastlanmıştır.\nBuna göre, işaretli CO₂ molekülünün bitki tarafından alınıp glukoz sentezlendikten sonra, işaretli karbonun protein yapısına girebilmesini sağlayan;\nI. amino asit yapımı,\nII. sükrozun sindirimi,\nIII. protein sentezi,\nIV. sükrozun sentezi\nolayları aşağıdakilerin hangisinde verilen sıraya göre gerçekleşmiştir?",
+    "siklar": [
+      "I - II - III - IV",
+      "III - IV - II - I",
+      "III - II - IV - I",
+      "IV - II - I - III",
+      "IV - III - II - I"
+    ],
+    "cevap": "IV - II - I - III",
+    "biyologNotu": "Yapraktaki glukoz sükroza çevrilerek (IV) köke taşınır; kökte sükroz sindirilir (II), oluşan glukozdan amino asit sentezlenir (I) ve protein üretilir (III).",
+    "aciklama": "🧬 Biyolog Notu:\nYapraktaki glukoz sükroza çevrilerek (IV) köke taşınır; kökte sükroz sindirilir (II), oluşan glukozdan amino asit sentezlenir (I) ve protein üretilir (III)."
+  },
+  {
+    "id": "yb_o_17",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Yapısal bir polisakkarit olan kitin ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "siklar": [
+      "Birçok mantarın hücre zarının yapısına katılır.",
+      "Böceklerin dış iskeletlerinde bulunur.",
+      "Kalsiyum karbonat ile birleşince sertleşir.",
+      "Diğer polisakkaritlerden farklı olarak azot içerir.",
+      "Ameliyat ipliği yapımında kullanılır."
+    ],
+    "cevap": "Birçok mantarın hücre zarının yapısına katılır.",
+    "biyologNotu": "Kitin mantarların hücre zarının değil, hücre duvarının (çeperinin) yapısına katılan azotlu bir polisakkarittir.",
+    "aciklama": "🧬 Biyolog Notu:\nKitin mantarların hücre zarının değil, hücre duvarının (çeperinin) yapısına katılan azotlu bir polisakkarittir."
+  },
+  {
+    "id": "yb_o_18",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Aşağıdakilerden hangisi, hücre içinde çalışan basit enzimlerin reaksiyon hızını doğrudan etkilemez?",
+    "siklar": [
+      "Ortamın sıcaklığı",
+      "İnhibitör konsantrasyonu",
+      "Substrat konsantrasyonu",
+      "Ortamın pH değeri",
+      "Kofaktör miktarı"
+    ],
+    "cevap": "Kofaktör miktarı",
+    "biyologNotu": "Basit enzimler yalnızca proteinden oluşur ve yardımcı kısım (kofaktör/koenzim) bulundurmaz; bu nedenle kofaktör miktarından etkilenmezler.",
+    "aciklama": "🧬 Biyolog Notu:\nBasit enzimler yalnızca proteinden oluşur ve yardımcı kısım (kofaktör/koenzim) bulundurmaz; bu nedenle kofaktör miktarından etkilenmezler."
+  },
+  {
+    "id": "yb_o_19",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "mRNA için verilen aşağıdaki ifadelerden hangisi her zaman doğru değildir?",
+    "siklar": [
+      "G/S oranı 1'e eşittir.",
+      "Riboz/Fosfat oranı 1'e eşittir.",
+      "Riboz/Nükleotit oranı 1'e eşittir.",
+      "Fosfat/Nükleotit oranı 1'e eşittir.",
+      "Toplam baz/Toplam şeker oranı 1'e eşittir."
+    ],
+    "cevap": "G/S oranı 1'e eşittir.",
+    "biyologNotu": "mRNA tek zincirli bir nükleik asittir; karşı zincir bulunmadığı için Guanin sayısının Sitozin sayısına eşit olma zorunluluğu yoktur.",
+    "aciklama": "🧬 Biyolog Notu:\nmRNA tek zincirli bir nükleik asittir; karşı zincir bulunmadığı için Guanin sayısının Sitozin sayısına eşit olma zorunluluğu yoktur."
+  },
+  {
+    "id": "yb_o_20",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "İnsanda, bir deri hücresi çekirdeğinde;\nI. kromatit,\nII. gen,\nIII. nükleozit\nsayılarının çoktan aza doğru sıralaması aşağıdakilerden hangisidir?",
+    "siklar": [
+      "I - II - III",
+      "I - III - II",
+      "II - I - III",
+      "II - III - I",
+      "III - II - I"
+    ],
+    "cevap": "III - II - I",
+    "biyologNotu": "Kromozom ve kromatitler binlerce genden, her gen ise yüzlerce veya binlerce nükleotit/nükleozit biriminden oluşur (Nükleozit > Gen > Kromatit).",
+    "aciklama": "🧬 Biyolog Notu:\nKromozom ve kromatitler binlerce genden, her gen ise yüzlerce veya binlerce nükleotit/nükleozit biriminden oluşur (Nükleozit > Gen > Kromatit)."
+  },
+  {
+    "id": "yb_o_21",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "I. Glikojen\nII. Glikojen ayıracı\nIII. Glikojeni sindiren enzim\nIV. Glukoz\nV. Glukoz ayıracı\n\"Glukoz, glikojenin yapı taşıdır.\" hipotezini kanıtlamak için düzenlenen bir deneyde, yukarıdakilerden hangilerinin birlikte kullanılması gerekir?",
+    "siklar": [
+      "I ve II",
+      "I ve III",
+      "III ve IV",
+      "III ve V",
+      "I, III ve V"
+    ],
+    "cevap": "I, III ve V",
+    "biyologNotu": "Glikojeni sindiren enzimle parçaladıktan sonra ortamda glukoz oluştuğunu göstermek için glukoz ayıracı kullanılır.",
+    "aciklama": "🧬 Biyolog Notu:\nGlikojeni sindiren enzimle parçaladıktan sonra ortamda glukoz oluştuğunu göstermek için glukoz ayıracı kullanılır."
+  },
+  {
+    "id": "yb_o_22",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "İnsan vücudunda sentezlenen trigliserit (I), tripeptit (II) ve trisakkarit (III) moleküllerinin sentezi sırasında yapı taşları arasında kurulacak bağ sayısı ilişkisi aşağıdaki seçeneklerden hangisinde doğru olarak verilmiştir?",
+    "siklar": [
+      "I > II > III",
+      "I > II = III",
+      "I = II > III",
+      "III > II > I",
+      "I = II = III"
+    ],
+    "cevap": "I > II = III",
+    "biyologNotu": "Trigliserit 1 gliserol + 3 yağ asidinden oluştuğu için 3 ester bağı; tripeptit ve trisakkarit ise 3 monomerden oluştuğu için 2'şer bağ içerir.",
+    "aciklama": "🧬 Biyolog Notu:\nTrigliserit 1 gliserol + 3 yağ asidinden oluştuğu için 3 ester bağı; tripeptit ve trisakkarit ise 3 monomerden oluştuğu için 2'şer bağ içerir."
+  },
+  {
+    "id": "yb_o_23",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir bileşik enzimin hidrolizi sırasında;\nI. azotlu monomerler,\nII. mineral,\nIII. vitamin\nmoleküllerinden hangilerinin kesinlikle meydana geldiği söylenir?",
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız I",
+    "biyologNotu": "Bileşik enzimlerin protein kısmı (apoenzim) hidroliz edildiğinde kesinlikle azotlu monomerler (amino asitler) oluşur; yardımcı kısım vitamin veya mineral olabilir.",
+    "aciklama": "🧬 Biyolog Notu:\nBileşik enzimlerin protein kısmı (apoenzim) hidroliz edildiğinde kesinlikle azotlu monomerler (amino asitler) oluşur; yardımcı kısım vitamin veya mineral olabilir."
+  },
+  {
+    "id": "yb_o_24",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Bir DNA molekülü için aşağıdaki matematiksel ifadelerden hangisinin cevabı her zaman 1'e eşit değildir?",
+    "siklar": [
+      "A / T",
+      "(A + G) / (T + S)",
+      "Deoksiriboz / Fosfat",
+      "(A + S) / (T + G)",
+      "(A + T) / (G + S)"
+    ],
+    "cevap": "(A + T) / (G + S)",
+    "biyologNotu": "Çift zincirli DNA'da A=T ve G=S olduğu için ilk dört oran her zaman 1'dir; ancak (A+T)/(G+S) oranı türe özgüdür ve değişkendir.",
+    "aciklama": "🧬 Biyolog Notu:\nÇift zincirli DNA'da A=T ve G=S olduğu için ilk dört oran her zaman 1'dir; ancak (A+T)/(G+S) oranı türe özgüdür ve değişkendir."
+  },
+  {
+    "id": "yb_o_25",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Radyoaktif işaretli kükürt içeren bir ortamda çoğaltılan bakterilerden elde edilen;\nI. RNA,\nII. polisakkarit,\nIII. polipeptit\nmoleküllerinden hangilerinde işaretli kükürt bulunması beklenir?",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "cevap": "Yalnız III",
+    "biyologNotu": "Kükürt (S) atomu karbonhidrat ve nükleik asitlerin yapısında bulunmaz; bazı amino asitlerin radikal grubunda yer aldığı için polipeptitlerde görülür.",
+    "aciklama": "🧬 Biyolog Notu:\nKükürt (S) atomu karbonhidrat ve nükleik asitlerin yapısında bulunmaz; bazı amino asitlerin radikal grubunda yer aldığı için polipeptitlerde görülür."
+  },
+  {
+    "id": "yb_o_26",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "I. DNA molekülünden gelen şifre ile sentezlenme\nII. Polimer yapıda olma\nIII. Yapı birimleri arasında kimyasal bağ oluşturma\nYukarıda verilen özelliklerden hangileri protein, glikojen ve nötral yağlar için ortaktır?",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız III",
+    "biyologNotu": "Her üç molekül de yapı birimleri arasında kovalent bağ (peptit, glikozit, ester) kurularak sentezlenir; nötral yağlar polimer değildir ve yalnızca proteinler DNA şifresiyle üretilir.",
+    "aciklama": "🧬 Biyolog Notu:\nHer üç molekül de yapı birimleri arasında kovalent bağ (peptit, glikozit, ester) kurularak sentezlenir; nötral yağlar polimer değildir ve yalnızca proteinler DNA şifresiyle üretilir."
+  },
+  {
+    "id": "yb_o_27",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Eşit sayıda nükleotit içeren beş DNA molekülünden hangisinin sağlamlığı diğerlerinden daha fazladır?",
+    "siklar": [
+      "100 Adenin içerenin",
+      "200 Adenin içerenin",
+      "300 Timin içerenin",
+      "400 Timin içerenin",
+      "500 Adenin içerenin"
+    ],
+    "cevap": "100 Adenin içerenin",
+    "biyologNotu": "Nükleotit sayısı eşit olan DNA'larda Adenin/Timin sayısı ne kadar azsa, üçlü hidrojen bağı kuran Guanin/Sitozin sayısı o kadar fazladır ve DNA daha sağlamdır.",
+    "aciklama": "🧬 Biyolog Notu:\nNükleotit sayısı eşit olan DNA'larda Adenin/Timin sayısı ne kadar azsa, üçlü hidrojen bağı kuran Guanin/Sitozin sayısı o kadar fazladır ve DNA daha sağlamdır."
+  },
+  {
+    "id": "yb_o_28",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Bir DNA molekülünün tek zincirinde 502 adenin, 860 sitozin, 440 guanin, 326 timin nükleotidi bulunmaktadır.\nBu DNA molekülündeki pürin nükleotitlerinin toplam şeker sayısına oranı aşağıdakilerden hangisidir?",
+    "siklar": [
+      "%25",
+      "%50",
+      "%75",
+      "%90",
+      "%100"
+    ],
+    "cevap": "%50",
+    "biyologNotu": "Çift zincirli DNA moleküllerinde nükleotitlerin yarısı pürin, yarısı pirimidin bazlıdır; bu nedenle pürinlerin toplam şeker (nükleotit) sayısına oranı daima %50'dir.",
+    "aciklama": "🧬 Biyolog Notu:\nÇift zincirli DNA moleküllerinde nükleotitlerin yarısı pürin, yarısı pirimidin bazlıdır; bu nedenle pürinlerin toplam şeker (nükleotit) sayısına oranı daima %50'dir."
+  },
+  {
+    "id": "yb_o_29",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdakilerden hangisi DNA ve RNA moleküllerinin ortak özelliklerinden biri değildir?",
+    "siklar": [
+      "5C'lu şeker içerme",
+      "Nükleotit polimeri olma",
+      "Çekirdek içinde bulunabilme",
+      "Pürin bazlar içerme",
+      "Transkripsiyonla sentezlenme"
+    ],
+    "cevap": "Transkripsiyonla sentezlenme",
+    "biyologNotu": "RNA molekülleri DNA üzerinden transkripsiyon (yazılma) ile sentezlenirken, DNA molekülü replikasyon (eşlenme) ile sentezlenir.",
+    "aciklama": "🧬 Biyolog Notu:\nRNA molekülleri DNA üzerinden transkripsiyon (yazılma) ile sentezlenirken, DNA molekülü replikasyon (eşlenme) ile sentezlenir."
+  },
+  {
+    "id": "yb_o_30",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki RNA türlerinden hangisinin yapısında hidrojen bağı bulunabilir?",
+    "siklar": [
+      "tRNA",
+      "rRNA ve tRNA",
+      "tRNA ve mRNA",
+      "mRNA",
+      "mRNA ve tRNA"
+    ],
+    "cevap": "rRNA ve tRNA",
+    "biyologNotu": "mRNA düz zincirli olduğu için hidrojen bağı içermez; rRNA ve tRNA ise kendi üzerine katlanmalar yaptığı için bazları arasında zayıf hidrojen bağları bulundurur.",
+    "aciklama": "🧬 Biyolog Notu:\nmRNA düz zincirli olduğu için hidrojen bağı içermez; rRNA ve tRNA ise kendi üzerine katlanmalar yaptığı için bazları arasında zayıf hidrojen bağları bulundurur."
+  },
+  {
+    "id": "yb_o_31",
+    "kaynak": "Dr. Biyoloji",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Yapısında 240 tane karbon bulunduğu bilinen bir nişasta ile ilgili,\nI. Sentezi sırasında 39 molekül su oluşur.\nII. Yapısında 20 tane früktoz bulunur.\nIII. Yapısında 40 tane glukoz bulunur.\nIV. 239 tane glikozit bağı içerir.\nyargılarından hangileri söylenebilir?",
+    "siklar": [
+      "Yalnız III",
+      "I ve III",
+      "III ve IV",
+      "I, II ve IV",
+      "II, III ve IV"
+    ],
+    "cevap": "I ve III",
+    "biyologNotu": "Bir glukoz 6 karbonlu olduğundan 240 karbonlu nişastada 40 glukoz bulunur (III) ve 40 glukoz birleşirken 39 molekül su açığa çıkar (I).",
+    "aciklama": "🧬 Biyolog Notu:\nBir glukoz 6 karbonlu olduğundan 240 karbonlu nişastada 40 glukoz bulunur (III) ve 40 glukoz birleşirken 39 molekül su açığa çıkar (I)."
+  },
+  {
+    "id": "yb_o_32",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "İnsanlarda gerçekleşen metabolik faaliyetler sonucunda aşağıdaki moleküllerden hangisi üretilemez?",
+    "siklar": [
+      "Karbondioksit",
+      "Amonyak",
+      "Adenozintrifosfat",
+      "Selüloz",
+      "Fosfolipit"
+    ],
+    "cevap": "Selüloz",
+    "biyologNotu": "Selüloz bitkilere özgü yapısal bir polisakkarittir; insan hücreleri selüloz sentezleyemez ve sindiremez.",
+    "aciklama": "🧬 Biyolog Notu:\nSelüloz bitkilere özgü yapısal bir polisakkarittir; insan hücreleri selüloz sentezleyemez ve sindiremez."
+  },
+  {
+    "id": "yb_o_33",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdakilerden hangisi metabolik bir olay değildir?",
+    "siklar": [
+      "Mitoz bölünme sonucu iki hücrenin oluşması",
+      "Glikoz molekülünün hücre zarından difüzyonla geçmesi",
+      "Yağların hidrolizi sonucu gliserol ve yağ asidi oluşumu",
+      "Ribozomda farklı amino asitler arasında peptit bağlarının kurulması",
+      "Prokaryot hücrelerin fotosentez ile besin üretmesi"
+    ],
+    "cevap": "Glikoz molekülünün hücre zarından difüzyonla geçmesi",
+    "biyologNotu": "Difüzyon moleküllerin kendi kinetik enerjisiyle gerçekleşen fiziksel bir pasif taşıma olayıdır; yapım veya yıkım içeren biyokimyasal bir tepkime değildir.",
+    "aciklama": "🧬 Biyolog Notu:\nDifüzyon moleküllerin kendi kinetik enerjisiyle gerçekleşen fiziksel bir pasif taşıma olayıdır; yapım veya yıkım içeren biyokimyasal bir tepkime değildir."
+  },
+  {
+    "id": "yb_o_34",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir insanın bazal metabolizma hızı ölçülürken,\nI. bireyin tam dinlenme halinde olması,\nII. en son aldığı besinin kalori miktarı,\nIII. ortamın oda sıcaklığında olması,\nIV. birim zamanda tüketilen oksijen miktarının belirlenmesi\nözelliklerinden hangileri dikkate alınmalıdır?",
+    "siklar": [
+      "I ve III",
+      "II ve IV",
+      "I, III ve IV",
+      "II, III ve IV",
+      "I, II, III ve IV"
+    ],
+    "cevap": "I, III ve IV",
+    "biyologNotu": "Bazal metabolizma ölçümü yemekten 12 saat sonra, tam dinlenme halinde ve oda sıcaklığında birim zamanda tüketilen O₂ (veya üretilen CO₂) ölçülerek yapılır.",
+    "aciklama": "🧬 Biyolog Notu:\nBazal metabolizma ölçümü yemekten 12 saat sonra, tam dinlenme halinde ve oda sıcaklığında birim zamanda tüketilen O₂ (veya üretilen CO₂) ölçülerek yapılır."
+  },
+  {
+    "id": "yb_o_35",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Formülü C₆H₁₂O₆ olan on molekül glikozun dehidrasyon tepkimeleri ile birleşerek oluşturduğu polimerin molekül formülü aşağıdakilerden hangisinde verilmiştir?",
+    "siklar": [
+      "C₆₀H₁₀₂O₅₁",
+      "C₆₀H₁₀₀O₅₀",
+      "C₆₀H₁₂₀O₆₀",
+      "C₆₀H₁₀₁O₅₁",
+      "C₆₀H₁₁₀O₅₀"
+    ],
+    "cevap": "C₆₀H₁₀₂O₅₁",
+    "biyologNotu": "10 glukoz (C₆₀H₁₂₀O₆₀) birleşirken 9 molekül su (H₁₈O₉) açığa çıkar; atom sayıları çıkarıldığında C₆₀H₁₀₂O₅₁ formülü elde edilir.",
+    "aciklama": "🧬 Biyolog Notu:\n10 glukoz (C₆₀H₁₂₀O₆₀) birleşirken 9 molekül su (H₁₈O₉) açığa çıkar; atom sayıları çıkarıldığında C₆₀H₁₀₂O₅₁ formülü elde edilir."
+  },
+  {
+    "id": "yb_o_36",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Bir lipit çeşidi olan steroitler ile ilgili aşağıdaki ifadelerden hangisi doğru değildir?",
+    "siklar": [
+      "Östrojen ve testosteron gibi eşeysel hormonların yapısına katılır.",
+      "İnsanların hücrelerinde D vitaminine dönüşür.",
+      "Hayvansal hücrelerin zarında çift sıralı olarak bulunur.",
+      "Yapısında karbon, hidrojen ve oksijen atomları bulunur.",
+      "Hücre zarının geçirgenliğini ve dayanıklılığını artırır."
+    ],
+    "cevap": "Hayvansal hücrelerin zarında çift sıralı olarak bulunur.",
+    "biyologNotu": "Hücre zarında çift sıralı tabaka oluşturan moleküller steroitler değil fosfolipitlerdir; kolesterol (steroit) fosfolipitlerin arasına yerleşir.",
+    "aciklama": "🧬 Biyolog Notu:\nHücre zarında çift sıralı tabaka oluşturan moleküller steroitler değil fosfolipitlerdir; kolesterol (steroit) fosfolipitlerin arasına yerleşir."
+  },
+  {
+    "id": "yb_o_37",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Memeli canlılar aldıkları besinlerin fazlasını yağ olarak depolarlar.\nBu duruma yağların,\nI. ısı yalıtımını sağlaması,\nII. içerdiği enerji miktarının fazla olması,\nIII. solunumla parçalanmaları için daha fazla oksijene ihtiyaç duyulması,\nIV. yoğunluğunun az olması\nözelliklerinden hangilerine sahip olması etki eder?",
+    "siklar": [
+      "I ve III",
+      "II ve IV",
+      "I, II ve IV",
+      "I, III ve IV",
+      "II, III ve IV"
+    ],
+    "cevap": "I, II ve IV",
+    "biyologNotu": "Yağlar birim kütlede en yüksek enerjiyi vermesi, hafif olması (düşük yoğunluk) ve ısı yalıtımı sağlaması nedeniyle canlılar için en verimli depo besinidir.",
+    "aciklama": "🧬 Biyolog Notu:\nYağlar birim kütlede en yüksek enerjiyi vermesi, hafif olması (düşük yoğunluk) ve ısı yalıtımı sağlaması nedeniyle canlılar için en verimli depo besinidir."
+  },
+  {
+    "id": "yb_o_38",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Bileşik enzimler ile ilgili aşağıdaki ifadelerden hangisi doğru değildir?",
+    "siklar": [
+      "Apoenzim kısmı peptit bağı içerir.",
+      "Yardımcı kısım organik ya da inorganik yapıda olabilir.",
+      "Koenzim çeşidi sayısı, apoenzim çeşidi sayısından çoktur.",
+      "Yardımcı kısmı kofaktör olarak adlandırılır.",
+      "Bir apoenzim sadece bir çeşit koenzimle çalışabilir."
+    ],
+    "cevap": "Koenzim çeşidi sayısı, apoenzim çeşidi sayısından çoktur.",
+    "biyologNotu": "Canlılarda protein yapılı apoenzim çeşidi sayısı, yardımcı grup olarak kullanılan koenzim veya kofaktör çeşidi sayısından çok daha fazladır.",
+    "aciklama": "🧬 Biyolog Notu:\nCanlılarda protein yapılı apoenzim çeşidi sayısı, yardımcı grup olarak kullanılan koenzim veya kofaktör çeşidi sayısından çok daha fazladır."
+  },
+  {
+    "id": "yb_o_39",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Enzimatik bir reaksiyon ile ilgili aşağıdaki değişikliklerden hangisi tepkime hızını diğerlerinden farklı olarak etkiler?",
+    "siklar": [
+      "Yeterli enzim varlığında substrat ilavesi",
+      "Ortama aktivatör madde eklenmesi",
+      "Biriken son ürünlerin uzaklaştırılması",
+      "Ortamdaki su yoğunluğunun %15'in üzerine çıkarılması",
+      "Optimum olan sıcaklığın yükseltilmesi"
+    ],
+    "cevap": "Optimum olan sıcaklığın yükseltilmesi",
+    "biyologNotu": "Diğer seçenekler tepkime hızını artırırken, enzimin en iyi çalıştığı optimum sıcaklığın üzerine çıkılması protein yapıyı bozarak tepkime hızını düşürür.",
+    "aciklama": "🧬 Biyolog Notu:\nDiğer seçenekler tepkime hızını artırırken, enzimin en iyi çalıştığı optimum sıcaklığın üzerine çıkılması protein yapıyı bozarak tepkime hızını düşürür."
+  },
+  {
+    "id": "yb_o_40",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Karbon atomu radyoaktif işaretli nişasta ile beslenen bir kobayda bulunan aşağıdaki moleküllerden hangisinde radyoaktif işaretli karbon atomlarına rastlanamaz?",
+    "siklar": [
+      "Temel amino asit",
+      "Doymuş yağ asidi",
+      "Glikojen",
+      "Karbondioksit",
+      "Fosfolipit"
+    ],
+    "cevap": "Temel amino asit",
+    "biyologNotu": "Hayvan hücreleri glukoz karbonlarını dönüşüm tepkimeleriyle temel (esansiyel) amino asitlere çeviremez; bunları dışarıdan hazır almak zorundadır.",
+    "aciklama": "🧬 Biyolog Notu:\nHayvan hücreleri glukoz karbonlarını dönüşüm tepkimeleriyle temel (esansiyel) amino asitlere çeviremez; bunları dışarıdan hazır almak zorundadır."
+  },
+  {
+    "id": "yb_o_41",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "100 molekül glikoz kullanılarak üretilen maltoz ve nişasta moleküllerinin,\nI. kütleleri,\nII. içerdikleri bağ çeşitleri,\nIII. üretimlerinde açığa çıkan su miktarları\nniceliklerinden hangilerinin farklı olması beklenir?",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+    ],
+    "cevap": "I ve III",
+    "biyologNotu": "100 glukozdan 50 maltoz üretilirken 50 su, 1 nişasta üretilirken 99 su açığa çıkar (III); çıkan su miktarları farklı olduğu için toplam kütleleri de farklıdır (I).",
+    "aciklama": "🧬 Biyolog Notu:\n100 glukozdan 50 maltoz üretilirken 50 su, 1 nişasta üretilirken 99 su açığa çıkar (III); çıkan su miktarları farklı olduğu için toplam kütleleri de farklıdır (I)."
+  },
+  {
+    "id": "yb_o_42",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Bir karaciğer hücresinde üretilen,\nI. karbondioksit,\nII. ATP,\nIII. glikojen,\nIV. su\nmoleküllerinden hangileri diğer karaciğer hücrelerine geçemez?",
+    "siklar": [
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "II ve IV",
+      "III ve IV"
+    ],
+    "cevap": "II ve III",
+    "biyologNotu": "ATP hücre dışına çıkamaz, glikojen ise büyük bir polimer olduğu için hücre zarından geçemez; her hücre bunları kendisi sentezler.",
+    "aciklama": "🧬 Biyolog Notu:\nATP hücre dışına çıkamaz, glikojen ise büyük bir polimer olduğu için hücre zarından geçemez; her hücre bunları kendisi sentezler."
+  },
+  {
+    "id": "yb_o_43",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Lökoplast taşıyan bir organizma aşağıdaki faaliyetlerden hangisini gerçekleştiremez?",
+    "siklar": [
+      "Boğumlanarak bölünme",
+      "Mitoz bölünme",
+      "Ribozomlarında protein sentezleme",
+      "Glikozu nişasta şeklinde depolama",
+      "Mitokondrilerinde ATP sentezleme"
+    ],
+    "cevap": "Boğumlanarak bölünme",
+    "biyologNotu": "Lökoplast bulunduran canlı bitkidir; bitki hücreleri hücre çeperine sahip oldukları için sitokinezi boğumlanarak değil ara lamel (orta plak) oluşumuyla gerçekleştirir.",
+    "aciklama": "🧬 Biyolog Notu:\nLökoplast bulunduran canlı bitkidir; bitki hücreleri hücre çeperine sahip oldukları için sitokinezi boğumlanarak değil ara lamel (orta plak) oluşumuyla gerçekleştirir."
+  },
+  {
+    "id": "yb_o_44",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki olaylardan hangisi lizozom organelinin işlevlerinden biri değildir?",
+    "siklar": [
+      "Yaşlı hücrelerin ortadan kaldırılması",
+      "Endositozla alınan besinlerin sindirilmesi",
+      "Hasar görmüş hücre içi yapılarının sindirilmesi",
+      "Hücrenin kendi kendini sindirmesi",
+      "Sindirim enzimlerinin üretilmesi"
+    ],
+    "cevap": "Sindirim enzimlerinin üretilmesi",
+    "biyologNotu": "Lizozom sindirim enzimlerini üretmez; enzimler ribozomlarda sentezlenir, endoplazmik retikulumla taşınır ve Golgi cisimciğinde paketlenerek lizozom oluşturulur.",
+    "aciklama": "🧬 Biyolog Notu:\nLizozom sindirim enzimlerini üretmez; enzimler ribozomlarda sentezlenir, endoplazmik retikulumla taşınır ve Golgi cisimciğinde paketlenerek lizozom oluşturulur."
+  },
+  {
+    "id": "yb_o_45",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Bir hücrenin bir maddeyi aktif taşıma ile hücre içine alamaması,\nI. maddenin dış ortamda az yoğun olması,\nII. hücre zarındaki enzimlerin işlev görmemesi,\nIII. hücrenin ATP üretememesi\nfaktörlerinden hangilerine bağlı değildir?",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+    ],
+    "cevap": "Yalnız I",
+    "biyologNotu": "Aktif taşıma zaten maddeleri az yoğun oldukları ortamdan çok yoğun oldukları ortama taşımak için yapılır; bu nedenle dış ortamın az yoğun olması engel değildir.",
+    "aciklama": "🧬 Biyolog Notu:\nAktif taşıma zaten maddeleri az yoğun oldukları ortamdan çok yoğun oldukları ortama taşımak için yapılır; bu nedenle dış ortamın az yoğun olması engel değildir."
+  },
+  {
+    "id": "yb_o_46",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Tatlı su ortamında yaşamaya adapte olmuş bir paramesyum,\nI. fazla suyun dışarı atılması,\nII. NH₃ hücreden uzaklaştırılması,\nIII. CO₂ atılması,\nIV. protein sentezi\nolaylarından hangilerini gerçekleştirirken mitokondri faaliyetine ihtiyaç duyar?",
+    "siklar": [
+      "I ve II",
+      "I ve IV",
+      "II ve III",
+      "II ve IV",
+      "III ve IV"
+    ],
+    "cevap": "I ve IV",
+    "biyologNotu": "Kontraktil kofulla fazla suyun pompalanması (I) ve protein sentezi (IV) ATP gerektirir; NH₃ ve CO₂ gazları ise difüzyonla atıldığı için enerji harcanmaz.",
+    "aciklama": "🧬 Biyolog Notu:\nKontraktil kofulla fazla suyun pompalanması (I) ve protein sentezi (IV) ATP gerektirir; NH₃ ve CO₂ gazları ise difüzyonla atıldığı için enerji harcanmaz."
+  },
+  {
+    "id": "yb_o_47",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Başlangıçta çevresi ile osmotik denge halinde bulunan bir bitki hücresi, depo ettiği nişastayı hidrolizle yıkmaya başladığında,\nI. hücre yoğunluğunda artma,\nII. hücrenin emme kuvvetinde azalma,\nIII. hücrenin turgor basıncında artma\ndurumlarından hangileri gözlenir?",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve III",
+      "II ve III"
+    ],
+    "cevap": "Yalnız I",
+    "biyologNotu": "Nişasta hidrolizi sırasında hücredeki su harcanır ve çözünmüş glukoz miktarı artar; bu durum hücre yoğunluğunu ve ozmotik basıncı artırır.",
+    "aciklama": "🧬 Biyolog Notu:\nNişasta hidrolizi sırasında hücredeki su harcanır ve çözünmüş glukoz miktarı artar; bu durum hücre yoğunluğunu ve ozmotik basıncı artırır."
+  },
+  {
+    "id": "yb_o_48",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Bir molekülün basit difüzyon ile hücre içine alınamaması,\nI. molekülün hücre içindeki yoğunluğunun yüksek olması,\nII. molekülün hücre zarından geçemeyecek kadar büyük olması,\nIII. hücrede yeterince ATP sentezlenmemesi\ndurumlarından hangileri ile açıklanabilir?",
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "biyologNotu": "Basit difüzyon yalnızca küçük moleküllerin çok yoğun ortamdan az yoğun ortama geçişini sağlar ve ATP harcanmaz.",
+    "aciklama": "🧬 Biyolog Notu:\nBasit difüzyon yalnızca küçük moleküllerin çok yoğun ortamdan az yoğun ortama geçişini sağlar ve ATP harcanmaz."
+  },
+  {
+    "id": "yb_o_49",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir hücrenin bakteri, mantar veya bitki hücresi olup olmadığına karar vermede aşağıdakilerden hangisinin saptanması yeterlidir?",
+    "siklar": [
+      "Mitokondri organelinin varlığının",
+      "Hücre duvarının kimyasal içeriğinin",
+      "Çekirdek varlığının",
+      "Ribozomun varlığının",
+      "Depo polisakkarit çeşidinin"
+    ],
+    "cevap": "Hücre duvarının kimyasal içeriğinin",
+    "biyologNotu": "Hücre duvarı bakterilerde peptidoglikan, mantarlarda kitin, bitkilerde ise selüloz yapılı olduğu için kimyasal içerik üç grubu kesin olarak ayırır.",
+    "aciklama": "🧬 Biyolog Notu:\nHücre duvarı bakterilerde peptidoglikan, mantarlarda kitin, bitkilerde ise selüloz yapılı olduğu için kimyasal içerik üç grubu kesin olarak ayırır."
+  },
+  {
+    "id": "yb_o_50",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Hücre sitoplazmasıyla eşit yoğunluk ve hacimdeki ortamda (izotonik ortam) bulunan bir hayvan hücresiyle ilgili,\nI. Hücrenin turgor basıncı artar.\nII. Hücre zarı ile ortam arasında madde alış verişi gerçekleşmez.\nIII. Hücre içinin madde ve su yoğunluğu değişmez.\nIV. Su molekülleri, hücre zarı ile ortam arasında eşit büyüklükteki hızda geçiş yapar.\nifadelerinden hangileri doğrudur?",
+    "siklar": [
+      "I ve II",
+      "I ve IV",
+      "II ve III",
+      "II ve IV",
+      "III ve IV"
+    ],
+    "cevap": "III ve IV",
+    "biyologNotu": "İzotonik ortamda madde ve su alışverişi durmaz; hücreye giren ve çıkan su miktarı eşit olduğu için hücre yoğunluğu sabit kalır.",
+    "aciklama": "🧬 Biyolog Notu:\nİzotonik ortamda madde ve su alışverişi durmaz; hücreye giren ve çıkan su miktarı eşit olduğu için hücre yoğunluğu sabit kalır."
+  },
+  {
+    "id": "yb_o_51",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "%4 oranında glikoz yoğunluğuna sahip bir hücre, %10 oranında glikoz yoğunluğuna sahip bir ortama bırakılıyor. Bir süre sonra hücrenin glikoz yoğunluğu %9 olarak ölçülüyor.\nBu durumda hücrede,\nI. difüzyon,\nII. fagositoz,\nIII. aktif taşıma\nolaylarından hangileri kesinlikle gerçekleşmiştir? (Ortam ve hücrenin hacimleri eşittir)",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve III",
+    "biyologNotu": "Eşit hacimde difüzyonla denge %7'de sağlanırdı; hücre içi %9'a çıktığına göre (dışarıda %5 kalmıştır) önce difüzyonla %7'ye gelmiş, ardından aktif taşımayla almaya devam etmiştir.",
+    "aciklama": "🧬 Biyolog Notu:\nEşit hacimde difüzyonla denge %7'de sağlanırdı; hücre içi %9'a çıktığına göre (dışarıda %5 kalmıştır) önce difüzyonla %7'ye gelmiş, ardından aktif taşımayla almaya devam etmiştir."
+  },
+  {
+    "id": "yb_o_52",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Bir insanda aşağıda verilen olaylardan hangisi sadece mitokondri organelinde gerçekleşir?",
+    "siklar": [
+      "Karbondioksit oluşumu",
+      "ATP sentezi",
+      "Protein sentezi",
+      "DNA eşlenmesi",
+      "RNA sentezi"
+    ],
+    "cevap": "Karbondioksit oluşumu",
+    "biyologNotu": "İnsan hücrelerinde laktik asit fermantasyonunda CO₂ açığa çıkmaz; hücresel solunumda CO₂ üretimi yalnızca mitokondride gerçekleşir.",
+    "aciklama": "🧬 Biyolog Notu:\nİnsan hücrelerinde laktik asit fermantasyonunda CO₂ açığa çıkmaz; hücresel solunumda CO₂ üretimi yalnızca mitokondride gerçekleşir."
+  },
+  {
+    "id": "yb_o_53",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki organel çiftlerinden hangilerinin faaliyeti sonucu hücrenin monomer miktarı azalır?",
+    "siklar": [
+      "Mitokondri - Kloroplast",
+      "Lizozom - Ribozom",
+      "Ribozom - Lökoplast",
+      "Kontraktil koful - Mitokondri",
+      "Lizozom - Golgi cisimciği"
+    ],
+    "cevap": "Ribozom - Lökoplast",
+    "biyologNotu": "Ribozom amino asitleri tüketerek protein, lökoplast ise glukozları tüketerek nişasta sentezlediği için ortamdaki monomer miktarını azaltır.",
+    "aciklama": "🧬 Biyolog Notu:\nRibozom amino asitleri tüketerek protein, lökoplast ise glukozları tüketerek nişasta sentezlediği için ortamdaki monomer miktarını azaltır."
+  },
+  {
+    "id": "yb_o_54",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Bitkilerin kloroplast organellerinde,\nI. yağ depo edilmesi,\nII. nişasta sentezi,\nIII. karbondioksit oluşumu,\nIV. ATP üretimi\nolaylarından hangileri gerçekleşmez?",
+    "siklar": [
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "II ve IV",
+      "III ve IV"
+    ],
+    "cevap": "I ve III",
+    "biyologNotu": "Kloroplast fotosentez sırasında CO₂ tüketir ve geçici nişasta sentezler; CO₂ üretimi ve yağ depolama (lökoplast görevi) kloroplastta gerçekleşmez.",
+    "aciklama": "🧬 Biyolog Notu:\nKloroplast fotosentez sırasında CO₂ tüketir ve geçici nişasta sentezler; CO₂ üretimi ve yağ depolama (lökoplast görevi) kloroplastta gerçekleşmez."
+  },
+  {
+    "id": "yb_o_55",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Hücre yönetiminden sorumlu olan çekirdek ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+    "siklar": [
+      "Çekirdek porlarından RNA ve protein gibi büyük moleküller geçebilir.",
+      "DNA'nın kendini eşlediği tek hücresel yapıdır.",
+      "Çekirdek sıvısı çift katlı zar ile çevrelenmiştir.",
+      "Hücre bölünmesi sırasında önce kaybolur daha sonra yeniden oluşur.",
+      "RNA ve ribozom alt birimlerinin sentezi gerçekleşir."
+    ],
+    "cevap": "DNA'nın kendini eşlediği tek hücresel yapıdır.",
+    "biyologNotu": "Ökaryot hücrelerde çekirdek dışında mitokondri ve kloroplast organellerinin de kendi halkasal DNA'ları vardır ve kendilerini eşleyebilirler.",
+    "aciklama": "🧬 Biyolog Notu:\nÖkaryot hücrelerde çekirdek dışında mitokondri ve kloroplast organellerinin de kendi halkasal DNA'ları vardır ve kendilerini eşleyebilirler."
+  },
+  {
+    "id": "yb_o_56",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdakilerden hangisi hücre zarında yer alan zar proteinlerinin işlevlerinden biri değildir?",
+    "siklar": [
+      "Komşu hücreler arasında bağlantı sağlama",
+      "Bileşiklerin zardan aktif olarak pompalanması için ATP'nin hidrolizini sağlama",
+      "Hücre içine alınacak maddeleri seçme",
+      "Enzimatik aktivite göstererek ATP sentezini gerçekleştirme",
+      "Hücre iskeleti elemanları ile bağlanarak hücrenin biçimini koruma"
+    ],
+    "cevap": "Enzimatik aktivite göstererek ATP sentezini gerçekleştirme",
+    "biyologNotu": "Ökaryot hücrelerde plazma zarı proteinleri ATP hidroliz edebilir (aktif taşıma) ancak ATP sentezi hücre zarında değil sitoplazma, mitokondri ve kloroplastta yapılır.",
+    "aciklama": "🧬 Biyolog Notu:\nÖkaryot hücrelerde plazma zarı proteinleri ATP hidroliz edebilir (aktif taşıma) ancak ATP sentezi hücre zarında değil sitoplazma, mitokondri ve kloroplastta yapılır."
+  },
+  {
+    "id": "yb_o_57",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Bir bitki hücresinin lökoplast organelinde,\nI. glikozit,\nII. ester,\nIII. peptit\nbağ çeşitlerinden hangilerini içeren polimer besinler depolanabilir?",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "biyologNotu": "Lökoplast organeli bitkilerin kök, gövde ve tohum gibi yapılarında nişasta (glikozit), yağ (ester) ve protein (peptit) depolayabilir.",
+    "aciklama": "🧬 Biyolog Notu:\nLökoplast organeli bitkilerin kök, gövde ve tohum gibi yapılarında nişasta (glikozit), yağ (ester) ve protein (peptit) depolayabilir."
+  },
+  {
+    "id": "yb_o_58",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Sitoplazmasında %10 oranında glikoz bulunan canlı bir hücre, glikoz yüzdesi aşağıda verilen ortamlardan hangisine bırakılırsa daha az su kaybeder?",
+    "siklar": [
+      "%42",
+      "%13",
+      "%16",
+      "%26",
+      "%33"
+    ],
+    "cevap": "%13",
+    "biyologNotu": "Hücre kendisinden daha yoğun (hipertonik) ortamlarda su kaybeder; yoğunluk farkı en az olan %13'lük ortamda su kaybı en az düzeyde kalır.",
+    "aciklama": "🧬 Biyolog Notu:\nHücre kendisinden daha yoğun (hipertonik) ortamlarda su kaybeder; yoğunluk farkı en az olan %13'lük ortamda su kaybı en az düzeyde kalır."
+  },
+  {
+    "id": "yb_o_59",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdaki organellerden hangisinin faaliyeti anabolik reaksiyonlar içermez?",
+    "siklar": [
+      "Kontraktil koful",
+      "Golgi cisimciği",
+      "Ribozom",
+      "Kloroplast",
+      "Endoplazmik retikulum"
+    ],
+    "cevap": "Kontraktil koful",
+    "biyologNotu": "Kontraktil koful ATP harcayarak hücreye giren fazla suyu dışarı pompalar; bünyesinde yapım (anabolizma) tepkimesi gerçekleşmez.",
+    "aciklama": "🧬 Biyolog Notu:\nKontraktil koful ATP harcayarak hücreye giren fazla suyu dışarı pompalar; bünyesinde yapım (anabolizma) tepkimesi gerçekleşmez."
+  },
+  {
+    "id": "yb_o_60",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Ökaryot bir canlıda aşağıdaki organel çiftlerinden hangisi birlikte bulunamaz?",
+    "siklar": [
+      "Golgi cisimciği - Ribozom",
+      "Kloroplast - Endoplazmik retikulum",
+      "Lizozom - Ribozom",
+      "Sentrozom - Lökoplast",
+      "Mitokondri - Kontraktil koful"
+    ],
+    "cevap": "Sentrozom - Lökoplast",
+    "biyologNotu": "Lökoplast gelişmiş bitki hücrelerinde bulunurken, gelişmiş bitki hücrelerinde sentrozom organeli bulunmaz.",
+    "aciklama": "🧬 Biyolog Notu:\nLökoplast gelişmiş bitki hücrelerinde bulunurken, gelişmiş bitki hücrelerinde sentrozom organeli bulunmaz."
+  },
+  {
+    "id": "yb_o_61",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "2n sayıda maltoz ve n sayıda sükrozun hidrolizi sonucu açığa çıkan toplam glikoz sayısı aşağıdakilerden hangisinde doğru verilmiştir?",
+    "siklar": [
+      "5n",
+      "4n",
+      "3n",
+      "2n",
+      "n"
+    ],
+    "cevap": "5n",
+    "biyologNotu": "1 maltozdan 2 glukoz (2n × 2 = 4n) ve 1 sükrozdan 1 glukoz + 1 früktoz (n × 1 = n) açığa çıktığı için toplam 5n glukoz oluşur.",
+    "aciklama": "🧬 Biyolog Notu:\n1 maltozdan 2 glukoz (2n × 2 = 4n) ve 1 sükrozdan 1 glukoz + 1 früktoz (n × 1 = n) açığa çıktığı için toplam 5n glukoz oluşur."
+  },
+  {
+    "id": "yb_o_62",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Ham iken yeşil renkli olan domates olgunlaştığında kırmızı renkli olur.\nBu durumla ilgili,\nI. Çevresel faktörler bitkide mutasyona neden olur.\nII. Kloroplast organeli kromoplasta dönüşür.\nIII. Çevresel faktörler bitkideki genlerin işleyişini değiştirir.\nifadelerinden hangileri doğrudur?",
+    "siklar": [
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "II ve III",
+    "biyologNotu": "Domates olgunlaşırken sıcaklık ve ışık gibi çevresel etkenlerle genlerin işleyişi değişir (modifikasyon) ve yeşil kloroplastlar kırmızı likopen taşıyan kromoplastlara dönüşür.",
+    "aciklama": "🧬 Biyolog Notu:\nDomates olgunlaşırken sıcaklık ve ışık gibi çevresel etkenlerle genlerin işleyişi değişir (modifikasyon) ve yeşil kloroplastlar kırmızı likopen taşıyan kromoplastlara dönüşür."
+  },
+  {
+    "id": "yb_o_63",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Karbonhidrat çeşitleri ve yapıya katıldıkları bölümler ile ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+    "siklar": [
+      "Glikoz → ATP",
+      "Riboz → RNA",
+      "Selüloz → Hücre çeperi",
+      "Glikoprotein → Hücre zarı",
+      "Deoksiriboz → DNA"
+    ],
+    "cevap": "Glikoz → ATP",
+    "biyologNotu": "ATP'nin yapısında 6 karbonlu glukoz değil, 5 karbonlu pentoz şekeri olan riboz bulunur.",
+    "aciklama": "🧬 Biyolog Notu:\nATP'nin yapısında 6 karbonlu glukoz değil, 5 karbonlu pentoz şekeri olan riboz bulunur."
+  },
+  {
+    "id": "yb_o_64",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Orta",
+    "soru": "Organel çeşitleri ve ürettikleri moleküller ile ilgili aşağıdaki eşleştirmelerden hangisi doğrudur?",
+    "siklar": [
+      "Mitokondri → Glikoz",
+      "Ribozom → Amino asit",
+      "Kloroplast → Vitamin",
+      "Golgi cisimciği → Kolesterol",
+      "Sentrozom → Katalaz"
+    ],
+    "cevap": "Kloroplast → Vitamin",
+    "biyologNotu": "Bitki hücrelerindeki kloroplast organeli fotosentezle ürettiği glukozları kullanarak vitamin ve amino asit gibi organik besinleri sentezleyebilir.",
+    "aciklama": "🧬 Biyolog Notu:\nBitki hücrelerindeki kloroplast organeli fotosentezle ürettiği glukozları kullanarak vitamin ve amino asit gibi organik besinleri sentezleyebilir."
+  },
+  {
+    "id": "yb_o_65",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Yapısı bilinmeyen bir amino asit ile ilgili,\nI. Radikal grubunda karbon atomu bulunur.\nII. Amino grubunda azot atomu bulunur.\nIII. Karboksil grubunda hidrojen atomu bulunur.\nyargılarından hangileri kesin olarak doğru değildir?",
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I ve III"
+    ],
+    "cevap": "Yalnız I",
+    "biyologNotu": "En basit amino asit olan glisinin radikal (R) grubunda yalnızca bir hidrojen atomu bulunur, karbon atomu yer almaz.",
+    "aciklama": "🧬 Biyolog Notu:\nEn basit amino asit olan glisinin radikal (R) grubunda yalnızca bir hidrojen atomu bulunur, karbon atomu yer almaz."
+  },
+  {
+    "id": "yb_o_66",
+    "kaynak": "Palme Yayınları",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Mide bezlerinden, mide boşluğuna glikoprotein yapılı bir madde olan GİF (Gastrik intrinsik faktör) salgılanır. Bu madde besinlerle alınan B₁₂ vitaminine bağlanıp ince bağırsağa geçerek B₁₂ vitamininin emilimini kolaylaştırır. B₁₂ vitamini, kemik iliğinde alyuvar hücrelerinin üretiminde görev alır.\nBuna göre,\nI. B₁₂ vitamini eksikliği kansızlığa (anemi) neden olabilir.\nII. GİF ve B₁₂ vitamini organik yapılı moleküllerdir.\nIII. GİF mide bezlerindeki hücrelerden salgılanan bir hormondur.\nIV. GİF, B₁₂ vitaminin sentezlenmesinde görev alır.\nyorumlarından hangileri yapılabilir?",
+    "siklar": [
+      "I ve II",
+      "I ve III",
+      "I ve IV",
+      "II ve IV",
+      "III ve IV"
+    ],
+    "cevap": "I ve II",
+    "biyologNotu": "B₁₂ vitamini alyuvar üretiminde görev aldığı için eksikliği anemiye yol açar (I); glikoprotein ve vitamin organik bileşiklerdir (II), GİF ise kana değil mide boşluğuna salgılandığı için hormon değildir.",
+    "aciklama": "🧬 Biyolog Notu:\nB₁₂ vitamini alyuvar üretiminde görev aldığı için eksikliği anemiye yol açar (I); glikoprotein ve vitamin organik bileşiklerdir (II), GİF ise kana değil mide boşluğuna salgılandığı için hormon değildir."
+  },
+  {
+    "id": "bio_yb_osym_01",
+    "kaynak": "ÖSYM Tarzı",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir biyoloji öğretmeni, öğrencilerine bir canlının fotosentez yapabildiğini ancak hücre çeperi bulundurmadığını söylüyor.\nBuna göre öğretmenin bahsettiği bu canlı aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "Öglena",
+      "Kara yosunu",
+      "Şapkalı mantar",
+      "Siyanobakteri",
+      "Paramesyum"
+    ],
+    "cevap": "Öglena",
+    "aciklama": "🧬 Biyolog Notu & ÖSYM Analizi:\n• Öglena (tek hücreli protista): Kloroplast taşır ve ışık varlığında fotosentez yapar, ancak hücre çeperi YOKTUR (dışında esnek pelikula bulunur).\n• Kara yosunu ve siyanobakterilerin hücre çeperi vardır (selüloz / peptidoglikan).\n• Mantar fotosentez yapamaz ve kitin çeperi vardır.\n• Paramesyum fotosentez yapamaz."
+  },
+  {
+    "id": "bio_yb_z_01",
+    "kaynak": "YKS TYT",
+    "konu": "1. Yaşam Bilimi Biyoloji",
+    "seviye": "Zor",
+    "soru": "Bir insanın karaciğer hücresinde gerçekleşen dehidrasyon tepkimeleri sonucunda hücrede;\nI. Osmotik basınç\nII. Turgor basıncı\nIII. Emme kuvveti\nniceliklerinden hangilerinin ARTMASI beklenir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız II",
+      "Yalnız I",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "aciklama": "🧬 Sıfırdan Adım Adım Biyoloji:\n1) Dehidrasyon = Küçük moleküllerin birleşerek büyük molekül oluşturması ve açığa SU çıkmasıdır (Örn: n Glikoz → Glikojen + (n-1) Su).\n2) Hücrede serbest su miktarı arttıkça:\n   • Suyun zara yaptığı basınç yani TURGOR BASINCI ARTAR! (II doğru)\n   • Hücre içi çözelti seyreldiği için OSMOTİK BASINÇ AZALIR. (I yanlış)\n   • Emme kuvveti = Osmotik Basınç - Turgor Basıncı olduğundan EMME KUVVETİ DE AZALIR. (III yanlış)\n3) Dolayısıyla sadece Turgor Basıncı (II) artar."
+  }
+]

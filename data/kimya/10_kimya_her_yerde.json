@@ -1,0 +1,1464 @@
+[
+  {
+    "id": "kim_10_orb_001",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Polimerlerle ilgili,\nI. Çok sayıda küçük molekülün bir araya gelmesiyle oluşur.\nII. Polimerlerde birbirini tekrar eden birimlere mer adı verilir.\nIII. Çevre kirliliğine kesinlikle yol açmazlar.\nifadelerinden hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Polimerler, monomer adı verilen çok sayıda küçük molekülün birbirine kimyasal bağlarla eklenmesiyle oluşan büyük moleküllerdir (I doğru).\n2) Polimer zinciri içinde sürekli tekrarlanan yapı birimlerine \"mer\" denir (II doğru).\n3) Özellikle plastik gibi yapay (sentetik) polimerler doğada çok uzun süre bozunmadan kaldıkları için ciddi çevre ve toprak kirliliğine yol açarlar (III yanlış).\n4) Yanlış olan ifade sorulduğu için cevap B'dir."
+  },
+  {
+    "id": "kim_10_orb_002",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi doğal polimer değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yün",
+      "B) Selüloz",
+      "C) Nişasta",
+      "D) Protein",
+      "E) Naylon"
+    ],
+    "cevap": "E) Naylon",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Doğada canlılar tarafından üretilen polimerlere doğal polimer denir. Yün, protein, selüloz ve nişasta doğal polimer örnekleridir.\n2) Naylon ise laboratuvar ve sanayi ortamında kimyasal tepkimelerle üretilen yapay (sentetik) bir polimerdir.\n3) Bu nedenle doğal polimer olmayan seçenek E'dir."
+  },
+  {
+    "id": "kim_10_orb_003",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Günümüzde zırh, halat yapımı, itfaiyeci elbisesi ve çelik yelek yapımında kullanılan polimerik madde aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Dakron (Polyester)",
+      "B) Polivinilklorür (PVC)",
+      "C) Kevlar",
+      "D) Polistiren (PS)",
+      "E) Teflon (PTFE)"
+    ],
+    "cevap": "C) Kevlar",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kevlar, çok hafif olmasına rağmen darbelere, yırtılmaya ve yüksek sıcaklıklara karşı olağanüstü dayanıklı yapay bir polimerdir.\n2) Bu yüksek dayanıklılık ve ısı direnci sayesinde kurşun geçirmez çelik yelek, zırh, itfaiyeci elbisesi, paraşüt ipi ve sağlam halatların üretiminde kullanılır.\n3) Dolayısıyla doğru cevap C'dir."
+  },
+  {
+    "id": "kim_10_orb_004",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen polimer ve bu polimerlerin kısa gösterimlerinden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Polietilen - PE",
+      "B) Polistiren - PS",
+      "C) Polietilenteraftalat - PET",
+      "D) Politetrafloroeten - Teflon",
+      "E) Polivinilklorür - PV"
+    ],
+    "cevap": "E) Polivinilklorür - PV",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yaygın polimerlerin kısa gösterimleri genellikle İngilizce veya Türkçe adlarının baş harflerinden oluşur: Polietilen (PE), Polistiren (PS), Polietilenteraftalat (PET) ve Politetrafloroeten (PTFE / ticari adıyla Teflon) doğrudur.\n2) Polivinilklorürün kısa gösterimi ise \"PV\" değil, \"PVC\"dir (Polyvinyl chloride).\n3) Yanlış eşleştirme E şıkkında verilmiştir."
+  },
+  {
+    "id": "kim_10_orb_005",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi bir polimer değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kauçuk",
+      "B) Kevlar",
+      "C) Selüloz",
+      "D) Naylon",
+      "E) Cam"
+    ],
+    "cevap": "E) Cam",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Polimerler, küçük tekrarlayan birimlerin (monomerlerin) birbirine bağlanmasıyla oluşan uzun zincirli makro moleküllerdir.\n2) Kauçuk ve selüloz doğal polimer; Kevlar ve naylon ise sentetik (yapay) polimerdir.\n3) Cam ise kum (SiO₂), soda ve kireç taşının eritilip soğutulmasıyla elde edilen amorf bir inorganik katıdır, polimer değildir. Doğru cevap E'dir."
+  },
+  {
+    "id": "kim_10_orb_006",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "I. Etilen\nII. Vinil klorür\nIII. Stiren\nYukarıda verilen maddelerden hangileri bir polimerin monomeri olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yapısında çift bağ içeren küçük organik moleküller birbirine katılarak polimer oluşturabilir; bu başlangıç moleküllerine monomer denir.\n2) Etilen polietilenin (PE), vinil klorür polivinilklorürün (PVC), stiren ise polistirenin (PS) monomeridir.\n3) Üç madde de bir polimerin monomeri olabildiği için doğru cevap E'dir."
+  },
+  {
+    "id": "kim_10_orb_007",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Aşağıda polimerlerin kullanım alanlarıyla ilgili verilen örneklerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kauçuk - Lastik yapımı",
+      "B) PVC - Kan torbalarının üretimi",
+      "C) PP - Ambalaj kutusu",
+      "D) PET - Su şişesi",
+      "E) PE - Halat, paraşüt üretimi"
+    ],
+    "cevap": "E) PE - Halat, paraşüt üretimi",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kauçuk esnek yapısı sayesinde araç lastiği yapımında, PVC tıbbi kan torbası ve boru üretiminde, PP (polipropilen) ambalaj kutusu ve gıda kaplarında, PET ise su ve içecek şişelerinde yaygın olarak kullanılır.\n2) PE (polietilen) genellikle poşet, oyuncak, kablo kılıfı ve çöp torbası yapımında kullanılır; yüksek mukavemet gerektiren halat ve paraşüt üretiminde ise Kevlar veya naylon tercih edilir.\n3) Bu nedenle yanlış eşleştirme E şıkkıdır."
+  },
+  {
+    "id": "kim_10_orb_008",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Günümüzde kullanılan polimerik malzemeden üretilen pencerelerin ana bileşeni aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) PVC",
+      "B) PS",
+      "C) Kevlar",
+      "D) PE",
+      "E) PET"
+    ],
+    "cevap": "A) PVC",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Polivinilklorür (PVC), suya, neme, darbelere ve dış hava koşullarına karşı oldukça dayanıklı sert bir polimerdir.\n2) Bu özellikleri sayesinde inşaat sektöründe kapı, pencere profilleri ve su tesisat borularının ana bileşeni olarak kullanılır.\n3) Doğru cevap A'dır."
+  },
+  {
+    "id": "kim_10_orb_009",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Polimerler ile ilgili,\nI. Polimeri oluşturan en küçük birime \"mer\" denir.\nII. İki tane merden oluşan yapıya \"dimer\" denir.\nIII. Kauçuk anorganik bir polimerdir.\nyukarıda verilen bilgilerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Polimer zincirinde kendini tekrarlayan en küçük yapısal birime \"mer\" denir (I doğru).\n2) İki birimin (merin) birleşmesiyle oluşan yapıya \"dimer\", üç birime \"trimer\", çok sayıda birime ise \"polimer\" denir (II doğru).\n3) Kauçuk temel olarak karbon ve hidrojen atomlarından oluşan organik bir polimerdir; anorganik değildir (III yanlış).\n4) Doğru cevap C'dir."
+  },
+  {
+    "id": "kim_10_orb_010",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Kauçuk, kauçuk ağacının kabuğuna çizikler atıldığında lateks olarak bilinen süt beyazı bir sıvı edilerek ya da petrol, kömür veya diğer hidrokarbonların çeşitli işlemlerden geçirilmesiyle elde edilir.\nBuna göre kauçuk ile ilgili;\nI. Doğal ve sentetik olmak üzere iki çeşittir.\nII. Doğal kauçuk işlem gerektirmeden kullanılabilir.\nIII. Lateks eldiven, poşet, kablo ve oyuncak gibi yaygın bir kullanım alanı vardır.\nbilgilerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Metinde kauçuğun hem kauçuk ağacından (doğal) hem de petrol ve kömür gibi hidrokarbonlardan (sentetik) elde edildiği belirtilmiştir; yani doğal ve sentetik olmak üzere iki çeşittir (I doğru).\n2) Doğal kauçuk ham hâlinde yumuşak ve yapışkan olduğu için doğrudan kullanılmaz; dayanıklılığını artırmak amacıyla kükürtle ısıtma (vulkanizasyon) gibi işlemlerden geçirilir (II yanlış).\n3) Kauçuk ve lateks; eldiven, poşet, kablo yalıtımı, lastik ve oyuncak gibi pek çok alanda yaygın olarak kullanılır (III doğru).\n4) Doğru cevap C'dir."
+  },
+  {
+    "id": "kim_10_orb_011",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Kozmetiklerle ilgili,\nI. Doğal ya da yapay olabilirler.\nII. Yan etkileri yoktur.\nIII. Başlıca bileşenleri antioksidanlar, nemlendiriciler, boyalar, çözücüler ve koruyuculardır.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kozmetik ürünler bitkisel/doğal kaynaklı olabileceği gibi laboratuvarda sentezlenen yapay bileşenler de içerebilir (I doğru).\n2) Kozmetiklerin başlıca bileşenleri nemlendiriciler, boyalar, koku vericiler, çözücüler, antioksidanlar ve koruyuculardır (III doğru).\n3) Ancak kozmetik ürünler kimyasal maddeler içerdiğinden alerji, tahriş ve kalıcı cilt sorunları gibi pek çok yan etkiye yol açabilir; bu nedenle II. yargı yanlıştır."
+  },
+  {
+    "id": "kim_10_orb_012",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "İlaçlarla ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) İlaçlar genel olarak etken madde ve taşıyıcı olmak üzere iki temel kısımdan oluşur.",
+      "B) İlacın canlıda fizyolojik etki gösteren kısmı etken maddedir.",
+      "C) İlacın kolay alınabilmesini sağlayan kısım taşıyıcı maddedir.",
+      "D) Kremler su bazlı, merhemler ise yağ bazlıdır.",
+      "E) En hızlı ve etkili ilaç veriş yolu ağız yoluyladır."
+    ],
+    "cevap": "E) En hızlı ve etkili ilaç veriş yolu ağız yoluyladır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlaçlar tedaviyi sağlayan etken madde ile ilacın vücuda alınmasını kolaylaştıran taşıyıcı (dolgu/yardımcı) maddeden oluşur (A, B, C doğru).\n2) Yarı katı ilaçlardan kremler su bazlı, merhemler ise yağ bazlıdır (D doğru).\n3) Ağız yoluyla alınan ilaçlar sindirim sisteminden emildiği için daha yavaş etki eder. En hızlı ve etkili ilaç veriş yolu doğrudan kana karışan enjeksiyon (iğne/damar) yoludur (E yanlış)."
+  },
+  {
+    "id": "kim_10_orb_013",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "İlaçların hap, sıvı, iğne ve merhem gibi farklı formlarda kullanılması;\nI. Vücuttaki emilim hızları\nII. Hastalığın türü\nIII. Vücuda uygulanış şekilleri\nözelliklerinden hangileri ile açıklanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) Yalnız II"
+    ],
+    "cevap": "A) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlacın vücutta ne kadar hızlı etki etmesi gerektiği (emilim hızı) form seçimini belirler; örneğin acil durumlarda iğne tercih edilir (I doğru).\n2) Hastalığın türü ve etki edeceği bölge (cilt hastalığında merhem, sistemik durumda hap gibi) ilaç formunu değiştirir (II doğru).\n3) Hastanın yutma durumu veya uygulanış şekli (ağız, deri, damar yolu) de farklı formların kullanılma nedenidir (III doğru)."
+  },
+  {
+    "id": "kim_10_orb_014",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi kozmetik ürünü değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Şurup",
+      "B) Güneş koruyucu krem",
+      "C) Parfüm",
+      "D) Şampuan",
+      "E) Saç jölesi"
+    ],
+    "cevap": "A) Şurup",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kozmetikler insan vücudunun dış kısımlarına (cilt, saç, tırnak, diş) temizlik, bakım, koruma ve güzel koku verme amacıyla uygulanan ürünlerdir.\n2) Güneş koruyucu krem, parfüm, şampuan ve saç jölesi birer kozmetik ürünüdür.\n3) Şurup ise hastalıkların tedavisinde ağız yoluyla kullanılan sıvı formdaki bir ilaçtır."
+  },
+  {
+    "id": "kim_10_orb_015",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "1. Enjeksiyon yolu ile vücudun içine girmesi sağlanır.\n2. Göz, kulak, burun için kullanılan ilaç formudur.\nYukarıda 1 ve 2 numaralı ilaç formları ile ilgili,\nI. 1 numaralı ilaç iğne olabilir.\nII. 2 numaralı ilaç damla ya da sprey olabilir.\nIII. 1 ve 2 numaralı ilaçlar sıvı formda bulunurlar.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Enjeksiyon (şırınga) ile vücuda doğrudan verilen ilaç formu iğnedir; bu yüzden I. yargı doğrudur.\n2) Göz, kulak ve burun gibi hassas bölgelere lokal olarak uygulanan ilaçlar damla veya sprey formundadır; II. yargı doğrudur.\n3) İğne, damla ve sprey formundaki ilaçların tamamı akışkan yapıda yani sıvı formda bulunur; III. yargı da doğrudur."
+  },
+  {
+    "id": "kim_10_orb_016",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "İlaçlarla ilgili aşağıda verilen ifadelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Damlalar, göz, kulak ve burun için uygun ilaç formlarıdır.",
+      "B) Kapsüller etken maddesi katı olan ilaçların toz hâlinde kapsüllere doldurulmuş ilaç formudur.",
+      "C) Ampuller şırınga yolu ile verilen ilaç formudur.",
+      "D) Tablet en etkili ilaç formudur.",
+      "E) Krem bileşenlerde dağıtıcı ortam sudur."
+    ],
+    "cevap": "D) Tablet en etkili ilaç formudur.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Damlalar göz, kulak ve burun tedavisinde; ampuller şırınga ile enjeksiyonda; kapsüller toz hâlindeki ilacın jelatin kılıfa doldurulmasında kullanılır; kremlerin dağıtıcı ortamı sudur (A, B, C, E doğru).\n2) Tablet ağız yoluyla alındığı için sindirim sürecinden geçer ve etkisi daha yavaştır. En hızlı ve en etkili ilaç formu doğrudan dolaşıma verilen iğnedir (D yanlış)."
+  },
+  {
+    "id": "kim_10_orb_017",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "İlaçlarla ilgili,\nI. Krem yarı katı formdaki ilaçlardır.\nII. Draje ilaç formu tatlandırıcı içeren ilaçlardır.\nIII. Etken maddelerin yanında yardımcı dolgu maddeleri içerirler.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İlaç formlarından krem ve merhem yarı katı formdadır (I doğru).\n2) Draje, etken maddenin acı tadını gizlemek için dış yüzeyi şeker veya tatlandırıcı tabakayla kaplanmış katı ilaç formudur (II doğru).\n3) İlaçların vücuda kolay uygulanabilmesi ve şekil alabilmesi için etken maddenin yanında yardımcı dolgu (taşıyıcı) maddeler kullanılır (III doğru)."
+  },
+  {
+    "id": "kim_10_orb_018",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "İlaçlar için aşağıda verilen ifadelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Hap ağız yoluyla alınan sert, sıkıştırılmış ilaçtır.",
+      "B) Şurup çocuklarda ve yutma sıkıntısı yaşayan yaşlılarda kullanılır.",
+      "C) İğne en hızlı etki gösteren ilaç türüdür.",
+      "D) Merhem cilt ve mukoza yoluyla alınır.",
+      "E) Kapsül sıvı fazda bulunan ilaç türüdür."
+    ],
+    "cevap": "E) Kapsül sıvı fazda bulunan ilaç türüdür.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Hap ağızdan alınan sıkıştırılmış katı formdur; şurup sıvı olduğundan yutma güçlüğü çekenlerde tercih edilir; iğne en hızlı etkiyi gösterir; merhem ise cilt ve mukoza üzerine sürülerek uygulanır (A, B, C, D doğru).\n2) Kapsül, katı formda sınıflandırılan (genellikle jelatin bir kılıf içinde sunulan) bir ilaç türüdür; sıvı fazda değildir (E yanlış)."
+  },
+  {
+    "id": "kim_10_orb_019",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Kozmetik malzemelerle ilgili aşağıda verilenlerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Deriye, saça ve diş ile ağız boşluğuna uygulanan türleri vardır.",
+      "B) Başlıca bileşenleri antimikrobiyal ürünler, nemlendirici boya ve parfümlerdir.",
+      "C) Temizlik, koku verme ve koruma amaçlı kullanılır.",
+      "D) Fazla kullanımı olumsuz etki yaratmaz.",
+      "E) Yapay kozmetikler olduğu gibi doğal kozmetikler de mevcuttur."
+    ],
+    "cevap": "D) Fazla kullanımı olumsuz etki yaratmaz.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kozmetikler deri, saç, diş ve ağız boşluğuna uygulanabilir; temizlik, koku verme ve koruma sağlar; doğal veya yapay kaynaklı olabilir ve nemlendirici, boya, parfüm, antimikrobiyal gibi bileşenler içerir (A, B, C, E doğru).\n2) Ancak kozmetiklerin gereğinden fazla ve bilinçsiz kullanımı alerjik reaksiyonlara, cilt tahrişine ve zararlı kimyasalların vücutta birikmesine neden olur (D yanlış)."
+  },
+  {
+    "id": "kim_10_orb_020",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Bir ilacın tablet formunu kullanamayan kişiler için en uygun ilaç formu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Krem",
+      "B) Draje",
+      "C) Kapsül",
+      "D) Merhem",
+      "E) Enjeksiyonluk solüsyon"
+    ],
+    "cevap": "E) Enjeksiyonluk solüsyon",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tablet ağız yoluyla yutularak alınan katı bir ilaç formudur. Bir hasta yutma güçlüğü, bilinç kaybı veya mide bulantısı nedeniyle tablet kullanamıyorsa ağızdan alınan diğer katı formlar (draje, kapsül) da uygun olmaz.\n2) Krem ve merhem ise sadece deri üzerine sürülen yerel (harici) formlar olduğu için sistemik tablet tedavisi yerine geçmez.\n3) Bu durumda hastaya ilacı doğrudan damar veya kas yoluyla ulaştıran enjeksiyonluk solüsyon (iğne) en uygun seçenektir."
+  },
+  {
+    "id": "kim_10_orb_021",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "I. Bir gıda maddesindeki yağ ve su gibi birbiri içinde karışmayan iki fazın homojen karışmasını sağlayan maddelere emülgatör denir.\nII. Pastörize sütlerin raf ömrü, sterilazyon (UHT) ile işlenmiş sütlerin raf ömründen daha kısadır.\nIII. Antioksidanlar, tatlandırıcılar, renklendiriciler gıda katkı maddelerindendir.\nYukarıda verilen ifadelerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) Yalnız III"
+    ],
+    "cevap": "A) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Emülgatörler (emülsiyonlaştırıcılar), yağ ve su gibi birbiri içinde çözünmeyen maddelerin homojen görünümde bir arada kalmasını sağlar. Bu nedenle I. ifade doğrudur.\n2) Pastörizasyon daha düşük sıcaklıkta uygulandığı için mikroorganizmaların tamamını yok edemez; UHT (sterilizasyon) ise yüksek sıcaklıkta tüm mikroorganizmaları yok eder. Bu yüzden pastörize sütün raf ömrü UHT sütten daha kısadır (II. ifade doğrudur).\n3) Gıdaların raf ömrünü uzatmak, tadını ve görünümünü iyileştirmek için katılan antioksidanlar, tatlandırıcılar ve renklendiriciler gıda katkı maddeleridir (III. ifade doğrudur).\nDoğru cevap: A) I, II ve III."
+  },
+  {
+    "id": "kim_10_orb_022",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi kimyasal bir dönüşüm sonucunda elde edilen yağ örneğidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Tereyağ",
+      "B) Margarin",
+      "C) Zeytin yağı",
+      "D) Ayçicek yağı",
+      "E) Mısırözü yağı"
+    ],
+    "cevap": "B) Margarin",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Zeytinyağı, ayçiçek yağı ve mısırözü yağı bitkilerden fiziksel yöntemlerle (presleme/sıkma veya özütleme) elde edilen doğal sıvı yağlardır.\n2) Tereyağı ise sütten fiziksel/mekanik yöntemlerle (çalkalama/yayıklama) ayrılan doğal bir hayvansal yağdır.\n3) Margarin ise doymamış bitkisel sıvı yağların katalizör eşliğinde hidrojen gazı (H₂) ile doyurulması (hidrojenasyon) adı verilen kimyasal tepkime sonucunda katılaştırılmasıyla üretilir.\nDoğru cevap: B) Margarin."
+  },
+  {
+    "id": "kim_10_orb_023",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Oksitlenme nedeniyle gıdanın bozunmasını önlemek için gıdalara katılan maddelere ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Emülgatör",
+      "B) pH düzenleyici",
+      "C) Topaklanma önleyici",
+      "D) Antioksidan",
+      "E) Renklendirici"
+    ],
+    "cevap": "D) Antioksidan",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Gıdalar havadaki oksijenle tepkimeye girdiğinde (oksitlendiğinde) acılaşma, renk değişimi ve bozulma meydana gelir.\n2) Oksijenle gerçekleşen bu bozulma tepkimelerini yavaşlatmak veya önlemek için gıdalara eklenen maddelere antioksidan denir.\n3) Emülgatör fazları karıştırır, pH düzenleyici asitlik/bazlığı ayarlar, topaklanma önleyici tozların yapışmasını engeller, renklendirici ise renk verir.\nDoğru cevap: D) Antioksidan."
+  },
+  {
+    "id": "kim_10_orb_024",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Gıda katkı maddeleri için,\nI. Tek başına bir gıda maddesi özelliği taşır.\nII. Doğal ve yapay olabilir.\nIII. Gıdaya üretim aşamasında katılır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Gıda katkı maddeleri tek başına besin olarak tüketilmezler; yani tek başına bir gıda maddesi özelliği taşımazlar (I. ifade yanlıştır).\n2) Katkı maddeleri doğadan elde edilen (örneğin askorbik asit/C vitamini) doğal maddeler olabileceği gibi laboratuvarda sentezlenen yapay maddeler de olabilir (II. ifade doğrudur).\n3) Bu maddeler gıdanın üretimi, işlenmesi, hazırlanması veya ambalajlanması aşamalarında belirli yasal sınırlar içinde katılır (III. ifade doğrudur).\nDoğru cevap: D) II ve III."
+  },
+  {
+    "id": "kim_10_orb_025",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Hazır gıdalar ile ilgili,\nI. Katkı maddesi içermezler.\nII. Tüketilmeleri kolaydır.\nIII. Raf ömürleri uzundur.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Hazır gıdalar; bozulmayı geciktirmek, lezzet, renk ve kıvamı korumak amacıyla genellikle çeşitli gıda katkı maddeleri içerirler. Bu nedenle 'katkı maddesi içermezler' yargısı yanlıştır.\n2) Paketlenmiş ve tüketime hazır olmaları nedeniyle hazırlanmaları ve tüketilmeleri kolaydır (II doğrudur).\n3) Uygulanan koruma yöntemleri ve katkı maddeleri sayesinde doğal gıdalara göre raf ömürleri uzundur (III doğrudur).\nSoruda yanlış olan sorulduğu için doğru cevap: A) Yalnız I."
+  },
+  {
+    "id": "kim_10_orb_026",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "E kodları ile ilgili;\nI. Hazır gıdaların ambalajlarında bulunmalıdırlar.\nII. Katkı maddesinin adını ve işlevini verir.\nIII. Gıda katkı maddelerinin türlerine göre E kodları farklı rakamlar alır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tüketicinin bilgilendirilmesi için hazır gıda ambalajlarının içindekiler kısmında kullanılan katkı maddelerinin E kodları (veya adları) belirtilmek zorundadır (I doğrudur).\n2) E kodu sistemi, her katkı maddesini uluslararası standartta tanımlar; kod sayesinde maddenin adı ve hangi işlev sınıfına girdiği anlaşılır (II doğrudur).\n3) Katkı maddeleri işlevlerine göre numaralandırılır; örneğin E100-199 arası renklendiriciler, E200-299 arası koruyucular, E300-399 arası antioksidanlardır (III doğrudur).\nDoğru cevap: E) I, II ve III."
+  },
+  {
+    "id": "kim_10_orb_027",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "I. Sütün pastörizasyonu bir tür dezenfeksiyondur.\nII. Sütte kullanılan UHT yöntemi raf ömrünü arttırır.\nIII. Isıl işlem ve ışınlarla muamele gıda işleme teknolojisinde kullanılan yöntemlerdir.\nGıda işleme teknolojileriyle ilgili yukarıdaki bilgilerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) II ve III",
+      "C) I, II ve III",
+      "D) Yalnız III",
+      "E) Yalnız I"
+    ],
+    "cevap": "C) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Pastörizasyon, sütteki hastalık yapıcı (patojen) mikroorganizmaların ısı yoluyla yok edilmesi işlemidir ve bu yönüyle bir tür dezenfeksiyondur (I doğrudur).\n2) UHT (Ultra Yüksek Sıcaklık) yöntemi, sütü kısa sürede 135-150 °C'ye çıkarıp soğutarak tüm mikroorganizmaları öldürür ve sütün raf ömrünü oda sıcaklığında aylarca uzatır (II doğrudur).\n3) Gıdaların dayanıklılığını artırmak için ısıl işlem (pastörizasyon, sterilizasyon) ve gıda ışınlama gibi teknolojiler yaygın olarak kullanılır (III doğrudur).\nDoğru cevap: C) I, II ve III."
+  },
+  {
+    "id": "kim_10_orb_028",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Gıdalarda oksitlenme nedeniyle gıdanın bozulmasını önlemek için katılan maddelere antioksidan maddeler denir.\nBuna göre aşağıdaki maddelerden hangisi antioksidan değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Benzoik asit",
+      "B) Sorbik asit",
+      "C) Askorbik asit",
+      "D) Sodyum benzoat",
+      "E) Monosodyum glutamat"
+    ],
+    "cevap": "E) Monosodyum glutamat",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Askorbik asit (C vitamini) güçlü bir antioksidandır; benzoik asit, sorbik asit ve sodyum benzoat ise gıdaların bozulmasını önleyen koruyucu (antimikrobiyal/bozulma önleyici) katkı maddeleri arasında yer alır.\n2) Monosodyum glutamat (MSG, halk arasında Çin tuzu olarak bilinir) ise gıdanın bozulmasını veya oksitlenmesini önleyen bir madde değildir; yalnızca gıdanın tadını ve lezzetini artıran bir lezzet artırıcıdır.\nDoğru cevap: E) Monosodyum glutamat."
+  },
+  {
+    "id": "kim_10_orb_029",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Yağ + 3X → 3C₁₇H₃₃COONa + Y\nYukarıdaki sabunlaşma denkleminde yer alan X ve Y maddeleri aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) X: KOH, Y: Sabun",
+      "B) X: NaOH, Y: Sabun",
+      "C) X: NaOH, Y: Gliserin",
+      "D) X: KOH, Y: Gliserin",
+      "E) X: NaOH, Y: Yağ asiti"
+    ],
+    "cevap": "C) X: NaOH, Y: Gliserin",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sabunlaşma tepkimesinde yağlar (trigliseritler), NaOH veya KOH gibi kuvvetli bazlarla tepkimeye girerek sabun (yağ asidinin tuzu) ve gliserin (gliserol) oluşturur.\n2) Tepkime sonucunda oluşan ürün 3C₁₇H₃₃COONa (sodyum tuzu, yani katı/beyaz sabun) olduğu için tepkimede kullanılan baz Na içermelidir; yani X = NaOH'tır.\n3) Sabunlaşma tepkimesinde sabunun yanında oluşan diğer ana ürün ise Y = Gliserin'dir.\nDoğru cevap: C) X: NaOH, Y: Gliserin."
+  },
+  {
+    "id": "kim_10_orb_030",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "I. Tereyağ doğal, margarin işlem görmüş yağdır.\nII. Tereyağ hayvansal kaynaklıdır.\nIII. Tereyağ margarine göre daha sağlıklıdır.\nTereyağ ve margarinler için verilen ifadelerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tereyağı sütten kimyasal işlem yapılmadan elde edilen doğal bir yağdır; margarin ise sıvı yağların hidrojenasyon gibi kimyasal işlemlerle katılaştırılmasıyla üretilen işlenmiş bir yağdır (I doğrudur).\n2) Tereyağı inek, koyun gibi hayvanların sütünden üretildiği için hayvansal kaynaklıdır (II doğrudur).\n3) Margarin üretiminde uygulanan işlemler trans yağ oluşumuna yol açabildiği için doğal tereyağı margarine göre daha sağlıklı kabul edilir (III doğrudur).\nDoğru cevap: E) I, II ve III."
+  },
+  {
+    "id": "kim_10_orb_031",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "I. Koruyucular\nII. Emülgatörler\nIII. Tatlandırıcılar\nYukarıda verilenlerden hangileri gıda katkı maddesi olarak kullanılır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Koruyucular gıdaların bakteri, küf ve maya kaynaklı bozulmasını önleyerek raf ömrünü uzatan katkı maddeleridir.\n2) Emülgatörler yağ ve su gibi karışmayan fazların homojen dağılmasını sağlayan katkı maddeleridir.\n3) Tatlandırıcılar gıdalara tatlılık vermek için kullanılan katkı maddeleridir.\n4) Üçü de gıda katkı maddesi sınıfları arasında yer alır.\nDoğru cevap: E) I, II ve III."
+  },
+  {
+    "id": "kim_10_orb_032",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Yenilebilir yağ türleri ile ilgili,\nI. Katı ve sıvı halde bulunurlar.\nII. Hayvansal yağ türü hidrojen ile doyurularak margarin elde edilebilir.\nIII. Katı yağ türü, margarin ve tereyağdır.\nverilen yargılardan hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Yenilebilir yağlar oda sıcaklığında katı (tereyağı, margarin) veya sıvı (zeytinyağı, ayçiçek yağı vb.) halde bulunabilir (I doğrudur).\n2) Margarin, hayvansal yağların değil; doymamış bitkisel sıvı yağların yüksek sıcaklık ve katalizör eşliğinde hidrojenle doyurulmasıyla elde edilir (II yanlıştır).\n3) Günlük hayatta yaygın kullanılan yenilebilir katı yağ çeşitleri tereyağı ve margarindir (III doğrudur).\nDoğru cevap: C) I ve III."
+  },
+  {
+    "id": "kim_10_orb_033",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Orta",
+    "soru": "Sabunlar, sert sularda ağır metal katyonları ile sodyumun yer değiştirmesi sonucu çözünmeyen tuzlara dönüşürler.\n\nBuna göre bir sabun olan CH₃(CH₂)₁₆COONa (sodyum stearat) sert suya atıldığında;\nI. (CH₃(CH₂)₁₆COO)₂Ca\nII. (CH₃(CH₂)₁₆COO)₂Mg\nIII. CaCO₃\nyukarıdaki çökeleklerden hangileri oluşabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Suyun sertliğine suda çözünmüş Ca²⁺ ve Mg²⁺ iyonları neden olur.\n2) Beyaz (katı) sabun olan sodyum stearat [CH₃(CH₂)₁₆COONa] sert suya atıldığında, sabundaki Na⁺ iyonları sudaki Ca²⁺ ve Mg²⁺ iyonlarıyla yer değiştirir.\n3) Bu yer değiştirme sonucunda suda çözünmeyen kalsiyum stearat [(CH₃(CH₂)₁₆COO)₂Ca] ve magnezyum stearat [(CH₃(CH₂)₁₆COO)₂Mg] çökelekleri oluşur (I ve II doğru).\n4) Tepkimede karbonat (CO₃²⁻) iyonu bulunmadığından sabundan doğrudan CaCO₃ çökeleği oluşmaz (III yanlış). Doğru cevap D'dir."
+  },
+  {
+    "id": "kim_10_orb_034",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Orta",
+    "soru": "Deterjanlar ile ilgili;\nI. Hidrofob ve hidrofil gruplar içerir.\nII. Sert sularda köpürür.\nIII. Doğada kolaylıkla bozunabilir.\nözelliklerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) II ve III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Deterjan molekülleri suyu sevmeyen (apolar) hidrofob kuyruk ve suyu seven (polar/iyonik) hidrofil baş grupları içerir (I doğru).\n2) Deterjanlar sert sulardaki Ca²⁺ ve Mg²⁺ iyonlarıyla çökelek oluşturmadıkları için sert sularda bile kolayca köpürür ve temizleme özelliğini korur (II doğru).\n3) Petrol türevi olan deterjanlar mikroorganizmalar tarafından kolayca parçalanamadığı için doğada zor bozunur ve çevre kirliliğine yol açar (III yanlış). Doğru cevap C'dir."
+  },
+  {
+    "id": "kim_10_orb_035",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki maddelerden hangisi deterjanda bulunan katkı maddelerinden birisi değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Ağartıcı",
+      "B) Sofra tuzu",
+      "C) Koku maddesi",
+      "D) Selüloz",
+      "E) Yağ hidroliz edici enzim"
+    ],
+    "cevap": "B) Sofra tuzu",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Deterjanların temizleme gücünü artırmak, kiri uzaklaştırmak ve hoş koku vermek için formüllerine çeşitli katkı maddeleri eklenir.\n2) Ağartıcılar, parfümler (koku maddeleri), kirin tekrar çamaşıra tutunmasını önleyen selüloz türevleri ve yağ/protein lekelerini parçalayan enzimler deterjan katkı maddeleridir.\n3) Sofra tuzu (NaCl) ise deterjan katkı maddesi değildir (sabun üretiminde sabunu çöktürmek amacıyla kullanılır). Doğru cevap B'dir."
+  },
+  {
+    "id": "kim_10_orb_036",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Orta",
+    "soru": "Yağlarla ilgili verilen aşağıdaki yargılardan hangileri doğrudur?\n1. Oda sıcaklığında katı halde bulunan yağlar fındık yağı ile ayçiçek yağıdır.\n2. Mısırözü yağı, kızartma yağı olarak tercih edilir.\n3. Trans yağlar, sağlıklı yağlardır.\n4. Hiçbir kimyasal işlem görmeden direk sıkılarak elde edilen zeytinyağı türü, sızma zeytinyağıdır.",
+    "gorsel": null,
+    "siklar": [
+      "A) 1 ve 2",
+      "B) 1 ve 3",
+      "C) 2 ve 3",
+      "D) 2 ve 4",
+      "E) 3 ve 4"
+    ],
+    "cevap": "D) 2 ve 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Fındık yağı ve ayçiçek yağı oda sıcaklığında sıvı halde bulunan bitkisel yağlardır (1 yanlış).\n2) Mısırözü yağı yüksek sıcaklıklara dayanıklı olduğu için kızartma yağı olarak tercih edilir (2 doğru).\n3) Trans yağlar sıvı yağların hidrojenle doyurulması sırasında oluşabilen, kalp ve damar sağlığı için zararlı yağlardır (3 yanlış).\n4) Sızma zeytinyağı, zeytinin yalnızca mekanik yöntemlerle (kimyasal işlem görmeden) sıkılmasıyla elde edilir (4 doğru). Doğru cevap D'dir."
+  },
+  {
+    "id": "kim_10_orb_037",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Orta",
+    "soru": "Mikropları öldürmek amacıyla kullanılan maddelere dezenfektan denir.\n\nBuna göre,\nI. Ca(OCl)₂ ve CaCl₂ (Kireç kaymağı)\nII. NaOCl (Çamaşır suyu)\nIII. NaHCO₃ (Yemek sodası)\nyukarıdakilerden hangileri dezenfektan olarak kullanılır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kireç kaymağı [Ca(OCl)₂ ve CaCl₂ karışımı] yükseltgen özelliği sayesinde mikroorganizmaları yok eder ve dezenfektan olarak kullanılır (I doğru).\n2) Çamaşır suyu (NaOCl sulu çözeltisi) kuvvetli bir ağartıcı ve dezenfektandır; yüzeylerdeki mikropları öldürür (II doğru).\n3) Yemek sodası (NaHCO₃) kabartma tozu ve hafif bazik temizlik/mide asidi düzenleyici olarak kullanılır, dezenfektan değildir (III yanlış). Doğru cevap C'dir."
+  },
+  {
+    "id": "kim_10_orb_038",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Orta",
+    "soru": "Ev yoğurdu ve marketten alınan yoğurt ile ilgili,\nI. Ev yoğurdu daha kısa sürede bozulur.\nII. Marketten alınan yoğurt daha sağlıklıdır.\nIII. Marketten alınan yoğurt raf ömrünü uzatacak koruyucu içerir.\nyukarıda verilen yargılardan hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ev yoğurdu koruyucu katkı maddesi içermediği için market yoğurduna göre daha kısa sürede bozulur (I doğru).\n2) Katkı maddesi içermeyen doğal ev yoğurdu daha sağlıklıdır; market yoğurdu daha sağlıklı değildir (II yanlış).\n3) Hazır gıdalar arasında yer alan market yoğurdunda raf ömrünü uzatmak amacıyla koruyucu veya katkı maddeleri bulunabilir (III doğru). Doğru cevap C'dir."
+  },
+  {
+    "id": "kim_10_orb_039",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Orta",
+    "soru": "C₁₇H₃₅COOH + NaOH ⟶ X + H₂O\ntepkimesi için;\nI. X, katı sabundur.\nII. Nötralleşme tepkimesidir.\nIII. X, asidik özellik gösteren bir tuzdur.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Tepkimeye giren C₁₇H₃₅COOH (stearik asit) zayıf bir yağ asidi, NaOH (sodyum hidroksit) ise kuvvetli bir bazdır.\n2) Asit ve baz tepkimeye girerek tuz (X: C₁₇H₃₅COONa, sodyum stearat) ve su (H₂O) oluşturduğu için bu tepkime bir nötralleşme tepkimesidir (II doğru).\n3) Oluşan sodyum stearat (C₁₇H₃₅COONa) beyaz/katı sabundur (I doğru).\n4) Kuvvetli baz (NaOH) ile zayıf asidin (C₁₇H₃₅COOH) tepkimesinden oluşan bu tuz bazik özellik gösterir, asidik değildir (III yanlış). Doğru cevap D'dir."
+  },
+  {
+    "id": "kim_10_orb_040",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Orta",
+    "soru": "Birden fazla kez kullanılan yağların yanma derecesi her kullanımda azalır ve toksik etkisi artar. Aynı yağ, kızartmalarda 2-3 defadan fazla kullanılmamalıdır.\n\nYağların defalarca kullanılması sonucunda;\nI. Kanserojen madde oluşması\nII. Oksijen ile reaksiyona girerek zararlı yan ürünlerin oluşması\nIII. Bağışıklık sisteminin zarar görmesi\nyukarıdaki sonuçlardan hangileri gerçekleşebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kızartma yağları yüksek sıcaklığa tekrar tekrar maruz kaldığında kimyasal yapıları bozulur ve dumanlanma (yanma) noktaları düşer.\n2) Yüksek sıcaklıkta havadaki oksijenle tepkimeye giren yağda serbest radikaller ve toksik/zararlı yan ürünler oluşur (II. öncül doğrudur).\n3) Oluşan bu zararlı bileşikler kanserojen özellik gösterebilir (I. öncül doğrudur) ve vücuda alındığında bağışıklık sistemine zarar verebilir (III. öncül doğrudur).\n4) Bu nedenle tüm öncüller gerçekleşebilir."
+  },
+  {
+    "id": "kim_10_orb_041",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Orta",
+    "soru": "Sıvı yağlarda bulunan yağ asitleri bulanık bir görünüme yol açar. Bu tür yağlar aşamalı olarak soğutularak yağ asitlerinin dondurulması sağlanır. Donmuş yağ asitlerinin süzülerek yağdan uzaklaştırılması sonucunda yağın bulanıklığı giderilir.\n\nYukarıda üretim şekli verilen yağ aşağıdakilerin hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sızma yağ",
+      "B) Rafine yağ",
+      "C) Riviera yağ",
+      "D) Vinterize yağ",
+      "E) Pirina yağ"
+    ],
+    "cevap": "D) Vinterize yağ",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sıvı yağların içinde düşük sıcaklıklarda katılaşarak bulanıklığa neden olan mumsu maddeler ve doymuş yağ asitleri bulunabilir.\n2) Yağın aşamalı olarak soğutulup bu bileşenlerin dondurulması ve ardından süzülerek ayrılması işlemine vinterizasyon denir.\n3) Bu işlem sonucunda soğukta bile berraklığını koruyan vinterize yağ elde edilir.\n4) Diğer seçenekler: Sızma yağ kimyasal işlem görmeden mekanik yolla elde edilir; rafine yağ ağartma ve koku giderme gibi işlemlerle saflaştırılır; riviera yağ rafine zeytinyağı ile sızma zeytinyağının karışımıdır; pirina yağı ise zeytin posasından (pirina) elde edilir."
+  },
+  {
+    "id": "kim_10_orb_042",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Orta",
+    "soru": "Plastik şişelerin özellikleriyle ilgili aşağıda verilenlerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Doğada bozunma süresi 400 yıldan fazladır.",
+      "B) PET olarak bilinir.",
+      "C) Isı etkisiyle şekli değişmez.",
+      "D) Bunun gibi plastik malzemeler geri dönüşüme verilerek ülke ekonomisine katkı sağlar.",
+      "E) Isı ve elektriği iletmezler."
+    ],
+    "cevap": "C) Isı etkisiyle şekli değişmez.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Plastik su ve içecek şişeleri genellikle polietilen tereftalat (kısaca PET) adı verilen polimerden üretilir (B doğrudur).\n2) PET gibi plastikler doğada çok zor parçalanır; bozunma süreleri yaklaşık 400-1000 yıl arasındadır (A doğrudur).\n3) Plastikler ısı ve elektriği iletmezler (E doğrudur) ve geri dönüştürülerek ham madde tasarrufu ile ekonomiye katkı sağlarlar (D doğrudur).\n4) PET bir termoplastik polimerdir; yani ısıtıldığında yumuşar, erir ve şekli kolayca değişir. Bu nedenle 'Isı etkisiyle şekli değişmez' ifadesi yanlıştır."
+  },
+  {
+    "id": "kim_10_orb_043",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Orta",
+    "soru": "Polistiren (PS), stiren monomerinin uygun koşullarda polimerleşmesiyle oluşur.\n\nBuna göre PS ile ilgili,\nI. Mekaniksel direnci iyidir.\nII. Kolay işlenebilir.\nIII. Yumurta kutuları ve meyve ambalajları yapımında kullanılır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Polimerler, monomer adı verilen küçük moleküllerin birbirine bağlanmasıyla oluşan dev moleküllerdir. Stiren monomerlerinin birleşmesiyle polistiren (PS) oluşur.\n2) Polistiren hafif, dayanıklı (mekaniksel direnci iyi) ve kalıplanarak kolay işlenebilen bir polimerdir (I ve II doğrudur).\n3) Günlük hayatta köpük (strafor) hâlinde yalıtım malzemesi olarak; ayrıca tek kullanımlık kaplar, yumurta kutuları ve meyve-sebze ambalajlarının üretiminde yaygın biçimde kullanılır (III doğrudur)."
+  },
+  {
+    "id": "kim_10_orb_044",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Proteinlerin birincil yapısı, yapı birimleri olan aminoasitlerin doğrusal sırasını gösteren yapıdır.\nProteinlerle ilgili;\nI. Monomeri aminoasitlerdir.\nII. Aynı aminoasitlerin birbirlerine bağlanması ile oluşmuştur.\nIII. Doğal polimerdir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Polimerler, çok sayıda küçük yapı biriminin (monomerin) birbirine bağlanmasıyla oluşan büyük moleküllerdir. Proteinlerin yapı birimleri (monomerleri) aminoasitlerdir; bu nedenle I. yargı doğrudur.\n2) Proteinler, doğada bulunan 20 çeşit farklı aminoasidin farklı sıra ve sayılarda peptit bağlarıyla birleşmesiyle oluşur. Yani yalnızca tek bir aynı aminoasidin tekrar etmesiyle oluşmazlar; bu nedenle II. yargı yanlıştır.\n3) Proteinler canlı organizmalar tarafından üretildiği için (nişasta, selüloz ve DNA gibi) doğal polimer sınıfına girer; bu nedenle III. yargı doğrudur.\n4) Doğru yargılar I ve III olduğundan cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_10_orb_045",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Sabunlar ile ilgili,\nI. Yağ asitlerinin Na veya K tuzlarıdır.\nII. Suda çözünen uzun bir hidrokarbon kısmı içerirler.\nIII. Sabun molekülünün polar kısmı hidrofiliktir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sabunlar, bitkisel veya hayvansal yağ asitlerinin NaOH (sodyum hidroksit) ya da KOH (potasyum hidroksit) ile tepkimesinden oluşan Na veya K tuzlarıdır. (I doğru)\n2) Sabun molekülünde uzun bir hidrokarbon zinciri bulunur. Bu zincir apolardır ve suyu sevmez (hidrofobdur), bu nedenle suda çözünmez; yağ ve kirde çözünür. (II yanlış)\n3) Molekülün karboksilat tuzu içeren ucu polardır ve suyu sever, yani hidrofiliktir. (III doğru)\nDoğru cevap E) I ve III seçeneğidir."
+  },
+  {
+    "id": "kim_10_orb_046",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen özelliklerden hangisi sabun ve deterjanların ortak özelliklerindendir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Petrol kökenlidir.",
+      "B) Çevreye çok zararlıdır.",
+      "C) Sert sularda temizleme etkisi düşüktür.",
+      "D) Doğada kolayca parçalanır.",
+      "E) Yüzey aktif madde içerir."
+    ],
+    "cevap": "E) Yüzey aktif madde içerir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sabunlar bitkisel veya hayvansal yağlardan üretilir ve doğada kolayca parçalanır; sert sulardaki Ca²⁺ ve Mg²⁺ iyonlarıyla çökelek oluşturduğu için temizleme gücü düşer.\n2) Deterjanlar ise petrol türevli maddelerden üretilir, doğada zor parçalandığı için çevreye zararlıdır ve sert sularda bile etkili temizlik yapar.\n3) Hem sabunlar hem de deterjanlar, suyun yüzey gerilimini düşürerek kiri uzaklaştıran yüzey aktif maddeler içerir.\nDoğru cevap E) Yüzey aktif madde içerir. seçeneğidir."
+  },
+  {
+    "id": "kim_10_orb_047",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Evlerde en çok kullanılan temizlik malzemelerinden biri olan çamaşır suyu ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Etken maddesi sodyum hipoklorit (NaOCl)'dir.",
+      "B) Ağartıcı ve beyazlatıcı etkisi vardır.",
+      "C) İnsan sağlığına herhangi bir zararı yoktur.",
+      "D) Tuz ruhu (HCl) ile birlikte kullanılmamalıdır.",
+      "E) Hijyen amacıyla da kullanılan bir dezenfektandır."
+    ],
+    "cevap": "C) İnsan sağlığına herhangi bir zararı yoktur.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çamaşır suyunun etken maddesi sodyum hipoklorittir (NaOCl). Yükseltgen özelliği sayesinde ağartıcı, beyazlatıcı ve mikrop öldürücü (dezenfektan) etki gösterir.\n2) Tuz ruhu (HCl) gibi asidik temizleyicilerle karıştırıldığında zehirli klor (Cl₂) gazı açığa çıkarır; bu yüzden kesinlikle birlikte kullanılmamalıdır.\n3) Çamaşır suyu cildi, gözleri ve solunum yollarını tahriş eden bir kimyasaldır; insan sağlığına zararsız değildir.\nDoğru cevap C) İnsan sağlığına herhangi bir zararı yoktur. seçeneğidir."
+  },
+  {
+    "id": "kim_10_orb_048",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Sabun ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sabunun hidrokarbon zinciri hidrofobdur.",
+      "B) Sabunun suda çözünen kısmı iyonik yapılıdır.",
+      "C) Sabun, yağ asitlerinin Na ve K tuzudur.",
+      "D) Sabunun hidrokarbon kısmı baş kısmıdır.",
+      "E) Sabunun polar kısmı hidrofildir."
+    ],
+    "cevap": "D) Sabunun hidrokarbon kısmı baş kısmıdır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sabun molekülü iki bölümden oluşur: uzun apolar hidrokarbon zinciri (kuyruk) ve iyonik karboksilat grubu (-COO⁻Na⁺ veya -COO⁻K⁺, yani baş).\n2) Kuyruk kısmı suyu sevmeyen (hidrofob) ve kiri tutan kısımdır; baş kısmı ise polar ve iyonik yapılı olup suyu seven (hidrofil) ve suda çözünen kısımdır.\n3) Bu nedenle hidrokarbon kısmı baş değil, kuyruk kısmıdır.\nDoğru cevap D) Sabunun hidrokarbon kısmı baş kısmıdır. seçeneğidir."
+  },
+  {
+    "id": "kim_10_orb_049",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "I. Yüzey aktif madde\nII. Sertlik giderici\nIII. Ağartıcılar\nYukarıda verilenlerden hangileri deterjanın bileşiminde bulunabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Deterjanların ana temizleyici bileşeni yüzey aktif maddelerdir (örneğin sodyum lauril sülfat).\n2) Sert sulardaki Ca²⁺ ve Mg²⁺ iyonlarını bağlayarak temizleme verimini artırmak için sertlik giderici maddeler (örneğin fosfatlar veya zeolitler) eklenir.\n3) Lekeleri çıkarmak ve beyazlatmak amacıyla ağartıcı bileşenler de deterjan formüllerinde yer alabilir.\nDoğru cevap E) I, II ve III seçeneğidir."
+  },
+  {
+    "id": "kim_10_orb_050",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Deterjanların yapısında bulunan sodyum dodesil benzen sülfonat deterjanın hangi bileşenidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Aktif maddesi",
+      "B) Ağartıcı",
+      "C) Parfüm",
+      "D) Sertlik giderici",
+      "E) Dolgu maddesi"
+    ],
+    "cevap": "A) Aktif maddesi",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Deterjanlarda kiri yağdan çözerek suyla uzaklaştırma işini yapan temel bileşene yüzey aktif madde (aktif madde) denir.\n2) Sodyum dodesil benzen sülfonat, apolar bir alkil-benzen kuyruğu ve polar bir sülfonat (-SO₃⁻Na⁺) başı içerdiği için deterjanların en yaygın aktif maddelerinden biridir.\nDoğru cevap A) Aktif maddesi seçeneğidir."
+  },
+  {
+    "id": "kim_10_orb_051",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Çamaşır suyu için aşağıdaki ifadelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Etken maddesinin formülü NaOCl şeklindedir.",
+      "B) Ağartıcı özellik taşır.",
+      "C) Sulu çözeltisine Na⁺ ve Cl⁻ iyonları verir.",
+      "D) Mikrop öldürücüdür.",
+      "E) Kumaşları yıpratır."
+    ],
+    "cevap": "C) Sulu çözeltisine Na⁺ ve Cl⁻ iyonları verir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çamaşır suyunun etken maddesi olan sodyum hipoklorit (NaOCl), ağartıcı ve mikrop öldürücüdür; güçlü yükseltgen etkisi nedeniyle kumaş liflerini de yıpratabilir.\n2) NaOCl suda çözündüğünde Na⁺ ve hipoklorit (OCl⁻) iyonlarına ayrışır; doğrudan Cl⁻ iyonu vermez.\nDoğru cevap C) Sulu çözeltisine Na⁺ ve Cl⁻ iyonları verir. seçeneğidir."
+  },
+  {
+    "id": "kim_10_orb_052",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki özelliklerden hangisi deterjanlarla sabunların ortak özelliğidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Su kirliliğine neden olmazlar.",
+      "B) Petrol kaynaklı kimyasallardan üretilirler.",
+      "C) Sert sularda çözünmezler.",
+      "D) Doğada kolay parçalanırlar.",
+      "E) Temizleme özelliğine sahiptirler."
+    ],
+    "cevap": "E) Temizleme özelliğine sahiptirler.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Su kirliliğine neden olmamak ve doğada kolay parçalanmak sabunun özelliğidir; deterjanlar ise doğada zor parçalanır ve su kirliliğine yol açar.\n2) Petrol kaynaklı kimyasallardan üretilmek deterjanlara özgüdür; sabunlar yağ asitlerinden elde edilir.\n3) Sabunlar sert sularda çökelek oluştururken deterjanlar sert sularda da çözünüp temizlik yapar.\n4) Her iki madde de yüzey aktif yapıları sayesinde kiri uzaklaştırma, yani temizleme özelliğine sahiptir.\nDoğru cevap E) Temizleme özelliğine sahiptirler. seçeneğidir."
+  },
+  {
+    "id": "kim_10_orb_053",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Sabun ve deterjanlar ile ilgili,\nI. Yapılarında hidrofob ve hidrofil kısım bulundurmaları\nII. Sert sularda köpürmeleri\nIII. Yüzey aktif madde özelliği taşımaları\nyukarıda verilen özelliklerden hangileri ortak değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Hem sabunlar hem de deterjanlar, kiri tutan apolar (hidrofob) ve suya tutunan polar (hidrofil) kısımlar içeren yüzey aktif maddelerdir. (I ve III ortaktır)\n2) Deterjanlar sert sulardaki Ca²⁺ ve Mg²⁺ iyonlarıyla çökelek oluşturmadığı için rahatça köpürür; sabunlar ise bu iyonlarla çökelek oluşturduğundan sert sularda iyi köpürmez. (II ortak değildir)\nDoğru cevap B) Yalnız II seçeneğidir."
+  },
+  {
+    "id": "kim_10_ayd_001",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Sabunlaşma ile ilgili;\nI. Bitkisel ve hayvansal yağların bazik ortamda hidrolizi sonucu oluşan karboksilli asitlerin sodyum ya da potasyum tuzlarına sabun denir.\nII. Sabunlaşma tepkimelerinde NaOH kullanıldığında yumuşak sabun (arap sabunu), KOH kullanıldığında ise sert sabun (beyaz sabun) elde edilir.\nIII. Sabun molekülleri suyu seven (hidrofil) ve suyu sevmeyen (hidrofob) olmak üzere iki kısımdan oluşur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Sabunlaşma, bitkisel veya hayvansal yağların bazik ortamda hidroliz edilerek sabun ve gliserin oluşturması tepkimesidir. Verilen yargıları tek tek inceleyelim:\n\nI. Doğru: Yağların bazik ortamda hidrolizi sonucunda oluşan uzun zincirli karboksilli asitlerin (yağ asitlerinin) sodyum (Na⁺) veya potasyum (K⁺) tuzlarına sabun denir.\nII. Yanlış: Sabunlaşmada sodyum hidroksit (NaOH) kullanıldığında katı ve sert sabun (beyaz sabun), potasyum hidroksit (KOH) kullanıldığında ise yumuşak sabun (arap sabunu) elde edilir. İfadede sert ve yumuşak sabun ters yazılmıştır.\nIII. Doğru: Sabun molekülleri iki kısımdan oluşur: Suyu seven (hidrofil) polar baş kısım ve suyu sevmeyen (hidrofob) apolar kuyruk kısım.\n\nBuna göre doğru yargılar I ve III'tür. (Not: İncelenen sayfalardan page_283.jpg tamamen boş olup page_284.jpg'de cevap anahtarı şeridi yer almamaktadır; cevap kimya bilgisiyle doğrulanmıştır.)"
+  },
+  {
+    "id": "kim_10_ayd_002",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "I. Yağ ile kirlenmiş çamaşırların bulunduğu suya sabun katılırsa sabunun hidrofob grupları yağ molekülleriyle, hidrofil grupları ise su molekülleri ile etkileşir.\nII. Sabundaki kuyruk kısım yani apolar yapıya sahip kısım kirle etkileşerek kirin çözünmesini sağlar.\nIII. Sabun molekülündeki suyu seven kısım polar yapıya sahiptir ve baş kısım olarak da ifade edilir. Suyu sevmeyen kısım ise apolar yapıdadır ve kuyruk kısım olarak ifade edilir.\nIV. Bitkisel ve hayvansal yağların asidik ortamda hidrolizi sonucu sabun oluşur.\n\nYukarıdaki cümlelerden doğru olanı (D), yanlış olanı (Y) ile sırasıyla değerlendirildiğinde aşağıdaki sıralamalardan hangisi elde edilir?",
+    "gorsel": null,
+    "siklar": [
+      "D, D, D, Y",
+      "D, Y, D, Y",
+      "Y, D, D, Y",
+      "D, D, Y, Y",
+      "Y, D, D, D"
+    ],
+    "cevap": "D, D, D, Y",
+    "aciklama": "Sabun molekülü iki farklı uçtan oluşur: suyu seven (hidrofil) polar baş kısım ve suyu sevmeyen (hidrofob) apolar kuyruk kısım. Kimyada 'benzer benzeri çözer' kuralı geçerlidir; bu nedenle apolar olan yağ ve kir molekülleriyle sabunun apolar kuyruk (hidrofob) kısmı etkileşir, polar olan su molekülleriyle ise polar baş (hidrofil) kısmı etkileşir. Böylece I, II ve III. ifadeler doğrudur. IV. ifade ise yanlıştır; çünkü sabunlaşma tepkimesi bitkisel ve hayvansal yağların asidik ortamda değil, NaOH veya KOH gibi kuvvetli bazlarla (bazik ortamda) hidrolizi sonucunda gerçekleşir. Doğru sıralama D, D, D, Y şeklindedir."
+  },
+  {
+    "id": "kim_10_ayd_003",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Sabun molekülünün hidrofob kısmı ile ilgili;\n\nI. Suyu sevmeyen kısımdır.\nII. Molekülün baş kısmını oluşturur.\nIII. Polardır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız I",
+    "aciklama": "Sabun molekülünde 'hidrofil' (suyu seven) ve 'hidrofob' (suyu sevmeyen) olmak üzere iki kısım bulunur. Hidrofob kelimesi 'su korkusu' anlamına gelir ve suyu sevmeyen kısımdır (I. yargı doğru). Bu kısım uzun karbon-hidrojen zincirinden oluştuğu için apolar yapıdadır ve molekülün kuyruk kısmını oluşturur. Polar yapıda olan ve molekülün baş kısmını oluşturan bölüm ise hidrofil (suyu seven) kısımdır. Bu nedenle II ve III. yargılar yanlıştır."
+  },
+  {
+    "id": "kim_10_ayd_004",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Yağ + NaOH → X + Gliserin\nYağ + KOH → Y + Gliserin\n\nYukarıda verilen tepkimeler sonucu oluşan X ve Y maddeleri ile ilgili;\n\nI. X molekülü; sert sabun yani beyaz sabundur.\nII. Y molekülü; suda daha iyi çözünür.\nIII. Her ikisi de polar ve apolar uç içerir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "Bitkisel veya hayvansal yağların bazik ortamda tepkimeye girmesiyle sabun ve gliserin (gliserol) oluşur. Kullanılan baza göre sabunun türü değişir: NaOH (sodyum hidroksit) kullanıldığında oluşan X maddesi sodyum sabunu yani sert sabun (beyaz sabun / katı sabun) olur (I. yargı doğru). KOH (potasyum hidroksit) kullanıldığında oluşan Y maddesi ise potasyum sabunu yani yumuşak sabun (Arap sabunu) olur ve suda sert sabuna göre daha iyi çözünür (II. yargı doğru). Hem sert sabun hem de yumuşak sabun yapısında kirle etkileşen apolar bir kuyruk ucu ile suyla etkileşen polar (iyonik) bir baş ucu içerir (III. yargı doğru)."
+  },
+  {
+    "id": "kim_10_ayd_005",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Deterjanlar ile ilgili;\n\nI. Petrol ve türevlerinden elde edilir.\nII. Sabun sert sularda köpürmezken deterjanlar sert sularda bile köpürme özelliğine sahiptir.\nIII. Yüzey aktif madde içerirler.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "Deterjanlar, sabunlardan farklı olarak bitkisel/hayvansal yağlardan değil, petrol ve türevlerinden sentetik yollarla elde edilir (I. yargı doğru). Sert sularda bulunan kalsiyum (Ca²⁺) ve magnezyum (Mg²⁺) iyonları sabunla çökelek oluşturup köpürmeyi engellerken, deterjanlar bu iyonlarla çökmez ve sert sularda bile iyi köpürüp temizlik yapabilir (II. yargı doğru). Deterjanların temizleme gücünü sağlayan ana bileşenler suyun yüzey gerilimini düşüren yüzey aktif maddelerdir (III. yargı doğru)."
+  },
+  {
+    "id": "kim_10_ayd_006",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Sabun ve deterjanların kiri temizleme özellikleri ile ilgili aşağıda verilen yargılardan hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Yağ gibi organik kökenli kirler apolar yapıya sahiptir.",
+      "Her ikisinde de hem polar hem de apolar kısımlar bulunur.",
+      "Deterjan ve sabundaki kuyruk kısım yani polar kısım kirle etkileşerek kirin çözünmesini sağlar.",
+      "Baş kısım yani polar kısım su ile etkileşerek çözünen kirin su ile sarılıp uzaklaştırılmasını sağlar.",
+      "Çözünen kir su ile etkileşemediği için suyun içinde yüzer."
+    ],
+    "cevap": "Deterjan ve sabundaki kuyruk kısım yani polar kısım kirle etkileşerek kirin çözünmesini sağlar.",
+    "aciklama": "Sabun ve deterjan moleküllerinde kirle etkileşen kuyruk kısmı uzun hidrokarbon zincirinden oluşur ve apolar (hidrofob) yapıdadır; suyla etkileşen baş kısmı ise polar/iyonik (hidrofil) yapıdadır. 'Benzer benzeri çözer' ilkesine göre apolar yapıdaki kirlerle kuyruk kısım etkileşir. Bu seçenekte kuyruk kısmın polar olduğu ifade edildiği için yargı yanlıştır."
+  },
+  {
+    "id": "kim_10_ayd_007",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Deterjanların temel bileşenlerinden olan yüzey aktif maddeler ile ilgili;\nI. Suda veya sulu bir çözeltide çözündüğünde genellikle yüzey gerilimini düşürerek kirin daha kolay temizlenmesini sağlar.\nII. Köpük oluşumunu artırır.\nIII. Sadece hidrofil kısımlardan oluşur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Yüzey aktif maddeler, temizlik ürünlerinin temizleme işlemini gerçekleştiren ana bileşenleridir. Suda çözündüklerinde suyun yüzey gerilimini düşürerek suyun yüzeyi ve kiri daha kolay ıslatmasını sağlarlar (I doğru) ve köpük oluşumunu artırırlar (II doğru). Ancak bu moleküller sadece hidrofil (suyu seven) kısımdan oluşmaz; hem suyu seven polar/iyonik bir hidrofil baş hem de yağı ve kiri tutan apolar bir hidrofob (suyu sevmeyen) kuyruk içerirler (III yanlış). Bu nedenle doğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_10_ayd_008",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Deterjanların temel bileşenleri ve görevleri aşağıda eşleştirilmiştir:\nI. Sertlik gidericiler: Sert sulardaki Ca²⁺ ve Mg²⁺ iyonlarını tutar.\nII. Ağartıcılar: Oksijen açığa çıkararak çamaşırların beyazlatılmasını sağlar.\nIII. Dolgu maddeleri: Kirin yüzeyden koparıldıktan sonra tekrar yüzeye yapışmasını engeller.\nDeterjanların temel bileşenlerinden hangilerinin işlevi doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Deterjanlardaki temel bileşenlerin görevleri şöyledir:\nI. Sertlik gidericiler, sert sularda bulunan Ca²⁺ ve Mg²⁺ iyonlarını bağlayarak deterjanın etkisinin azalmasını önler (doğru).\nII. Ağartıcılar, oksijen açığa çıkararak lekeleri yükseltger ve çamaşırların beyazlatılmasını sağlar (doğru).\nIII. Kirin yüzeyden koparıldıktan sonra tekrar yüzeye yapışmasını engelleyen bileşenler dolgu maddeleri değil, \"kirin geri dönüşümünü önleyiciler\"dir. Dolgu maddeleri ise (örneğin sodyum sülfat) nem çekici ve topaklanmayı önleyici olarak görev yapar (yanlış).\nBu nedenle I ve II doğrudur."
+  },
+  {
+    "id": "kim_10_ayd_009",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "CH₃(CH₂)₁₀CH₂OSO₃Na molekülü ile ilgili;\nI. Lauril alkolden elde edilen sodyum lauril sülfattır.\nII. Yapısında benzen halkası içeren deterjanlara göre çevreye daha az zararlıdır.\nIII. Yüzey aktif madde içerir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Verilen CH₃(CH₂)₁₀CH₂OSO₃Na formülünde 12 karbonlu düz bir alkil (lauril) zinciri ve buna bağlı bir sülfat grubu (-OSO₃Na) bulunur; bu bileşik lauril alkolden elde edilen sodyum lauril sülfattır (I doğru). Yapısında parçalanması zor olan benzen halkası bulunmadığı için doğada mikroorganizmalar tarafından daha kolay parçalanır ve benzen halkalı deterjanlara göre çevreye daha az zarar verir (II doğru). Hidrofob kuyruk (CH₃(CH₂)₁₀CH₂-) ve hidrofil baş (-OSO₃⁻) içerdiğinden yüzey aktif bir maddedir (III doğru)."
+  },
+  {
+    "id": "kim_10_ayd_010",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Deterjanların temel bileşenlerinden olan bu maddeler nem çekici ve topaklanmayı önleyici maddelerdir. Bunun için genellikle sodyum sülfat kullanılır. Ayrıca deterjanlarda kullanılan mavi ve yeşil tanecikler de bu amaç için kullanılır.\nYukarıda anlatılan deterjanların temel bileşeni olan madde aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yüzey aktif maddeler",
+      "B) Sertlik gidericiler",
+      "C) Ağartıcılar",
+      "D) Dolgu maddeleri",
+      "E) Kirin geri dönüşümünü önleyiciler"
+    ],
+    "cevap": "D) Dolgu maddeleri",
+    "aciklama": "Deterjanlara eklenen ve doğrudan temizleme görevi olmayan, bunun yerine nemi çekerek ürünün topaklanmasını önleyen, hacim kazandıran maddelere dolgu maddeleri denir. Bu amaçla yaygın olarak sodyum sülfat (Na₂SO₄) ve deterjan içindeki mavi-yeşil renkli tanecikler kullanılır."
+  },
+  {
+    "id": "kim_10_ayd_011",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "I. Yüzey aktif madde içerirler.\nII. Hem hidrofil hem de hidrofob kısım içerirler.\nIII. Sert sularda bol köpük oluştururlar.\nIV. Doğal yollardan elde edilirler.\nYukarıda verilen özelliklerden hangileri sabun ve deterjanlar için ortaktır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve IV",
+      "E) I, III ve IV"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Sabun ve deterjanların ikisi de temizliği yüzey aktif moleküllerle yaptığı için yüzey aktif madde içerir (I ortak) ve bu moleküllerde hem suyu seven hidrofil hem de kiri tutan hidrofob kısım bulunur (II ortak). Ancak sert sulardaki Ca²⁺ ve Mg²⁺ iyonları sabunu çöktürdüğünden sadece deterjanlar sert sularda bol köpük oluşturur (III ortak değil). Ayrıca sabunlar bitkisel veya hayvansal yağlar gibi doğal kaynaklardan, deterjanlar ise petrol türevlerinden sentetik olarak elde edilir (IV ortak değil)."
+  },
+  {
+    "id": "kim_10_ayd_012",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Sabun ve deterjanlarla ilgili;\nI. Temizlik maddesinin içerdiği hidrofil grup karboksil ise sabun, sülfat veya sülfonat ise deterjandır.\nII. Deterjanlar, sabunlara göre suda daha iyi çözünürler.\nIII. Sabunlar sert sularda bulunan Ca²⁺ ve Mg²⁺ iyonları ile etkileşerek suda çözünmeyen Ca ve Mg tuzlarını oluştururlar. Bu da sabunların temizleme gücünü azaltır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Sabunların suyu seven hidrofil ucu karboksil/karboksilat (-COO⁻) grubu, deterjanların hidrofil ucu ise genellikle sülfat (-OSO₃⁻) veya sülfonat (-SO₃⁻) grubudur (I doğru). Deterjanlar soğuk ve sert sularda bile sabunlara göre suda daha iyi çözünür (II doğru). Sabunlar ise sert sulardaki Ca²⁺ ve Mg²⁺ iyonlarıyla etkileşerek suda çözünmeyen çökelek (kireç sabunu) oluşturur; bu durum sabunun boşa harcanmasına ve temizleme gücünün azalmasına yol açar (III doğru)."
+  },
+  {
+    "id": "kim_10_ayd_013",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "Hijyenik temizlik sağlamak amacıyla kullanılan çamaşır suyu ile ilgili;\nI. Sodyum hipoklorit içerir.\nII. Kuvvetli oksitleyici özelliğe sahiptir.\nIII. Ağartma özelliğine sahiptir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Çamaşır suyu, etken maddesi sodyum hipoklorit (NaClO) olan sulu bir çözeltidir (I doğru). Kuvvetli yükseltgen (oksitleyici) bir madde olduğu için mikroorganizmaları yok eder ve renkli leke moleküllerini parçalayarak ağartma (beyazlatma) sağlar (II ve III doğru)."
+  },
+  {
+    "id": "kim_10_ayd_014",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Kolay",
+    "soru": "I. Çamaşırlarda leke çıkarıcı olarak kullanılan hidrojen peroksit kuvvetli oksitleyicidir.\nII. Çamaşır suyu yerine ağartıcı olarak hidrojen peroksit kullanılabilir.\nIII. Hidrojen peroksit ısıya karşı dayanıklıdır.\nIV. Oldukça geniş kullanım alanı olan hidrojen peroksit H₂O₂ kimyasal formülü ile gösterilir.\nYukarıdaki hidrojen peroksit ile ilgili yargılar doğru (D), yanlış (Y) olarak sıralandığında aşağıdakilerden hangisine ulaşılır?",
+    "gorsel": null,
+    "siklar": [
+      "A) D, D, Y, D",
+      "B) D, D, D, D",
+      "C) D, Y, Y, D",
+      "D) Y, D, Y, D",
+      "E) D, D, D, Y"
+    ],
+    "cevap": "A) D, D, Y, D",
+    "aciklama": "Hidrojen peroksit (H₂O₂) kuvvetli bir yükseltgendir (oksitleyicidir) ve çamaşırlarda leke çıkarıcı olarak kullanılır (I doğru). Renkli veya hassas çamaşırlarda çamaşır suyu yerine oksijenli ağartıcı olarak kullanılabilir (II doğru). Ancak ısı ve ışık etkisiyle kolayca H₂O ve O₂ gazına bozunur; yani ısıya karşı dayanıklı değildir (III yanlış). Kimyasal formülü H₂O₂ şeklindedir (IV doğru). Sıralama D, D, Y, D olur."
+  },
+  {
+    "id": "kim_10_ayd_015",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Orta",
+    "soru": "Aşağıdakilerden hangisi üretimi gün geçtikçe artan polimer malzemelerin tercih edilme nedenleri arasında yer almaz?",
+    "gorsel": null,
+    "siklar": [
+      "Maliyetin düşük olması",
+      "Kolay elde edilebilmesi",
+      "UV ışınlarına karşı koruma açısından tek renkte üretilebiliyor olması",
+      "Darbelere karşı dayanıklı olması",
+      "Şekil verilebilir olması"
+    ],
+    "cevap": "UV ışınlarına karşı koruma açısından tek renkte üretilebiliyor olması",
+    "aciklama": "Polimerler; küçük moleküllerin (monomerlerin) birbirine eklenmesiyle oluşan büyük yapılı bileşiklerdir. Günlük hayatta yaygın kullanılmalarının temel nedenleri arasında üretim maliyetlerinin düşük olması, kolay elde edilmeleri, hafif ve darbelere karşı dayanıklı olmaları ile ısı veya basınçla kolayca şekil verilebilmeleri yer alır. Buna karşılık polimerler farklı renklerde üretilebilirler ve çoğu polimer güneşten gelen UV (morötesi) ışınlarına karşı dayanıklı olmayıp zamanla bozunabilir; bu nedenle tek renkte üretilme gibi bir avantajları yoktur."
+  },
+  {
+    "id": "kim_10_ayd_016",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Orta",
+    "soru": "Polietilentereftalat (dacron) polimeri ile ilgili;\nI. Glikol ve tereftalik asitin kondenzasyon tepkimesi sonucu oluşur.\nII. İyi bir gaz ve nem bariyeri olarak kullanılır.\nIII. Geri dönüşümü mümkün değildir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "Polietilentereftalat (kısaca PET veya tekstildeki adıyla dacron), yaygın kullanılan bir polyester türüdür.\n• I. yargı doğrudur: Etilen glikol ve tereftalik asit monomerlerinin tepkimeye girerek su (H₂O) açığa çıkardığı kondenzasyon polimerleşmesiyle oluşur.\n• II. yargı doğrudur: Gaz ve nem geçirgenliği çok düşük olduğu için iyi bir gaz ve nem bariyeri görevi görür; bu sayede gazlı içecek şişeleri ve gıda ambalajlarında sıkça kullanılır.\n• III. yargı yanlıştır: PET, geri dönüşüm kodu 01 olan ve dünyada en yaygın şekilde geri dönüştürülen plastiklerden biridir."
+  },
+  {
+    "id": "kim_10_ayd_017",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Orta",
+    "soru": "Aşağıda polimer malzemelerin hangisinin kullanım alanı yanlış verilmiştir? (Polimer - Kullanım alanı)",
+    "gorsel": null,
+    "siklar": [
+      "Polietilen - Oyuncak",
+      "PVC - Elektrik kablosu",
+      "Polistiren - Buzdolabı kapısı",
+      "Teflon - Laboratuvar cihazları",
+      "PET - Isıya dayanıklı conta"
+    ],
+    "cevap": "PET - Isıya dayanıklı conta",
+    "aciklama": "Yaygın polimerlerin başlıca kullanım alanları şunlardır:\n• Polietilen (PE): Esnek ve dayanıklı olduğu için oyuncak, poşet, boru ve ambalaj yapımında kullanılır.\n• PVC (Polivinil klorür): Elektrik akımını iletmediği için elektrik kablolarının yalıtımında, ayrıca kapı-pencere doğramalarında ve su borularında kullanılır.\n• Polistiren (PS): Sert ve yalıtkan yapısı sayesinde buzdolabı kapısı ve iç aksamında, tek kullanımlık kaplarda ve ısı yalıtım köpüğünde (strafor) kullanılır.\n• Teflon (PTFE): Kimyasallara ve yüksek ısıya çok dayanıklı olduğu için yapışmaz mutfak gereçlerinde ve laboratuvar cihazlarında kullanılır.\n• PET (Polietilentereftalat): Başlıca içecek şişesi, ambalaj ve sentetik elyaf yapımında kullanılır; yüksek ısıda şeklini kaybedebileceği için ısıya dayanıklı conta yapımında kullanılmaz (conta yapımında daha çok Teflon gibi ısıya dirençli polimerler tercih edilir)."
+  },
+  {
+    "id": "kim_10_ayd_018",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "Orta",
+    "soru": "Polimer atıkların geri dönüşümü ile ilgili;\nI. Çevre kirliliğinin önüne geçilir.\nII. Hammadde ihtiyacı azalır.\nIII. Enerji tasarrufu sağlanır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "Polimer malzemelerin büyük bölümü doğada çok uzun yıllar bozunmadan kalır. Bu atıkların geri dönüştürülmesi:\n• I. yargı doğrudur: Atıkların doğaya ve sulara karışmasını engelleyerek çevre kirliliğinin önüne geçer.\n• II. yargı doğrudur: Polimerlerin ana ham maddesi petrol ve doğalgaz gibi tükenebilir kaynaklardır; geri dönüşüm sayesinde yeni ham madde ihtiyacı azalır.\n• III. yargı doğrudur: Atık polimeri yeniden işlemek, sıfırdan ham maddeden üretmeye göre çok daha az enerji gerektirir; böylece enerji tasarrufu sağlanır."
+  },
+  {
+    "id": "kim_10_ayd_019",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıda verilen polimerlerden hangisi doğal polimere örnek olarak verilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) PVC",
+      "B) Kauçuk",
+      "C) Naylon 6,6",
+      "D) Polietilen",
+      "E) Teflon"
+    ],
+    "cevap": "B) Kauçuk",
+    "aciklama": "Polimerler, çok sayıda küçük birimin (monomerin) birbirine bağlanmasıyla oluşan büyük moleküllerdir ve kaynaklarına göre doğal veya yapay (sentetik) olarak ikiye ayrılır. Doğal polimerler doğada canlı organizmalar tarafından üretilir; kauçuk ağacının özsuyundan elde edilen kauçuk, nişasta, selüloz ve proteinler doğal polimerlere örnektir. PVC (polivinil klorür), naylon 6,6, polietilen ve teflon ise laboratuvar ve sanayi ortamında üretilen yapay (sentetik) polimerlerdir. Bu nedenle doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "kim_10_ayd_020",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdakilerden hangisi kozmetik ürünlerin bileşenlerinden değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Boyalar",
+      "B) Nemlendiriciler",
+      "C) Parfümler",
+      "D) Çözücüler",
+      "E) Ağır metaller"
+    ],
+    "cevap": "E) Ağır metaller",
+    "aciklama": "Kozmetik ürünlerin üretiminde ürüne renk, koku, kıvam ve kalıcılık kazandırmak amacıyla boyalar, nemlendiriciler, parfümler, çözücüler, emülsiyonlaştırıcılar ve koruyucu maddeler gibi bileşenler kullanılır. Ağır metaller (kurşun, cıva, kadmiyum vb.) ise insan sağlığı için toksik etki gösteren zararlı maddelerdir; kozmetik ürünlerin temel bileşenleri arasında yer almazlar (ancak kalitesiz ürünlerde istenmeyen kirletici olarak bulunabilirler). Bu nedenle doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_10_ayd_021",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdakilerden hangisi kozmetik ürünlerin içerdiği bileşenlerden değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Emülsiyonlaştırıcı",
+      "B) Koruyucu madde",
+      "C) Tatlandırıcılar",
+      "D) Antimikrobiyal maddeler",
+      "E) Renk maddeleri"
+    ],
+    "cevap": "C) Tatlandırıcılar",
+    "aciklama": "Kozmetik ürünlerde bileşenlerin birbirine karışmasını sağlayan emülsiyonlaştırıcılar, ürünün raf ömrünü uzatan koruyucu maddeler, mikroorganizma üremesini önleyen antimikrobiyal maddeler ve ürüne estetik görünüm kazandıran renk maddeleri (boyalar) bulunur. Tatlandırıcılar ise kozmetik ürünlerin değil, hazır gıdaların yapısında kullanılan gıda katkı maddeleridir. Bu nedenle doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_10_ayd_022",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Saçlar boyanmadan önce hidrojen peroksit (H₂O₂) maddesinin %3 lük çözeltisi (oksijenli su) ile yıkanır.\n\nBu işlemin yapılmasının amacı aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Saç telleri içindeki doğal renk verici maddelerle etkileşip onları renksiz ürünlere dönüştürmek",
+      "B) Saçın parlak görünmesini sağlamak",
+      "C) Saça tarama kolaylığı sağlamak",
+      "D) Saç tellerinin birbirine tutunmasını önlemek",
+      "E) Saç dökülmesini engellemek"
+    ],
+    "cevap": "A) Saç telleri içindeki doğal renk verici maddelerle etkileşip onları renksiz ürünlere dönüştürmek",
+    "aciklama": "Saç boyama işleminden önce uygulanan hidrojen peroksit (H₂O₂) çözeltisi kuvvetli bir yükseltgen (ağartıcı) maddedir. Saç tellerinin içindeki doğal renk verici pigmentlerle (melanin) kimyasal tepkimeye girerek bu pigmentleri renksiz ürünlere dönüştürür ve saç rengini açar. Böylece uygulanacak yeni saç boyasının renginin saça daha iyi tutunması ve istenen tonun elde edilmesi sağlanır. Bu nedenle doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "kim_10_ayd_023",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdakilerden hangisi saç boyalarının zararlı etkileri arasında değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Lenf kanserine yakalanma riski artar.",
+      "B) Alerjik hastalıklara neden olur.",
+      "C) Saça hacim kazandırır.",
+      "D) Saçın kepeklenmesine neden olur.",
+      "E) Yüz ve gözlerde ödemlere sebep olabilir."
+    ],
+    "cevap": "C) Saça hacim kazandırır.",
+    "aciklama": "Saç boyaları içerdikleri kimyasal maddeler (örneğin amonyak, hidrojen peroksit ve bazı aromatik bileşikler) nedeniyle ciltte alerjik reaksiyonlara, saç derisinde tahriş ve kepeklenmeye, yüz ve göz çevresinde ödemlere yol açabilir ve uzun süreli sık kullanımda lenf kanseri gibi ciddi sağlık risklerini artırabilir. Saça hacim kazandırmak ise zararlı bir etki değildir. Bu nedenle doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_10_ayd_024",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdakilerden hangisi cildi gün ışığındaki UV ışınlardan ve atmosferdeki SO₂ gibi zehirli gazlardan korumak amacıyla kullanılan kozmetik ürünlerde kullanılan koruyucu maddelerdendir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Hint yağı",
+      "B) Sodyum lauril sülfat",
+      "C) Paraamino benzoik asit",
+      "D) Alkol",
+      "E) Selüloz"
+    ],
+    "cevap": "C) Paraamino benzoik asit",
+    "aciklama": "Kozmetik ürünlerde farklı amaçlarla çeşitli bileşenler kullanılır. Paraamino benzoik asit (PABA), güneş ışınlarındaki zararlı UV ışınlarını soğurarak cildi koruyan ve atmosferdeki SO₂ gibi zehirli gazlara karşı koruyucu işlev gören bir maddedir. Hint yağı yumuşatıcı ve çözücü, sodyum lauril sülfat köpürtücü/temizleyici yüzey aktif madde, alkol çözücü/antiseptik, selüloz ise kıvam düzenleyici olarak kullanılır. Bu nedenle doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_10_ayd_025",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Özellikle su veya yağın bu amaçla kullanıldığı makyaj malzemesinin uygulandığı cilt dokusunun nemini ve doğal yağ ihtiyacını karşılamanın yanında karışımın ana maddesini oluşturan kozmetik ürünün, ana bileşeni aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Çözücü madde",
+      "B) Emülsiyonlaştırıcı",
+      "C) Koruyucu madde",
+      "D) Kıvam düzenleyici",
+      "E) Antimikrobiyal maddeler"
+    ],
+    "cevap": "A) Çözücü madde",
+    "aciklama": "Kozmetik ürünlerin karışımındaki ana maddeyi oluşturan temel bileşen çözücü maddelerdir. Özellikle su veya çeşitli yağlar çözücü olarak görev yaparken aynı zamanda uygulandıkları cilt dokusunun nem ve doğal yağ ihtiyacını da karşılar. Emülsiyonlaştırıcılar su ve yağ fazlarının birbirine karışmasını sağlar, koruyucu ve antimikrobiyal maddeler ürünün bozulmasını önler, kıvam düzenleyiciler ise ürünün akışkanlık özelliğini ayarlar. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "kim_10_ayd_026",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Nemlendiriciler ile ilgili;\nI. Kozmetik kremlerde su kaybından meydana gelen kabuklaşmayı önlemek için kullanılır.\nII. Deride su kaybı hızını kontrol eder.\nIII. Etki mekanizmalarına göre, örtücü, protein, yenileyici gibi sınıfları vardır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Nemlendiriciler kozmetik kremlerin su kaybedip kurumasını ve kabuklaşmasını önlemek amacıyla kullanılır (I doğru). Cilt üzerine uygulandıklarında derideki su kaybı hızını kontrol ederek nem dengesini korurlar (II doğru). Etki mekanizmalarına göre suyu hapseden örtücü, su bağlayan protein yapılı ve cildi destekleyen yenileyici sınıflara ayrılırlar (III doğru). Tüm yargılar doğru olduğu için doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_10_ayd_027",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdakilerden hangisi iyi bir nemlendiricide olması gereken özelliklerden değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Normal atmosferik nemde su çekici ve tutucu olmalıdır.",
+      "B) Normal atmosferik nemde, bulunduğu maddede su miktarı ya da nem değişmesiyle fazla miktarda değişmemelidir.",
+      "C) Diğer maddelerle kolay karışabilmesi yönünden viskositesi büyük olmalıdır.",
+      "D) Viskozitenin sıcaklıkla değişme oranı küçük olmalıdır.",
+      "E) Sağlığa zararlı olmamalıdır."
+    ],
+    "cevap": "C) Diğer maddelerle kolay karışabilmesi yönünden viskositesi büyük olmalıdır.",
+    "aciklama": "Viskozite, sıvıların akmaya karşı gösterdiği dirençtir; viskozite büyüdükçe akışkanlık azalır ve karışma zorlaşır. İyi bir nemlendiricinin diğer bileşenlerle kolayca karışabilmesi ve cilde rahat uygulanabilmesi için viskozitesinin büyük değil, yeterince küçük olması gerekir. Normal atmosferik nemde su çekip tutma, nem değişimlerinden aşırı etkilenmeme, viskozitenin sıcaklıkla az değişmesi ve sağlığa zararlı olmama özellikleri ise iyi bir nemlendiricide aranan özelliklerdir. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_10_ayd_028",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Saç boyaları için aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Derinin kurumasına yol açabilir.",
+      "B) Proteinin yapısına yapışarak alerjiye neden olabilir.",
+      "C) H₂O₂ içeren boyalar renk açar.",
+      "D) NH₃ lü boyalar, saç liflerini gevşetir.",
+      "E) Saçtaki keratin proteini zarar görmez."
+    ],
+    "cevap": "E) Saçtaki keratin proteini zarar görmez.",
+    "aciklama": "Kalıcı saç boyalarındaki NH₃ (amonyak) saç liflerini gevşeterek boyanın saç teline işlemesini kolaylaştırır, H₂O₂ (hidrojen peroksit) ise yükseltgeyici etkisiyle saçın doğal rengini açar. Bu kimyasallar saç derisinin kurumasına, protein yapısına bağlanarak alerjik tepkimelere ve saçın temel yapı taşı olan keratin proteininin zarar görüp yıpranmasına yol açabilir. Dolayısıyla saçtaki keratin proteininin zarar görmeyeceği ifadesi yanlıştır. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_10_ayd_029",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdakilerden hangisi uygulanış yerine göre deriye uygulanan kozmetikler arasında yer almaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yüz maskeleri",
+      "B) Şampuanlar",
+      "C) Traş kremleri",
+      "D) Yumuşatıcı krem",
+      "E) Güneş koruyucular"
+    ],
+    "cevap": "B) Şampuanlar",
+    "aciklama": "Kozmetikler uygulanış yerlerine göre deriye, saça, tırnaklara ve dişlere uygulanan ürünler olarak gruplandırılır. Yüz maskeleri, tıraş kremleri, yumuşatıcı kremler ve güneş koruyucular doğrudan deriye uygulanan kozmetiklerdir. Şampuanlar ise temel olarak saç temizliği ve bakımı için kullanılan, saça uygulanan kozmetik ürünler arasında yer alır. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "kim_10_ayd_030",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Yarı katı formdaki ilaçlar ile ilgili;\nI. Etkin maddeleri vücuda deri tarafından emilerek alınır.\nII. Su bazlı olanlara merhem, yağ bazlı olanlara krem denir.\nIII. Bu ilaçlar cildi yumuşatmak, ışık, ısı gibi etmenlerin neden olduğu cilt hastalıklarını tedavi etmek, mantarların neden olduğu kaşıntıları ortadan kaldırmak amacıyla kullanılır.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Krem ve merhem gibi yarı katı formdaki ilaçlar deri üzerine sürülerek uygulanır ve etkin maddeleri deri tarafından emilerek vücuda alınır (I doğru). Yarı katı ilaçlarda su bazlı olanlara krem, yağ bazlı olanlara ise merhem denir; II. öncülde bu tanımlar ters verildiği için yanlıştır. Bu ilaçlar cildi yumuşatmak, ışık/ısı kaynaklı cilt rahatsızlıklarını ve mantar kaynaklı kaşıntıları tedavi etmek için kullanılır (III doğru). Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_10_ayd_031",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "İlaçlar ile ilgili;\nI. Tablet, draje, kapsül, şurup gibi ağız yoluyla alınan ilaçların aktif maddesi sindirim sisteminden kana karışır.\nII. İlaçlar, etkin madde ve taşıyıcı olmak üzere iki temel kısımdan oluşur.\nIII. Tabletlerin şeker ile kaplanmış formuna draje denir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Ağız yoluyla alınan tablet, draje, kapsül ve şurup gibi ilaçların etkin (aktif) maddesi sindirim sisteminden emilerek kana karışır (I doğru). İlaçlar tedaviyi sağlayan etkin madde ile bu maddenin vücuda uygun şekilde ulaştırılmasını sağlayan taşıyıcı (yardımcı) kısımdan oluşur (II doğru). Tabletlerin acı veya hoş olmayan tadını gizlemek amacıyla dış yüzeyinin şekerle kaplanmasıyla elde edilen katı ilaç formuna draje denir (III doğru). Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_10_ayd_032",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Katı ilaç formlarından olan tabletlerin dış yüzeyi, etken maddenin kötü tadını örtmek için şeker ile kaplanır. Böyle tabletlere .......I....... denir.\nİlaçlardaki katı etken maddenin, diğer bileşenlerle birlikte küçük boyutlu silindirik bir kap içine doldurulmuş haline .......II....... denir.\nDeri üzerine uygulanan dağıtıcı ortam olarak su yerine yağ içeren ilaç formuna .......III....... denir.\nYukarıda ilaç formları ile ilgili ifadeler verilmiştir.\nBuna göre, verilen ifadelerde boş bırakılan yerlere gelmesi gereken ilaç formları aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I. draje, II. ampul, III. sprey",
+      "B) I. ampul, II. şurup, III. pomat",
+      "C) I. kapsül, II. draje, III. merhem",
+      "D) I. draje, II. kapsül, III. merhem",
+      "E) I. tablet, II. kapsül, III. krem"
+    ],
+    "cevap": "D) I. draje, II. kapsül, III. merhem",
+    "aciklama": "Tabletlerin dış yüzeyinin etken maddenin kötü tadını örtmek için şekerle kaplanmış hâline draje (I), katı etken maddenin diğer bileşenlerle birlikte küçük silindirik jelatin bir kap içine doldurulmuş hâline kapsül (II), deri üzerine uygulanan ve dağıtıcı ortam olarak su yerine yağ içeren yarı katı ilaç formuna ise merhem (III) denir. Bu sıralamayı veren doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_10_ayd_033",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "10. Kimya Her Yerde",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Sıvı formdaki ilaçların temel özellikleri ile ilgili;\nI. Sıvı formdaki ilaçların etkin maddelerinin hastalıklı hücrelere taşınması difüzyonla gerçekleşir.\nII. En fazla ve en hızlı emilim sıvı formdaki ilaçlarda olur.\nIII. Şurupların etkin maddeleri genellikle çok acı ve mide bulandırıcıdır. Bu nedenle bol şeker içeren çözelti eklenir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Sıvı formdaki ilaçlar (şurup, iğne/ampul, damla vb.) çözünmüş veya dağılmış hâlde bulunduklarından vücutta en hızlı ve en yüksek oranda emilirler (II doğru) ve etkin maddeleri hastalıklı hücrelere difüzyon yoluyla taşınır (I doğru). Şuruplardaki etken maddeler çoğunlukla acı ve mide bulandırıcı olduğu için içimi kolaylaştırmak amacıyla bol şeker içeren çözeltilerle hazırlanır (III doğru). Doğru cevap E seçeneğidir."
+  }
+]

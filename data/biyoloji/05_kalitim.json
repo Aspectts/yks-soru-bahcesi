@@ -1,0 +1,1668 @@
+[
+  {
+    "id": "bio_u5_dr_k01",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Bir karakteri kontrol eden anne ve babadan gelen alel genlerin birbirinin aynısı olması durumuna ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "Homozigot (Arı döl)",
+      "Heterozigot (Melez döl)",
+      "Fenotip",
+      "Hemizigot",
+      "Resesif"
+    ],
+    "cevap": "Homozigot (Arı döl)",
+    "aciklama": "🧬 Sıfırdan Temel Biyoloji:\n• Homozigot (Arı döl): Anne ve babadan gelen alellerin aynı olmasıdır (AA veya aa).\n• Heterozigot (Melez döl): Alellerin farklı olmasıdır (Aa).\n• Fenotip: Dış görünüş, genotip ise genetik şifredir."
+  },
+  {
+    "id": "bio_u5_dr_k02",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Gregor Mendel'in kalıtım çalışmalarında bezelye (Pisum sativum) bitkisini seçmesinin nedenleri arasında aşağıdakilerden hangisi YER ALMAZ?",
+    "gorsel": null,
+    "siklar": [
+      "Çok uzun bir yaşam döngüsüne sahip olması ve yılda yalnızca bir kez ürün vermesi",
+      "Kolay yetiştirilebilmesi ve kısa sürede çok sayıda döl vermesi",
+      "Çiçek yapısının kapalı olması sayesinde kendi kendini dölleyebilmesi (saf ırk elde etme kolaylığı)",
+      "Gözlemlenebilen çok sayıda zıt (kontrast) karaktere (sarı-yeşil, düz-buruşuk vb.) sahip olması",
+      "Yapay tozlaşmaya imkan tanıması"
+    ],
+    "cevap": "Çok uzun bir yaşam döngüsüne sahip olması ve yılda yalnızca bir kez ürün vermesi",
+    "aciklama": "🧬 Mendel'in Başarı Sırrı:\nBezelyeler tam tersine çok KISA sürede yetişir ve yılda birkaç kez döl verir! Bu sayede Mendel ömrü boyunca binlerce bezelyeyi inceleyebilmiştir. Uzun ömürlü bir bitki seçseydi sonuçları alması onlarca yıl sürerdi."
+  },
+  {
+    "id": "bio_u5_dr_k03",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Genotipi AaBb olan bir bireyde genler bağımsız olduğuna göre, bu birey kaç çeşit gamet oluşturabilir?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "2",
+      "1",
+      "8",
+      "16"
+    ],
+    "cevap": "4",
+    "aciklama": "🧬 Gamet Çeşidi Formülü:\nGamet çeşidi = 2ⁿ formülü ile hesaplanır. Burada 'n' heterozigot karakter sayısıdır.\nAaBb genotipinde Aa (heterozigot) ve Bb (heterozigot) olmak üzere n = 2'dir.\n2² = 4 çeşit gamet oluşur (AB, Ab, aB, ab)."
+  },
+  {
+    "id": "bio_u5_dr_k04",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Monohibrit bir çaprazlama olan 'Aa x Aa' çaprazlaması sonucunda çekinik fenotipli (a) bir yavrunun meydana gelme olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/4 (%25)",
+      "1/2 (%50)",
+      "3/4 (%75)",
+      "1/8 (%12.5)",
+      "0 (%0)"
+    ],
+    "cevap": "1/4 (%25)",
+    "aciklama": "🧬 Monohibrit Çaprazlama Çözümü:\nAa x Aa çaprazlandığında:\n• AA (Baskın fenotip)\n• Aa (Baskın fenotip)\n• Aa (Baskın fenotip)\n• aa (Çekinik fenotip)\n4 ihtimalden 1'i çekiniktir (aa) -> 1/4 yani %25."
+  },
+  {
+    "id": "bio_u5_dr_k05",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Alyuvarlarının zarında A ve B antijenlerini birlikte bulunduran ancak kan plazmasında hiç antikor BULUNDURMAYAN bir kişinin kan grubu fenotipi nedir?",
+    "gorsel": null,
+    "siklar": [
+      "AB",
+      "A",
+      "B",
+      "0",
+      "Rh(-)"
+    ],
+    "cevap": "AB",
+    "aciklama": "🧬 Kan Grubu Altın Tablosu:\n• A grubu: A antijeni var, Anti-B var.\n• B grubu: B antijeni var, Anti-A var.\n• AB grubu: Hem A hem B antijeni var, antikor YOKTUR (Eş baskınlık).\n• 0 grubu: Antijen YOK, hem Anti-A hem Anti-B var."
+  },
+  {
+    "id": "bio_u5_dr_k06",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Bir insanın kan grubunu belirlemek için yapılan çökelme (aglütinasyon) testinde;\n- Anti-A damlatıldığında çökelme VAR,\n- Anti-B damlatıldığında çökelme YOK,\n- Anti-D damlatıldığında çökelme VAR\nolarak gözlenmiştir. Bu kişinin kan grubu aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A Rh(+)",
+      "A Rh(-)",
+      "B Rh(+)",
+      "AB Rh(+)",
+      "0 Rh(+)"
+    ],
+    "cevap": "A Rh(+)",
+    "aciklama": "🧬 Çökelme Testi Şifresi:\n• Çökelme olması 'o antijen var' demektir.\n- Anti-A çökeldi -> A antijeni var (A grubu).\n- Anti-B çökmedi -> B antijeni yok.\n- Anti-D çökeldi -> Rh antijeni var (Rh pozitif).\nSonuç: A Rh(+)."
+  },
+  {
+    "id": "bio_u5_dr_k07",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "X kromozomuna bağlı çekinik olarak kalıtılan kırmızı-yeşil renk körlüğü ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Erkeklerde tek bir çekinik gen (XʳY) hastalığın ortaya çıkması için yeterlidir.",
+      "Kadınlarda tek bir çekinik gen bulunduğunda hastalık ortaya çıkar.",
+      "Babadan oğula X kromozomu ile aktarılır.",
+      "Hastalık genini sadece anneler taşır, babalar taşıyamaz.",
+      "Y kromozomu üzerinde taşınır."
+    ],
+    "cevap": "Erkeklerde tek bir çekinik gen (XʳY) hastalığın ortaya çıkması için yeterlidir.",
+    "aciklama": "⭐ ÖSYM Klasiği:\nErkeklerde tek bir X kromozomu vardır (XY). Bu yüzden çekinik gen tek başına gelse bile (XʳY) erkek birey hasta olur (erkekte taşıyıcılık yoktur). Kadınlarda ise iki X olduğu için hasta olmak için iki gen (XʳXʳ) gerekir; tek gen varsa taşıyıcı (XᴿXʳ) olur."
+  },
+  {
+    "id": "bio_u5_dr_k08",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Sağlıklı bir insanda vücut hücrelerinde (somatik hücreler) bulunan otozom ve gonozom sayıları aşağıdakilerin hangisinde DOĞRU verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "44 Otozom, 2 Gonozom (44 + XX veya 44 + XY)",
+      "46 Otozom, 0 Gonozom",
+      "22 Otozom, 1 Gonozom",
+      "45 Otozom, 1 Gonozom",
+      "23 Otozom, 23 Gonozom"
+    ],
+    "cevap": "44 Otozom, 2 Gonozom (44 + XX veya 44 + XY)",
+    "aciklama": "🧬 Sıfırdan Adım Adım Biyoloji:\nİnsanda 2n = 46 kromozom vardır:\n• 44 tanesi vücut karakterlerini belirleyen OTOZOM kromozomlarıdır.\n• 2 tanesi cinsiyeti belirleyen GONOZOM kromozomlarıdır (Dişide XX, Erkekte XY)."
+  },
+  {
+    "id": "bio_u5_dr_k09",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Rh faktörüne bağlı kan uyuşmazlığı (eritroblastosis fetalis) anne, baba ve bebeğin hangi genotip/fenotip durumunda ortaya çıkar?",
+    "gorsel": null,
+    "siklar": [
+      "Anne: Rh(-), Baba: Rh(+), Bebek: Rh(+)",
+      "Anne: Rh(+), Baba: Rh(-), Bebek: Rh(-)",
+      "Anne: Rh(+), Baba: Rh(+), Bebek: Rh(+)",
+      "Anne: Rh(-), Baba: Rh(-), Bebek: Rh(-)",
+      "Anne: Rh(+), Baba: Rh(-), Bebek: Rh(+)"
+    ],
+    "cevap": "Anne: Rh(-), Baba: Rh(+), Bebek: Rh(+)",
+    "aciklama": "🧬 Kan Uyuşmazlığı Formülü:\nKan uyuşmazlığı SADECE ve SADECE:\n• Anne Rh(-)\n• Bebek Rh(+) (baba Rh+ olduğu için bebek babadan Rh antijeni almıştır)\nolduğunda görülür. Anne Rh(+) ise kan uyuşmazlığı asla görülmez!"
+  },
+  {
+    "id": "bio_u5_dr_k10",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Baskın fenotipli bir bireyin homozigot (AA) mı yoksa heterozigot (Aa) mı olduğunu anlamak amacıyla homozigot çekinik (aa) bireyle çaprazlanmasına ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "Kontrol çaprazlaması (Geri çaprazlama)",
+      "Monohibrit çaprazlama",
+      "Dihibrit çaprazlama",
+      "Krossing-over",
+      "Eksik baskınlık"
+    ],
+    "cevap": "Kontrol çaprazlaması (Geri çaprazlama)",
+    "aciklama": "🧬 Biyolog Notu:\nFenotipinde baskın özellik gösteren bir bireyin genotipi AA da olabilir Aa da. Bunu anlamak için onu çekinik olanla (aa) çaprazlarız. Eğer yavrular arasında çekinik (aa) birey çıkarsa ata kesinlikle Aa'dır; hepsi baskın çıkarsa AA'dır. Bu işleme 'kontrol çaprazlaması' denir."
+  },
+  {
+    "id": "bio_u5_dr_k11",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "AABbCcdd genotipine sahip bir canlının oluşturabileceği gamet çeşidi sayısı kaçtır? (Genler bağımsızdır.)",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "2",
+      "8",
+      "16",
+      "32"
+    ],
+    "cevap": "4",
+    "aciklama": "🧬 Adım Adım Çözüm:\nGenotip: AA Bb Cc dd\n• AA: Homozigot (Çeşitlilik katmaz)\n• Bb: Heterozigot (1)\n• Cc: Heterozigot (2)\n• dd: Homozigot (Çeşitlilik katmaz)\nHeterozigot sayısı n = 2'dir.\nGamet çeşidi = 2ⁿ = 2² = 4'tür."
+  },
+  {
+    "id": "bio_u5_dr_k12",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Y kromozomunun X kromozomu ile homolog olmayan (sadece Y'de bulunan) bölgesinde taşınan bir özellik ile ilgili hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnızca erkek bireylerde görülür ve hasta babanın bütün erkek çocuklarına istisnasız aktarılır.",
+      "Dişi bireylerde daha sık görülür.",
+      "Kız çocuklarına anneden geçer.",
+      "Baskın olduğunda dişilerde, çekinik olduğunda erkeklerde ortaya çıkar.",
+      "Hem dişi hem erkeklerde eşit oranda görülür."
+    ],
+    "cevap": "Yalnızca erkek bireylerde görülür ve hasta babanın bütün erkek çocuklarına istisnasız aktarılır.",
+    "aciklama": "🧬 Y Kromozomu Kuralı:\nKadınlarda Y kromozomu yoktur (XX). Bu yüzden Y kromozomuna bağlı genler (örneğin kulak kıllılığı geni) kadınlarda asla görülmez. Babadan (XY) sadece erkek çocuğa (XY) aktarılır."
+  },
+  {
+    "id": "bio_u5_dr_k13",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Heterozigot A grubu bir anne (A0) ile 0 grubu bir babanın (00) çocuklarının 0 kan grubuna sahip olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/2 (%50)",
+      "1/4 (%25)",
+      "3/4 (%75)",
+      "1 (%100)",
+      "0 (%0)"
+    ],
+    "cevap": "1/2 (%50)",
+    "aciklama": "🧬 Çaprazlama:\nAnne: A0, Baba: 00\nÇaprazlandığında:\n• A0 (%50 A grubu)\n• 00 (%50 0 grubu)\n0 kan grubuna sahip olma olasılığı 1/2 (%50)'dir."
+  },
+  {
+    "id": "bio_u5_dr_k14",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Genotipleri bilinmeyen iki siyah kıllı farenin çiftleşmesinden beyaz kıllı bir yavru fare doğmuştur.\nBuna göre ebeveynlerin genotipleri aşağıdakilerden hangisidir? (Siyah kıl: A, Beyaz kıl: a)",
+    "gorsel": null,
+    "siklar": [
+      "Aa x Aa",
+      "AA x aa",
+      "AA x Aa",
+      "aa x aa",
+      "AA x AA"
+    ],
+    "cevap": "Aa x Aa",
+    "aciklama": "🧬 Dedektiflik Kuralı:\nBeyaz fare çekiniktir (aa). Bir yavrunun 'aa' olması için 'a' geninin birini anneden, diğerini babadan alması şarttır! Anne ve baba siyah olduğuna göre içlerinde baskın 'A' geni de vardır. Dolayısıyla her ikisi de melezdir (Aa x Aa)."
+  },
+  {
+    "id": "bio_u5_palme_k01",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Mendel genetiğinde iki heterozigot bireyin çaprazlanması (Aa x Aa) sonucunda oluşan dölde FENOTİP ayrışım oranı nedir?",
+    "gorsel": null,
+    "siklar": [
+      "3 : 1",
+      "1 : 2 : 1",
+      "9 : 3 : 3 : 1",
+      "1 : 1",
+      "1 : 1 : 1 : 1"
+    ],
+    "cevap": "3 : 1",
+    "aciklama": "⭐ Önemli Fark:\n• FENOTİP ayrışım oranı: 3 Baskın : 1 Çekinik -> (3:1)\n• GENOTİP ayrışım oranı: 1 AA : 2 Aa : 1 aa -> (1:2:1)\nSoru fenotip ayrışımını sorduğu için cevap 3:1'dir."
+  },
+  {
+    "id": "bio_u5_palme_k02",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "İnsanlarda AB0 kan grubu sisteminde A ve B alelleri arasındaki kalıtım ilişkisi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Eş baskınlık (Kodominantlık)",
+      "Tam baskınlık",
+      "Çekiniklik",
+      "Eksik baskınlık",
+      "Bağlı genler"
+    ],
+    "cevap": "Eş baskınlık (Kodominantlık)",
+    "aciklama": "🧬 Eş Baskınlık:\nA ve B alelleri birbirine üstünlük sağlayamaz (A = B). İkisi yan yana geldiğinde (AB) her ikisi de kendi antijenini üretir ve AB kan grubu ortaya çıkar. Buna 'eş baskınlık' denir."
+  },
+  {
+    "id": "bio_u5_palme_k03",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Bir ailede doğacak ilk üç çocuğun da erkek olma olasılığı ile dünyaya gelecek dördüncü çocuğun KIZ olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/2 (%50)",
+      "1/4 (%25)",
+      "1/8 (%12.5)",
+      "1/16 (%6.25)",
+      "3/4 (%75)"
+    ],
+    "cevap": "1/2 (%50)",
+    "aciklama": "🧬 Olasılık Kuralı (Bağımsız Olaylar):\nÖnceki çocukların cinsiyeti ne olursa olsun, dünyaya gelecek her bir yeni çocuğun kız veya erkek olma olasılığı bağımsız bir olaydır ve DAİMA 1/2'dir (%50)."
+  },
+  {
+    "id": "bio_u5_palme_k04",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Hemofili hastalığı X kromozomunda çekinik olarak taşınan bir hastalıktır. Taşıyıcı bir anne (XᴴXʰ) ile sağlıklı bir babanın (XᴴY) evliliğinden doğacak ERKEK çocuklarının hemofili hastası olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/2 (%50)",
+      "1/4 (%25)",
+      "3/4 (%75)",
+      "1 (%100)",
+      "0 (%0)"
+    ],
+    "cevap": "1/2 (%50)",
+    "aciklama": "🧬 Çaprazlama:\nAnne: XᴴXʰ, Baba: XᴴY\nErkek çocuklar Y kromozomunu babadan alır, X kromozomunu anneden alır.\nOlası erkek çocuklar:\n• XᴴY (Sağlıklı erkek) -> 1/2\n• XʰY (Hemofili erkek) -> 1/2\nErkek çocukları arasındaki hemofili olasılığı 1/2 (%50)'dir."
+  },
+  {
+    "id": "bio_u5_palme_k05",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Bir canlının genotipi 'AaBBccDd' olarak verilmiştir. Genler bağımsız olduğuna göre bu canlının 'a B c D' genlerine sahip bir gamet oluşturma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/4",
+      "1/2",
+      "1/8",
+      "1/16",
+      "1"
+    ],
+    "cevap": "1/4",
+    "aciklama": "🧬 Tek Tek Olasılık Çarpımı:\n• Aa'dan 'a' gelme ihtimali = 1/2\n• BB'den 'B' gelme ihtimali = 1\n• cc'den 'c' gelme ihtimali = 1\n• Dd'den 'D' gelme ihtimali = 1/2\nToplam olasılık: (1/2) x 1 x 1 x (1/2) = 1/4'tür."
+  },
+  {
+    "id": "bio_u5_palme_k06",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki soyağaçlarında incelenen bir özelliğin kalıtımı ile ilgili olarak 'İçi taralı birey otozomal çekinik (aa) fenotiplidir' denildiğinde, taralı olmayan bireylerin genotipi hakkında ne söylenebilir?",
+    "gorsel": null,
+    "siklar": [
+      "En az bir adet baskın alel (A) taşırlar (AA veya Aa'dırlar).",
+      "Kesinlikle homozigot çekiniktirler (aa).",
+      "Yalnızca erkek bireyler bu geni taşır.",
+      "Yalnızca X kromozomu üzerinde bulunurlar.",
+      "Çekinik geni hiç bulundurmazlar."
+    ],
+    "cevap": "En az bir adet baskın alel (A) taşırlar (AA veya Aa'dırlar).",
+    "aciklama": "🧬 Soyağacı Temel Kuralı:\nOtozomal çekinik bir özellikte içi taralı bireyler 'aa' genotiplidir. İçi boş (taralı olmayan) bireyler ise baskın fenotiptedir; yani genotiplerinde en az bir tane büyük 'A' geni bulunur (A_)."
+  },
+  {
+    "id": "bio_u5_palme_k07",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Mendel'in ortaya koyduğu kalıtım ilkeleri arasında aşağıdakilerden hangisi YER ALIR?",
+    "gorsel": null,
+    "siklar": [
+      "Ayrılma İlkesi (Gamet oluşumu sırasında alel genler birbirinden ayrılarak farklı gametlere gider)",
+      "Krossing-over İlkesi",
+      "Eş Baskınlık İlkesi",
+      "Bağlı Genler İlkesi",
+      "Çok Alellilik İlkesi"
+    ],
+    "cevap": "Ayrılma İlkesi (Gamet oluşumu sırasında alel genler birbirinden ayrılarak farklı gametlere gider)",
+    "aciklama": "⭐ Sınavın En Kritik Bilgisi:\nMendel krossing-over, bağlı genler, eş baskınlık ve çok alelliliği BİLMİYORDU! Mendel'in bulduğu temel ilkeler: Benzerlik (İzotipi) ilkesi, Ayrılma ilkesi ve Bağımsız açılım ilkesidir."
+  },
+  {
+    "id": "bio_u5_palme_k08",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Bir türde belirli bir karakterin kalıtımından 4 farklı alel gen (A1, A2, A3, A4) sorumlu olduğuna göre (çok alellilik), bu popülasyonda bu karakterle ilgili kaç farklı HOMOZİGOT genotip bulunabilir?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "10",
+      "6",
+      "8",
+      "16"
+    ],
+    "cevap": "4",
+    "aciklama": "🧬 Homozigot Sayısı Kuralı:\nKaç tane alel gen varsa, o kadar homozigot genotip vardır!\nA1A1, A2A2, A3A3, A4A4 olmak üzere toplam 4 çeşit homozigot genotip bulunur.\n(Toplam genotip sayısı ise n(n+1)/2 = 4x5/2 = 10'dur)."
+  },
+  {
+    "id": "bio_u5_palme_k09",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "0 Rh(-) kan grubuna sahip bir birey ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Alyuvar zarında A, B ve Rh antijenlerinin hiçbiri bulunmaz.",
+      "Plazmasında hiç antikor bulunmaz.",
+      "Genotipi A0 Rr şeklindedir.",
+      "Hem A hem B antijeni taşır.",
+      "Bütün kan gruplarından güvenle kan alabilir."
+    ],
+    "cevap": "Alyuvar zarında A, B ve Rh antijenlerinin hiçbiri bulunmaz.",
+    "aciklama": "🧬 0 Rh(-) Özellikleri:\n0 kan grubunda A ve B antijeni yoktur. Rh(-) olduğu için Rh antijeni de yoktur. Dolayısıyla alyuvar yüzeyinde bu sistemlere ait hiçbir antijen bulunmaz (genotip: 00 rr)."
+  },
+  {
+    "id": "bio_u5_palme_k10",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Dihibrit bir çaprazlama olan 'AaBb x AaBb' çaprazlaması sonucunda FENOTİP ayrışım oranı aşağıdakilerden hangisidir? (Genler bağımsızdır.)",
+    "gorsel": null,
+    "siklar": [
+      "9 : 3 : 3 : 1",
+      "3 : 1",
+      "1 : 2 : 1",
+      "1 : 1 : 1 : 1",
+      "9 : 6 : 1"
+    ],
+    "cevap": "9 : 3 : 3 : 1",
+    "aciklama": "🧬 Dihibrit Fenotip Oranı:\nAaBb x AaBb çaprazlamasında:\n• 9 A_B_ (Her iki özellik baskın)\n• 3 A_bb (Birinci baskın, ikinci çekinik)\n• 3 aaB_ (Birinci çekinik, ikinci baskın)\n• 1 aabb (Her iki özellik çekinik)\nFenotipik oran klasik Mendel oranı olan 9:3:3:1'dir."
+  },
+  {
+    "id": "bio_u5_palme_k11",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Kırmızı-yeşil renk körü bir kız çocuğunun (XʳXʳ) dünyaya gelmesi için anne ve babanın genotipleri hakkında ne söylenebilir?",
+    "gorsel": null,
+    "siklar": [
+      "Baba kesinlikle renk körüdür (XʳY), anne ise en azından taşıyıcıdır (XᴿXʳ veya XʳXʳ).",
+      "Baba kesinlikle sağlıklıdır.",
+      "Anne kesinlikle sağlıklıdır ve hastalık geni taşımaz.",
+      "Sadece babanın hasta olması yeterlidir, annenin genotipi önemsizdir.",
+      "Her iki ebeveyn de kesinlikle sağlıklıdır."
+    ],
+    "cevap": "Baba kesinlikle renk körüdür (XʳY), anne ise en azından taşıyıcıdır (XᴿXʳ veya XʳXʳ).",
+    "aciklama": "⭐ ÖSYM'nin En Sevdiği Kural:\nKız çocuğu X kromozomunun birini babadan, diğerini anneden alır. Kız hasta ise (XʳXʳ), babasından mutlaka Xʳ almak zorundadır. Babanın tek X'i olduğuna göre baba KESİNLİKLE HASTADIR (XʳY). Anne de en azından bir Xʳ taşımalıdır."
+  },
+  {
+    "id": "bio_u5_palme_k12",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Bir ailede anne ve babanın her ikisi de AB kan grubundadır. Bu ailenin doğacak çocuklarında aşağıdaki kan gruplarından hangisi KESİNLİKLE GÖRÜLEMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "0 grubu",
+      "A grubu",
+      "B grubu",
+      "AB grubu",
+      "Hiçbiri görülemez"
+    ],
+    "cevap": "0 grubu",
+    "aciklama": "🧬 Çaprazlama:\nAB x AB çaprazlandığında:\n• AA (A grubu)\n• AB (AB grubu)\n• BB (B grubu)\nOrtamda '0' aleli hiç bulunmadığı için çocukların 0 grubu olma ihtimali KESİNLİKLE %0'dır."
+  },
+  {
+    "id": "bio_u5_palme_k13",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Aynı kromozom üzerinde yer alan ve mayoz sırasında genellikle birlikte hareket eden genlere ne ad verilir?",
+    "gorsel": null,
+    "siklar": [
+      "Bağlı genler",
+      "Bağımsız genler",
+      "Alel genler",
+      "Homolog genler",
+      "Letal genler"
+    ],
+    "cevap": "Bağlı genler",
+    "aciklama": "🧬 Temel Tanım:\nAynı kromozom üzerinde yer alan genlere 'bağlı genler' denir. Krossing-over olmadığı sürece bölünme sırasında birbirinden ayrılamazlar ve birlikte kalıtılırlar."
+  },
+  {
+    "id": "bio_u5_palme_k14",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Kolay",
+    "soru": "Genotipi 'aa bb cc' olan bir canlının oluşturabileceği gamet çeşidi sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "4",
+      "8",
+      "0"
+    ],
+    "cevap": "1",
+    "aciklama": "🧬 Homozigot Kuralı:\nBütün karakterler homozigottur (aa, bb, cc). Heterozigot karakter sayısı n = 0'dır.\n2⁰ = 1 çeşit gamet oluşur (yalnızca 'abc' gameti oluşturabilir)."
+  },
+  {
+    "id": "bio_u5_dr_o01",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "AaBb genotipine sahip dişi bir birey ile Aabb genotipine sahip erkek bir bireyin çaprazlanması sonucunda 'A b' fenotipine sahip bir yavrunun doğma olasılığı kaçtır? (Genler bağımsızdır.)",
+    "gorsel": null,
+    "siklar": [
+      "3/8",
+      "1/8",
+      "3/16",
+      "1/4",
+      "9/16"
+    ],
+    "cevap": "3/8",
+    "aciklama": "🧬 Karakter Karakter Çözüm Yolu:\n1) A karakteri için: Aa x Aa\n• AA, Aa, Aa (Baskın A fenotipi) -> Olasılık = 3/4\n• aa (Çekinik a fenotipi) -> 1/4\n2) B karakteri için: Bb x bb\n• Bb (Baskın B fenotipi) -> 1/2\n• bb (Çekinik b fenotipi) -> 1/2\nİstenen 'A b' fenotipi: (A fenotipi) x (b fenotipi) = (3/4) x (1/2) = 3/8'dir."
+  },
+  {
+    "id": "bio_u5_dr_o02",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Rh faktörüne bağlı kan uyuşmazlığı görülen bir ailede ilk çocuk sağlıklı doğmuş ancak ikinci gebelikte risk artmıştır.\nDoğumdan hemen sonra anneye uygulanan 'Anti-D immünoglobulin (RhoGAM)' aşısının TEMEL AMACI nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Bebeğin kanından annenin kanına geçen Rh antijenlerini anne bağışıklık sistemi hafıza hücresi üretmeden önce hızla nötralize edip yok etmek",
+      "Annenin kan grubunu Rh(+) yapmak",
+      "Bebeğin alyuvarlarının parçalanmasını sağlamak",
+      "Annenin vücudunda Anti-D antikorlarının üretimini hızlandırmak",
+      "Babanın spermlerindeki Rh genini etkisiz hale getirmek"
+    ],
+    "cevap": "Bebeğin kanından annenin kanına geçen Rh antijenlerini anne bağışıklık sistemi hafıza hücresi üretmeden önce hızla nötralize edip yok etmek",
+    "aciklama": "🧬 Tıbbi Mantık:\nDoğum anında Rh(+) bebeğin kanı Rh(-) anneye karışır. Eğer müdahale edilmezse anne bu yabancı antijeni tanır ve kalıcı antikor (Anti-D) üretir; bu antikorlar sonraki bebeği öldürür. Doğumdan sonraki 72 saat içinde hazır Anti-D verilerek bebeğin antijenleri anneye fark ettirilmeden imha edilir."
+  },
+  {
+    "id": "bio_u5_dr_o03",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Bir popülasyonda bir karakterin kalıtımından 3 farklı alel gen sorumludur (A1, A2, A3). Bu aleller arasındaki baskınlık ilişkisi A1 = A2 > A3 şeklindedir (A1 ile A2 eş baskındır).\nBuna göre bu popülasyonda bu karakterle ilgili kaç farklı GENOTİP ve FENOTİP çeşidi görülebilir?",
+    "gorsel": null,
+    "siklar": [
+      "Genotip: 6, Fenotip: 4",
+      "Genotip: 6, Fenotip: 3",
+      "Genotip: 9, Fenotip: 4",
+      "Genotip: 3, Fenotip: 3",
+      "Genotip: 8, Fenotip: 5"
+    ],
+    "cevap": "Genotip: 6, Fenotip: 4",
+    "aciklama": "🧬 Çok Alellilik Formülleri:\n• Genotip sayısı = n(n+1)/2 = 3 x 4 / 2 = 6 çeşit.\n• Fenotip sayısı = Alel sayısı + Eş baskınlık sayısı = 3 + 1 (A1A2) = 4 çeşit.\n(Fenotipler: A1, A2, A1A2 ve A3)."
+  },
+  {
+    "id": "bio_u5_dr_o04",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "A kan grubuna sahip bir anne ile B kan grubuna sahip bir babanın ilk çocukları 0 kan grubunda dünyaya gelmiştir.\nBuna göre bu ailenin ikinci çocuklarının 'AB Rh(+)' kan grubuna sahip olma olasılığı kaçtır? (Her iki ebeveyn de Rh faktörü bakımından heterozigottur.)",
+    "gorsel": null,
+    "siklar": [
+      "3/16",
+      "1/16",
+      "3/8",
+      "1/8",
+      "1/4"
+    ],
+    "cevap": "3/16",
+    "aciklama": "🧬 İki Aşamalı Çözüm:\n1) İlk çocuk 00 olduğuna göre anne A0, baba B0'dır.\nA0 x B0 çaprazlamasında: AB, A0, B0, 00 oluşur. AB olma olasılığı = 1/4.\n2) Rh bakımından: Rr x Rr çaprazlamasında:\nRR, Rr, Rr (Rh+) ve rr (Rh-) oluşur. Rh(+) olma olasılığı = 3/4.\nToplam olasılık: (1/4) x (3/4) = 3/16'dır."
+  },
+  {
+    "id": "bio_u5_dr_o05",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Kırmızı-yeşil renk körü bir erkek ile renk körlüğü bakımından taşıyıcı bir kadının evliliğinden doğacak KIZ çocuklarının renk körü olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/2 (%50)",
+      "1/4 (%25)",
+      "3/4 (%75)",
+      "1 (%100)",
+      "0 (%0)"
+    ],
+    "cevap": "1/2 (%50)",
+    "aciklama": "⭐ Soru Köküne Dikkat ('Kız Çocuklarının'):\nBaba: XʳY, Anne: XᴿXʳ\nDoğabilecek kız çocukları (babasından Xʳ alırlar):\n• XᴿXʳ (Taşıyıcı kız) -> 1/2\n• XʳXʳ (Renk körü kız) -> 1/2\nSoru 'kız çocuklarının içindeki oranı' sorduğu için cevap doğrudan 1/2'dir (%50)."
+  },
+  {
+    "id": "bio_u5_dr_o06",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Bir soyağacında belirli bir özelliği fenotipinde gösteren tüm bireyler taralı olarak verilmiştir. Bu özelliğin 'Otozomal Baskın' kalıtım modeline UYMADIĞINI kanıtlayan durum aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Anne ve babasının her ikisi de sağlıklı (taralı değil) olan bir ailenin hasta (taralı) bir çocuğunun olması",
+      "Hasta bir babanın sağlıklı kız çocuğunun olması",
+      "Hasta bir annenin hasta erkek çocuğunun olması",
+      "Sağlıklı anne ve babanın sağlıklı çocuklarının olması",
+      "İki hasta ebeveynin sağlıklı çocuklarının olması"
+    ],
+    "cevap": "Anne ve babasının her ikisi de sağlıklı (taralı değil) olan bir ailenin hasta (taralı) bir çocuğunun olması",
+    "aciklama": "🧬 Otozomal Baskın Kuralı:\nÖzellik baskınsa (A), sağlıklı bireyler kesinlikle 'aa'dır. İki sağlıklı ebeveyn (aa x aa) asla baskın gene (A) sahip bir çocuk oluşturamaz (mutasyon yoksa). Eğer anne-baba boşken çocuk taralı çıkıyorsa bu özellik KESİNLİKLE baskın olamaz!"
+  },
+  {
+    "id": "bio_u5_dr_o07",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Tek bir genin birden fazla farklı ve ilgisiz fenotipik karakteri etkilemesi durumuna 'pleiotropi' denir.\nAşağıdakilerden hangisi insanlarda pleiotropiye en belirgin örnektir?",
+    "gorsel": null,
+    "siklar": [
+      "Orak hücre anemisi alelinin hem alyuvarların şeklini bozması hem de kişiyi sıtma parazitine karşı dirençli kılması",
+      "Göz renginin kahverengi veya mavi olması",
+      "Kan grubunun A, B veya 0 olması",
+      "Erkek bireylerde sakal çıkması",
+      "Bezelyelerde tohumun sarı veya yeşil olması"
+    ],
+    "cevap": "Orak hücre anemisi alelinin hem alyuvarların şeklini bozması hem de kişiyi sıtma parazitine karşı dirençli kılması",
+    "aciklama": "🧬 Pleiotropi Örneği:\nOrak hücre anemisine yol açan hemoglobin geni mutasyonu hem alyuvarların oraklaşarak dokulara oksijen gitmesini engeller hem de sıtma mikrobunun alyuvar içinde yaşamasını zorlaştırarak sıtmaya karşı doğal direnç sağlar. Tek genin birden çok etkisi = Pleiotropi."
+  },
+  {
+    "id": "bio_u5_dr_o08",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Genotipi 'AaBbDd' olan bir bireyde A ve B genleri bağlı, D geni bağımsızdır. Krossing-over OLMADIĞI bilindiğine göre bu birey kaç farklı gamet oluşturabilir?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "8",
+      "2",
+      "16",
+      "6"
+    ],
+    "cevap": "4",
+    "aciklama": "🧬 Bağlı Genlerde Krossing-oversiz Çözüm:\n• A ve B bağlı olduğu için krossing-over yoksa bir bütün olarak hareket eder (tek bir heterozigot gibi sayılır: 1).\n• D bağımsızdır (1 heterozigot).\nToplam bağımsız heterozigot birim sayısı = 1 + 1 = 2'dir.\nGamet çeşidi = 2² = 4'tür (ABD, AbD değil; AB/ab bağlıysa ABD, ABd, abD, abd oluşur)."
+  },
+  {
+    "id": "bio_u5_dr_o09",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Akraba evliliklerinin genetik açıdan sakıncalı olmasının ve genetik hastalık riskini artırmasının BİLİMSEL NEDENİ nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Ortak atadan gelen çekinik zararlı alellerin yan yana gelerek homozigot (hasta) olma olasılığının artması",
+      "Akrabalar arasında krossing-over olayının gerçekleşmemesi",
+      "Akraba evliliklerinde mutasyon oranının kendiliğinden artması",
+      "Baskın genlerin sayısının azalması",
+      "Kromozom sayısının 46'nın üzerine çıkması"
+    ],
+    "cevap": "Ortak atadan gelen çekinik zararlı alellerin yan yana gelerek homozigot (hasta) olma olasılığının artması",
+    "aciklama": "🧬 Akraba Evliliği Gerçeği:\nAkraba evliliği yeni bir zararlı gen üretmez veya mutasyon yapmaz. Ancak aynı soydan geldikleri için ailedeki çekinik zararlı genleri taşıma olasılıkları çok yüksektir. Evlendiklerinde bu çekinik genlerin (aa) bir araya gelme ihtimali kat kat artar."
+  },
+  {
+    "id": "bio_u5_dr_o10",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "X'e bağlı baskın kalıtılan bir hastalık (örneğin bozuk dentin hastalığı) ile ilgili olarak;\nI. Hasta bir erkeğin bütün kız çocukları KESİNLİKLE hastadır.\nII. Hasta bir kadının bütün erkek çocukları KESİNLİKLE hastadır.\nIII. Sağlıklı bir anne ve babadan hasta bir çocuk doğamaz.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I ve III",
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve III",
+    "aciklama": "⭐ X'e Bağlı Baskın Kuralı:\n• Hasta baba XᴬY'dir. Kızlarına zorunlu olarak Xᴬ verir. Hastalık baskın olduğu için kız çocukları (XᴬX_) KESİNLİKLE HASTA OLUR (I doğru).\n• Hasta kadın heterozigot (XᴬXᵃ) ise oğluna sağlam Xᵃ verebilir, dolayısıyla tüm erkekleri hasta olmak zorunda değildir (II yanlış).\n• Anne ve baba sağlıklıysa ikisi de XᵃXᵃ ve XᵃY'dir; içlerinde hastalık geni olmadığı için çocukları hasta olamaz (III doğru)."
+  },
+  {
+    "id": "bio_u5_dr_o11",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Kan grubu testinde bir bireyin kan damlalarına Anti-A, Anti-B ve Anti-D eklendiğinde hiçbirinde çökelme GÖRÜLMEMİŞTİR.\nBu bireyin kan grubu ve plazmasında bulunan antikorlar hangisinde DOĞRU verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "0 Rh(-); plazmasında Anti-A ve Anti-B antikorları bulunur.",
+      "AB Rh(+); plazmasında antikor bulunmaz.",
+      "0 Rh(+); plazmasında sadece Anti-D bulunur.",
+      "A Rh(-); plazmasında Anti-B bulunur.",
+      "B Rh(-); plazmasında Anti-A bulunur."
+    ],
+    "cevap": "0 Rh(-); plazmasında Anti-A ve Anti-B antikorları bulunur.",
+    "aciklama": "🧬 Çökelme Analizi:\n• Hiçbirinde çökelme yoksa: A antijeni yok, B antijeni yok (0 grubu), Rh antijeni yok (Rh-).\n• Kan grubu 0 Rh(-)'dir.\n0 grubunun plazmasında hem Anti-A hem Anti-B antikorları doğal olarak hazır bulunur."
+  },
+  {
+    "id": "bio_u5_dr_o12",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Heterozigot kahverengi gözlü (Aa) ve ayrık kulak memeli (Bb) iki bireyin evliliğinden 'mavi gözlü ve yapışık kulak memeli' bir çocuğun doğma olasılığı kaçtır? (Genler bağımsızdır; mavi göz ve yapışık kulak çekiniktir.)",
+    "gorsel": null,
+    "siklar": [
+      "1/16",
+      "3/16",
+      "9/16",
+      "1/8",
+      "1/4"
+    ],
+    "cevap": "1/16",
+    "aciklama": "🧬 Çaprazlama:\n• Aa x Aa -> aa (mavi göz) = 1/4\n• Bb x Bb -> bb (yapışık kulak) = 1/4\nİkisinin birlikte gerçekleşme olasılığı: (1/4) x (1/4) = 1/16'dır."
+  },
+  {
+    "id": "bio_u5_dr_o13",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Bir ailede anne 0 Rh(+), baba ise AB Rh(+) kan grubundadır. Bu ailenin doğacak çocuklarının sahip olabileceği kan grubu FENOTİPİ ÇEŞİT SAYISI kaçtır? (Her iki ebeveyn de Rh faktörü bakımından heterozigottur.)",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "2",
+      "6",
+      "8",
+      "3"
+    ],
+    "cevap": "4",
+    "aciklama": "🧬 Adım Adım Fenotip Çeşidi:\n1) AB0 sistemi: 00 x AB -> Çocuklar A veya B grubu olabilir (2 çeşit fenotip).\n2) Rh sistemi: Rr x Rr -> Çocuklar Rh(+) veya Rh(-) olabilir (2 çeşit fenotip).\nToplam fenotip çeşidi = 2 x 2 = 4 çeşit (A Rh+, A Rh-, B Rh+, B Rh-)."
+  },
+  {
+    "id": "bio_u5_dr_o14",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Kontrol çaprazlaması sonucunda 1:1 fenotipik ayrışım oranı elde ediliyorsa çaprazlanan ebeveynlerin genotipleri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Aa x aa",
+      "AA x aa",
+      "Aa x Aa",
+      "aa x aa",
+      "AA x Aa"
+    ],
+    "cevap": "Aa x aa",
+    "aciklama": "🧬 Kontrol Çaprazlaması Çözümü:\nBaskın fenotipli ata birey 'Aa' ise, kontrol çaprazlamasında (aa ile):\nAa x aa -> 1/2 Aa (baskın), 1/2 aa (çekinik) oluşur. Fenotip oranı 1:1'dir."
+  },
+  {
+    "id": "bio_u5_palme_o01",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Soyağacında otozomal çekinik kalıtılan bir özelliği gösteren bireyler koyu renkle taranmıştır. Sağlıklı görünen bir anne ve babanın koyu renkli bir kız çocukları dünyaya gelmiştir.\nBuna göre anne ve babanın genotipleri ile ilgili hangisi KESİNLİKLE DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Anne ve baba bu karakter bakımından kesinlikle heterozigottur (Aa x Aa).",
+      "Baba homozigot baskındır (AA).",
+      "Anne homozigot çekiniktir (aa).",
+      "Özellik sadece babadan aktarılmıştır.",
+      "Sonraki çocukların hepsi kesinlikle hasta olacaktır."
+    ],
+    "cevap": "Anne ve baba bu karakter bakımından kesinlikle heterozigottur (Aa x Aa).",
+    "aciklama": "🧬 Soyağacı Mantığı:\nKız çocuğu 'aa' olduğuna göre genin birini anneden, birini babadan almıştır. Anne ve baba hasta olmadığına (sağlıklı göründüğüne) göre içlerinde büyük 'A' geni de vardır. Bu yüzden her ikisi de KESİNLİKLE heterozigottur (Aa)."
+  },
+  {
+    "id": "bio_u5_palme_o02",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Y kromozomunun homolog olmayan bölgesinde taşınan bir gen ile ilgili olarak soyağacında;\nI. Hasta babanın tüm erkek çocukları hastadır.\nII. Hastalık nesil atlamadan babadan oğula aktarılır.\nIII. Dişi bireyler bu hastalığın taşıyıcısı olabilir.\nyargılarından hangileri YANLIŞTIR?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız III",
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III"
+    ],
+    "cevap": "Yalnız III",
+    "aciklama": "⭐ Y Kromozomu Tuzağı:\nKadınlarda Y kromozomu HİÇ OLMADIĞI için kadınlar bu hastalık genini ne taşır ne de taşıyıcısı olabilir! Dolayısıyla III kesinlikle yanlıştır. I ve II ise Y'ye bağlı kalıtımın altın kurallarıdır."
+  },
+  {
+    "id": "bio_u5_palme_o03",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "A kan grubuna sahip bir kadın ile B kan grubuna sahip bir erkeğin evliliğinden 0 kan grubuna sahip bir çocuk dünyaya gelebiliyorsa, bu ailenin doğabilecek çocuklarında toplam kaç farklı GENOTİP oluşabilir?",
+    "gorsel": null,
+    "siklar": [
+      "4 (AB, A0, B0, 00)",
+      "3 (AA, BB, 00)",
+      "2 (AB, 00)",
+      "6 (AA, A0, BB, B0, AB, 00)",
+      "1 (AB)"
+    ],
+    "cevap": "4 (AB, A0, B0, 00)",
+    "aciklama": "🧬 Genotip Çözümü:\n00 çocuk doğabildiğine göre ebeveynler A0 ve B0'dır.\nA0 x B0 çaprazlandığında oluşabilecek genotipler:\n1) AB\n2) A0\n3) B0\n4) 00\nTam 4 farklı genotip meydana gelebilir."
+  },
+  {
+    "id": "bio_u5_palme_o04",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Renk körü bir kadın (XʳXʳ) ile normal görüşlü bir erkeğin (XᴿY) evliliğinden doğacak erkek ve kız çocuklarının fenotipleri hangisinde DOĞRU verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "Erkek çocukların hepsi renk körü, kız çocukların hepsi taşıyıcı (sağlıklı görüşlü) olur.",
+      "Kız çocukların hepsi renk körü, erkeklerin hepsi sağlıklı olur.",
+      "Tüm çocuklar kesinlikle renk körü olur.",
+      "Tüm çocuklar kesinlikle sağlıklı olur.",
+      "Erkeklerin yarısı sağlıklı, yarısı renk körü olur."
+    ],
+    "cevap": "Erkek çocukların hepsi renk körü, kız çocukların hepsi taşıyıcı (sağlıklı görüşlü) olur.",
+    "aciklama": "⭐ Çaprazlama Mantığı:\n• Erkek çocuklar: X kromozomunu kesinlikle anneden alır. Anne XʳXʳ olduğuna göre erkek çocukların hepsi XʳY (renk körü) olur!\n• Kız çocuklar: Babadan sağlam Xᴿ, anneden Xʳ alır; hepsi taşıyıcı (XᴿXʳ) yani sağlam görüşlü olur."
+  },
+  {
+    "id": "bio_u5_palme_o05",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Mendel'in 'Bağımsız Açılım İlkesi' aşağıdaki durumların hangisinde GEÇERLİLİĞİNİ YİTİRİR?",
+    "gorsel": null,
+    "siklar": [
+      "Genlerin aynı kromozom üzerinde birbirine bağlı olması durumunda (Bağlı Genler)",
+      "Genlerin farklı kromozomlar üzerinde yer alması durumunda",
+      "Canlının diploit olması durumunda",
+      "Homozigot arı döl çaprazlamalarında",
+      "Monohibrit çaprazlamalarda"
+    ],
+    "cevap": "Genlerin aynı kromozom üzerinde birbirine bağlı olması durumunda (Bağlı Genler)",
+    "aciklama": "🧬 Mendel'in İstisnası:\nBağımsız açılım ilkesi genlerin gametlere birbirinden bağımsız dağıldığını söyler. Ancak genler aynı kromozom üzerindeyse (bağlı genler), mayozda birbirinden bağımsız değil birlikte hareket ederler. Bu durum bağımsız açılımı bozar."
+  },
+  {
+    "id": "bio_u5_palme_o06",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Tavşanlarda kürk rengi 4 farklı alel genle kalıtılır:\nC (Koyu gri) > cᶜʰ (Şinşila) > cʰ (Himalaya) > c (Albino)\nBuna göre 'Himalaya' fenotipli bir tavşanın genotipi aşağıdakilerden hangisi OLABİLİR?",
+    "gorsel": null,
+    "siklar": [
+      "cʰcʰ veya cʰc",
+      "CC veya Cc",
+      "cᶜʰcʰ",
+      "cc",
+      "Ccʰ"
+    ],
+    "cevap": "cʰcʰ veya cʰc",
+    "aciklama": "🧬 Çok Alellilikte Fenotip Belirleme:\nHimalaya fenotipi olması için cʰ geninin baskın olması gerekir. Kendisinden üstün olan C ve cᶜʰ genleri bulunmamalıdır. Dolayısıyla ya homozigot cʰcʰ ya da albino genine baskın cʰc genotipine sahip olabilir."
+  },
+  {
+    "id": "bio_u5_palme_o07",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Sağlıklı bir ailenin soyağacı incelendiğinde sadece erkek çocuklarda ortaya çıkan ve kız çocuklarında hiç görülmeyen X'e bağlı çekinik bir hastalık için;\nI. Anne bu hastalık geni bakımından taşıyıcıdır.\nII. Baba bu hastalık genini taşımaz.\nIII. Doğacak kız çocuklarının hasta olma ihtimali %0'dır.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız II"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Soyağacı Analizi:\n• Erkek çocuk hasta olduğuna göre (XʳY), Xʳ genini sağlam görünen anneden almıştır; anne taşıyıcıdır (XᴿXʳ) (I doğru).\n• Baba sağlam olduğuna göre XᴿY'dir, hastalık geni taşımaz (II doğru).\n• Kız çocukları babadan sağlam Xᴿ alacağı için asla hasta olamazlar, hasta olma ihtimalleri %0'dır (III doğru)."
+  },
+  {
+    "id": "bio_u5_palme_o08",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Genotipi 'AaBbCc' olan bir canlıda tüm genler bağımsızdır. Bu canlının kendileştirilmesi (AaBbCc x AaBbCc) sonucunda genotip çeşidi sayısı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "27",
+      "8",
+      "64",
+      "18",
+      "9"
+    ],
+    "cevap": "27",
+    "aciklama": "🧬 Genotip Çeşidi Formülü:\nHeterozigot bir karakter kendileştirildiğinde (Aa x Aa) 3 çeşit genotip oluşur (AA, Aa, aa).\n3 bağımsız heterozigot karakter için:\nGenotip çeşidi = 3ⁿ = 3³ = 27 çeşittir."
+  },
+  {
+    "id": "bio_u5_palme_o09",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Bir insanın alyuvar zarında 'B antijeni' ve 'Rh antijeni' bulunduğu bilinmektedir.\nBu bireyin kan plazmasında hangi antikorların bulunması BEKLENİR?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnızca Anti-A",
+      "Yalnızca Anti-B",
+      "Anti-A ve Anti-D",
+      "Yalnızca Anti-D",
+      "Hiçbir antikor bulunmaz"
+    ],
+    "cevap": "Yalnızca Anti-A",
+    "aciklama": "🧬 Antijen - Antikor Kuralı:\nKişi kendi antijenine karşı antikor üretmez (yoksa kendi kanını çökeltir!).\n• B antijeni var -> Anti-B ÜRETMEZ, Anti-A üretir.\n• Rh antijeni var -> Anti-D ÜRETMEZ.\nDolayısıyla plazmasında sadece Anti-A antikoru bulunur."
+  },
+  {
+    "id": "bio_u5_palme_o10",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Heterozigot A kan grubundaki bir anne (A0) ile AB kan grubundaki bir babanın çocuklarında hangi kan grubu genotipleri OLUŞAMAZ?",
+    "gorsel": null,
+    "siklar": [
+      "BB ve 00",
+      "AA ve AB",
+      "A0 ve B0",
+      "Yalnızca AB",
+      "Yalnızca AA"
+    ],
+    "cevap": "BB ve 00",
+    "aciklama": "🧬 Çaprazlama:\nA0 x AB çaprazlandığında:\n• AA, AB, A0, B0 oluşur.\nAnne 'B' geni taşımadığı için 'BB' oluşamaz. Baba '0' geni taşımadığı için '00' da oluşamaz. Dolayısıyla BB ve 00 oluşamaz."
+  },
+  {
+    "id": "bio_u5_palme_o11",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Hemofili hastası bir erkeğin (XʰY) doğacak çocuklarına hemofili genini aktarma durumu ile ilgili hangisi KESİNLİKLE DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "Hastalık genini bütün kız çocuklarına aktarır, erkek çocuklarına ise asla aktarmaz.",
+      "Hastalık genini sadece erkek çocuklarına aktarır.",
+      "Hastalık genini hiçbir çocuğuna aktaramaz.",
+      "Bütün çocukları kesinlikle hemofili hastası olur.",
+      "Kız çocukları kesinlikle hemofili hastası olur."
+    ],
+    "cevap": "Hastalık genini bütün kız çocuklarına aktarır, erkek çocuklarına ise asla aktarmaz.",
+    "aciklama": "⭐ Babadan Çocuklara Gen Aktarımı:\nBaba kız çocuklarına X kromozomunu verir; babanın tek X'i hasta (Xʰ) olduğuna göre tüm kızlarına zorunlu olarak Xʰ aktarır. Erkek çocuklarına ise Y kromozomunu verir; bu nedenle hemofili genini oğullarına ASLA veremez."
+  },
+  {
+    "id": "bio_u5_palme_o12",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Genotipi 'MmNnRr' olan bir canlının kendileştirilmesi sonucu 'M N R' fenotipli bir bireyin oluşma olasılığı kaçtır? (Genler bağımsızdır.)",
+    "gorsel": null,
+    "siklar": [
+      "27/64",
+      "9/64",
+      "1/64",
+      "3/64",
+      "9/16"
+    ],
+    "cevap": "27/64",
+    "aciklama": "🧬 Her Karakterin Baskın Fenotip İhtimali:\n• Mm x Mm -> M fenotipi = 3/4\n• Nn x Nn -> N fenotipi = 3/4\n• Rr x Rr -> R fenotipi = 3/4\nBirlikte olma olasılığı: (3/4) x (3/4) x (3/4) = 27/64'tür."
+  },
+  {
+    "id": "bio_u5_palme_o13",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Bir populasyonda otozomal çekinik bir hastalığın görülme sıklığının erkeklerde ve dişilerde BİRBİRİNE EŞİT olmasının temel sebebi nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Genin cinsiyet kromozomları (X ve Y) yerine vücut kromozomları (otozomlar) üzerinde taşınması",
+      "Dişilerin iki X kromozomu taşıması",
+      "Erkeklerin spermlerinde otozom bulunmaması",
+      "Hastalık geninin mutasyonla silinmesi",
+      "Akraba evliliklerinin yasaklanması"
+    ],
+    "cevap": "Genin cinsiyet kromozomları (X ve Y) yerine vücut kromozomları (otozomlar) üzerinde taşınması",
+    "aciklama": "🧬 Otozom Kuralı:\nOtozomlar hem erkeklerde hem kadınlarda çifter çifter (44 adet) bulunur. Cinsiyetle hiçbir ilgileri yoktur. Bu nedenle otozomal genlerin erkeklerde ve kadınlarda görülme olasılığı tamamen eşittir."
+  },
+  {
+    "id": "bio_u5_palme_o14",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki soyağacı özelliklerinden hangisi bir hastalığın 'X kromozomuna bağlı çekinik' kalıtıldığı hipotezini KESİN OLARAK ÇÜRÜTÜR?",
+    "gorsel": null,
+    "siklar": [
+      "Hasta bir annenin sağlıklı bir erkek çocuğunun olması",
+      "Hasta bir babanın taşıyıcı kız çocuğunun olması",
+      "Sağlıklı bir annenin hasta erkek çocuğunun olması",
+      "Hasta bir erkeğin hasta kız çocuğunun olması",
+      "Taşıyıcı bir annenin sağlıklı erkek çocuğunun olması"
+    ],
+    "cevap": "Hasta bir annenin sağlıklı bir erkek çocuğunun olması",
+    "aciklama": "⭐ ÖSYM'nin En Kesin Çürütme Kuralı:\nHasta bir anne XʳXʳ'dir. Erkek çocuk X kromozomunu KESİNLİKLE annesinden alır! Annenin verebileceği tek X geni 'Xʳ' olduğuna göre hasta annenin bütün erkek çocukları İSTİSNASIZ HASTA (XʳY) olmak zorundadır. Eğer sağlıklı bir erkek çocuk varsa bu hipotez anında çöker!"
+  },
+  {
+    "id": "bio_u5_dr_z01",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "Genotipi 'AaBb' olan bir canlıda A ve B genleri bağlıdır. Bu canlının üreme ana hücrelerinde krossing-over gerçekleşme oranı %20 olduğuna göre, bu bireyin 'a b' genotipine sahip bir gamet oluşturma olasılığı yüzde kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "%40",
+      "%10",
+      "%20",
+      "%5",
+      "%50"
+    ],
+    "cevap": "%40",
+    "aciklama": "🧬 Krossing-over Yüzdesi Hesabı:\n• Krossing-over oranı = %20'dir. Bu oran krossing-over sonucu oluşacak rekombinant gametlerin (Ab ve aB) toplamıdır. Her biri %20 / 2 = %10'dur.\n• Krossing-over olmayan ana (bağlı) gametlerin (AB ve ab) toplam oranı ise %100 - %20 = %80'dir.\n• Bu %80 iki ana gamete eşit paylaştırılır: AB = %40, ab = %40.\nDolayısıyla 'ab' gametinin oluşma olasılığı %40'tır."
+  },
+  {
+    "id": "bio_u5_dr_z02",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "Sağlıklı bir ailede otozomal çekinik bir hastalık görülmemektedir; ancak anne ve babanın her ikisinin de heterozigot taşıyıcı (Aa) olduğu bilinmektedir.\nBu ailenin sağlıklı doğan bir çocuklarının 'heterozigot taşıyıcı (Aa)' olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "2/3",
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "cevap": "2/3",
+    "aciklama": "⭐ ÖSYM'nin En Büyük Matematik Tuzağı:\nAa x Aa çaprazlandığında doğabilecek bireyler: AA, Aa, Aa, aa'dır.\nAncak soruda çocuğun SAĞLIKLI DOĞDUĞU belirtilmiştir! Yani çocuk 'aa' DEĞİLDİR; 'aa' ihtimali elenir. Kalan 3 sağlıklı genotip (AA, Aa, Aa) içerisinden heterozigot olanlar (Aa, Aa) 2 tanedir.\nDolayısıyla olasılık 1/2 değil, 2/3'tür!"
+  },
+  {
+    "id": "bio_u5_dr_z03",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "Modern tıpta acil durumlar haricinde '0 grubu genel verici, AB grubu genel alıcı' kuralının terk edilerek HERKESİN KENDİ KAN GRUBUNDAN KAN ALMASI ilkesinin benimsenmesinin TEMEL NEDENİ nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Vericinin plazmasında bulunan doğal antikorların (örneğin 0 grubundaki Anti-A ve Anti-B), alıcının alyuvarlarındaki antijenlerle reaksiyona girerek çökelme (aglütinasyon) riski yaratması",
+      "0 grubu bireylerin kanında hiç antikor bulunmaması",
+      "AB grubu bireylerin alyuvarlarında antijen bulunmaması",
+      "Rh antijenlerinin kan naklinde hiçbir etkisinin olmaması",
+      "Farklı gruplar arasında kan naklinin DNA mutasyonlarına yol açması"
+    ],
+    "cevap": "Vericinin plazmasında bulunan doğal antikorların (örneğin 0 grubundaki Anti-A ve Anti-B), alıcının alyuvarlarındaki antijenlerle reaksiyona girerek çökelme (aglütinasyon) riski yaratması",
+    "aciklama": "🧬 Kan Naklinin İnce Noktası:\n0 grubunun alyuvarında antijen yoktur; ancak plazmasında bolca Anti-A ve Anti-B antikorları vardır. 0 grubu kanı A grubu bir hastaya yüksek miktarda verirseniz, verilen kanın plazmasındaki Anti-A antikorları hastanın kendi A alyuvarlarını parçalamaya başlar! Bu yüzden ideal olan herkesin kendi grubundan kan almasıdır."
+  },
+  {
+    "id": "bio_u5_dr_z04",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "İnsanlarda eşey kromozomlarının (X ve Y) yapısı incelendiğinde;\nI. X ve Y'nin homolog bölgesinde taşınan bir özellik hem dişi hem erkeklerde görülebilir ve otozomal genler gibi kalıtılır.\nII. X'in homolog olmayan bölgesinde taşınan çekinik bir özellik erkeklerde tek alelle fenotipte ortaya çıkar.\nIII. Y'nin homolog olmayan bölgesindeki genlerin aleli dişilerde bulunmaz.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız II"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Gonozomların Anatomisi:\n• Homolog bölge: Hem X'te hem Y'de karşılığı olan bölgedir; tıpkı otozomlar gibi çift genle kalıtılır (I doğru).\n• X'in homolog olmayan bölgesi: Y'de karşılığı yoktur (renk körlüğü, hemofili); erkekte tek X olduğu için tek alel hastalığa yeter (II doğru).\n• Y'nin homolog olmayan bölgesi: Sadece erkekte vardır, kadında karşılığı yoktur (III doğru)."
+  },
+  {
+    "id": "bio_u5_dr_z05",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "Kırmızı-yeşil renk körü bir dedenin (annenin babası) bu hastalık genini erkek torununa aktarma mekanizması aşağıdakilerden hangisinde EKSİKSİZ ve DOĞRU açıklanmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Dede Xʳ kromozomunu kızına aktarır (kız taşıyıcı olur); kızı da bu Xʳ kromozomunu erkek oğluna aktararak torunun renk körü olmasını sağlar.",
+      "Dede Y kromozomunu doğrudan torununa aktarır.",
+      "Dede Xʳ kromozomunu damadına aktarır, damat da oğluna verir.",
+      "Dede bu geni sadece kız torunlarına aktarabilir, erkek torununa geçemez.",
+      "Dede geni otozomlar üzerinden aktarır."
+    ],
+    "cevap": "Dede Xʳ kromozomunu kızına aktarır (kız taşıyıcı olur); kızı da bu Xʳ kromozomunu erkek oğluna aktararak torunun renk körü olmasını sağlar.",
+    "aciklama": "⭐ Nesiller Arası Çapraz Geçiş (Kriz-Kros Kalıtım):\nDede (XʳY) kızına zorunlu olarak Xʳ verir. Kızı sağlam bir erkekle evlense bile taşıyıcıdır (XᴿXʳ). Anne doğacak erkek çocuğuna bu Xʳ kromozomunu verdiğinde (1/2 ihtimalle), torun XʳY olarak dedesi gibi renk körü olur. X'e bağlı çekinik genler dededen toruna kızı aracılığıyla çapraz geçer."
+  },
+  {
+    "id": "bio_u5_dr_z06",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "Sarı kürk rengine sahip fareler birbirleriyle çiftleştirildiğinde her seferinde 2/3 sarı kıllı, 1/3 siyah kıllı yavrular elde edilmektedir. Homozigot sarı kıllı farelerin ise embriyonik gelişim sırasında öldüğü (letal gen) saptanmıştır.\nBuna göre iki sarı kıllı farenin çiftleşmesinden doğan CANLI YAVRULARIN genotip ayrışım oranı nedir? (Sarı kıl aleli: Y, Siyah kıl aleli: y)",
+    "gorsel": null,
+    "siklar": [
+      "2 Yy : 1 yy",
+      "1 YY : 2 Yy : 1 yy",
+      "3 Y_ : 1 yy",
+      "1 YY : 1 Yy",
+      "1 Yy : 1 yy"
+    ],
+    "cevap": "2 Yy : 1 yy",
+    "aciklama": "🧬 Letal (Öldürücü) Gen Mantığı:\nSarı fareler heterozigottur (Yy x Yy). Çaprazlandığında:\n• YY (Homozigot sarı) -> Embriyo iken ÖLÜR!\n• 2 Yy (Heterozigot sarı) -> Yaşar (2 pay)\n• 1 yy (Homozigot siyah) -> Yaşar (1 pay)\nCanlı doğan fareler arasında oran klasik 1:2:1 yerine '2 Yy : 1 yy' şeklinde gerçekleşir."
+  },
+  {
+    "id": "bio_u5_dr_z07",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "Mayoz bölünme sırasında gamet oluşurken gonozomların ayrılmaması sonucunda '22 + XX' kromozomlu bir yumurta ile '22 + Y' kromozomlu normal bir spermin döllenmesiyle oluşan bireyin karyotipi ve genetik sendromu hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "44 + XXY (Klinefelter Sendromu)",
+      "44 + X0 (Turner Sendromu)",
+      "45 + XY (Down Sendromu)",
+      "44 + XXX (Süper Dişi)",
+      "44 + XYY (Süper Erkek)"
+    ],
+    "cevap": "44 + XXY (Klinefelter Sendromu)",
+    "aciklama": "🧬 Gonozomal Ayrılmama Analizi:\n(22 + XX) yumurta + (22 + Y) sperm = 44 + XXY (Toplam 47 kromozom).\nY kromozomu bulunduğu için birey erkektir; ancak fazladan bir X kromozomu taşıdığı için kısırlık ve dişi benzeri göğüs gelişimi görülür. Bu genetik duruma 'Klinefelter Sendromu' denir."
+  },
+  {
+    "id": "bio_u5_dr_z08",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "Genotipleri 'Aa Bb Cc Dd' x 'aa Bb cc Dd' olan iki bireyin çaprazlanması sonucunda 'aa bb cc dd' genotipine sahip bir yavrunun oluşma olasılığı kaçtır? (Genler bağımsızdır.)",
+    "gorsel": null,
+    "siklar": [
+      "1/64",
+      "1/32",
+      "1/128",
+      "1/16",
+      "1/256"
+    ],
+    "cevap": "1/64",
+    "aciklama": "🧬 Adım Adım Genotip Çarpımı:\n• Aa x aa -> 'aa' gelme ihtimali = 1/2\n• Bb x Bb -> 'bb' gelme ihtimali = 1/4\n• Cc x cc -> 'cc' gelme ihtimali = 1/2\n• Dd x Dd -> 'dd' gelme ihtimali = 1/4\nToplam olasılık: (1/2) x (1/4) x (1/2) x (1/4) = 1/64'tür."
+  },
+  {
+    "id": "bio_u5_dr_z09",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "A Rh(+) kan grubuna sahip bir kadın ile B Rh(+) kan grubuna sahip bir erkeğin ilk çocukları '0 Rh(-)' kan grubunda olmuştur.\nBu ailenin ikinci çocuklarının 'A Rh(+)' kan grubunda bir KIZ çocuğu olma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "3/32",
+      "3/16",
+      "1/16",
+      "3/8",
+      "1/32"
+    ],
+    "cevap": "3/32",
+    "aciklama": "🧬 Adım Adım Çoklu Olasılık:\nİlk çocuk 00 rr olduğuna göre ebeveynler A0 Rr x B0 Rr'dir.\n1) A grubu olma olasılığı: A0 x B0 -> A grubu (A0) = 1/4.\n2) Rh(+) olma olasılığı: Rr x Rr -> Rh(+) = 3/4.\n3) Kız çocuğu olma olasılığı = 1/2.\nTümünün birlikte olma olasılığı: (1/4) x (3/4) x (1/2) = 3/32'dir!"
+  },
+  {
+    "id": "bio_u5_dr_z10",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "Bir canlının üreme ana hücresinde 'K' ve 'L' genleri bağlıdır. Bu canlıda krossing-overli gametlerin oranı %12 olarak belirlenmiştir.\nBuna göre bu iki gen arasındaki genetik harita mesafesi kaç sentimorgan (cM veya rekombinasyon birimi) olarak kabul edilir?",
+    "gorsel": null,
+    "siklar": [
+      "12 cM",
+      "6 cM",
+      "24 cM",
+      "88 cM",
+      "50 cM"
+    ],
+    "cevap": "12 cM",
+    "aciklama": "🧬 Gen Haritası Kuralı (Morgan Birimi):\nİki gen arasındaki rekombinasyon (krossing-over) yüzdesi doğrudan o iki gen arasındaki harita mesafesine (sentimorgan) eşittir!\n%12 rekombinasyon = 12 cM (sentimorgan) uzaklık demektir."
+  },
+  {
+    "id": "bio_u5_dr_z11",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "Tek yumurta ikizi olan iki kız kardeş ile çift yumurta ikizi olan iki kız kardeş karşılaştırıldığında;\nI. Tek yumurta ikizlerinin kan grupları ve göz renkleri KESİNLİKLE aynıdır.\nII. Çift yumurta ikizlerinin kan grupları farklı olabilir.\nIII. Tek yumurta ikizlerinin parmak izleri birbiriyle tamamen aynıdır.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "⭐ ÖSYM'nin En Meşhur İkiz Tuzağı:\n• Tek yumurta ikizleri tek bir zigotun mitozla ikiye ayrılmasıyla oluştuğu için genetik yapıları (kan grubu, DNA, göz rengi) %100 AYNIDIR (I doğru).\n• Çift yumurta ikizleri iki farklı yumurta ve iki farklı spermden oluştuğu için normal kardeş gibidir; kan grupları farklı olabilir (II doğru).\n• PARMAK İZİ ise rahim içindeki sıvı hareketleri ve temas gibi çevresel etkenlerle şekillenir; bu yüzden tek yumurta ikizlerinin dahi parmak izleri BİRBİRİNDEN FARKLIDIR! (III yanlıştır)."
+  },
+  {
+    "id": "bio_u5_palme_z01",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "Bir populasyonda belirli bir karakter için 5 farklı alel gen (A1, A2, A3, A4, A5) bulunmaktadır. Bu aleller arasında A1 = A2 > A3 = A4 > A5 şeklinde bir baskınlık ilişkisi olduğuna göre, bu populasyonda kaç farklı FENOTİP çeşidi görülebilir?",
+    "gorsel": null,
+    "siklar": [
+      "7",
+      "5",
+      "15",
+      "10",
+      "8"
+    ],
+    "cevap": "7",
+    "aciklama": "🧬 İleri Düzey Fenotip Sayısı Hesabı:\nFenotip çeşidi = Alel sayısı + Eş baskınlık sayısı\n• Alel sayısı = 5 (A1, A2, A3, A4, A5)\n• Eş baskınlıklar:\n1) A1 = A2 (A1A2 fenotipi) -> +1\n2) A3 = A4 (A3A4 fenotipi) -> +1\nToplam fenotip çeşidi = 5 + 1 + 1 = 7 çeşittir."
+  },
+  {
+    "id": "bio_u5_palme_z02",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "Bir hayvan hücresinde 2n = 4 kromozomlu bir bireyin genotipi 'Ab / aB' şeklindedir (A ile b aynı kromozomda, a ile B aynı kromozomda bağlıdır).\nKrossing-over gerçekleştiğinde oluşabilecek rekombinant (yeni kombinasyonlu) gametler aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "AB ve ab",
+      "Ab ve aB",
+      "Yalnızca AB",
+      "Yalnızca ab",
+      "Ab ve ab"
+    ],
+    "cevap": "AB ve ab",
+    "aciklama": "🧬 Parental vs Rekombinant Gamet:\n• Ana (parental) bağlı genler: Ab ve aB'dir. Krossing-over olmazsa sadece bunlar oluşur.\n• Krossing-over olduğunda kromatitler arasında parça değişir ve yeni kombinasyonlar olan 'AB' ve 'ab' (rekombinant) gametleri meydana gelir."
+  },
+  {
+    "id": "bio_u5_palme_z03",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "Mayoz bölünme sırasında gerçekleşen gonozomal ayrılmama sonucu '22 + 0' kromozomlu anormal bir yumurta ile '22 + X' kromozomlu normal bir sperm döllendiğinde oluşan bireyin kromozom formülü ve özellikleri hangisinde DOĞRU verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "44 + X0; Turner Sendromlu, kısır ve kısa boylu dişi birey",
+      "44 + XXY; Klinefelter Sendromlu erkek birey",
+      "44 + Y0; Yaşayabilen sağlıklı erkek birey",
+      "45 + XX; Down Sendromlu dişi birey",
+      "44 + XXX; Süper dişi birey"
+    ],
+    "cevap": "44 + X0; Turner Sendromlu, kısır ve kısa boylu dişi birey",
+    "aciklama": "🧬 Turner Sendromu Karyotipi:\n(22 + 0) yumurta + (22 + X) sperm = 44 + X0 (Toplam 45 kromozom).\nY kromozomu olmadığı için birey dişidir. Tek bir X kromozomu taşıdığı için üreme organları ve ikincil eşey özellikleri gelişmez, boynu yelelidir ve kısırdır. Bu tabloya 'Turner Sendromu' denir."
+  },
+  {
+    "id": "bio_u5_palme_z04",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "Heterozigot kıvırcık saçlı ve heterozigot kahverengi gözlü iki bireyin evliliğinden doğacak İKİ ÇOCUĞUN DA 'düz saçlı ve mavi gözlü' olma olasılığı kaçtır? (Kıvırcık saç ve kahverengi göz baskındır; genler bağımsızdır.)",
+    "gorsel": null,
+    "siklar": [
+      "1/256",
+      "1/16",
+      "1/64",
+      "1/32",
+      "1/128"
+    ],
+    "cevap": "1/256",
+    "aciklama": "🧬 İki Bağımsız Doğum Olasılığı:\nBir çocuğun düz saçlı (aa) ve mavi gözlü (bb) olma olasılığı:\n(1/4) x (1/4) = 1/16'dır.\nİki çocuğun DA art arda bu özellikte doğma olasılığı:\n(1/16) x (1/16) = 1/256'dır!"
+  },
+  {
+    "id": "bio_u5_palme_z05",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "Bir canlı türünde A, B, C genleri aynı kromozom üzerindedir. Yapılan genetik analizlerde krossing-over yüzdeleri:\n- A ile B arasında: %15\n- B ile C arasında: %5\n- A ile C arasında: %20\nolarak ölçülmüştür. Buna göre bu genlerin kromozom üzerindeki diziliş sırası aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A - B - C",
+      "B - A - C",
+      "A - C - B",
+      "C - A - B",
+      "B - C - A"
+    ],
+    "cevap": "A - B - C",
+    "aciklama": "🧬 Gen Sıralama Mantığı:\nEn büyük mesafe uç noktaları belirler: A ile C arası en uzaktır (%20). O halde A ve C iki uçtadır.\nB geni A'ya 15 birim, C'ye 5 birim uzaklıktadır (15 + 5 = 20).\nDolayısıyla B geni A ile C'nin tam arasındadır: A - B - C."
+  },
+  {
+    "id": "bio_u5_palme_z06",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "Bir insanın kan örneği üzerinde yapılan testlerde şu sonuçlar alınmıştır:\n- Kan plazması B grubu alyuvarları ÇÖKELTMEMEKTE,\n- Kan plazması A grubu alyuvarları ÇÖKELTMEKTEDİR.\nBuna göre bu kişinin kan grubu aşağıdakilerden hangisi OLABİLİR?",
+    "gorsel": null,
+    "siklar": [
+      "B grubu veya AB grubu",
+      "Yalnızca A grubu",
+      "0 grubu veya A grubu",
+      "Yalnızca 0 grubu",
+      "Yalnızca B grubu"
+    ],
+    "cevap": "B grubu veya AB grubu",
+    "aciklama": "🧬 Plazma Antikor Analizi:\n• Plazması A alyuvarını çökelttiğine göre plazmasında Anti-A antikoru vardır (veya Anti-B yoktur).\n• B alyuvarını çökeltmediğine göre plazmasında Anti-B antikoru KESİNLİKLE YOKTUR!\nPlazmasında Anti-B antikoru olmayan gruplar: B grubu (sadece Anti-A taşır) veya AB grubu (hiç antikor taşımaz). Dolayısıyla kişi B veya AB grubu olabilir."
+  },
+  {
+    "id": "bio_u5_palme_z07",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "X ve Y kromozomlarının homolog bölgesinde taşınan çekinik bir hastalık ile ilgili olarak;\nI. Dişi bireylerde homozigot çekinik (XᵃXᵃ) olduğunda hastalık ortaya çıkar.\nII. Erkek bireylerde sadece XᵃYᵃ genotipinde hastalık ortaya çıkar.\nIII. Hasta bir babanın doğacak erkek çocukları bu hastalık bakımından kesinlikle taşıyıcı veya hasta olur.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız II"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Homolog Bölge Kalıtımı:\nX ve Y'nin homolog bölgesinde genler hem X'te hem Y'de çiftler halindedir (tıpkı otozomlar gibi).\n• Dişide: XᵃXᵃ olursa hasta olur (I doğru).\n• Erkekte: Çekinik olduğu için hem X hem Y'de çekinik olmalıdır (XᵃYᵃ) (II doğru).\n• Hasta baba (XᵃYᵃ) erkek çocuğuna Yᵃ vereceği için erkek çocuk babadan mutlaka hastalık geni alır ve en azından taşıyıcı olur (III doğru)."
+  },
+  {
+    "id": "bio_u5_palme_z08",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "Bir bitki türünde çiçek rengi karakterinde kırmızı (K) ve beyaz (B) alelleri eş baskındır (KB = Pembe). Boy uzunluğunda ise uzun boy (U) kısa boya (u) tam baskındır.\nPembe çiçekli heterozigot uzun boylu (KB Uu) iki bitkinin çaprazlanması sonucu 'pembe çiçekli ve kısa boylu' bir bitkinin oluşma olasılığı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "1/8",
+      "1/4",
+      "3/8",
+      "1/16",
+      "3/16"
+    ],
+    "cevap": "1/8",
+    "aciklama": "🧬 Adım Adım Çözüm:\n1) Çiçek rengi: KB x KB\n• KK (Kırmızı) = 1/4\n• KB (Pembe) = 2/4 = 1/2\n• BB (Beyaz) = 1/4\nPembe olma olasılığı = 1/2.\n2) Boy uzunluğu: Uu x Uu\n• Kısa boy (uu) = 1/4.\nBirlikte olma olasılığı: (1/2) x (1/4) = 1/8'dir."
+  },
+  {
+    "id": "bio_u5_palme_z09",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "Hemofili taşıyıcısı ve heterozigot kahverengi gözlü bir kadın ile sağlıklı görüşlü ve mavi gözlü bir erkeğin evliliğinden 'hemofili hastası mavi gözlü bir ERKEK' çocuğun doğma olasılığı kaçtır? (Hemofili X'e bağlı çekinik; kahverengi göz otozomal baskındır.)",
+    "gorsel": null,
+    "siklar": [
+      "1/8",
+      "1/16",
+      "1/32",
+      "1/4",
+      "3/16"
+    ],
+    "cevap": "1/8",
+    "aciklama": "🧬 Çaprazlama Çözümü:\n• Anne: XᴴXʰ Aa, Baba: XᴴY aa\n1) Hemofili hastası erkek olma olasılığı: XᴴXʰ x XᴴY çaprazlamasında olası erkek çocuklar XᴴY (sağlam erkek) ve XʰY (hasta erkek) olup 4 çocuk ihtimalinden hemofili erkek çocuk = 1/4'tür.\n2) Mavi gözlü olma olasılığı: Aa x aa -> aa (mavi göz) = 1/2.\nToplam olasılık: (1/4) x (1/2) = 1/8'dir."
+  },
+  {
+    "id": "bio_u5_palme_z10",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "Bir popülasyonda ölümcül (letal) çekinik bir genin (aa) popülasyondan tamamen yok olmamasının ve nesiller boyunca aktarılabilmesinin TEMEL BİYOLOJİK MEKANİZMASI nedir?",
+    "gorsel": null,
+    "siklar": [
+      "Heterozigot taşıyıcı (Aa) bireylerin fenotipte sağlıklı görünerek doğal seçilime elenmeden üremeye devam etmesi",
+      "Genin sürekli mutasyonla baskın gene dönüşmesi",
+      "Çekinik genin sadece Y kromozomunda bulunması",
+      "Populasyonda krossing-over olayının durması",
+      "Tüm bireylerin homozigot çekinik olması"
+    ],
+    "cevap": "Heterozigot taşıyıcı (Aa) bireylerin fenotipte sağlıklı görünerek doğal seçilime elenmeden üremeye devam etmesi",
+    "aciklama": "🧬 Evrimsel Genetik Mantığı:\nHomozigot çekinik (aa) bireyler ölse dahi, heterozigot (Aa) bireylerde çekinik alel fenotipe yansımaz ve birey tamamen sağlıklıdır. Doğal seçilim fenotipe etki ettiği için bu taşıyıcılar elenmez, yaşar, ürer ve çekinik geni sonraki nesillere taşımaya devam eder."
+  },
+  {
+    "id": "bio_u5_palme_z11",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "Zor",
+    "soru": "Otozomal bir karakter bakımından 'AaBbCc' genotipine sahip iki birey çaprazlandığında tüm karakterler bakımından ÇEKİNİK FENOTİPLİ (a b c) bir yavrunun oluşma olasılığı kaçtır? (Genler bağımsızdır.)",
+    "gorsel": null,
+    "siklar": [
+      "1/64",
+      "1/16",
+      "1/32",
+      "3/64",
+      "27/64"
+    ],
+    "cevap": "1/64",
+    "aciklama": "🧬 Çekinik Fenotip İhtimali:\n• Aa x Aa -> 'a' fenotipi (aa) = 1/4\n• Bb x Bb -> 'b' fenotipi (bb) = 1/4\n• Cc x Cc -> 'c' fenotipi (cc) = 1/4\nÜçünün birlikte çekinik fenotipte olma olasılığı: (1/4) x (1/4) x (1/4) = 1/64'tür."
+  },
+  {
+    "id": "bio_u5_dr_osym01",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir ailenin soyağacında belirli bir özelliği fenotipinde gösteren bireyler koyu renkle taranmıştır.\nBu özelliğin kalıtım modeli ile ilgili olarak;\n- Anne ve baba sağlıklı olduğu halde taralı bir kız çocuğu dünyaya gelmiştir.\nBuna göre bu özelliğin kalıtımı aşağıdakilerden hangisi ile KESİNLİKLE AÇIKLANAMAZ?",
+    "gorsel": null,
+    "siklar": [
+      "X kromozomuna bağlı çekinik",
+      "Otozomal çekinik",
+      "Otozomal eş baskın",
+      "Otozomal çok alelli",
+      "Genetik faktörler"
+    ],
+    "cevap": "X kromozomuna bağlı çekinik",
+    "aciklama": "⭐ ÖSYM'nin En Sevdiği Çürütme Şifresi:\nEğer bir özellik X'e bağlı çekinik olsaydı, hasta bir kız çocuğunun (XʳXʳ) babasının da KESİNLİKLE HASTA (XʳY) olması gerekirdi! Babanın sağlıklı (taralı değil) olduğu bir ailede hasta bir kız çocuğu doğuyorsa, bu özellik KESİNLİKLE X'E BAĞLI ÇEKİNİK OLAMAZ! (Otozomal çekinik ile açıklanır)."
+  },
+  {
+    "id": "bio_u5_dr_osym02",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir biyoloji öğretmeni sınıfta öğrencilerine şu bilgiyi veriyor:\n'Mor çiçekli bir bezelye bitkisinin homozigot (MM) mu yoksa heterozigot (Mm) mu olduğunu deneysel olarak belirlemek istiyoruz.'\nÖğrencilerin bu amacı gerçekleştirmek için önerebileceği EN DOĞRU yöntem hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Mor çiçekli bitkiyi beyaz çiçekli (homozigot çekinik, mm) bir bezelye ile çaprazlamak (Kontrol Çaprazlaması)",
+      "Mor çiçekli bitkiyi başka bir homozigot mor çiçekli (MM) bezelye ile çaprazlamak",
+      "Bitkiyi karanlık bir ortamda büyütüp çiçek renginin değişimini izlemek",
+      "Bitkinin tohumlarını mikroskop altında incelemek",
+      "Bitkiyi sarı tohumlu bir bezelye ile çaprazlamak"
+    ],
+    "cevap": "Mor çiçekli bitkiyi beyaz çiçekli (homozigot çekinik, mm) bir bezelye ile çaprazlamak (Kontrol Çaprazlaması)",
+    "aciklama": "⭐ ÖSYM Soru Kurgusu:\nBaskın fenotipli bir bireyin genotipini öğrenmenin tek yolu KONTROL ÇAPRAZLAMASIDIR. Birey çekinik homozigot (mm - beyaz çiçek) ile çaprazlanır. Eğer oluşan yavrular arasında tek bir beyaz çiçekli yavru çıkarsa mor bezelye heterozigottur (Mm); hepsi mor çıkarsa homozigottur (MM)."
+  },
+  {
+    "id": "bio_u5_dr_osym03",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Kan grupları ile ilgili olarak bir hastanede yapılan kan tahlilinde dört bireyin alyuvar ve plazma özellikleri şu şekildedir:\n- Ali: Alyuvarında hem A hem B antijeni var, plazmasında hiç antikor yok.\n- Ayşe: Alyuvarında hiç antijen yok, plazmasında hem Anti-A hem Anti-B var.\n- Mehmet: Alyuvarında sadece A antijeni var, plazmasında Anti-B var.\n- Zeynep: Alyuvarında sadece B antijeni var, plazmasında Anti-A var.\nBuna göre hangi iki bireyin evliliğinden doğacak çocuklarda DÖRT FARKLI KAN GRUBU FENOTİPİ DE (A, B, AB, 0) GÖRÜLEBİLİR?",
+    "gorsel": null,
+    "siklar": [
+      "Mehmet (heterozigot A) ile Zeynep (heterozigot B)",
+      "Ali (AB) ile Ayşe (0)",
+      "Ali (AB) ile Mehmet (A)",
+      "Ayşe (0) ile Zeynep (B)",
+      "Mehmet (A) ile Ayşe (0)"
+    ],
+    "cevap": "Mehmet (heterozigot A) ile Zeynep (heterozigot B)",
+    "aciklama": "⭐ ÖSYM'nin 4 Fenotip Kuralı:\nBir ailede hem A, hem B, hem AB, hem de 0 grubu çocukların doğabilmesi için anne ve babanın heterozigot A0 ve B0 olması ŞARTTIR!\n• A0 x B0 -> AB, A0, B0, 00 oluşur ve 4 fenotip de ortaya çıkar.\nAli (AB) ile Ayşe (00) evlenseydi sadece A ve B doğabilirdi, AB ve 0 doğamazdı!"
+  },
+  {
+    "id": "bio_u5_dr_osym04",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "İnsanlarda görülen Down Sendromu (Trizomi 21) hastalığı ile ilgili olarak;\nI. Mayoz bölünmenin anafaz evresinde 21. otozom kromozom çiftinin ayrılmaması sonucu oluşur.\nII. Bireyin karyotip formülü 45 + XX (dişi) veya 45 + XY (erkek) şeklindedir.\nIII. Gonozomal bir ayrılmama sonucu ortaya çıkar.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "🧬 Down Sendromu Detayı:\n• Down Sendromu 21. OTOZOM çiftinin ayrılmamasıdır (gonozom değil! III yanlıştır).\n• Normalde 44 otozom varken Down sendromlularda 45 otozom bulunur (Toplam 47 kromozom: 45+XX veya 45+XY).\n• Hem erkeklerde hem kadınlarda görülebilir. I ve II doğrudur."
+  },
+  {
+    "id": "bio_u5_dr_osym05",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir soyağacında hemofili hastası olan tüm bireyler koyu renkle taranmıştır. Sağlıklı görünen 1 numaralı anne ile sağlıklı görünen 2 numaralı babanın evliliğinden hemofili hastası bir erkek çocuk (3) ile sağlıklı bir kız çocuk (4) dünyaya gelmiştir.\nBuna göre aşağıdaki yorumlardan hangisi KESİNLİKLE DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "1 numaralı anne hemofili geni bakımından kesinlikle heterozigot taşıyıcıdır (XᴴXʰ).",
+      "4 numaralı kız çocuk kesinlikle hemofili geni taşımaz (XᴴXᴴ'dir).",
+      "2 numaralı baba hemofili genini taşımaktadır.",
+      "3 numaralı erkek çocuk hastalık genini babasından almıştır.",
+      "Doğacak sonraki erkek çocukların hepsi kesinlikle hemofili hastası olacaktır."
+    ],
+    "cevap": "1 numaralı anne hemofili geni bakımından kesinlikle heterozigot taşıyıcıdır (XᴴXʰ).",
+    "aciklama": "⭐ Soyağacı Analiz Adımları:\n• Hasta erkek çocuk XʰY'dir. Y kromozomunu babadan aldığına göre Xʰ genini KESİNLİKLE anneden almıştır.\n• Anne sağlıklı göründüğüne göre bir tane Xᴴ, oğluna verdiği bir tane Xʰ taşır; yani KESİNLİKLE taşıyıcıdır (XᴴXʰ).\n• Kız çocuk ise babadan Xᴴ alır; anneden Xᴴ de alabilir Xʰ de (genotipi kesin homozigot denemez)."
+  },
+  {
+    "id": "bio_u5_dr_osym06",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Rh faktörüne bağlı kan uyuşmazlığı olan bir gebelikte ilk çocuğun sağlıklı doğmasına rağmen ikinci çocuğun alyuvarlarında ciddi parçalanma (eritroblastosis fetalis) ve ağır sarılık görülmesinin TEMEL SEBEBİ nedir?",
+    "gorsel": null,
+    "siklar": [
+      "İlk doğum sırasında bebeğin kanındaki Rh antijenlerinin annenin bağışıklık sistemini uyararak kalıcı hafıza ve Anti-D antikorları oluşturması, bu antikorların ikinci gebelikte plasentadan geçerek bebeğin alyuvarlarını yıkması",
+      "İkinci bebeğin Rh(-) kan grubunda olması",
+      "Annenin ikinci gebelikte Rh(+) kan grubuna dönüşmesi",
+      "Babanın kan grubunun değişmesi",
+      "İlk bebeğin anneden hiç antikor almamış olması"
+    ],
+    "cevap": "İlk doğum sırasında bebeğin kanındaki Rh antijenlerinin annenin bağışıklık sistemini uyararak kalıcı hafıza ve Anti-D antikorları oluşturması, bu antikorların ikinci gebelikte plasentadan geçerek bebeğin alyuvarlarını yıkması",
+    "aciklama": "🧬 Kan Uyuşmazlığı Biyolojisi:\nİlk gebelikte plasenta engeli nedeniyle bebek antijeni anneye doğum anına kadar pek geçmez. Ancak doğumda göbek bağı kesilirken bebeğin Rh+ kanı anneye bulaşır. Anne Anti-D üretir. İkinci gebelikte bebek yine Rh+ olursa annenin hazır Anti-D antikorları plasentayı geçip bebeğin kanını çökeltir."
+  },
+  {
+    "id": "bio_u5_dr_osym07",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Kırmızı-yeşil renk körlüğü hastalığının insan popülasyonlarında erkek bireylerde kadınlara kıyasla ÇOK DAHA YÜKSEK ORANDA görülmesinin sebebi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Erkeklerin tek bir X kromozomuna sahip olması ve çekinik aleli baskılayacak ikinci bir X kromozomunun bulunmaması",
+      "Hastalık geninin sadece Y kromozomunda taşınması",
+      "Kadınlarda mutasyon hızının daha düşük olması",
+      "Erkeklerin vücut hücrelerinde otozom bulunmaması",
+      "Erkeklerde X kromozomunun krossing-over geçirmemesi"
+    ],
+    "cevap": "Erkeklerin tek bir X kromozomuna sahip olması ve çekinik aleli baskılayacak ikinci bir X kromozomunun bulunmaması",
+    "aciklama": "🧬 Neden Erkeklerde Sık Görülür?\nKadında iki X vardır; çekinik gen gelse bile diğer X'teki baskın gen onu örter ve kadın hasta olmaz (taşıyıcı olur). Erkekte ise tek bir X vardır; çekinik gen geldiğinde karşısında onu örtebilecek başka bir X geni olmadığı için doğrudan hasta olur."
+  },
+  {
+    "id": "bio_u5_dr_osym08",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Gregor Mendel'in bezelyelerle yaptığı çalışmalar ve elde ettiği sonuçlar düşünüldüğünde, Mendel'in bezelye deneylerinde aşağıdaki olaylardan hangisini gözlemlemiş olması MÜMKÜN DEĞİLDİR?",
+    "gorsel": null,
+    "siklar": [
+      "Aynı kromozom üzerindeki bağlı genler arasında gerçekleşen krossing-over olayını",
+      "Zıt karakterlerin döllerde 3:1 fenotip oranıyla ayrışmasını",
+      "Homozigot sarı ve yeşil tohumların çaprazlanmasıyla F1 dölünün tamamının sarı olmasını",
+      "Ayrılma ilkesine göre gametlere tek bir alelin gitmesini",
+      "Dihibrit çaprazlamada 9:3:3:1 fenotipik oranını"
+    ],
+    "cevap": "Aynı kromozom üzerindeki bağlı genler arasında gerçekleşen krossing-over olayını",
+    "aciklama": "⭐ ÖSYM'nin En Sevdiği Tarihsel Soru:\nMendel'in seçtiği 7 karakterin şans eseri hepsi farklı kromozomlar üzerindeydi (bağımsız genlerdi). Mendel krossing-over ve bağlı genleri hiç görmemiş ve bilmemiştir. Krossing-over Thomas Hunt Morgan tarafından meyve sineklerinde keşfedilmiştir."
+  },
+  {
+    "id": "bio_u5_dr_osym09",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdaki soyağaçlarının hangisinde aktarılan bir özellik 'Y kromozomuna bağlı kalıtım' ile KESİNLİKLE UYUŞMAZ?",
+    "gorsel": null,
+    "siklar": [
+      "Hasta bir babanın erkek çocuğunun sağlıklı olması veya sağlıklı bir babanın hasta bir erkek çocuğunun olması",
+      "Hasta babanın tüm erkek çocuklarının hasta olması",
+      "Dişi bireylerin hiçbirinde bu özelliğin görülmemesi",
+      "Hastalığın dededen oğula, oğuldan toruna kesintisiz aktarılması",
+      "Sadece erkek bireylerin taralı olması"
+    ],
+    "cevap": "Hasta bir babanın erkek çocuğunun sağlıklı olması veya sağlıklı bir babanın hasta bir erkek çocuğunun olması",
+    "aciklama": "🧬 Y'ye Bağlı Kalıtımın Şaşmaz Kuralı:\nBaba Y kromozomunu tüm erkek çocuklarına istisnasız verir. Eğer baba hastaysa tüm erkek çocukları HASTA OLMAK ZORUNDADIR. Eğer baba sağlamsa erkek çocukları HASTA OLAMAZ. Bu kuralı bozan herhangi bir durum (sağlıklı babadan hasta oğul veya hasta babadan sağlıklı oğul) Y'ye bağlı kalıtımı anında çürütür."
+  },
+  {
+    "id": "bio_u5_dr_osym10",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir araştırmacı fenilketonüri (otozomal çekinik kalıtılan metabolik bir hastalık) hastası bir bireyin soyağacını incelemektedir.\nBu hastalık ile ilgili;\nI. Anne ve baba taşıyıcı olduğunda çocuklarında hastalığın ortaya çıkma olasılığı 1/4'tür.\nII. Akraba evlilikleri bu hastalığın görülme sıklığını belirgin biçimde artırır.\nIII. Hastalık sadece erkek çocuklarda görülür.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "🧬 Otozomal Çekinik Hastalık Analizi:\n• Aa x Aa -> aa (hasta) olma olasılığı = 1/4'tür (I doğru).\n• Akraba evlilikleri çekinik genlerin karşılaşma olasılığını artırır (II doğru).\n• Otozomal olduğu için cinsiyet ayrımı yapmaz; kızlarda ve erkeklerde eşit oranda görülür (III yanlıştır)."
+  },
+  {
+    "id": "bio_u5_dr_osym11",
+    "kaynak": "Dr. Biyoloji TYT",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Tavuklarda ve kuşlarda cinsiyet Z ve W kromozomları ile belirlenir. Erkek bireyler 'ZZ' (homogamet), dişi bireyler ise 'ZW' (heterogamet) kromozomludur.\nBuna göre kuşlarda doğacak yavruların cinsiyetini belirleyen gamet aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Anneden (dişiden) gelen yumurta hücresi",
+      "Babadan (erkekten) gelen sperm hücresi",
+      "Kuluçka sıcaklığı",
+      "Beslenme şekli",
+      "Yumurta kabuğunun kalınlığı"
+    ],
+    "cevap": "Anneden (dişiden) gelen yumurta hücresi",
+    "aciklama": "⭐ ÖSYM Genel Kültür Tuzağı:\nİnsanlarda erkek heterogamettir (XY); yani cinsiyeti babanın spermi (X veya Y) belirler.\nAncak kuşlarda ve kelebeklerde tam tersidir! Dişi heterogamettir (ZW). Babanın spermleri hep 'Z' taşır; yumurta ise ya 'Z' ya 'W' taşır. Dolayısıyla yavrunun cinsiyetini ANNE (dişi gamet) belirler!"
+  },
+  {
+    "id": "bio_u5_palme_osym01",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Dört kişilik bir ailenin kan grubu tahlil sonuçları aşağıdaki tabloda verilmiştir (+: Çökelme var, -: Çökelme yok):\n- Anne: Anti-A (+), Anti-B (-), Anti-D (+)\n- Baba: Anti-A (-), Anti-B (+), Anti-D (+)\n- 1. Çocuk: Anti-A (-), Anti-B (-), Anti-D (-)\n- 2. Çocuk: Anti-A (+), Anti-B (+), Anti-D (+)\nBuna göre ebeveynlerin genotipleri aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Anne: A0 Rr, Baba: B0 Rr",
+      "Anne: AA RR, Baba: BB RR",
+      "Anne: A0 RR, Baba: B0 RR",
+      "Anne: AA Rr, Baba: BB Rr",
+      "Anne: AB Rr, Baba: 00 Rr"
+    ],
+    "cevap": "Anne: A0 Rr, Baba: B0 Rr",
+    "aciklama": "🧬 Tablo Analiz Şifresi:\n• Anne: A Rh(+) fenotipli\n• Baba: B Rh(+) fenotipli\n• 1. Çocuk: Çökelme yok -> 0 Rh(-) fenotipli (genotip: 00 rr)!\nBir çocuğun '00 rr' olabilmesi için anne ve babanın her ikisinde de hem '0' hem de 'r' geni bulunmalıdır. Dolayısıyla Anne kesinlikle 'A0 Rr', Baba kesinlikle 'B0 Rr'dir."
+  },
+  {
+    "id": "bio_u5_palme_osym02",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir ailenin soyağacında renk körü bir dedenin torunları gösterilmiştir. Numaralandırılmış bireylerden hangisinin renk körlüğü bakımından KESİNLİKLE TAŞIYICI (XᴿXʳ) olduğu söylenebilir?",
+    "gorsel": null,
+    "siklar": [
+      "Renk körü bir babanın sağlıklı görüşe sahip kızı",
+      "Renk körü bir erkeğin sağlıklı erkek çocuğu",
+      "Sağlıklı bir anne babanın sağlıklı kızı",
+      "Renk körü bir annenin sağlıklı erkek çocuğu",
+      "Renk körü olmayan bir dedenin erkek torunu"
+    ],
+    "cevap": "Renk körü bir babanın sağlıklı görüşe sahip kızı",
+    "aciklama": "⭐ ÖSYM'nin Kesinlik Sorusu:\nRenk körü baba XʳY'dir. Kızına mecburen Xʳ kromozomunu aktarır. Kızı sağlıklı görüşe sahip olduğuna göre diğer X kromozomu sağlamdır (Xᴿ). Bu kız çocuk KESİNLİKLE TAŞIYICIDIR (XᴿXʳ)."
+  },
+  {
+    "id": "bio_u5_palme_osym03",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdaki soyağacı özelliklerinden hangisi incelenen özelliğin 'Otozomal Çekinik' olarak kalıtılabileceğini KANITLAR?",
+    "gorsel": null,
+    "siklar": [
+      "Sağlıklı iki ebeveynden hasta bir çocuğun doğabilmesi ve cinsiyet ayrımı olmaksızın hem kız hem erkeklerde görülebilmesi",
+      "Hasta bir babanın bütün erkek çocuklarının istisnasız hasta olması",
+      "Hasta bir erkeğin bütün kız çocuklarının kesinlikle hasta olması",
+      "Hastalığın sadece erkek bireylerde ortaya çıkması",
+      "Hasta iki ebeveynden sağlıklı çocukların doğabilmesi"
+    ],
+    "cevap": "Sağlıklı iki ebeveynden hasta bir çocuğun doğabilmesi ve cinsiyet ayrımı olmaksızın hem kız hem erkeklerde görülebilmesi",
+    "aciklama": "🧬 Otozomal Çekinik Kalıtım İmzası:\nAnne ve baba heterozigot taşıyıcı (Aa x Aa) olduğunda kendileri sağlıklı görünür; fakat çocuklarında çekinik aleller bir araya gelerek hasta (aa) birey oluşabilir. Özellik otozomal olduğu için kızlarda da erkeklerde de eşit şansla ortaya çıkar."
+  },
+  {
+    "id": "bio_u5_palme_osym04",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir populasyonda A, B ve 0 kan grubu alellerinin bulunması 'çok alellilik' örneğidir. Ancak bu populasyondaki SAĞLIKLI DİPLOİT BİR BİREYİN vücut hücrelerinde bu alellerden EN FAZLA KAÇ TANESİ bir arada bulunabilir?",
+    "gorsel": null,
+    "siklar": [
+      "2",
+      "3",
+      "1",
+      "4",
+      "6"
+    ],
+    "cevap": "2",
+    "aciklama": "⭐ ÖSYM'nin En Sevdiği Mantık Sorusu:\nPopülasyonda 100 tane bile alel olsa, diploit (2n) bir canlıda sadece 2 adet homolog kromozom vardır! Bu nedenle bir birey bu alellerden EN FAZLA 2 TANESİNİ (biri anneden, biri babadan) taşıyabilir (örneğin A0, AB veya 00)."
+  },
+  {
+    "id": "bio_u5_palme_osym05",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Ishihara renk körlüğü testinde renkli benekler arasındaki sayıları okuyamayan bir gencin anne ve babasının sağlıklı görüşe sahip olduğu bilinmektedir.\nBu durumla ilgili olarak;\nI. Anne bu hastalık geni bakımından taşıyıcıdır.\nII. Gencin kız kardeşinin renk körü olma olasılığı %0'dır.\nIII. Hastalık geni gence babasından aktarılmıştır.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "🧬 Renk Körlüğü Teşhisi:\n• Erkek genç XʳY'dir. Hastalık genini anneden almıştır (anne taşıyıcıdır: XᴿXʳ) (I doğru, III yanlış).\n• Baba sağlamdır (XᴿY). Baba kızlarına sağlam Xᴿ vereceği için doğacak kız kardeşlerin renk körü olma ihtimali %0'dır (II doğru)."
+  },
+  {
+    "id": "bio_u5_palme_osym06",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir araştırmacı bezelyelerde tohum şekli (Düzgün: D, Buruşuk: d) ve tohum rengi (Sarı: S, Yeşil: s) karakterlerini çaprazlamış ve F2 dölünde 9:3:3:1 fenotipik oranını elde etmiştir.\nAraştırmacının bu oranı elde etmesi;\nI. Tohum şekli ve rengi genlerinin bağımsız kromozomlar üzerinde olduğunu,\nII. Düzgün tohum ve sarı tohum alellerinin baskın olduğunu,\nIII. Genler arasında krossing-over gerçekleştiğini\ndurumlarından hangilerini KESİNLİKLE KANITLAR?",
+    "gorsel": null,
+    "siklar": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "🧬 Mendel'in 9:3:3:1 Kuralı:\n9:3:3:1 dihibrit fenotipik oranı YALNIZCA genler bağımsız olduğunda ve tam baskınlık geçerli olduğunda ortaya çıkar (I ve II kanıtlanır). Genler zaten bağımsız kromozomlarda olduğu için krossing-over gerçekleşmesine gerek yoktur (III kanıtlanmaz)."
+  },
+  {
+    "id": "bio_u5_palme_osym07",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir ailede anne 0 Rh(-), baba ise AB Rh(+) kan grubundadır. Bu ailenin doğacak çocukları ile ilgili aşağıdakilerden hangisi KESİNLİKLE SÖYLENEMEZ?",
+    "gorsel": null,
+    "siklar": [
+      "Çocuklardan biri anne veya babasıyla aynı kan grubu fenotipine sahip olabilir.",
+      "Doğacak çocukların tümü heterozigottur (A0 veya B0).",
+      "Doğacak çocuklarda kan uyuşmazlığı riski oluşabilir.",
+      "Çocukların 0 kan grubunda olma olasılığı %0'dır.",
+      "Çocukların AB kan grubunda olma olasılığı %0'dır."
+    ],
+    "cevap": "Çocuklardan biri anne veya babasıyla aynı kan grubu fenotipine sahip olabilir.",
+    "aciklama": "⭐ Kan Grubu Paradoksu:\nAnne 00, Baba AB'dir.\nÇaprazlandığında çocukların genotipleri SADECE 'A0' (A grubu) veya 'B0' (B grubu) olabilir!\nÇocuklar ASLA anne gibi 0 grubu veya baba gibi AB grubu OLAMAZ. Dolayısıyla çocukların hiçbiri anne veya babasıyla aynı fenotipte olamaz; A seçeneği kesinlikle yanlıştır."
+  },
+  {
+    "id": "bio_u5_palme_osym08",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Otozomal baskın kalıtılan bir özellik ile ilgili soyağacı incelendiğinde;\nI. Hasta bir çocuğun anne veya babasından en az biri mutlaka hastadır.\nII. Sağlıklı iki ebeveynin bu özellik bakımından hasta çocuğu doğamaz (mutasyon hariç).\nIII. Hastalık nesil atlamadan her nesilde ortaya çıkar.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 Otozomal Baskın Kalıtımın Kuralları:\nBaskın bir hastalık (A) gizli kalamaz; geni taşıyan herkes fenotipte hastadır.\n1) Hasta çocuğun baskın geni mutlaka anne veya babasından gelmelidir (en az biri hastadır).\n2) Sağlıklı ebeveynler (aa x aa) baskın gen taşıyamaz; hasta çocukları olamaz.\n3) Taşıyıcılık olmadığı için nesil atlamaz, her kuşakta kendini gösterir. Öncüllerin hepsi doğrudur."
+  },
+  {
+    "id": "bio_u5_palme_osym09",
+    "kaynak": "Palme TYT Biyoloji",
+    "konu": "5. Kalıtımın Genel İlkeleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "İnsanlarda cinsiyetin belirlenmesi ve kalıtımı ile ilgili;\nI. Babadan gelen spermin taşıdığı gonozom çeşidi (X veya Y) doğacak çocuğun cinsiyetini belirler.\nII. Yumurta hücresi daima 22 + X kromozom formülüne sahiptir.\nIII. Y kromozomundaki SRY geni embriyoda testis gelişimini başlatarak erkek cinsiyetin oluşmasını sağlar.\nyargılarından hangileri DOĞRUDUR?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "Yalnız III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "🧬 İnsanda Cinsiyet Biyolojisi:\n• İnsanda dişi homogamettir (tüm yumurtalar 22+X'tir).\n• Erkek heterogamettir (spermler 22+X veya 22+Y'dir). Cinsiyeti sperm belirler (I ve II doğru).\n• Y kromozomu üzerindeki SRY (Sex-determining Region Y) geni embriyonun 7. haftasında testis gelişimini tetikler (III doğru)."
+  }
+]

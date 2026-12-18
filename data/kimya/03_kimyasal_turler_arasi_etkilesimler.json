@@ -1,0 +1,2212 @@
+[
+  {
+    "id": "kim_03_orb_001",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "X, Y ve Z elementlerinin katman elektron dağılımları aşağıdaki gibidir.\nX: 2 - 8 - 5\nY: 2 - 1\nZ: 2 - 7\nBuna göre;\nI. X atomu 3 elektron alarak, Z atomu ise 1 elektron alarak oktetini tamamlar.\nII. X ve Z atomları arasında iyonik bileşik oluşur.\nIII. Y metal, X ve Z ise ametaldir.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) II ve III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Katman elektron dağılımında son katmandaki elektron sayısı (değerlik elektron sayısı) elementin metal mi ametal mi olduğunu belirlemeye yardımcı olur: Y (2 - 1) 1A grubunda bulunan bir metaldir. X (2 - 8 - 5) 5A grubunda, Z (2 - 7) ise 7A grubunda yer alan birer ametaldir. Bu nedenle III. yargı doğrudur.\n2) Oktet kuralı, son katmanı 8 elektrona tamamlamaktır. X'in son katmanında 5 elektron olduğu için 3 elektron alarak, Z'nin son katmanında 7 elektron olduğu için 1 elektron alarak oktetini tamamlar. Bu nedenle I. yargı doğrudur.\n3) İyonik bileşikler genellikle metal ile ametal atomları arasında elektron alışverişiyle oluşur. X ve Z'nin ikisi de ametal olduğundan aralarında iyonik değil, elektron ortaklaşmasıyla kovalent bağlı bileşik oluşur. Bu nedenle II. yargı yanlıştır.\n4) Soru bizden yanlış olan yargıyı istediği için doğru cevap B) Yalnız II olur."
+  },
+  {
+    "id": "kim_03_orb_002",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "NH₃, F₂ ve KCl taneciklerinde atomlar arası bağ türleri sırasıyla aşağıdakilerden hangisinde doğru olarak verilmiştir? (₁H, ₇N, ₉F, ₁₇Cl, ₁₉K)",
+    "gorsel": null,
+    "siklar": [
+      "A) Apolar kovalent - İyonik - Polar kovalent",
+      "B) İyonik - Apolar kovalent - Polar kovalent",
+      "C) Polar kovalent - Apolar kovalent - İyonik",
+      "D) Apolar kovalent - Polar kovalent - İyonik",
+      "E) Polar kovalent - İyonik - Apolar kovalent"
+    ],
+    "cevap": "C) Polar kovalent - Apolar kovalent - İyonik",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Önce elementlerin metal veya ametal olduğunu belirleyelim: ₁H (1) ametal, ₇N (2-5, 5A) ametal, ₉F (2-7, 7A) ametal, ₁₇Cl (2-8-7, 7A) ametal, ₁₉K (2-8-8-1, 1A) metaldir.\n2) NH₃ molekülünde bağlar farklı ametal atomları (N ve H) arasında elektron ortaklaşmasıyla oluştuğu için atomlar arası bağ polar kovalenttir.\n3) F₂ molekülünde bağ aynı ametal atomları (F ve F) arasında elektron ortaklaşmasıyla oluştuğu için elektronegatiflik farkı sıfırdır ve bağ apolar kovalenttir.\n4) KCl bileşiğinde bir metal (K) ile bir ametal (Cl) arasında elektron alışverişi gerçekleştiği için atomlar arası bağ iyoniktir.\n5) Sırasıyla Polar kovalent - Apolar kovalent - İyonik olduğu için doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_03_orb_003",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "İyonik bağlı bileşiklerle ilgili,\nI. Erime ve kaynama noktaları çok düşüktür.\nII. Genellikle suda iyi çözünürler.\nIII. Sulu çözeltileri elektriği iletir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İyonik bileşiklerde artı (+) yüklü katyonlar ile eksi (-) yüklü anyonlar arasında güçlü elektrostatik çekim kuvvetleri vardır ve iyonik kristal örgü oluştururlar. Bu güçlü çekimi kırmak zor olduğundan erime ve kaynama noktaları çok yüksektir; bu nedenle I. yargı yanlıştır.\n2) İyonik bileşikler genellikle polar bir çözücü olan suda iyonlarına ayrışarak (hidratasyonla) iyi çözünürler; II. yargı doğrudur.\n3) Katı halde iyonlar sabit konumda olduğu için elektriği iletmezler; ancak suda çözündüklerinde veya eritildiklerinde iyonlar serbestçe hareket edebildiğinden elektrik akımını iletirler; III. yargı doğrudur.\n4) Doğru olanlar II ve III olduğundan cevap D şıkkıdır."
+  },
+  {
+    "id": "kim_03_orb_004",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "I. C₂H₅Cl\nII. N₂H₄\nIII. CH₃Cl\nYukarıda formülleri verilen bileşiklerden hangileri hem polar hem de apolar kovalent bağ içermektedir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kovalent bağlarda kural şudur: Aynı ametal atomları arasındaki bağ apolar kovalent, farklı ametal atomları arasındaki bağ polar kovalenttir.\n2) C₂H₅Cl molekülünde iki karbon atomu birbirine bağlanır (C–C); bu bağ aynı atomlar arasında olduğu için apolar kovalenttir. Ayrıca karbona bağlı C–H ve C–Cl bağları farklı atomlar arasında olduğu için polar kovalenttir. Yani hem polar hem apolar kovalent bağ içerir.\n3) N₂H₄ molekülünde iki azot atomu birbirine bağlanır (N–N); bu bağ apolar kovalenttir. Azotlara bağlı N–H bağları ise farklı atomlar arasında olduğu için polar kovalenttir. Yani hem polar hem apolar kovalent bağ içerir.\n4) CH₃Cl molekülünde tek bir merkez karbon atomu vardır ve bu karbona yalnızca H ve Cl atomları bağlıdır (C–H ve C–Cl bağları). Tüm bağlar farklı atomlar arasında olduğundan yalnızca polar kovalent bağ içerir, apolar kovalent bağ bulunmaz.\n5) Bu durumda doğru cevap B) I ve II olur."
+  },
+  {
+    "id": "kim_03_orb_005",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "₃Li, ₈O ve ₉F elementleri arasında oluşan Li₂O, OF₂ ve F₂ taneciklerinin atomlar arası bağ türleri sırasıyla aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) İyonik - Polar kovalent - Apolar kovalent",
+      "B) İyonik - Apolar kovalent - Polar kovalent",
+      "C) Polar kovalent - İyonik - Apolar kovalent",
+      "D) Polar kovalent - Apolar kovalent - Polar kovalent",
+      "E) İyonik - İyonik - Apolar kovalent"
+    ],
+    "cevap": "A) İyonik - Polar kovalent - Apolar kovalent",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Elementlerin katman elektron dağılımlarını yazıp sınıflarını bulalım: ₃Li (2-1, 1A grubu) metaldir. ₈O (2-6, 6A grubu) ametaldir. ₉F (2-7, 7A grubu) ametaldir.\n2) Li₂O: Metal (Li) ve ametal (O) atomları arasında elektron alışverişiyle oluştuğundan bağ türü iyoniktir.\n3) OF₂: Farklı ametal atomları (O ve F) arasında elektron ortaklaşmasıyla oluştuğundan bağ türü polar kovalenttir.\n4) F₂: Aynı ametal atomları (F ve F) arasında elektron ortaklaşmasıyla oluştuğundan elektronegatiflik farkı yoktur ve bağ türü apolar kovalenttir.\n5) Sıralama İyonik - Polar kovalent - Apolar kovalent şeklinde olduğu için doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_03_orb_006",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Metal atomları bir araya geldiğinde metalin çekirdeği tarafından zayıf çekilen değerlik elektronları hem kendi yörüngelerinde hem de komşu metal atomların yörüngelerinde serbest halde hareket ederek elektron denizi oluştururlar.\nMetallere ait,\nI. Isı ve elektriği iyi iletirler.\nII. Tel ve levha haline getirilebilirler.\nIII. Metalik parlaklık gösterirler.\nözelliklerinden hangileri elektron denizi modeli ile açıklanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Elektron denizi modeline göre metal katyonları, serbestçe dolaşan değerlik elektronlarının oluşturduğu bir deniz içinde bulunur. Bu hareketli elektronlar elektrik akımını ve ısı enerjisini hızla taşıdığı için metaller ısı ve elektriği iyi iletir (I doğru).\n2) Bir metale çekiçle vurulduğunda veya şekil verildiğinde katyon katmanları elektron denizi içinde birbirinden kopmadan birbiri üzerinden kayabilir; böylece metal kırılmadan tel ve levha haline getirilebilir (II doğru).\n3) Elektron denizindeki serbest elektronlar, yüzeye gelen ışığı soğurup yeniden yayabildiği için metaller parlak görünür, yani metalik parlaklık gösterir (III doğru).\n4) Üç özelliğin tamamı elektron denizi modeli ile açıklandığı için doğru cevap E) I, II ve III olur."
+  },
+  {
+    "id": "kim_03_orb_007",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Yüklü parçacıklar Dünya'ya yaklaştıkları zaman dünyanın manyetik alanına yakalanırlar. Parçacıklar direkt yeryüzüne ilerlemek yerine, kutuplara doğru ilerlemeye başlarlar. Bu ilerleme sırasında parçacıklar ve atmosferdeki gazlar arasında elektron alışverişi başlamaktadır. Parçacıklar havayı iyonize ederler, normalde artı veya eksi yükü olmayan oksijen ve azot gazları yüklü hale gelir. Fakat bu uzun sürmez. Elektronlar tekrar atomlarına geri döndükleri zaman, bu atomlardan ışık saçılır. İşte bu ışıklar olağanüstü bir görüntü sergileyen kuzey ışıklarıdır.\n\nKuzey ışıkları ile ilgili;\nI. İyon halindeki atom nötr hale döndüğünde emisyon (ışıma) yapması ile oluşur.\nII. Gazlar iyon haline geçtiğinde elektron sayısı değiştiği için kimyasal değişim meydana gelir.\nIII. Oluşum süreci gökkuşağı oluşumu ile benzer özellikler gösterir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İyonlaşmış (elektron kaybetmiş veya uyarılmış) atomların elektronları tekrar temel hale/atomlarına geri döndüğünde dışarıya ışık (enerji) yaymasına emisyon (ışıma) denir. Metinde de elektronların atomlara geri dönmesiyle ışık saçıldığı belirtildiğinden I. yargı doğrudur.\n2) Atom veya moleküllerin elektron alıp vermesi (iyon haline geçmesi) elektron sayılarını ve kimyasal özelliklerini değiştirdiği için kimyasal bir değişimdir. II. yargı doğrudur.\n3) Gökkuşağı, Güneş ışığının yağmur damlacıklarında kırılıp yansımasıyla oluşan fiziksel bir optik olaydır; kuzey ışıkları ise atomların iyonlaşması ve emisyon yapmasıyla oluşur. Bu nedenle oluşum süreçleri benzer değildir, III. yargı yanlıştır.\nDoğru cevap: B) I ve II"
+  },
+  {
+    "id": "kim_03_orb_008",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Yağmurlu havalarda ayakkabısının su geçirmesini istemeyen Sadık, arkadaşlarının tavsiyesi üzerine ayakkabısının dış yüzeyine vazelin sürmüştür. Ayakkabısı su geçirmez özellik kazanmış fakat hava da geçirmediği için rahatsız olmuştur. Bundan dolayı su ile yıkayarak vazelini çıkarmaya çalışmış ancak suyla bunu başaramamıştır.\n\nBuna göre;\nI. Vazelin sürülen ayakkabının suyu geçirmemesi moleküller arası etkileşimlerle ilgilidir.\nII. Su polar, vazelin apolar olduğu için vazelin suda çözünmemiştir.\nIII. Vazelini temizlemek için CCl₄ gibi apolar bir çözücü kullanılabilir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kimyada 'benzer benzeri çözer' ilkesi geçerlidir: Polar maddeler polar çözücülerde, apolar maddeler apolar çözücülerde iyi çözünür.\n2) Su (H₂O) polar bir moleküldür; vazelin ise hidrokarbon yapılı olduğu için apolar bir maddedir. Bu nedenle vazelin suda çözünmez (II. yargı doğru) ve su molekülleriyle güçlü etkileşim kuramadığı için ayakkabının suyu geçirmesini engeller (I. yargı doğru).\n3) CCl₄ (karbon tetraklorür) simetrik yapısı nedeniyle apolar bir çözücüdür. Apolar olan vazelini çözerek temizlemek için CCl₄ kullanılabilir (III. yargı doğru).\n4) Dolayısıyla üç yargı da doğrudur. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_03_orb_009",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Altın erime noktası 1064 °C ve özkütlesi 19,3 g/cm³ olan, parlak sarı renkli bir metaldir. Altına gümüşün ilavesi yeşilimsi, nikel ve platinin ilavesi beyaz, çinkonun ilavesi sarı ve bakır ilavesi de bakır miktarına göre sarıdan kırmızıya kadar değişen renkler kazandırılabilir. Kolay kolay tepkimeye girmeyen altın çok kararlı bir element olduğu için havadan ve sudan etkilenmez. Bu yüzden hiçbir zaman paslanmaz ve kararmaz. Ancak altın kral suyu denilen bir asit karışımında çözünebilir. Bu nedenle altının işlenmesinde kral suyu kullanılır.\n\nBuna göre,\nI. Sarı renkli olması\nII. Diğer metallerle alaşım oluşturması\nIII. Hava ve suda paslanmaması\nIV. Kral suyunda çözünmesi\nV. Oda koşullarında özkütlesinin 19,3 g/cm³ olması\naltınla ilgili yukarıda verilen özelliklerin fiziksel ve kimyasal olarak sınıflandırılması aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Fiziksel Özellik: I, II, V | Kimyasal Özellik: III, IV",
+      "B) Fiziksel Özellik: I, II, III | Kimyasal Özellik: IV, V",
+      "C) Fiziksel Özellik: III, IV | Kimyasal Özellik: I, II, V",
+      "D) Fiziksel Özellik: IV, V | Kimyasal Özellik: I, II, III",
+      "E) Fiziksel Özellik: I, III, V | Kimyasal Özellik: II, IV"
+    ],
+    "cevap": "A) Fiziksel Özellik: I, II, V | Kimyasal Özellik: III, IV",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Fiziksel özellikler maddenin dış görünüşü, hâl değişimi, özkütle, erime noktası ve karışım oluşturma gibi iç yapısını değiştirmeyen özelliklerdir. Kimyasal özellikler ise maddenin başka maddelerle tepkimeye girme veya tepkimeye karşı direnç gösterme davranışlarıdır.\n2) Verilen öncülleri inceleyelim:\n- I. Sarı renkli olması: Renk fiziksel bir özelliktir.\n- II. Diğer metallerle alaşım oluşturması: Alaşımlar metallerin eritilerek karıştırılmasıyla oluşan homojen karışımlardır; yani fiziksel bir olaydır.\n- III. Hava ve suda paslanmaması: Paslanma/kararma bir kimyasal tepkimedir; tepkimeye girmemesi kimyasal özelliğidir.\n- IV. Kral suyunda çözünmesi: Soy metallerin asitlerle tepkimeye girerek çözünmesi kimyasal bir değişim ve kimyasal özelliktir.\n- V. Oda koşullarında özkütlesinin 19,3 g/cm³ olması: Özkütle (yoğunluk) fiziksel bir özelliktir.\n3) Buna göre fiziksel özellikler I, II, V; kimyasal özellikler III, IV olur. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_03_orb_010",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki taneciklerden hangisinin kimyasal türü karşısında yanlış verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) NH₄⁺ - İyon",
+      "B) NaCl - Molekül",
+      "C) H₂ - Molekül",
+      "D) He - Atom",
+      "E) H₂O - Molekül"
+    ],
+    "cevap": "B) NaCl - Molekül",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kimyasal türler temel olarak atom, molekül ve iyon olmak üzere üçe ayrılır.\n2) Atom: Tek bir elementin en küçük yapı birimidir. He (helyum) soygaz olduğu için atomik yapıdadır (D doğru).\n3) İyon: Elektron almış veya vermiş yüklü atom ya da atom gruplarıdır. NH₄⁺ artı yüklü bir kök iyon olduğu için iyondur (A doğru).\n4) Molekül: Ametal atomlarının kovalent bağla birleşerek oluşturduğu yüksüz yapılardır. H₂ (element molekülü) ve H₂O (bileşik molekülü) birer moleküldür (C ve E doğru).\n5) NaCl ise metal (Na) ve ametal (Cl) atomlarından oluşan iyonik bağlı bir bileşiktir. İyonik bileşikler molekül değil, iyonik kristal örgü (birim hücre) yapısındadır. Bu yüzden B yanlıştır."
+  },
+  {
+    "id": "kim_03_orb_011",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "O₂ (Oksijen gazı), O₃ (Ozon gazı) ve H₂O (Su buharı) maddeleri ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) O₂ elementtir.",
+      "B) H₂O iki farklı tür element içerir.",
+      "C) Her üçü de moleküler yapıdadır.",
+      "D) O₂ diatomik yapıdadır.",
+      "E) O₃ bileşiktir."
+    ],
+    "cevap": "E) O₃ bileşiktir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Element, aynı tür atomlardan oluşan saf maddedir. O₂ ve O₃ yalnızca oksijen (O) atomlarından oluştuğu için ikisi de elementtir.\n2) O₂ iki atomlu (diatomik) bir element molekülüdür; bu nedenle A ve D doğrudur.\n3) Bileşik, en az iki farklı tür atomun kimyasal yollarla birleşmesiyle oluşur. H₂O hem hidrojen (H) hem oksijen (O) içerdiğinden iki farklı tür elementten oluşan bir bileşiktir (B doğru).\n4) Ametal atomlarından oluşan O₂, O₃ ve H₂O taneciklerinin tamamı kovalent bağlı olup moleküler yapıdadır (C doğru).\n5) O₃ yalnızca tek tür atom (oksijen) içerdiği için bileşik değil, triatomik (üç atomlu) bir elementtir. Bu yüzden E yanlıştır."
+  },
+  {
+    "id": "kim_03_orb_012",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "F₂(g) + 158 kJ/mol → 2F(g)\nH₂(g) + 436 kJ/mol → 2H(g)\n\nYukarıda verilen tepkimeler ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) H–H bağı, F–F bağından daha kuvvetlidir.",
+      "B) H₂ daha kararlıdır.",
+      "C) H₂ ve F₂ moleküldür.",
+      "D) F₂'nin bağ enerjisi, H₂'nin bağ enerjisinden daha azdır.",
+      "E) Bağ oluşumları endotermiktir."
+    ],
+    "cevap": "E) Bağ oluşumları endotermiktir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen tepkimelerde F₂ ve H₂ moleküllerindeki atomlar arası bağların kırılması için dışarıdan enerji alındığı (ısı girenler tarafında) görülmektedir. Yani bağ kırılması endotermiktir.\n2) Bağ oluşumu ise bağ kırılmasının tam tersidir ve dışarıya enerji verir; dolayısıyla bağ oluşumları ekzotermiktir (E yanlıştır).\n3) H–H bağını kırmak için 436 kJ/mol, F–F bağını kırmak için 158 kJ/mol enerji gerekir. Bağ enerjisi büyük olan bağ daha kuvvetlidir; yani H–H bağı F–F bağından daha kuvvetlidir ve H₂ molekülü daha kararlıdır (A, B ve D doğru).\n4) H₂ ve F₂ aynı tür ametal atomlarının kovalent bağla birleşmesiyle oluşan iki atomlu moleküllerdir (C doğru)."
+  },
+  {
+    "id": "kim_03_orb_013",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "I: Atom, II: İyon, III: Molekül\n\nVerilen tanecikler: Cu, NH₃, NH₄⁺, N₂, C₂H₅OH, O₃\n\nYukarıdaki tanecikler kimyasal türlerine göre sınıflandırıldığında I, II ve III numaralı bölgelerde bulunan tanecik sayısı aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I: 1, II: 1, III: 4",
+      "B) I: 1, II: 2, III: 3",
+      "C) I: 2, II: 1, III: 3",
+      "D) I: 2, II: 2, III: 2",
+      "E) I: 3, II: 1, III: 2"
+    ],
+    "cevap": "A) I: 1, II: 1, III: 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Her taneciği tek tek kimyasal türüne göre inceleyelim:\n2) Atom (I): Tek bir element atomu olan bakır (Cu) atomdur. Sayısı: 1.\n3) İyon (II): Üzerinde elektrik yükü taşıyan tanecikler iyondur. Verilenler arasında yalnızca NH₄⁺ (amonyum iyonu) yüklüdür. Sayısı: 1.\n4) Molekül (III): Ametal atomlarının kovalent bağlarla oluşturduğu yüksüz yapılardır. NH₃, N₂, C₂H₅OH ve O₃ moleküler yapıdadır. Sayısı: 4.\n5) Sonuç olarak I: 1, II: 1, III: 4 olur ve doğru seçenek A'dır."
+  },
+  {
+    "id": "kim_03_orb_014",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Moleküller arası etkileşimler ile ilgili,\nI. Maddeyi katı veya sıvı halde bir arada tutan etkileşimlerdir.\nII. Maddenin kimyasal özelliklerini belirler.\nIII. Genellikle 40 kJ/mol'den daha düşük enerjili etkileşimlerdir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Moleküller arası etkileşimler (zayıf etkileşimler), tanecikleri katı ve sıvı gibi yoğun fazlarda bir arada tutar (I doğru).\n2) Bu etkileşimler erime noktası, kaynama noktası, çözünürlük gibi fiziksel özellikleri belirler; maddenin kimyasal özelliklerini belirleyenler molekül içi güçlü etkileşimlerdir (II yanlış).\n3) Zayıf etkileşimlerin kopması veya oluşması sırasında gerçekleşen enerji değişimi genellikle 40 kJ/mol'den küçüktür (III doğru).\n4) Bu nedenle doğru yargılar I ve III'tür."
+  },
+  {
+    "id": "kim_03_orb_015",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "• İyonik bağ\n• Metalik bağ\n• Kovalent bağ\n• Hidrojen bağları\n• Dipol–dipol etkileşimi\n• London kuvvetleri\n\nYukarıda verilen etkileşim türlerinden kaç tanesi güçlü etkileşimler sınıfına girer?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5",
+      "E) 6"
+    ],
+    "cevap": "B) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kimyasal türler arası etkileşimler güçlü (kimyasal bağlar) ve zayıf (fiziksel bağlar) olarak ikiye ayrılır.\n2) Güçlü etkileşimler: İyonik bağ, kovalent bağ ve metalik bağdır. Verilen listede bu üçü yer alır (3 tane).\n3) Zayıf etkileşimler: Hidrojen bağları ile Van der Waals kuvvetleri (dipol–dipol etkileşimi ve London kuvvetleri) zayıf etkileşimler sınıfına girer.\n4) Dolayısıyla listedeki etkileşimlerden 3 tanesi güçlü etkileşimdir."
+  },
+  {
+    "id": "kim_03_orb_016",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "I. CO₂'te, karbon ve oksijen atomları arası\nII. Sıvı CS₂'de, CS₂ molekülleri arası\nIII. KF'de, K⁺ ve F⁻ iyonları arası\nÇekim kuvvetlerinden hangileri kimyasal bağ tanımına girer?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kimyasal bağ (güçlü etkileşim), atomlar veya zıt yüklü iyonlar arasında oluşur ve maddenin kimyasal yapısını belirler; moleküller arasındaki çekimler ise fiziksel bağdır (zayıf etkileşim).\n2) I. öncülde CO₂ molekülü içindeki C ve O atomları arasında kovalent bağ vardır; bu bir kimyasal bağdır.\n3) II. öncülde CS₂ molekülleri arasındaki çekim, moleküller arası zayıf etkileşimdir (London kuvveti); fiziksel bağdır, kimyasal bağ değildir.\n4) III. öncülde K⁺ ve F⁻ iyonları arasındaki elektrostatik çekim iyonik bağdır; bu da güçlü etkileşim yani kimyasal bağdır.\n5) Doğru cevap I ve III (E şıkkı) olur."
+  },
+  {
+    "id": "kim_03_orb_017",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Temel haldeki nötr X elementi ile ilgili,\n• 1., 2. ve 3. katmanlarında elektron bulunur.\n• Lewis yapısı ·X· şeklindedir.\nBuna göre, X ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Değerlik elektron sayısı 2'dir.",
+      "B) Atom numarası 12'dir.",
+      "C) İlk katmanından 2 elektron vererek kararlı elektron düzenine sahip olur.",
+      "D) Bileşiklerinde +2 değerlik alır.",
+      "E) Kendi atomları arasında metalik bağ yapar."
+    ],
+    "cevap": "C) İlk katmanından 2 elektron vererek kararlı elektron düzenine sahip olur.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Lewis yapısında X sembolünün etrafında 2 nokta (·X·) olması, son katmanındaki değerlik elektron sayısının 2 olduğunu gösterir (A doğru).\n2) 3 katmanı bulunduğu ve son katmanında 2 elektron olduğu için katman elektron dizilimi 2, 8, 2 şeklindedir; toplam elektron ve proton sayısı 12'dir (B doğru).\n3) 2A grubundaki bir metal olduğu için kendi atomları arasında metalik bağ yapar ve bileşiklerinde 2 elektron vererek +2 değerlik alır (D ve E doğru).\n4) Atomlar elektronları en içteki ilk katmandan değil, en dıştaki son (değerlik) katmanından verir; bu nedenle C seçeneği yanlıştır."
+  },
+  {
+    "id": "kim_03_orb_018",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Kimyasal türler arasındaki zayıf ve güçlü etkileşimlerle ilgili aşağıdaki yargılardan hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Atomlar arasındaki etkileşimler genellikle kimyasal bağları oluşturur.",
+      "B) Kimyasal bağları koparmak için verilen enerji, fiziksel bağları koparmak için verilen enerjiden genellikle daha fazladır.",
+      "C) Zayıf etkileşimler molekülleri bir arada tutar.",
+      "D) Zayıf etkileşimler maddenin kimyasal özelliklerini belirler.",
+      "E) Kimyasal bağlar fiziksel bağlardan daha sağlamdır."
+    ],
+    "cevap": "D) Zayıf etkileşimler maddenin kimyasal özelliklerini belirler.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Güçlü etkileşimler (iyonik, kovalent ve metalik bağlar) genellikle atomlar veya iyonlar arasında oluşur ve fiziksel bağlardan daha sağlamdır; kopmaları için daha yüksek enerji gerekir (A, B ve E doğru).\n2) Zayıf etkileşimler (fiziksel bağlar), molekülleri yoğun fazlarda bir arada tutar (C doğru).\n3) Maddenin erime noktası, kaynama noktası ve fiziksel hali gibi fiziksel özelliklerini zayıf etkileşimler belirler; kimyasal özelliklerini ise güçlü etkileşimler (kimyasal bağlar) belirler. Bu yüzden D şıkkı yanlıştır."
+  },
+  {
+    "id": "kim_03_orb_019",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Metanol (CH₃OH) molekülü ile ilgili;\nI. Tüm atomları ametaldir.\nII. Kovalent bağlı bir bileşiktir.\nIII. Yapısında iki farklı tür atom bulunur.\nyargılarından hangileri doğrudur? (₁H, ₆C, ₈O)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Katman dizilimlerine bakalım: ₁H (1 -> ametal), ₆C (2, 4 -> 4A ametal), ₈O (2, 6 -> 6A ametal). Yani CH₃OH molekülündeki tüm atomlar ametaldir (I. öncül doğru).\n2) Ametal atomları elektron ortaklaşmasıyla kovalent bağ oluşturduğundan CH₃OH kovalent bağlı bir bileşiktir (II. öncül doğru).\n3) Formülde karbon (C), hidrojen (H) ve oksijen (O) olmak üzere iki değil, üç farklı tür atom vardır (III. öncül yanlış).\n4) Doğru cevap I ve II (B şıkkı) olur."
+  },
+  {
+    "id": "kim_03_orb_020",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi moleküler yapılı bir bileşiktir?",
+    "gorsel": null,
+    "siklar": [
+      "A) O₂",
+      "B) S₈",
+      "C) NaCl",
+      "D) CaSO₄",
+      "E) N₂O₅"
+    ],
+    "cevap": "E) N₂O₅",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir maddenin moleküler yapılı bileşik olabilmesi için hem en az iki farklı tür element içermesi (bileşik olması) hem de ametal atomlarının kovalent bağla birleşmesi gerekir.\n2) O₂ ve S₈ tek tür atomdan oluştuğu için bileşik değil, element molekülüdür.\n3) NaCl (Na⁺ ve Cl⁻) ile CaSO₄ (Ca²⁺ ve SO₄²⁻) metal ve ametal/kök iyonları içerdiği için iyonik yapılı bileşiklerdir (molekül yapılı değildirler).\n4) N₂O₅ ise iki farklı ametalden (azot ve oksijen) oluşan kovalent bağlı, moleküler yapılı bir bileşiktir. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_03_orb_021",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "I. F₂(g) + 37 kkal/mol ⟶ 2 F˙(g)\nII. Cl₂(g) + 58 kkal/mol ⟶ 2 Cl˙(g)\nIII. Br₂(g) + 46 kkal/mol ⟶ 2 Br˙(g)\nYukarıda verilen bağ ayrışma enerjilerine göre F₂, Cl₂ ve Br₂ moleküllerindeki kovalent bağ kuvvetlerinin karşılaştırılması aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) II > III > I",
+      "B) II > I > III",
+      "C) III > I > II",
+      "D) I > III > II",
+      "E) I > II > III"
+    ],
+    "cevap": "A) II > III > I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir kimyasal bağı koparmak için gereken enerji (bağ ayrışma enerjisi) ne kadar büyükse, o bağ o kadar sağlam (kuvvetli) demektir.\n2) Verilen tepkimelerdeki enerji değerlerini karşılaştıralım: Cl₂ için 58 kkal/mol (II), Br₂ için 46 kkal/mol (III) ve F₂ için 37 kkal/mol (I).\n3) 58 > 46 > 37 olduğundan bağ kuvveti sıralaması II > III > I şeklindedir. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_03_orb_022",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen olaylardan hangisi sonucunda sadece zayıf etkileşimlerde değişim gerçekleşmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Metan (CH₄) gazının yanması",
+      "B) H₂O sıvısının elektrolizi sonucu H₂ ve O₂ moleküllerinin oluşması",
+      "C) Na metalinin elektron vermesi",
+      "D) Naftalin katısının süblimleşmesi",
+      "E) Cl₂ molekülünün atomlarına ayrışması"
+    ],
+    "cevap": "D) Naftalin katısının süblimleşmesi",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sadece zayıf etkileşimlerin değiştiği olaylar fiziksel değişimlerdir (erime, donma, buharlaşma, süblimleşme gibi hal değişimleri).\n2) Yanma (A), elektroliz (B), elektron verme (C) ve molekülün atomlarına ayrışması (E) kimyasal değişimlerdir veya güçlü etkileşimlerin kopmasını/değişmesini içerir.\n3) Naftalin katısının süblimleşmesi (katıdan doğrudan gaza geçmesi) bir hal değişimidir; bu sırada naftalin molekülleri bozulmaz, yalnızca moleküller arasındaki zayıf etkileşimler kopar. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "kim_03_orb_023",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Tanecikler arası güçlü etkileşimler için aşağıdaki ifadelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Bağ oluşumu atomlara kararlılık kazandırır.",
+      "B) Bağ oluşumu ekzotermiktir.",
+      "C) Bağ oluşumunda açığa çıkan enerji arttıkça oluşan bağın kuvveti de artar.",
+      "D) Bağ kırılması endotermiktir.",
+      "E) Atomlar bağ oluştururken sadece elektron alış verişinde bulunurlar."
+    ],
+    "cevap": "E) Atomlar bağ oluştururken sadece elektron alış verişinde bulunurlar.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Atomlar bağ oluşturarak daha düşük enerjili ve kararlı elektron düzenine ulaşır; bu sırada dışarı enerji verilir (ekzotermik) ve açığa çıkan enerji arttıkça bağ daha sağlam olur (A, B, C doğru).\n2) Oluşan bağı kırmak için ise dışarıdan enerji verilmesi gerekir, yani bağ kırılması endotermiktir (D doğru).\n3) Atomlar yalnızca elektron alışverişi ile (iyonik bağ) değil, elektron ortaklaşması ile de (kovalent bağ) bağ oluşturabilirler; bu yüzden E şıkkı yanlıştır."
+  },
+  {
+    "id": "kim_03_orb_024",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "İyonik bağlı bileşikler ile ilgili,\nI. Elektron alış verişi ile oluşurlar.\nII. Katyon ve anyonlar arasında elektrostatik çekim kuvvetleri bulunur.\nIII. Standart koşullarda belirli erime noktaları vardır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İyonik bağ, genellikle bir metal atomunun elektron vermesi ve bir ametal atomunun elektron almasıyla yani elektron alışverişi ile oluşur (I doğru).\n2) Elektron veren atom pozitif yüklü katyona, elektron alan atom ise negatif yüklü anyona dönüşür. Bu zıt yüklü iyonlar birbirini elektrostatik çekim kuvvetiyle çeker (II doğru).\n3) İyonik bileşikler saf maddeler oldukları için standart koşullarda (ve sabit basınç altında) kendilerine özgü, belirli erime ve kaynama noktalarına sahiptirler (III doğru).\nSonuç: Üç yargı da doğru olduğu için cevap E'dir."
+  },
+  {
+    "id": "kim_03_orb_025",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "₁₇Cl atomu ile aşağıdaki elementlerden hangisi iyonik bağ oluşturabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) ₁H",
+      "B) ₃Li",
+      "C) ₆C",
+      "D) ₇N",
+      "E) ₁₀Ne"
+    ],
+    "cevap": "B) ₃Li",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İyonik bağ, elektron vermeye yatkın bir metal ile elektron almaya yatkın bir ametal arasında elektron alışverişi sonucu oluşur.\n2) ₁₇Cl atomunun katman elektron dizilimi 2) 8) 7) şeklindedir. Son katmanında 7 elektron bulunduğu için ametaldir.\n3) Seçeneklerdeki elementlerin türlerini belirleyelim:\n   • ₁H: Ametaldir (Cl ile kovalent bağlı HCl oluşturur).\n   • ₃Li: Elektron dizilimi 2) 1) şeklindedir; son katmanında 1 elektron bulunduğundan 1A grubu metalidir. Cl ile elektron alışverişi yaparak iyonik bağlı LiCl bileşiğini oluşturur.\n   • ₆C (2) 4)) ve ₇N (2) 5)): Ametaldirler, Cl ile kovalent bağ yaparlar.\n   • ₁₀Ne (2) 8)): Soygazdır, kararlı yapıda olduğu için bağ oluşturmaz.\nSonuç: Cevap B'dir."
+  },
+  {
+    "id": "kim_03_orb_026",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Oksijen ile XO ve X₂O₃ bileşiklerini oluşturan X metali hipoklorit (ClO⁻) kökü ile,\nI. XClO\nII. X(ClO)₂\nIII. X(ClO)₃\nbileşiklerinden hangilerini oluşturabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Oksijen (O) iyonik bileşiklerinde -2 (O²⁻) değerlik alır. Buna göre X metalinin değerliklerini bulalım:\n   • XO bileşiğinde toplam yük 0 olmalı: X + (-2) = 0 ise X = +2 (X²⁺) değerliklidir.\n   • X₂O₃ bileşiğinde toplam yük 0 olmalı: 2·X + 3·(-2) = 0 ise X = +3 (X³⁺) değerliklidir.\n2) Yani X metali bileşiklerinde +2 ve +3 değerliklerini alabilmektedir.\n3) Hipoklorit kökü (ClO⁻) -1 yüklüdür. İyon yüklerini çaprazlayarak oluşabilecek bileşikleri yazalım:\n   • X²⁺ ve ClO⁻ iyonlarından → X(ClO)₂ oluşur (II doğru).\n   • X³⁺ ve ClO⁻ iyonlarından → X(ClO)₃ oluşur (III doğru).\n   • XClO bileşiği için X'in +1 değerlik alması gerekir, ancak verilen bilgilere göre X +1 değerlik almaz (I yanlış).\nSonuç: Cevap E'dir."
+  },
+  {
+    "id": "kim_03_orb_027",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "KF, KCl ve KBr bileşikleri ile ilgili,\nI. İyonik karakteri en yüksek olan KCl dir.\nII. Erime noktası en düşük olan KBr dir.\nIII. İyonik bağ sağlamlığı en fazla olan KF dir.\nyargılarından hangileri doğrudur? (₉F, ₁₇Cl, ₁₉K, ₃₅Br)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Elementlerin katman elektron dizilimlerinden periyodik sistemdeki yerlerini bulalım:\n   • ₁₉K (2) 8) 8) 1)): 4. periyot 1A grubu metalidir (K⁺ iyonu oluşturur).\n   • ₉F (2) 7)), ₁₇Cl (2) 8) 7)) ve ₃₅Br (2) 8) 18) 7)): 7A grubu halojenleridir (F⁻, Cl⁻, Br⁻ iyonları oluştururlar). Yukarıdan aşağıya sıralama F, Cl, Br şeklindedir.\n2) İyonik karakter, bağı oluşturan atomlar arasındaki elektronegatiflik farkı arttıkça artar. 7A grubunda yukarı çıkıldıkça elektronegatiflik arttığı için en elektronegatif atom F'dir. Bu nedenle K ile arasındaki elektronegatiflik farkı en büyük olan ve iyonik karakteri en yüksek olan bileşik KF'dir (I yanlış).\n3) İyonik bağ sağlamlığı iyon yükleriyle doğru, iyonlar arası uzaklıkla (iyon yarıçapıyla) ters orantılıdır. Üç bileşikte de iyon yükleri (+1 ve -1) aynıdır. 7A grubunda aşağı inildikçe iyon yarıçapı artar (F⁻ < Cl⁻ < Br⁻).\n   • En küçük yarıçaplı anyon F⁻ olduğundan iyonik bağ sağlamlığı en fazla olan KF'dir (III doğru).\n   • En büyük yarıçaplı anyon Br⁻ olduğundan iyonik bağ sağlamlığı en zayıf ve dolayısıyla erime noktası en düşük olan bileşik KBr'dir (II doğru).\nSonuç: Cevap D'dir."
+  },
+  {
+    "id": "kim_03_orb_028",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen iyon çiftlerinden elde edilen bileşiklerden hangisinin formülü yanlıştır? (İyon → Bileşik Formülü)",
+    "gorsel": null,
+    "siklar": [
+      "A) Fe³⁺, PO₄³⁻ → FePO₄",
+      "B) Pb⁴⁺, O²⁻ → PbO₂",
+      "C) Na⁺, CO₃²⁻ → Na₂CO₃",
+      "D) Ba²⁺, CN⁻ → BaCN₂",
+      "E) K⁺, NO₃⁻ → KNO₃"
+    ],
+    "cevap": "D) Ba²⁺, CN⁻ → BaCN₂",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İyonik bileşik formülü yazılırken katyon ve anyon yüklerinin mutlak değerleri çaprazlanarak alt indis olarak yazılır ve varsa en sade tam sayılara bölünür.\n2) Çok atomlu iyonların (köklerin) altına 1'den büyük bir sayı gelecekse kök mutlaka parantez içine alınmalıdır.\n3) Şıkları tek tek kontrol edelim:\n   • A) Fe³⁺ ve PO₄³⁻: +3 ve -3 yükler sadeleşir (1'e 1), formül FePO₄ olur (Doğru).\n   • B) Pb⁴⁺ ve O²⁻: 4 ve 2 sadeleşir (2 ve 1), çaprazlanınca PbO₂ olur (Doğru).\n   • C) Na⁺ ve CO₃²⁻: Yükler çaprazlanınca Na₂CO₃ olur (Doğru).\n   • D) Ba²⁺ ve CN⁻: Ba²⁺'nın 2'si siyanür (CN⁻) kökünün altına gelmelidir. Çok atomlu bir kök olduğu için parantez kullanılarak Ba(CN)₂ yazılmalıdır. BaCN₂ yazımı yanlıştır (Yanlış).\n   • E) K⁺ ve NO₃⁻: +1 ve -1 yükler 1'e 1 birleşir, formül KNO₃ olur (Doğru).\nSonuç: Cevap D'dir."
+  },
+  {
+    "id": "kim_03_orb_029",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Demir metali bileşiklerinde 2+ ya da 3+ değerlik alır.\nAşağıdaki iyonik bileşiklerden hangisinde demir elementi diğerlerinden farklı bir değerlik almıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) FeO",
+      "B) FeCl₂",
+      "C) FePO₄",
+      "D) FeSO₄",
+      "E) FeCO₃"
+    ],
+    "cevap": "C) FePO₄",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bileşiklerde katyon ve anyon yüklerinin toplamı sıfır olmalıdır. Anyonların yüklerini kullanarak her bileşikteki Fe iyonunun değerliğini bulalım:\n   • A) FeO: Oksijen (O²⁻) -2 yüklüdür → Fe + (-2) = 0 ⇒ Fe²⁺\n   • B) FeCl₂: Klor (Cl⁻) -1 yüklüdür → Fe + 2·(-1) = 0 ⇒ Fe²⁺\n   • C) FePO₄: Fosfat kökü (PO₄³⁻) -3 yüklüdür → Fe + (-3) = 0 ⇒ Fe³⁺\n   • D) FeSO₄: Sülfat kökü (SO₄²⁻) -2 yüklüdür → Fe + (-2) = 0 ⇒ Fe²⁺\n   • E) FeCO₃: Karbonat kökü (CO₃²⁻) -2 yüklüdür → Fe + (-2) = 0 ⇒ Fe²⁺\n2) Görüldüğü gibi FePO₄ bileşiğinde demir +3 değerlik, diğer tüm bileşiklerde ise +2 değerlik almıştır.\nSonuç: Cevap C'dir."
+  },
+  {
+    "id": "kim_03_orb_030",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki maddelerden hangisinde moleküller arası etkin olan bağ türü yanlış verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) H₂O (sıvı) — Hidrojen bağı",
+      "B) I₂ (katı) — London kuvvetleri",
+      "C) C₆H₁₄ (sıvı) — Dipol–dipol etkileşimleri",
+      "D) C₂H₅OH (sıvı) — Hidrojen bağı",
+      "E) PCl₃ (sıvı) — Dipol–dipol etkileşimleri"
+    ],
+    "cevap": "C) C₆H₁₄ (sıvı) — Dipol–dipol etkileşimleri",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Moleküller arası etkin etkileşimi bulmak için molekülün polar mı apolar mı olduğuna ve F, O, N atomlarına bağlı H içerip içermediğine bakarız.\n2) H₂O ve C₂H₅OH moleküllerinde O atomuna doğrudan bağlı H atomu (O–H) bulunduğu için etkin etkileşim hidrojen bağıdır (A ve D doğru).\n3) I₂ iki özdeş atomdan oluştuğu için apolar bir moleküldür; apolar moleküller arasında yalnızca London kuvvetleri etkindir (B doğru).\n4) PCl₃ molekülünde merkez P atomunda ortaklanmamış elektron çifti bulunduğundan molekül polardır; bu yüzden etkin etkileşim dipol–dipol etkileşimleridir (E doğru).\n5) C₆H₁₄ yalnızca karbon ve hidrojenden oluşan bir hidrokarbondur. Tüm hidrokarbonlar apolardır; dolayısıyla C₆H₁₄ molekülleri arasında dipol–dipol değil, yalnızca London kuvvetleri bulunur (C yanlış)."
+  },
+  {
+    "id": "kim_03_orb_031",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki madde çiftleri ve bunlar arasındaki etkileşim türlerinden hangisi yanlış verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) H₂O – CH₃OH : Hidrojen bağı",
+      "B) H₂O – CS₂ : Dipol – dipol",
+      "C) CCl₄ – I₂ : İndüklenmiş dipol – indüklenmiş dipol",
+      "D) NaCl – H₂O : İyon – dipol",
+      "E) C₅H₁₂ – C₆H₁₄ : İndüklenmiş dipol – indüklenmiş dipol"
+    ],
+    "cevap": "B) H₂O – CS₂ : Dipol – dipol",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) A şıkkında hem H₂O hem de CH₃OH moleküllerinde O–H bağı vardır; iki molekül arasında hidrojen bağı oluşur (Doğru).\n2) C ve E şıklarındaki CCl₄, I₂, C₅H₁₂ ve C₆H₁₄ apolar moleküllerdir. İki apolar tanecik arasında indüklenmiş dipol–indüklenmiş dipol (London) etkileşimi oluşur (Doğru).\n3) D şıkkında NaCl iyonik bir bileşik (Na⁺ ve Cl⁻ iyonları), H₂O ise polar bir moleküldür; aralarında iyon–dipol etkileşimi görülür (Doğru).\n4) B şıkkında H₂O polar (kalıcı dipol) olmasına rağmen CS₂ doğrusal ve simetrik yapılı apolar bir moleküldür (indüklenmiş dipol). Bu nedenle aralarındaki etkileşim dipol–dipol değil, dipol–indüklenmiş dipol etkileşimidir (Yanlış)."
+  },
+  {
+    "id": "kim_03_orb_032",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki maddelerden hangisinin yoğun fazda molekülleri arasında sadece indüklenmiş dipol–indüklenmiş dipol (London) kuvvetleri bulunur?",
+    "gorsel": null,
+    "siklar": [
+      "A) CH₃OH",
+      "B) CH₃Cl",
+      "C) HCl",
+      "D) H₂O",
+      "E) CH₄"
+    ],
+    "cevap": "E) CH₄",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Moleküller arasında yalnızca indüklenmiş dipol–indüklenmiş dipol (London) kuvvetlerinin bulunması için molekülün apolar olması gerekir.\n2) CH₃OH ve H₂O polar moleküllerdir; ayrıca O–H bağı içerdiklerinden hidrojen bağı, dipol–dipol ve London kuvvetlerini birlikte gösterirler.\n3) CH₃Cl ve HCl farklı tür atomların asimetrik/polar dağılımı nedeniyle polar moleküllerdir; aralarında hem dipol–dipol hem de London kuvvetleri bulunur.\n4) CH₄ ise simetrik düzgün dörtyüzlü yapıya sahip apolar bir hidrokarbondur; bu yüzden molekülleri arasında sadece London kuvvetleri bulunur."
+  },
+  {
+    "id": "kim_03_orb_033",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "London kuvvetleri ile ilgili,\n• Molekül kütlesi arttıkça London kuvvetleri artar.\n• Molekülün temas yüzeyi arttıkça London kuvvetleri artar.\nbilgileri veriliyor.\n\nBuna göre,\nI. CH₃CH₂CH₂CH₂CH₃\nII. CH₃CH₂CH₂CH₃\nIII. CH₃CH(CH₃)CH₃\nbileşiklerinin aynı şartlar altında kaynama noktaları arasındaki ilişki aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I > II > III",
+      "B) I > III > II",
+      "C) II > III > I",
+      "D) II > I > III",
+      "E) III > II > I"
+    ],
+    "cevap": "A) I > II > III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Verilen üç bileşik de yalnızca C ve H atomlarından oluşan apolar hidrokarbonlardır; yani moleküller arasında yalnızca London kuvvetleri bulunur ve London kuvveti arttıkça kaynama noktası artar.\n2) I. bileşik 5 karbonlu (C₅H₁₂), II. ve III. bileşikler ise 4 karbonludur (C₄H₁₀). Molekül kütlesi en büyük olan I'in London kuvvetleri ve kaynama noktası en büyüktür.\n3) II ve III aynı kapalı formüle (C₄H₁₀) ve aynı molekül kütlesine sahip izomerlerdir. Düz zincirli olan II'nin temas yüzeyi, dallanmış olan III'ten daha büyük olduğu için II'nin kaynama noktası III'ten yüksektir.\n4) Buna göre kaynama noktaları sıralaması I > II > III olur."
+  },
+  {
+    "id": "kim_03_orb_034",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Oda sıcaklığında sıvı haldeki H₂O molekülleri arasında;\nI. Hidrojen bağı\nII. Dipol–dipol etkileşimi\nIII. London kuvvetleri\nyukarıdaki etkileşimlerden hangileri bulunmaktadır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) H₂O molekülünde H atomu elektronegatifliği çok yüksek olan O atomuna bağlı olduğu için su molekülleri arasında hidrojen bağı bulunur (I doğru).\n2) H₂O polar bir molekül olduğu için kalıcı dipollere sahiptir; dolayısıyla molekülleri arasında dipol–dipol etkileşimi de görülür (II doğru).\n3) London (indüklenmiş dipol–indüklenmiş dipol) kuvvetleri elektron bulutu taşıyan bütün atom ve moleküller arasında istisnasız bulunur (III doğru).\n4) Soruda \"etkin olan\" değil \"hangileri bulunmaktadır\" diye sorulduğu için üç etkileşim türü de H₂O molekülleri arasında yer alır."
+  },
+  {
+    "id": "kim_03_orb_035",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "H₂O, CS₂, CCl₄, NH₃, HF, CH₄, CH₃OH, CH₃COOH\nYukarıda verilen bileşiklerden kaç tanesinde yoğun fazlarda molekülleri arasında hidrojen bağı bulunur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5",
+      "E) 6"
+    ],
+    "cevap": "D) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bir bileşiğin kendi molekülleri arasında hidrojen bağı oluşturabilmesi için molekülünde elektronegatifliği yüksek F, O veya N atomlarından birine doğrudan bağlı hidrojen (H-F, H-O veya H-N) bulunmalıdır.\n2) Verilen bileşikleri tek tek inceleyelim:\n- H₂O: O-H bağı içerir → Hidrojen bağı vardır.\n- CS₂: Apolar moleküldür ve F, O, N atomu içermez → Hidrojen bağı yoktur (London kuvvetleri etkindir).\n- CCl₄: Apolar moleküldür ve H atomu içermez → Hidrojen bağı yoktur.\n- NH₃: N-H bağı içerir → Hidrojen bağı vardır.\n- HF: H-F bağı içerir → Hidrojen bağı vardır.\n- CH₄: C-H bağı içerir, F, O, N yoktur → Hidrojen bağı yoktur.\n- CH₃OH: Yapısındaki -OH grubunda O-H bağı vardır → Hidrojen bağı vardır.\n- CH₃COOH: Yapısındaki -COOH grubunda O-H bağı vardır → Hidrojen bağı vardır.\n3) Hidrojen bağı bulunanlar H₂O, NH₃, HF, CH₃OH ve CH₃COOH olmak üzere toplam 5 tanedir."
+  },
+  {
+    "id": "kim_03_orb_036",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Zayıf etkileşimler ile ilgili,\nI. London kuvvetleri elektronların hareketi sonucu oluşur.\nII. Hidrojen bağları, dipol-dipol etkileşimlerinden daha zayıftır.\nIII. Gaz haldeki moleküller arasında, sıvı ve katı hale göre daha etkindirler.\nyukarıda yapılan genellemelerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. öncül: Elektronların atom veya molekül çevresindeki sürekli hareketi anlık yük dengesizlikleri (anlık dipoller) oluşturur; bu da komşu molekülde indüklenmiş dipol yaratarak London kuvvetlerini meydana getirir. Bu nedenle I doğrudur.\n2) II. öncül: Hidrojen bağları, zayıf etkileşimlerin en güçlü türüdür ve genel olarak normal dipol-dipol etkileşimlerinden daha kuvvetlidir. Bu nedenle II yanlıştır.\n3) III. öncül: Gaz fazında tanecikler birbirinden çok uzakta olduğu için moleküller arası zayıf etkileşimler yok denecek kadar azdır; zayıf etkileşimler katı ve sıvı (yoğun) fazlarda etkindir. Bu nedenle III yanlıştır."
+  },
+  {
+    "id": "kim_03_orb_037",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "a. CH₃CH₂OH\nb. CH₃OH\nc. CH₃SH\nYukarıda verilen sıvılarla ilgili;\nI. a ve b bileşiklerinde yoğun fazda kendi molekülleri arasında hidrojen bağları vardır.\nII. c'de baskın olan moleküller arası etkileşim türü dipol-dipol etkileşimleridir.\nIII. Aynı şartlar altında kaynama noktaları arasındaki ilişki; a > b > c şeklindedir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. öncül: CH₃CH₂OH (a) ve CH₃OH (b) moleküllerinde oksijene doğrudan bağlı hidrojen (-OH grubu) bulunur. Bu nedenle yoğun fazda kendi molekülleri arasında hidrojen bağı vardır (Doğru).\n2) II. öncül: CH₃SH (c) polar bir moleküldür ancak F, O veya N atomuna bağlı hidrojen içermediği için hidrojen bağı yapamaz; bu nedenle baskın etkileşim türü dipol-dipol etkileşimleridir (Doğru).\n3) III. öncül: Hidrojen bağı içeren a ve b bileşiklerinin kaynama noktaları, yalnızca dipol-dipol ve London kuvvetleri içeren c'den yüksektir. Hidrojen bağı yapabilen a ve b kıyaslandığında ise mol kütlesi ve elektron sayısı daha büyük olan CH₃CH₂OH'ın (a) London kuvvetleri daha güçlü olduğundan kaynama noktası CH₃OH'tan (b) büyüktür. Dolayısıyla kaynama noktası sıralaması a > b > c olur (Doğru)."
+  },
+  {
+    "id": "kim_03_orb_038",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "I. CH₄\nII. NH₃\nIII. HF\nYukarıda verilen bileşiklerden hangilerinin yoğun fazlarında, molekülleri arasında hidrojen bağı bulunmaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Moleküller arası hidrojen bağı oluşabilmesi için hidrojen atomunun F, O veya N atomlarından birine doğrudan bağlı olması gerekir.\n2) I. CH₄: Yalnızca C-H bağları içerir, F, O veya N atomu yoktur ve apolar bir moleküldür. Molekülleri arasında yalnızca London kuvvetleri bulunur, hidrojen bağı bulunmaz.\n3) II. NH₃: N-H bağı içerdiği için kendi molekülleri arasında hidrojen bağı oluşturur.\n4) III. HF: H-F bağı içerdiği için kendi molekülleri arasında hidrojen bağı oluşturur.\n5) Buna göre hidrojen bağı bulunmayan yalnız I (CH₄) bileşiğidir."
+  },
+  {
+    "id": "kim_03_orb_039",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Aşağıdakilerden hangisi bir kimyasal değişim örneğidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Su buharının yoğunlaşması",
+      "B) Gümüşün açık havada zamanla kararması",
+      "C) Demir çubuğun dövülerek levha haline getirilmesi",
+      "D) Platin bir telin alevde ısıtılıp soğutulması",
+      "E) Bakır telin elektriği iletmesi"
+    ],
+    "cevap": "B) Gümüşün açık havada zamanla kararması",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Fiziksel değişimde maddenin iç yapısı (kimliği) değişmez, yalnızca görünümü, hâli veya şekli değişir. Kimyasal değişimde ise yeni maddeler oluşur ve maddenin kimliği değişir.\n2) Su buharının yoğunlaşması hâl değişimidir (fiziksel). Demirin dövülmesi şekil değişimidir (fiziksel). Platinin alevle tepkime vermeden ısınıp soğuması ve bakırın elektron hareketiyle elektriği iletmesi fiziksel olaylardır.\n3) Gümüşün açık havada zamanla kararması ise havadaki kükürtlü bileşiklerle ve oksijenle tepkimeye girerek gümüş sülfür (Ag₂S) gibi yeni bir bileşik oluşturmasıdır. Bu nedenle kimyasal değişimdir. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_03_orb_040",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Sodyum (Na) metali suya atıldığında bir patlama meydana gelir ve H₂ gazı açığa çıkar.\nBu olayla ilgili,\nI. Kimyasal bir değişim olmuştur.\nII. Tepkimeye giren maddelerin kimlik özellikleri korunmuştur.\nIII. H₂ gazının yanı sıra başka yeni maddeler de oluşmuştur.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sodyum (Na) aktif bir metaldir ve su (H₂O) ile tepkimeye girerek sodyum hidroksit (NaOH) ve hidrojen gazı (H₂) oluşturur.\n2) Yeni maddeler ve gaz çıkışı gerçekleştiği için olay kimyasal bir değişimdir (I. yargı doğru).\n3) Kimyasal değişimlerde tepkimeye giren maddelerin atomları yeniden düzenlenerek farklı maddeler oluşturduğundan kimlik özellikleri korunmaz (II. yargı yanlış).\n4) Tepkime sonucunda H₂ gazının yanında NaOH bileşiği de oluşur (III. yargı doğru). Yanlış olan yalnız II olduğundan doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_03_orb_041",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "I. Katı karbon dioksitin (CO₂) süblimleşmesi\nII. NaCl çözeltisinin elektrik akımını iletmesi\nIII. Ca metalinin HCl çözeltisine atıldığında H₂ açığa çıkması\nYukarıdaki olaylarda meydana gelen değişimlerin türü aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I: Fiziksel, II: Kimyasal, III: Kimyasal",
+      "B) I: Fiziksel, II: Fiziksel, III: Kimyasal",
+      "C) I: Kimyasal, II: Kimyasal, III: Kimyasal",
+      "D) I: Kimyasal, II: Fiziksel, III: Fiziksel",
+      "E) I: Fiziksel, II: Kimyasal, III: Fiziksel"
+    ],
+    "cevap": "A) I: Fiziksel, II: Kimyasal, III: Kimyasal",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. olayda katı CO₂ doğrudan gaz hâline geçmektedir. Süblimleşme bir hâl değişimi olduğu için maddenin yapısı değişmez, fizikseldir.\n2) II. olayda tuzlu su gibi elektrolit çözeltilerin elektrik akımını iletmesi iyon hareketiyle gerçekleşir ve elektrotlarda kimyasal tepkimeler (elektroliz) meydana geldiği için kimyasal değişim kabul edilir.\n3) III. olayda kalsiyum (Ca) metali asitle tepkimeye girerek tuz (CaCl₂) ve hidrojen gazı (H₂) oluşturur; bu olay kimyasal değişimdir.\n4) Sırasıyla Fiziksel, Kimyasal, Kimyasal olduğu için doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_03_orb_042",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "I. Kağıdın yanması\nII. Sütten yoğurt yapılması\nIII. Şekerin suda çözünmesi\nYukarıdaki olaylardan hangileri kimyasal değişmeye örnek olarak verilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kağıdın yanması bir yanma tepkimesidir; kül ve gazlar gibi yeni maddeler oluştuğu için kimyasal değişimdir.\n2) Sütten yoğurt yapılması mayalanma (fermantasyon) olayıdır; sütün yapısı değişerek laktik asit gibi yeni maddeler oluştuğu için kimyasal değişimdir.\n3) Şekerin suda çözünmesinde ise şeker molekülleri su molekülleri arasına dağılır, kimyasal yapısı değişmez (su buharlaştırılırsa şeker geri elde edilir), yani fizikseldir.\n4) Bu nedenle kimyasal değişime örnek olanlar I ve II'dir. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "kim_03_orb_043",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Aşağıdakilerden hangisi fiziksel bir değişim örneğidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Fotosentez",
+      "B) Çöplerde metan gazının patlaması",
+      "C) Deniz suyundan tuz elde edilmesi",
+      "D) Bronz heykellerin zamanla yeşil renk alması",
+      "E) Benzenin yanması"
+    ],
+    "cevap": "C) Deniz suyundan tuz elde edilmesi",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Fiziksel değişimde maddenin kimliği değişmez; buharlaştırma ve kristallendirme gibi yöntemler fiziksel süreçlerdir.\n2) Fotosentez (yeni besin ve O₂ üretimi), metan gazının patlaması (yanma), bronzun zamanla oksitlenip yeşillenmesi (paslanma/korozyon) ve benzenin yanması yeni maddeler oluşturan kimyasal olaylardır.\n3) Deniz suyundan suyun buharlaştırılmasıyla tuz elde edilmesi ise karışımdan ayırma ve hâl değişimi içerdiği için fiziksel bir değişimdir. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_03_orb_044",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "I. Suyun elektrolizi\nII. Buzun erimesi\nYukarıda verilen olaylarla ilgili aşağıdaki yargılardan hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) II.'de maddenin molekül yapısı değişmez.",
+      "B) I. kimyasal bir olaydır.",
+      "C) I. ekzotermik bir olaydır.",
+      "D) I. ve II.'de toplam kütle korunur.",
+      "E) II. olay ısı alarak gerçekleşir."
+    ],
+    "cevap": "C) I. ekzotermik bir olaydır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. olay olan suyun elektrolizi, suya elektrik enerjisi verilerek H₂ ve O₂ gazlarına ayrıştırılmasıdır. Yeni maddeler oluştuğu için kimyasaldır (B doğru) ve dışarıdan enerji aldığı için endotermiktir (ısı alan). Dolayısıyla ekzotermik (ısı veren) değildir (C yanlış).\n2) II. olay olan buzun erimesi hâl değişimidir; H₂O molekül yapısı değişmez (A doğru) ve katıdan sıvıya geçerken ortamdan ısı alır (E doğru).\n3) Hem fiziksel hem de kimyasal tüm olaylarda toplam kütle korunur (D doğru). Yanlış olan C şıkkıdır."
+  },
+  {
+    "id": "kim_03_orb_045",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Aşağıdakilerden hangisi kimyasal değişime örnektir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kömürün toz haline getirilmesi",
+      "B) Kömürün küle dönüştürülmesi",
+      "C) Camın kırılarak parçalanması",
+      "D) Camın elmasla kesilmesi",
+      "E) Odunun talaş haline getirilmesi"
+    ],
+    "cevap": "B) Kömürün küle dönüştürülmesi",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Parçalama, kesme, kırma ve öğütme gibi işlemler yalnızca maddenin boyutunu ve şeklini değiştirir; iç yapısını değiştirmez (fiziksel değişim).\n2) Kömürün toz haline getirilmesi, camın kırılması veya kesilmesi ve odunun talaş yapılması bu tür fiziksel olaylardır.\n3) Kömürün küle dönüştürülmesi ise yanma tepkimesi sonucu gerçekleşir ve kömürden farklı özellikte yeni maddeler oluşur. Bu nedenle kimyasal değişimdir. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_03_orb_046",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "I. Saf bir bakır telin açık havada zamanla renginin değişmesi\nII. Bir metal çubuğun asit çözeltisine daldırıldığında zamanla kütlesinin azalması\nIII. Bir gazın yüksek basınç altında soğutularak sıvılaştırılması\nYukarıda verilen değişimlerden hangileri fizikseldir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) I. olayda bakır telin havadaki oksijen, su buharı ve diğer gazlarla tepkimeye girerek renk değiştirmesi (oksitlenme/korozyon) kimyasal bir değişimdir.\n2) II. olayda metal çubuğun asit çözeltisinde çözünerek kütlesinin azalması, metalin asitle kimyasal tepkimeye girip yeni bileşikler ve gaz oluşturmasıdır (kimyasal).\n3) III. olayda bir gazın basınç ve soğutma ile sıvılaşması yalnızca tanecikler arası uzaklığın azaldığı bir hâl değişimidir; maddenin kimliği değişmez (fiziksel).\n4) Fiziksel olan yalnız III olduğundan doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_03_orb_047",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Canlı organizmalarda gerçekleşen;\nI. Fotosentez\nII. Sindirim\nIII. Solunum\nolaylarından hangileri kimyasal değişim sonucu meydana gelir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Fotosentezde karbondioksit (CO₂) ve su (H₂O), ışık enerjisiyle glikoz (C₆H₁₂O₆) ve oksijen gazına (O₂) dönüşür; yeni maddeler oluştuğu için kimyasal değişimdir.\n2) Sindirimde büyük besin molekülleri enzimler yardımıyla kimyasal bağları kırılarak daha küçük yapı taşlarına parçalanır; kimyasal değişimdir.\n3) Hücresel solunumda besinler oksijenle veya oksijensiz olarak parçalanıp CO₂, H₂O ve enerjiye dönüştürülür; kimyasal değişimdir.\n4) Üç olay da kimyasal değişim sonucu meydana geldiği için doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_03_orb_048",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Aşağıda bazı tanecikler ve karşılarında kimyasal türleri verilmiştir.\nHangi taneciğin karşısındaki kimyasal tür sınıflandırması yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Ne - Atom",
+      "B) O₂ - Molekül",
+      "C) NH₄⁺ - İyon",
+      "D) N₂O₅ - Molekül",
+      "E) P₄ - Atom"
+    ],
+    "cevap": "E) P₄ - Atom",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Atom, elementin bütün özelliklerini taşıyan tekil nötr taneciktir (soygazlar ve metaller gibi): Ne bir soygazdır, dolayısıyla atomdur (A doğru).\n2) Molekül, en az iki ametal atomunun kovalent bağla birleşmesiyle oluşan yüksüz taneciktir: O₂ (element molekülü) ve N₂O₅ (bileşik molekülü) moleküldür (B ve D doğru).\n3) İyon, elektron almış veya vermiş yüklü taneciktir: NH₄⁺ artı yüklü çok atomlu bir katyondur, yani iyondur (C doğru).\n4) P₄ dört fosfor atomunun birleşmesiyle oluştuğu için tek bir atom değil, element molekülüdür. Bu nedenle E şıkkı yanlıştır."
+  },
+  {
+    "id": "kim_03_orb_049",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "H• + •H → H₂ + 436 kJ/mol\nYukarıda hidrojen atomlarının hidrojen molekülüne dönüşmesine ait denklem verilmiştir.\nBuna göre, aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Bağ oluşum tepkimesidir.",
+      "B) Kimyasal tür değişmiştir.",
+      "C) H₂ molekülü yüksek enerjilidir.",
+      "D) H atomları kararsızdır.",
+      "E) 436 kJ/mol H - H bağ enerjisidir."
+    ],
+    "cevap": "C) H₂ molekülü yüksek enerjilidir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İki hidrojen atomu (H•) birleşerek kovalent bağlı H₂ molekülünü oluşturduğu için bu bir bağ oluşum tepkimesidir (A doğru).\n2) Başlangıçta kimyasal tür atom iken ürünlerde moleküle dönüşmüştür, yani kimyasal tür değişmiştir (B doğru).\n3) Tepkime sonunda 436 kJ/mol ısı açığa çıkmıştır (ekzotermik). Enerji veren sistem daha düşük enerjili ve daha kararlı hale geçer; bu nedenle H atomları kararsız, oluşan H₂ molekülü ise daha düşük enerjilidir (D ve E doğru, C yanlıştır)."
+  },
+  {
+    "id": "kim_03_orb_050",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "I. Sıvı H₂O'da, H₂O molekülleri arası,\nII. N₂ gazında, N ile N atomları arası,\nIII. Katı KCl'de, K⁺ ve Cl⁻ iyonları arası\nYukarıdaki çekim kuvvetlerinden hangileri zayıf etkileşimler sınıfına girer?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kimyasal türler arası etkileşimler güçlü (kimyasal bağlar: iyonik, kovalent, metalik) ve zayıf (fiziksel bağlar: moleküller arası etkileşimler) olarak ikiye ayrılır.\n2) I. öncülde sıvı H₂O'daki moleküller arası çekim kuvvetleri (hidrojen bağı ve van der Waals kuvvetleri) söz konusudur; moleküller arası etkileşimler zayıf etkileşimdir.\n3) II. öncülde N₂ molekülündeki N atomları arasında apolar kovalent bağ, III. öncülde ise K⁺ ve Cl⁻ iyonları arasında iyonik bağ vardır; ikisi de güçlü etkileşimdir.\n4) Bu nedenle yalnızca I zayıf etkileşim sınıfına girer."
+  },
+  {
+    "id": "kim_03_orb_051",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "I. Mg²⁺\nII. PO₄³⁻\nIII. P₄\nIV. CO₂\nV. K\nYukarıda verilen kimyasal türlerle ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I. tek atomlu, II. çok atomlu iyondur.",
+      "B) III. ve IV. moleküler yapılıdır.",
+      "C) V. atomdur.",
+      "D) I.'deki taneciğin proton sayısı elektron sayısından farklıdır.",
+      "E) IV. element, III. bileşik molekülüdür."
+    ],
+    "cevap": "E) IV. element, III. bileşik molekülüdür.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Mg²⁺ tek atomlu bir katyon, PO₄³⁻ ise birden fazla atom içeren bir anyondur (A doğru). Katyon olduğu için Mg²⁺ iyonunda proton sayısı elektron sayısından 2 fazladır (D doğru).\n2) P₄ aynı tür ametal atomlarından oluşan element molekülü, CO₂ ise farklı tür ametal atomlarından oluşan bileşik molekülüdür; her ikisi de moleküler yapılıdır (B doğru).\n3) K (potasyum) nötr ve tekil olduğundan atomdur (C doğru).\n4) E şıkkında element ve bileşik molekülü tanımları yer değiştirilmiştir: IV (CO₂) bileşik molekülü, III (P₄) element molekülüdür. Bu yüzden E yanlıştır."
+  },
+  {
+    "id": "kim_03_orb_052",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Kimyasal bağlarla ilgili,\nI. Güçlü etkileşimlerdir.\nII. Elektron alışverişi ile kovalent bağlar oluşur.\nIII. Elektronların ortaklaşa kullanılması ile iyonik bağlar oluşur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kimyasal bağlar (iyonik, kovalent ve metalik bağlar) atom veya iyonları bir arada tutan güçlü etkileşimlerdir (I doğru).\n2) İyonik bağ elektron alışverişi ile, kovalent bağ ise elektronların ortaklaşa kullanılması ile oluşur.\n3) II ve III. öncüllerde bu tanımlar ters yazıldığı için ikisi de yanlıştır. Doğru cevap Yalnız I'dir."
+  },
+  {
+    "id": "kim_03_orb_053",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "H₂, Fe, SO₄²⁻ kimyasal türlerinin sınıflandırılması aşağıdakilerden hangisinde doğru olarak yapılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Atom: H₂, Molekül: SO₄²⁻, İyon: Fe",
+      "B) Atom: Fe, Molekül: H₂, İyon: SO₄²⁻",
+      "C) Atom: H₂, Molekül: Fe, İyon: SO₄²⁻",
+      "D) Atom: Fe, Molekül: SO₄²⁻, İyon: H₂",
+      "E) Atom: SO₄²⁻, Molekül: H₂, İyon: Fe"
+    ],
+    "cevap": "B) Atom: Fe, Molekül: H₂, İyon: SO₄²⁻",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Fe (demir) tekil ve yüksüz bir metal atomudur → Atom.\n2) H₂ iki hidrojen atomunun kovalent bağla birleşmesiyle oluşan yüksüz bir yapıdır → Molekül.\n3) SO₄²⁻ üzerinde 2⁻ yük taşıyan çok atomlu bir gruptur (sülfat anyonu) → İyon.\n4) Doğru eşleştirme B şıkkında verilmiştir."
+  },
+  {
+    "id": "kim_03_orb_054",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Bağ enerjileri ile ilgili;\nI. Bağ enerjisi ne kadar büyükse bağ o kadar sağlamdır.\nII. Bağ oluşumları sırasında enerji açığa çıkar.\nIII. Genellikle bağ enerjisi 40 kJ/mol'den fazla olan etkileşimler güçlü etkileşimler sınıfına girer.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Bağ enerjisi, bir bağı kırmak için verilmesi gereken (veya bağ oluşurken açığa çıkan) enerjidir; bağ enerjisi büyüdükçe bağı kırmak zorlaşır, yani bağ daha sağlam olur (I doğru).\n2) Bağ oluşumu sırasında tanecikler daha kararlı ve düşük enerjili duruma geçer, bu yüzden dışarıya enerji verilir (II doğru).\n3) Türler arası etkileşimlerde yaklaşık 40 kJ/mol sınırı referans alınır; bu değerin üzerindeki etkileşimler genellikle güçlü etkileşim kabul edilir (III doğru)."
+  },
+  {
+    "id": "kim_03_orb_055",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Aşağıda bazı element atomlarının katman elektron dizilimleri verilmiştir:\n• ₁₂X: 2 - 8 - 2\n• ₈Y: 2 - 6\n• ₁₉Z: 2 - 8 - 8 - 1\n• ₁₇T: 2 - 8 - 7\n\nBuna göre;\nI. X ile Y\nII. Z ile T\nIII. Y ile T\nelement çiftlerinden hangileri aralarında iyonik bağlı bileşik oluşturmaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İyonik bağ, elektron vermeye yatkın bir metal atomu ile elektron almaya yatkın bir ametal atomu arasında elektron alışverişi sonucunda oluşur.\n2) Katman elektron dizilimlerinin son rakamına (değerlik elektron sayısına) bakarak elementlerin sınıfını belirleyelim:\n   • ₁₂X (2 - 8 - 2): Son katmanında 2 elektron vardır (2A grubu → metal).\n   • ₈Y (2 - 6): Son katmanında 6 elektron vardır (6A grubu → ametal).\n   • ₁₉Z (2 - 8 - 8 - 1): Son katmanında 1 elektron vardır (1A grubu → metal).\n   • ₁₇T (2 - 8 - 7): Son katmanında 7 elektron vardır (7A grubu → ametal).\n3) Çiftleri inceleyelim:\n   • I. X (metal) ile Y (ametal) → İyonik bağlı bileşik oluşturur.\n   • II. Z (metal) ile T (ametal) → İyonik bağlı bileşik oluşturur.\n   • III. Y (ametal) ile T (ametal) → İki ametal elektron ortaklaşması yapar, bu yüzden iyonik değil kovalent bağlı bileşik oluştururlar."
+  },
+  {
+    "id": "kim_03_orb_056",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki iyonik bileşiklerden hangisini oluşturan katyon veya anyon yanlış verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Bileşik: NaNO₃ | Katyon: Na⁺ | Anyon: NO₃⁻",
+      "B) Bileşik: NH₄NO₃ | Katyon: NH₃⁺ | Anyon: NO₄⁻",
+      "C) Bileşik: Na₂C₂O₄ | Katyon: Na⁺ | Anyon: C₂O₄²⁻",
+      "D) Bileşik: KHCO₃ | Katyon: K⁺ | Anyon: HCO₃⁻",
+      "E) Bileşik: LiOH | Katyon: Li⁺ | Anyon: OH⁻"
+    ],
+    "cevap": "B) Bileşik: NH₄NO₃ | Katyon: NH₃⁺ | Anyon: NO₄⁻",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İyonik bileşikler artı yüklü katyonlar ile eksi yüklü anyonların elektrostatik çekimiyle oluşur. Çok atomlu iyonlara (kök iyonlara) dikkat etmek gerekir.\n2) Şıkları tek tek kontrol edelim:\n   • A) NaNO₃ (sodyum nitrat): Na⁺ katyonu ve NO₃⁻ (nitrat) anyonundan oluşur. Doğrudur.\n   • B) NH₄NO₃ (amonyum nitrat): Bu bileşik NH₄⁺ (amonyum) katyonu ile NO₃⁻ (nitrat) anyonundan oluşur. Şıkta katyon NH₃⁺, anyon ise NO₄⁻ olarak yanlış yazılmıştır.\n   • C) Na₂C₂O₄ (sodyum okzalat): Na⁺ ve C₂O₄²⁻ (okzalat) iyonlarından oluşur. Doğrudur.\n   • D) KHCO₃ (potasyum bikarbonat): K⁺ ve HCO₃⁻ (bikarbonat) iyonlarından oluşur. Doğrudur.\n   • E) LiOH (lityum hidroksit): Li⁺ ve OH⁻ (hidroksit) iyonlarından oluşur. Doğrudur."
+  },
+  {
+    "id": "kim_03_orb_057",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "• NH₄⁺ (Amonyum katyonu)\n• (PO₄)³⁻ (Fosfat anyonu)\nNH₄⁺ katyonu ile PO₄³⁻ anyonunun oluşturduğu iyonik bağlı bileşiğin formülü aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) NH₄PO₄",
+      "B) (NH₄)₃PO₄",
+      "C) NH₄(PO₄)₃",
+      "D) (NH₄)₄PO₄",
+      "E) NH₃PO₄"
+    ],
+    "cevap": "B) (NH₄)₃PO₄",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İyonik bileşik formülü yazılırken toplam yükün sıfır olması için iyonların yüklerinin sayısal değerleri çaprazlanarak diğer iyonun sağ alt köşesine yazılır.\n2) NH₄⁺ iyonunun yükü +1, PO₄³⁻ iyonunun yükü -3'tür.\n3) Çaprazlama yapıldığında PO₄³⁻ iyonunun 3 sayısı NH₄⁺ iyonunun altına, NH₄⁺ iyonunun 1 sayısı ise PO₄³⁻ iyonunun altına gelir (1 sayısı formülde yazılmaz).\n4) Çok atomlu bir kök (NH₄⁺) birden fazla kullanılacaksa parantez içine alınır. Bu nedenle formül (NH₄)₃PO₄ olur."
+  },
+  {
+    "id": "kim_03_orb_058",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Metal ile ametal atomları arasında iyonik bağlı bileşikler oluşur.\nBu bileşikleri bir arada tutan iyonik bağın oluşumunda, aşağıdaki olaylardan hangisi gerçekleşmez?",
+    "gorsel": null,
+    "siklar": [
+      "A) Metal elektron vererek katyona dönüşür.",
+      "B) Ametal elektron alarak anyona dönüşür.",
+      "C) Metal atomunun çapı küçülür.",
+      "D) Ametal atomlarının son yörüngelerindeki elektronlar ortaklaşa kullanılır.",
+      "E) A grubu elementleri elektron alarak veya vererek değerlik elektronlarını dublet ya da oktete tamamlar."
+    ],
+    "cevap": "D) Ametal atomlarının son yörüngelerindeki elektronlar ortaklaşa kullanılır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İyonik bağ, metal atomunun ametal atomuna elektron vermesi (elektron alışverişi) ile oluşur.\n2) Metal elektron verip (+) yüklü katyon olurken kalan elektronlar çekirdek tarafından daha güçlü çekildiği için atom çapı küçülür (A ve C doğru).\n3) Ametal elektron alarak (-) yüklü anyon olur (B doğru).\n4) Bu alışveriş sırasında A grubu elementleri kararlı soygaz elektron düzenine (2 elektrona yani dublete veya 8 elektrona yani oktete) ulaşır (E doğru).\n5) Elektronların ortaklaşa kullanılması iyonik bağda değil, ametal atomları arasındaki kovalent bağda gerçekleşir. Bu nedenle D seçeneği gerçekleşmez."
+  },
+  {
+    "id": "kim_03_orb_059",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "İyonik bileşikler ve iyonik çekim güçleri ile ilgili aşağıda verilenlerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) İyonik bileşikler kristal örgü yapısındadır.",
+      "B) İyonik çekim güçleri yöne bağlı değildir.",
+      "C) İyonik bileşikler katı halde elektrik akımını iletmezler.",
+      "D) İyonların yükü artarsa, aralarındaki güçleri azalır.",
+      "E) İyonik bileşikler kırılgan yapıdadırlar."
+    ],
+    "cevap": "D) İyonların yükü artarsa, aralarındaki güçleri azalır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) İyonik bileşikler, (+) ve (-) yüklü iyonların düzenli biçimde dizildiği iyonik kristal örgü yapısındadır (A doğru).\n2) Elektrostatik çekim kuvveti her yöne doğru eşit etki ettiği için yöne bağlı değildir (B doğru).\n3) Katı halde iyonlar serbestçe hareket edemediğinden elektriği iletmezler; yalnızca eritildiklerinde veya suda çözündüklerinde iletirler (C doğru).\n4) Dışarıdan bir darbe uygulandığında aynı yüklü iyonlar yan yana gelip birbirini iteceği için kırılgan yapıdadırlar (E doğru).\n5) İyonlar arasındaki elektrostatik çekim kuvveti iyonların yüklerinin çarpımıyla doğru orantılıdır. İyon yükü arttıkça çekim gücü azalmaz, aksine artar (D yanlış)."
+  },
+  {
+    "id": "kim_03_orb_060",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Ca(NO₃)₂ bileşiği ile ilgili aşağıdakilerden hangisi yanlıştır? (₇N, ₈O, ₂₀Ca)",
+    "gorsel": null,
+    "siklar": [
+      "A) İyonik yapılı bir bileşiktir.",
+      "B) Oda koşullarında katı haldedir.",
+      "C) Erime noktası çok düşüktür.",
+      "D) Suda, Ca(NO₃)₂(k) —(su)→ Ca²⁺(suda) + 2NO₃⁻(suda) denklemine göre çözünür.",
+      "E) Hem iyonik hem de kovalent bağ içerir."
+    ],
+    "cevap": "C) Erime noktası çok düşüktür.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) ₂₀Ca (2-8-8-2) bir metaldir ve Ca²⁺ katyonunu oluşturur. NO₃⁻ (nitrat) ise ametal olan ₇N ve ₈O atomlarından oluşan bir anyon köküdür.\n2) Ca²⁺ katyonu ile NO₃⁻ anyonu arasında iyonik bağ vardır; bu nedenle Ca(NO₃)₂ iyonik yapılıdır (A doğru).\n3) İyonik bileşiklerdeki güçlü elektrostatik çekim nedeniyle tüm iyonik bileşikler oda koşullarında katı haldedir (B doğru) ve erime noktaları çok yüksektir (C yanlış).\n4) Suda çözündüğünde Ca²⁺ ve 2 adet NO₃⁻ iyonuna ayrışır (D doğru).\n5) Bileşikte Ca²⁺ ile NO₃⁻ arasında iyonik bağ, NO₃⁻ kökünün kendi içindeki N ve O ametalleri arasında ise kovalent bağ bulunur (E doğru)."
+  },
+  {
+    "id": "kim_03_orb_061",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "₂₀Ca ile ₁₇Cl elementlerinin oluşturduğu bileşikle ilgili;\nI. Sıvı halde elektriği iletir.\nII. Sulu çözeltisinde Ca²⁺ ve Cl⁻ iyonları bulunur.\nIII. Bileşiğin formülü CaCl₂'dir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Elementlerin katman elektron dizilimlerini yazalım:\n   • ₂₀Ca: 2 - 8 - 8 - 2 (2A metali → 2 elektron verip Ca²⁺ olur).\n   • ₁₇Cl: 2 - 8 - 7 (7A ametali → 1 elektron alıp Cl⁻ olur).\n2) Ca²⁺ ve Cl⁻ iyonlarının yüklerini çaprazladığımızda oluşan iyonik bileşiğin formülü CaCl₂ olur (III. yargı doğru).\n3) İyonik bileşikler katı halde elektriği iletmezken, eritildiklerinde (sıvı halde) serbest hareket eden iyonlar sayesinde elektriği iletirler (I. yargı doğru).\n4) CaCl₂ suda çözündüğünde iyonlarına ayrışır ve çözeltide Ca²⁺ ile Cl⁻ iyonları bulunur (II. yargı doğru).\n5) Üç yargı da doğrudur."
+  },
+  {
+    "id": "kim_03_orb_062",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "X ve Y elementlerinin katman elektron dağılımları,\nX: 2 – 8 – 2\nY: 2 – 8 – 7\nşeklindedir.\nBuna göre,\nI. X, 2 elektron verdiğinde, Y ise 1 elektron aldığında oktet kuralına uyar.\nII. X ve Y arasında elektron alışverişi ile iyonik bağ oluşur.\nIII. X ve Y arasında oluşan bileşikte X anyon, Y katyondur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) X'in son katmanında 2 elektron vardır (metal). Bu 2 elektronu verirse dizilimi 2 - 8 olur; son katmanında 8 elektron kaldığı için oktet kuralına uyar ve X²⁺ katyonuna dönüşür.\n2) Y'nin son katmanında 7 elektron vardır (ametal). 1 elektron alırsa dizilimi 2 - 8 - 8 olur; son katmanı 8'e tamamlandığı için oktet kuralına uyar ve Y⁻ anyonuna dönüşür. (I. yargı doğru).\n3) X metali ile Y ametali arasında elektron alışverişi gerçekleşeceğinden iyonik bağ oluşur (II. yargı doğru).\n4) Oluşan bileşikte elektron veren X (+) yüklü katyon, elektron alan Y ise (-) yüklü anyon olur. III. yargıda tam tersi söylendiği için yanlıştır."
+  },
+  {
+    "id": "kim_03_ayd_001",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Kimyasal bağlarla ilgili;\nI. Atomların birbirini çekme kuvveti itme kuvvetinden baskındır.\nII. Atomlar arasında elektron alışverişi ile oluşurlar.\nIII. Atomlar arasında elektron ortaklaşması ile oluşur.\n\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "İki atom yaklaştığında çekirdekler ve elektronlar arasında hem çekme hem de itme kuvvetleri oluşur. Kimyasal bağın oluşabilmesi için çekme kuvvetlerinin itme kuvvetlerinden baskın (büyük) olması gerekir; bu nedenle I. yargı kesinlikle doğrudur. Kimyasal bağlar elektron alışverişiyle (iyonik bağ), elektron ortaklaşmasıyla (kovalent bağ) veya metalik bağ şeklinde oluşabileceği için II ve III. yargılar her kimyasal bağ için kesin değildir."
+  },
+  {
+    "id": "kim_03_ayd_002",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Kimyasal tür – Örnek\nI. İyon – Fe³⁺\nII. Atom – Ag\nIII. Molekül – NaCl\n\nYukarıda kimyasal türlerin karşılarında örnekler verilmiştir.\nBuna göre, eşleştirmelerden hangileri doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) Yalnız II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Elektron almış veya vermiş yüklü taneciklere iyon denir; Fe³⁺ bir katyon (iyon) olduğu için I. eşleştirme doğrudur. Ag, elementin tek atomlu hâli olduğundan atom örneğidir ve II. eşleştirme doğrudur. NaCl ise metal (Na) ve ametal (Cl) arasında elektron alışverişiyle oluşan iyonik bir bileşiktir; iyonik bileşikler molekül yapılı değil, iyonik kristal (birim hücre) yapılıdır. Bu nedenle III. eşleştirme yanlıştır."
+  },
+  {
+    "id": "kim_03_ayd_003",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Kimyasal türler ile ilgili;\nI. Bileşiklerin tümü moleküler yapılıdır.\nII. Birden fazla tür atom içeren yüklü taneciklere kimyasal kök denir.\nIII. Elementler atomik veya moleküler yapıda olabilir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Kovalent bağlı bileşikler (örneğin H₂O, CO₂) moleküler yapılıyken iyonik bağlı bileşikler (örneğin NaCl) moleküler yapıda değildir; bu yüzden I. yargı yanlıştır. Birden fazla atomun bir araya gelerek oluşturduğu yüklü gruplara (örneğin NH₄⁺, SO₄²⁻) kimyasal kök denir; II. yargı doğrudur. Elementler tek atomlu (He, Fe gibi atomik) veya birden fazla aynı tür atomun bağlanmasıyla (H₂, O₂, O₃ gibi moleküler) bulunabilir; III. yargı doğrudur."
+  },
+  {
+    "id": "kim_03_ayd_004",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Türler arası etkileşimler ile ilgili;\nI. Güçlü etkileşimler kimyasal bağlardır.\nII. Zayıf etkileşimler fiziksel bağlardır.\nIII. Bir bağın kırılması için 40 kJ den fazla enerji gerekiyorsa genellikle güçlü etkileşim olarak sınıflandırılır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) II ve III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Atomlar arasında gerçekleşen ve maddenin kimyasal özelliklerini belirleyen güçlü etkileşimler (iyonik, kovalent ve metalik bağlar) kimyasal bağlardır. Moleküller arasında gerçekleşen ve erime, kaynama gibi fiziksel değişimleri etkileyen zayıf etkileşimler ise fiziksel bağlardır. Genel kural olarak bir etkileşimi koparmak için gereken enerji 40 kJ/mol'den büyükse güçlü etkileşim, küçükse zayıf etkileşim olarak sınıflandırılır. Üç yargı da doğrudur."
+  },
+  {
+    "id": "kim_03_ayd_005",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Bağ – Bağ Enerjisi (kJ/mol)\nI. X – X : 326\nII. Y – Y : 215\nIII. Z – Z : 846\n\nYukarıda bazı moleküllerin bağ enerjileri verilmiştir.\nBuna göre, bağ sağlamlıklarının büyükten küçüğe doğru sıralanışı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I - II - III",
+      "B) III - II - I",
+      "C) II - III - I",
+      "D) III - I - II",
+      "E) II - I - III"
+    ],
+    "cevap": "D) III - I - II",
+    "aciklama": "Bağ enerjisi, bir kimyasal bağı kırmak için gereken enerji miktarıdır. Bağı koparmak için ne kadar fazla enerji gerekiyorsa bağ o kadar sağlamdır; yani bağ enerjisi ile bağ sağlamlığı doğru orantılıdır. Verilen enerjiler karşılaştırıldığında 846 > 326 > 215 olduğundan bağ sağlamlığı sıralaması III - I - II olur."
+  },
+  {
+    "id": "kim_03_ayd_006",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "I. H₂O molekülünde H ve O atomları arasındaki çekim kuvveti\nII. KNO₃ bileşiğinde K⁺ ve NO₃⁻ iyonları arasındaki çekim kuvveti\nIII. NaCl ve H₂O karışımında Cl⁻ ve H₂O arasındaki çekim kuvveti\n\nYukarıdakilerden hangileri zayıf etkileşimler tanımına uymaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "I. öncülde H₂O molekülünün içindeki H ve O atomları arasındaki çekim kuvveti molekül içi polar kovalent bağdır, yani güçlü etkileşimdir. II. öncülde K⁺ ve NO₃⁻ iyonları arasındaki elektrostatik çekim kuvveti iyonik bağdır, yani güçlü etkileşimdir. III. öncülde ise Cl⁻ iyonu ile polar H₂O molekülü arasındaki çekim kuvveti iyon-dipol etkileşimidir ve zayıf etkileşimdir. Bu nedenle zayıf etkileşim tanımına uymayanlar I ve II'dir."
+  },
+  {
+    "id": "kim_03_ayd_007",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "İyonik bileşikler ile ilgili;\nI. Moleküler yapılıdırlar.\nII. Oda koşullarında genellikle katı halde bulunurlar.\nIII. Erime ve kaynama noktaları genellikle kovalent bağlı bileşiklere göre yüksektir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) II ve III",
+      "C) I ve III",
+      "D) Yalnız II",
+      "E) Yalnız I"
+    ],
+    "cevap": "B) II ve III",
+    "aciklama": "İyonik bileşikler, zıt yüklü iyonların (katyon ve anyonların) birbirini elektrostatik olarak çekmesiyle oluşan düzenli kristal örgü yapısına sahiptir; bağımsız moleküllerden oluşmazlar (I. yargı yanlış). İyonlar arasındaki bağlar çok güçlü olduğu için oda koşullarında (25 °C) genellikle katı haldedirler (II. yargı doğru). Bu güçlü iyonik bağları koparmak için yüksek enerji gerektiğinden erime ve kaynama noktaları genellikle kovalent bağlı moleküler bileşiklere göre yüksektir (III. yargı doğru). Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_03_ayd_008",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Mg²⁺ ve SO₄²⁻ iyonları arasında oluşan bileşikle ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Katı halde iyon örgülü kristaldir.",
+      "B) Sıvı halde elektrik akımını iletmez.",
+      "C) Sulu çözeltileri elektrolittir.",
+      "D) Formülü MgSO₄ tür.",
+      "E) Erime ve kaynama noktaları yüksektir."
+    ],
+    "cevap": "B) Sıvı halde elektrik akımını iletmez.",
+    "aciklama": "Mg²⁺ katyonu ile SO₄²⁻ (sülfat) anyonunun yük büyüklükleri eşit (+2 ve -2) olduğu için 1:1 oranında birleşirler ve bileşiğin formülü MgSO₄ olur (D doğru). İyonik bileşikler katı halde iyon örgülü kristal yapıdadır (A doğru) ve güçlü elektrostatik çekimler nedeniyle erime-kaynama noktaları yüksektir (E doğru). Katı halde iyonlar hareket edemediğinden elektrik akımını iletmezler; ancak eritildiklerinde (sıvı halde) ve suda çözündüklerinde iyonlar serbestçe hareket edebildiği için elektrik akımını iletirler, yani sulu çözeltileri elektrolittir (C doğru, B yanlış). Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_03_ayd_009",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "\"Tanecikleri bir arada tutan güçlü etkileşimlere kimyasal bağ denir.\"\nBuna göre;\nI. Mg²⁺ ve S²⁻ iyonları arasında\nII. H₂O molekülünde O ve H atomları arasında\nIII. KNO₃ ve H₂O karışımında K⁺ iyonu ve H₂O molekülleri arasında\nverilen örneklerden hangileri kimyasal bağ tanımına uyar?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Kimyasal bağlar, tanecikleri bir arada tutan güçlü etkileşimlerdir (iyonik, kovalent ve metalik bağlar). I. örnekte zıt yüklü Mg²⁺ ve S²⁻ iyonları arasında güçlü iyonik bağ vardır (kimyasal bağ). II. örnekte H₂O molekülü içindeki O ve H atomları arasında güçlü polar kovalent bağ vardır (kimyasal bağ). III. örnekte ise K⁺ iyonu ile polar H₂O molekülü arasında zayıf bir fiziksel etkileşim olan iyon-dipol etkileşimi bulunur; kimyasal bağ değildir. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_03_ayd_010",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "₁₃Al ile ₉F elementlerinin oluşturduğu kararlı bileşikle ilgili olarak;\nI. Formülü AlF₃ tür.\nII. İyonik bağlı bir bileşiktir.\nIII. Bileşikteki iyonlar izoelektroniktir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "₁₃Al atomunun katman elektron dizilimi 2, 8, 3 şeklindedir; metal olduğu için son katmanındaki 3 elektronu vererek Al³⁺ iyonuna (10 elektron) dönüşür. ₉F atomunun elektron dizilimi 2, 7 şeklindedir; ametal olduğu için 1 elektron alarak F⁻ iyonuna (10 elektron) dönüşür. İyon yükleri çaprazlandığında kararlı bileşik formülü AlF₃ olur (I doğru). Metal ile ametal arasında elektron alışverişiyle oluştuğundan iyonik bağlı bir bileşiktir (II doğru). Oluşan Al³⁺ ve F⁻ iyonlarının her ikisi de 10 elektrona ve aynı elektron dizilimine (2, 8) sahip olduğundan izoelektroniktir (III doğru). Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_03_ayd_011",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Tanecikler arası elektrostatik çekim kuvveti ne kadar büyükse iyonik bağ sağlamlığı o kadar yüksektir.\nBuna göre;\nI. LiF\nII. NaF\nIII. KF\nyukarıda verilen bileşiklerin iyonik bağ sağlamlığının büyükten küçüğe sıralanışı aşağıdakilerden hangisinde doğru olarak verilmiştir?\n(₃Li, ₁₁Na, ₁₉K)",
+    "gorsel": null,
+    "siklar": [
+      "A) I > II > III",
+      "B) I > III > II",
+      "C) III > II > I",
+      "D) III > I > II",
+      "E) II > I > III"
+    ],
+    "cevap": "A) I > II > III",
+    "aciklama": "Üç bileşikte de anyon F⁻ (1-) ve katyonlar +1 yüklüdür (₃Li⁺, ₁₁Na⁺, ₁₉K⁺). İyon yükleri eşit olduğu için elektrostatik çekim kuvvetini iyon yarıçapı belirler: yarıçap küçüldükçe iyonlar birbirine daha yakın olur, çekim kuvveti ve iyonik bağ sağlamlığı artar. Katman sayısı arttıkça katyon çapı büyür: Li⁺ (2) < Na⁺ (2, 8) < K⁺ (2, 8, 8). Bu nedenle iyonik bağ sağlamlığı büyükten küçüğe LiF > NaF > KF yani I > II > III şeklinde sıralanır. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_03_ayd_012",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "İyon yapılı bileşiklerle ilgili;\nI. Katı halde elektrik akımını iletmezler.\nII. Kırılgan yapılıdırlar ve işlenemezler.\nIII. İyonik bileşiği oluşturan tanecikler arasında elektronegatiflik farkı arttıkça bağın iyonik karakteri artar.\nverilen özelliklerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "İyonik bileşikler katı halde düzenli kristal örgüde sabit konumdadır; serbest hareket eden iyon bulunmadığı için elektrik akımını iletmezler (I doğru). Dışarıdan darbe aldıklarında kristal tabakaları kayar, aynı yüklü iyonlar yan yana gelip birbirini ittiği için kırılırlar; yani kırılgan olup tel ve levha haline getirilemezler (II doğru). Ayrıca bağı oluşturan atomlar arasındaki elektronegatiflik farkı büyüdükçe elektron alışverişi belirginleşir ve bağın iyonik karakteri artar (III doğru). Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_03_ayd_013",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "İyonik bileşikler ile ilgili;\nI. Sulu çözeltileri elektrolittir.\nII. Erime noktaları oldukça yüksektir.\nIII. Erime noktaları tanecik çapı ile doğru iyon yükü ile ters orantılıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "İyonik bileşikler suda çözündüklerinde serbest hareket edebilen iyonlarına ayrışırlar; bu nedenle sulu çözeltileri elektrik akımını iletir, yani elektrolittir (I doğru). Zıt yüklü iyonlar arasındaki güçlü elektrostatik çekim kuvvetinden dolayı erime noktaları oldukça yüksektir (II doğru). Ancak elektrostatik çekim kuvveti iyon yüküyle doğru, tanecikler arası uzaklıkla (tanecik çapıyla) ters orantılıdır; dolayısıyla erime noktası da iyon yükü ile doğru, tanecik çapı ile ters orantılıdır (III yanlış). Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_03_ayd_014",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "İyonik bileşikler suyun hidratasyon etkisi ile suda iyonlarına ayrışarak çözünürler.\nBuna göre, aşağıda verilen iyonik bileşiklerden hangisinin iyonlaşma denklemi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) MgBr₂(k) → Mg²⁺(suda) + 2Br⁻(suda)",
+      "B) NaNO₃(k) → Na⁺(suda) + NO₃⁻(suda)",
+      "C) AlCl₃(k) → Al³⁺(suda) + 3Cl⁻(suda)",
+      "D) CaSO₄(k) → Ca²⁺(suda) + S⁶⁺(suda) + 4O²⁻(suda)",
+      "E) NH₄NO₃(k) → NH₄⁺(suda) + NO₃⁻(suda)"
+    ],
+    "cevap": "D) CaSO₄(k) → Ca²⁺(suda) + S⁶⁺(suda) + 4O²⁻(suda)",
+    "aciklama": "İyonik bileşikler suda çözünürken katyon ve anyonlarına ayrışır; ancak NO₃⁻, SO₄²⁻, NH₄⁺ gibi çok atomlu kök iyonların içindeki kovalent bağlar kopmaz ve kök iyonlar bütün halinde suya geçer. Bu nedenle CaSO₄ bileşiğinin suda iyonlaşma denklemi CaSO₄(k) → Ca²⁺(suda) + SO₄²⁻(suda) şeklinde olmalıdır. D şıkkında SO₄²⁻ kökü S⁶⁺ ve O²⁻ iyonlarına parçalanmış gibi gösterildiği için yanlıştır. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "kim_03_ayd_015",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "İyonik bileşiklerle ilgili;\nI. Elektrostatik çekim kuvveti ile oluşurlar.\nII. Sadece metal ve ametal atomları arasında gerçekleşir.\nIII. İki elektron ortaklaşa kullanılarak bir iyonik bağ oluşturur.\nverilen yargılardan hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "İyonik bağ, elektron alışverişi sonucu oluşan zıt yüklü iyonlar (katyon ve anyon) arasındaki elektrostatik çekim kuvvetiyle oluşur; bu nedenle I. yargı kesinlikle doğrudur. II. yargı kesin doğru değildir çünkü amonyum klorür (NH₄Cl) veya amonyum nitrat (NH₄NO₃) gibi bileşiklerde metal atomu bulunmadığı hâlde çok atomlu iyonlar (kökler) arasında iyonik bağ oluşur. III. yargı yanlıştır çünkü elektronların ortaklaşa kullanılması iyonik bağda değil, kovalent bağda gerçekleşir."
+  },
+  {
+    "id": "kim_03_ayd_016",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "₁₁Na, ₁₂Mg, ₁₉K, ₉F, ₁₇Cl elementlerinin aralarında oluşturacağı bileşiklerden hangisinin iyonik karakteri en fazladır?",
+    "gorsel": null,
+    "siklar": [
+      "A) MgCl₂",
+      "B) KF",
+      "C) NaCl",
+      "D) NaF",
+      "E) MgF₂"
+    ],
+    "cevap": "B) KF",
+    "aciklama": "Bir bileşiğin iyonik karakteri, bağı oluşturan elementler arasındaki elektronegatiflik farkı arttıkça artar. Elektronegatiflik farkının en büyük olması için en aktif metal (elektronegatifliği en düşük) ile en aktif ametal (elektronegatifliği en yüksek) birleşmelidir. Verilen metaller arasında ₁₉K (4. periyot 1A) en büyük atom yarıçapına sahip olduğu için elektron vermeye en yatkın (en aktif) metaldir. Ametaller arasında ise ₉F (2. periyot 7A) elektronegatifliği en yüksek elementtir. Bu nedenle KF bileşiğinin iyonik karakteri en fazladır."
+  },
+  {
+    "id": "kim_03_ayd_017",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Al₂(SO₄)₃ bileşiği ile ilgili;\nI. Yapısında sadece iyonik bağ bulunur.\nII. Birim formül yapısında 5 tane iyon bulunur.\nIII. Katı halde elektriği iletir.\nyargılarından hangileri yanlıştır? (₈O, ₁₃Al, ₁₆S)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve III",
+      "C) II ve III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve III",
+    "aciklama": "Al₂(SO₄)₃ bileşiği Al³⁺ katyonu ile SO₄²⁻ sülfat anyonundan oluşur. I. yargı yanlıştır çünkü Al³⁺ ve SO₄²⁻ iyonları arasında iyonik bağ bulunurken, sülfat (SO₄²⁻) kökünün kendi içindeki kükürt (S) ve oksijen (O) ametal atomları arasında kovalent bağlar vardır; yani bileşik hem iyonik hem kovalent bağ içerir. II. yargı doğrudur çünkü bir birim formülde 2 tane Al³⁺ ve 3 tane SO₄²⁻ olmak üzere toplam 5 tane iyon yer alır. III. yargı yanlıştır çünkü iyonik bileşikler katı hâlde iyonları serbest hareket edemediğinden elektriği iletmez (sıvı hâlde veya sulu çözeltilerinde iletir)."
+  },
+  {
+    "id": "kim_03_ayd_018",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen maddelerden hangisi moleküler yapılı bir bileşiktir?",
+    "gorsel": null,
+    "siklar": [
+      "A) P₄",
+      "B) NaCl",
+      "C) NO₃⁻",
+      "D) H₂SO₄",
+      "E) K₂SO₄"
+    ],
+    "cevap": "D) H₂SO₄",
+    "aciklama": "Moleküler yapılı bir bileşik olabilmesi için maddenin en az iki farklı tür ametal atomunun kovalent bağlarla birleşmesiyle oluşmuş nötr bir molekül olması gerekir. P₄ aynı tür atomlardan oluştuğu için moleküler yapılı bir elementtir. NaCl ve K₂SO₄ iyonik yapılı bileşiklerdir (örgü yapılıdır). NO₃⁻ ise bileşik değil, yüklü bir çok atomlu iyondur (kök). H₂SO₄ ise hidrojen, kükürt ve oksijen ametal atomlarından oluşan kovalent bağlı, moleküler yapılı bir bileşiktir."
+  },
+  {
+    "id": "kim_03_ayd_019",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "Demir -III- hidroksit bileşiği ile ilgili;\nI. Hem iyonik hem de kovalent bağ içerir.\nII. Erime noktası yüksektir.\nIII. Moleküler yapılıdır.\nyargılarından hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "Demir(III) hidroksit bileşiğinin formülü Fe(OH)₃'tür. Yapısında Fe³⁺ metal katyonu ile OH⁻ hidroksit anyonu arasında iyonik bağ bulunur; OH⁻ kökünün kendi içinde ise O ve H ametal atomları arasında polar kovalent bağ vardır. Bu nedenle I. yargı doğrudur. İyonik bağlı bir bileşik olduğu için iyonlar arasındaki güçlü elektrostatik çekim kuvvetleri sebebiyle erime noktası yüksektir (II. yargı doğru). Ancak iyonik bileşikler moleküllerden değil, iyonik kristal örgüden oluşur; bu yüzden moleküler yapılıdır ifadesi (III. yargı) yanlıştır."
+  },
+  {
+    "id": "kim_03_ayd_020",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Kolay",
+    "soru": "I. MgO > CaO\nII. NaCl > LiF\nIII. KI > NaI\nYukarıda bazı iyonik bileşiklerin 1 atm basınçta erime noktaları arasındaki ilişki verilmiştir.\nBuna göre, verilen karşılaştırmalardan hangileri doğrudur?\n(₃Li, ₈O, ₉F, ₁₁Na, ₁₂Mg, ₁₇Cl, ₁₉K, ₂₀Ca, ₅₃I)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "İyonik bileşiklerin erime noktası, iyonik bağın sağlamlığı ile doğru orantılıdır. İyon yükleri eşit olduğunda iyon yarıçapı küçüldükçe iyonlar birbirine yaklaşır, çekim kuvveti artar ve erime noktası yükselir. I. çiftte Mg²⁺ ve Ca²⁺ aynı (+2) yüke sahiptir; ₁₂Mg (3. periyot) iyonunun yarıçapı ₂₀Ca (4. periyot) iyonundan küçük olduğu için MgO'nun erime noktası CaO'dan büyüktür (doğru). II. çiftte tüm iyonlar ±1 yüklüdür; ₃Li ve ₉F iyonlarının yarıçapları sırasıyla ₁₁Na ve ₁₇Cl'den çok daha küçük olduğundan LiF'nin erime noktası NaCl'den büyüktür (yanlış). III. çiftte anyonlar aynı (I⁻) olup ₁₁Na⁺ yarıçapı ₁₉K⁺ yarıçapından küçük olduğu için NaI'nın erime noktası KI'dan büyüktür (yanlış)."
+  },
+  {
+    "id": "kim_03_ayd_021",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki bileşiklerden hangisinin merkez atomu oktetini tamamlamamıştır? (₁H, ₄Be, ₆C, ₇N, ₈O, ₁₆S)",
+    "gorsel": null,
+    "siklar": [
+      "H₂S",
+      "CH₄",
+      "CH₂O",
+      "NH₃",
+      "BeH₂"
+    ],
+    "cevap": "BeH₂",
+    "aciklama": "Oktet kuralı, bir atomun son enerji düzeyindeki (değerlik) elektron sayısını 8'e tamamlamasıdır (H gibi ilk periyot elementleri ise dublet kuralıyla 2'ye tamamlar). ₁₆S (6A) H₂S'de 2 bağ ve 2 ortaklanmamış elektron çiftiyle, ₆C (4A) CH₄ ve CH₂O'da 4 bağla, ₇N (5A) NH₃'te 3 bağ ve 1 ortaklanmamış elektron çiftiyle merkez atomda toplam 8 elektrona (oktete) ulaşır. ₄Be (2-2, 2A grubu) ise yalnızca 2 değerlik elektronuna sahiptir ve BeH₂ bileşiğinde 2 kovalent bağ yapar; ortaklanmamış elektron çifti bulunmadığından Be atomunun çevresinde toplam 4 elektron olur ve oktetini tamamlamamıştır."
+  },
+  {
+    "id": "kim_03_ayd_022",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Aşağıda bazı maddeler ve karşılarında içerdikleri kimyasal bağ türleri verilmiştir. Buna göre, yapılan eşleştirmelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "N₂ - Apolar kovalent",
+      "HF - Polar kovalent",
+      "H₂S - Polar kovalent",
+      "NaCl - İyonik",
+      "CH₄ - Apolar kovalent"
+    ],
+    "cevap": "CH₄ - Apolar kovalent",
+    "aciklama": "Metal ve ametal atomları arasında elektron alışverişiyle iyonik bağ (NaCl), aynı ametal atomları arasında elektronların eşit paylaşılmasıyla apolar kovalent bağ (N₂), farklı ametal atomları arasında elektronların eşit olmayan paylaşılmasıyla polar kovalent bağ (HF ve H₂S) oluşur. CH₄ bileşiğinde C ve H farklı ametal atomları olduğu için molekül içi C-H bağları polar kovalenttir (CH₄ molekülünün kendisi simetrik yapısından dolayı apolardır ancak bağları polardır). Bu nedenle \"CH₄ - Apolar kovalent\" eşleştirmesi yanlıştır."
+  },
+  {
+    "id": "kim_03_ayd_023",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "I. CO₂\nII. N₂\nIII. CH₃OH\nIV. CH₄\n\nYukarıdaki moleküllerden hangilerinde molekül içi bağlar polar, molekül ise apolardır? (₁H, ₆C, ₇N, ₈O)",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız II",
+      "II ve III",
+      "I ve III",
+      "I ve IV",
+      "I, III ve IV"
+    ],
+    "cevap": "I ve IV",
+    "aciklama": "Farklı ametal atomları arasındaki bağlar polar kovalenttir; molekülün apolar olması içinse yük dağılımının simetrik olması gerekir. I. CO₂'de C=O bağları polardır, merkez atom C üzerinde ortaklanmamış elektron çifti olmadığından doğrusal molekül apolardır. II. N₂ aynı atomlardan oluştuğu için molekül içi bağı apolardır. III. CH₃OH simetrik olmayan yapısı ve O üzerindeki ortaklanmamış elektron çiftleri nedeniyle polar bir moleküldür. IV. CH₄'te C-H bağları polardır, merkez atom C üzerinde ortaklanmamış elektron çifti bulunmadığından düzgün dörtyüzlü molekül apolardır. Doğru cevap I ve IV'tür."
+  },
+  {
+    "id": "kim_03_ayd_024",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilen moleküllerden hangisinde elektron yoğunluğu atomlar tarafından eşit olarak paylaşılır? (₁H, ₇N, ₈O, ₉F)",
+    "gorsel": null,
+    "siklar": [
+      "H₂O",
+      "HF",
+      "N₂",
+      "H₂O₂",
+      "NH₃"
+    ],
+    "cevap": "N₂",
+    "aciklama": "Elektron yoğunluğunun atomlar tarafından eşit paylaşılması, bağı oluşturan atomların elektronegatifliklerinin eşit olduğu apolar kovalent bağlarla mümkündür. H₂O, HF, H₂O₂ ve NH₃ moleküllerinde farklı tür ametal atomları bulunduğu için elektronegatifliği büyük olan atom elektronları kendine daha fazla çeker ve yük dağılımı eşit olmaz. N₂ molekülünde ise iki özdeş azot atomu (N≡N) bulunduğu için elektron yoğunluğu atomlar arasında eşit olarak paylaşılır."
+  },
+  {
+    "id": "kim_03_ayd_025",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "X, Y ve Z elementleri ile ilgili;\n• X in atom numarası 2. periyot soygazınınkinden 3 fazla, Y ninki ise 1 eksiktir.\n• Z nin proton sayısı 3. periyot soygazınınkinden 2 eksiktir.\nbilgileri veriliyor.\n\nBuna göre, bu elementlerle ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "X ve Z aynı periyottadır.",
+      "X ve Y iyonik bağlı XY₃ bileşiğini oluşturur.",
+      "Z ve Y nin oluşturduğu molekül apolardır.",
+      "Elektronegatifliği en yüksek element Y dir.",
+      "X metal, Y ve Z ametaldir."
+    ],
+    "cevap": "Z ve Y nin oluşturduğu molekül apolardır.",
+    "aciklama": "2. periyot soygazı ₁₀Ne, 3. periyot soygazı ₁₈Ar'dır. Buna göre X: 10 + 3 = 13 (3. periyot 3A metali, +3 değerlikli), Y: 10 - 1 = 9 (2. periyot 7A ametali/flor, -1 değerlikli), Z: 18 - 2 = 16 (3. periyot 6A ametali, 2 kovalent bağ yapar). X ve Z aynı periyottadır (3. periyot), X³⁺ ve Y⁻ iyonik XY₃ bileşiğini oluşturur, Y (flor) elektronegatifliği en yüksek elementtir, X metal iken Y ve Z ametaldir. Z (6A) ile Y (7A) arasında oluşan ZY₂ molekülünde merkez atom Z üzerinde 2 çift ortaklanmamış elektron kaldığı için molekül kırık doğru yapılı ve polardır; apolar değildir."
+  },
+  {
+    "id": "kim_03_ayd_026",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "XY₂ bileşiği iyonik, ZY₃ bileşiği kovalent bağ içermektedir.\nX, Y, Z 3. periyot elementleri olduğuna göre;\nI. X metal, Y ve Z ametaldir.\nII. X ile Z arasında X₃Z₂ iyonik bileşiği oluşabilir.\nIII. ZY₃ bileşiğinde molekül içi bağlar apolardır.\nIV. Y elementi serbest halde diatomiktir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "I, II ve III",
+      "II ve IV",
+      "II ve III",
+      "I, III ve IV",
+      "I, II ve IV"
+    ],
+    "cevap": "I, II ve IV",
+    "aciklama": "XY₂ iyonik bileşik olduğuna göre X metal (2A grubu, +2 yüklü), Y ametaldir (7A grubu, -1 yüklü). ZY₃ kovalent bileşik olduğuna göre Z de 3. periyotta bulunan bir ametaldir (5A grubu, 3 bağ yapar ve iyonik bileşiklerde -3 değerlik alabilir). Bu durumda: I. X metal, Y ve Z ametaldir (Doğru). II. X²⁺ ile Z³⁻ arasında X₃Z₂ iyonik bileşiği oluşabilir (Doğru). III. ZY₃ molekülünde Z ve Y farklı ametaller olduğu için molekül içi bağlar polar kovalenttir, apolar değildir (Yanlış). IV. 7A grubu halojeni olan Y elementi serbest halde diatomik (Y₂) moleküller halindedir (Doğru). Doğru cevap I, II ve IV'tür."
+  },
+  {
+    "id": "kim_03_ayd_027",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "I. HCN\nII. C₂H₂\nIII. CO₂\nIV. O₂\nV. C₂H₅OH\n\nYukarıdaki moleküllerden kaç tanesi molekül içi hem polar hem de apolar kovalent bağ içerir? (₁H, ₆C, ₇N, ₈O)",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "2",
+    "aciklama": "Farklı ametal atomları arasında polar kovalent, aynı ametal atomları arasında apolar kovalent bağ oluşur. I. HCN (H-C≡N) sadece farklı atomlar arası bağlar içerdiğinden yalnızca polar bağa sahiptir. II. C₂H₂ (H-C≡C-H) molekülünde C-H bağları polar, C≡C bağı ise apolardır. III. CO₂ (O=C=O) yalnızca polar C=O bağları içerir. IV. O₂ (O=O) yalnızca apolar bağ içerir. V. C₂H₅OH (CH₃-CH₂-OH) molekülünde C-H, C-O ve O-H bağları polar, iki karbon arasındaki C-C bağı ise apolardır. Hem polar hem apolar kovalent bağ içerenler II ve V olmak üzere 2 tanedir."
+  },
+  {
+    "id": "kim_03_ayd_028",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "₈O atomu aşağıdaki elementlerden hangisi ile kovalent bağlı bileşik oluşturmaz?",
+    "gorsel": null,
+    "siklar": [
+      "₁H",
+      "₆C",
+      "₇N",
+      "₁₆S",
+      "₁₉K"
+    ],
+    "cevap": "₁₉K",
+    "aciklama": "Kovalent bağ, iki ametal atomunun elektronlarını ortaklaşa kullanmasıyla oluşur. Metal ile ametal atomları arasında ise elektron alışverişiyle iyonik bağ oluşur. Verilen atomların katman elektron dizilimlerini inceleyelim:\n• ₈O: 2) 6) → 6A grubu (Ametal)\n• ₁H: 1) → 1A grubunda yer alan bir ametaldir (O ile H₂O gibi kovalent bileşik oluşturur).\n• ₆C: 2) 4) → 4A grubu (Ametal, O ile CO₂ gibi kovalent bileşik oluşturur).\n• ₇N: 2) 5) → 5A grubu (Ametal, O ile NO₂ gibi kovalent bileşik oluşturur).\n• ₁₆S: 2) 8) 6) → 6A grubu (Ametal, O ile SO₂ gibi kovalent bileşik oluşturur).\n• ₁₉K: 2) 8) 8) 1) → 1A grubu (Alkali metal).\n\nK bir metal olduğu için ₈O ametali ile elektron ortaklaşması değil elektron alışverişi yapar ve iyonik bağlı K₂O bileşiğini oluşturur. Bu nedenle kovalent bağlı bileşik oluşturmaz."
+  },
+  {
+    "id": "kim_03_ayd_029",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilen maddelerden hangisinin molekül türü yanlış verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "CO₂ - Apolar",
+      "H₂O - Polar",
+      "CCl₄ - Apolar",
+      "CH₃Cl - Apolar",
+      "NH₃ - Polar"
+    ],
+    "cevap": "CH₃Cl - Apolar",
+    "aciklama": "Bir molekülün polar ya da apolar olması, moleküldeki elektron yük dağılımının simetrik olup olmamasına bağlıdır:\n• CO₂: Merkez atom karbon (C), iki oksijenle (O=C=O) doğrusal ve simetrik bağ yapar; bağ dipolleri birbirini dengeler → Apolar molekül (Doğru).\n• H₂O: Merkez atom oksijenin (O) üzerinde bağ yapmamış 2 çift elektron vardır, molekül kırık doğru şeklindedir ve yük dağılımı simetrik değildir → Polar molekül (Doğru).\n• CCl₄: Merkez atom karbona 4 özdeş klor (Cl) atomu simetrik olarak bağlanmıştır, dipoller birbirini sıfırlar → Apolar molekül (Doğru).\n• CH₃Cl: Merkez atom karbona 3 hidrojen (H) ve 1 klor (Cl) bağlanmıştır. Bağlı atomlar farklı olduğu için elektron yük dağılımı simetrik değildir ve molekül polardır. Seçenekte 'Apolar' verildiği için yanlıştır.\n• NH₃: Merkez atom azotun (N) üzerinde bağ yapmamış 1 çift elektron bulunduğu için molekül simetrik değildir → Polar molekül (Doğru)."
+  },
+  {
+    "id": "kim_03_ayd_030",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki bileşiklerden hangisi elektron ortaklaşması ile oluşmuştur?\n(₁H, ₇N, ₈O, ₁₁Na, ₁₃Al, ₁₆S, ₁₇Cl, ₂₀Ca)",
+    "gorsel": null,
+    "siklar": [
+      "NaCl",
+      "Al₂S₃",
+      "CaO",
+      "NH₃",
+      "Na₂O"
+    ],
+    "cevap": "NH₃",
+    "aciklama": "Elektron ortaklaşması ile oluşan bağ kovalent bağdır ve ametal atomları arasında gerçekleşir. Metal ile ametal arasında ise elektron alışverişi ile iyonik bağ oluşur. Verilen atomların sınıflarını katman dizilimleriyle belirleyelim:\n• Metaller: ₁₁Na (2-8-1, 1A), ₁₃Al (2-8-3, 3A), ₂₀Ca (2-8-8-2, 2A)\n• Ametaller: ₁H (1), ₇N (2-5, 5A), ₈O (2-6, 6A), ₁₆S (2-8-6, 6A), ₁₇Cl (2-8-7, 7A)\n\nBuna göre NaCl, Al₂S₃, CaO ve Na₂O bileşikleri metal ile ametal arasında elektron alışverişiyle oluşan iyonik bileşiklerdir. NH₃ ise azot (N) ve hidrojen (H) ametallerinden oluştuğu için elektron ortaklaşması (kovalent bağ) ile oluşmuştur."
+  },
+  {
+    "id": "kim_03_ayd_031",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki maddelerden hangisinin bağ türü yanlıştır?\n(₁H, ₆C, ₈O, ₉F, ₁₁Na, ₁₇Cl)",
+    "gorsel": null,
+    "siklar": [
+      "H₂O - Polar kovalent",
+      "NaF - İyonik",
+      "CO₂ - Apolar kovalent",
+      "O₂ - Apolar kovalent",
+      "CCl₄ - Polar kovalent"
+    ],
+    "cevap": "CO₂ - Apolar kovalent",
+    "aciklama": "İki atom arasındaki kimyasal bağın türü atomların sınıfına göre belirlenir: metal-ametal arasında iyonik bağ, aynı tür ametal atomları arasında apolar kovalent bağ, farklı tür ametal atomları arasında polar kovalent bağ oluşur.\n• H₂O: Farklı ametaller (H ve O) arasında → Polar kovalent bağ (Doğru).\n• NaF: Metal (₁₁Na: 2-8-1) ile ametal (₉F: 2-7) arasında → İyonik bağ (Doğru).\n• CO₂: Farklı iki ametal (C ve O) arasında bağ oluştuğu için bağ türü polar kovalenttir. CO₂ molekülü simetrik yapısından dolayı apolar bir molekül olsa da atomları arasındaki bağlar polar kovalenttir. Bu nedenle 'Apolar kovalent' ifadesi yanlıştır.\n• O₂: Aynı iki ametal atomu (O ve O) arasında → Apolar kovalent bağ (Doğru).\n• CCl₄: Farklı ametaller (C ve Cl) arasında → Polar kovalent bağ (Doğru)."
+  },
+  {
+    "id": "kim_03_ayd_032",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Elektron katman dizilimleri aşağıda verilen atomlardan hangisi kimyasal bağ oluşturmaya yatkın değildir?",
+    "gorsel": null,
+    "siklar": [
+      "Z : 2)",
+      "Y : 2) 8) 8) 2",
+      "X : 2) 8) 1",
+      "T : 2) 8) 5",
+      "V : 2) 8) 7"
+    ],
+    "cevap": "Z : 2)",
+    "aciklama": "Atomlar kararlı soygaz elektron düzenine (dublet veya oktet) ulaşmak için elektron alır, verir veya ortaklaşa kullanarak kimyasal bağ oluşturur. Z atomunun elektron dizilimi '2)' şeklindedir; yani tek katmanında 2 elektron bulunur (Helyum, 8A grubu soygazı). İlk katmanı tamamen dolu olup dublet kararlılığına zaten sahip olduğu için elektron alışverişi veya ortaklaşması yapmaz, kimyasal bağ oluşturmaya yatkın değildir. Diğer seçeneklerdeki Y (2A metali), X (1A metali), T (5A ametali) ve V (7A ametali) ise kararlı yapıya ulaşmak için bağ oluşturmaya yatkındır."
+  },
+  {
+    "id": "kim_03_ayd_033",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Aşağıda isimleri verilen bileşiklerin hangisinin en küçük birimindeki atom sayısı en azdır?",
+    "gorsel": null,
+    "siklar": [
+      "Kalsiyum karbonat",
+      "Magnezyum oksit",
+      "Baryum hidroksit",
+      "Potasyum kromat",
+      "Demir (II) fosfat"
+    ],
+    "cevap": "Magnezyum oksit",
+    "aciklama": "Bir bileşiğin en küçük birimindeki toplam atom sayısını bulmak için formülü yazıp atomları sayarız:\n- Kalsiyum karbonat (CaCO₃): 1 Ca + 1 C + 3 O = 5 atom\n- Magnezyum oksit (MgO): 1 Mg + 1 O = 2 atom\n- Baryum hidroksit (Ba(OH)₂): 1 Ba + 2 O + 2 H = 5 atom\n- Potasyum kromat (K₂CrO₄): 2 K + 1 Cr + 4 O = 7 atom\n- Demir (II) fosfat (Fe₃(PO₄)₂): 3 Fe + 2 P + 8 O = 13 atom\nEn az atom içeren bileşik 2 atomla Magnezyum oksit (MgO) olur."
+  },
+  {
+    "id": "kim_03_ayd_034",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Aşağıda formülleri verilen bileşiklerden hangisinin adlandırılması doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "Al₂(SO₄)₃ : Alüminyum (III) sülfat",
+      "K₂MnO₄ : Potasyum manganat",
+      "PCl₅ : Fosfor klorür",
+      "MgH₂ : Magnezyum hidroksit",
+      "Fe₃(PO₄)₂ : Demir (III) fosfat"
+    ],
+    "cevap": "K₂MnO₄ : Potasyum manganat",
+    "aciklama": "Bileşik adlandırma kurallarına göre seçenekleri inceleyelim:\n- K₂MnO₄: K⁺ (potasyum) katyonu ile MnO₄²⁻ (manganat) anyonundan oluşur; adı \"Potasyum manganat\"tır ve doğrudur (MnO₄⁻ iyonu ise permanganattır).\n- Al₂(SO₄)₃: Alüminyum sabit (+3) değerlikli metal olduğu için Romen rakamı yazılmaz, doğrusu \"Alüminyum sülfat\"tır.\n- PCl₅: Kovalent bileşik olduğu için Latince sayı ön eki kullanılır, doğrusu \"Fosfor pentaklorür\"dür.\n- MgH₂: Metal ile hidrojen bileşiğinde H⁻ (hidrür) iyonu vardır, doğrusu \"Magnezyum hidrür\"dür.\n- Fe₃(PO₄)₂: PO₄³⁻ iyonuna karşılık demir +2 yüklüdür, doğrusu \"Demir (II) fosfat\"tır."
+  },
+  {
+    "id": "kim_03_ayd_035",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Katyonlar: Cu²⁺, Al³⁺, Na⁺\nAnyonlar: NO₃⁻, PO₄³⁻, CO₃²⁻\nYukarıda verilen anyon ve katyonlardan hangi ikisinin oluşturacağı bileşiğin 1 tane birimi en fazla atoma sahiptir?",
+    "gorsel": null,
+    "siklar": [
+      "Cu²⁺ – NO₃⁻",
+      "Al³⁺ – CO₃²⁻",
+      "Al³⁺ – PO₄³⁻",
+      "Cu²⁺ – PO₄³⁻",
+      "Na⁺ – CO₃²⁻"
+    ],
+    "cevap": "Al³⁺ – CO₃²⁻",
+    "aciklama": "İyon yükleri çaprazlanarak oluşturulan bileşiklerin 1 birimindeki toplam atom sayıları:\n- Cu²⁺ – NO₃⁻ → Cu(NO₃)₂: 1 + 2×(1 + 3) = 9 atom\n- Al³⁺ – CO₃²⁻ → Al₂(CO₃)₃: 2 + 3×(1 + 3) = 14 atom\n- Al³⁺ – PO₄³⁻ → AlPO₄: 1 + 1 + 4 = 6 atom\n- Cu²⁺ – PO₄³⁻ → Cu₃(PO₄)₂: 3 + 2×(1 + 4) = 13 atom\n- Na⁺ – CO₃²⁻ → Na₂CO₃: 2 + 1 + 3 = 6 atom\nEn fazla atom 14 atom ile Al³⁺ – CO₃²⁻ ikilisinin oluşturduğu Al₂(CO₃)₃ bileşiğinde bulunur."
+  },
+  {
+    "id": "kim_03_ayd_036",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "• Diazot hekzaflorür\n• Fosfor trihidrür\n• Diklor monoksit\n• Dibrom monoksit\n• Fosfor pentaklorür\nİsimleri verilen bileşiklerden hangisinin formülü aşağıda bulunmamaktadır?",
+    "gorsel": null,
+    "siklar": [
+      "N₂F₆",
+      "Cl₂O",
+      "B₂O₃",
+      "PCl₅",
+      "PH₃"
+    ],
+    "cevap": "B₂O₃",
+    "aciklama": "Kovalent bileşiklerde Latince sayı ön ekleri atom sayısını gösterir:\n- Diazot hekzaflorür → N₂F₆\n- Fosfor trihidrür → PH₃\n- Diklor monoksit → Cl₂O\n- Dibrom monoksit → Br₂O\n- Fosfor pentaklorür → PCl₅\nB₂O₃ (dibor trioksit) formülü verilen isimler arasında yer almamaktadır."
+  },
+  {
+    "id": "kim_03_ayd_037",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Aşağıda verilen bileşik adlandırmalarından hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "KMnO₄ : Potasyum permanganat",
+      "NO₂ : Azotdioksit",
+      "Cu₂S : Dibakır mono sülfür",
+      "Na₂Cr₂O₇ : Sodyum dikromat",
+      "(NH₄)₂SO₄ : Amonyum sülfat"
+    ],
+    "cevap": "Cu₂S : Dibakır mono sülfür",
+    "aciklama": "Cu₂S bileşiği metal (Cu) ve ametal (S) arasında oluşan iyonik bir bileşiktir. İyonik bileşikler adlandırılırken \"di-, mono-\" gibi Latince sayı ön ekleri kullanılmaz. Bakır değişken değerlikli bir metal olduğu için bileşikteki yükü (+1) Romen rakamıyla belirtilir; doğru adlandırma \"Bakır (I) sülfür\" olmalıdır."
+  },
+  {
+    "id": "kim_03_ayd_038",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "I. Çinko iyodür\nII. Kalay (II) karbonat\nIII. Kalsiyum fosfat\nYukarıda isimleri verilen bileşiklerin formülleri aşağıdakilerin hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "I: ZnIO₃, II: Sn₂CO₃, III: CaPO₄",
+      "I: ZnI, II: SnCO₃, III: Ca(PO₄)₂",
+      "I: ZnI₂, II: Sn₂CO₃, III: Ca₃P₂",
+      "I: ZnI, II: Sn(CO₃)₂, III: Ca₃(PO₄)₂",
+      "I: ZnI₂, II: SnCO₃, III: Ca₃(PO₄)₂"
+    ],
+    "cevap": "I: ZnI₂, II: SnCO₃, III: Ca₃(PO₄)₂",
+    "aciklama": "İyonların yüklerini çaprazlayarak bileşik formüllerini buluruz:\nI. Çinko iyodür: Zn²⁺ ve I⁻ iyonlarından ZnI₂ oluşur.\nII. Kalay (II) karbonat: Sn²⁺ ve CO₃²⁻ iyonlarının yükleri eşit (2) olduğu için sadeleşir ve SnCO₃ oluşur.\nIII. Kalsiyum fosfat: Ca²⁺ ve PO₄³⁻ iyonlarından Ca₃(PO₄)₂ oluşur."
+  },
+  {
+    "id": "kim_03_ayd_039",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "İyonik bileşikler suda iyonlarına ayrışarak çözünürler.\nBuna göre, aşağıda verilen suda iyonlaşma denklemlerinden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Mg(OH)₂(k) → Mg²⁺(suda) + O²⁻(suda) + H₂O(s)",
+      "Na₂CO₃(k) → 2Na⁺(suda) + CO₃²⁻(suda)",
+      "Fe(NO₃)₃(k) → Fe³⁺(suda) + 3NO₃⁻(suda)",
+      "Al₂(SO₄)₃(k) → 2Al³⁺(suda) + 3SO₄²⁻(suda)",
+      "NaHSO₃(k) → Na⁺(suda) + HSO₃⁻(suda)"
+    ],
+    "cevap": "Mg(OH)₂(k) → Mg²⁺(suda) + O²⁻(suda) + H₂O(s)",
+    "aciklama": "İyonik bileşikler suda çözünürken yapılarındaki çok atomlu kök iyonları (OH⁻, CO₃²⁻, NO₃⁻, SO₄²⁻, HSO₃⁻) parçalamadan, kök bütünlüğünü koruyarak iyonlarına ayrışır. Mg(OH)₂ bileşiğinde OH⁻ bir kök iyondur; bu nedenle suda çözündüğünde O²⁻ ve H₂O oluşturmaz, doğrusu Mg(OH)₂(k) → Mg²⁺(suda) + 2OH⁻(suda) şeklindedir."
+  },
+  {
+    "id": "kim_03_ayd_040",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Aşağıda bazı elementlerin adları ve sembolleri eşleştirilmiştir.\nBuna göre, bu eşleştirmelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Ca : Kalsiyum",
+      "K : Potasyum",
+      "N : Azot",
+      "Ar : Arsenik",
+      "I : İyot"
+    ],
+    "cevap": "Ar : Arsenik",
+    "aciklama": "\"Ar\" sembolü Argon elementine aittir. Arsenik elementinin doğru sembolü ise \"As\"tır. Ca (Kalsiyum), K (Potasyum), N (Azot) ve I (İyot) eşleştirmeleri doğrudur."
+  },
+  {
+    "id": "kim_03_ayd_041",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Elementler; metaller, ametaller ve soygazlar olarak sınıflandırılabilir.\nBuna göre, aşağıda sembolleri verilen elementlerden hangisi metaldir?",
+    "gorsel": null,
+    "siklar": [
+      "H",
+      "Na",
+      "C",
+      "P",
+      "Br"
+    ],
+    "cevap": "Na",
+    "aciklama": "Na (Sodyum), periyodik sistemin 1A grubunda yer alan bir alkali metaldir. H (Hidrojen), C (Karbon), P (Fosfor) ve Br (Brom) ise ametaldir."
+  },
+  {
+    "id": "kim_03_ayd_042",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Kimyasal bir bileşik ile ilgili;\n• Beş atomludur.\n• Katyon ve anyondan oluşur.\n• Üç tür atom içerir.\n• İnorganik kökenlidir.\nbilgileri veriliyor.\nBuna göre, bu bileşik aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "HCOONa",
+      "KAlSO₄ · 12H₂O",
+      "CH₄",
+      "KNO₃",
+      "CH₃OH"
+    ],
+    "cevap": "KNO₃",
+    "aciklama": "KNO₃ (potasyum nitrat) bileşiğini özelliklere göre inceleyelim:\n- 1 K + 1 N + 3 O = 5 atomludur.\n- K⁺ katyonu ve NO₃⁻ anyonundan oluşan iyonik bir bileşiktir.\n- K, N ve O olmak üzere 3 tür atom içerir.\n- İnorganik (anorganik) bir tuzdur.\nDiğer seçeneklerden HCOONa 4 tür atom içerir ve organiktir, KAlSO₄ · 12H₂O 5'ten çok daha fazla atom içerir, CH₄ (5 atomlu) ve CH₃OH (6 atomlu) ise iyon içermeyen organik kovalent bileşiklerdir."
+  },
+  {
+    "id": "kim_03_ayd_043",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Kimyasal kök içeren kimyasal bir bileşiğin en küçük taneciğinde en az kaç tane atom bulunur?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "3",
+    "aciklama": "Kimyasal kök (çok atomlu iyon), yapısında en az 2 atom bulundurur (örneğin OH⁻ veya CN⁻ kökü 2 atomludur). Bu kök tek atomlu bir karşı iyonla (örneğin Na⁺ veya K⁺ ile) bileşik yaptığında (NaOH, KCN gibi) bileşiğin en küçük biriminde en az 1 + 2 = 3 atom bulunur."
+  },
+  {
+    "id": "kim_03_ayd_044",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Bir X maddesi için verilen bilgiler;\n• Saf bir maddedir.\n• Tek bir biriminin yapısında birden fazla sayıda atom bulunur.\n• Kimyasal ve fiziksel yöntemlerle kendisinden daha basit maddelere ayrıştırılamaz.\nşeklindedir.\nBuna göre; K, CO, F₂, H₂O, S₈, MgO, P₄, N₂ maddelerinden kaç tanesi X maddesi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "cevap": "4",
+    "aciklama": "Verilen özelliklere göre X maddesi:\n1) Saf olmalı ve kimyasal/fiziksel yöntemlerle daha basit maddelere ayrıştırılamamalıdır → Bu durum X'in bir element olduğunu gösterir (bileşikler kimyasal yöntemlerle ayrıştırılabilir).\n2) Tek bir biriminde birden fazla atom bulunmalıdır → Çok atomlu (moleküler) bir element olmalıdır.\nVerilen maddelerden K tek atomlu elementtir; CO, H₂O ve MgO ise bileşiktir. Geriye kalan F₂, S₈, P₄ ve N₂ hem element hem de birden fazla atomlu yapıdadır; yani toplam 4 tanesi X maddesi olabilir."
+  },
+  {
+    "id": "kim_03_ayd_045",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Aşağıda verilen kovalent bileşiklerden hangisi yanlış adlandırılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "BCl₃ : Bor triklorür",
+      "SF₄ : Kükürt tetraflorür",
+      "PH₃ : Fosfor hidrat",
+      "P₂O₅ : Difosfor pentaoksit",
+      "N₂F₆ : Diazot hekzaflorür"
+    ],
+    "cevap": "PH₃ : Fosfor hidrat",
+    "aciklama": "Kovalent bağlı bileşikler adlandırılırken elementlerin atom sayıları Latince ön eklerle belirtilir (ilk element 1 tane ise \"mono-\" yazılmaz). PH₃ bileşiğinde 1 fosfor ve 3 hidrojen atomu bulunduğu için sistematik adı \"Fosfor trihidrür\"dür; \"Fosfor hidrat\" adlandırması yanlıştır."
+  },
+  {
+    "id": "kim_03_ayd_046",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Al³⁺ iyonunun SO₄²⁻, NO₃⁻ ve PO₄³⁻ kökleri ile oluşturduğu bileşiklerin formülü aşağıdakilerin hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "SO₄²⁻: Al₂(SO₄)₃, NO₃⁻: Al(NO₃)₃, PO₄³⁻: Al₃PO₄",
+      "SO₄²⁻: AlSO₄, NO₃⁻: Al₃NO₃, PO₄³⁻: Al₃PO₄",
+      "SO₄²⁻: Al₂SO₄, NO₃⁻: AlNO₃, PO₄³⁻: Al(PO₄)₃",
+      "SO₄²⁻: Al₂(SO₄)₃, NO₃⁻: Al(NO₃)₃, PO₄³⁻: AlPO₄",
+      "SO₄²⁻: Al₂SO₄, NO₃⁻: Al₃NO₃, PO₄³⁻: AlPO₄"
+    ],
+    "cevap": "SO₄²⁻: Al₂(SO₄)₃, NO₃⁻: Al(NO₃)₃, PO₄³⁻: AlPO₄",
+    "aciklama": "İyonik bileşiklerin formülü yazılırken iyon yüklerinin sayısal değerleri çaprazlanır ve kökün sağ altına 1'den büyük bir sayı gelirse kök paranteze alınır:\n- Al³⁺ ve SO₄²⁻ → Al₂(SO₄)₃\n- Al³⁺ ve NO₃⁻ → Al(NO₃)₃\n- Al³⁺ ve PO₄³⁻ → Yükler eşit (3 ve 3) olduğundan sadeleşir ve AlPO₄ olur."
+  },
+  {
+    "id": "kim_03_ayd_047",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Baryum elementinin oluşturduğu bileşiklerden hangisinin adı ya da formülü yanlış verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "Baryum hidroksit - Ba(OH)₂",
+      "Baryum nitrat - Ba(NO₃)₂",
+      "Baryum siyanür - Ba(CN)₂",
+      "Baryum monosülfür - BaS",
+      "Baryum fosfat - Ba₃(PO₄)₂"
+    ],
+    "cevap": "Baryum monosülfür - BaS",
+    "aciklama": "Baryum (Ba²⁺) bir metal, kükürt (S²⁻) ise bir ametaldir; yani BaS iyonik bağlı bir bileşiktir. İyonik bileşikler adlandırılırken mono-, di-, tri- gibi Latince sayı önekleri kullanılmaz. Bu nedenle BaS bileşiğinin doğru adı 'baryum sülfür' olmalıdır; 'baryum monosülfür' adlandırması yanlıştır."
+  },
+  {
+    "id": "kim_03_ayd_048",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Aşağıda verilen bileşiklerden hangisi yanlış adlandırılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "SO₃: Kükürt trioksit",
+      "H₂O₂: Dihidrojen dioksit",
+      "PCl₃: Fosfor triklorür",
+      "OF₂: Oksijen diflorür",
+      "N₂O₅: Diazot pentaoksit"
+    ],
+    "cevap": "H₂O₂: Dihidrojen dioksit",
+    "aciklama": "H₂O₂ bileşiğinde oksijen -1 yükseltgenme basamağına sahip peroksit (O₂²⁻) iyonu hâlindedir. Peroksit yapısındaki bu bileşik özel adlandırma kuralına göre 'hidrojen peroksit' olarak adlandırılır; 'dihidrojen dioksit' adlandırması yanlıştır. Diğer şıklardaki kovalent bileşikler ise ametal-ametal adlandırma kuralına (1. ametalin sayısı + 1. ametalin adı + 2. ametalin sayısı + 2. ametalin anyon adı) göre doğru adlandırılmıştır."
+  },
+  {
+    "id": "kim_03_ayd_049",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Aşağıdaki bileşiklerden hangisinin formülü yanlış yazılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Sodyum florür: Na₂F",
+      "Kurşun (II) oksit: PbO",
+      "Gümüş oksit: Ag₂O",
+      "Potasyum peroksit: K₂O₂",
+      "Bakır (II) hidroksit: Cu(OH)₂"
+    ],
+    "cevap": "Sodyum florür: Na₂F",
+    "aciklama": "İyonik bileşiklerin formülü yazılırken katyon ve anyonun yük değerleri çaprazlanır. Sodyum (1A grubu) +1 yüklü Na⁺ iyonu, flor (7A grubu) ise -1 yüklü F⁻ iyonu oluşturur. Yükler eşit ve zıt işaretli olduğu için bire bir oranda birleşirler ve formül NaF olur; Na₂F yanlıştır."
+  },
+  {
+    "id": "kim_03_ayd_050",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Aşağıdaki bileşiklerin hangisinin adı ve formülü doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "NO: Azot oksit",
+      "Cu₂O: Bakır (II) oksit",
+      "FeOH₃: Demir (III) hidroksit",
+      "KNO₃: Potasyum nitrat",
+      "AlP: Alüminyum fosfat"
+    ],
+    "cevap": "KNO₃: Potasyum nitrat",
+    "aciklama": "KNO₃ bileşiği K⁺ (potasyum) katyonu ve NO₃⁻ (nitrat) kök anyonundan oluşur; doğru adı 'potasyum nitrat'tır. Diğer şıklarda: NO kovalent olduğundan 'azot monoksit', Cu₂O'da bakır +1 yüklü olduğundan 'bakır (I) oksit' olmalıdır. Demir (III) hidroksit formülünde OH⁻ kökü parantez içine alınarak Fe(OH)₃ yazılmalıdır. AlP ise fosfat (PO₄³⁻) değil fosfür (P³⁻) içerdiğinden 'alüminyum fosfür'dür."
+  },
+  {
+    "id": "kim_03_ayd_051",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "FeSO₄ bileşiği için;\nI. Demir sülfat olarak adlandırılır.\nII. İyonik bileşiktir.\nIII. Yapısında Fe²⁺ ve SO₄²⁻ iyonları içerir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "II ve III",
+    "aciklama": "Sülfat kökü SO₄²⁻ (-2 yüklü) olduğu için nötr bileşikte demirin yükü +2'dir; yani bileşik Fe²⁺ ve SO₄²⁻ iyonlarından oluşan iyonik bir bileşiktir (II ve III doğru). Ancak demir (Fe) bileşiklerinde +2 ve +3 gibi birden fazla pozitif değerlik alabildiği için adlandırmada yükü Roma rakamıyla belirtilmelidir; doğru adı 'demir (II) sülfat'tır (I yanlış)."
+  },
+  {
+    "id": "kim_03_ayd_052",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "I. Kalsiyum klorat\nII. Amonyum klorür\nIII. Kalay (II) hipoklorit\nYukarıda isimleri verilen bu bileşiklerin formülleri aşağıdakilerin hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "I: Ca(ClO₄)₂, II: NH₄Cl, III: Sn(ClO)₂",
+      "I: Ca(ClO₃)₂, II: NH₄Cl, III: Sn(ClO)₂",
+      "I: CaCl₂, II: NH₃Cl, III: Sn(ClO₄)₂",
+      "I: Ca(ClO₄)₂, II: N₂H₃Cl, III: Sn(ClO₂)₂",
+      "I: Ca(ClO₃)₂, II: NH₃Cl, III: Sn(ClO₂)₂"
+    ],
+    "cevap": "I: Ca(ClO₃)₂, II: NH₄Cl, III: Sn(ClO)₂",
+    "aciklama": "Kök iyonları hatırlayalım: klorat ClO₃⁻, hipoklorit ClO⁻, amonyum NH₄⁺ ve klorür Cl⁻ iyonudur. I) Kalsiyum (Ca²⁺) ve klorat (ClO₃⁻) çaprazlanınca Ca(ClO₃)₂ olur. II) Amonyum (NH₄⁺) ve klorür (Cl⁻) bire bir birleşince NH₄Cl olur. III) Kalay (II) (Sn²⁺) ve hipoklorit (ClO⁻) çaprazlanınca Sn(ClO)₂ olur."
+  },
+  {
+    "id": "kim_03_ayd_053",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "I. Potasyum nitrür — a. (NH₄)₂SO₄\nII. Kalay (IV) oksit — b. SnO₂\nIII. Amonyum sülfat — c. NaCN\nIV. Sodyum siyanür — d. K₃N\nYukarıda bazı bileşiklerin isimleri ve formülleri verilmiştir.\nBuna göre, aşağıdaki eşleştirmelerden hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "I. b, II. c, III. a, IV. d",
+      "I. d, II. b, III. c, IV. a",
+      "I. c, II. b, III. a, IV. d",
+      "I. b, II. c, III. d, IV. a",
+      "I. d, II. b, III. a, IV. c"
+    ],
+    "cevap": "I. d, II. b, III. a, IV. c",
+    "aciklama": "İyon yüklerini çaprazlayarak formülleri bulalım: Potasyum (K⁺) ve nitrür (N³⁻) → K₃N (I-d). Kalay (IV) (Sn⁴⁺) ve oksit (O²⁻) → sadeleştirince SnO₂ (II-b). Amonyum (NH₄⁺) ve sülfat (SO₄²⁻) → (NH₄)₂SO₄ (III-a). Sodyum (Na⁺) ve siyanür (CN⁻) → NaCN (IV-c)."
+  },
+  {
+    "id": "kim_03_ayd_054",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Aşağıdaki bileşiklerden hangisi yanlış adlandırılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "H₂O: Dihidrojen monoksit",
+      "CBr₄: Karbon tetrabromür",
+      "CaO: Kalsiyum monoksit",
+      "FePO₄: Demir (III) fosfat",
+      "Na₂O₂: Sodyum peroksit"
+    ],
+    "cevap": "CaO: Kalsiyum monoksit",
+    "aciklama": "CaO, metal (Ca²⁺) ve ametal (O²⁻) arasında oluşan iyonik bir bileşiktir. İyonik bileşikler adlandırılırken mono-, di-, tri- gibi sayı önekleri kullanılmaz. Bu nedenle CaO'nun doğru adı 'kalsiyum oksit'tir; 'kalsiyum monoksit' yanlıştır."
+  },
+  {
+    "id": "kim_03_ayd_055",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "PO₄³⁻ iyonunun oluşturduğu bileşiklerden hangisi yanlış yazılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Fe₃(PO₄)₂",
+      "Na₃PO₄",
+      "Ba₃(PO₄)₂",
+      "FePO₄",
+      "Pb₃PO₄"
+    ],
+    "cevap": "Pb₃PO₄",
+    "aciklama": "PO₄³⁻ iyonunun yükü -3 olduğu için Pb₃PO₄ formülünde kurşunun (Pb) yükü +1 olmalıdır. Ancak kurşun elementi bileşiklerinde yalnızca +2 ve +4 değerlik alabilir, +1 değerlik almaz. Bu nedenle Pb₃PO₄ bileşiği yazılamaz (doğrusu kurşun (II) fosfat için Pb₃(PO₄)₂ veya kurşun (IV) fosfat için Pb₃(PO₄)₄ olur)."
+  },
+  {
+    "id": "kim_03_ayd_056",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Al³⁺ iyonu ile C₂O₄²⁻ ve MnO₄⁻ köklerinin oluşturacakları bileşikler aşağıdakilerin hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "C₂O₄²⁻ ile: Al₃(C₂O₄)₂, MnO₄⁻ ile: Al(MnO₄)₃",
+      "C₂O₄²⁻ ile: Al₂(C₂O₄)₃, MnO₄⁻ ile: Al₃MnO₄",
+      "C₂O₄²⁻ ile: AlC₂O₄, MnO₄⁻ ile: AlMnO₄",
+      "C₂O₄²⁻ ile: Al₂(C₂O₄)₃, MnO₄⁻ ile: Al(MnO₄)₃",
+      "C₂O₄²⁻ ile: AlC₂O₄, MnO₄⁻ ile: Al₂MnO₄"
+    ],
+    "cevap": "C₂O₄²⁻ ile: Al₂(C₂O₄)₃, MnO₄⁻ ile: Al(MnO₄)₃",
+    "aciklama": "İyonik bileşik formülü yazılırken iyonların yük mutlak değerleri çaprazlanıp alt indis olarak yazılır ve çok atomlu kök birden fazla ise parantez içine alınır. Al³⁺ ve C₂O₄²⁻ çaprazlanınca Al₂(C₂O₄)₃ oluşur. Al³⁺ ve MnO₄⁻ çaprazlanınca ise Al(MnO₄)₃ oluşur."
+  },
+  {
+    "id": "kim_03_ayd_057",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Aşağıda verilen bileşik ve bileşik adı eşleştirmelerinden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "Fe₂O₃: Demir (III) oksit",
+      "SO₃: Kükürt (III) oksit",
+      "N₂O₃: Diazot trioksit",
+      "H₂O₂: Hidrojen peroksit",
+      "Cu₂O: Bakır (I) oksit"
+    ],
+    "cevap": "SO₃: Kükürt (III) oksit",
+    "aciklama": "SO₃ bileşiği kükürt (S) ve oksijen (O) ametallerinden oluşan kovalent bağlı bir bileşiktir. Kovalent bileşiklerin adlandırılmasında değişken değerlikli metallerde kullanılan Roma rakamı yazılmaz, bunun yerine sayı önekleri kullanılır. Bu nedenle SO₃ bileşiğinin doğru adı 'kükürt trioksit'tir; 'kükürt (III) oksit' yanlıştır."
+  },
+  {
+    "id": "kim_03_ayd_058",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Aşağıdaki bileşik formülü ve adı eşleştirmelerinden hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "NH₄Cl: Amino klorür",
+      "Fe(OH)₃: Demir (III) hidroksit",
+      "HgO: Cıva (I) oksit",
+      "PbO₂: Kurşun (II) oksit",
+      "ZnBr₂: Çinko (II) bromür"
+    ],
+    "cevap": "Fe(OH)₃: Demir (III) hidroksit",
+    "aciklama": "Fe(OH)₃ bileşiğinde üç tane OH⁻ (-1) iyonu olduğu için demir katyonunun yükü +3'tür (Fe³⁺) ve değişken değerlikli metal olduğundan adı 'demir (III) hidroksit' olarak doğru verilmiştir. Diğer şıklarda: NH₄Cl 'amonyum klorür', HgO'da Hg²⁺ olduğu için 'cıva (II) oksit', PbO₂'de Pb⁴⁺ olduğu için 'kurşun (IV) oksit', Zn ise sabit +2 değerlikli olduğundan ZnBr₂ 'çinko bromür' olmalıdır."
+  },
+  {
+    "id": "kim_03_ayd_059",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Zor",
+    "soru": "Aşağıda bazı bileşikler ve bu bileşiklerin yapısında bulunan iyonlar verilmiştir.\nI. Kalsiyum dikromat: Ca²⁺, Cr₂O₇²⁻\nII. Kalay (II) fosfat: Sn²⁺, PO₄³⁻\nIII. Çinko nitrat: Zn²⁺, NO₃⁻\nBuna göre, verilen bileşik ve iyonlardan hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "Verilen iyonları tek tek kontrol edelim: I) Kalsiyum (2A grubu) Ca²⁺, dikromat kökü ise Cr₂O₇²⁻ iyonudur (doğru). II) Kalay (II) adındaki Roma rakamı kalayın +2 yüklü Sn²⁺ iyonu olduğunu gösterir, fosfat kökü ise PO₄³⁻ iyonudur (doğru). III) Çinko bileşiklerinde daima Zn²⁺ katyonu oluşturur, nitrat kökü ise NO₃⁻ iyonudur (doğru). Dolayısıyla üçü de doğrudur."
+  },
+  {
+    "id": "kim_03_ayd_060",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "I. MgO(k) + 3845 kj mol⁻¹ → Mg²⁺(g) + O²⁻(g)\nII. H₂O(s) + 548 kj mol⁻¹ → H₂(g) + 1/2 O₂(g)\nIII. C₆H₆(s) + 38 kj mol⁻¹ → C₆H₆(g)\nYukarıda bazı olaylarda enerji değişimleri verilmiştir.\nBu değişimlerden hangilerinde sadece fiziksel (zayıf) etkileşimler kırılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "Maddelerdeki değişimlerde harcanan veya açığa çıkan enerji genellikle 40 kj mol⁻¹'den büyükse güçlü (kimyasal) etkileşimler, küçükse zayıf (fiziksel) etkileşimler kırılır veya oluşur. I. olayda iyonik bağlar (3845 kj mol⁻¹) ve II. olayda suyun elektroliziyle kovalent bağlar (548 kj mol⁻¹) kopar; yani güçlü etkileşimler kırılır. III. olayda ise sıvı C₆H₆ hal değiştirerek gaz hale geçer ve yalnızca moleküller arası zayıf etkileşimler (38 kj mol⁻¹) kırılır. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_03_ayd_061",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Hidrojen bağları ile ilgili;\nI. Moleküller arası zayıf etkileşimlerdir.\nII. Maddenin erime, kaynama noktası gibi fiziksel özelliklerini belirler.\nIII. Sadece aynı moleküller arasında gözlenir.\nIV. F, O, N atomlarına bağlı H atomunun başka bir moleküldeki F, O, N atomlarının ortaklanmamış elektron çifti ile etkileşimidir.\nV. Bağ enerjileri kovalent bağın enerjisinden yüksektir.\nyukarıdaki ifadelerden kaç tanesi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "Hidrojen bağı; F, O veya N atomlarına doğrudan bağlı H atomu ile başka bir moleküldeki F, O veya N atomunun ortaklanmamış elektron çifti arasında oluşan zayıf (moleküller arası) bir etkileşimdir (I ve IV doğru). Moleküller arası zayıf etkileşimler maddenin erime ve kaynama noktası gibi fiziksel özelliklerini belirler (II doğru). Hidrojen bağı yalnızca aynı moleküller arasında değil, örneğin su ve alkol gibi farklı moleküller arasında da oluşabilir (III yanlış). Zayıf bir etkileşim olduğu için bağ enerjisi güçlü etkileşim olan kovalent bağdan düşüktür (V yanlış). Bu durumda 3 ifade doğrudur."
+  },
+  {
+    "id": "kim_03_ayd_062",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "NaCl suda çözündüğünde çözeltide aşağıdaki zayıf etkileşimlerden hangisi bulunmaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Dipol – dipol kuvveti",
+      "B) İyon – dipol kuvveti",
+      "C) London kuvveti",
+      "D) Hidrojen bağları",
+      "E) İyon – indüklenmiş dipol kuvveti"
+    ],
+    "cevap": "E) İyon – indüklenmiş dipol kuvveti",
+    "aciklama": "NaCl iyonik bir katıdır ve suda çözündüğünde Na⁺ ve Cl⁻ iyonlarına ayrışır; su (H₂O) ise polar bir moleküldür. Çözeltide Na⁺ ve Cl⁻ iyonları ile polar H₂O molekülleri arasında iyon–dipol kuvveti oluşur. Su molekülleri kendi aralarında hidrojen bağı, dipol–dipol kuvveti ve tüm tanecikler arasında görülen London kuvveti oluşturur. İyon–indüklenmiş dipol kuvveti ise bir iyon ile apolar bir molekül arasında görülür; bu çözeltide apolar molekül bulunmadığı için bu etkileşim oluşmaz."
+  },
+  {
+    "id": "kim_03_ayd_063",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Oda koşullarında Cl₂ gaz, Br₂ sıvı ve I₂ katıdır.\n7A grubunda bulunan bu elementlerle ilgili;\nI. Molekülleri arasında London kuvvetleri etkindir.\nII. Cl₂ molekülünün polarlanabilirliği en yüksektir.\nIII. Atom numaraları I > Br > Cl dir.\nyargılardan hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Cl₂, Br₂ ve I₂ aynı atomlardan oluşan apolar moleküllerdir, bu yüzden yoğun fazda molekülleri arasında yalnızca London kuvvetleri etkindir (I doğru). 7A grubunda yukarıdan aşağıya doğru Cl, Br, I şeklinde inildikçe atom numarası artar; yani atom numaraları I > Br > Cl şeklindedir (III doğru). Elektron sayısı arttıkça molekülün kutuplanabilirliği (polarlanabilirliği) ve London kuvvetleri artar; bu nedenle polarlanabilirliği en yüksek olan I₂'dir (bu yüzden oda koşullarında I₂ katı, Cl₂ gazdır), Cl₂ değildir (II yanlış). Doğru cevap I ve III'tür."
+  },
+  {
+    "id": "kim_03_ayd_064",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "C₂H₅OH sıvısı suda çözündüğünde oluşan etkin çekim kuvveti aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Dipol – dipol etkileşimi",
+      "B) Hidrojen bağları",
+      "C) London kuvvetleri",
+      "D) İyon – dipol etkileşimi",
+      "E) Dipol – İndüklenmiş dipol"
+    ],
+    "cevap": "B) Hidrojen bağları",
+    "aciklama": "Etanol (C₂H₅OH) ve su (H₂O) moleküllerinin her ikisinde de oksijen atomuna doğrudan bağlı hidrojen (O–H) bulunur. Bu nedenle iki madde karıştırıldığında C₂H₅OH ve H₂O molekülleri arasında oluşan en etkin çekim kuvveti hidrojen bağlarıdır."
+  },
+  {
+    "id": "kim_03_ayd_065",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "HF ve CH₄ molekülleri ile ilgili;\nI. Polar yapılı olma\nII. Yoğun fazda molekülleri arasında hidrojen bağı içerme\nIII. Kalıcı dipole sahip olma\nIV. Polar kovalent bağ içerme\nözelliklerinden hangileri HF için doğru CH₄ için yanlıştır? (₁H, ₆C, ₉F)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I, II ve IV",
+      "D) I, II ve III",
+      "E) I, II, III ve IV"
+    ],
+    "cevap": "D) I, II ve III",
+    "aciklama": "HF molekülünde farklı ametaller arasında polar kovalent bağ vardır ve molekül geometrisi asimetrik olduğu için HF polar yapılıdır; kalıcı dipole sahiptir ve yoğun fazda molekülleri arasında hidrojen bağı içerir (I, II, III, IV HF için doğrudur). CH₄ molekülünde de C–H bağları polar kovalent bağdır (IV CH₄ için de doğrudur). Ancak CH₄ simetrik yapıda olduğundan molekül apolardır (I yanlış), kalıcı dipole sahip değildir (III yanlış) ve F, O, N içermediğinden hidrojen bağı yapamaz (II yanlış). Bu yüzden HF için doğru, CH₄ için yanlış olanlar I, II ve III'tür."
+  },
+  {
+    "id": "kim_03_ayd_066",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "CH₃OCH₃ bileşiği suda çözündüğünde su ve CH₃OCH₃ molekül arasında;\nI. London kuvvetleri\nII. Dipol – dipol etkileşimi\nIII. Hidrojen bağları\netkileşimlerinden hangileri gözlenir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "CH₃OCH₃ (dimetil eter) polar bir moleküldür ve yapısındaki oksijen atomunda ortaklanmamış elektron çiftleri taşır. Su (H₂O) da polar bir moleküldür ve oksijene bağlı hidrojen atomları içerir. İki molekül arasında tüm maddelerde olduğu gibi London kuvvetleri (I) ve her ikisi de polar olduğu için dipol–dipol etkileşimi (II) gözlenir. Ayrıca sudaki O'ya bağlı H atomu ile CH₃OCH₃ molekülündeki O atomunun ortaklanmamış elektron çifti arasında hidrojen bağı (III) da oluşur. Dolayısıyla üç etkileşim de gözlenir."
+  },
+  {
+    "id": "kim_03_ayd_067",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "I. Dipol – dipol\nII. London kuvvetleri\nIII. Hidrojen bağları\nYukarıda verilen etkileşim türlerinden hangileri yoğun fazda CH₃COOH ve CH₃OCH₃ moleküllerinin kendi molekülleri arasındaki zayıf etkileşim türleri için ortak değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "CH₃COOH (asetik asit) polar bir moleküldür ve yapısında O–H bağı içerdiği için kendi molekülleri arasında hidrojen bağları, dipol–dipol etkileşimleri ve London kuvvetleri bulunur. CH₃OCH₃ (dimetil eter) ise polar bir molekül olmasına rağmen F, O veya N atomlarına doğrudan bağlı H atomu taşımadığı için kendi molekülleri arasında hidrojen bağı oluşturamaz; yalnızca dipol–dipol ve London kuvvetleri içerir. Bu nedenle hidrojen bağları ortak değildir."
+  },
+  {
+    "id": "kim_03_ayd_068",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdaki kimyasal türlerin hangisinde yoğun fazda iyon – dipol etkileşimi bulunur?\n(₁H, ₂He, ₆C, ₈O, ₁₁Na, ₁₂Mg, ₁₇Cl)",
+    "gorsel": null,
+    "siklar": [
+      "A) CO₂ – H₂",
+      "B) NaCl – He",
+      "C) Mg(OH)₂ – H₂O",
+      "D) HCl – CCl₄",
+      "E) H₂O – CH₄"
+    ],
+    "cevap": "C) Mg(OH)₂ – H₂O",
+    "aciklama": "İyon–dipol etkileşimi, iyonik bir bileşik (iyonlar) ile polar bir molekül (kalıcı dipol) arasında gerçekleşir. Verilen seçeneklerde Mg(OH)₂ metal (₁₂Mg) ve hidroksit iyonlarından oluşan iyonik bir bileşiktir, H₂O ise polar bir moleküldür; dolayısıyla aralarında iyon–dipol etkileşimi bulunur. Diğer seçeneklerde CO₂–H₂ (apolar–apolar, London), NaCl–He (iyonik–apolar, iyon–indüklenmiş dipol), HCl–CCl₄ ve H₂O–CH₄ (polar–apolar, dipol–indüklenmiş dipol) etkileşimleri görülür."
+  }
+]
