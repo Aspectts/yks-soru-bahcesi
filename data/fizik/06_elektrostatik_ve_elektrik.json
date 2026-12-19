@@ -1,0 +1,682 @@
+[
+  {
+    "id": "fiz_06_bs_001",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Elektrik yükleri ile ilgili olarak,\nI. Yüklü cisimler birbirine temas gerektirmeyen kuvvet uygular.\nII. Nötr cisimlerde (+) yük sayısı ile (–) yük sayısı eşittir.\nIII. Bir cisim (+) yüklü ise o cisimde (–) yük yok demektir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "Elektriksel kuvvet (elektrostatik itme ve çekme kuvveti), cisimler birbirine değmeden etki edebildiği için temas gerektirmeyen bir kuvvettir; dolayısıyla I. yargı doğrudur. Nötr (yüksüz) cisimlerde elektrik yükü yok değildir; aksine (+) yük sayısı ile (–) yük sayısı birbirine eşittir, bu yüzden II. yargı doğrudur. (+) yüklü bir cisimde de (–) yükler (elektronlar) bulunur, ancak (+) yük sayısı (–) yük sayısından fazladır; bu nedenle III. yargı yanlıştır. Doğru cevap I ve II (D) olur."
+  },
+  {
+    "id": "fiz_06_bs_002",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Yün kumaş, plastik çubuğa ve ipek kumaş cam çubuğa sürtüldüğünde elektron alışverişi gerçekleşir.\nBuna göre, sürtünme sonucu yük işaretleri (Yün kumaş / Plastik çubuk / İpek kumaş / Cam çubuk) aşağıdakilerden hangisi gibi olur?",
+    "gorsel": null,
+    "siklar": [
+      "Yün kumaş: +, Plastik çubuk: –, İpek kumaş: +, Cam çubuk: –",
+      "Yün kumaş: –, Plastik çubuk: +, İpek kumaş: –, Cam çubuk: +",
+      "Yün kumaş: –, Plastik çubuk: +, İpek kumaş: +, Cam çubuk: –",
+      "Yün kumaş: +, Plastik çubuk: –, İpek kumaş: –, Cam çubuk: +",
+      "Yün kumaş: +, Plastik çubuk: +, İpek kumaş: –, Cam çubuk: –"
+    ],
+    "cevap": "Yün kumaş: +, Plastik çubuk: –, İpek kumaş: –, Cam çubuk: +",
+    "aciklama": "Sürtünme ile elektriklenmede zıt cins yüklenme oluşur ve yalnızca elektronlar (– yükler) hareket eder. Yün kumaş plastik çubuğa sürtüldüğünde yün kumaştan plastik çubuğa elektron geçer; böylece elektron veren yün kumaş (+), elektron alan plastik çubuk (–) yüklenir. İpek kumaş cam çubuğa sürtüldüğünde ise cam çubuktan ipek kumaşa elektron geçer; böylece elektron veren cam çubuk (+), elektron alan ipek kumaş (–) yüklenir. Doğru sıralama Yün kumaş: +, Plastik çubuk: –, İpek kumaş: –, Cam çubuk: + (D) şeklindedir."
+  },
+  {
+    "id": "fiz_06_bs_003",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Elektrik yükleri atomun yapısından kaynaklanmaktadır. Elektrik yüklerinin birbiriyle etkileşmesi sonucunda dokunma ile elektriklenme, etki ile elektriklenme ve sürtünme ile elektriklenme olayları meydana gelir.\nBuna göre,\nI. Yürüyen merdivenden inerken yandaki siyah yalıtkan yüzeye elimizi temas ettirdiğimizde elimizin yüklenmesi\nII. Bulutlarda yük birikmesi\nIII. Cama sürtülen balonun yüklenmesi\nolaylarından hangileri sürtünme ile elektriklenme sonucunda oluşmuştur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "Sürtünme ile elektriklenme, özellikle yalıtkan yüzeylerin birbirine sürtünmesi sırasında elektron alışverişi olmasıyla gerçekleşir. Yürüyen merdivenin yalıtkan bandına elin sürtünmesi/teması (I), bulutların hava akımları içinde birbirine sürtünerek yük biriktirmesi (II) ve cama sürtülen balonun yüklenmesi (III) olaylarının tamamı sürtünme ile elektriklenme sonucunda oluşur. Doğru cevap I, II ve III (E) olur."
+  },
+  {
+    "id": "fiz_06_bs_004",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Günlük hayatta topraklama, bir elektrik devresine toprak hattı bağlama işlemidir. Bir inşaata yeni başlanırken büyük bir bakır levha ya da çubuğa kablo bağlanarak toprağa gömülür.\nTopraklama ile ilgili olarak,\nI. Herhangi bir elektrik kaçağı esnasında cihazın bozulmasını engeller.\nII. Elektrik kaçağı durumunda akım direnci düşük olan toprak hattını seçer.\nIII. (+) yüklü bir cisim topraklandığında (+) yükler toprağa gider ve cisim nötrlenir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "Topraklama, elektrik kaçağı oluştuğunda fazla yükün güvenli biçimde toprağa aktarılmasını sağlayarak hem kullanıcıyı korur hem de cihazın bozulmasını engeller (I doğru). Elektrik akımı her zaman direnci daha düşük olan yolu tercih ettiği için kaçak durumunda düşük dirençli toprak hattından geçer (II doğru). Katı cisimlerde (+) yükler (protonlar) hareket etmez; bu nedenle (+) yüklü bir cisim topraklandığında topraktan cisme (–) yükler (elektronlar) gelir ve cisim nötrlenir (III yanlış). Doğru cevap I ve II (D) olur."
+  },
+  {
+    "id": "fiz_06_bs_005",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Bulutlar fırtınalı havalarda birbirine sürtünerek negatif ve pozitif elektrik yükü ile yüklenir.\nBuna göre,\nI. Bulut (+) yüklü ise oluşan yıldırım topraktan buluta doğrudur.\nII. Bulut (–) yüklü ise yıldırım buluttan toprağa doğru olur.\nIII. Bulutların yüklenmesi sürtünme ile elektriklenme ile olurken, oluşan yıldırım etki ile elektriklenme sonucu oluşur.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "II ve III",
+      "I ve II",
+      "I, II ve III"
+    ],
+    "cevap": "I, II ve III",
+    "aciklama": "Bulutlar fırtınalı havalarda birbirine ve havaya sürtünerek elektrik yükü kazanır; yüklü bulutlar ise yeryüzünü etki ile elektriklenme yoluyla zıt cins yükle yükler. Bulut (+) yüklü olduğunda toprak etki ile (–) yüklenir ve hareket eden (–) yükler (elektronlar) topraktan buluta doğru akar, yani yıldırım topraktan buluta doğru olur (I doğru). Bulut (–) yüklü olduğunda toprak (+) yüklenir ve elektronlar buluttan toprağa doğru akar, yani yıldırım buluttan toprağa doğru olur (II doğru). Bu süreçte bulutların yüklenmesi sürtünme ile, yerde zıt yük birikip yıldırımın tetiklenmesi ise etki ile elektriklenme sonucu gerçekleşir (III doğru). Doğru cevap I, II ve III (E) olur."
+  },
+  {
+    "id": "fiz_06_bs_006",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Yük büyüklükleri q_K, q_L olan özdeş K ve L cisimleri birbirine dokundurulduğunda L cisminden K'ye elektron geçişi oluyor.\nBuna göre, K, L cisimlerinin ilk yükleri verilenlerden hangisi olamaz?",
+    "gorsel": null,
+    "siklar": [
+      "q_K: –q, q_L: –5q",
+      "q_K: +3q, q_L: –q",
+      "q_K: +4q, q_L: +6q",
+      "q_K: –2q, q_L: –4q",
+      "q_K: +8q, q_L: +2q"
+    ],
+    "cevap": "q_K: +4q, q_L: +6q",
+    "aciklama": "Özdeş iki iletken cisim birbirine dokundurulduğunda toplam yükü eşit paylaşır ve son yükleri (q_K + q_L) / 2 olur. L cisminden K cismine elektron (– yük) geçişi olması için L'nin elektron kaybederek yükünün artması, K'nin ise elektron alarak yükünün azalması gerekir; yani ilk durumda q_K > q_L olmalıdır. Seçeneklere baktığımızda +4q < +6q olduğu için q_K = +4q, q_L = +6q durumunda son yük +5q olur ve elektronlar K'den L'ye geçer. Bu nedenle C seçeneği olamaz. Doğru cevap q_K: +4q, q_L: +6q (C) olur."
+  },
+  {
+    "id": "fiz_06_bs_007",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Selim laboratuvarda nötr olmadığını bildiği A, B ve C maddeleri için şu gözlemleri yapıyor:\nI. A maddesi B'yi itiyor.\nII. B maddesi C'yi çekiyor.\nBuna göre, A, B ve C maddelerinin yükleri ile ilgili yapılan yorumlardan hangisi kesinlikle yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A ve B pozitif yüklüdür.",
+      "A ve B negatif yüklüdür.",
+      "C'nin yük miktarı B'den fazladır.",
+      "C maddesi negatif yüklüdür.",
+      "A maddesi C'yi iter."
+    ],
+    "cevap": "A maddesi C'yi iter.",
+    "aciklama": "Cisimlerin hiçbirinin nötr olmadığı belirtilmiştir. Aynı cins yüklü cisimler birbirini iter, zıt cins yüklü cisimler birbirini çeker. A maddesi B'yi ittiğine göre A ve B kesinlikle aynı cins yüklüdür (ikisi de + veya ikisi de – olabilir). B maddesi C'yi çektiğine ve C nötr olmadığına göre B ile C kesinlikle zıt cins yüklüdür. Dolayısıyla A ve C de kesinlikle zıt cins yüklüdür ve birbirini çekerler. Bu yüzden 'A maddesi C'yi iter.' ifadesi kesinlikle yanlıştır. Doğru cevap A maddesi C'yi iter. (E) olur."
+  },
+  {
+    "id": "fiz_06_bs_008",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Elektrik yükleri ile ilgili olarak,\nI. Katılarda elektronlar hareket eder.\nII. Sıvılarda artı ve eksi yüklü iyonlar hareket eder.\nIII. Gazlarda artı yüklü iyonlar ve elektronlar hareket eder.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Katı iletkenlerde atom çekirdeklerindeki protonlar sabit olduğu için yalnızca serbest elektronlar hareket ederek akımı iletir. Sıvı çözeltilerde (elektrolitlerde) pozitif (+) ve negatif (–) yüklü iyonlar hareket eder. Gazlarda ise iyonlaşma gerçekleştiğinde serbest elektronlar ve pozitif yüklü iyonlar hareket ederek elektrik iletimini sağlar. Bu nedenle üç yargı da doğrudur."
+  },
+  {
+    "id": "fiz_06_bs_009",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Elektrik yüklerinin temel özellikleri ile ilgili,\nI. Yüklerin kaynağı atomdaki proton ve elektronlardır.\nII. Bir protonun yükü bir elektronun yükünden mutlak değerce büyüktür.\nIII. Proton ile elektron birbirine çekme kuvveti uygular.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) Yalnız II",
+      "E) Yalnız I"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Maddelerdeki elektrik yükünün temel kaynağı atomun yapısındaki pozitif yüklü protonlar ve negatif yüklü elektronlardır (I doğru). Bir proton ile bir elektronun yük büyüklükleri birbirine eşittir ve elemanter yük olarak adlandırılır; protonun kütlesi elektronunkinden büyük olsa da yükü mutlak değerce büyük değildir (II yanlış). Zıt işaretli yükler birbirini çektiği için proton ile elektron arasında çekme kuvveti oluşur (III doğru)."
+  },
+  {
+    "id": "fiz_06_bs_010",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "I. Yeryüzüne yıldırım düşmesi\nII. Yünlü bir kazağın çıkartılması sırasında kıvılcım ve çıtırtılar duyulması\nIII. Halıya sürtülen esnek balonun duvara yapışması\nYukarıda verilen olayların hangilerinin nedeni elektrik yüklerinin varlığıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Yıldırım, bulut ile yer arasındaki büyük miktardaki elektrik yükünün ani boşalmasıdır. Yünlü kazağı çıkarırken sürtünme ile elektriklenme olur ve oluşan yük boşalması kıvılcım ile çıtırtılara yol açar. Halıya sürtülen balon da sürtünme ile elektriklenir ve nötr duvardaki yükleri etkiyle kutuplayarak duvara yapışır. Dolayısıyla üç olayın da nedeni elektrik yüklerinin varlığıdır."
+  },
+  {
+    "id": "fiz_06_bs_011",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Elektrik yüklerinin temel özellikleri ile ilgili,\nI. Yüksüz cisimde hiç yük bulunmaz.\nII. Bir cismin yükü elemanter yükün tam katları şeklinde olmalıdır.\nIII. Yükler arasında elektromanyetik kuvvet oluşur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Yüksüz (nötr) bir cisimde hiç yük bulunmaz demek yanlıştır; nötr cisimlerde de çok sayıda proton ve elektron vardır ancak pozitif ve negatif yük sayıları birbirine eşittir (I yanlış). Elektrik yükü kesiklidir (kuantumludur); bir cismin net yükü, en küçük serbest yük birimi olan elemanter yükün (bir elektronun yükünün) tam katları şeklindedir (II doğru). Yüklü cisimler ve yükler arasında elektromanyetik (elektrostatik) itme veya çekme kuvveti oluşur (III doğru)."
+  },
+  {
+    "id": "fiz_06_bs_012",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Cisimlerin yük dağılımıyla ilgili,\nI. İletken bir cisimde yükler daima dış yüzeye dağılır.\nII. İletken cismin sivri kısımlarında daha fazla yük bulunur.\nIII. Yalıtkan cisimlerde yükler daima cismin merkezinde toplanır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) II ve III",
+      "C) I ve II",
+      "D) Yalnız II",
+      "E) Yalnız I"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "İletken bir cisimde fazla elektrik yükleri birbirini iterek en uzak noktalara, yani daima cismin dış yüzeyine dağılır (I doğru). İletken cisimlerin eğrilik yarıçapının küçük olduğu sivri uçlarında yük yoğunluğu daha fazladır (II doğru). Yalıtkan cisimlerde ise yükler serbestçe hareket edemediği için merkezde toplanmaz; yüklenen bölgede hareketsiz kalır (III yanlış)."
+  },
+  {
+    "id": "fiz_06_bs_013",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "MÖ 600 yılında yaşayan Yunan filozof Thales kehribar çubuğunu bir çuhaya sürterek çubuğun saman parçalarını çektiğini görmüştür.\nBu bilgiye dayanarak,\nI. Elektriksel yük kavramının çok eskilere dayandığı\nII. Birbirine sürtülen cisimlerin elektriklenebileceği\nIII. + ve – yüklerin birbirini çekeceği\nyargılarından hangilerine ulaşabiliriz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Verilen tarihsel bilgide olayın MÖ 600 yılında gerçekleştiği belirtildiği için elektriksel yük kavramının çok eskilere dayandığı sonucuna ulaşılır (I doğru). Kehribar çubuğun çuhaya sürtülünce saman parçalarını çekmesi, birbirine sürtülen cisimlerin elektriklenebileceğini gösterir (II doğru). Ancak metinde + ve – yük işaretlerinden bahsedilmediğinden, + ve – yüklerin birbirini çekeceği sonucuna yalnızca bu bilgiden ulaşılamaz (III yanlış)."
+  },
+  {
+    "id": "fiz_06_bs_014",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "İletkenlerde bulunan fazla yükün iletkenin dış yüzeyine dağılması olayından yararlanılarak Faraday Kafesi olarak adlandırılan bir yapı geliştirilmiştir. Faraday Kafesi metal tellerle ağ şeklinde örülmüş bir yapıdır.\nBuna göre,\nI. Yıldırım düşmesi sırasında araba içinde bulunmak\nII. Cep telefonlarının alüminyum folyoya sarıldığında sinyal alamaması\nIII. Yüksek binaların tepesine paratoner yerleştirilmesi\ndurumlarından hangileri Faraday Kafesi görevi yapar?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Faraday Kafesi, iletken bir kabuğun dışarıdaki elektrik yüklerini ve elektromanyetik dalgaları iç bölgeye geçirmemesi ilkesine dayanır. Yıldırım düşerken metal gövdeli bir arabanın içinde bulunmak (I) ve alüminyum folyoya sarılan cep telefonunun sinyal alamaması (II) Faraday Kafesi etkisidir. Yüksek binaların tepesine yerleştirilen paratoner ise sivri uçlarda yük birikmesi ve yıldırım akımının toprağa iletilmesi ilkesiyle çalışır, Faraday Kafesi değildir (III yanlış)."
+  },
+  {
+    "id": "fiz_06_bs_015",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Başlangıçta nötr olan bir cisim herhangi bir yolla yüklü duruma geçmiştir.\nBuna göre,\nI. Cisim elektron kaybetmiştir.\nII. Cisim proton kazanmıştır.\nIII. Cisim elektron kazanmıştır.\nyargılarından hangileri doğru olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Elektriklenme olaylarında atom çekirdeğindeki protonlar hareket etmez; yük değişimi yalnızca elektron alışverişiyle gerçekleşir. Bu nedenle başlangıçta nötr olan bir cisim elektron kaybederek (+) yüklenebilir veya elektron kazanarak (–) yüklenebilir. Proton kazanması ise olağan elektriklenme olaylarında mümkün değildir."
+  },
+  {
+    "id": "fiz_06_bs_016",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Lazer yazıcılar, içlerinde bulunan toner adı verilen yüklenmiş tozun statik elektrikle kağıda yapıştırılması esasına göre çalışır.\n\nBu olayda temel olarak,\nI. Zıt elektrik yükleri birbirini çeker.\nII. Aynı cins elektrik yükleri birbirini iter.\nIII. Topraklanan cisim nötr olur.\nbilgilerinden hangileri kullanılır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Lazer yazıcıların çalışma prensibi elektrostatik kuvvetlere dayanır. Yazıcı içerisindeki tambur ve kağıt statik elektrikle yüklenir. Zıt yüklenmiş kağıt, toner tozunu kendine çekerek görüntünün kağıda yapışmasını sağlar (I. yargı). Aynı cins elektrik yüküne sahip toner taneciklerinin birbirini itmesi ise tozun topaklanmadan dağılmasına ve aynı yüklü bölgelerden itilerek yalnızca istenen alanlara tutunmasına yardımcı olur (II. yargı). Topraklanan cismin nötr olması (III. yargı) tonerin kağıda yapıştırılması olayının temel prensibi değildir. Dolayısıyla I ve II. bilgiler kullanılır. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_017",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Ayşe Öğretmen, sınıfta durgun elektrik yükleriyle ilgili günlük yaşamda karşılaşılan durumlara örnek vermelerini istiyor. Öğrencilerden Sadık, Hüma ve Yusuf aşağıdaki gibi örnekler veriyor.\n\nSadık: \"Eter, alkol gibi yanıcı olan ve düşük sıcaklıklarda buharlaşabilen sıvıların kullanıldığı laboratuvar ve ameliyathane gibi ortamların zeminleri iletken maddeyle kaplanır.\"\nHüma: \"Uçakların üzerinde hava sürtünmesiyle yük birikmesi olur. Bu yükler uçak yere inince, tekerleklerdeki iletkenlerde nötrlenir.\"\nYusuf: \"Fabrika bacalarında elektrostatik toz tutucular dumanın içindeki ağır ve zararlı parçacıkları tutar.\"\n\nBuna göre, hangi öğrencilerin verdiği örnekler doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız Sadık",
+      "B) Yalnız Hüma",
+      "C) Hüma ve Yusuf",
+      "D) Sadık ve Hüma",
+      "E) Sadık, Yusuf ve Hüma"
+    ],
+    "cevap": "E) Sadık, Yusuf ve Hüma",
+    "aciklama": "Durgun elektrik (elektrostatik) yükleri biriktiğinde kıvılcım oluşturabilir veya yüklü parçacıklar zıt yüklü yüzeylere çekilebilir.\n- Sadık: Yanıcı sıvı buharlarının bulunduğu laboratuvar ve ameliyathanelerde statik elektrik birikmesi kıvılcım ve patlama riski doğurur. İletken zemin, oluşan yükleri toprağa aktararak bu tehlikeyi önler.\n- Hüma: Uçaklar havayla sürtünme sonucu elektriklenir. İniş sırasında tekerleklerdeki iletken yapılar sayesinde biriken yük toprağa akarak nötrlenir.\n- Yusuf: Elektrostatik baca filtreleri, duman içindeki zararlı parçacıkları elektrikle yükleyip zıt yüklü plakalarla çekerek havaya karışmasını engeller.\nÜç öğrencinin verdiği örnekler de durgun elektrikle ilgili doğru uygulamalardır."
+  },
+  {
+    "id": "fiz_06_bs_018",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Oyun parkına giden Merve’nin kaydıraktan kaydıktan sonra saçlarının dikleştiği gözlemleniyor.\n\nBu olayda kaydırak negatif (–) yük ile yüklendiğine göre,\nI. Merve pozitif (+) yük ile yüklenmiştir.\nII. Merve ve kaydırak sürtünme ile elektriklenmiştir.\nIII. Kaydıraktan Merve’ye pozitif (+) yük geçişi olmuştur.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Birbirine sürtünen cisimler arasında elektron (negatif yük) alışverişi gerçekleşir ve buna sürtünme ile elektriklenme denir.\n- I. Sürtünme ile elektriklenmede cisimler eşit miktarda ve zıt işaretli yüklenir. Kaydırak negatif (–) yüklendiği için Merve pozitif (+) yüklenmiştir (aynı cins yüklenen saç telleri de birbirini iterek dikleşir). Doğrudur.\n- II. Kayma sırasında sürtünme gerçekleştiği için Merve ve kaydırak sürtünme ile elektriklenmiştir. Doğrudur.\n- III. Katılarda pozitif (+) yükler (protonlar) hareket etmez, yalnızca negatif (–) yükler (elektronlar) hareket eder. Merve'den kaydırağa negatif yük geçişi olmuştur; kaydıraktan Merve'ye pozitif yük geçişi olmamıştır. Yanlıştır.\nDoğru yanıt I ve II'dir."
+  },
+  {
+    "id": "fiz_06_bs_019",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Yarıçapları sırasıyla r, 2r olan iletken K, L kürelerinin elektrik yükleri sırasıyla –qₖ ve +qₗ'dir.\n\nKüreler arasındaki iletken telde bulunan S anahtarı kapatıldığında,\nI. K'den L'ye yük geçer.\nII. L'den K'ye yük geçer.\nIII. Toplam yük korunur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Dokunma ile elektriklenmede toplam yük korunur ve yükler kürelerin yarıçapları ile doğru orantılı paylaşılır. Ancak iletken katılarda sadece negatif (–) yükler (elektronlar) hareket edebilir; pozitif (+) yükler hareket etmez.\n- I ve II. K küresi negatif (–), L küresi pozitif (+) yüklü olduğu için elektronlar negatif yüklü K'den pozitif yüklü L'ye doğru akar. Yük büyüklükleri ne olursa olsun yük geçişi K'den L'ye doğru gerçekleşir. Dolayısıyla I doğru, II yanlıştır.\n- III. Yalıtılmış sistemde anahtar kapatıldığında yükler küreler arasında paylaşılsa da sistemin toplam yükü değişmez, yani korunur. Doğrudur.\nDoğru yanıt I ve III'tür."
+  },
+  {
+    "id": "fiz_06_bs_020",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Arabalar boyanırken önce metal kasa negatif yüklenmiş ve sonrasında nötr boya parçacıkları metal yüzeye püskürtülmüştür. Ancak boyanın homojen dağılmadığı gözlenmiştir.\n\nSonrasında negatif yüklenen metal kasaya pozitif yüklü boya püskürtüldüğünde boyanın homojen dağılması sağlanmıştır.\n\nBuna göre, yukarıdaki olayda,\nI. Yüklü cisimler nötr cisimleri çeker.\nII. Zıt yüklü cisimler birbirini çeker.\nIII. Aynı yüklü cisimler birbirini iter.\nverilenlerden hangilerine ulaşılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Elektrostatik boyama yönteminde yüklerin birbirine uyguladığı çekme ve itme kuvvetlerinden yararlanılır:\n- I. Negatif yüklü metal kasa, nötr boya parçacıklarını etkiyle elektriklenme sonucu çeker (ancak boya tanecikleri birbirini itmediği için yüzeyde homojen dağılmaz). Buna ulaşılabilir.\n- II. Negatif yüklü metal kasa ile pozitif yüklü boya parçacıkları zıt işaretli oldukları için birbirini çeker ve boya yüzeye tutunur. Buna ulaşılabilir.\n- III. Püskürtülen pozitif yüklü boya taneciklerinin tamamı aynı cins yükle yüklü olduğundan birbirini iter. Bu itme kuvveti sayesinde boya damlacıkları topaklanmaz ve yüzeyde homojen olarak dağılır. Buna da ulaşılabilir.\nÜç ifadeye de ulaşılabilir."
+  },
+  {
+    "id": "fiz_06_bs_021",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Fizik laboratuvarı dersinde elektriklenme deneyi yaparken pozitif yüklenen bir iletken küreyi öğretmen nötrlemesi için Kerem'e yalıtkan sapından tutarak vermiştir.\nBuna göre Kerem küreye,\nI. Nötr iletken başka küreye dokundurma\nII. İletken telle toprağa bağlama\nIII. İçi boş bir nötr iletken küreye içten dokundurma\nişlemlerinden hangilerini yaparsa küre son durumda nötrlenir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Pozitif yüklü bir iletken küreyi tamamen nötr (yüksüz) hâle getirmek için üzerindeki fazla pozitif yükün dengelenmesi gerekir. I. işlemde küre nötr başka bir iletken küreye dıştan dokundurulduğunda toplam pozitif yük iki küre arasında paylaşılır ve her iki küre de pozitif yüklü kalır; bu yüzden nötrlenmez. II. işlemde iletken telle toprağa bağlanan cisim (topraklama) topraktan elektron alarak nötrlenir. III. işlemde ise içi boş nötr bir iletken kürenin iç yüzeyine dokundurulan yüklü cisim tüm yükünü dış yüzeye aktarır ve kendisi tamamen nötrlenir. Bu nedenle II ve III işlemleri küreyi nötrler. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_022",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Fizik öğretmeni derste topraklama olayını anlattıktan sonra öğrencilerinden günlük hayattan örnek vermelerini istiyor.\nBunun üzerine;\nBüşra: Araçlara LPG dolumu sırasında metal kısmının iletken tel ile toprağa bağlanması\nKerem: Yüksek binaların çatılarında kurulan paratoner sistemi\nFeyza: Araba tekerleklerinin kalın yapılması\nörneklerini veriyor.\nBuna göre hangi öğrencilerin verdiği örnek doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız Büşra",
+      "B) Yalnız Kerem",
+      "C) Büşra ve Kerem",
+      "D) Kerem ve Feyza",
+      "E) Büşra, Kerem ve Feyza"
+    ],
+    "cevap": "C) Büşra ve Kerem",
+    "aciklama": "Topraklama, elektrikle yüklü cisimlerin bir iletken yardımıyla toprağa bağlanarak nötrlenmesini sağlayan güvenlik ve koruma yöntemidir. Araçlara LPG dolumu sırasında sürtünme nedeniyle oluşan statik elektriğin kıvılcım çıkarmasını önlemek için aracın metal kısmının iletken telle toprağa bağlanması bir topraklama örneğidir (Büşra doğru). Yüksek binaların çatılarındaki paratoner sistemi de yıldırım yükünü doğrudan toprağa ileterek binayı koruyan bir topraklama örneğidir (Kerem doğru). Araba tekerleklerinin kalın yapılması ise elektriklenmeyle değil, yüzey alanını artırarak basıncı azaltmakla ilgilidir (Feyza yanlış). Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_023",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Katı cisimler arasında görülen elektriklenmeyle ilgili,\nI. Katı cisimlerde yük alışverişi sadece (–) negatif yüklerin hareketi ile olur.\nII. Birbirine sürtülen iki yalıtkan cisim daima zıt cins yükle yüklenirler.\nIII. İletkenlerde dokunma ile elektriklenmede cisimlerin son yük işaretleri aynıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) I ve III",
+      "C) II ve III",
+      "D) Yalnız II",
+      "E) Yalnız III"
+    ],
+    "cevap": "A) I, II ve III",
+    "aciklama": "Katı maddelerde atom çekirdeğindeki (+) yüklü protonlar hareket edemez; bu nedenle elektriklenme sırasında yük alışverişi yalnızca (–) yüklü elektronların hareketiyle gerçekleşir (I doğru). Sürtünme ile elektriklenen iki yalıtkan cisimden biri elektron verirken diğeri aynı miktarda elektron alır; bu yüzden daima eşit büyüklükte ve zıt cins yükle yüklenirler (II doğru). İletken cisimler birbirine dokundurulduğunda toplam yükü kapasiteleri (kürelerde yarıçapları) oranında paylaşırlar; net yük sıfır olmadığı durumda son yük işaretleri aynı olur (III doğru). Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_024",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "İletken K, L ve M kürelerinin yarıçapları sırasıyla r, 2r ve 3r'dir. K küresi önce L'ye sonra M'ye dokundurulup ayrıldığında K'nın son yükü +2q oluyor.\nK, L ve M kürelerinin başlangıçtaki yükleri toplamı +10q olduğuna göre,\nI. L'nin son yükü +2q'dur.\nII. M'nin son yükü +6q'dur.\nIII. L'nin son yükü K'nın son yüküne eşittir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "İletken küreler birbirine dokundurulup ayrıldığında toplam yükü yarıçaplarıyla doğru orantılı olarak paylaşırlar. K küresi en son M küresine dokundurulduğunda K'nın (yarıçapı r) son yükü +2q oluyorsa, 3r yarıçaplı M küresinin son yükü bunun 3 katı, yani +6q olur (II doğru). Elektrik yükü korunduğu için başlangıçtaki toplam yük (+10q), son durumdaki yüklerin toplamına eşittir: q_K(son) + q_L(son) + q_M(son) = +10q. Buradan +2q + q_L(son) + (+6q) = +10q eşitliğiyle L'nin son yükü +2q bulunur (I doğru). Böylece L'nin son yükü (+2q), K'nın son yüküne (+2q) eşit olur (III doğru). Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_025",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Bakırdan yapılmış silindir şeklindeki K, L ve M tellerinin yarıçapları sırasıyla r, 2r ve 2r, uzunlukları L, 2L ve L/2'dir.\nBuna göre, K, L ve M tellerinin dirençlerinin büyüklükleri R_K, R_L ve R_M arasındaki ilişki nasıldır?",
+    "gorsel": null,
+    "siklar": [
+      "A) R_K > R_L > R_M",
+      "B) R_K = R_L > R_M",
+      "C) R_M > R_L > R_K",
+      "D) R_M > R_K = R_L",
+      "E) R_L > R_K > R_M"
+    ],
+    "cevap": "A) R_K > R_L > R_M",
+    "aciklama": "Bir iletkenin direnci R = ρ · (L / A) formülü ile hesaplanır. Burada ρ maddenin cinsine bağlı özdirenç, L telin uzunluğu, A ise kesit alanıdır. Üç tel de bakırdan yapıldığı için özdirençleri (ρ) eşittir. Silindir şeklindeki tellerin kesit alanı daire alanı olan A = π · r² ile bulunur:\n- K teli: Yarıçap r → Kesit alanı A_K = π · r² = A, Uzunluk = L → R_K = ρ · L / A\n- L teli: Yarıçap 2r → Kesit alanı A_L = π · (2r)² = 4A, Uzunluk = 2L → R_L = ρ · (2L) / (4A) = ½ · (ρ · L / A) = ½ · R_K\n- M teli: Yarıçap 2r → Kesit alanı A_M = 4A, Uzunluk = L/2 → R_M = ρ · (L/2) / (4A) = (1/8) · (ρ · L / A) = (1/8) · R_K\nDeğerleri karşılaştırdığımızda R_K > R_L > R_M olduğu görülür. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_026",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Direnci R olan bir iletkenin üzerinden 4 dakikada 4800 Coulomb'luk yük geçmektedir.\nBuna göre, iletkenin üzerinden geçen akımın şiddeti kaç amperdir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 20",
+      "B) 10",
+      "C) 8",
+      "D) 4",
+      "E) 2"
+    ],
+    "cevap": "A) 20",
+    "aciklama": "Elektrik akım şiddeti (i), iletkenin kesitinden birim zamanda geçen yük miktarıdır ve i = q / t formülü ile bulunur. Burada q yük miktarı (Coulomb), t ise zamandır (saniye).\nSoruda zaman 4 dakika olarak verilmiştir; önce saniyeye çevirelim:\nt = 4 × 60 = 240 saniye.\nFormülde yerine koyarsak:\ni = 4800 C / 240 s = 20 Amper bulunur. (İletkenin direnci R bu formülde doğrudan akım hesabına girmez, sadece yük ve zaman yeterlidir.) Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_027",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Katı, sıvı, gaz ve plazmaların elektrik akımını iletip iletmemeleri ile ilgili olarak,\nI. Bütün katılar elektrik akımını çok iyi iletir.\nII. Gazlar yüksek sıcaklık ve düşük basınçta elektrik akımını iletir.\nIII. Sıvılarda sadece (–) iyonlar elektrik akımını oluşturur.\nIV. Katılarda serbest elektron sayısı az ise akımı iyi iletir.\nV. Plazmalar elektrik akımını iletmez.\nyorumlarından hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I",
+      "B) II",
+      "C) III",
+      "D) IV",
+      "E) V"
+    ],
+    "cevap": "B) II",
+    "aciklama": "Maddelerin elektrik iletkenliğini tek tek inceleyelim:\n- I. Yanlıştır: Katıların hepsi iletken değildir; plastik, cam, tahta gibi yalıtkan katılar da vardır.\n- II. Doğrudur: Gazlar normal şartlarda yalıtkandır ancak yüksek sıcaklık ve düşük basınç altında iyonlaşarak serbest yükler oluşturur ve elektrik akımını iletir (örneğin floresan ve neon lambalar).\n- III. Yanlıştır: Sıvı çözeltilerde elektrik akımını hem (+) hem de (–) yüklü iyonlar birlikte oluşturur.\n- IV. Yanlıştır: Katılarda serbest elektron sayısı ne kadar fazlaysa elektrik iletkenliği o kadar iyidir.\n- V. Yanlıştır: Plazma hali çok sayıda serbest elektron ve iyon içerdiği için elektrik akımını çok iyi iletir.\nBuna göre yalnızca II. yargı doğrudur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_028",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Bir iletkenin direnci R = ρ · (ℓ / A) denklemi ile bulunur. Bu denklemde\nρ = özdirenç\nℓ = Uzunluk\nA = Kesit alanıdır.\n\nMadde | Boy | Kesit Alanı | Direnç\n- X: Boy = ℓ, Kesit Alanı = 2A, Direnç = R\n- Y: Boy = ℓ, Kesit Alanı = A, Direnç = R\n- Z: Boy = 2ℓ, Kesit Alanı = A, Direnç = 2R\n- T: Boy = ℓ, Kesit Alanı = 2A, Direnç = 2R\n\nBuna göre, boyları, kesit alanları dirençleri verilen X, Y, Z, T iletkenlerinden hangileri aynı maddeden yapılmış olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) X ve Y",
+      "B) Y ve Z",
+      "C) Z ve T",
+      "D) X ve T",
+      "E) Y ve T"
+    ],
+    "cevap": "B) Y ve Z",
+    "aciklama": "İki iletkenin aynı maddeden yapılmış olabilmesi için ayırt edici bir özellik olan özdirençlerinin (ρ) eşit olması gerekir. Direnç formülü R = ρ · (ℓ / A) düzenlenirse özdirenç ρ = R · A / ℓ olur. Her madde için özdirenci hesaplayalım:\n- X için: ρ_X = R · (2A) / ℓ = 2 · (R · A / ℓ)\n- Y için: ρ_Y = R · A / ℓ\n- Z için: ρ_Z = (2R) · A / (2ℓ) = R · A / ℓ\n- T için: ρ_T = (2R) · (2A) / ℓ = 4 · (R · A / ℓ)\nGörüldüğü gibi Y ve Z iletkenlerinin özdirençleri birbirine eşittir (ρ_Y = ρ_Z). Bu nedenle Y ve Z aynı maddeden yapılmış olabilir. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_029",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Madde | Boy | Kesit Alanı | Özdirenç\n- K: Boy = 2L, Kesit Alanı = A, Özdirenç = ρ\n- L: Boy = L, Kesit Alanı = 2A, Özdirenç = ρ\n- M: Boy = 2L, Kesit Alanı = A, Özdirenç = 2ρ\n- N: Boy = L, Kesit Alanı = A, Özdirenç = ρ\n\nBir öğretmen yukarıdaki tabloyu çizdikten sonra öğrencilerinden dirençleri uzunluğuna, kesit alanına ve özdirencine göre karşılaştırmalarını istediğinde öğrencilerin yaptığı,\nTuğba: K ve N'ye bakılarak direncin uzunluğa bağlılığı anlaşılabilir.\nRüveyda: L ve N'ye bakılarak direncin kesit alanına bağlılığı anlaşılabilir.\nYağmur: K ve M'ye bakılarak direncin uzunluğa bağlılığı anlaşılabilir.\nElif: K ve M'ye bakılarak direncin özdirence bağlılığı anlaşılabilir.\nEslem: K'nin direnci L'nin direncinden büyüktür.\nyorumlarından hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Tuğba",
+      "B) Rüveyda",
+      "C) Yağmur",
+      "D) Elif",
+      "E) Eslem"
+    ],
+    "cevap": "C) Yağmur",
+    "aciklama": "Kontrollü deney mantığına göre bir değişkenin etkisini anlamak için yalnızca o değişken farklı olmalı, diğer tüm değişkenler aynı tutulmalıdır. R = ρ · (L / A) formülünü ve tabloyu kullanarak öğrencilerin yorumlarını inceleyelim:\n- Tuğba (Doğru): K (2L, A, ρ) ve N (L, A, ρ) maddelerinde kesit alanı (A) ve özdirenç (ρ) aynı, sadece uzunluk farklıdır; uzunluğa bağlılık anlaşılabilir.\n- Rüveyda (Doğru): L (L, 2A, ρ) ve N (L, A, ρ) maddelerinde boy (L) ve özdirenç (ρ) aynı, sadece kesit alanı farklıdır; kesit alanına bağlılık anlaşılabilir.\n- Yağmur (Yanlış): K (2L, A, ρ) ve M (2L, A, 2ρ) maddelerinin boyları aynıdır (ikisi de 2L), farklı olan özdirençtir. Bu yüzden K ve M'ye bakılarak uzunluğa değil, özdirence bağlılık anlaşılabilir.\n- Elif (Doğru): K ve M'de boy ve kesit alanı aynı, sadece özdirenç farklı olduğu için özdirence bağlılık anlaşılabilir.\n- Eslem (Doğru): R_K = ρ · (2L) / A = 2 · (ρ · L / A) ve R_L = ρ · L / (2A) = ½ · (ρ · L / A) olduğundan R_K > R_L doğrudur.\nYanlış yorum yapan öğrenci Yağmur'dur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_030",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Esra okuduğu bir haberde evinde elektrik akımına kapılan kişinin hayatını kaybettiğini öğreniyor. Daha sonra ailesiyle yolculuk yaparken yüksek gerilim hatlarına konan kuşların çarpılmadığını görüyor. Bu iki olayı anlayamayan Esra bu durumu babasına soruyor.\nBuna göre Esra'nın babasının yaptığı,\nI. Canlılara zarar veren elektriğin taşıdığı potansiyel değil akımdır.\nII. Kuşların ayakları arasında potansiyel fark oluşmadığı için kuştan akım geçmez.\nIII. Kuşlar yalıtkandır.\nyorumlarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Elektrik olaylarının canlılar üzerindeki etkisini inceleyelim:\n- I. Doğrudur: Canlı dokuya zarar veren ve elektrik çarpmasında hayati tehlike oluşturan temel etken potansiyelin kendisi değil, vücuttan geçen elektrik akımıdır.\n- II. Doğrudur: Elektrik akımının oluşması için iki nokta arasında potansiyel fark bulunması gerekir. Kuş tek bir elektrik teline iki ayağıyla konduğunda ayakları aynı elektriksel potansiyelde olur; potansiyel fark sıfıra yakın olduğu için kuşun vücudundan akım geçmez ve çarpılmaz.\n- III. Yanlıştır: Kuşların vücutları yalıtkan değildir. Eğer bir kuş kanatlarıyla iki farklı tele ya da bir tele ve toprağa aynı anda temas ederse potansiyel fark oluşur ve akım geçerek çarpılır.\nBuna göre I ve II doğrudur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_031",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Direnç ve özdirenç arasındaki farkı anlamaya çalışan bir öğrenci, özdirenç ile ilgili şu yargılara ulaşıyor:\n\nBir iletken telin özdirenci, telin\nI. Uzunluğuna bağlıdır.\nII. Kesit alanına bağlıdır.\nIII. Yapıldığı maddeye bağlıdır.\n\nBuna göre, öğrencinin ulaştığı yargılardan hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız III",
+    "aciklama": "Bir iletken telin direnci R = (özdirenç × uzunluk) / kesit alanı bağıntısıyla hesaplanır. Özdirenç ise maddenin ayırt edici bir özelliğidir; telin uzunluğuna ya da kesit alanına bağlı değildir, yalnızca telin yapıldığı maddenin cinsine (ve sıcaklığa) bağlıdır. Telin boyu veya kalınlığı değiştiğinde direnci değişir ancak özdirenci sabit kalır. Bu nedenle I ve II yanlış, yalnızca III doğrudur."
+  },
+  {
+    "id": "fiz_06_bs_032",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Aynı metalden kesilmiş boyları sırasıyla Lx ve Ly, kesit alanları sırasıyla Ax ve Ay olan X ve Y tellerinin dirençleri eşittir.\n\nBuna göre, metallerin boyları ve kesit alanları arasındaki ilişki aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "Lx = 2 m, Ax = 1 m², Ly = 4 m, Ay = 3 m²",
+      "Lx = 1 m, Ax = 2 m², Ly = 3 m, Ay = 6 m²",
+      "Lx = 3 m, Ax = 4 m², Ly = 3 m, Ay = 5 m²",
+      "Lx = 4 m, Ax = 3 m², Ly = 2 m, Ay = 3 m²",
+      "Lx = 2 m, Ax = 5 m², Ly = 5 m, Ay = 2 m²"
+    ],
+    "cevap": "Lx = 1 m, Ax = 2 m², Ly = 3 m, Ay = 6 m²",
+    "aciklama": "Bir iletken telin direnci R = (özdirenç × L) / A bağıntısıyla bulunur. X ve Y telleri aynı metalden yapıldığı için özdirençleri eşittir. Dirençlerinin de eşit olabilmesi için boylarının kesit alanlarına oranları eşit olmalıdır: Lx / Ax = Ly / Ay. Seçenekler incelendiğinde Lx = 1 m, Ax = 2 m² ve Ly = 3 m, Ay = 6 m² değerleri için 1/2 = 3/6 eşitliği sağlanır; diğer seçeneklerde oranlar eşit değildir."
+  },
+  {
+    "id": "fiz_06_bs_033",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "Evindeki aydınlatmada enerji tasarrufu yapmak isteyen Sema, gücü 50 Watt olan 10 adet lambayı, her biri 40 Watt gücündeki yeni lambalarla değiştiriyor. Bu lambalar günde ortalama 5 saat kesintisiz çalıştırıldığına göre, Sema'nın bir günde sağladığı enerji tasarrufu kaç kilojoule olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 36",
+      "B) 50",
+      "C) 180",
+      "D) 360",
+      "E) 1800"
+    ],
+    "cevap": "E) 1800",
+    "aciklama": "Elektrik enerjisi (E), güç (P) ile zamanın (t) çarpımına eşittir (E = P × t). Öncelikle toplam güç tasarrufunu bulalım: 50 W'lık bir lamba yerine 40 W'lık lamba takıldığında lamba başına 50 - 40 = 10 W güç tasarrufu sağlanır. 10 adet lamba değiştirildiği için toplam güç tasarrufu 10 × 10 W = 100 W olur. Kilojoule cinsinden enerji bulmak için zamanı saniyeye çevirmeliyiz: 1 saat = 3600 saniye olduğundan 5 saat = 5 × 3600 = 18000 saniyedir. Buradan günlük enerji tasarrufu E = 100 W × 18000 s = 1800000 Joule olarak bulunur. 1 kilojoule = 1000 Joule olduğu için 1800000 / 1000 = 1800 kJ tasarruf elde edilir."
+  },
+  {
+    "id": "fiz_06_bs_034",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "Mehmet, evindeki saç kurutma makinesinin etiketinde 1800 Watt güç değerinin yazdığını fark ediyor. Bu makineyi 10 dakika boyunca hiç durdurmadan çalıştırdığında harcanan elektrik enerjisi kaç kilowatt-saat (kWh) olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,3",
+      "B) 18",
+      "C) 180",
+      "D) 300",
+      "E) 18000"
+    ],
+    "cevap": "A) 0,3",
+    "aciklama": "Enerji tüketimini kilowatt-saat (kWh) biriminden hesaplamak için gücü kilowatt (kW), zamanı ise saat (h) birimine dönüştürmeliyiz. 1 kW = 1000 W olduğundan, cihazın gücü P = 1800 / 1000 = 1,8 kW olur. 1 saat 60 dakika olduğu için 10 dakika = 10 / 60 = 1/6 saattir. Enerji formülü E = P × t uygulanırsa E = 1,8 kW × (1/6) saat = 0,3 kWh bulunur."
+  },
+  {
+    "id": "fiz_06_bs_035",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "Şebeke geriliminin 210 Volt olduğu bir evde, en fazla 18 A akım taşıyabilen bir sigorta bulunmaktadır. Bu evde gücü 420 Watt olan fırınlar ile gücü 840 Watt olan ısıtıcılar sigortayı attırmadan çalıştırılmak isteniyor. Buna göre; I. 3 fırın ve 3 ısıtıcı, II. 4 ısıtıcı ve 1 fırın, III. 5 ısıtıcı durumlarından hangileri aynı anda sigorta atmadan çalıştırılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I veya II",
+      "D) II veya III",
+      "E) I veya II veya III"
+    ],
+    "cevap": "C) I veya II",
+    "aciklama": "Ev tesisatında elektrikli aletler paralel bağlandığı için her birinin uçları arasındaki gerilim 210 V'tur. Güç formülü P = V × I bağıntısından her cihazın çekeceği akımı bulabiliriz: Fırının akımı I_fırın = 420 W / 210 V = 2 A, ısıtıcının akımı I_ısıtıcı = 840 W / 210 V = 4 A'dır. Sigorta en fazla 18 A akıma dayanabildiğinden, çalıştırılan aletlerin toplam akımı 18 A'yı geçmemelidir. Durumları inceleyelim: I. durumda 3 fırın ve 3 ısıtıcı (3 × 2 A) + (3 × 4 A) = 6 + 12 = 18 A çeker, sigorta atmaz. II. durumda 4 ısıtıcı ve 1 fırın (4 × 4 A) + (1 × 2 A) = 16 + 2 = 18 A çeker, sigorta atmaz. III. durumda 5 ısıtıcı 5 × 4 A = 20 A çeker ve 18 A sınırını aştığı için sigorta atar. Dolayısıyla I veya II kullanılabilir."
+  },
+  {
+    "id": "fiz_06_bs_036",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "İçi dolu homojen bir kürenin elektriksel olarak yük dağılımı için,\nI. Küre iletkense yükler iç hacme homojen dağılır.\nII. Küre yalıtkansa yükler dış yüzeye homojen dağılır.\nIII. Küre iletkense yükler dış yüzeye homojen dağılır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "İletken cisimlerde serbest hareket edebilen yükler birbirini iterek birbirinden en uzak konuma, yani cismin dış yüzeyine giderler. İçi dolu homojen iletken bir kürede fazla yükler yalnızca dış yüzeye homojen olarak dağılır (III doğru, I yanlış). Yalıtkan maddelerde ise yükler serbestçe hareket edemediği için dış yüzeye homojen dağılmaz, bulundukları yerde kalırlar (II yanlış). Doğru cevap Yalnız III'tür."
+  },
+  {
+    "id": "fiz_06_bs_037",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Elektriksel olarak nötr olan iletken bir küre ile pozitif yüklü bir çubuk birbirlerini etkilemeyecek şekilde durmaktadır.\nBuna göre,\nI. Topraklama kesilir.\nII. Yüklü çubuk küreye yaklaştırılır.\nIII. Yüklü çubuk küreden uzaklaştırılır.\nIV. Küre herhangi bir yerinden toprağa bağlanır.\nişlemleri hangi sırayla yapılırsa kürenin etki ile elektriklenmesi sağlanır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I – II – III – IV",
+      "B) II – III – I – IV",
+      "C) II – III – IV – I",
+      "D) IV – III – II – I",
+      "E) IV – II – I – III"
+    ],
+    "cevap": "E) IV – II – I – III",
+    "aciklama": "Etki ile elektriklenmede yüklü çubuk küreye yaklaştırılıp topraklama varken yük geçişi sağlanır, ardından yüklerin geri kaçmaması için önce topraklama kesilir, en son çubuk uzaklaştırılır. Buna göre önce küre toprağa bağlanır (IV), sonra pozitif yüklü çubuk yaklaştırılır (II) ve topraktan küreye negatif yük çekilir. Ardından topraklama kesilerek yükler kürede hapsedilir (I) ve son olarak çubuk uzaklaştırıldığında küre negatif yükle yüklenmiş olur (III)."
+  },
+  {
+    "id": "fiz_06_bs_038",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Elektrikle yüklü özdeş iki elektroskobun topuzları iletken bir telle birbirine bağlanıp elektrostatik denge sağlandığında yaprakların hareketi için,\nI. Birinin yaprakları arasındaki açı artarken diğerininki azalır.\nII. Birinin yaprakları arasındaki açı artarken diğerininki değişmez.\nIII. Her ikisinde yaprakları arasındaki açı artar.\nyargılarından hangileri gerçekleşemez?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "Özdeş iki elektroskop birbirine bağlandığında toplam yükü eşit paylaşırlar ve son durumda her ikisinin de yük büyüklüğü |q₁ + q₂| / 2 olur. Eğer bir elektroskobun açısı artıyorsa son yük büyüklüğü ilk yük büyüklüğünden büyük olmalıdır; toplam yükün korunumu gereği diğer elektroskobun yük büyüklüğü kesinlikle azalmalıdır (I gerçekleşebilir). Bu nedenle birinin açısı artarken diğerinin açısının değişmemesi (II) veya her ikisinin de açısının aynı anda artması (III) mümkün değildir."
+  },
+  {
+    "id": "fiz_06_bs_039",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir fizik öğretmeni laboratuvar dersinde öğrencilerine dokunma ile elektriklenmeyi deneyle göstermektedir. Öğretmen yalıtkan eldivenle tuttuğu nötr iki demir bilyeden önce birini elektriksel olarak yükleyerek diğer bilyeye dokunduruyor.\nBilyeler arası yük transferi bittikten sonra bilyeler için,\nI. Son yük işaretleri aynıdır.\nII. Son yük büyüklükleri aynıdır.\nIII. Son yük büyüklükleri farklıdır.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Dokunma ile elektriklenmede toplam yük, cisimlerin yarıçaplarıyla orantılı olarak paylaşılır. Bilyelerden biri yüklü, diğeri nötr olduğu için toplam yük sıfır değildir ve son durumda her iki bilye de toplam yükün işaretiyle yani aynı işaretle yüklenir (I kesinlikle doğrudur). Bilyelerin özdeş (aynı yarıçaplı) olup olmadığı belirtilmediğinden son yük büyüklüklerinin eşit mi yoksa farklı mı olacağı kesin olarak bilinemez (II ve III kesin değildir)."
+  },
+  {
+    "id": "fiz_06_bs_040",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Elektriksel olarak yüklü olduğu bilinen X, Y ve Z iletken küreleri ayrı ayrı birbirine yaklaştırılıyor. Küreler arası elektriksel etkileşmelerden dolayı X küresinin Y küresini çektiği, Y küresinin ise Z küresini ittiği gözleniyor.\nBuna göre kürelerin yüklerinin cinsleri ile ilgili aşağıdakilerden hangisi doğru olabilir? (Sırasıyla X küresi, Y küresi, Z küresi)",
+    "gorsel": null,
+    "siklar": [
+      "A) Negatif – Negatif – Negatif",
+      "B) Pozitif – Pozitif – Pozitif",
+      "C) Pozitif – Negatif – Negatif",
+      "D) Negatif – Pozitif – Negatif",
+      "E) Pozitif – Pozitif – Negatif"
+    ],
+    "cevap": "C) Pozitif – Negatif – Negatif",
+    "aciklama": "Elektriksel olarak yüklü oldukları bilinen kürelerden aynı cins yüklü olanlar birbirini iter, zıt cins yüklü olanlar birbirini çeker. X küresi Y'yi çektiğine göre X ve Y zıt işaretlidir. Y küresi Z'yi ittiğine göre Y ve Z aynı işaretlidir. Seçeneklerde X pozitif, Y negatif ve Z negatif olan C şıkkı bu şartları sağlar."
+  }
+]

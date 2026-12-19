@@ -10,10 +10,15 @@ import sys
 import json
 import random
 import sqlite3
+import threading
+import traceback
 import mimetypes
 import urllib.parse
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from datetime import datetime, date, timedelta
+
+DB_READY = threading.Event()
+DB_INIT_ERROR = None
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 if BASE_DIR not in sys.path:
@@ -138,6 +143,7 @@ def init_db():
     cursor.execute("INSERT OR IGNORE INTO subjects (id, name, slug, icon, description) VALUES (1, 'Matematik', 'matematik', '📐', 'YKS TYT Matematik Soru Bankası')")
     cursor.execute("INSERT OR IGNORE INTO subjects (id, name, slug, icon, description) VALUES (2, 'Biyoloji', 'biyoloji', '🧬', 'YKS TYT & AYT Biyoloji Soru Bahçesi')")
     cursor.execute("INSERT OR IGNORE INTO subjects (id, name, slug, icon, description) VALUES (3, 'Kimya', 'kimya', '⚗️', 'YKS TYT Kimya Soru Bankası (Orbital & Aydın)')")
+    cursor.execute("INSERT OR IGNORE INTO subjects (id, name, slug, icon, description) VALUES (4, 'Fizik', 'fizik', '⚡', 'YKS TYT Fizik Soru Bankası')")
 
     # Seed Default Love Notes
     initial_notes = [
@@ -157,28 +163,22 @@ def sync_json_questions():
     """data/ klasöründeki JSON soru dosyalarını veritabanıyla senkronize eder.
     Mevcut konu ID'lerini, kullanıcı ilerlemesini ve özel soruları korur;
     sadece eksik soruları toplu (batch) olarak ekler."""
-    conn = get_db()
-    cursor = conn.cursor()
-
-    cursor.execute("SELECT id, subject_id, name FROM topics")
-    topic_cache = {(r["subject_id"], r["name"]): r["id"] for r in cursor.fetchall()}
-
-    cursor.execute("SELECT id FROM questions")
-    existing_q_ids = {r["id"] for r in cursor.fetchall()}
-
     subject_map = {
         "matematik": 1,
         "biyoloji": 2,
-        "kimya": 3
+        "kimya": 3,
+        "fizik": 4
     }
 
-    to_insert = []
+    # Önce yerel diskteki JSON dosyalarını belleğe yükle (çok hızlı)
+    loaded_items = []
+    json_counts = {}
     total_in_json = 0
     for subj_slug, subj_id in subject_map.items():
         subj_dir = os.path.join(DATA_DIR, subj_slug)
         if not os.path.exists(subj_dir):
             continue
-
+        json_counts[subj_id] = 0
         for fname in sorted(os.listdir(subj_dir)):
             if not fname.endswith(".json"):
                 continue
@@ -186,37 +186,59 @@ def sync_json_questions():
             try:
                 with open(fpath, "r", encoding="utf-8") as f:
                     q_list = json.load(f)
-                    if not isinstance(q_list, list):
+                if not isinstance(q_list, list):
+                    continue
+                for item in q_list:
+                    q_id = str(item.get("id", ""))
+                    if not q_id:
                         continue
-
-                    for item in q_list:
-                        q_id = str(item.get("id", ""))
-                        if not q_id:
-                            continue
-                        total_in_json += 1
-                        if q_id in existing_q_ids:
-                            continue
-
-                        topic_name = item.get("konu") or "Genel"
-                        topic_id = topic_cache.get((subj_id, topic_name))
-                        if not topic_id:
-                            slug = topic_name.lower().replace(" ", "-").replace("ç", "c").replace("ğ", "g").replace("ı", "i").replace("ö", "o").replace("ş", "s").replace("ü", "u")
-                            cursor.execute("INSERT INTO topics (subject_id, name, slug) VALUES (?, ?, ?)", (subj_id, topic_name, slug))
-                            topic_id = cursor.lastrowid
-                            topic_cache[(subj_id, topic_name)] = topic_id
-
-                        q_text = item.get("soru", "")
-                        q_img = item.get("gorsel")
-                        options = item.get("siklar", [])
-                        correct = item.get("cevap", "")
-                        explanation = item.get("aciklama") or item.get("biyologNotu") or ""
-                        difficulty = item.get("seviye") or "Orta"
-                        source = item.get("kaynak") or "YKS"
-
-                        to_insert.append((q_id, subj_id, topic_id, q_text, q_img, json.dumps(options, ensure_ascii=False), correct, explanation, difficulty, source))
-                        existing_q_ids.add(q_id)
+                    total_in_json += 1
+                    json_counts[subj_id] += 1
+                    loaded_items.append((subj_id, q_id, item))
             except Exception as e:
                 print(f"[Uyarı] {fname} okunurken hata: {e}")
+
+    conn = get_db()
+    cursor = conn.cursor()
+
+    # Tek hafif sorgu ile ders bazında soru sayılarını karşılaştır
+    cursor.execute("SELECT subject_id, COUNT(*) as cnt FROM questions GROUP BY subject_id")
+    db_counts = {r["subject_id"]: r["cnt"] for r in cursor.fetchall()}
+
+    if all(db_counts.get(sid, 0) >= cnt for sid, cnt in json_counts.items()):
+        conn.close()
+        print(f"✅ Soru bankası güncel. Toplam: {total_in_json}", flush=True)
+        return
+
+    cursor.execute("SELECT id, subject_id, name FROM topics")
+    topic_cache = {(r["subject_id"], r["name"]): r["id"] for r in cursor.fetchall()}
+
+    cursor.execute("SELECT id FROM questions")
+    existing_q_ids = {r["id"] for r in cursor.fetchall()}
+
+    to_insert = []
+    for subj_id, q_id, item in loaded_items:
+        if q_id in existing_q_ids:
+            continue
+
+        topic_name = item.get("konu") or "Genel"
+        topic_id = topic_cache.get((subj_id, topic_name))
+        if not topic_id:
+            slug = topic_name.lower().replace(" ", "-").replace("ç", "c").replace("ğ", "g").replace("ı", "i").replace("ö", "o").replace("ş", "s").replace("ü", "u")
+            cursor.execute("INSERT INTO topics (subject_id, name, slug) VALUES (?, ?, ?)", (subj_id, topic_name, slug))
+            topic_id = cursor.lastrowid
+            topic_cache[(subj_id, topic_name)] = topic_id
+
+        q_text = item.get("soru", "")
+        q_img = item.get("gorsel")
+        options = item.get("siklar", [])
+        correct = item.get("cevap", "")
+        explanation = item.get("aciklama") or item.get("biyologNotu") or ""
+        difficulty = item.get("seviye") or "Orta"
+        source = item.get("kaynak") or "YKS"
+
+        to_insert.append((q_id, subj_id, topic_id, q_text, q_img, json.dumps(options, ensure_ascii=False), correct, explanation, difficulty, source))
+        existing_q_ids.add(q_id)
 
     if to_insert:
         cursor.executemany('''
@@ -226,11 +248,14 @@ def sync_json_questions():
 
     conn.commit()
     conn.close()
-    print(f"✅ Soru bankası senkronize edildi. JSON toplam: {total_in_json}, Yeni eklenen: {len(to_insert)}")
+    print(f"✅ Soru bankası senkronize edildi. JSON toplam: {total_in_json}, Yeni eklenen: {len(to_insert)}", flush=True)
 
 class AppHandler(BaseHTTPRequestHandler):
     def do_HEAD(self):
-        self.do_GET()
+        self.send_response(200)
+        self.send_header('Content-Type', 'text/html; charset=utf-8')
+        self.send_header('Content-Length', '0')
+        self.end_headers()
 
     def end_headers(self):
         # CORS & Security headers
@@ -263,26 +288,39 @@ class AppHandler(BaseHTTPRequestHandler):
         path = parsed.path
         params = urllib.parse.parse_qs(parsed.query)
 
+        if path == "/health":
+            self.json_response({"status": "ok", "db_ready": DB_READY.is_set(), "error": DB_INIT_ERROR})
+            return
+
         # ------------------ API ENDPOINTS ------------------
-        if path == "/api/subjects":
-            self.handle_get_subjects()
-        elif path == "/api/topics":
-            self.handle_get_topics(params)
-        elif path == "/api/questions":
-            self.handle_get_questions(params)
-        elif path == "/api/summaries":
-            self.handle_get_summaries(params)
-        elif path == "/api/wrong-notebook":
-            self.handle_get_wrong_notebook(params)
-        elif path == "/api/reinforcement":
-            self.handle_get_reinforcement(params)
-        elif path == "/api/analytics/overview":
-            self.handle_get_analytics_overview()
-        elif path == "/api/notes":
-            self.handle_get_notes()
-        elif path.startswith("/api/quizzes/") and path.endswith("/result"):
-            quiz_id = int(path.split("/")[3])
-            self.handle_get_quiz_result(quiz_id)
+        if path.startswith("/api/"):
+            if not DB_READY.is_set():
+                DB_READY.wait(timeout=25)
+            try:
+                if path == "/api/subjects":
+                    self.handle_get_subjects()
+                elif path == "/api/topics":
+                    self.handle_get_topics(params)
+                elif path == "/api/questions":
+                    self.handle_get_questions(params)
+                elif path == "/api/summaries":
+                    self.handle_get_summaries(params)
+                elif path == "/api/wrong-notebook":
+                    self.handle_get_wrong_notebook(params)
+                elif path == "/api/reinforcement":
+                    self.handle_get_reinforcement(params)
+                elif path == "/api/analytics/overview":
+                    self.handle_get_analytics_overview()
+                elif path == "/api/notes":
+                    self.handle_get_notes()
+                elif path.startswith("/api/quizzes/") and path.endswith("/result"):
+                    quiz_id = int(path.split("/")[3])
+                    self.handle_get_quiz_result(quiz_id)
+                else:
+                    self.json_response({"error": "Endpoint bulunamadı"}, status=404)
+            except Exception as e:
+                traceback.print_exc()
+                self.json_response({"success": False, "error": str(e)}, status=500)
         # ------------------ STATIC FILES ------------------
         else:
             self.serve_static(path)
@@ -291,26 +329,33 @@ class AppHandler(BaseHTTPRequestHandler):
         parsed = urllib.parse.urlparse(self.path)
         path = parsed.path
 
-        if path == "/api/quizzes/start":
-            data = self.read_json_body()
-            self.handle_start_quiz(data)
-        elif path == "/api/quizzes/answer":
-            data = self.read_json_body()
-            self.handle_quiz_answer(data)
-        elif path == "/api/quizzes/finish":
-            data = self.read_json_body()
-            self.handle_finish_quiz(data)
-        elif path == "/api/notes":
-            data = self.read_json_body()
-            self.handle_add_note(data)
-        elif path == "/api/questions/manual":
-            data = self.read_json_body()
-            self.handle_add_manual_question(data)
-        elif path == "/api/upload/pdf-text":
-            data = self.read_json_body()
-            self.handle_parse_pdf_text(data)
-        else:
-            self.json_response({"error": "Endpoint bulunamadı"}, status=404)
+        if path.startswith("/api/"):
+            if not DB_READY.is_set():
+                DB_READY.wait(timeout=25)
+        try:
+            if path == "/api/quizzes/start":
+                data = self.read_json_body()
+                self.handle_start_quiz(data)
+            elif path == "/api/quizzes/answer":
+                data = self.read_json_body()
+                self.handle_quiz_answer(data)
+            elif path == "/api/quizzes/finish":
+                data = self.read_json_body()
+                self.handle_finish_quiz(data)
+            elif path == "/api/notes":
+                data = self.read_json_body()
+                self.handle_add_note(data)
+            elif path == "/api/questions/manual":
+                data = self.read_json_body()
+                self.handle_add_manual_question(data)
+            elif path == "/api/upload/pdf-text":
+                data = self.read_json_body()
+                self.handle_parse_pdf_text(data)
+            else:
+                self.json_response({"error": "Endpoint bulunamadı"}, status=404)
+        except Exception as e:
+            traceback.print_exc()
+            self.json_response({"success": False, "error": str(e)}, status=500)
 
     # ------------------ API HANDLERS ------------------
 
@@ -1282,18 +1327,27 @@ class AppHandler(BaseHTTPRequestHandler):
         except Exception as e:
             self.send_error(500, f"Dosya okunurken hata: {e}")
 
+def _bg_init():
+    global DB_INIT_ERROR
+    try:
+        init_db()
+    except Exception as e:
+        DB_INIT_ERROR = str(e)
+        traceback.print_exc()
+    finally:
+        DB_READY.set()
+
 def run_server(port=8000):
     print("=" * 60, flush=True)
     print("🌸 Gülse'nin YKS Soru Bahçesi Sunucusu Başlatılıyor...", flush=True)
     print(f"📁 Proje Dizini: {BASE_DIR}", flush=True)
-    print("⚙️ Veritabanı hazırlanıyor...", flush=True)
-    init_db()
-    
+
     server_address = ('0.0.0.0', port)
     ThreadingHTTPServer.allow_reuse_address = True
     httpd = ThreadingHTTPServer(server_address, AppHandler)
-    print(f"🚀 Sunucu çalışıyor: http://localhost:{port}", flush=True)
-    print(f"📱 Tarayıcından hemen açabilirsin: http://localhost:{port}", flush=True)
+    print(f"🚀 Sunucu portu açıldı: http://localhost:{port}", flush=True)
+    print("⚙️ Veritabanı arka planda hazırlanıyor...", flush=True)
+    threading.Thread(target=_bg_init, daemon=True).start()
     print("=" * 60, flush=True)
     try:
         httpd.serve_forever()

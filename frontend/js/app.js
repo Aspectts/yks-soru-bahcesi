@@ -955,9 +955,10 @@ function updateTopicModalTabs() {
   const mathTab = document.getElementById('topicTabMath');
   const bioTab = document.getElementById('topicTabBio');
   const chemTab = document.getElementById('topicTabChem');
+  const physTab = document.getElementById('topicTabPhys');
   const title = document.getElementById('topicModalTitle');
 
-  [mathTab, bioTab, chemTab].forEach(tab => {
+  [mathTab, bioTab, chemTab, physTab].forEach(tab => {
     if (!tab) return;
     tab.style.backgroundColor = 'transparent';
     tab.style.color = 'inherit';
@@ -978,6 +979,13 @@ function updateTopicModalTabs() {
       chemTab.classList.remove('opacity-70');
     }
     if (title) title.innerText = "🎯 TYT Kimya Konu & Seviye Seçimi";
+  } else if (currentModalSubjectId === 4) {
+    if (physTab) {
+      physTab.style.backgroundColor = '#D97706';
+      physTab.style.color = '#FFFFFF';
+      physTab.classList.remove('opacity-70');
+    }
+    if (title) title.innerText = "🎯 TYT Fizik Konu & Seviye Seçimi";
   } else {
     if (bioTab) {
       bioTab.style.backgroundColor = 'var(--primary, #065F46)';

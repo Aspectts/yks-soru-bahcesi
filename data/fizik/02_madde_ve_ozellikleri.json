@@ -1,0 +1,427 @@
+[
+  {
+    "id": "fiz_02_bs_001",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Bazı sıvıların özkütleleri Tablo-1'de, kütle-hacim değerleri belirlenen sıvılar ise Tablo-2'de verilmiştir.\n\nTablo-1 (Sıvı - Özkütle):\n- Zeytinyağı: 0,9 g/cm³\n- Su: 1 g/cm³\n- Aseton: 0,8 g/cm³\n- Eter: 0,7 g/cm³\n\nTablo-2 (Sıvı - Kütle - Hacim):\n- K: 180 g, 200 cm³\n- L: 70 g, 100 cm³\n- M: 150 g, 150 cm³\n\nBuna göre, K, L ve M sıvıları Tablo-1'de verilen sıvılardan hangileridir?",
+    "gorsel": null,
+    "siklar": [
+      "A) K: Zeytinyağı, L: Su, M: Aseton",
+      "B) K: Zeytinyağı, L: Eter, M: Su",
+      "C) K: Eter, L: Zeytinyağı, M: Su",
+      "D) K: Aseton, L: Zeytinyağı, M: Su",
+      "E) K: Eter, L: Aseton, M: Zeytinyağı"
+    ],
+    "cevap": "B) K: Zeytinyağı, L: Eter, M: Su",
+    "aciklama": "Özkütle (d), bir maddenin birim hacminin kütlesidir ve d = m / V formülüyle hesaplanır (m: kütle, V: hacim).\n- K sıvısı için: d = 180 g / 200 cm³ = 0,9 g/cm³. Tablo-1'de özkütlesi 0,9 g/cm³ olan sıvı Zeytinyağıdır.\n- L sıvısı için: d = 70 g / 100 cm³ = 0,7 g/cm³. Tablo-1'de özkütlesi 0,7 g/cm³ olan sıvı Eterdir.\n- M sıvısı için: d = 150 g / 150 cm³ = 1 g/cm³. Tablo-1'de özkütlesi 1 g/cm³ olan sıvı Sudur.\nDoğru sıralama Zeytinyağı, Eter, Su olduğundan cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_02_bs_002",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Taşma seviyesi 60 cm³ olan kap içine kütlesi 100 g olan X cismi bırakıldığında içerisinde 45 cm³ sıvı bulunan kaptan 5 cm³ sıvı taşıyor. X cismi sıvı içinde tamamen battığına göre, X cisminin özkütlesi kaç g/cm³ tür?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 5/2",
+      "C) 4",
+      "D) 5",
+      "E) 15/2"
+    ],
+    "cevap": "D) 5",
+    "aciklama": "Sıvı içine tamamen batan bir cisim, kendi hacmi kadar sıvının yerini değiştirir. Başlangıçta kapta 45 cm³ sıvı vardır ve kabın taşma seviyesi 60 cm³ tür. Yani sıvının taşmaya başlaması için önce 60 - 45 = 15 cm³ yükselmesi gerekir. Ardından 5 cm³ sıvı taştığına göre, X cisminin toplam hacmi yükselttiği ve taşırdığı sıvı hacimlerinin toplamına eşittir: V = 15 + 5 = 20 cm³. Cismin kütlesi m = 100 g olduğundan özkütlesi d = m / V = 100 / 20 = 5 g/cm³ bulunur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_02_bs_003",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Özkütlesi 2 g/cm³ olan bir sıvı ile özkütlesi 5 g/cm³ olan sıvıların her birinden 3 cm³ alınıyor ve bir kaba konuluyor. Buna göre, kaba konulan sıvıların toplam kütlesi kaç gram olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 5",
+      "C) 16",
+      "D) 18",
+      "E) 21"
+    ],
+    "cevap": "E) 21",
+    "aciklama": "Özkütle formülü d = m / V olduğundan bir sıvının kütlesi m = d × V şeklinde hesaplanır.\n- Birinci sıvının kütlesi: m₁ = 2 g/cm³ × 3 cm³ = 6 g\n- İkinci sıvının kütlesi: m₂ = 5 g/cm³ × 3 cm³ = 15 g\nKaba konulan sıvıların toplam kütlesi 6 + 15 = 21 g olur. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_02_bs_004",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Bazı maddelerin T sıcaklığındaki özkütleleri aşağıda sıralanmıştır:\n- Cam: 2,5 g/cm³\n- Kâğıt: 0,9 g/cm³\n- Kum: 1,3 g/cm³\n- Tahta: 0,7 g/cm³\n\nAlkolün, aynı sıcaklık ve basınçtaki özkütlesi yaklaşık 0,8 g/cm³ olduğuna göre, alkolün içerisine bırakılan hangi maddelerin alkolün yüzeyine çıkması beklenir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Tahta",
+      "B) Cam",
+      "C) Kâğıt ve cam",
+      "D) Tahta ve kâğıt",
+      "E) Kum ve cam"
+    ],
+    "cevap": "A) Tahta",
+    "aciklama": "Bir sıvının içerisine bırakılan katı bir maddenin yüzebilmesi (yüzeye çıkabilmesi) için özkütlesinin sıvının özkütlesinden küçük olması gerekir. Alkolün özkütlesi 0,8 g/cm³ tür.\n- Cam (2,5 g/cm³ > 0,8 g/cm³): Batar.\n- Kâğıt (0,9 g/cm³ > 0,8 g/cm³): Batar.\n- Kum (1,3 g/cm³ > 0,8 g/cm³): Batar.\n- Tahta (0,7 g/cm³ < 0,8 g/cm³): Yüzeye çıkar.\nBu nedenle yalnızca tahta alkolün yüzeyine çıkar. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "fiz_02_bs_005",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Bir kenarının uzunluğu 5 cm, yüksekliği 10 cm olan kare prizma şeklindeki bir kabın içi su ile tam doludur. Bu kaba, yarıçapı 1 cm olan içi dolu küre şeklindeki üç cisim bırakıldığında kap içerisinde kaç gram su kalır? (π = 3, d_su = 1 g/cm³)",
+    "gorsel": null,
+    "siklar": [
+      "A) 250",
+      "B) 218",
+      "C) 238",
+      "D) 96",
+      "E) 32"
+    ],
+    "cevap": "C) 238",
+    "aciklama": "Kare prizma şeklindeki kabın hacmi V_kap = taban alanı × yükseklik = 5 × 5 × 10 = 250 cm³ olur. Kap ağzına kadar su ile dolu olduğu için başlangıçta kapta 250 cm³ su vardır. Yarıçapı r = 1 cm olan bir kürenin hacmi V_küre = (4/3) × π × r³ = (4/3) × 3 × 1³ = 4 cm³ bulunur. Kaba 3 adet küre bırakıldığında toplam 3 × 4 = 12 cm³ hacminde su taşar. Kaptan 12 cm³ su taştığı için kapta kalan suyun hacmi 250 - 12 = 238 cm³ olur. Kütle = özkütle × hacim (m = d × V) bağıntısından kalan suyun kütlesi m = 1 × 238 = 238 gram olarak bulunur."
+  },
+  {
+    "id": "fiz_02_bs_006",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "K, L, M saf maddelerinin kütle, hacim ve sıcaklık değerleri şöyledir:\n- K maddesi: Kütle = 20 g, Hacim = 40 cm³, Sıcaklık = 10 °C\n- L maddesi: Kütle = 20 g, Hacim = 35 cm³, Sıcaklık = 10 °C\n- M maddesi: Kütle = 16 g, Hacim = 32 cm³, Sıcaklık = 20 °C\nBuna göre, maddeler ile ilgili yapılan yorumlardan hangisi doğru olabilir? (Maddelerin sıcaklık artışları ile doğru orantılı genleştikleri kabul edilecektir.)",
+    "gorsel": null,
+    "siklar": [
+      "A) Üçü de farklı cins maddedir.",
+      "B) Üçü de aynı cins maddedir.",
+      "C) K ve L aynı, M farklı cins maddedir.",
+      "D) L ve M aynı, K farklı cins maddedir.",
+      "E) K ve M aynı, L farklı cins maddedir."
+    ],
+    "cevap": "D) L ve M aynı, K farklı cins maddedir.",
+    "aciklama": "Özkütle, saf maddeler için aynı sıcaklık ve basınç altında ayırt edici bir özelliktir ve d = m / V formülü ile bulunur. Maddelerin verilen sıcaklıklardaki özkütlelerini hesaplayalım: K için d_K = 20 / 40 = 0,5 g/cm³ (10 °C), L için d_L = 20 / 35 ≈ 0,57 g/cm³ (10 °C), M için d_M = 16 / 32 = 0,5 g/cm³ (20 °C). K ve L aynı sıcaklıkta (10 °C) farklı özkütlelere sahip oldukları için kesinlikle farklı cins maddelerdir. Sıcaklık arttıkça maddeler genleşir, yani hacimleri artar ve özkütleleri azalır. M maddesinin 20 °C'deki özkütlesi 0,5 g/cm³ olduğuna göre, sıcaklığı 10 °C'ye düşürüldüğünde büzülerek özkütlesi 0,5 g/cm³ değerinden büyük olur. Bu nedenle M'nin 10 °C'deki özkütlesi K'ye (0,5 g/cm³) eşit olamaz ama L'nin özkütlesine (0,57 g/cm³) eşit olabilir. Dolayısıyla L ve M aynı, K farklı cins madde olabilir."
+  },
+  {
+    "id": "fiz_02_bs_007",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Kütlesi 500 gram olan dereceli bir kapta 220 mL hacimli su varken, taban uzunluğu 3 cm olan kare prizma şeklindeki bir metal parçası bırakıldığında sistemin toplam kütlesi 792 gram oluyor. Cismin özkütlesi 2 g/cm³ olduğuna göre yüksekliği kaç cm'dir? (d_su = 1 g/cm³, kaptan sıvı taşmamaktadır.)",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 7",
+      "C) 8",
+      "D) 9",
+      "E) 12"
+    ],
+    "cevap": "A) 4",
+    "aciklama": "1 mL = 1 cm³ olduğundan kaptaki 220 mL suyun hacmi 220 cm³'tür. Suyun kütlesi m_su = d_su × V_su = 1 × 220 = 220 gramdır. Başlangıçta kap ve suyun toplam kütlesi 500 + 220 = 720 gram olur. Metal parçası eklendiğinde toplam kütle 792 gram olduğuna göre, metal cismin kütlesi m_cisim = 792 - 720 = 72 gramdır. Cismin özkütlesi d = 2 g/cm³ olduğundan hacmi V_cisim = m / d = 72 / 2 = 36 cm³ bulunur. Cisim taban kenarı 3 cm olan bir kare prizma olduğu için taban alanı 3 × 3 = 9 cm²'dir. Hacim = taban alanı × yükseklik (36 = 9 × h) eşitliğinden cismin yüksekliği h = 36 / 9 = 4 cm olarak bulunur."
+  },
+  {
+    "id": "fiz_02_bs_008",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "İçi dolu bir külçe altın 25 kg gelmektedir. Altının özkütlesi 20 g/cm³ olduğuna göre, bu külçe altınlardan 4 tanesi yeterince büyük su dolu bir fıçıya yavaşça bırakılırsa kaç litre su taşar?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "E) 5",
+    "aciklama": "Bir külçe altının kütlesi 25 kg = 25000 gramdır. 4 tane külçe altının toplam kütlesi 4 × 25000 = 100000 gram olur. Altının özkütlesi suyun özkütlesinden (1 g/cm³) büyük olduğu için külçeler fıçının dibine tamamen batar ve kendi toplam hacimleri kadar su taşırır. Kütle = özkütle × hacim formülünden toplam hacim V = m / d = 100000 / 20 = 5000 cm³ bulunur. 1 litre = 1000 cm³ olduğundan taşan su miktarı 5000 / 1000 = 5 litre olur."
+  },
+  {
+    "id": "fiz_02_bs_009",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "I. Altının diğer taşlardan ayrılması\nII. Porselen yapımı\nIII. Ebru sanatı\n\nYukarıda verilenlerden hangilerinde maddelerin özkütlelerinden yararlanılır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Özkütle, maddeler için ayırt edici bir özelliktir ve günlük yaşamda pek çok alanda kullanılır:\n• I. Altının diğer taşlardan ayrılması: Altının özkütlesi kum ve diğer taşlardan çok daha büyük olduğu için su ile yıkandığında dibe çöker ve ayrılır.\n• II. Porselen yapımı: Porselen hamurunun kalitesi, dayanıklılığı ve gözeneksiz yapısı karışımın özkütlesi ayarlanarak sağlanır.\n• III. Ebru sanatı: Boyaların suyun üzerinde yüzmesi için suya kitre eklenerek suyun özkütlesi artırılır; böylece özkütlesi daha küçük kalan boyalar dibe batmadan su yüzeyinde şekil alır.\nÜç durumda da özkütle özelliğinden yararlanılır. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_010",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Bir öğretmen maddelerin özkütlelerinin farklı olmasının karışımları ayrıştırmada kullanılan özelliklerden birisi olduğunu söyledikten sonra şu örnekleri veriyor:\nI. Ham petrolden benzin elde edilmesi\nII. Yeterince bekletilen ayranda suyun üste toplanması\nIII. Su – zeytinyağı karışımının ayrılması\n\nBuna göre öğretmenin verdiği bu örneklerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Birbiri içinde çözünmeyen veya farklı fazlarda bulunan karışımlar, bileşenlerinin özkütle farkından yararlanılarak ayrıştırılabilir:\n• I. Ham petrolden benzin elde edilmesi: Ham petrol içindeki farklı bileşenler ayrıştırma sürecinde farklı yoğunluk ve kaynama noktalarına göre farklı seviyelerde toplanarak benzin gibi ürünlere ayrılır.\n• II. Yeterince bekletilen ayranda suyun üste toplanması: Su, yoğurt taneciklerinden daha küçük özkütleye sahip olduğu için zamanla üst kısımda toplanır.\n• III. Su – zeytinyağı karışımının ayrılması: Birbiriyle karışmayan bu sıvılardan özkütlesi daha küçük olan zeytinyağı üstte, özkütlesi büyük olan su altta toplanarak ayırma hunisiyle ayrılır.\nBu nedenle verilen üç örnek de doğru kabul edilir. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_011",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Bilgi: Altında \"Ayar\" kavramı içindeki altın yüzdesini anlamamıza yarar. Örneğin 24 Ayar altının tamamına yakını altın iken 12 Ayar altının %50'si altın %50'si diğer maddeler olduğu anlaşılır.\n\nBilgiye göre bakır ve altın karışımından oluşan bileziklerin kütle ve hacim değerleri şöyledir:\n• K bileziği: Kütlesi 8 g, Hacmi 0,9 cm³\n• L bileziği: Kütlesi 16 g, Hacmi 0,8 cm³\n• M bileziği: Kütlesi 9 g, Hacmi 1,4 cm³\n• N bileziği: Kütlesi 12 g, Hacmi 1 cm³\n• T bileziği: Kütlesi 14 g, Hacmi 1,2 cm³\n\nAltının özkütlesi bakırın özkütlesinden büyük olduğuna göre hangi bileziğin ayarı en yüksektir?",
+    "gorsel": null,
+    "siklar": [
+      "A) K",
+      "B) L",
+      "C) M",
+      "D) N",
+      "E) T"
+    ],
+    "cevap": "B) L",
+    "aciklama": "Altının özkütlesi bakırdan büyük olduğu için bir bilezikte altın oranı (yani ayarı) ne kadar yüksekse bileziğin ortalama özkütlesi de o kadar büyük olur.\nÖzkütle formülü: d = m / V (kütle / hacim)\nHer bileziğin özkütlesini hesaplayalım:\n• K: 8 / 0,9 ≈ 8,89 g/cm³\n• L: 16 / 0,8 = 20 g/cm³\n• M: 9 / 1,4 ≈ 6,43 g/cm³\n• N: 12 / 1 = 12 g/cm³\n• T: 14 / 1,2 ≈ 11,67 g/cm³\nEn büyük özkütleye sahip bilezik L (20 g/cm³) olduğu için ayarı en yüksek olan bilezik L'dir. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_012",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Suyun özkütlesi 1 g/cm³, pekmezin özkütlesi 1,36 g/cm³ tür. 5 litrelik boş bidona su dolduran Hasan kütlesini 5 kg ölçüyor.\n\nAynı bidonu pekmezle dolduran Hasan kütleyi kaç kg ölçer?\n(Bidonun kütlesi ihmal edilecek kadar küçüktür.)",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 5,8",
+      "C) 6,2",
+      "D) 6,4",
+      "E) 6,8"
+    ],
+    "cevap": "E) 6,8",
+    "aciklama": "Kütle, özkütle ile hacmin çarpımına eşittir: m = d × V.\nBidonun hacmi her iki durumda da aynıdır (V = 5 litre = 5000 cm³).\n• Su için: m_su = 1 g/cm³ × 5000 cm³ = 5000 g = 5 kg.\n• Pekmez için: m_pekmez = 1,36 g/cm³ × 5000 cm³ = 6800 g = 6,8 kg.\nAynı hacimde özkütle ile kütle doğru orantılı olduğundan 5 kg × 1,36 = 6,8 kg sonucuna doğrudan da ulaşılabilir. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_013",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Pencere camları üretilirken sıvı hâldeki sıcak cam, yine sıvı hâldeki kalay dolu tanklara dökülerek soğumaya bırakılır. Cam, kalayın üzerinde ince pürüzsüz bir tabaka hâlinde soğuyarak istediğimiz şekli alır.\n\nBuna göre camın üretiminde cam ve kalayın hangi özelliklerinin farklı olmasından yararlanılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sıcaklık",
+      "B) Özısı",
+      "C) Genleşme",
+      "D) Özkütle",
+      "E) Kütle"
+    ],
+    "cevap": "D) Özkütle",
+    "aciklama": "Bir sıvının başka bir sıvının üzerinde yüzebilmesi ve birbirine karışmadan üstte tabaka oluşturabilmesi için üstte kalan maddenin özkütlesinin alttakinden küçük olması gerekir. Sıvı camın sıvı kalay üzerinde dibe batmadan durabilmesi, cam ve kalayın özkütlelerinin farklı olmasından yararlanıldığını gösterir. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_014",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "I. Özkütle, kütle ve hacime bağlı türetilmiş bir büyüklüktür.\nII. Aynı sıcaklıkta özkütleleri aynı olan maddeler kesinlikle aynı türdür.\nIII. Aynı şartlarda özkütleleri farklı olan aynı haldeki saf maddeler kesinlikle farklı türdür.\n\nYukarıdaki yargılardan hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "• I. Doğrudur: Temel büyüklükler (kütle ve uzunluktan türetilen hacim) kullanılarak d = m / V bağıntısıyla hesaplandığı için özkütle türetilmiş bir büyüklüktür.\n• II. Yanlıştır: Özkütle ayırt edici bir özellik olmakla birlikte, aynı sıcaklıkta farklı bir karışım ile saf bir maddenin veya farklı oranlardaki karışımların özkütlesi aynı olabilir; bu yüzden kesinlikle aynı tür oldukları söylenemez.\n• III. Doğrudur: Aynı şartlar (sıcaklık ve basınç) altında aynı fiziksel hâlde bulunan saf maddelerin özkütleleri farklıysa, bu maddeler kesinlikle farklı tür maddelerdir.\nDoğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_015",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Silindir şekliyle Galata Kulesi Türkiye'nin en önemli tarihi figürlerinden biridir.\n\nBu figürden esinlenerek ve aynı malzemeleri kullanarak yine silindir şeklinde yeni bir kule tasarlandığında,\nI. Kesit alanı arttırılarak daha yüksek bir kule yapıldığında ağırlığına oranla dayanıklılığı azalır.\nII. Kesit alanı aynı kalacak şekilde daha kısa bir kule yapıldığında ağırlığına oranla dayanıklılığı artar.\nIII. Kesit alanı azaltılarak aynı boyda bir kule yapıldığında ağırlığına oranla dayanıklılığı azalır.\nyargılarından hangileri doğru olur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "Düzgün silindir şeklindeki katı bir cismin kendi ağırlığına oranla dayanıklılığı (D), kesit alanının hacmine oranıyla bulunur: D = Kesit Alanı / Hacim = S / (S × h) = 1 / h. Yani aynı malzemeden yapılan silindirik bir kulenin dayanıklılığı yalnızca yüksekliği (h) ile ters orantılıdır, kesit alanına (S) bağlı değildir. I. yargıda yükseklik arttığı için dayanıklılık azalır (doğru). II. yargıda yükseklik azaldığı için dayanıklılık artar (doğru). III. yargıda boy (yükseklik) aynı kaldığı için kesit alanı azaltılsa bile dayanıklılık değişmez (yanlış). Doğru cevap I ve II'dir."
+  },
+  {
+    "id": "fiz_02_bs_016",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Adezyon: Farklı cins moleküllerin birbirine yapışmasını sağlayan çekim kuvvetine adezyon (yapışma) denir.\nKohezyon: Aynı cins atomların ya da moleküllerin kendi aralarındaki çekim kuvvetine kohezyon (birbirini tutma) denir.\nBuna göre,\nI. Deniz kumunun ayaklara yapışması\nII. Sıvıların bulundukları kabı ıslatamaması\nIII. Tozların elimize, yüzümüze yapışması\nolaylarından hangisi adezyonun kohezyona göre büyük olduğu durumlara örnek verilemez?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+    ],
+    "cevap": "Yalnız II",
+    "aciklama": "Farklı cins maddelerin birbirine yapışması adezyon kuvvetinin kohezyon kuvvetinden büyük olduğunu gösterir. Deniz kumunun ayaklara yapışması (I) ve tozların elimize, yüzümüze yapışması (III) farklı maddeler arasında gerçekleştiği için adezyonun kohezyondan büyük olduğu durumlara örnektir. Sıvının bulunduğu kabı ıslatamaması ise sıvı moleküllerinin kendi arasındaki çekim kuvvetinin (kohezyonun) kap ile arasındaki çekim kuvvetinden (adezyondan) daha büyük olmasından kaynaklanır. Bu nedenle II. olay örnek verilemez."
+  },
+  {
+    "id": "fiz_02_bs_017",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Günlük hayatta karşılaşılan bazı olaylar aşağıda verilmiştir.\nI. İğne yapmak için şırıngaya ilaç çekilmesi,\nII. Su içine batırılan süngerin suyu içine tamamen çekmesi,\nIII. Cıvaya batırılan çok ince borudaki cıvanın yer değiştirmesi\nolaylarından hangileri kılcallıkla ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "II ve III",
+      "I, II ve III",
+      "I ve III"
+    ],
+    "cevap": "II ve III",
+    "aciklama": "Kılcallık, sıvıların çok ince borularda veya gözenekli yapılarda adezyon ve kohezyon kuvvetlerinin etkisiyle yükselmesi ya da alçalması olayıdır. Süngerin gözeneklerinden suyun içeri çekilmesi (II) adezyonun baskın olduğu kılcallık olayıdır. Cıvaya batırılan çok ince boruda cıva seviyesinin alçalması (yer değiştirmesi) ise (III) kohezyonun baskın olduğu kılcallık olayıdır. Şırıngaya ilaç çekilmesi ise (I) pistonun çekilmesiyle oluşan basınç farkından (açık hava basıncından) kaynaklanır, kılcallıkla ilgili değildir."
+  },
+  {
+    "id": "fiz_02_bs_018",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "I. Zeytinyağının suyun yüzeyinde kalması\nII. Teflon tavaya kırılan yumurtanın yapışmadan kolayca ayrılması\nIII. Kontak lenslerin gözde rahatlıkla durabilmesi\nIV. Sıcak çorbanın metal yerine tahta kaşıkla karıştırılması\n\nGünlük hayatta karşılaştığımız yukarıda verilen durumların hangileri adezyon kuvvetinin etkisi ile ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) II ve III",
+      "D) I, II ve IV",
+      "E) II, III ve IV"
+    ],
+    "cevap": "C) II ve III",
+    "aciklama": "Adezyon (yapışma) kuvveti, farklı cins moleküller arasındaki çekim kuvvetidir. II. yargıda teflon tava ile yumurta arasındaki adezyon kuvvetinin çok küçük olması sayesinde yumurta tavaya yapışmaz; III. yargıda ise kontak lens ile göz yüzeyi arasındaki adezyon kuvveti lensin gözde durmasını sağlar. I. durum özkütle farkıyla, IV. durum ise ısı iletkenliğiyle ilgilidir. Doğru cevap C'dir."
+  },
+  {
+    "id": "fiz_02_bs_019",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Yüzey gerilimi ile ilgili,\nI. Deterjan türü maddeler, yüzey gerilimini artırır.\nII. Sofra tuzu, suyun yüzey gerilimini artırır.\nIII. Sıcaklıkla yüzey gerilimi doğru orantılıdır.\n\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Yüzey gerilimi, sıvı yüzeyindeki moleküllerin kohezyon (birbirini tutma) kuvvetiyle oluşturduğu gerginliktir. Sabun ve deterjan gibi maddeler su moleküllerinin arasına girerek kohezyonu zayıflatır ve yüzey gerilimini azaltır (I yanlış). Suya eklenen sofra tuzu ise moleküller arası çekimi güçlendirerek yüzey gerilimini artırır (II doğru). Sıcaklık arttıkça moleküllerin kinetik enerjisi artıp kohezyon azaldığı için yüzey gerilimi azalır, yani ters orantılıdır (III yanlış). Doğru cevap B'dir."
+  },
+  {
+    "id": "fiz_02_bs_020",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "I. Yaprakların üzerindeki su damlasının durması\nII. Islak kumaşın sıkılmasına rağmen ıslak kalması\nIII. Boyanın duvarda kalması\n\nYukarıda verilen olaylardan hangilerinde adezyon kuvveti daha etkilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Farklı cins maddelerin molekülleri arasındaki çekim kuvvetine adezyon (yapışma) kuvveti denir. Su damlasının yaprak üzerinde düşmeden tutunması, ıslak kumaşın sıkılmasına rağmen suyun kumaş liflerine yapışıp kalması ve boyanın duvara tutunması hep farklı iki madde arasındaki adezyon kuvvetinin etkisiyle gerçekleşir. Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_02_bs_021",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Yüzey gerilimi sıvının yoğunluğuna bağlıdır. Sıvının belirli bir hacimdeki molekül sayısı arttıkça yüzey gerilimi de artar.\n\nSıvı - Özkütle (g/cm³):\nZeytinyağı: 0,92\nCıva: 13,6\nEtil Alkol: 0,81\n\nBuna göre, yukarıda verilen bilgilerden yola çıkarak tabloda özkütle değerleri verilen sıvıların yüzey gerilimleri arasındaki ilişki nedir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Cıva > Zeytinyağı > Etil Alkol",
+      "B) Cıva > Etil Alkol > Zeytinyağı",
+      "C) Etil Alkol > Cıva > Zeytinyağı",
+      "D) Zeytinyağı > Etil Alkol > Cıva",
+      "E) Etil Alkol > Zeytinyağı > Cıva"
+    ],
+    "cevap": "A) Cıva > Zeytinyağı > Etil Alkol",
+    "aciklama": "Yüzey gerilimi, sıvı yüzeyindeki moleküllerin birbirini çekmesi (kohezyon) sonucu oluşan ve yüzeyi gergin bir zar gibi tutan özelliktir. Soruda sıvının yoğunluğu (özkütlesi) ve belirli bir hacimdeki molekül sayısı arttıkça yüzey geriliminin de arttığı belirtilmiştir. Verilen özkütle değerlerini büyükten küçüğe sıraladığımızda Cıva (13,6 g/cm³) > Zeytinyağı (0,92 g/cm³) > Etil Alkol (0,81 g/cm³) olur. Özkütle sıralaması yüzey gerilimi sıralamasıyla aynı olacağından doğru cevap Cıva > Zeytinyağı > Etil Alkol (A) şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_022",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Birbiri içerisinde çözünmeyen saf maddeler ............ farkından dolayı birbirinden kolayca ayrılırlar.\n\nBuna göre boşluğa yazılacak uygun nicelik aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Hacim",
+      "B) Eylemsizlik",
+      "C) Kütle",
+      "D) Ağırlık",
+      "E) Özkütle"
+    ],
+    "cevap": "E) Özkütle",
+    "aciklama": "Birbiri içerisinde çözünmeyen saf maddeler, yoğunlukları (özkütleleri) farklı olduğunda özkütlesi büyük olan altta, küçük olan üstte toplanır ve ayırma hunisi gibi yöntemlerle kolayca ayrılırlar. Özkütle maddeler için ayırt edici bir özelliktir; hacim, kütle, ağırlık ve eylemsizlik ise madde miktarına bağlı veya ayırt edici olmayan özellikler oldukları için bu tür bir ayırmada kullanılmaz. Bu nedenle boşluğa Özkütle (E) yazılmalıdır."
+  },
+  {
+    "id": "fiz_02_bs_023",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "I. Bardaktaki suya atılan buzun yüzmesi\nII. Su altındaki canlıların kışın yaşayabilmesi\nIII. Lamba fitilinin gaz yağını yukarıya ulaştırması,\n\nYukarıdaki olayların hangilerinin sebebi özkütle ile açıklanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Özkütle (d = m / V), birim hacmin kütlesidir ve özkütlesi küçük olan madde üstte kalır.\nI. Buzun özkütlesi suyun özkütlesinden küçük olduğu için buz suda yüzer; bu olay özkütle farkıyla açıklanır.\nII. Su +4 °C'de en yüksek özkütleye sahiptir, donarken hacmi artıp özkütlesi azalır. Bu sayede buz üstte kalır ve suyun dibi donmayarak canlıların kışın yaşamasını sağlar; bu da özkütle ile açıklanır.\nIII. Lamba fitilinin gaz yağını yukarıya ulaştırması ise adezyon ve kohezyon kuvvetlerine dayanan kılcallık olayıdır, özkütle ile açıklanmaz.\nDolayısıyla doğru cevap I ve II (B) şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_024",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Hacmi V olan boş bir şişe özkütlesi 0,6 g/cm³ olan sıvıyla doluyken tartıldığında kütlesi X gram, özkütlesi 0,8 g/cm³ olan sıvıyla doluyken tartıldığında ise Y gram gelmektedir.\n\nY'nin değeri X'in değerinden 200 gram fazla olduğuna göre, şişenin hacmi kaç cm³ tür?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1000",
+      "B) 800",
+      "C) 600",
+      "D) 400",
+      "E) 200"
+    ],
+    "cevap": "A) 1000",
+    "aciklama": "Özkütle d = m / V olduğu için bir sıvının kütlesi m = d × V şeklinde bulunur. Boş şişenin kütlesine M, hacmine V diyelim.\n- Özkütlesi 0,6 g/cm³ olan sıvıyla doluyken toplam kütle: X = M + 0,6 × V\n- Özkütlesi 0,8 g/cm³ olan sıvıyla doluyken toplam kütle: Y = M + 0,8 × V\nY'nin değeri X'ten 200 gram fazla olduğundan Y - X = 200 yazılır:\n(M + 0,8 × V) - (M + 0,6 × V) = 200\nBoş şişe kütleleri (M) birbirini götürür ve 0,2 × V = 200 kalır.\nBuradan V = 200 / 0,2 = 1000 cm³ bulunur. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_025",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Adezyon, kohezyon ve yüzey gerilimi ile ilgili olarak,\nI. Havlu kâğıdın suyu emmesi\nII. Bazı böceklerin su üzerinde yürüyebilmesi\nIII. Gemilerin yüzmesi\nIV. Seyahat balonlarının hareketi\n\nyukarıdakilerden hangileri örnek olarak verilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) II ve III",
+      "D) I, II ve III",
+      "E) II, III ve IV"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Adezyon farklı cins moleküllerin birbirini çekmesi, kohezyon aynı cins moleküllerin birbirini çekmesi, yüzey gerilimi ise kohezyon etkisiyle sıvı yüzeyinde oluşan gerginliktir.\nI. Havlu kâğıdın suyu emmesi, kılcallık (adezyon ve kohezyon) olayıdır; örnek verilebilir.\nII. Bazı böceklerin su üzerinde yürüyebilmesi, suyun yüzey gerilimi sayesindedir; örnek verilebilir.\nIII. Gemilerin yüzmesi sıvıların kaldırma kuvveti ve ortalama özkütle ile ilgilidir.\nIV. Seyahat balonlarının hareketi gazların kaldırma kuvveti ve özkütle farkı ile ilgilidir.\nBu nedenle doğru cevap I ve II (B) şıkkıdır."
+  }
+]

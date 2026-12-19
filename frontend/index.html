@@ -371,6 +371,7 @@
               <option value="1">📐 Matematik</option>
               <option value="2">🧬 Biyoloji</option>
               <option value="3">⚗️ Kimya</option>
+              <option value="4">⚡ Fizik</option>
             </select>
           </div>
           <div>
@@ -421,15 +422,18 @@
       </div>
 
       <!-- Ders Değiştirici Sekmeler -->
-      <div class="flex gap-2 p-1 rounded-2xl bg-black/10 dark:bg-white/5 border border-black/10 dark:border-white/10">
-        <button id="topicTabMath" onclick="switchTopicModalSubject(1)" class="flex-1 py-2 px-3 rounded-xl font-bold text-xs transition text-center shadow-sm">
-          📐 Matematik (TYT)
+      <div class="grid grid-cols-2 sm:flex gap-1.5 p-1 rounded-2xl bg-black/10 dark:bg-white/5 border border-black/10 dark:border-white/10">
+        <button id="topicTabMath" onclick="switchTopicModalSubject(1)" class="flex-1 py-2 px-2 rounded-xl font-bold text-[11px] transition text-center shadow-sm">
+          📐 Matematik
         </button>
-        <button id="topicTabBio" onclick="switchTopicModalSubject(2)" class="flex-1 py-2 px-3 rounded-xl font-bold text-xs transition text-center opacity-70 hover:opacity-100">
+        <button id="topicTabBio" onclick="switchTopicModalSubject(2)" class="flex-1 py-2 px-2 rounded-xl font-bold text-[11px] transition text-center opacity-70 hover:opacity-100">
           🧬 Biyoloji
         </button>
-        <button id="topicTabChem" onclick="switchTopicModalSubject(3)" class="flex-1 py-2 px-3 rounded-xl font-bold text-xs transition text-center opacity-70 hover:opacity-100">
+        <button id="topicTabChem" onclick="switchTopicModalSubject(3)" class="flex-1 py-2 px-2 rounded-xl font-bold text-[11px] transition text-center opacity-70 hover:opacity-100">
           ⚗️ Kimya
+        </button>
+        <button id="topicTabPhys" onclick="switchTopicModalSubject(4)" class="flex-1 py-2 px-2 rounded-xl font-bold text-[11px] transition text-center opacity-70 hover:opacity-100">
+          ⚡ Fizik
         </button>
       </div>
 

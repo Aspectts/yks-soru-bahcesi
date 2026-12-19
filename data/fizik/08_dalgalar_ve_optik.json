@@ -1,0 +1,886 @@
+[
+  {
+    "id": "fiz_08_bs_001",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "X, Y küreleri içine yerleştirilen ışık şiddetleri eşit noktasal ışık kaynaklarının kürelerin yüzeylerindeki ışık akıları oranı ΦX / ΦY kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/4",
+      "B) 1/2",
+      "C) 1",
+      "D) 2",
+      "E) 4"
+    ],
+    "cevap": "C) 1",
+    "aciklama": "Işık akısı (Φ), bir ışık kaynağından çıkan ve bir yüzeye ulaşan toplam ışık miktarını ifade eder. Işık şiddeti I olan noktasal bir ışık kaynağı kapalı bir kürenin içine yerleştirildiğinde, küre yüzeyinin tamamında oluşan toplam ışık akısı Φ = 4 × π × I bağıntısı ile bulunur. Bu formülde kürenin yarıçapı yer almaz; yani kürenin büyüklüğü ne olursa olsun kapalı yüzeyin tamamından geçen toplam ışık akısı yalnızca kaynağın ışık şiddetine (I) bağlıdır. X ve Y kürelerinin içine konulan noktasal kaynakların ışık şiddetleri eşit olduğu için yüzeylerindeki toplam ışık akıları da eşit olur (ΦX = ΦY). Dolayısıyla oranları ΦX / ΦY = 1 bulunur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_002",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Şiddeti I olan noktasal ışık kaynağının kürenin merkezinde iken küre yüzeyine gönderdiği ışık akısı Φ dir. Aynı ışık kaynağı küpün tam ortasına asılıyor. Bu durumda küpün tek bir yüzeyinde oluşan ışık akısı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "Φ/6",
+      "Φ/4",
+      "Φ/2",
+      "Φ",
+      "2Φ"
+    ],
+    "cevap": "Φ/6",
+    "aciklama": "Bir noktasal ışık kaynağının tüm uzaya yaydığı toplam ışık akısı yalnızca kaynağın ışık şiddetine (I) bağlıdır ve Φ = 4πI bağıntısı ile bulunur. Kaynağı çevreleyen kapalı yüzeyin şekli veya boyutları (küre ya da küp olması) toplam ışık akısını değiştirmez; çünkü kaynaktan çıkan tüm ışık ışınları kapalı yüzeyin tamamına ulaşır. Dolayısıyla küpün 6 yüzeyine düşen toplam ışık akısı da küredeki gibi Φ kadardır. Işık kaynağı küpün tam ortasında bulunduğundan bu toplam akı 6 özdeş yüzeye eşit olarak dağılır. Bu nedenle küpün tek bir yüzeyinde oluşan ışık akısı Φ/6 olur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_003",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Noktasal özdeş ışık kaynakları küp, küre ve silindirin içerisine yerleştirilmiştir. Küpün yüzeyinde oluşan ışık akısı Φ₁, kürenin Φ₂, silindirin Φ₃'tür. Buna göre Φ₁, Φ₂ ve Φ₃ arasındaki ilişki nasıldır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Φ₁ = Φ₂ = Φ₃",
+      "B) Φ₁ > Φ₂ > Φ₃",
+      "C) Φ₂ > Φ₁ > Φ₃",
+      "D) Φ₂ > Φ₃ > Φ₁",
+      "E) Φ₃ > Φ₁ > Φ₂"
+    ],
+    "cevap": "A) Φ₁ = Φ₂ = Φ₃",
+    "aciklama": "Işık akısı (Φ), bir ışık kaynağından çıkıp bir yüzeye ulaşan toplam ışık miktarının ölçüsüdür. Işık şiddeti I olan noktasal bir kaynağı tamamen içine alan kapalı bir yüzeyden geçen toplam ışık akısı Φ = 4πI bağıntısıyla bulunur. Kapalı yüzeyin şekli (küp, küre veya silindir olması) ya da boyutları toplam ışık akısını etkilemez; çünkü kaynaktan her yöne yayılan ışınların tamamı kapalı yüzeyi keser. Üç şeklin içine de özdeş (aynı I şiddetinde) noktasal ışık kaynakları yerleştirildiği için yüzeylerde oluşan toplam ışık akıları eşittir: Φ₁ = Φ₂ = Φ₃. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_004",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "İhsan suyla doldurduğu leğene su durgun hâlde iken bakınca görüntüsünü görüyor. Daha sonra eli ile kabın kenarına hafifçe vurup suyu dalgalandırınca görüntüsü bulanıklaşıyor.\n\nİhsan'ın görüntüsünün bulanık hâle gelmesi ışığın hangi özelliği ile açıklanır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Doğrusal yayılma",
+      "B) Dağınık yansıma",
+      "C) Düzgün yansıma",
+      "D) Her yöne yayılma",
+      "E) Kırılma"
+    ],
+    "cevap": "B) Dağınık yansıma",
+    "aciklama": "Işığın yansıması, çarptığı yüzeyin yapısına göre iki farklı şekilde gerçekleşir:\n\n1. Düzgün Yansıma: Durgun su veya ayna gibi pürüzsüz yüzeylere paralel gelen ışık ışınları, yüzeyden yine birbirine paralel olarak yansır. Bu sayede cismin net bir görüntüsü oluşur. İhsan su durgun iken bu yüzden kendini net görür.\n2. Dağınık Yansıma: Dalgalı su veya pürüzlü bir yüzey üzerine paralel gelen ışık ışınları, yüzeyin her noktasında normal doğrultusu farklı olduğu için farklı yönlere saçılır. Işınların düzensiz dağılması görüntünün bozulmasına ve bulanıklaşmasına yol açar.\n\nKabın kenarına vurulup su dalgalandırıldığında yüzey pürüzlü hâle geldiği için dağınık yansıma gerçekleşir ve görüntü bulanıklaşır. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_08_bs_005",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Görme olayı ve görme olayının açıklamasında eski yunanlılar insanların gözünden çıkan ışık yardımıyla görme olayının gerçekleştiğini ifade etmişlerdir. Ancak zamanla görme olayının bu şekilde olmadığı İbn-i Heysem tarafından açıklanmıştır.\n\nGörme olayı ile ilgili,\nI. Bir cisimden çıkan ışık göze doğrudan geliyorsa cismin kendisini, bir yüzeyden yansıyarak geliyorsa o cismin görüntüsünü görürüz.\nII. Karanlık bir odada bir düzlem aynaya baktığımızda kendimizi görebiliriz.\nIII. Bir ışık kaynağından çıkan ışın yansıma yolu ile göze geliyorsa ışık kaynağının kendisini görürüz.\nyorumlarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Görme olayının gerçekleşebilmesi için bir cisimden çıkan veya cismin üzerinden yansıyan ışığın gözümüze ulaşması gerekir.\nI. yargı doğrudur: Cisimden çıkan ışık doğrudan gözümüze ulaşırsa cismin kendisini görürüz. Işık önce düzlem ayna gibi bir yüzeyden yansıyıp sonra gözümüze gelirse, cismin kendisini değil o yüzeydeki görüntüsünü görürüz.\nII. yargı yanlıştır: Tamamen karanlık bir odada ışık kaynağı yoktur; dolayısıyla vücudumuzdan aynaya çarpıp gözümüze dönecek ışık da olmaz. Bu yüzden karanlıkta aynaya bakarak kendimizi göremeyiz.\nIII. yargı yanlıştır: Bir ışık kaynağından çıkan ışınlar yansıma yoluyla gözümüze ulaşıyorsa, kaynağın kendisini değil yansıtıcı yüzeydeki görüntüsünü görürüz.\nBuna göre doğru cevap A) Yalnız I seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_006",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Kırmızı - mavi - yeşil ışık renkler üst üste geldiğinde beyaz renk oluşur. Aynı olayı resim yaparken boya ile elde etmek mümkün değildir. Nedeni ise boya içinde bulunan pigmentlerin şeffaf olmaması ve kapatıcı özelliğe sahip olmasıdır.\nBuna göre boya renklerinden kırmızı - mavi - yeşil renk aynı oranda karıştırılırsa hangi renk elde edilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Beyaz",
+      "B) Sarı",
+      "C) Magenta",
+      "D) Siyah",
+      "E) Mavi"
+    ],
+    "cevap": "D) Siyah",
+    "aciklama": "Işık renkleri ile boya (pigment) renklerinin karışımı birbirinden farklı çalışır. Işıkta kırmızı, yeşil ve mavi ana renkler üst üste geldiğinde beyaz ışık oluşur (toplamsal renk karışımı). Boyada ise pigmentler üzerlerine düşen ışığın bir kısmını soğurup yalnızca kendi rengini yansıtır (çıkarımsal renk karışımı). Kırmızı boya yeşil ve maviyi, yeşil boya kırmızı ve maviyi, mavi boya ise kırmızı ve yeşili soğurur. Bu üç boya eşit oranda karıştırıldığında tüm renkler soğurulacağı için gözümüze ışık yansımaz ve karışım siyah görünür."
+  },
+  {
+    "id": "fiz_08_bs_007",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Bilgi: Bir cisim yansıttığı ışığın renginde görünür, tüm renkleri yansıtıyorsa beyaz, hiçbir rengi yansıtmıyorsa siyah görünür.\nYukarıdaki bilgiye göre Güneş ışığı altında sarı görünen bir cisim için,\nI. Kırmızı ışık altında kırmızı görülür.\nII. Yeşil ışık altında yeşil görülür.\nIII. Mavi ışık altında siyah görülür.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Güneş ışığı (beyaz ışık) tüm renkleri içerir. Güneş ışığı altında sarı görünen bir cisim, sarı ışığı oluşturan ana renkler olan kırmızı ve yeşil ışığı yansıtır, mavi ışığı ise soğurur. Bu durumda:\n- Cisme yalnızca kırmızı ışık tutulursa kırmızıyı yansıtacağı için kırmızı görülür (I doğru).\n- Cisme yalnızca yeşil ışık tutulursa yeşili yansıtacağı için yeşil görülür (II doğru).\n- Cisme yalnızca mavi ışık tutulursa maviyi soğurup hiçbir ışığı yansıtmadığı için siyah görülür (III doğru)."
+  },
+  {
+    "id": "fiz_08_bs_008",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Bir voleybol maçına giden Selçuk tuttuğu takımın forma renginin sarı ve mavi renkte olduğunu görüyor. Fakat maç başlamadan yapılan eğlencede sahaya değişik renklerde ışık verildiğinde voleybolcuların forma renkleri sürekli değişmektedir.\nBuna göre sahaya kırmızı ışık düştüğünde Selçuk tuttuğu takımın formasını hangi renklerde görecektir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kırmızı - Beyaz",
+      "B) Yeşil - Beyaz",
+      "C) Yeşil - Siyah",
+      "D) Kırmızı - Mavi",
+      "E) Kırmızı - Siyah"
+    ],
+    "cevap": "E) Kırmızı - Siyah",
+    "aciklama": "Bir cismin belirli bir ışık altında hangi renkte görüneceği, o rengi yansıtıp yansıtmamasına bağlıdır. Formanın sarı kısmı, sarı rengi oluşturan kırmızı ve yeşil ışıkları yansıtabilir; bu nedenle üzerine kırmızı ışık düştüğünde kırmızıyı yansıtır ve kırmızı görünür. Formanın mavi kısmı ise yalnızca mavi ışığı yansıtır, kırmızı ışığı soğurur; ışık yansıtmadığı için siyah görünür. Sonuç olarak forma kırmızı ve siyah renklerde görülür."
+  },
+  {
+    "id": "fiz_08_bs_009",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Kuramsal olarak ışığın renkleri üç farklı rengin farklı şekilde birleşimi ile açıklanır.\nBuna göre, sadece kırmızı ve sadece mavi renkli ışık veren iki projeksiyon cihazından çıkan ışınlar, beyaz renkli bir perde üzerinde aynı alanı aydınlattığında aydınlık alanın rengi ne olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yeşil",
+      "B) Magenta",
+      "C) Turkuaz",
+      "D) Sarı",
+      "E) Beyaz"
+    ],
+    "cevap": "B) Magenta",
+    "aciklama": "Işığın ana renkleri kırmızı, yeşil ve mavidir. Beyaz bir perde üzerine düşen tüm ışık renklerini yansıtır. Perde üzerindeki aynı bölgeye sadece kırmızı ve mavi ışık gönderildiğinde, perde bu iki ışığı birlikte yansıtır. Kırmızı ve mavi ışıkların eşit oranda karışmasıyla oluşan ara renk magenta (eflatun) olarak adlandırılır. (Kırmızı + yeşil = sarı, yeşil + mavi = turkuaz, kırmızı + yeşil + mavi = beyaz olur.)"
+  },
+  {
+    "id": "fiz_08_bs_010",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Renkli bir klasör üzerine Güneş ışığı düşünce mavi renk görünüyor.\n\nBuna göre, klasör üzerinde,\nI. Yansıma\nII. Soğurulma\nIII. Kırılma\nfiziksel olaylarından hangileri gerçekleşmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) Yalnız II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Güneş ışığı beyaz ışıktır ve tüm renkleri (kırmızı, turuncu, sarı, yeşil, mavi, mor) içerir. Saydam olmayan mavi renkli bir klasör üzerine Güneş ışığı düştüğünde, klasör kendi rengi olan mavi ışığı yansıtır (I. Yansıma), diğer renklerdeki ışıkları ise soğurur (II. Soğurulma). Klasör saydam bir ortam olmadığı için ışık klasörün içine geçip kırılmaya uğramaz (III. Kırılma gerçekleşmez). Bu nedenle klasör üzerinde yansıma ve soğurulma olayları gerçekleşmiştir. Doğru cevap B'dir."
+  },
+  {
+    "id": "fiz_08_bs_011",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Üç kardeş Hüma, Başak, Yusuf sırasıyla; kırmızı, yeşil ve sarı renkli kıyafet giymiş odalarında oturup muhabbet ediyorlar.\n\nOdayı aydınlatmak için kırmızı ışık kaynağı kullanıldığına göre, kardeşlerden hangisinin kıyafeti diğerlerinden farklı renkte görünür?",
+    "gorsel": null,
+    "siklar": [
+      "A) Başak",
+      "B) Yusuf",
+      "C) Hüma",
+      "D) Başak, Yusuf",
+      "E) Hüma, Başak"
+    ],
+    "cevap": "A) Başak",
+    "aciklama": "Cisimler kendi renklerindeki veya yapılarında bulunan renklerdeki ışığı yansıtır, diğer renkleri ise soğurur. Oda kırmızı ışıkla aydınlatıldığında:\n- Kırmızı kıyafetli Hüma, kırmızı ışığı yansıttığı için kırmızı görünür.\n- Yeşil kıyafetli Başak, kırmızı ışığı soğurup yansıtamadığı için siyah görünür.\n- Sarı kıyafetli Yusuf (sarı cisim kırmızı ve yeşil ışığı yansıtabilen yapıdadır), üzerine düşen kırmızı ışığı yansıttığı için kırmızı görünür.\nSonuç olarak Hüma ve Yusuf kırmızı, Başak ise siyah göründüğünden diğerlerinden farklı renkte görünen Başak'tır. Doğru cevap A'dır."
+  },
+  {
+    "id": "fiz_08_bs_012",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Kendine magenta zemin üzerine cyan renkli F harfiyle bir logo yapan fizik öğretmeni Ferhat Bey tabelasını mavi, kırmızı ve yeşil ışıkla ayrı ayrı aydınlatıyor.\n\nHangi renk ışıklarla aydınlatıldığında tabeladaki F harfi okunabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız mavi",
+      "B) Yalnız kırmızı",
+      "C) Yalnız yeşil",
+      "D) Kırmızı veya mavi",
+      "E) Kırmızı veya yeşil"
+    ],
+    "cevap": "E) Kırmızı veya yeşil",
+    "aciklama": "Bir harfin zemin üzerinde okunabilmesi için harf ile zeminin farklı renkte görünmesi gerekir. Ara renklerden magenta kırmızı ve maviyi, cyan ise yeşil ve maviyi yansıtır:\n- Mavi ışıkla aydınlatmada: Magenta zemin mavi ışığı yansıtır (mavi görünür), cyan F harfi de mavi ışığı yansıtır (mavi görünür). İkisi de mavi göründüğü için harf okunamaz.\n- Kırmızı ışıkla aydınlatmada: Magenta zemin kırmızı ışığı yansıtır (kırmızı görünür), cyan F harfi ise kırmızı ışığı soğurur (siyah görünür). Renkler farklı olduğu için harf okunabilir.\n- Yeşil ışıkla aydınlatmada: Magenta zemin yeşil ışığı soğurur (siyah görünür), cyan F harfi ise yeşil ışığı yansıtır (yeşil görünür). Renkler farklı olduğu için harf okunabilir.\nBu nedenle tabela kırmızı veya yeşil ışıkla aydınlatıldığında F harfi okunabilir. Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_08_bs_013",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Arabasının ön camında renkli filtre taktırmak isteyen Hüseyin Bey, trafik ışıklarını kendi renklerinde görmek istiyor.\n\nHüseyin Bey'in seçeceği filtre hangi renk olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kırmızı",
+      "B) Yeşil",
+      "C) Sarı",
+      "D) Mavi",
+      "E) Cyan"
+    ],
+    "cevap": "C) Sarı",
+    "aciklama": "Trafik ışıkları kırmızı, sarı ve yeşil renklerden oluşur. Bir filtreden bu ışıkların kendi renklerinde görülebilmesi için filtrenin kırmızı, sarı ve yeşil ışıkları geçirmesi gerekir. Sarı renk (karışım sarısı) kırmızı ve yeşil ışığın birleşiminden oluştuğundan, sarı filtre sarı ışığın yanı sıra kendisini oluşturan kırmızı ve yeşil ışıkları da geçirir. Diğer renklerdeki filtreler ise trafik ışıklarındaki renklerin tamamını geçirmez. Bu nedenle Hüseyin Bey'in seçeceği filtre sarı olabilir. Doğru cevap C'dir."
+  },
+  {
+    "id": "fiz_08_bs_014",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Işık ve boya renkleriyle ilgili olarak,\nI. Işıktaki ana renkler kırmızı, mavi ve yeşildir.\nII. Işıktaki ara renkler sarı, magenta ve cyandır.\nIII. Boyadaki ana renkler sarı, magenta ve cyandır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Işık ve boya renklerinde ana ve ara renkler birbirinin tersi yapıdadır:\n\n1. Işıktaki ana renkler kırmızı, yeşil ve mavidir. Bu üç renk başka renklerin karışımıyla elde edilemez; aksine diğer renkler bunların birleşimiyle oluşur. (I. yargı doğrudur.)\n2. Işıktaki ana renklerin ikişerli olarak birleşmesiyle ara renkler oluşur: Kırmızı + Yeşil = Sarı, Kırmızı + Mavi = Magenta, Yeşil + Mavi = Cyan. Dolayısıyla ışıktaki ara renkler sarı, magenta ve cyandır. (II. yargı doğrudur.)\n3. Boya (pigment) renkleri ise üzerine düşen ışığın bir kısmını soğurup kalanını yansıtarak renk oluşturur. Işıkta ara renk olan sarı, magenta ve cyan, boyada ana renklerdir. (III. yargı doğrudur.)\n\nBu nedenle her üç yargı da doğrudur ve cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_015",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Derinliği sabit bir dalga leğeninde,\nI. Kaynağın frekansı artarsa dalganın hızı da artar.\nII. Dalga boyu artıyorsa sebebi hızın artmasıdır.\nIII. Kaynağın periyodu artarsa dalga boyu da artar.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "Dalgaların yayılma hızı yalnızca ortama bağlıdır. Su dalgalarında ortam özelliği derinliktir; derinlik sabit olduğu için kaynağın frekansı artsa bile dalganın hızı değişmez (I yanlıştır). Dalga boyu (λ), hız (v) ve periyot (T) arasında λ = v × T ilişkisi vardır. Hız sabit olduğundan dalga boyunun artmasının sebebi hızın artması olamaz, periyodun artmasıdır (II yanlıştır, III kesinlikle doğrudur)."
+  },
+  {
+    "id": "fiz_08_bs_016",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Yayılması için maddesel ortam gerekliliği olan dalgalara mekanik dalga gerekmeyenlere ise elektromanyetik dalga denir.\nRadyonun çalışmasını sağlayan radyo dalgası, ikaz lambasının yaydığı kırmızı ışık ve radyodan çıkan ses dalgası hangi tür dalgadır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Radyo Dalgası: Elektromanyetik, Kırmızı Işık: Elektromanyetik, Ses Dalgası: Elektromanyetik",
+      "B) Radyo Dalgası: Elektromanyetik, Kırmızı Işık: Elektromanyetik, Ses Dalgası: Mekanik",
+      "C) Radyo Dalgası: Elektromanyetik, Kırmızı Işık: Mekanik, Ses Dalgası: Mekanik",
+      "D) Radyo Dalgası: Mekanik, Kırmızı Işık: Mekanik, Ses Dalgası: Mekanik",
+      "E) Radyo Dalgası: Mekanik, Kırmızı Işık: Elektromanyetik, Ses Dalgası: Mekanik"
+    ],
+    "cevap": "B) Radyo Dalgası: Elektromanyetik, Kırmızı Işık: Elektromanyetik, Ses Dalgası: Mekanik",
+    "aciklama": "Radyo dalgaları ve kırmızı ışık (görünür ışık) boşlukta da yayılabilen elektromanyetik dalgalardır; yayılmaları için maddesel ortama ihtiyaç duymazlar. Ses dalgaları ise taneciklerin titreşimiyle yayıldığı için katı, sıvı veya gaz gibi bir maddesel ortam gerektirir, bu nedenle mekanik dalgadır."
+  },
+  {
+    "id": "fiz_08_bs_017",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi elektromanyetik dalgalar için yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Enine dalgalardır.",
+      "B) Enerji taşırlar.",
+      "C) X ışını ve radyo dalgaları elektromanyetik dalgalardır.",
+      "D) Ortam değiştirdiklerinde kırılmaya uğrar.",
+      "E) Bu dalgaların hiç biri insan gözüyle görülmez."
+    ],
+    "cevap": "E) Bu dalgaların hiç biri insan gözüyle görülmez.",
+    "aciklama": "Elektromanyetik dalgalar enine dalgalardır, enerji taşırlar ve bir ortamdan başka bir ortama geçerken kırılmaya uğrarlar. Radyo dalgaları, mikrodalgalar, kızılötesi, görünür ışık, morötesi, X ışınları ve gama ışınları elektromanyetik dalgalardır. Bu dalgalardan görünür ışık bölgesi insan gözüyle görülebildiği için \"hiç biri insan gözüyle görülmez\" ifadesi yanlıştır."
+  },
+  {
+    "id": "fiz_08_bs_018",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Aşağıda bazı dalga çeşitleri verilmiştir.\nI. Ses dalgaları\nII. Su dalgaları\nIII. Deprem dalgaları\nIV. Elektromanyetik dalgalar\nBuna göre verilen dalgalardan hangileri hem enine hem boyuna dalga özelliği gösterebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) II ve III",
+      "D) I, II ve III",
+      "E) II, III ve IV"
+    ],
+    "cevap": "C) II ve III",
+    "aciklama": "Titreşim doğrultusu ilerleme doğrultusuna dik olan dalgalara enine, paralel olan dalgalara boyuna dalga denir. Ses dalgaları yalnızca boyuna dalga, elektromanyetik dalgalar ise yalnızca enine dalga özelliği gösterir. Su dalgaları ve deprem dalgaları ise hem enine hem de boyuna dalga özelliği gösterebilir."
+  },
+  {
+    "id": "fiz_08_bs_019",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Dalgalarla ilgili olarak;\nI. Karanlık bir odada ışığı açmak,\nII. Evin içinde bağırmak,\nIII. Mikrodalga fırında yemek ısıtmak\nişlemlerinden hangileri yapılırsa enine dalga elde edilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Görünür ışık (I) ve mikrodalgalar (III) elektromanyetik dalga olduklarından enine dalgalardır. Bağırmakla oluşturulan ses dalgaları (II) ise yalnızca boyuna dalgadır. Dolayısıyla I ve III numaralı işlemler yapıldığında enine dalga elde edilir."
+  },
+  {
+    "id": "fiz_08_bs_020",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Esnek bir ortamda yayılan periyodik dalgaların 1 ve 7. dalga tepeleri arası uzaklık 120 cm olarak ölçülüyor.\nDalgaların yayılma hızı 10 cm/s olduğuna göre kaynağın periyodu kaç s dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) ½",
+      "B) 1",
+      "C) 2",
+      "D) 4",
+      "E) 6"
+    ],
+    "cevap": "C) 2",
+    "aciklama": "Ardışık iki dalga tepesi arası uzaklık 1 dalga boyuna (λ) eşittir. 1. dalga tepesi ile 7. dalga tepesi arasında 7 - 1 = 6 tane dalga boyu bulunur. Buna göre 6λ = 120 cm olduğundan λ = 20 cm olur. Dalganın hızı v = λ / T formülüyle hesaplanır; 10 = 20 / T eşitliğinden periyot T = 2 s bulunur."
+  },
+  {
+    "id": "fiz_08_bs_021",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Bir dalga leğeninin ortasına, yüksekliği sabit bir musluktan damlalar hâlinde su akıtılıyor.\nMusluktan birim zamanda düşen damla sayısı zamanla arttırılırsa dalgaların,\nI. Hızı,\nII. Frekansı,\nIII. Dalga boyu\ndeğişkenlerinden hangileri değişir?\n(Su derinliğindeki artış ihmal edilecek.)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "Dalgaların yayılma hızı yalnızca ortama (burada su derinliğine) bağlıdır. Derinlikteki artış ihmal edildiği için hız değişmez. Birim zamanda düşen damla sayısının artması, saniyede üretilen dalga sayısını yani frekansı (f) artırır. Hız (v = λ × f) sabit kaldığı için frekansın artmasıyla dalga boyu (λ) azalır. Dolayısıyla frekans ve dalga boyu değişir."
+  },
+  {
+    "id": "fiz_08_bs_022",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi ses ve elektromanyetik dalgaların ortak özelliğidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Boşlukta hızları ışık hızıdır.",
+      "B) Mekanik dalgalardır.",
+      "C) Enerji taşırlar.",
+      "D) Havadan suya geçerken hızları azalır.",
+      "E) Boşlukta yayılabilirler."
+    ],
+    "cevap": "C) Enerji taşırlar.",
+    "aciklama": "Tüm dalgaların temel ortak özelliği bir ortamdan ya da uzaydan enerji taşımalarıdır. Ses mekanik bir dalga olduğu için boşlukta yayılamaz ve havadan suya geçerken hızı artar; elektromanyetik dalgalar ise mekanik değildir, boşlukta ışık hızıyla yayılır ve havadan suya geçerken hızları azalır. Bu nedenle ortak olan özellik enerji taşımalarıdır."
+  },
+  {
+    "id": "fiz_08_bs_023",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "İlk kez 1986 Dünya kupası ile Meksika'da başlayan ve adına bu nedenle \"Meksika Dalgası\" denilen bu olay, düşey hizada oturan taraftarların aynı anda, yatay hizada oturan taraftarların ise sırasıyla ayağa kalkıp tekrar oturduğu bir tribün gösterisidir.\n\nBuna göre, Meksika dalgası,\nI. Enine dalga\nII. Boyuna dalga\nIII. Ses dalgası\ntürlerinden hangisine bir modelleme olarak gösterilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Dalgalar, titreşim doğrultusu ile ilerleme doğrultusu arasındaki ilişkiye göre enine ve boyuna olmak üzere ikiye ayrılır. Titreşim doğrultusu dalganın ilerleme doğrultusuna dik olan dalgalara enine dalga, paralel olan dalgalara ise boyuna dalga denir. Meksika dalgasında taraftarlar düşey doğrultuda (aşağı-yukarı) hareket ederken oluşan dalga tribün boyunca yatay doğrultuda ilerler. Titreşim ve ilerleme doğrultuları birbirine dik olduğu için bu olay enine dalgaya modelleme olarak gösterilebilir. Boyuna dalga ve boyuna bir dalga türü olan ses dalgası ise bu duruma örnek değildir. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_024",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Bir fizik öğretmeni tahtaya aşağıdaki gibi dalga türlerini yazıyor.\n• Ses dalgaları\n• Kızıl ötesi ışınlar\n• Görünür ışık\n• Su dalgaları\n• Radyo dalgaları\nÖğretmen; öğrencilerden kaç tanesinin mekanik, kaç tanesinin de elektromanyetik dalga olduğunu yazmalarını istiyor.\n\nBuna göre, öğrencilerin cevabı seçeneklerin hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Mekanik: 1, Elektromanyetik: 2",
+      "B) Mekanik: 1, Elektromanyetik: 3",
+      "C) Mekanik: 2, Elektromanyetik: 2",
+      "D) Mekanik: 2, Elektromanyetik: 3",
+      "E) Mekanik: 3, Elektromanyetik: 2"
+    ],
+    "cevap": "D) Mekanik: 2, Elektromanyetik: 3",
+    "aciklama": "Dalgalar taşıdığı enerjiye ve yayılmak için ortama ihtiyaç duyup duymamasına göre mekanik ve elektromanyetik dalgalar olarak sınıflandırılır. Mekanik dalgalar yayılmak için katı, sıvı veya gaz gibi maddesel bir ortama ihtiyaç duyar; boşlukta yayılamazlar. Verilen listedeki ses dalgaları ve su dalgaları mekanik dalgadır (2 adet). Elektromanyetik dalgalar ise yüklü parçacıkların ivmeli hareketiyle oluşur ve yayılmak için maddesel ortama ihtiyaç duymaz (boşlukta da yayılabilir). Kızıl ötesi ışınlar, görünür ışık ve radyo dalgaları elektromanyetik dalgadır (3 adet). Buna göre mekanik 2, elektromanyetik 3 olduğundan doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_025",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki dalga türlerinden hangisi mekanik bir dalga değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yay dalgaları",
+      "B) Ses dalgaları",
+      "C) Morötesi dalgalar",
+      "D) Deprem dalgaları",
+      "E) Su dalgaları"
+    ],
+    "cevap": "C) Morötesi dalgalar",
+    "aciklama": "Mekanik dalgalar, yayılmak için mutlaka maddesel bir ortama (katı, sıvı veya gaz) ihtiyaç duyan dalgalardır. Yay dalgaları, ses dalgaları, deprem dalgaları ve su dalgaları maddesel ortam olmadan yayılamadıkları için mekanik dalgalardır. Morötesi (ultraviyole) dalgalar ise elektromanyetik spektrumda yer alan elektromanyetik dalgalardır ve boşlukta da yayılabilirler. Bu nedenle mekanik dalga değildirler. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_026",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Periyodik dalgalar üreten bir dalga kaynağı, periyodu 0,5 saniye olan dalgalar üretiyor.\n\nBuna göre, kaynak 2 dakikada kaç tam dalga üretir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 4",
+      "B) 8",
+      "C) 60",
+      "D) 120",
+      "E) 240"
+    ],
+    "cevap": "E) 240",
+    "aciklama": "Periyot (T), bir tam dalganın üretilmesi için geçen süredir. Soruda periyot T = 0,5 saniye olarak verilmiştir; yani kaynak her 0,5 saniyede 1 tam dalga üretmektedir (saniyede f = 1 / T = 1 / 0,5 = 2 tam dalga üretir). Öncelikle verilen 2 dakikalık süreyi saniyeye çevirelim: 2 dakika = 2 × 60 = 120 saniye. 120 saniyede üretilen toplam dalga sayısı n = t / T = 120 / 0,5 = 240 tam dalga olarak bulunur. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_027",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Dalgaların genel özellikleri ile ilgili olarak aşağıdaki ifadelerden hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Bir dalga kaynağının frekansı arttıkça periyodu da artar.",
+      "B) Ses dalgaları elektromanyetik dalgalardır.",
+      "C) Periyodik bir dalganın tepesi ile çukuru arasındaki düşey uzaklığa genlik denir.",
+      "D) Mekanik dalgalar ışık hızı ile yayılır.",
+      "E) Mikrodalgalar enine dalgalardır."
+    ],
+    "cevap": "E) Mikrodalgalar enine dalgalardır.",
+    "aciklama": "Seçenekleri tek tek inceleyelim:\nA) Bir kaynağın frekansı (f) ile periyodu (T) ters orantılıdır (T × f = 1). Bu yüzden frekans arttıkça periyot azalır, bu ifade yanlıştır.\nB) Ses dalgaları yayılmak için maddesel ortama ihtiyaç duyan mekanik (ve boyuna) dalgalardır, elektromanyetik dalga değildir.\nC) Genlik, dalganın denge konumu ile tepe veya çukuru arasındaki düşey uzaklıktır. Tepe ile çukur arasındaki düşey uzaklık genliğin 2 katına eşittir.\nD) Işık hızıyla yayılan dalgalar boşluktaki elektromanyetik dalgalardır; mekanik dalgalar ortama bağlı olarak ışık hızından çok daha küçük hızlarla yayılır.\nE) Mikrodalgalar elektromanyetik dalgalardır ve tüm elektromanyetik dalgalar enine dalga özelliğindedir. Bu ifade doğrudur. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_028",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Dalgalarla ilgili olarak,\nI. Titreşim doğrultularına göre enine ve boyuna olmak üzere ikiye ayrılırlar.\nII. Enerji taşıma yöntemlerine göre mekanik ve elektromanyetik olmak üzere ikiye ayrılırlar.\nIII. Bütün dalgaların yayılması için ortama ihtiyaç vardır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Dalgalar iki temel ölçüte göre sınıflandırılır:\n1) Titreşim doğrultusuna göre: Enine dalgalar (titreşim yayılma doğrultusuna dik) ve boyuna dalgalar (titreşim yayılma doğrultusuna paralel) olmak üzere ikiye ayrılır (I. yargı doğru).\n2) Enerji taşıma yöntemine (yayılma gereksinimine) göre: Mekanik dalgalar ve elektromanyetik dalgalar olmak üzere ikiye ayrılır (II. yargı doğru).\nMekanik dalgaların (ses, yay, su, deprem) yayılması için maddesel ortam gerekirken, elektromanyetik dalgalar (ışık, radyo dalgaları vb.) boşlukta da yayılabilir. Bu nedenle bütün dalgaların yayılması için ortama ihtiyaç yoktur (III. yargı yanlış). Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_08_bs_029",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Aynı ortamda üretilen aynı tür dalgalar için,\nI. Hız\nII. Periyot\nIII. Dalga boyu\nniceliklerinden hangileri kesinlikle aynıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Dalgaların temel büyüklüklerinin bağlı olduğu etkenler şöyledir:\n- Yayılma hızı (V): Yalnızca dalganın yayıldığı ortama (ve dalga türüne) bağlıdır. Aynı ortamda üretilen aynı tür dalgaların hızları kesinlikle aynıdır (I. yargı doğru).\n- Periyot (T) ve Frekans (f): Yalnızca dalgayı üreten kaynağa bağlıdır. Aynı ortamda farklı kaynaklar farklı periyotlarda dalga üretebilir; bu nedenle periyot kesinlikle aynı değildir (II. yargı yanlış).\n- Dalga boyu (λ): λ = V × T bağıntısı ile bulunur. Hız aynı olsa bile periyot değişebileceğinden dalga boyu kesinlikle aynı değildir (III. yargı yanlış).\nDoğru cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_08_bs_030",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Mekanik dalga ve dalga hareketi ile ilgili olarak,\nI. Titreşim hareketi ile oluşurlar.\nII. Enerjinin esnek ortamlarda aktarılmasıdır.\nIII. Dalga hareketinde ortam da dalga ile birlikte ilerler.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Dalga hareketi, bir kaynağın yaptığı titreşim hareketi sonucunda oluşur (I. yargı doğru). Mekanik dalgalar, esnek bir ortamdaki taneciklerin titreşimiyle enerjinin bir noktadan başka bir noktaya aktarılmasıdır (II. yargı doğru). Dalga hareketinde ilerleyen şey ortamın kendisi değil, enerjidir; ortamı oluşturan tanecikler dalga ile birlikte ilerlemez, yalnızca bulundukları denge konumu etrafında titreşir (III. yargı yanlış). Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_08_bs_031",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Bir kaynak tarafından üretilen dalgaların yayılma hızı V, dalga boyu λ, frekansı f'dir.\nBuna göre, dalganın hızı iki katına çıkarılırsa dalga boyu ve frekansı nasıl değişir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Dalga boyu: λ/2, Frekans: f",
+      "B) Dalga boyu: λ, Frekans: 2f",
+      "C) Dalga boyu: λ, Frekans: f/2",
+      "D) Dalga boyu: 2λ, Frekans: 2f",
+      "E) Dalga boyu: 2λ, Frekans: f"
+    ],
+    "cevap": "E) Dalga boyu: 2λ, Frekans: f",
+    "aciklama": "Dalgalarda frekans (f) yalnızca kaynağa bağlıdır. Soruda aynı kaynak kullanıldığı ve kaynağın çalışma şekli değiştirilmediği için dalganın hızı değişse bile frekansı f olarak sabit kalır.\nDalga hızı, dalga boyu ve frekans arasındaki temel bağıntı V = λ × f şeklindedir. Frekans (f) sabitken hız iki katına (2V) çıkarılırsa, eşitliğin korunması için dalga boyu da iki katına çıkarak 2λ olur. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_08_bs_032",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Dalga hareketinde art arda gelen aynı fazdaki iki nokta arasındaki yatay uzaklık aşağıdakilerden hangisi ile ifade edilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Genlik",
+      "B) Şiddet",
+      "C) Dalga boyu",
+      "D) Frekans",
+      "E) Periyot"
+    ],
+    "cevap": "C) Dalga boyu",
+    "aciklama": "Dalga hareketinde bir tam dalganın uzunluğuna dalga boyu (λ) denir. Ardışık iki dalga tepesi, ardışık iki dalga çukuru veya genel olarak art arda gelen aynı fazdaki (aynı hareket durumundaki) iki nokta arasındaki yatay uzaklık dalga boyu olarak tanımlanır.\n- Genlik: Denge konumundan maksimum uzaklıktır.\n- Periyot: Bir tam dalganın oluşma süresidir.\n- Frekans: Birim zamanda oluşan dalga sayısıdır.\nDoğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_08_bs_033",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Dalgalarla ilgili olarak aşağıdaki ifadelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Dalga hareketinde enerji taşınır.",
+      "B) Yay dalgası mekanik bir dalgadır.",
+      "C) Su dalgası hem enine hem boyuna dalgadır.",
+      "D) Ses dalgaları boyuna dalgalardır.",
+      "E) Dalga hareketinde ortam dalga ile birlikte ilerler."
+    ],
+    "cevap": "E) Dalga hareketinde ortam dalga ile birlikte ilerler.",
+    "aciklama": "Dalgalarla ilgili temel bilgileri inceleyelim:\n- A) Dalga hareketi madde taşımaz, enerji taşır (Doğru).\n- B) Yay dalgası yayılmak için esnek ortama ihtiyaç duyan mekanik bir dalgadır (Doğru).\n- C) Su dalgaları taneciklerin hem dikey hem yatay hareketi nedeniyle hem enine hem boyuna dalga özelliği gösterir (Doğru).\n- D) Ses dalgaları titreşim doğrultusu yayılma doğrultusuna paralel olan boyuna dalgalardır (Doğru).\n- E) Dalga hareketinde ortam dalga ile birlikte ilerlemez; tanecikler sadece denge konumu etrafında titreşir, ilerleyen yalnızca enerjidir (Yanlış).\nDoğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_08_bs_034",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Zeynep, Sude, Sena özdeş şişelere sırasıyla 2 bardak, 1 bardak, 3 bardak su dolduruyor.\n\nZeynep, Sude ve Sena şişelere, şişelerin üstünden üflediğine göre,\nI. Oluşan ses dalgalarının hızları eşittir.\nII. En tiz sesi Sena duymuştur.\nIII. Sude, en kalın sesi duymuştur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Ses dalgalarının yayılma hızı yalnızca ortamın özelliklerine bağlıdır. Üç şişeden çıkan sesler de aynı hava ortamında yayıldığı için hızları eşittir (I. yargı doğru). Şişelerin üstünden üflendiğinde şişenin içindeki su değil, suyun üstünde kalan hava sütunu titreşir. Şişedeki su miktarı arttıkça hava sütununun boyu kısalır; kısa hava sütunu daha hızlı titreşerek daha yüksek frekanslı (ince/tiz) ses üretir. En fazla su Sena'nın şişesinde (3 bardak) olduğu için en kısa hava sütunu ondadır ve en tiz sesi Sena duyar (II. yargı doğru). En az su Sude'nin şişesinde (1 bardak) olduğu için en uzun hava sütunu ondadır; dolayısıyla frekansı en küçük, yani en kalın (pes) sesi Sude duyar (III. yargı doğru)."
+  },
+  {
+    "id": "fiz_08_bs_035",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Ses kaynağından çıkan ses dalgaları katı bir yüzeye çarptığında ses dalgalarının bir kısmı yüzey tarafından soğrulur, bir kısmı iletilir, bir kısmı da yüzey tarafından yansıtılır.\n\nBuna göre, aşağıdakilerden hangisi sesin soğurulmasının sonucudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kar yağdığında ortamın daha sessiz olması",
+      "B) Yan odadan TV sesinin duyulması",
+      "C) Şimşek görüldükten sonra gök gürültüsünün duyulması",
+      "D) Boş odada sesin yankılanması",
+      "E) Hava sıcaklığının yükselmesi ile sesin daha hızlı iletilmesi"
+    ],
+    "cevap": "A) Kar yağdığında ortamın daha sessiz olması",
+    "aciklama": "Sesin soğurulması, ses dalgalarının çarptığı ortam tarafından yutularak enerjisinin ısı enerjisine dönüşmesi ve ses şiddetinin azalmasıdır. Kar taneleri arasındaki gözenekli ve yumuşak yapı ses dalgalarını güçlü biçimde soğurur; bu nedenle kar yağdığında çevre daha sessiz olur (A doğru). Yan odadan TV sesinin duyulması sesin katı duvar üzerinden iletilmesiyle, boş odada yankı oluşması sesin yansımasıyla, şimşekten sonra gök gürültüsünün duyulması ışığın sesten çok daha hızlı yayılmasıyla, sıcaklıkla ses hızının artması ise sesin yayılma hızının ortam sıcaklığına bağlı olmasıyla ilgilidir."
+  },
+  {
+    "id": "fiz_08_bs_036",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Harun, evlerinin bahçesinde sabahtan akşama kadar sürekli piyano çalarak kendi rekorunu kırmak istiyor.\n\nGün içinde hava sıcaklığı değiştiğine göre,\nI. Öğlen ve akşam oluşan ses dalgalarının hızı eşit büyüklüktedir.\nII. Piyanodan çıkan ses dalgalarının frekansları farklı olabilir.\nIII. Piyanodan çıkan ses dalgalarının şiddeti kaynaktan uzaklaştıkça azalır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Sesin bir ortamdaki yayılma hızı ortamın sıcaklığına bağlıdır; sıcaklık arttıkça ses daha hızlı yayılır. Gün içinde hava sıcaklığı değiştiği için öğlen ve akşam oluşan ses dalgalarının hızları eşit büyüklükte değildir (I. yargı yanlış). Piyanoda farklı tuşlara basıldığında farklı notalar, yani farklı frekanslarda sesler elde edilir (II. yargı doğru). Ses dalgaları kaynaktan uzaklaştıkça daha geniş bir alana yayılır ve genliği azaldığı için sesin şiddeti (gürlüğü) azalır (III. yargı doğru)."
+  },
+  {
+    "id": "fiz_08_bs_037",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Radyo dinlemeyi seven Melike, radyoda aradığı kanalı 102.5 MHz bandında buluyor. Kısık olan sesini de biraz açıyor.\n\nBu metinde geçen 102.5 bandı ve sesin biraz açılmasının fiziksel karşılığı sırasıyla (Kanal - Sesin açılması) nedir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Periyot - Dalga boyu",
+      "B) Şiddet - Frekans",
+      "C) Frekans - Dalga boyu",
+      "D) Dalga boyu - Şiddet",
+      "E) Frekans - Şiddet"
+    ],
+    "cevap": "E) Frekans - Şiddet",
+    "aciklama": "Radyo yayınlarında kullanılan MHz (megahertz) birimi, saniyedeki titreşim sayısını yani frekansı ifade eder (1 Hz = 1/s). Bu nedenle 102.5 MHz bandı kanalın frekansına karşılık gelir. Kısık olan sesin biraz açılması ise ses dalgasının genliğinin artırılması, yani sesin şiddetinin (gürlüğünün) artırılması demektir."
+  },
+  {
+    "id": "fiz_08_bs_038",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Aynı kalınlıktaki su, hava ve demir ortamlarından sesin geçme süresi sırasıyla t_S, t_H ve t_D'dir.\n\nBuna göre, t_S, t_H ve t_D arasındaki ilişki nasıldır?",
+    "gorsel": null,
+    "siklar": [
+      "A) t_H < t_D < t_S",
+      "B) t_D < t_H < t_S",
+      "C) t_D < t_S < t_H",
+      "D) t_S < t_D < t_H",
+      "E) t_S < t_H < t_D"
+    ],
+    "cevap": "C) t_D < t_S < t_H",
+    "aciklama": "Ses, maddesel ortamlarda taneciklerin titreşimini birbirine aktarmasıyla yayılır. Tanecikleri birbirine en yakın olan katılarda ses en hızlı, sıvılarda daha yavaş, tanecikleri en seyrek olan gazlarda ise en yavaş yayılır. Yani hızlar arasında demir > su > hava ilişkisi vardır. Aynı kalınlıktaki (d) ortamları geçme süresi t = d / v bağıntısıyla hızla ters orantılıdır. Sesin en hızlı ilerlediği demir ortamında geçme süresi en kısa (t_D), en yavaş ilerlediği hava ortamında ise geçme süresi en uzun (t_H) olur: t_D < t_S < t_H."
+  },
+  {
+    "id": "fiz_08_bs_039",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Ses dalgalarının hızı ortama, frekansı dalgayı üreten kaynağa bağlıdır. Dalga oluşturulduktan sonra frekansı değişmez. Ancak kaynaktan çıkan ses dalgasının şiddeti azalır. Evdeki çocukların giderek daha çok gürültü yapması üzerine önce anneleri sonra ise babaları biraz daha sessiz oynamalarını rica ediyor.\n\nAnne ve babanın oluşturduğu ses dalgaları için;\nI. Babanın sesi daha hızlı yayılır.\nII. Çocuklara ulaşan seslerin frekansları farklıdır.\nIII. Çocuklara ulaşan seslerin şiddetleri eşittir.\n\nyargılarından hangileri kesinlikle yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Ses dalgalarının yayılma hızı yalnızca içinde bulundukları ortama (sıcaklık, yoğunluk vb.) bağlıdır; kaynağına veya şiddetine bağlı değildir. Anne ve baba aynı evde, yani aynı hava ortamında konuştukları için seslerinin yayılma hızları eşittir. Bu nedenle I. yargı kesinlikle yanlıştır. Kaynaklar farklı olduğu için seslerin frekansları farklı olabilir (II kesin yanlış değildir). Seslerin başlangıç şiddetleri ve çocuklara olan mesafeleri bilinmediği için çocuklara ulaşan seslerin şiddetleri eşit olabilir de olmayabilir de (III kesin yanlış değildir). Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_040",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "24 Ocak saat 20.55'te Elazığ'ın Sivrice ilçesinde 6,8 büyüklüğünde deprem oldu. Deprem yakın illerde ve özellikle Malatya'nın Doğanyol ilçesinde de etkili oldu. Erdem babası Ümit'e bu olayla ilgili olarak,\n\nI. Deprem Sivrice'de ve Doğanyol'da aynı şiddetle mi hissedilmiştir?\nII. Deprem dalgaları her yöne doğru eşit hızla mı yayılır?\nIII. Depremin şiddeti ile büyüklüğü eşit midir?\n\nsorularını sorar.\n\nBuna göre, babası Erdem'in hangi sorularına hayır cevabını vermiş olmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "I. Depremin şiddeti; merkez üssüne uzaklığa, zeminin yapısına ve binaların dayanıklılığına göre değişir. Bu nedenle Sivrice ve Doğanyol'da aynı şiddetle hissedilmesi beklenmez (cevap: Hayır).\nII. Deprem dalgalarının hızı, geçtikleri yer kabuğu tabakalarının cinsine ve yoğunluğuna bağlıdır. Yer kabuğu her yönde aynı yapıda olmadığından dalgalar her yöne eşit hızla yayılmaz (cevap: Hayır).\nIII. Depremin büyüklüğü odak noktasında açığa çıkan enerjiyi ifade eden bir değerken, şiddeti depremin yeryüzünde ve yapılar üzerinde oluşturduğu hasar/etki düzeyidir; yani ikisi aynı şey değildir (cevap: Hayır).\nBabası üç soruya da hayır cevabını vermiş olmalıdır. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_041",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Depremle ilgili,\n\nI. Depremlerin oluşumunu, deprem ölçü aletlerini ve yöntemlerini, deprem dalgalarının yayılmasını ve depremle ilgili konuları inceleyen bilim dalına sismoloji denir.\nII. Depremle ilgili çalışan bilim insanlarına sismolog denir.\nIII. Depremin büyüklüğü, kırılan yüzeyin büyüklüğünü ve ortaya çıkan enerjinin düzeyini anlatan bir ölçüdür. Depremin büyüklüğü sismograf adı verilen bir aletle ölçülür.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Deprem dalgalarını, depremlerin oluşumunu ve deprem ölçüm yöntemlerini inceleyen bilim dalına sismoloji, bu alanda çalışan bilim insanlarına ise sismolog denir (I ve II doğru). Depremin büyüklüğü, fay hattında kırılan yüzeyin büyüklüğünü ve açığa çıkan enerjinin düzeyini gösteren bir ölçüdür ve sismograf adı verilen cihazla ölçülür (III doğru). Üç yargı da doğru olduğundan cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_042",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "1999 yılında ülkemizde merkezi Kocaeli'nin Gölcük ilçesi olan 7,4 büyüklüğünde bir deprem olmuştur. Deprem gece saat 03.02'de meydana gelmiş ve yaklaşık 1 dakika sürmüştür. Depremin etkisi 400 km uzaklıktaki illerde bile hissedilmiş, ülkemizin büyük bir bölümünde birkaç gün süren elektrik kesintilerine neden olmuştur.\n\nBu depremin yıkıcı etkisinin çok olmasının nedeni,\n\nI. Depremin büyüklüğü\nII. Depremin gerçekleştiği saat\nIII. Odak noktasının yeryüzüne uzaklığı\nIV. Merkez noktasından açığa çıkan enerji\nV. Depremin gerçekleşme süresi\n\ndurumlarından hangileri ile ilgili değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I",
+      "B) II",
+      "C) III",
+      "D) IV",
+      "E) V"
+    ],
+    "cevap": "B) II",
+    "aciklama": "Bir depremin fiziksel olarak yıkıcı etkisinin büyük olması; depremin büyüklüğüne (I), odak noktasının yeryüzüne olan yakınlığına yani sığ olup olmamasına (III), açığa çıkan enerjinin fazlalığına (IV) ve sarsıntının süresine (V) bağlıdır. Depremin gerçekleştiği saat (II) ise depremin fiziksel yıkıcı gücünü etkileyen bir neden değildir. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_043",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Ses dalgaları dersini dinleyen öğrenciler ders bittikten sonra konu ile ilgili aşağıdaki yorumları yapıyorlar.\n\nGökay: Aslanın sesinin frekansı o kadar büyük ki sesi 5 km uzaktan bile duyulabilir.\nHasancan: Sivrisinek vızıldamasında çıkan sesin frekansı, aslanın kükremesi ile oluşan sesin frekansından büyüktür.\nBerna: Aslanın sesinin şiddeti sivrisineğin sesinin şiddetinden büyük olduğu için uzaktan duyulur.\nKardelen: Aslanın sesi ile sivrisineğin sesi aynı ortamda aynı hız ile yayılır.\nEmre: Frekans sesin kalınlığı ve inceliği ile ilgilidir.\n\nBuna göre hangi öğrenci yanlış yorum yapmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Gökay",
+      "B) Hasancan",
+      "C) Berna",
+      "D) Kardelen",
+      "E) Emre"
+    ],
+    "cevap": "A) Gökay",
+    "aciklama": "Sesin uzağa ulaşabilmesi frekansıyla değil, şiddeti (genliği ve taşıdığı enerji) ile ilgilidir. Frekans sesin inceliğini veya kalınlığını belirler. Aslanın kükremesi düşük frekanslı (kalın) olmasına rağmen şiddeti çok büyük olduğu için kilometrelerce uzaktan duyulabilir. Gökay bu özelliği frekansa bağladığı için yanlış yorum yapmıştır. Diğer öğrencilerin ifadeleri doğrudur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_044",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Böbreklerindeki taştan dolayı ağrılar çeken Fatih Bey doktora gitmeye karar veriyor. Doktor Fatih Bey'i muayene ettikten sonra Fatih Bey'in bir müddet hastanede yatması gerektiğini ve tedavinin ses dalgası kullanılarak yapılacağını söylüyor.\n\nFatih Bey doktora tedavinin nasıl olacağını sorduğunda doktor,\n\nI. Yüksek hızlı ses dalgaları kullanacağız.\nII. Yüksek frekanslı ses dalgaları kullanacağız.\nIII. Düşük frekanslı ses dalgaları kullanacağız.\n\ncevaplarından hangilerini vermiş olmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Tıpta böbrek taşlarını kırmak için insan kulağının işitme sınırının (20.000 Hz) üzerindeki yüksek frekanslı ses dalgaları (ultrasonik dalgalar) kullanılır. Ses dalgalarının hızı ise dalga kaynağına değil yalnızca yayıldığı ortama bağlıdır, dolayısıyla yüksek hızlı ses dalgası üretmek söz konusu değildir. Bu nedenle doktorun yalnızca II. cevabı vermiş olması gerekir. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_045",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Olası bir depremi en az hasarla atlatmak için,\n\nI. Deprem olurken hemen televizyonu açıp depremin merkez üssünü öğrenmeliyiz.\nII. Ev içindeki eşyaları yere veya duvara sabitlemeliyiz.\nIII. Deprem esnasında cenin şeklini alıp güvenilir bir masanın altına saklanmalıyız.\n\nönlemlerinden hangileri almalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "Deprem anında televizyon açıp merkez üssünü öğrenmeye çalışmak can güvenliği açısından tehlikeli bir zaman kaybıdır (I yanlış). Deprem öncesinde dolap gibi devrilebilecek eşyaların duvara veya yere sabitlenmesi hasar ve yaralanmaları azaltır (II doğru). Deprem sırasında ise sağlam bir eşyanın altında veya yanında cenin pozisyonu alarak baş ve boynu korumak gerekir (III doğru). Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_046",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Ses dalgalarında gerçekleşen rezonans olayıyla ilgili olarak,\nI. Rezonansa giren ses dalgalarının frekansı artar.\nII. Rezonansa giren ses dalgalarının titreşim genliği maksimum seviyededir.\nIII. Rezonansa giren ses dalgalarının yayılma hızları artar.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Rezonans, bir cismin veya ortamın kendi doğal titreşim frekansına eşit frekansta bir ses dalgasıyla uyarılması sonucu titreşim genliğinin en büyük (maksimum) değere ulaşması olayıdır. Rezonans gerçekleştiğinde dalgaların frekansı değişmez (zaten frekansların eşit olması gerekir), bu nedenle I. yargı yanlıştır. Ses dalgalarının yayılma hızı yalnızca içinde bulundukları ortamın özelliklerine bağlıdır; rezonans hızı değiştirmez, bu nedenle III. yargı da yanlıştır. Yalnızca II. yargı doğrudur."
+  },
+  {
+    "id": "fiz_08_bs_047",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Ses dalgaları için,\nI. Frekansı azalırsa ses incelir.\nII. Boşlukta çok hızlı yayılır.\nIII. Kaynaktan uzaklaştıkça genliği azalır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "Ses dalgalarının frekansı sesin yüksekliğini (inceliğini veya kalınlığını) belirler; frekans azaldıkça ses kalınlaşır (pesleşir), arttıkça incelir (tizleşir). Bu nedenle I. yargı yanlıştır. Ses, mekanik bir dalga olduğu için yayılabilmesi için katı, sıvı veya gaz gibi maddesel bir ortama ihtiyaç duyar ve boşlukta yayılamaz; bu nedenle II. yargı yanlıştır. Ses dalgaları kaynaktan uzaklaştıkça taşıdığı enerji daha geniş bir alana yayılır ve ortam tarafından soğurulur, dolayısıyla titreşim genliği azalır (III. yargı doğrudur)."
+  },
+  {
+    "id": "fiz_08_bs_048",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Ses ve deprem dalgalarının ortak özellikleri olarak,\nI. Enerji taşımaları\nII. Enine dalga olmaları\nIII. Yayılma hızlarının ortama bağlı olması\nifadelerinden hangileri verilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "Tüm dalga çeşitleri bir kaynaktan aldıkları enerjiyi taşır; dolayısıyla hem ses hem de deprem dalgaları enerji taşır (I doğrudur). Ses dalgaları yalnızca boyuna dalgalardır; deprem dalgaları ise hem enine hem de boyuna dalga özelliği gösterir. Bu nedenle 'enine dalga olmaları' ortak bir özellik değildir (II yanlıştır). Hem ses hem de deprem dalgaları mekanik dalgalardır ve tüm dalgalarda olduğu gibi yayılma hızları yalnızca yayıldıkları ortamın özelliklerine bağlıdır (III doğrudur)."
+  },
+  {
+    "id": "fiz_08_bs_049",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Ses dalgaları günümüzdeki birçok cihazın çalışma prensibidir.\nBuna göre,\nI. Radar\nII. Sonar\nIII. Ultrason\ncihazlarının hangilerinin çalışmasında ses dalgaları kullanılır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Radar cihazları radyo dalgaları (elektromanyetik dalgalar) gönderip bunların yansımasını algılayarak çalışır; ses dalgası kullanmaz (I yanlıştır). Sonar cihazları su altında ses dalgalarının yansımasından yararlanarak derinlik ve cisim tespiti yapar (II doğrudur). Ultrason cihazları ise insan kulağının duyamayacağı kadar yüksek frekanslı ses dalgalarını (ultrasonik ses) kullanarak tıbbi görüntüleme sağlar (III doğrudur)."
+  },
+  {
+    "id": "fiz_08_bs_050",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Deprem dalgaları ile ilgili olarak,\nI. Depremin büyüklüğü Richter ölçeği ile ifade edilir.\nII. Merkez üstünden uzaklaştıkça depremin büyüklüğü azalır.\nIII. 5 büyüklüğündeki depremin şiddeti 4 büyüklüğündeki depremin şiddetinin 100 katıdır.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Depremin büyüklüğü, deprem sırasında açığa çıkan enerjiyi ifade eden bir ölçüdür ve Richter ölçeği ile belirtilir (I doğrudur). Merkez üssünden uzaklaştıkça azalan değer depremin büyüklüğü değil, yapılarda ve çevrede oluşturduğu etkiyi gösteren depremin şiddetidir; depremin büyüklüğü tek bir değerdir ve konuma göre değişmez (II yanlıştır). Depremin şiddeti Mercalli ölçeğiyle değerlendirilir ve 5 ile 4 büyüklükleri arasında 'şiddetin 100 katı olması' gibi bir ilişki yoktur (Richter ölçeğinde her 1 birimlik artış dalga genliğinin 10 katına çıkmasına karşılık gelir), bu nedenle III. ifade de yanlıştır."
+  },
+  {
+    "id": "fiz_08_bs_051",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Günümüzdeki bazı uygulamalar ses yalıtımı yapmak içindir.\nBuna göre,\nI. Evlerin duvarlarının beton yerine delikli tuğla ile örülmesi\nII. Otoyolların şehir içinden geçen kısımlarının yanlarına paneller yerleştirilmesi\nIII. Radyo yayın odalarının duvarlarının süngerle kaplanması\nişlemlerinden hangilerinde ses yalıtımı amaçlanmış olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Ses yalıtımı, ses dalgalarının bir ortamdan başka bir ortama geçmesini engellemek veya azaltmak için yapılır. Delikli tuğlaların içindeki hava boşlukları ses dalgalarının iletimini azaltarak duvarlarda yalıtım sağlar (I doğrudur). Otoyol kenarlarına konulan ses panelleri araç gürültüsünü yansıtarak ve soğurarak şehir içine ses geçişini azaltır (II doğrudur). Gözenekli ve yumuşak yapıdaki süngerler ses enerjisini soğurduğu için yayın odalarında hem yankıyı azaltmak hem de dışarıyla ses yalıtımı sağlamak amacıyla kullanılır (III doğrudur)."
+  },
+  {
+    "id": "fiz_08_bs_052",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıdaki dalgalardan hangisi hem enine dalga özelliği hem de boyuna dalga özelliği gösterebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) X ışınları",
+      "B) γ ışınları",
+      "C) Ses dalgası",
+      "D) Yay dalgaları",
+      "E) Görünür ışık"
+    ],
+    "cevap": "D) Yay dalgaları",
+    "aciklama": "Dalgalar, ortam taneciklerinin titreşim doğrultusu ile dalganın ilerleme doğrultusu arasındaki ilişkiye göre enine ve boyuna dalgalar olarak sınıflandırılır. Enine dalgalarda titreşim ve ilerleme doğrultuları birbirine dik, boyuna dalgalarda ise birbirine paraleldir. X ışınları, gama (γ) ışınları ve görünür ışık birer elektromanyetik dalgadır ve elektromanyetik dalgalar yalnızca enine dalga özelliği gösterir. Ses dalgaları ise yalnızca boyuna dalga özelliği gösterir. Yay dalgaları ise oluşturulma biçimine göre (örneğin bir sarmal yayı ileri-geri çekip bırakarak boyuna, yukarı-aşağı sallayarak enine) hem enine hem de boyuna dalga özelliği gösterebilir. Bu nedenle doğru cevap D seçeneğidir."
+  }
+]

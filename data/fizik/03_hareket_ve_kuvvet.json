@@ -1,0 +1,359 @@
+[
+  {
+    "id": "fiz_03_bs_001",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "Orta",
+    "soru": "İki cismin birbirine dokunmadan etkileşmesine temas gerektirmeyen kuvvet ya da alan kuvveti denir.\nBuna göre,\nI. Mars gezegeninin çevresinde Deimos uydusunun dolanması,\nII. Yün kazağa plastik bir tarağı sürtüp sonra küçük kağıt parçalarına yaklaştırınca onları çekmesi,\nIII. Kuvvetli rüzgârın ağaçları devirmesi\nolaylarının hangilerinde alan kuvveti etkilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Fizikte kuvvetler, temas gerektiren ve temas gerektirmeyen (alan) kuvvetler olarak ikiye ayrılır. Cisimler birbirine dokunmadan etki eden kütle çekim kuvveti, elektriksel kuvvet ve manyetik kuvvet birer alan kuvvetidir.\nI. Mars ile uydusu Deimos arasındaki etkileşim kütle çekim kuvvetidir; dokunma olmadan gerçekleştiği için alan kuvvetidir.\nII. Yün kazağa sürtülen plastik tarak elektriklenir ve küçük kağıt parçalarını dokunmadan elektriksel kuvvetle çeker; bu da alan kuvvetidir.\nIII. Rüzgârın ağaçları devirmesi, hava moleküllerinin ağaca doğrudan temas ederek itmesiyle gerçekleşir; bu nedenle temas gerektiren kuvvettir.\nDolayısıyla I ve II. olaylarda alan kuvveti etkilidir. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_03_bs_002",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "Orta",
+    "soru": "Doğadaki temel kuvvetlerle ilgili olarak aşağıdaki bilgiler verilmiştir:\nI. Proton ve nötronu bir arada tutan kuvvettir.\nII. Kararsız ışımalardan sorumlu kuvvettir.\nIII. Orantılı olarak bakıldığında büyüklük olarak doğadaki kuvvetlerin en küçüğüdür.\nBuna göre I, II ve III'te verilen bilgiler aşağıdakilerden hangisine aittir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I: Güçlü nükleer kuvvet, II: Zayıf nükleer kuvvet, III: Kütle çekim kuvveti",
+      "B) I: Güçlü nükleer kuvvet, II: Zayıf nükleer kuvvet, III: Elektromanyetik kuvvet",
+      "C) I: Zayıf nükleer kuvvet, II: Güçlü nükleer kuvvet, III: Kütle çekim kuvveti",
+      "D) I: Zayıf nükleer kuvvet, II: Elektromanyetik kuvvet, III: Güçlü nükleer kuvvet",
+      "E) I: Elektromanyetik kuvvet, II: Kütle çekim kuvveti, III: Zayıf nükleer kuvvet"
+    ],
+    "cevap": "A) I: Güçlü nükleer kuvvet, II: Zayıf nükleer kuvvet, III: Kütle çekim kuvveti",
+    "aciklama": "Doğada dört temel kuvvet vardır: güçlü nükleer kuvvet, elektromanyetik kuvvet, zayıf nükleer kuvvet ve kütle çekim kuvveti.\n- I. Atom çekirdeğindeki proton ve nötronları bir arada tutan kuvvet güçlü nükleer kuvvettir (aynı zamanda dört temel kuvvetin en şiddetlisidir).\n- II. Çekirdekteki kararsız yapılardan ve radyoaktif ışımalardan sorumlu olan kuvvet zayıf nükleer kuvvettir.\n- III. Orantılı olarak bakıldığında büyüklük bakımından doğadaki temel kuvvetlerin en küçüğü kütle çekim kuvvetidir.\nBu eşleştirmeye göre doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_03_bs_003",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "Orta",
+    "soru": "Kerem odasındaki dolabın yerini değiştirmek istemiş fakat dolabı tüm gücüyle itmesine rağmen dolap hareket etmemiştir. Bu sırada kendisi bir miktar geriye doğru hareket etmiştir.\nBuna göre bu olayda,\nI. Kerem dolaba temas gerektiren kuvvet uygulamıştır.\nII. Dolap Kerem'e temas gerektirmeyen kuvvet uygulamıştır.\nIII. Dolaba etki eden net kuvvet sıfırdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve III",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) I ve III",
+    "aciklama": "Etki-tepki ve kuvvet türlerini inceleyelim:\n- I. Kerem dolabı elleriyle iterek doğrudan dokunduğu için uyguladığı kuvvet temas gerektiren bir kuvvettir (Doğru).\n- II. Etki-tepki ilkesine göre dolap da Kerem'e aynı temas yüzeyinden zıt yönde bir tepki kuvveti uygular; bu kuvvet de temas gerektiren kuvvettir, temas gerektirmeyen kuvvet değildir (Yanlış).\n- III. Dolap itilmesine rağmen hareket etmeyip durmaya devam ettiği için dengededir; dengedeki bir cisme etki eden net kuvvet sıfırdır (Doğru).\nBuna göre I ve III numaralı yargılar doğrudur. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_03_bs_004",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "Orta",
+    "soru": "Kuvvet için verilen ifadelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Bir cismin harekete geçmesi için mutlaka bir kuvvet gereklidir.",
+      "B) Cisme uygulanan kuvvet mutlaka cisme temas etmelidir.",
+      "C) Kuvvet, itme şeklinde olabileceği gibi çekme şeklinde de olabilir.",
+      "D) Bir cismin hareketine zıt yönde uygulanan net kuvvet cismi yavaşlatır.",
+      "E) Bir cisme etkiyen net kuvvetin, cisme kazandırdığı ivmeye oranı sabittir."
+    ],
+    "cevap": "B) Cisme uygulanan kuvvet mutlaka cisme temas etmelidir.",
+    "aciklama": "Kuvvetin temel özelliklerini tek tek inceleyelim:\n- A) Eylemsizlik ilkesi gereği durgun bir cismin harekete geçebilmesi için cisme net bir kuvvet etki etmesi gerekir (Doğru).\n- B) Kuvvetin cisme etki etmesi için mutlaka temas etmesi gerekmez; kütle çekim, elektriksel ve manyetik kuvvetler gibi alan kuvvetleri temas olmadan da etki eder (Yanlış).\n- C) Kuvvet, cisimleri itme veya çekme etkisi gösterebilir (Doğru).\n- D) Hareket halindeki bir cisme hareket yönüne zıt yönde net kuvvet uygulanırsa cisim yavaşlar (Doğru).\n- E) Newton'ın ikinci yasasına (F = m × a) göre bir cisme etkiyen net kuvvetin ivmeye oranı cismin kütlesini verir ve kütle sabit olduğu için bu oran sabittir (Doğru).\nYanlış olan ifade B şıkkındadır."
+  },
+  {
+    "id": "fiz_03_bs_005",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "Orta",
+    "soru": "Kemal, laboratuvarda yaptığı bir deneyde aynı cisme eşit büyüklükte ve yatay bir kuvveti, farklı yüzeyler kullanarak uyguluyor. Her bir yüzey için farklı büyüklüklerde ivme hesaplıyor.\n\nKemal'in bulduğu ivme değerlerinin birbirinden farklı olmasının nedeni,\nI. Havanın sürtünme kuvveti,\nII. Yüzeylerin cisme uyguladığı sürtünme kuvveti,\nIII. Yüzeylerin cisme uyguladığı normal kuvveti\nbüyüklüklerinden hangileri olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Newton'un 2. Yasasına göre bir cismin ivmesi, üzerine etki eden net kuvvet ile doğru orantılıdır (F_net = m · a). Kemal aynı cisme eşit büyüklükte yatay kuvvet uyguladığına göre ivmenin farklı çıkması, yatay doğrultudaki net kuvvetin değiştiğini gösterir. Yüzeyin cisme uyguladığı sürtünme kuvveti (II) ve ortamda varsa havanın sürtünme kuvveti (I) uygulanan kuvvete zıt yönde etki ederek net kuvveti azaltır; bu yüzden ivmeyi değiştirebilir. Yüzeyin cisme uyguladığı normal kuvveti (III) ise yatay düzlemde düşey yöndedir ve aynı cisim için cismin ağırlığına (m · g) eşit olduğundan farklı yüzeylerde değişmez; doğrudan yatay ivmeyi de belirlemez. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_03_bs_006",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "Orta",
+    "soru": "Dünya'nın yer çekimi ivmesi şimdiki değerinden daha fazla olsaydı,\nI. Cisimlere etki eden sürtünme kuvveti,\nII. Yer'in tepki kuvveti,\nIII. Cisimler ile yer arasındaki sürtünme katsayısı\nbüyüklüklerinden hangileri artabilirdi?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Bir cismin ağırlığı G = m · g formülüyle bulunur. Dünya'nın yer çekimi ivmesi (g) şimdiki değerinden daha fazla olsaydı, aynı kütleye sahip cisimlerin ağırlığı artardı. Yatay zeminde duran cisimlere yerin uyguladığı tepki kuvveti (N) cismin ağırlığına eşit olduğu için yerin tepki kuvveti de artardı (II). Sürtünme kuvveti f_s = k · N (veya statik sürtünmede uygulanan kuvvete eşit olup en fazla k · N) şeklinde tepki kuvvetine bağlı olduğundan, cisimlere etki eden sürtünme kuvveti de artabilirdi (I). Sürtünme katsayısı (k) ise yalnızca temas eden yüzeylerin cinsine bağlıdır, yer çekimi ivmesine bağlı olmadığı için değişmez (III). Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_03_bs_007",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "Orta",
+    "soru": "Yatay ve sürtünmeli bir yolda bütün özellikleri aynı, yalnızca tekerlek kalınlıkları farklı motorlarından kaynaklanan itme kuvvetleri eşit iki araç eşit ivme ile hızlanmaktadır.\n\nTekerlek kalınlıkları farklı olmasına rağmen araçların eşit ivme ile hızlanmaları, aşağıdakilerden hangisinin bir göstergesidir?\n(Hava direnci önemsizdir.)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yüzeyin tepki kuvvetlerinin eşit olmasının",
+      "B) Newton'un I. Yasasının",
+      "C) İvme ile net kuvvetin aynı yönde olduğunun",
+      "D) Sürtünme kuvvetinin tekerlek ile yol arasında olduğunun",
+      "E) Sürtünme kuvvetinin yüzey alanına bağlı olmadığının"
+    ],
+    "cevap": "E) Sürtünme kuvvetinin yüzey alanına bağlı olmadığının",
+    "aciklama": "Sürtünmeli yatay bir yolda hareket eden araçlara motorun itme kuvvetine zıt yönde sürtünme kuvveti etki eder (F_net = F_itme - f_s = m · a). İki aracın kütleleri ve diğer tüm özellikleri aynı, itme kuvvetleri eşit ve ivmeleri de eşit olduğuna göre araçlara etki eden sürtünme kuvvetleri de eşittir. Araçların yalnızca tekerlek kalınlıkları (yani yere temas eden yüzey alanları) farklı olmasına rağmen sürtünme kuvvetlerinin eşit olması, sürtünme kuvvetinin temas eden yüzey alanına bağlı olmadığını gösterir. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_03_bs_008",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "Orta",
+    "soru": "Mehmet, laboratuvarda yaptığı bir deneyde, yatay düzlemdeki büyük bir silgiye yatay kuvvet uygulamasına rağmen silginin hareket etmediğini gözlemliyor.\n\nBunun temel nedeni olarak aşağıdakilerden hangisi gösterilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Havanın sürtünme kuvveti",
+      "B) Cismin çok ağır olması",
+      "C) Zeminin uyguladığı normal kuvvet",
+      "D) Statik sürtünme kuvveti",
+      "E) Kinetik sürtünme kuvveti"
+    ],
+    "cevap": "D) Statik sürtünme kuvveti",
+    "aciklama": "Duran bir cisme yatay bir kuvvet uygulandığında, cisim ile yüzey arasında cismin harekete geçmesini engelleyen bir kuvvet oluşur; buna statik sürtünme kuvveti denir. Uygulanan yatay kuvvet, statik sürtünme kuvvetinin alabileceği en büyük değerden küçük veya ona eşit olduğu sürece statik sürtünme kuvveti uygulanan kuvveti dengeler, net kuvvet sıfır olur ve silgi hareket etmez. Kinetik sürtünme kuvveti ise yalnızca hareket hâlindeki cisimlere etki eder. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_03_bs_009",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "Orta",
+    "soru": "Dünya üzerinde durmakta olan 10 kg kütleli bir cisme yüzeyin uyguladığı tepki kuvveti yaklaşık 100 N iken, Ay üzerinde aynı yüzey yaklaşık 16 N'luk bir kuvvet uyguluyor.\n\nBu durum aşağıdakilerden hangisi ile açıklanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Ay'da sürtünmenin az olması",
+      "B) Dünya'nın hacim olarak büyük olması",
+      "C) Dünya'nın yarıçapının büyük olması",
+      "D) Ay'ın çekim ivmesinin küçük olması",
+      "E) Ay'ın kütlesinin küçük olması"
+    ],
+    "cevap": "D) Ay'ın çekim ivmesinin küçük olması",
+    "aciklama": "Yatay yüzeyde duran bir cisme yüzeyin uyguladığı tepki kuvveti (N), cismin ağırlığına (G = m · g) eşittir. Cismin kütlesi (m = 10 kg) her yerde aynıdır; ancak ağırlık, bulunduğu gök cisminin çekim ivmesine (g) bağlıdır. Dünya'da çekim ivmesi yaklaşık 10 m/s² olduğu için tepki kuvveti 10 × 10 = 100 N olurken, Ay'ın çekim ivmesi yaklaşık 1,6 m/s² olduğundan tepki kuvveti 10 × 1,6 = 16 N olur. Dolayısıyla tepki kuvvetinin Ay'da daha küçük olması, Ay'ın çekim ivmesinin küçük olmasıyla açıklanır. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_03_bs_010",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "Kolay",
+    "soru": "Cisimlerin zaman içerisinde bulundukları yerleri değiştirmeleri hareket olarak tanımlanabilir. İlerleyen cisimler öteleme, kütle merkezinin yeri değişmemek şartıyla sabit bir eksen etrafında dolanan cisimler dönme, iki nokta arasında gidip gelme hareketi yapan cisimler titreşim hareketi yapar.\n\nBuna göre,\nI. Bir duraktan ötekine giden metro,\nII. Kendi etrafında dönen buz patencisi,\nIII. Çalınan sazın teli\nyukarıdakilerden hangileri öteleme hareketine örnektir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Öteleme hareketi, bir cismin kütle merkezinin bir yerden başka bir yere ilerlemesidir. I. öncüldeki metro bir duraktan diğerine ilerlediği için öteleme hareketi yapar. II. öncüldeki buz patencisi yer değiştirmeden kendi ekseni etrafında döndüğü için dönme hareketi yapar. III. öncüldeki sazın teli iki nokta arasında gidip geldiği için titreşim hareketi yapar. Bu nedenle yalnızca I öteleme hareketine örnektir."
+  },
+  {
+    "id": "fiz_03_bs_011",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "Kolay",
+    "soru": "Fizik öğretmeni dersinde hareket çeşitlerini anlattıktan sonra öğrencilerden etraflarında gördüğü cisimlerin hareketlerini söylemesini istemiştir.\n\nBunun üzerine öğrencilerden;\nAhmet: Vantilatörün pervanesi dönme hareketi yapar.\nRana: Salıncakta sallanan çocuk titreşim hareketi yapar.\nKerem: Kayak yapan sporcu öteleme hareketi yapar.\nörneklerini vermiştir.\n\nHangi öğrencilerin verdiği örnekler doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız Ahmet",
+      "B) Ahmet ve Rana",
+      "C) Rana ve Kerem",
+      "D) Ahmet ve Kerem",
+      "E) Ahmet, Rana ve Kerem"
+    ],
+    "cevap": "E) Ahmet, Rana ve Kerem",
+    "aciklama": "Vantilatörün pervanesi sabit bir eksen etrafında döndüğü için dönme hareketi yapar (Ahmet doğru). Salıncakta sallanan çocuk iki nokta arasında düzenli olarak gidip geldiği için titreşim (salınım) hareketi yapar (Rana doğru). Kayak yapan sporcu bulunduğu yerden başka bir yere doğru ilerlediği için öteleme hareketi yapar (Kerem doğru). Dolayısıyla üç öğrencinin verdiği örnek de doğrudur."
+  },
+  {
+    "id": "fiz_03_bs_012",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "Kolay",
+    "soru": "Çınar, sabah okula gitmek için evden çıktığında her gün gittiği yolda çalışma olduğundan dolayı yolun kapalı olduğunu fark ediyor. Çınar daha uzun olan diğer yolu kullanarak aynı sürede okuluna ulaşıyor.\n\nBuna göre, Çınar'ın,\nI. Yer değiştirmesi\nII. Ortalama sürati\nIII. Ortalama hızı\nniceliklerinden hangileri her zaman kullandığı yola göre değişmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Yer değiştirme, hareketlinin ilk konumu ile son konumu arasındaki en kısa yönlü uzaklıktır. Çınar yine evden çıkıp okula ulaştığı için başlangıç ve bitiş noktaları aynıdır; yani yer değiştirmesi değişmez. Ortalama hız = Yer değiştirme / Zaman olduğundan ve hem yer değiştirme hem de süre aynı kaldığından ortalama hız da değişmez. Ortalama sürat = Alınan yol / Zaman formülüyle bulunur. Çınar daha uzun bir yol kullandığı için alınan yol artmış, süre ise aynı kalmıştır; bu nedenle ortalama sürati artarak değişmiştir."
+  },
+  {
+    "id": "fiz_03_bs_013",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "Kolay",
+    "soru": "Bir alışveriş merkezine giden Didem giriş katından asansöre biniyor ve en üst kat olan 3. katın düğmesine basıyor. Fakat asansör daha önceden -2. katın düğmesine basıldığı için önce -2. kata inip daha sonra 3. kata çıkıyor.\n\nHer katın yüksekliği 3 metre ve beton kalınlıkları ihmal edildiğine göre Didem'in asansörle hareketi sırasında yer değiştirmesi ve aldığı yol kaç metredir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yer değiştirme: 12, Aldığı yol: 18",
+      "B) Yer değiştirme: 9, Aldığı yol: 18",
+      "C) Yer değiştirme: 12, Aldığı yol: 21",
+      "D) Yer değiştirme: 9, Aldığı yol: 21",
+      "E) Yer değiştirme: 15, Aldığı yol: 24"
+    ],
+    "cevap": "D) Yer değiştirme: 9, Aldığı yol: 21",
+    "aciklama": "Giriş katını 0. kat kabul edelim. Alınan yol, hareket boyunca kat edilen toplam mesafedir: Didem önce 0. kattan -2. kata 2 kat iner (2 × 3 = 6 m), ardından -2. kattan 3. kata 5 kat çıkar (5 × 3 = 15 m). Toplam aldığı yol 6 + 15 = 21 metredir. Yer değiştirme ise sadece ilk konum (0. kat) ile son konum (3. kat) arasındaki en kısa mesafedir: 3 kat × 3 m = 9 metredir."
+  },
+  {
+    "id": "fiz_03_bs_014",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "Kolay",
+    "soru": "Bir helikopter A kentinden B kentine doğru hareket etmektedir.\n\nHelikopterin hareketi süresince,\nI. Titreşim,\nII. Dönme,\nIII. Öteleme\nhareket çeşitlerinden hangileri gözlemlenir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "Helikopter A kentinden B kentine doğru yer değiştirerek ilerlediği için öteleme hareketi yapar (III). Aynı zamanda helikopterin pervaneleri sabit bir eksen etrafında sürekli döndüğü için dönme hareketi gözlemlenir (II). Bu harekette temel olarak titreşim hareketi söz konusu değildir. Dolayısıyla II ve III gözlemlenir."
+  },
+  {
+    "id": "fiz_03_bs_015",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "Kolay",
+    "soru": "Bir araç sabit süratle hareket hâlindeyken ibresi 72 km/h'i göstermektedir.\n\nBuna göre,\nI. Araç bu süratle 1 saat yoluna devam ederse 72 km yer değiştirir.\nII. Aracın sürati 20 m/s'dir.\nIII. Araç yarım saatte 36 km yol alır.\n\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "Aracın göstergesindeki (ibresindeki) değer hızı değil, sürati ifade eder. Sürat = Alınan Yol / Zaman formülüyle hesaplanır.\n\n• I. Yargı (Kesin Değil): Araç 72 km/h süratle 1 saatte 72 km yol alır; ancak yol doğrusal olmayıp virajlı veya dairesel olabilir. Yer değiştirme, başlangıç ile bitiş noktaları arasındaki en kısa uzaklık olduğundan 72 km'den küçük çıkabilir.\n• II. Yargı (Doğru): 1 km = 1000 m ve 1 saat = 3600 s olduğundan birim dönüşümü yapıldığında 72 km/h = (72 × 1000 m) / 3600 s = 20 m/s bulunur.\n• III. Yargı (Doğru): Sabit süratle hareket eden aracın yarım saatte (0,5 saat) alacağı yol: Yol = Sürat × Zaman = 72 km/h × 0,5 h = 36 km'dir.\n\nBu nedenle II ve III kesinlikle doğrudur."
+  },
+  {
+    "id": "fiz_03_bs_016",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Şehirler arası bir yolda hareket halinde olan iki farklı otomobilin gösterge panellerindeki göstergeler 80 km/h değerini göstermektedir. Arabalar zıt yönde gidiyor olup göstergelerin ikisi de doğru çalıştığına göre,\nI. İki otomobilin de sürati aynıdır.\nII. İki otomobilin de hızı aynıdır.\nIII. Otomobiller birbirine yaklaşmaktadır.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Otomobillerin hız göstergeleri aslında anlık sürati ölçer. İki göstergede de 80 km/h yazdığına göre iki aracın da sürati 80 km/h'dir ve aynıdır (I doğru). Hız ise yönlü (vektörel) bir büyüklüktür; araçlar zıt yönlerde gittiği için hızları eşit değildir (II yanlış). Araçların başlangıç konumları bilinmediğinden birbirlerine yaklaşıyor da olabilirler, uzaklaşıyor da olabilirler; bu nedenle III kesin değildir."
+  },
+  {
+    "id": "fiz_03_bs_017",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir sporcu, koşu parkurunda bulunduğu noktadan önce kuzeye 60 m, sonra batıya doğru 100 m, sonra da güneye doğru 90 m en son da doğuya 60 m gidiyor. Bu sporcu hareketini 50 saniyede tamamladığına göre, sporcunun hızının büyüklüğü kaç m/s dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "A) 1",
+    "aciklama": "Hızın büyüklüğü, toplam yer değiştirme büyüklüğünün geçen süreye bölünmesiyle bulunur. Önce yönlere göre net yer değiştirmeyi hesaplayalım: Kuzey-güney doğrultusunda 60 m kuzeye ve 90 m güneye gidildiğinden net yer değiştirme 30 m güneydir. Doğu-batı doğrultusunda 100 m batıya ve 60 m doğuya gidildiğinden net yer değiştirme 40 m batıdır. Güney ve batı birbirine dik olduğu için Pisagor bağıntısından toplam yer değiştirme √(30² + 40²) = 50 m olur. Hareket 50 saniye sürdüğüne göre hızın büyüklüğü 50 m / 50 s = 1 m/s bulunur."
+  },
+  {
+    "id": "fiz_03_bs_018",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Doğrusal bir yolda hareket eden otomobilin hareketi sırasında otomobile dışardan bakıldığında,\nI. Direksiyon sadece dönme hareketi yapar.\nII. Tekerler dönme ve öteleme hareketi yapar.\nIII. Otomobilin şoförü sadece öteleme hareketi yapar.\nifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "Doğrusal bir yolda ilerleyen otomobilin tüm parçaları otomobille birlikte ileri doğru yer değiştirir, yani öteleme hareketi yapar. Bu nedenle dışarıdan bakan bir gözlemciye göre direksiyon sadece dönme hareketi yapmaz (I yanlış). Tekerlekler ise kendi ekseni etrafında dönerken aynı zamanda ileri doğru ilerlediği için hem dönme hem de öteleme hareketi yapar (II doğru). Şoför de doğrusal yolda otomobille birlikte aynı doğrultuda hareket ettiği için yalnızca öteleme hareketi yapar (III doğru)."
+  },
+  {
+    "id": "fiz_03_bs_019",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "I. Hareketli otobüs içindeki bir kutunun hareketinin otobüs içindeki ve dışındaki gözlemcilere göre farklı tanımlanması\nII. Dünya üzerindeki gözlemci ve uzaydaki astronota göre Dünya'nın hareketinin farklı tanımlanması\nIII. Durgun bir gözlemci ile yürümekte olan gözlemciye göre durgun bir aracın hareketinin farklı tanımlanması\nYukarıdaki yargılardan hangileri göreceli (bağıl) harekete örnektir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Bir cismin hareketinin farklı gözlem çerçevelerindeki gözlemcilere göre farklı algılanmasına göreceli (bağıl) hareket denir. Otobüs içindeki kutu otobüs yolcusuna göre durgun, dışarıdaki kişiye göre hareketlidir (I doğru). Dünya üzerindeki gözlemci Dünya'yı durgun hissederken uzaydaki astronot Dünya'yı hareketli görür (II doğru). Durgun bir araç, duran kişiye göre hareketsiz görünürken yürüyen kişiye göre hareket ediyor gibi algılanır (III doğru)."
+  },
+  {
+    "id": "fiz_03_bs_020",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "Zor",
+    "soru": "Yaya geçidine 10 m/s hızla yaklaşan araçtaki Semih frene basınca 2 saniyede sabit ivmeyle yavaşlatarak aracı durduruyor. Aracın toplam kütlesi 1000 kg ise aracı durduran kuvvet kaç KiloNewton'dur?",
+    "gorsel": null,
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cevap": "5",
+    "aciklama": "Aracın ilk hızı 10 m/s, durduğu için son hızı 0 m/s ve durma süresi 2 saniyedir. Sabit ivmeli harekette ivmenin büyüklüğü, hız değişiminin zamana bölünmesiyle bulunur: a = (10 - 0) / 2 = 5 m/s². Newton'un İkinci Yasası'na göre cisme etki eden net kuvvet F = m × a bağıntısıyla hesaplanır. Buradan F = 1000 kg × 5 m/s² = 5000 N bulunur. 1 KiloNewton (kN) = 1000 Newton (N) olduğu için 5000 N = 5 kN olur. Doğru cevap 5'tir."
+  },
+  {
+    "id": "fiz_03_bs_021",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "3. Hareket ve Kuvvet",
+    "seviye": "Zor",
+    "soru": "Otomobillerde bulunan;\nI. gaz pedalı,\nII. fren pedalı,\nIII. direksiyon\naygıtlarından hangilerinin yardımıyla otomobil ivmelendirilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "İvme, birim zamandaki hız değişimidir (a = Δv / Δt). Hız vektörel bir büyüklük olduğu için hem büyüklüğü (sürati) hem de yönü vardır; bu nedenle hızın büyüklüğünün veya yönünün değişmesi ivme oluşturur.\n\nI. Gaz pedalı otomobilin süratini artırarak hızlanma ivmesi kazandırır.\nII. Fren pedalı otomobilin süratini azaltarak yavaşlama ivmesi kazandırır.\nIII. Direksiyon otomobilin hareket yönünü değiştirir; sürat sabit kalsa bile hız vektörünün yönü değiştiği için otomobil ivmelenir.\n\nDolayısıyla üç aygıtın yardımıyla da otomobil ivmelendirilebilir. Doğru cevap E şıkkıdır."
+  }
+]

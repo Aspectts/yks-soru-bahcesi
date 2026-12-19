@@ -1,0 +1,325 @@
+[
+  {
+    "id": "fiz_07_bs_001",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "I. Araç lastiklerinin kalın yapılması\nII. Dağcıların karda rahat yürümeleri için ayaklarına leken giymeleri\nIII. Futbolcu kramponlarının altına vida takılması\n\nYukarıda verilen durumların hangilerinde basıncın azaltılması hedeflenmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) II ve III",
+      "C) I ve III",
+      "D) I ve II",
+      "E) Yalnız II"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Katı basıncı, yüzeye dik etki eden kuvvetin (ağırlığın) yüzey alanına bölünmesiyle bulunur (P = F / S). Kuvvet sabitken temas yüzey alanı büyürse basınç azalır, yüzey alanı küçülürse basınç artar.\n\n• I. Araç lastiklerinin kalın yapılması, tekerleğin yere temas eden yüzey alanını artırarak basıncı azaltmayı hedefler.\n• II. Dağcıların ayaklarına leken (kar ayakkabısı) giymesi, karla temas eden yüzey alanını genişleterek basıncı azaltır ve kara batmayı önler.\n• III. Futbolcu kramponlarının altına vida takılması ise temas yüzey alanını küçülterek basıncı artırır ve oyuncunun zemine daha iyi tutunmasını sağlar.\n\nDolayısıyla I ve II. durumlarda basıncın azaltılması hedeflenmiştir. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_002",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Ders çalışmakta olan Oğuz masasında durmakta olan kum saatini ters çeviriyor ve kum dolu olan kısmı üst tarafa getiriyor.\n\nBuna göre üst taraftan alt tarafa kum aktığı süre içinde masaya yapılan basınç ve basınç kuvveti nasıl değişir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Basınç: Artar, Basınç Kuvveti: Artar",
+      "B) Basınç: Artar, Basınç Kuvveti: Değişmez",
+      "C) Basınç: Değişmez, Basınç Kuvveti: Artar",
+      "D) Basınç: Değişmez, Basınç Kuvveti: Değişmez",
+      "E) Basınç: Artar, Basınç Kuvveti: Azalır"
+    ],
+    "cevap": "D) Basınç: Değişmez, Basınç Kuvveti: Değişmez",
+    "aciklama": "Katı bir cismin yatay zemine uyguladığı basınç kuvveti, cismin toplam ağırlığına eşittir (F = G). Kum saatinin üst kısmından alt kısmına kum aktığı süre boyunca kum saatinin toplam ağırlığı değişmediği için masaya uyguladığı basınç kuvveti değişmez.\n\nKatı basıncı ise P = G / S formülü ile hesaplanır. Kum saatinin toplam ağırlığı (G) ve masaya temas eden taban alanı (S) sabit kaldığından, masaya yapılan basınç da değişmez.\n\nBu nedenle hem basınç hem de basınç kuvveti değişmez. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_003",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "I. Tanklara tekerler yerine palet takılması\nII. Futbolcuların krampon giymesi\nIII. Tırların tekerlek sayısının çok olması\nIV. Traktörlerin tekerleklerinin büyük olması\nV. Boks maçlarında eldiven giyilmesi\nYukarıdakilerden kaç tanesinde basınç azaltılmak istenmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "Katı basıncı, yüzeye dik etki eden kuvvetin (ağırlığın) temas yüzey alanına bölünmesiyle bulunur (P = F / S). Basıncı azaltmak için temas yüzey alanını büyütmek gerekir.\nI. Tanklara tekerlek yerine geniş palet takılması yüzey alanını arttırarak basıncı azaltır ve tankın toprağa batmasını önler.\nII. Futbolcuların krampon giymesi, altındaki çiviler sayesinde temas yüzey alanını küçültür ve basıncı arttırarak zemine daha iyi tutunmayı sağlar (basınç azaltılmaz, arttırılır).\nIII. Tırlarda tekerlek sayısının çok olması toplam temas yüzey alanını arttırarak yola yapılan basıncı azaltır.\nIV. Traktör tekerleklerinin büyük ve geniş olması yüzey alanını arttırarak çamurlu toprakta basıncı azaltır.\nV. Boks eldivenleri, yumruğun temas yüzey alanını genişleterek basıncı azaltır ve darbenin zararını düşürür.\nBu nedenle 4 örnekte (I, III, IV, V) basınç azaltılmak istenmiştir. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_004",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Bir fizik dersinde katı basıncı konusu işlenmektedir. Öğretmen öğrencilerine günlük hayattan basıncın arttırılması ile ilgili örnekler vermesini ister.\nBuna göre,\nYakup: Toprağı işlerken pulluk kullanılması\nSümeyye: Sırtlan gibi yırtıcı hayvanların dişlerinin keskin ve sivri olması\nTalha: Kayakçıların kar üzerinde kolay ve hızlı hareket edebilmeleri için kayak takımları kullanması\nEmre: Ekmeği kesebilmek için bıçakların bilenmesi\nKezban: Çivinin duvara giren kısmının sivri olması\nörneklerinde hangi öğrenci yanlış yorum yapmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yakup",
+      "B) Sümeyye",
+      "C) Talha",
+      "D) Emre",
+      "E) Kezban"
+    ],
+    "cevap": "C) Talha",
+    "aciklama": "Katı basıncı P = F / S bağıntısı ile ifade edilir. Basıncı arttırmak için ağırlığı arttırmak veya temas yüzey alanını küçültmek gerekir.\n- Yakup (pulluk), Sümeyye (keskin/sivri dişler), Emre (bilenmiş bıçak) ve Kezban (sivri çivi ucu) örneklerinin tamamında temas yüzey alanı küçültülerek basınç arttırılmıştır.\n- Talha'nın verdiği kayak takımı örneğinde ise geniş yüzeyli kayaklar kullanılarak temas yüzey alanı arttırılır ve kar üzerindeki basınç azaltılır; böylece kayakçının kara batması engellenir.\nBasıncın arttırılmasına uygun olmayan yanlış yorumu Talha yapmıştır. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_005",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Özdeş K ve L cisimleri sırasıyla Dünya ve Ay yüzeyleri üzerine yerleştiriliyor.\n\nK ve L cisimlerinin yüzeylerde oluşturdukları basınçların eşit olabilmesi için,\nI. K'nin yüzey alanı azaltılmalıdır.\nII. L'nin üzerine başka bir cisim yerleştirilmelidir.\nIII. K'nin temas ettiği yüzey alanı aynı kalmak şartıyla kütlesi azaltılmalıdır.\n\nyukarıdakilerden hangileri yapılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) II ve III",
+      "B) I ve III",
+      "C) Yalnız III",
+      "D) Yalnız II",
+      "E) Yalnız I"
+    ],
+    "cevap": "A) II ve III",
+    "aciklama": "Katı basıncı, yüzeye dik etki eden ağırlığın (kuvvetin) temas yüzey alanına bölünmesiyle bulunur: P = G / S = (m × g) / S. K ve L cisimleri özdeş olduğu için kütleleri (m) ve taban alanları (S) eşittir. Ancak Dünya'daki yer çekimi ivmesi (g), Ay'dakinden daha büyüktür. Bu nedenle başlangıçta K'nin Dünya'da yaptığı basınç, L'nin Ay'da yaptığı basınçtan büyüktür (P_K > P_L). İki basıncı eşitlemek için ya K'nin basıncını azaltmalı ya da L'nin basıncını artırmalıyız. I. öncülde K'nin yüzey alanı azaltılırsa basıncı daha da artar, eşitlik sağlanamaz (yanlış). II. öncülde L'nin üzerine başka bir cisim konursa toplam ağırlık artar ve L'nin basıncı yükselerek K'ye eşitlenebilir (doğru). III. öncülde K'nin temas alanı sabitken kütlesi azaltılırsa ağırlığı ve basıncı azalır, böylece L'ye eşitlenebilir (doğru). Doğru cevap II ve III'tür."
+  },
+  {
+    "id": "fiz_07_bs_006",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Dört ayağının altına basınç ölçer yerleştirilen bir masanın üzerine bir öğrenci çıkıyor. Öğrenci masa üzerinde ve hep ağırlık merkezi masanın orta noktasında olacak şekilde iki ayağı üzerinde dengede iken basınç ölçerlerin gösterdiği değer P₁, tek ayağı üzerinde dengede iken P₂ ve sırt üstü yatarken P₃ oluyor.\n\nBuna göre P₁, P₂ ve P₃ arasındaki ilişki nedir?",
+    "gorsel": null,
+    "siklar": [
+      "A) P₁ = P₂ = P₃",
+      "B) P₂ > P₁ > P₃",
+      "C) P₃ > P₂ > P₁",
+      "D) P₁ > P₂ > P₃",
+      "E) P₃ > P₁ > P₂"
+    ],
+    "cevap": "A) P₁ = P₂ = P₃",
+    "aciklama": "Katı basıncı P = F / S formülü ile hesaplanır; burada F yüzeye dik etki eden toplam ağırlık, S ise temas alanıdır. Dikkat edilmesi gereken nokta, basınç ölçerlerin öğrencinin ayaklarının altında değil, masanın dört ayağının altında olmasıdır. Katılar üzerlerine uygulanan basıncı değil, kuvveti (ağırlığı) kendi doğrultularında aynen iletirler. Öğrenci masanın üzerinde iki ayağıyla dururken, tek ayağıyla dururken veya sırt üstü yatarken masanın üzerine yaptığı basınç değişir; ancak ağırlık merkezi hep masanın ortasında kaldığı için masa ayaklarına binen toplam ağırlık (masanın ağırlığı + öğrencinin ağırlığı) ve masa ayaklarının basınç ölçerlerle temas alanı hiç değişmez. Bu nedenle basınç ölçerlerin gösterdiği değerler her üç durumda da aynı kalır: P₁ = P₂ = P₃."
+  },
+  {
+    "id": "fiz_07_bs_007",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Taban alanları farklı olan silindirik kaplara eşit ağırlıkta sıvı konuluyor.\n\nBu durumda,\nI. Kapların tabanlarındaki sıvı basınçları farklıdır.\nII. Kapların tabanındaki sıvı basınç kuvvetleri eşittir.\nIII. Kaplara eşit hacimde aynı cins sıvı eklenirse basınçlar aynı miktar artar.\n\nyargılarından hangileri doğru olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Düzgün silindirik kaplarda kabın tabanına etki eden sıvı basınç kuvveti (F), doğrudan kaptaki sıvının ağırlığına (G) eşittir. Kaplara eşit ağırlıkta sıvı konulduğu için tüm kapların tabanındaki sıvı basınç kuvvetleri eşittir (F = G). Bu nedenle II. yargı doğrudur.\n\nSıvının tabana yaptığı basınç P = F / A = G / A formülüyle bulunabilir. Sıvıların ağırlıkları (G) eşit, kapların taban alanları (A) farklı olduğundan G / A oranları, yani tabanlardaki sıvı basınçları birbirinden farklı olur. Bu nedenle I. yargı doğrudur.\n\nKaplara eşit hacimde (V) ve aynı özkütlede (d) sıvı eklendiğinde, her kaptaki sıvı yüksekliği artışı Δh = V / A kadardır. Taban alanları (A) farklı olduğu için yükseklik artışları (Δh) da farklı olur. Sıvı basıncı artışı ΔP = Δh · d · g olduğundan, basınçlar eşit miktarda artmaz (taban alanı küçük olan kapta basınç daha çok artar). Bu nedenle III. yargı yanlıştır.\n\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_008",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Bilgi: Sıvılar sıkıştırılmadığı için üzerlerine uygulanan basıncı her noktaya aynen iletirler. Bu ilkeye Pascal Prensibi denir.\n\nFizik öğretmeni derste öğrencilerine yukarıdaki bilgiyi verdikten sonra günlük hayatta bu ilkeyle açıklanan olaylara örnek vermelerini istemiştir.\n\nÖğrencilerden;\nAyşe: Arabaların hidrolik fren sistemleri\nBerat: Tamirhanelerde kullanılan kriko sistemleri\nTuna: Uçakların kanatlarındaki pervanelerin hareketi\n\nörneklerini vermiştir.\nBuna göre hangi öğrencilerin verdiği örnek doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız Ayşe",
+      "B) Yalnız Berat",
+      "C) Ayşe ve Berat",
+      "D) Berat ve Tuna",
+      "E) Ayşe, Berat ve Tuna"
+    ],
+    "cevap": "C) Ayşe ve Berat",
+    "aciklama": "Pascal Prensibi, kapalı bir kaptaki sıvıya uygulanan basıncın sıvı tarafından her yöne ve her noktaya aynen iletilmesi ilkesidir. Bu prensip günlük hayatta hidrolik sistemlerde kullanılır:\n- Arabaların hidrolik fren sistemleri (Ayşe) ve tamirhanelerdeki hidrolik kriko sistemleri (Berat), sıvıların basıncı iletmesi esasıyla çalıştığı için Pascal Prensibi'ne örnektir.\n- Uçakların kanatlarındaki pervanelerin hareketi ise motor gücü ve akışkan dinamiğiyle (etki-tepki / Bernoulli ilkesi) ilgilidir, Pascal Prensibi ile açıklanmaz.\nDolayısıyla Ayşe ve Berat'ın verdiği örnekler doğrudur."
+  },
+  {
+    "id": "fiz_07_bs_009",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Baraj duvarları aşağıya doğru inildikçe daha kalın yapılır.\n\nBunun nedeni,\nI. Sıvı basıncının derinlikle doğru orantılı olması\nII. Sıvı basıncının sıvı yoğunluğu ile doğru orantılı olması\nIII. Sıvı basıncının yerçekim ivmesiyle doğru orantılı olması\n\nilkelerinin hangileriyle açıklanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Durgun sıvıların yaptığı basınç P = h·d·g formülüyle hesaplanır (h: derinlik, d: sıvı yoğunluğu, g: yerçekimi ivmesi).\n- Baraj duvarı boyunca aşağıya inildikçe suyun derinliği (h) arttığı için sıvı basıncı da artar. Duvarların artan bu basınca dayanabilmesi için alt kısımlarının daha kalın yapılması gerekir.\n- Barajdaki suyun yoğunluğu (d) ve yerçekimi ivmesi (g) derinlikle değişmediğinden, duvar kalınlığının aşağıya doğru artmasının nedeni yalnızca sıvı basıncının derinlikle doğru orantılı olmasıdır.\nBu nedenle cevap Yalnız I olur."
+  },
+  {
+    "id": "fiz_07_bs_010",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Termometrenin hava sıcaklığını ölçmesi, pipetle meyve kutusunun içindeki hava çekildiğinde kutunun şeklinin bozulması, su dolu bardağın üzerine kâğıt parçasını yerleştirip ters çevirdiğimizde suyun dökülmemesi olaylarından hangilerinde açık hava basıncı etkilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Açık hava basıncı (atmosfer basıncı), etrafımızı saran hava moleküllerinin ağırlığından ve hareketinden dolayı yüzeylere uyguladığı basınçtır. Verilen olayları tek tek inceleyelim:\n\n1. Termometrenin hava sıcaklığını ölçmesi: Termometre içindeki sıvının (cıva veya alkol) sıcaklık değişimiyle genleşmesi ya da büzülmesi ilkesine dayanır; açık hava basıncının etkisi yoktur.\n2. Pipetle meyve suyu kutusunun içindeki hava çekildiğinde kutunun şeklinin bozulması: Kutu içindeki hava boşaltılınca iç basınç düşer. Dışarıdaki açık hava basıncı iç basınçtan büyük hale geldiği için kutuyu içeri doğru sıkıştırıp şeklini bozar.\n3. Su dolu bardağın üzerine kâğıt parçasını yerleştirip ters çevirdiğimizde suyun dökülmemesi: Kâğıda alttan etki eden açık hava basıncı, bardaktaki suyun oluşturduğu sıvı basıncını dengeler ve suyun dökülmesini engeller.\n\nBu nedenle açık hava basıncının etkili olduğu olaylar II ve III'tür."
+  },
+  {
+    "id": "fiz_07_bs_011",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "I. Kışın kar yağdığında arabaların geçtiği yerlerdeki karların daha çabuk erimesi,\nII. Yükseklere çıkıldığında suyun kaynama noktasının değerinin düşmesi,\nIII. Düdüklü tencerelerde yemeğin daha kısa sürede pişmesi\nGünlük hayatta karşılaştığımız olaylardan hangilerinde gaz basıncı etkilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Katı, sıvı ve gaz basınçlarının günlük hayattaki etkilerini ayırt edelim:\n\nI. Arabaların geçtiği yerlerdeki karların daha çabuk erimesi: Arabaların ağırlığı kar üzerine uygulanan katı basıncını artırır. Basınç arttıkça buzun erime noktası düşer ve kar 0 °C'nin altında bile erimeye başlar. Burada etkili olan katı basıncıdır, gaz basıncı değildir.\nII. Yükseklere çıkıldığında suyun kaynama noktasının düşmesi: Bir sıvı, buhar basıncı dış ortamın gaz (açık hava) basıncına eşit olduğunda kaynar. Yukarılara çıkıldıkça açık hava basıncı azalır; bu yüzden su daha düşük sıcaklıkta kaynar. Burada gaz basıncı etkilidir.\nIII. Düdüklü tencerelerde yemeğin daha kısa sürede pişmesi: Kapalı tencere içinde biriken su buharı gaz basıncını artırır. Artan gaz basıncı suyun kaynama noktasını 100 °C'nin üzerine çıkarır, böylece yemek daha yüksek sıcaklıkta ve daha hızlı pişer. Burada da gaz basıncı etkilidir.\n\nDolayısıyla gaz basıncının etkili olduğu olaylar II ve III'tür."
+  },
+  {
+    "id": "fiz_07_bs_012",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Salih bisikletini sürmek istediğinde tekerleğinin inmiş olduğunu görüyor ve tekerleğini pompa ile şişirmeye başlıyor.\n\nTekerleğe hava bastıkça,\nI. Tekerleğin hacmi büyür.\nII. Tekerlek içindeki gazın basıncı artar.\nIII. Pompanın pistonunu itmek için piston sapına uyguladığı kuvvet artar.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "İnmiş bir bisiklet tekerleğine pompa ile hava basıldığında tekerleğin içine sürekli yeni gaz molekülleri girer.\n1. Başlangıçta sönük olan tekerlek, içine hava doldukça genişler ve hacmi büyür (I doğrudur).\n2. Tekerleğin içine daha fazla hava molekülü sıkıştırıldıkça tekerlek içindeki gaz basıncı artar (II doğrudur).\n3. Pompanın tekerleğe hava basabilmesi için pistonun içerdeki basıncı yenmesi gerekir. Tekerlek içindeki gaz basıncı (P) arttıkça piston yüzeyine (A) etki eden karşı kuvvet (F = P × A) büyür; bu yüzden piston sapına uygulanan itme kuvveti de artar (III doğrudur).\nDolayısıyla I, II ve III yargılarının hepsi doğrudur."
+  },
+  {
+    "id": "fiz_07_bs_013",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Melih, şişirilmiş bir çocuk balonunu kapalı bir musluğun yanına yaklaştırıyor. Daha sonra musluğu açtığında balonun akan suya doğru yaklaştığını görüyor.\n\nDaha sonra bu olayın nedenlerini araştırdığında şu bilgilere ulaşıyor.\nI. Akışkanların hızının arttığı yerde basıncı azalır.\nII. Açık hava temas ettiği bütün yüzeylere basınç uygular.\nIII. Sıvılar üzerine yapılan basıncı heryere aynen iletirler.\n\nBuna göre Melih'in ulaştığı bilgilerden hangileri ile bu olay açıklanır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Musluk açıldığında hızla akan su, çevresindeki havayı da sürükleyerek su ile balon arasındaki havanın hızını artırır.\n1. Bernoulli ilkesine göre akışkanların hızının arttığı yerde basıncı azalır; bu yüzden su ile balon arasındaki bölgede hava basıncı düşer (I doğrudur).\n2. Açık hava temas ettiği bütün yüzeylere basınç uygular. Balonun suya bakan tarafındaki basınç azalırken dış tarafındaki açık hava basıncı aynı kalır. Bu basınç farkı balonu akan suya doğru iter (II doğrudur).\n3. Sıvıların basıncı iletmesi (Pascal ilkesi) kapalı kaplardaki sıvılar için geçerlidir ve bu olayla ilgisi yoktur (III yanlıştır).\nBu nedenle olay I ve II ile açıklanır."
+  },
+  {
+    "id": "fiz_07_bs_014",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "İçi su dolu çocuk balonunun üzerine elimizle bastırdığımızda balonun üzerindeki bütün deliklerden suyun aktığı görülür.\n\nBuna göre bu durum;\nI. Pascal ilkesi,\nII. Bernoulli ilkesi,\nIII. Sıvıların sıkıştırılabilmesi\nilkelerinden hangileri ile açıklanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Kapalı bir kapta bulunan ve sıkıştırılamayan bir sıvının herhangi bir noktasına dışarıdan bir basınç uygulandığında, sıvı bu basıncı kendi içindeki her noktaya ve kabın tüm iç yüzeyine büyüklüğünü değiştirmeden iletir. Fizikte bu temel kurala Pascal ilkesi denir. İçi su dolu çocuk balonuna elimizle bastırdığımızda oluşan ek basınç, su tarafından balonun üzerindeki bütün deliklere aynı anda iletilir ve su tüm deliklerden dışarı akar (I. yargı doğru). Bernoulli ilkesi ise hareket halindeki akışkanların hızının arttığı bölgelerde basıncın düştüğünü anlatır; bu olayın sebebi değildir (II. yargı yanlış). Sıvılar sıkıştırılamaz kabul edilir, zaten basıncı her yöne aynen iletebilmelerinin temel nedeni de sıkıştırılamamalarıdır (III. yargı yanlış). Bu nedenle doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_015",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bernoulli ilkesi akışkanların hızının arttığı yerde basıncın azaldığını ifade etmektedir.\n\nGündelik hayatta karşılaştığımız;\nI. Hareketli bir aracın yanından yüksek hızlı başka bir araç geçerken araçların anlık olarak birbirine yaklaşması,\nII. Musluktan akan suyun aşağıya doğru akarken incelmesi,\nIII. Su dolu bir bardağa bir pipet daldırılıp, pipetin üst kısmından üflendiğinde suyun pipet içinde yükselmesi\nolaylarından hangileri akışkan basıncı prensipleri ile açıklanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Akışkan basıncı prensiplerine (Bernoulli ilkesi ve süreklilik ilkesi) göre akışkanın hızı arttıkça kesit alanı daralır ve basıncı azalır:\n- I. yargı: Yan yana geçen araçların arasındaki dar bölgede havanın hızı artar, bu yüzden aradaki basınç düşer. Dış taraftaki daha büyük açık hava basıncı araçları birbirine doğru iter.\n- II. yargı: Musluktan akan su aşağı indikçe yer çekimi etkisiyle hızlanır. Sabit debide hız arttıkça akış kesit alanı daralır ve su incelir.\n- III. yargı: Pipetin üst kısmından üflendiğinde oradaki havanın hızı artar ve basıncı düşer. Bardağın yüzeyine etki eden daha büyük açık hava basıncı suyu pipetin içinde yukarı iter.\nÜç olay da akışkan basıncı prensipleri ile açıklanabildiği için doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_016",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Sahil kenarında yürüyen Mert ve Hakan'dan, Mert kumlara bastığında Hakan'dan daha çok batmaktadır.\n\nBuna göre,\nI. Mert'in ağırlığı Hakan'ın ağırlığından fazladır.\nII. Mert'in temas ettiği yüzey alanı Hakan'ınkinden büyüktür.\nIII. Mert'in zemine uyguladığı basınç Hakan'ın zemine uyguladığı basınçtan fazladır.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "Katıların yüzeye uyguladığı basınç P = G / S formülü ile hesaplanır (G: ağırlık, S: temas yüzey alanı). Kum gibi yumuşak bir zeminde batma miktarı doğrudan zemine uygulanan basınca bağlıdır; basınç arttıkça batma miktarı da artar.\n- Mert kumda Hakan'dan daha çok battığına göre Mert'in zemine uyguladığı basınç kesinlikle daha fazladır (III. yargı kesinlikle doğrudur).\n- Basıncın fazla olması ağırlığın büyük olmasından ya da temas yüzey alanının küçük olmasından kaynaklanabilir. Örneğin Mert daha hafif olsa bile ayak taban alanı çok küçükse daha fazla batabilir. Bu yüzden ağırlık ve temas alanı tek başına kesin olarak karşılaştırılamaz (I. ve II. yargılar kesin değildir).\nDoğru cevap C seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_017",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Su içinde X cismi askıda kalırken Y cismi batmaktadır. Su içine özkütlesi sudan büyük olan başka bir sıvıdan yeterince eklenip sıvılar karıştırılıyor. Bu durumda cisimlere etki eden kaldırma kuvvetleri F_X ve F_Y nasıl değişir?",
+    "gorsel": null,
+    "siklar": [
+      "A) İkisi de artar.",
+      "B) İkisi de azalır.",
+      "C) F_X değişmez, F_Y artar.",
+      "D) F_X artar, F_Y azalır.",
+      "E) F_X azalır, F_Y artar."
+    ],
+    "cevap": "C) F_X değişmez, F_Y artar.",
+    "aciklama": "Askıda kalan bir cismin özkütlesi sıvının özkütlesine eşittir (d_X = d_su) ve cisme etki eden kaldırma kuvveti ağırlığına eşittir (F_X = G_X). Batan bir cismin özkütlesi ise sıvının özkütlesinden büyüktür (d_Y > d_su) ve kaldırma kuvveti ağırlığından küçüktür (F_Y = V_Y · d_su · g < G_Y). Suya özkütlesi sudan büyük bir sıvı eklenip karıştırıldığında karışımın özkütlesi sudan büyük olur (d_karışım > d_su). Bu durumda d_karışım > d_X olduğu için X cismi artık yüzmeye başlar; yüzen cisimlerde de kaldırma kuvveti ağırlığa eşit olduğundan F_X = G_X olarak kalır ve değişmez. Y cismi ise yeni karışımda hâlâ batıyorsa V_Y · d_karışım · g çarpımında sıvı özkütlesi arttığı için kaldırma kuvveti artar; eğer karışımın özkütlesi yeterince artıp Y cismini askıda bırakır veya yüzdürürse F_Y değeri G_Y değerine ulaşır ve ilk durumda F_Y < G_Y olduğu için yine artmış olur. Dolayısıyla F_X değişmez, F_Y artar."
+  },
+  {
+    "id": "fiz_07_bs_018",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Ağırlıkları sırasıyla 15 N ve 40 N olan X ve Y cisimlerinden, X cismi K sıvısına, Y cismi de L sıvısına birer dinamometre yardımıyla asılarak bırakılıyor. Cisimler kapların tabanına değmediğine ve her iki dinamometre de 10 N'u gösterdiğine göre,\nI. Y cismine uygulanan kaldırma kuvveti daha büyüktür.\nII. L sıvısının özkütlesi Y cismininkinden büyüktür.\nIII. X cisminin özkütlesi K sıvısınınkinden büyüktür.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Bir cisim dinamometreye asılı hâlde sıvı içinde dengedeyken aşağı doğru cismin ağırlığı (G), yukarı doğru ise dinamometrenin gösterdiği değer (T) ve sıvının uyguladığı kaldırma kuvveti (F) etki eder. Denge şartına göre G = T + F, yani kaldırma kuvveti F = G - T olur. X cismi için ağırlık 15 N ve dinamometre 10 N olduğundan kaldırma kuvveti 15 - 10 = 5 N bulunur. Y cismi için ağırlık 40 N ve dinamometre 10 N olduğundan kaldırma kuvveti 40 - 10 = 10 N değil, 40 - 10 = 30 N bulunur. Buna göre Y cismine etki eden kaldırma kuvveti (30 N), X'e etki edenden (5 N) kesinlikle daha büyüktür; I. yargı doğrudur. II ve III. yargılarda ise cisimlerin sıvıya tamamen mi yoksa kısmen mi battığı belirtilmediği için sıvıların ve cisimlerin özkütleleri kesin olarak karşılaştırılamaz (cisimler kısmen batırılmışsa özkütleleri sıvınınkinden küçük, eşit veya büyük olabilir). Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_019",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Bir fizik öğretmeni, öğrencilerinin kaldırma kuvveti ile ilgili bildiklerini kontrol etmek için tahtaya aşağıdaki üç yargıyı yazıyor.\nI. İçi helyum dolu bir balonun serbest bırakılınca gökyüzüne çıkması,\nII. Tonlarca ağırlıktaki gemilerin suda batmaması,\nIII. Kaza anında bir arabanın hava yastıklarının açılması\nÖğretmen, daha sonra bu yargılarından hangilerinin kaldırma kuvveti ile ilgili olduğunu soruyor. Buna göre, öğretmenin beklediği yargılar seçeneklerin hangisinde verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Akışkanlar (sıvılar ve gazlar) içlerindeki cisimlere yukarı yönde bir kaldırma kuvveti uygular. I. İçi helyum dolu balonun ortalama özkütlesi havanınkinden küçük olduğu için havanın uyguladığı kaldırma kuvveti balonun ağırlığından büyük olur ve balon yükselir; bu durum gazların kaldırma kuvvetiyle ilgilidir. II. Gemiler çelik gibi ağır metallerden yapılsa da içlerindeki büyük hava boşlukları sayesinde ortalama özkütleleri suyun özkütlesinden küçük olur ve suyun uyguladığı kaldırma kuvveti gemiyi yüzdürür; bu durum sıvıların kaldırma kuvvetiyle ilgilidir. III. Kaza anında hava yastıklarının açılması ise çarpışma süresini uzatarak itme-momentum ilişkisi gereği vücuda etki eden ortalama kuvveti ve basıncı azaltmaya yöneliktir; kaldırma kuvvetiyle ilgili değildir. Doğru cevap B şıkkıdır."
+  }
+]

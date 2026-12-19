@@ -1,0 +1,172 @@
+[
+  {
+    "id": "fiz_04_bs_001",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Berat sabah okula gitmek için çantasını önce yerden alıp sırtına asıyor ve sabit hızla, yatay yolda yürümeye başlıyor.\n\nBuna göre,\nI. Berat çantayı sırtına asarken yer çekimine karşı iş yapmıştır.\nII. Berat çantayı taşırken çanta üzerinde iş yapmamıştır.\nIII. Berat çantayı taşırken çanta üzerinde iş yapmıştır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I ve II"
+    ],
+    "cevap": "E) I ve II",
+    "aciklama": "Fiziksel anlamda iş (W), bir cisme uygulanan kuvvet (F) ile cismin kuvvet doğrultusunda yaptığı yer değiştirmenin (Δx) çarpımına eşittir: W = F × Δx. Kuvvet ile yer değiştirme birbirine dik ise fiziksel anlamda iş yapılmaz (W = 0).\n• I. yargı: Berat çantayı yerden alıp sırtına kaldırırken yer çekimine zıt yönde (yukarı doğru) bir kuvvet uygular ve çanta yukarı doğru yer değiştirir. Kuvvet ile yer değiştirme aynı doğrultuda olduğu için yer çekimine karşı iş yapılmış olur (Doğru).\n• II. ve III. yargılar: Berat yatay yolda sabit hızla yürürken çantayı düşey yukarı doğru bir kuvvetle tutar, ancak çantanın hareketi (yer değiştirmesi) yatay doğrultudadır. Uygulanan kuvvet ile yer değiştirme birbirine dik olduğundan çanta üzerinde fiziksel anlamda iş yapılmaz. Ayrıca çantanın hızı ve yerden yüksekliği değişmediği için mekanik enerjisi de değişmez (II doğru, III yanlış).\nCevap E'dir."
+  },
+  {
+    "id": "fiz_04_bs_002",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Dünyada örnek sayılan enerji türlerinden birisi hidroelektrik santrallerdir. Barajlarda depolanan su kullanılarak elektrik enerjisi elde edilir.\n\nAşağıdaki seçeneklerin hangisi hidroelektrik santrallerin enerji dönüşümünü ve enerji türünü doğru olarak vermektedir?\n(KE: Kinetik Enerji, PE: Potansiyel Enerji, ME: Mekanik Enerji)",
+    "gorsel": null,
+    "siklar": [
+      "A) Enerji Dönüşümü: KE → PE | Enerji Türü: Yenilenebilir",
+      "B) Enerji Dönüşümü: KE → PE | Enerji Türü: Yenilenemez",
+      "C) Enerji Dönüşümü: PE → KE | Enerji Türü: Yenilenebilir",
+      "D) Enerji Dönüşümü: PE → KE | Enerji Türü: Yenilenemez",
+      "E) Enerji Dönüşümü: ME → KE | Enerji Türü: Yenilenebilir"
+    ],
+    "cevap": "C) Enerji Dönüşümü: PE → KE | Enerji Türü: Yenilenebilir",
+    "aciklama": "Enerji bir türden başka bir türe dönüşebilir ve doğadaki enerji kaynakları yenilenebilir ya da yenilenemez olarak sınıflandırılır.\n• Enerji Dönüşümü: Hidroelektrik santrallerde baraj gölünde yüksekte biriktirilen suyun kütle çekim potansiyel enerjisi (PE) vardır. Su kapakları açıldığında aşağı doğru akan su hızlanır ve potansiyel enerji kinetik enerjiye (KE) dönüşür (PE → KE). Ardından bu kinetik enerji türbinleri döndürerek elektrik enerjisi üretir.\n• Enerji Türü: Yağmur ve kar erimesi gibi doğal su döngüsüyle barajlardaki su sürekli yenilendiği için hidroelektrik enerji tükenmeyen, yani yenilenebilir bir enerji türüdür.\nDoğru eşleştirme C seçeneğindedir."
+  },
+  {
+    "id": "fiz_04_bs_003",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Eşit kütleli katılımcıların performanslarını sergiledikleri bir yarışmada; her birinin kütlesi 50 kilogram olan 10 adet çimento torbasını 10 metre yüksekliğe en kısa sürede çıkaran katılımcı yarışı kazanmaktadır.\n\nBu yarışmada, katılımcıların hangi fiziksel niceliği dikkate alınarak kazanan belirlenmektedir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Torbalara aktardıkları toplam enerji",
+      "B) Yaptıkları iş",
+      "C) Kütle çekimsel potansiyel enerji",
+      "D) Ortaya çıkarabildikleri güç",
+      "E) Yaptıkları işin harcadıkları enerjiye oranı"
+    ],
+    "cevap": "D) Ortaya çıkarabildikleri güç",
+    "aciklama": "Bir yarışmada tüm katılımcıların kütleleri eşittir ve her biri aynı kütleye sahip (10 × 50 kg = 500 kg) çimento torbalarını aynı yüksekliğe (10 m) çıkarmaktadır.\n• Yapılan İş ve Enerji: Yer çekimine karşı yapılan iş W = m × g × h formülüyle bulunur. Taşınan toplam kütle (m), yer çekimi ivmesi (g) ve çıkılan yükseklik (h) tüm katılımcılar için aynı olduğundan, yaptıkları iş ve torbalara kazandırdıkları kütle çekimsel potansiyel enerji herkes için eşittir.\n• Güç: Birim zamanda yapılan işe güç denir ve P = W / t formülüyle hesaplanır. Aynı işi (W) en kısa sürede (t en küçük) tamamlayan katılımcı, en büyük gücü ortaya çıkarmış olur.\nDolayısıyla yarışmada kazanan, katılımcıların ortaya çıkarabildikleri güç dikkate alınarak belirlenir. Cevap D'dir."
+  },
+  {
+    "id": "fiz_04_bs_004",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Kütleleri eşit olan Cenk ve Anıl, özdeş kutulardan birer tane alarak apartmanın girişinden 3. kattaki evlerine aynı yolu kullanarak ve hiç durmadan çıkarıyorlar.\n\nAynı anda harekete geçen kardeşlerden Cenk kutuyu 20 s'de, Anıl ise 30 s'de evlerine çıkardığına göre,\nI. Cenk ve Anıl'ın yer çekimine karşı yaptığı işler birbirine eşittir.\nII. Cenk, Anıl'dan daha fazla güç harcamıştır.\nIII. Harekete başladıktan 20 s sonra Cenk'in zemine göre potansiyel enerjisi Anıl'ınkinden daha büyüktür.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Cenk ve Anıl'ın kütleleri eşit ve taşıdıkları kutular özdeş olduğuna göre, her ikisinin de yukarı çıkardığı toplam kütle (m) eşittir. İkisi de girişten 3. kata yani aynı yüksekliğe (h) çıkmaktadır.\n• I. yargı: Yer çekimine karşı yapılan iş W = m × g × h ile bulunur. Kütle (m), yer çekimi ivmesi (g) ve yükseklik (h) eşit olduğundan Cenk ve Anıl'ın yer çekimine karşı yaptığı işler eşittir (Doğru).\n• II. yargı: Güç P = W / t bağıntısıyla bulunur. Eşit miktarda işi (W) Cenk 20 s'de, Anıl ise 30 s'de tamamlamıştır. Süresi daha kısa olan Cenk daha fazla güç harcamıştır (Doğru).\n• III. yargı: Çekim potansiyel enerjisi Ep = m × g × h'dir. Harekete başladıktan 20 s sonra Cenk 3. kata ulaşmışken, 30 s'de varacak olan Anıl hiç durmadan ilerlediği için henüz 3. kata ulaşamamış ve daha alçaktadır. Kütleleri eşit olduğu için 20. saniyede yüksekliği daha fazla olan Cenk'in zemine göre potansiyel enerjisi Anıl'ınkinden büyüktür (Doğru).\nCevap E'dir."
+  },
+  {
+    "id": "fiz_04_bs_005",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Bir cisme sürtünmesiz yatay yolda F kuvveti t süre etki ediyor. Aynı sürede yapılan işin daha büyük olması için öğrenciler aralarında yorum yapıyor:\nEmre: Cisme etki eden kuvvet arttırılmalı.\nBerna: Kütlesi daha küçük olan bir cisim seçilmeli.\nBoran: Cismin başlangıçta bir ilk hızının olması sağlanmalı.\nBuna göre, hangi öğrenciler doğru yorum yapmış olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Emre",
+      "B) Berna",
+      "C) Emre ve Boran",
+      "D) Berna ve Boran",
+      "E) Emre, Berna ve Boran"
+    ],
+    "cevap": "E) Emre, Berna ve Boran",
+    "aciklama": "Fizikte yapılan iş W = F × Δx formülüyle bulunur; yani cisme uygulanan kuvvet ile cismin kuvvet doğrultusunda aldığı yolun çarpımına eşittir. Sürtünmesiz yatay yolda cisme F kuvveti etki ettiğinde cismin ivmesi a = F / m olur.\n\n• Emre: Cisme etki eden F kuvveti arttırılırsa hem kuvvet büyür hem de ivme (a = F / m) arttığı için t sürede alınan yol Δx artar. Her iki büyüklük de arttığından yapılan iş kesinlikle büyür (Doğru olabilir).\n• Berna: Kütle (m) küçültülürse ivme (a = F / m) büyür. Aynı t sürede cisim daha fazla yol (Δx) alır; kuvvet değişmediği için yapılan iş (W = F × Δx) artar (Doğru olabilir).\n• Boran: Cisme kuvvetle aynı yönde bir ilk hız (v₀) kazandırılırsa, t sürede alınan yol Δx = v₀ × t + ½ × a × t² olur; yani ilk hızsız duruma göre daha fazla yol alınır. Alınan yol arttığı için kuvvetin yaptığı iş de artar (Doğru olabilir).\n\nBu nedenle Emre, Berna ve Boran'ın her üçünün de yorumu doğru olabilir. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_006",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Gülle atma sporu omuz hizasından gülleyi mümkün olan en uzak noktaya fırlatma esasına dayanır. Kütlesi yaklaşık 7 kg olan metal kürenin en uzağa atılma dünya rekoru 23,12 metredir.\n\nSürtünmeler ihmal edildiğine göre,\nI. Güllenin fırlatıldıktan sonra hareketi boyunca mekanik enerjisi sabittir.\nII. Güllenin yere çarpma hızının büyüklüğü atılış hızının büyüklüğüne eşittir.\nIII. Hareket süresince güllenin kinetik enerjisi önce azalır, sonra artar.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) Yalnız III",
+      "D) I, II ve III",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "Sürtünmelerin ihmal edildiği ortamda sadece korunumlu olan yer çekimi kuvveti iş yapar; bu nedenle gülle fırlatıldıktan sonra hareketi boyunca mekanik enerjisi (kinetik + potansiyel enerji toplamı) korunur ve sabit kalır. Dolayısıyla I. yargı doğrudur.\n\nGülle yer seviyesinden değil, omuz hizasından (yerden belirli bir h yüksekliğinden) fırlatılıp yere düşmektedir. Mekanik enerji korunduğuna göre yerdeki kinetik enerjisi, atıldığı andaki kinetik enerjisi ile omuz hizası yüksekliğinden gelen potansiyel enerjisinin (m·g·h) toplamına eşit olur. Bu yüzden yere çarpma hızının büyüklüğü, atılış hızının büyüklüğünden büyük olur. Dolayısıyla II. yargı yanlıştır.\n\nEn uzak mesafeye atılabilmesi için gülle eğik olarak (yukarı doğru bir açıyla) fırlatılır. Gülle tepe noktasına çıkarken yükseldiği için potansiyel enerjisi artar, kinetik enerjisi azalır; tepe noktasından sonra aşağı inerken ise potansiyel enerjisi azalır, kinetik enerjisi artar. Dolayısıyla III. yargı doğrudur.\n\nDoğru cevap I ve III, yani E seçeneğidir."
+  },
+  {
+    "id": "fiz_04_bs_007",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Bir paraşütçü yere göre durgun olan bir helikopterden atlıyor. A seviyesinden B seviyesine kadar paraşütünü açmadan serbest düşen paraşütçü B seviyesinde paraşütünü açıyor ve C seviyesine kadar yavaşlıyor. C seviyesinden yere kadar sabit hızla iniyor.\n\nBuna göre,\nI. A – B aralığında paraşütçünün kinetik enerjisi artar.\nII. B – C aralığında paraşütçünün mekanik enerjisi azalır.\nIII. C seviyesinden yere kadar paraşütçünün mekanik enerjisi değişmez.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "A – B aralığında paraşütçü serbest düşerek hızlanır; hız arttığı için kinetik enerjisi (Ek = ½ × m × v²) artar, yani I. yargı doğrudur. Mekanik enerji, potansiyel enerji ile kinetik enerjinin toplamıdır (Em = Ep + Ek). B – C aralığında paraşütçü hem alçaldığı için potansiyel enerjisi azalır hem de yavaşladığı için kinetik enerjisi azalır. Dolayısıyla toplam mekanik enerjisi azalır (hava direnci enerjinin bir kısmını ısıya dönüştürür); II. yargı doğrudur. C seviyesinden yere kadar sabit hızla inerken kinetik enerjisi sabit kalır ancak yüksekliği azaldığı için yerçekimi potansiyel enerjisi (Ep = m × g × h) azalır. Bu yüzden mekanik enerjisi de azalır; III. yargı yanlıştır. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_04_bs_008",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Mehmet, çay demlemek için kullandığı suyun kettle (su ısıtıcısı) ile kaynamasını sağlamaktadır. Bunun için su ısıtıcısının harcadığı enerjiyi 160 kj olarak ölçüyor. Fakat ısıttığı suyun enerjisinin başlangıca göre 120 kj kadar arttığını hesaplıyor.\n\nRakamlar arasındaki farklılık aşağıdaki fiziksel büyüklüklerden hangisi ile en iyi açıklanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) İş",
+      "B) Verim",
+      "C) Güç",
+      "D) Potansiyel enerji",
+      "E) Isı"
+    ],
+    "cevap": "B) Verim",
+    "aciklama": "Verim, bir sistemden elde edilen yararlı enerjinin sisteme verilen toplam enerjiye oranıdır (Verim = Alınan Enerji / Harcanan Enerji). Su ısıtıcısının harcadığı 160 kj enerjinin tamamı suya aktarılamaz; bir kısmı çevreyi ve ısıtıcıyı ısıtmaya gider. Suyun enerjisindeki artışın 120 kj olması, verimin 120 / 160 = %75 olduğunu gösterir. Harcanan enerji ile suya aktarılan enerji arasındaki bu fark en iyi verim kavramıyla açıklanır; doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_04_bs_009",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir otomobil motoru otomobile 4000 N'luk kuvvet uygulayarak 2 km'lik yolu 10 saniyede almasını sağlıyor. Otomobile yol boyunca sabit 1000 N şiddetinde sürtünme kuvveti etki ediyor.\n\nBuna göre, otomobilin gücü kaç watt olur?",
+    "gorsel": null,
+    "siklar": [
+      "2×10⁵",
+      "3×10⁵",
+      "5×10⁵",
+      "6×10⁵",
+      "8×10⁵"
+    ],
+    "cevap": "8×10⁵",
+    "aciklama": "Güç (P), birim zamanda yapılan iştir ve P = W / t formülü ile hesaplanır. İş (W) ise uygulanan kuvvet ile kuvvet doğrultusundaki yer değiştirmenin çarpımına eşittir (W = F × x). Soruda otomobil motorunun uyguladığı kuvvet 4000 N, alınan yol 2 km = 2000 m ve süre 10 s olarak verilmiştir. Motorun yaptığı iş W = 4000 N × 2000 m = 8×10⁶ J olur. Sürtünme kuvveti net işi etkilese de motorun kendi uyguladığı kuvvet üzerinden üretilen gücü değiştirmez. Buna göre otomobilin gücü P = (8×10⁶ J) / (10 s) = 8×10⁵ watt bulunur. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_010",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Mehmet, sürtünmeli olup olmadığı bilinmeyen yatay zeminde duran ağır bir sandığı tek bir noktadan 200 N büyüklüğünde sabit yatay bir kuvvetle iterek, sandığın kuvvet yönünde 3 metre yer değiştirmesini sağlıyor.\n\nSandık sadece öteleme hareketi yaptığına göre,\nI. Mehmet'in sandığa uyguladığı kuvvet 600 joule iş yapmıştır.\nII. Sandık, Mehmet'e 200 N büyüklüğünde kuvvet uygulamıştır.\nIII. Sandığın kinetik enerjisi 600 joule artmıştır.\n\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+    ],
+    "cevap": "I ve II",
+    "aciklama": "I. öncül: Bir kuvvetin yaptığı iş W = F × x formülüyle hesaplanır. Mehmet sandığa kuvvet yönünde 3 m yer değiştirme boyunca 200 N sabit kuvvet uyguladığı için Mehmet'in kuvvetinin yaptığı iş W = 200 N × 3 m = 600 J olur. Zeminde sürtünme olup olmaması Mehmet'in uyguladığı kuvvetin yaptığı işi değiştirmez; bu nedenle I kesinlikle doğrudur.\nII. öncül: Newton'un Etki-Tepki Yasası'na göre bir cisim başka bir cisme kuvvet uyguladığında, ikinci cisim de birinci cisme aynı büyüklükte ve zıt yönde bir tepki kuvveti uygular. Mehmet sandığa 200 N kuvvet uyguladığına göre sandık da Mehmet'e 200 N büyüklüğünde kuvvet uygular; II kesinlikle doğrudur.\nIII. öncül: Cismin kinetik enerjisindeki değişim, cisme etki eden net kuvvetin yaptığı işe eşittir. Ancak zeminin sürtünmeli olup olmadığı bilinmediğinden sürtünme kuvvetinin negatif iş yapıp yapmadığı belirsizdir. Sürtünme varsa kinetik enerji artışı 600 J'den az olur; III kesin değildir.\nBuna göre doğru cevap I ve II (C şıkkı) olur."
+  }
+]

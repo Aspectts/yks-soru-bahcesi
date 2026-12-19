@@ -1,0 +1,155 @@
+[
+  {
+    "id": "fiz_01_bs_001",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Aristo'ya göre;\nBir cismin konumunu değiştirmek için üzerine bir etki uygulamak zorunludur. Bu etki; ittirmek, kaldırmak veya at ve buhar makinesi gibi başka varlıkların bu cisim üzerine etki etmesi şeklinde olabilir. Bizim sezgisel fikrimiz hareketin ittirme, kaldırma veya çekme etkilerine bağlı olduğu şeklindedir. Tekrar eden deneyimlerimiz bize \"Eğer cismi daha hızlı hareket ettirmek istersek daha büyük kuvvetle ittirmeliyiz.\" ifadesini söylemek durumunda bırakmıştır. \"Bir cisim üzerine daha kuvvetli bir etki uygulandığında, cismin hızı daha büyük olacaktır.\" sonucuna ulaşmak doğal görülmektedir. Yani sezgilerimiz bize \"Hız aslında yapılan etkiye bağlıdır.\" demektedir.\n\nGalileo'ya göre;\nDüz bir yol boyunca el arabasını süren bir adam düşünün. Adam el arabasını ittirmeyi aniden bırakıyor. El arabası durmadan önce kısa bir mesafe hareket etmeye devam edecektir. Tekerler daha kolaylıkla döndüğünde ve yol daha pürüzsüz olduğunda el arabası daha uzun mesafe hareket edecektir. Bu zaten gözlenebilen delilin kuramsal bir yorumudur ve bu yorum aslında keyfidir. Yolun tamamen pürüzsüz olduğunu ve tekerlerde sürtünme olmadığını düşünelim. Bu durumda el arabasını durduracak bir şey yoktur ve böylece el arabasının sonsuza kadar hareket etmesi beklenir. Bu sonuca idealleştirilmiş bir deneyi düşünerek ulaşılır.\n\nAristo'nun sezgisel ve Galileo'nun kuramsal yaklaşımıyla ilgili verilen bilgiler yorumlandığında,\nI. Gözlemlere dayanan sezgisel sonuçlar daima güvenilirdir.\nII. Bazı bilgiler doğrudan deneyden elde edilemez fakat gözlemle tutarlı olan kuramsal düşünce ile elde edilir.\nIII. İdealleştirilmiş deneyler hiçbir zaman yapılamaz çünkü tüm dış etkileri ortadan kaldırmak mümkün değildir.\nsonuçlarından hangilerine ulaşılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Fizikte günlük gözlemlere dayalı sezgisel çıkarımlar her zaman doğru olmayabilir. Örneğin Aristo, sürtünmeyi fark etmediği için hareketin sürmesi için sürekli kuvvet gerektiğini düşünmüştür; oysa sürtünmesiz ortamda cisim sabit hızla hareketini sürdürür. Bu nedenle I. yargı yanlıştır. Galileo ise sürtünmenin azaltıldığı durumlardaki gözlemlerinden yola çıkarak \"hiç sürtünme olmasaydı cisim sonsuza dek giderdi\" şeklinde kuramsal bir akıl yürütme yapmıştır; yani doğrudan deneyle ulaşılamayan bilgiye gözlemle tutarlı kuramsal düşünceyle ulaşmıştır (II doğru). Gerçek dünyada sürtünme ve hava direnci gibi tüm dış etkileri tamamen sıfırlamak mümkün olmadığından bu tür idealleştirilmiş deneyler birebir gerçekleştirilemez (III doğru). Doğru cevap D'dir."
+  },
+  {
+    "id": "fiz_01_bs_002",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Bir öğrenci öğretmenin verdiği fiziksel nicelikleri öğretmenin istediği şekilde ve doğru olarak aşağıdaki gibi sınıflandırmıştır.\n\nI: Akım şiddeti, Madde miktarı\nII: Basınç, Enerji\nIII: Kuvvet, Hız\n\nBuna göre, sınıflandırma başlıkları aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I: Temel, II: Vektörel, III: Türetilmiş",
+      "B) I: Türetilmiş, II: Skaler, III: Vektörel",
+      "C) I: Temel, II: Skaler, III: Vektörel",
+      "D) I: Temel, II: Vektörel, III: Türetilmiş",
+      "E) I: Skaler, II: Vektörel, III: Türetilmiş"
+    ],
+    "cevap": "C) I: Temel, II: Skaler, III: Vektörel",
+    "aciklama": "Fiziksel büyüklükler temel-türetilmiş ve skaler-vektörel olarak sınıflandırılır. Doğada tek başına tanımlanabilen 7 temel büyüklük vardır (KISA MUZ: Kütle, Işık şiddeti, Sıcaklık, Akım şiddeti, Madde miktarı, Uzunluk, Zaman). I. gruptaki \"Akım şiddeti\" ve \"Madde miktarı\" bu 7 büyüklük arasındadır, dolayısıyla I. başlık Temel'dir. II. gruptaki \"Basınç\" ve \"Enerji\" yalnızca sayı ve birimle ifade edilen, yönü olmayan büyüklüklerdir; yani Skalerdir. III. gruptaki \"Kuvvet\" ve \"Hız\" ise sayı ve birimin yanında yön ve doğrultu da gerektirdiği için Vektöreldir. Doğru cevap C'dir."
+  },
+  {
+    "id": "fiz_01_bs_003",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "9. sınıf öğrencisi Alper, fiziğin alt dalları ve ilgilendiği konularla ilgili aşağıdaki tabloyu hazırlıyor.\n\nFiziğin alt dalı:\n1. Atom fiziği\n2. Nükleer fizik\n3. Katıhal fiziği\n\nİlgilendiği konu:\na. Atomda elektron dizilişi\nb. Kararsız çekirdeklerin yaptığı ışımalar\nc. Kristal yapıdaki maddelerin karakteristiğini belirlemek\n\nAlper'in yaptığı tabloya göre, fiziğin alt dalı ile ilgilendiği konuların eşleştirmesi aşağıdakilerden hangisi gibidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1 ↔ a, 2 ↔ b, 3 ↔ c",
+      "B) 1 ↔ b, 2 ↔ a, 3 ↔ c",
+      "C) 1 ↔ c, 2 ↔ b, 3 ↔ a",
+      "D) 1 ↔ b, 2 ↔ c, 3 ↔ a",
+      "E) 1 ↔ c, 2 ↔ a, 3 ↔ b"
+    ],
+    "cevap": "A) 1 ↔ a, 2 ↔ b, 3 ↔ c",
+    "aciklama": "Fiziğin alt dallarının incelediği konular birbirinden farklıdır:\n1. Atom fiziği: Atomun yapısını, atomda elektron dizilişini ve atomların birbiriyle etkileşimini inceler (1 ↔ a).\n2. Nükleer fizik (çekirdek fiziği): Atom çekirdeğinin yapısını, çekirdek tepkimelerini ve kararsız çekirdeklerin yaptığı ışımaları (radyoaktiviteyi) inceler (2 ↔ b).\n3. Katıhal fiziği: Kristal yapıdaki katı maddelerin elektriksel, manyetik, optik ve esneklik özelliklerini (karakteristiğini) belirleyip inceler (3 ↔ c).\nBu eşleştirmeyi veren seçenek A'dır."
+  },
+  {
+    "id": "fiz_01_bs_004",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "I. Felsefe\nII. Kimya\nIII. Biyoloji\nYukarıdaki bilim dallarından hangileri fizik bilimi ile ilişkilendirilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Fizik, doğayı ve evreni anlamaya yönelik bir bilim olduğu için diğer disiplinlerle yakından ilişkilidir. Tarihsel olarak doğa felsefesinden doğmuş olması ve evrenin yapısını sorgulaması bakımından Felsefe ile (I); atomların yapısı, kimyasal bağlar ve enerji değişimleri (fizikokimya) bakımından Kimya ile (II); canlılardaki görme, işitme, sinir iletimi ve kan dolaşımı (biyofizik) gibi olaylar bakımından Biyoloji ile (III) ilişkilendirilebilir. Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_01_bs_005",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Uzunluk, cisimlerin boylarını gösteren temel bir büyüklüktür. Birimi uluslararası birim sisteminde metredir.\nBuna göre,\nI. Şerit metre\nII. Mezura\nIII. Kumpas\naraçlarından hangileri uzunluğu ölçmek için kullanılan ölçme araçlarındandır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) I ve III",
+      "C) I ve II",
+      "D) Yalnız II",
+      "E) Yalnız I"
+    ],
+    "cevap": "A) I, II ve III",
+    "aciklama": "Uzunluk, iki nokta arasındaki mesafeyi veya bir cismin boyutlarını belirten temel bir büyüklüktür. Şerit metre inşaat ve marangozlukta uzunluk ölçmede, mezura terzilikte ve vücut ölçümlerinde uzunluk ölçmede, kumpas ise küçük parçaların çap, kalınlık ve derinlik gibi uzunluklarını hassas biçimde ölçmede kullanılır. Bu nedenle üçü de uzunluk ölçme aracıdır. Doğru cevap A'dır."
+  },
+  {
+    "id": "fiz_01_bs_006",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Fizik biliminin ilkeleri ve etki ettiği alanlar geniş bir yer kaplamaktadır.\nI. Ebru Sanatı\nII. Jimnastik\nIII. Sensörlü Musluk\n\nBuna göre, yukarıdakilerden hangilerinin fizik bilimi ile ilişkisi bulunmaktadır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Fizik biliminin ilkeleri sanat, spor ve teknoloji gibi pek çok alanda karşımıza çıkar. Ebru sanatında boyaların su yüzeyinde dağılmadan durması ve kağıda geçmesi yüzey gerilimi, adezyon ve kohezyon gibi fizik ilkeleriyle açıklanır (I). Jimnastikte hareketler, denge ve kütle merkezi mekanik yasalarına dayanır (II). Sensörlü muslukların çalışmasında ise optik, elektromanyetizma ve katıhal fiziği ilkeleri kullanılır (III). Üçünün de fizikle ilişkisi vardır. Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_01_bs_007",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Bir cismin sürati, aldığı yol ve geçen zamana bağlıdır.\nSürat = Alınan Yol / Geçen Zaman\n\nBuna göre sürat, alınan yol ve geçen zaman niceliklerinin temel ve türetilmiş olarak sınıflandırılması hangisi gibidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Temel Nicelikler: Sürat | Türetilmiş Nicelikler: Alınan yol, zaman",
+      "B) Temel Nicelikler: Alınan yol, zaman | Türetilmiş Nicelikler: Sürat",
+      "C) Temel Nicelikler: Alınan yol, sürat | Türetilmiş Nicelikler: Zaman",
+      "D) Temel Nicelikler: Sürat, zaman | Türetilmiş Nicelikler: Alınan yol",
+      "E) Temel Nicelikler: Alınan yol | Türetilmiş Nicelikler: Sürat, zaman"
+    ],
+    "cevap": "B) Temel Nicelikler: Alınan yol, zaman | Türetilmiş Nicelikler: Sürat",
+    "aciklama": "Temel büyüklükler başka bir büyüklükten türetilmeden doğrudan ölçülebilen 7 büyüklüktür (Kütle, Işık şiddeti, Sıcaklık, Akım şiddeti, Madde miktarı, Uzunluk, Zaman). Alınan yol bir uzunluk ölçüsüdür ve zaman ile birlikte temel nicelikler grubuna girer. Sürat ise alınan yolun geçen zamana bölünmesiyle elde edildiği, yani birden fazla temel büyüklük kullanılarak tanımlandığı için türetilmiş bir niceliktir. Doğru cevap B'dir."
+  },
+  {
+    "id": "fiz_01_bs_008",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Fizik biliminin alanı çok geniş olduğu için alt dallara ayrılarak incelenmektedir.\nBu alt dallar madde, uzay, zaman ve enerji arasındaki ilişkileri geniş bir alanda yorumlamaktadır.\nBuna göre, evrenin oluşumunu açıklamaya çalışan, temel parçacıkların özellikleri ve birbirleriyle etkileşimlerini inceleyen fiziğin alt dalı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Nükleer fizik",
+      "B) Mekanik",
+      "C) Yüksek enerji ve plazma fiziği",
+      "D) Atom fiziği",
+      "E) Katıhal fiziği"
+    ],
+    "cevap": "C) Yüksek enerji ve plazma fiziği",
+    "aciklama": "Yüksek enerji ve plazma fiziği; atom altı temel parçacıkları, bu parçacıkların yüksek enerjilerdeki etkileşimlerini, evrenin oluşumunu açıklamaya yönelik çalışmaları (örneğin Büyük Patlama ve parçacık hızlandırıcı deneyleri) ve maddenin plazma halini inceler. Mekanik kuvvet-hareketi, atom fiziği atom yapısını, nükleer fizik atom çekirdeğini, katıhal fiziği ise kristal katıları inceler. Doğru cevap C'dir."
+  },
+  {
+    "id": "fiz_01_bs_009",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Bilimsel etiğin ilkeleri Türkiye Bilimler Akademisinin 2001 yılında yaptığı bir toplantıda 6 temel ilke ile açıklanmıştır.\nBuna göre,\nI. Veriler, sadece bilimsel yöntemlerle yürütülen deney ve gözlemlerden elde edilmelidir.\nII. Evrensel kuramlar ve matematiksel formüller gibi bilinen bilgiler dışındaki bilgiler kaynak gösterilmeden kullanılamaz.\nIII. Bilim insanları bazen akademik çalışmalarda etik değerlerin dışına çıkabilirler.\nyargılarından hangileri temel ilkeler arasında olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Bilimsel etik, bilimsel araştırmaların dürüstlük ve güvenilirlik ilkelerine uygun yürütülmesini sağlar. Verilerin uydurulmaması ve yalnızca bilimsel yöntemlerle yapılan deney ve gözlemlerden elde edilmesi (I) ile bilinen evrensel kuram ve formüller dışındaki her bilginin mutlaka kaynak gösterilerek kullanılması (II) temel etik ilkeler arasındadır. III. yargı ise etik bir ilkeyi değil, etik dışı bir davranışı ifade ettiği için temel ilkeler arasında yer alamaz. Doğru cevap D'dir."
+  }
+]
