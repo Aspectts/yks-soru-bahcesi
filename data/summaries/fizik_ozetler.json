@@ -1,0 +1,297 @@
+[
+  {
+    "topic_id": 501,
+    "topic_name": "1. Fizik Bilimine Giriş",
+    "title": "Fizik Bilimine Giriş — Hap Bilgiler ⚡",
+    "icon": "🔭",
+    "sections": [
+      {
+        "heading": "1. Fiziğin Alt Dalları (KAMYONET)",
+        "points": [
+          "<b>K</b>atıhal Fiziği (kristal yapı, yarı iletken, güneş pili) | <b>A</b>tom Fiziği (nanoteknoloji, lazer) | <b>M</b>ekanik (kuvvet, hareket, denge) | <b>Y</b>üksek Enerji ve Plazma (CERN, yıldızlar) | <b>O</b>ptik (ışık, ayna, mercek) | <b>N</b>ükleer Fizik (çekirdek, radyasyon, fisyon/füzyon) | <b>E</b>lektromanyetizma (elektrik, mıknatıs, motor) | <b>T</b>ermodinamik (ısı, sıcaklık, enerji)."
+        ]
+      },
+      {
+        "heading": "2. Temel Büyüklükler (KISA MUZ) & SI Birimleri",
+        "points": [
+          "<b>K</b>ütle (kg) | <b>I</b>şık Şiddeti (cd - kandela) | <b>S</b>ıcaklık (K - Kelvin) | <b>A</b>kım Şiddeti (A - Amper) | <b>M</b>adde Miktarı (mol) | <b>U</b>zunluk (m - metre) | <b>Z</b>aman (s - saniye).",
+          "Tüm temel büyüklükler <b>SKALER</b>dir. Yönlü olanlar (kuvvet, hız, ivme, yer değiştirme, ağırlık) <b>VEKTÖREL</b>dir."
+        ]
+      },
+      {
+        "heading": "3. Bilim Araştırma Merkezleri",
+        "points": [
+          "<b>Türkiye:</b> TÜBİTAK, TENMAK (eski TAEK), ASELSAN.",
+          "<b>Dünya:</b> CERN (parçacık fiziği - İsviçre), NASA (uzay - ABD), ESA (uzay - Avrupa)."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Alt Dallar:</b> <b>K A M Y O N E T</b>",
+      "💡 <b>Temel Büyüklükler:</b> <b>K I S A  M U Z</b> — Hepsi skalerdir, yön belirtmez!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı 1:</b> Sıcaklığın SI birimi °C değil <b>Kelvin (K)</b>'dir! Kütlenin SI birimi g değil <b>kg</b>'dır!",
+      "⚠️ <b>ÖSYM Tuzağı 2:</b> Sürat skaler, hız vektöreldir! Alınan yol skaler, yer değiştirme vektöreldir!"
+    ],
+    "motivation_quote": "KAMYONET + KISA MUZ = TYT Fizikte bedava +1 net! Çok temiz başlangıç sevgilim! ⚡🌸"
+  },
+  {
+    "topic_id": 502,
+    "topic_name": "2. Madde ve Özellikleri",
+    "title": "Madde ve Özellikleri — Hap Bilgiler 🧊",
+    "icon": "🧊",
+    "sections": [
+      {
+        "heading": "1. Özkütle (Yoğunluk)",
+        "points": [
+          "<b>d = m / V</b> (m: kütle, V: hacim). Sabit sıcaklık ve basınçta özkütle ayırt edici özelliktir.",
+          "Birimler: 1 g/cm³ = 1000 kg/m³. Su +4 °C'de en yüksek özkütleye (1 g/cm³) sahiptir.",
+          "Karışımın özkütlesi: d₁ < d_karışım < d₂ (arada olmak zorundadır!)."
+        ]
+      },
+      {
+        "heading": "2. Dayanıklılık",
+        "points": [
+          "Düzgün geometrik katılarda (küp, silindir, prizma): <b>Dayanıklılık ∝ Kesit Alanı / Hacim = 1 / h</b>.",
+          "Yükseklik (boyut) arttıkça cismin kendi ağırlığına karşı dayanıklılığı AZALIR!"
+        ]
+      },
+      {
+        "heading": "3. Adezyon, Kohezyon, Yüzey Gerilimi, Kılcallık",
+        "points": [
+          "<b>Kohezyon:</b> Aynı tür moleküllerin birbirini çekmesi (su damlasının küresel olması, cıvanın camı ıslatmaması).",
+          "<b>Adezyon:</b> Farklı tür moleküllerin birbirine yapışması (yağmur damlasının cama yapışması).",
+          "<b>Yüzey Gerilimi:</b> Kohezyon kaynaklıdır. Sıcaklık ve deterjan eklemek yüzey gerilimini <b>AZALTIR</b>; tuz eklemek <b>ARTIRIR</b>.",
+          "<b>Kılcallık:</b> İnce boruda sıvının yükselmesi (su) veya alçalması (cıva). Peçetenin suyu çekmesi kılcallıktır."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Adezyon vs Kohezyon:</b> <b>K</b>ohezyon = <b>K</b>endisi (aynı cins) | <b>A</b>dezyon = <b>A</b>rkadaş (farklı cins)."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> Tuz suyun yüzey gerilimini artırır, deterjan/sabun ve sıcaklık ise AZALTIR."
+    ],
+    "motivation_quote": "Adezyon-kohezyon örnekleri günlük hayattan gelir; aklında tutması çok kolay bitanem! 🧊💪"
+  },
+  {
+    "topic_id": 503,
+    "topic_name": "3. Hareket ve Kuvvet",
+    "title": "Hareket ve Kuvvet — Hap Bilgiler 🚗",
+    "icon": "🚗",
+    "sections": [
+      {
+        "heading": "1. Temel Hareket Kavramları",
+        "points": [
+          "<b>Alınan Yol (x):</b> Skaler, izlenen yörüngenin toplam uzunluğu.",
+          "<b>Yer Değiştirme (Δx):</b> Vektörel, başlangıç ile bitiş arası en kısa kuş uçuşu mesafe.",
+          "<b>Sürat = Alınan Yol / Zaman</b> | <b>Hız (v) = Yer Değiştirme / Zaman</b>.",
+          "<b>İvme (a) = Δv / Δt</b> (birim zamandaki hız değişimi, m/s²)."
+        ]
+      },
+      {
+        "heading": "2. Newton'un 3 Hareket Yasası",
+        "points": [
+          "<b>1. Yasa (Eylemsizlik):</b> Net kuvvet 0 ise (F_net = 0) duran cisim durmaya, hareketli cisim sabit hızla gitmeye devam eder.",
+          "<b>2. Yasa (Temel Yasa):</b> <b>F_net = m · a</b> (ivme ile net kuvvet aynı yönlüdür!).",
+          "<b>3. Yasa (Etki-Tepki):</b> Eşit büyüklükte, zıt yönlü ve <b>FARKLI</b> cisimlere etki ederler (birbirini sıfırlamaz!)."
+        ]
+      },
+      {
+        "heading": "3. Sürtünme Kuvveti",
+        "points": [
+          "<b>Statik Sürtünme:</b> Cisim dururken uygulanan kuvvete kadar değer alır (F_s ≤ k·N).",
+          "<b>Kinetik Sürtünme:</b> Cisim hareket ederken sabittir (F_k = k_k·N). Genellikle statik sürtünme maksimumu > kinetik sürtünme."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Etki-Tepki Kuralı:</b> Aynı cisimde değil, hep <b>FARKLI</b> iki cisim üzerindedir — o yüzden birbirini yok etmez!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> Sabit hızla giden bir cisme etki eden net kuvvet <b>SIFIRDIR</b> (F_net = 0)! Hareket için kuvvet şart değil, hız DEĞİŞİMİ için kuvvet şarttır."
+    ],
+    "motivation_quote": "F = m·a ve sabit hızda F_net = 0 bilgisini kaptın mı kuvvet sorularını çözersin sevgilim! 🚗✨"
+  },
+  {
+    "topic_id": 504,
+    "topic_name": "4. İş, Güç ve Enerji",
+    "title": "İş, Güç & Enerji — Hap Bilgiler 🔋",
+    "icon": "🔋",
+    "sections": [
+      {
+        "heading": "1. İş (W) ve Güç (P)",
+        "points": [
+          "<b>İş:</b> <b>W = F · Δx</b> (Birim: Joule, J). Fiziksel iş için kuvvet ile yer değiştirme paralel olmalıdır (dik ise iş = 0!).",
+          "<b>Güç:</b> <b>P = W / t = E / t</b> (Birim: Watt, W = J/s). Birim zamanda yapılan iş."
+        ]
+      },
+      {
+        "heading": "2. Enerji Çeşitleri & Korunum",
+        "points": [
+          "<b>Kinetik Enerji:</b> <b>E_k = ½ · m · v²</b>",
+          "<b>Yerçekimi Potansiyel Enerjisi:</b> <b>E_p = m · g · h</b>",
+          "<b>Yay Potansiyel Enerjisi:</b> <b>E_yay = ½ · k · x²</b>",
+          "<b>Mekanik Enerji:</b> E_mek = E_k + E_p. Sürtünme yoksa korunur; sürtünme varsa ısıya dönüşür (E_ilk = E_son + W_sürtünme)."
+        ]
+      },
+      {
+        "heading": "3. Verim",
+        "points": [
+          "<b>Verim = Alınan Enerji / Verilen Enerji</b> (her zaman %100'den küçüktür!)."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Fiziksel İş Testi:</b> Sırtında çanta taşıyarak düz yolda yürümek → ağırlık düşey, yol yatay (dik!) → yerçekimine karşı fiziksel <b>iş = 0</b>!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> Enerji toplamda DAİMA korunur; sürtünmeli ortamda korunmayan şey sadece <b>mekanik enerji</b>dir (bir kısmı ısıya döner)."
+    ],
+    "motivation_quote": "Formüller kısa, sorular net! Birkaç soruyla hemen elin alışır bitanem! 🔋🌟"
+  },
+  {
+    "topic_id": 505,
+    "topic_name": "5. Isı, Sıcaklık ve Genleşme",
+    "title": "Isı, Sıcaklık & Genleşme — Hap Bilgiler 🌡️",
+    "icon": "🌡️",
+    "sections": [
+      {
+        "heading": "1. Isı vs Sıcaklık & Termometreler",
+        "points": [
+          "<b>Sıcaklık:</b> Ortalama kinetik enerjinin göstergesi (enerji değildir!). Termometre ile ölçülür, SI birimi Kelvin (K).",
+          "<b>Isı:</b> Sıcaklık farkından dolayı aktarılan <b>enerji</b>dir. Kalorimetre kabıyla hesaplanır, birimi Joule/cal.",
+          "<b>Dönüşüm:</b> C / 100 = (F - 32) / 180 = (K - 273) / 100."
+        ]
+      },
+      {
+        "heading": "2. Isı Formülleri & Hal Değişimi",
+        "points": [
+          "Sıcaklık değişimi: <b>Q = m · c · ΔT</b> (C = m·c ısı sığasıdır).",
+          "Hal değişimi (sıcaklık sabit!): <b>Q = m · L</b>.",
+          "<b>Isı İletim Yolları:</b> İletim (katılar), Konveksiyon/Taşıma (sıvı ve gazlar), Işıma/Radyasyon (boşlukta da olur, Güneş → Dünya)."
+        ]
+      },
+      {
+        "heading": "3. Genleşme",
+        "points": [
+          "Sıcaklık artınca katı/sıvılar genellikle genleşir (<b>ΔL = L₀ · λ · ΔT</b>). Suyun istisnası: 0 °C → +4 °C arası hacmi KÜÇÜLÜR (+4 °C'de en yoğun!)."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Kel Macit & Kel Mutlu:</b> Sıcaklık değişimi = <b>Q = m·c·ΔT</b> ('Kel Macit') | Hal değişimi = <b>Q = m·L</b> ('Kel Mutlu')."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> 'Bir maddenin ısısı 30 °C'dir' ifadesi <b>KESİNLİKLE YANLIŞTIR</b>! Maddenin ısısı olmaz, sıcaklığı veya iç enerjisi olur. Isı sadece alınıp verilen enerjidir."
+    ],
+    "motivation_quote": "Kel Macit ve ısı-sıcaklık farkı TYT'nin en çok sorulan klasiğidir. Bu kartla garanti +1! 🌡️❤️"
+  },
+  {
+    "topic_id": 506,
+    "topic_name": "6. Elektrostatik ve Elektrik",
+    "title": "Elektrostatik & Elektrik — Hap Bilgiler ⚡",
+    "icon": "💡",
+    "sections": [
+      {
+        "heading": "1. Elektrostatik (Durgun Elektrik)",
+        "points": [
+          "Aynı yükler iter, zıt yükler çeker. Nötr cisimler yüklü cisimler tarafından çekilebilir.",
+          "<b>Sürtünme:</b> Cam çubuk (+), İpek kumaş (-) | Ebonit çubuk (-), Yün kumaş (+).",
+          "<b>Yük Dağılımı:</b> İletkenlerde yükler yalnızca <b>dış yüzeyde</b> toplanır (Faraday kafesi)."
+        ]
+      },
+      {
+        "heading": "2. Elektrik Akımı & Ohm Yasası",
+        "points": [
+          "<b>Akım Şiddeti:</b> <b>I = q / t</b> (Birim: Amper). Elektronların ters yönünde kabul edilir.",
+          "<b>Direnç:</b> <b>R = ρ · L / A</b> (uzunluk arttıkça artar, kesit arttıkça azalır).",
+          "<b>Ohm Yasası:</b> <b>V = I · R</b>.",
+          "<b>Seri Bağlama:</b> R_eş = R₁ + R₂ (akım aynı, gerilim paylaşılır) | <b>Paralel Bağlama:</b> 1/R_eş = 1/R₁ + 1/R₂ (gerilim aynı, akım paylaşılır)."
+        ]
+      },
+      {
+        "heading": "3. Elektriksel Güç & Enerji",
+        "points": [
+          "<b>Güç:</b> <b>P = V · I = I² · R = V² / R</b> (Birim: Watt). Lamba parlaklığı = lambanın gücüdür!",
+          "<b>Enerji:</b> <b>E = P · t = V · I · t</b>."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Vır Kuralı:</b> <b>V = I · R</b> (gerilim = akım × direnç).",
+      "💡 <b>Sürtünme Kodu:</b> <b>E</b>bonit → <b>E</b>ksi (-) | <b>C</b>am → Po<b>z</b>itif (+)."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> İki cisim yüklenirken <b>protonlar ASLA hareket etmez</b>! Sadece elektronlar (negatif yükler) yer değiştirir."
+    ],
+    "motivation_quote": "Vır kuralını ve elektron hareketini unutma; elektrik soruları artık korkulu rüya değil aşkım! 💡⚡"
+  },
+  {
+    "topic_id": 507,
+    "topic_name": "7. Basınç ve Kaldırma Kuvveti",
+    "title": "Basınç & Kaldırma Kuvveti — Hap Bilgiler 🌊",
+    "icon": "🌊",
+    "sections": [
+      {
+        "heading": "1. Katı, Sıvı ve Gaz Basıncı",
+        "points": [
+          "<b>Katı Basıncı:</b> <b>P = G / S</b> (yüzey alanı arttıkça basınç azalır; kar ayakkabısı, tank paleti). Düzgün katıda <b>P = h·d·g</b>.",
+          "<b>Sıvı Basıncı:</b> <b>P = h · d · g</b> (kabın şekline ve sıvı miktarına BAĞLI DEĞİLDİR!).",
+          "<b>Pascal Prensibi:</b> Sıvılar üzerine uygulanan basıncı her yöne aynen iletir (hidrolik fren, kriko).",
+          "<b>Bernoulli İlkesi:</b> Akışkanın hızı arttığı yerde basıncı <b>AZALIR</b> (uçak kanadı, rüzgârda şemsiyenin ters dönmesi)."
+        ]
+      },
+      {
+        "heading": "2. Kaldırma Kuvveti (F_k)",
+        "points": [
+          "<b>F_k = V_batan · d_sıvı · g</b>.",
+          "<b>Yüzen (d_cisim < d_sıvı):</b> F_k = G_cisim.",
+          "<b>Askıda Kalan (d_cisim = d_sıvı):</b> F_k = G_cisim.",
+          "<b>Batan (d_cisim > d_sıvı):</b> F_k < G_cisim (kabın dibi tepki kuvveti uygular!)."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Yüzen & Askıda:</b> İkisinde de kaldırma kuvveti ağırlığa <b>EŞİTTİR</b> (F_k = G)! Sadece batan cisimde F_k < G'dir."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> Sıvı basıncı (P = h·d·g) kabın genişliğine veya şekline BAĞLI DEĞİLDİR; yalnızca derinlik (h) ve özkütleye (d) bağlıdır!"
+    ],
+    "motivation_quote": "Hadige (h·d·g) ve Bernoulli ile basınç sorularını su gibi akıtıp geçersin bitanem! 🌊🌸"
+  },
+  {
+    "topic_id": 508,
+    "topic_name": "8. Dalgalar ve Optik",
+    "title": "Dalgalar & Optik — Hap Bilgiler 🌈",
+    "icon": "🌈",
+    "sections": [
+      {
+        "heading": "1. Dalgalar Temel Kurallar",
+        "points": [
+          "<b>Altın Formül:</b> <b>v = λ · f</b> (hız = dalga boyu × frekans). Periyot: <b>T · f = 1</b>.",
+          "<b>Hız</b> yalnızca <b>ORTAM</b>a bağlıdır! <b>Frekans</b> ise yalnızca <b>KAYNAK</b>a bağlıdır (ortam değişince frekans değişmez!).",
+          "<b>Mekanik Dalgalar (ortam şart):</b> Yay, su, ses, deprem. <b>Elektromanyetik Dalgalar (boşlukta yayılır):</b> Işık, radyo, X-ışını.",
+          "<b>Ses:</b> Boyuna dalgadır. Frekans → yükseklik (ince/kalın). Genlik → şiddet (gürlük). Hızı en fazla <b>katıda</b>, sonra sıvı, en az gazda."
+        ]
+      },
+      {
+        "heading": "2. Optik: Aydınlanma, Yansıma & Renkler",
+        "points": [
+          "<b>Işık Şiddeti (I, candela):</b> Kaynağa bağlı. <b>Işık Akısı (Φ, lumen):</b> Φ = 4πI (küre için). <b>Aydınlanma (E = I / d²):</b> Mesafenin karesiyle ters orantılı.",
+          "<b>Işık Ana Renkleri:</b> Kırmızı + Yeşil + Mavi = <b>Beyaz</b>. (K+Y=Sarı, K+M=Magenta, Y+M=Cyan).",
+          "<b>Boya Ana Renkleri:</b> Sarı + Magenta + Cyan = <b>Siyah</b>."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Dalga Değişmezleri:</b> '<b>H</b>ız → <b>O</b>rtam, <b>F</b>rekans → <b>K</b>aynak!' (HOFK).",
+      "💡 <b>Işık vs Boya:</b> Işıkta tüm ana renkler = <b>Beyaz</b>, boyada tüm ana renkler = <b>Siyah</b>."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> Ses dalgaları <b>boşlukta yayılmaz</b> (uzayda ses duyulmaz)! Sesin hızı yüksekliğine (frekansına) değil sadece ortama bağlıdır."
+    ],
+    "motivation_quote": "Son Fizik ünitesi! Işık renkleri ve dalgalar TYT'de çok sevilir, kesin yakalarsın sevgilim! 🌈🏆"
+  }
+]

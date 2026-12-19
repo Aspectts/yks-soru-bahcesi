@@ -3,9 +3,28 @@
 const API_BASE = '/api';
 
 const api = {
+  getProfile() {
+    try {
+      const p = localStorage.getItem('yks_profile');
+      return p === 'misafir' ? 'misafir' : 'gulse';
+    } catch {
+      return 'gulse';
+    }
+  },
+
+  setProfile(profile) {
+    const clean = profile === 'misafir' ? 'misafir' : 'gulse';
+    try {
+      localStorage.setItem('yks_profile', clean);
+    } catch {}
+    return clean;
+  },
+
   async get(endpoint) {
     try {
-      const res = await fetch(`${API_BASE}${endpoint}`);
+      const res = await fetch(`${API_BASE}${endpoint}`, {
+        headers: { 'X-Profile': this.getProfile() }
+      });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       return await res.json();
     } catch (err) {
@@ -18,7 +37,10 @@ const api = {
     try {
       const res = await fetch(`${API_BASE}${endpoint}`, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          'X-Profile': this.getProfile()
+        },
         body: JSON.stringify(data)
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -61,18 +83,34 @@ const api = {
   },
 
   startMiniDeneme() {
-    return this.post('/quizzes/start', {
-      mode: 'tyt_mini_deneme'
-    });
+    return this.startExam('tyt_mini_deneme');
   },
 
-  submitAnswer({ quiz_id, question_id, selected_option, time_spent }) {
+  startExam(mode) {
+    return this.post('/quizzes/start', { mode });
+  },
+
+  getQuestionById(id) {
+    return this.get(`/questions?id=${encodeURIComponent(id)}&limit=1`);
+  },
+
+  submitAnswer({ quiz_id, question_id, selected_option, time_spent, is_blank = false }) {
     return this.post('/quizzes/answer', {
       quiz_id,
       question_id,
       selected_option,
-      time_spent
+      time_spent,
+      is_blank
     });
+  },
+
+  // Favorites
+  getFavorites() {
+    return this.get('/favorites');
+  },
+
+  toggleFavorite(question_id, note = '') {
+    return this.post('/favorites/toggle', { question_id, note });
   },
 
   finishQuiz(quiz_id) {

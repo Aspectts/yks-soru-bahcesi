@@ -882,5 +882,107 @@
     ],
     "cevap": "D) Yay dalgaları",
     "aciklama": "Dalgalar, ortam taneciklerinin titreşim doğrultusu ile dalganın ilerleme doğrultusu arasındaki ilişkiye göre enine ve boyuna dalgalar olarak sınıflandırılır. Enine dalgalarda titreşim ve ilerleme doğrultuları birbirine dik, boyuna dalgalarda ise birbirine paraleldir. X ışınları, gama (γ) ışınları ve görünür ışık birer elektromanyetik dalgadır ve elektromanyetik dalgalar yalnızca enine dalga özelliği gösterir. Ses dalgaları ise yalnızca boyuna dalga özelliği gösterir. Yay dalgaları ise oluşturulma biçimine göre (örneğin bir sarmal yayı ileri-geri çekip bırakarak boyuna, yukarı-aşağı sallayarak enine) hem enine hem de boyuna dalga özelliği gösterebilir. Bu nedenle doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_img_001",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Işığın yansıması aşağıda iki ayrı şekilde gösterilmiştir.\nBuna göre,\nI. Şekil-I'deki yansıma pürüzsüz yüzeyde meydana gelmiştir.\nII. Şekil-II'deki yansımada gelme açısı yansıma açısına eşit değildir.\nIII. Cisimlerin görülebilmesi, renklerinin ve şekillerinin ayırt edilebilmesi Şekil-II'deki yansıma sonucu gerçekleşir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p231_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Şekil-I paralel gelen ışınların paralel yansıdığı düzgün yansımadır ve pürüzsüz yüzeyde oluşur (I doğru).\n2) Şekil-II dağınık yansımadır; ancak yansıma kanunu burada da geçerlidir, her bir ışın için gelme açısı yansıma açısına daima eşittir (II yanlış).\n3) Günlük hayatta cisimleri her açıdan görebilmemiz dağınık yansıma sayesinde olur (III doğru)."
+  },
+  {
+    "id": "fiz_08_bs_img_002",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Düzlem aynalara gönderilen I₁ ve I₂ ışınları şekillerdeki gibi yansımaktadır.\nBuna göre, I₁ ışınının gelme açısının I₂ ışınının yansıma açısına oranı kaçtır?",
+    "gorsel": "img/fiz_bs_p231_q2.jpg",
+    "siklar": [
+      "A) 1/2",
+      "B) 2/3",
+      "C) 3/4",
+      "D) 4/5",
+      "E) 1"
+    ],
+    "cevap": "C) 3/4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Şekil-I'de gelen ve yansıyan ışın arasındaki açı 60°'dir. Normal bu açıyı iki eş parçaya böldüğünden I₁'in gelme açısı 60° / 2 = 30° olur.\n2) Şekil-II'de ışının ayna yüzeyi ile yaptığı açı 50° olarak verilmiştir. Gelme/yansıma açısı normalle yapılan açı olduğundan 90° - 50° = 40° olur.\n3) İstenen oran 30° / 40° = 3/4 bulunur."
+  },
+  {
+    "id": "fiz_08_bs_img_003",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "K, L düzlem aynaları ile oluşturulan sisteme gönderilen I ışını şekildeki gibidir.\nBuna göre, I ışınının L aynasından yansıma açısı kaç derecedir?",
+    "gorsel": "img/fiz_bs_p231_q3.jpg",
+    "siklar": [
+      "A) 25",
+      "B) 35",
+      "C) 45",
+      "D) 50",
+      "E) 65"
+    ],
+    "cevap": "A) 25",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) K aynası düşey, L aynası yatay yerleştirildiği için aralarındaki açı 90°'dir.\n2) I ışını düşey K aynasıyla 25° açı yaparak geldiğinden aynı 25° açıyla aşağı-sağa doğru yansır.\n3) L aynasının normali düşey doğrultuda olduğu için ışın L'nin normaliyle de 25° açı yapar; dolayısıyla L aynasından yansıma açısı 25° olur."
+  },
+  {
+    "id": "fiz_08_bs_img_004",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Düz aynada yansıma kurallarını birbirine anlatan üç öğrenci aşağıdaki X, Y, Z aynalarını çiziyorlar. Bu aynaların K, L, M noktalarına doğru ışın geldiğinde ışığın yansımasını çizebilmek için K, L, M noktalarında aynaya normal çiziyorlar.\nBuna göre hangi noktalardaki normal çizgisi yanlış çizilmiştir?",
+    "gorsel": "img/fiz_bs_p231_q4.jpg",
+    "siklar": [
+      "A) Yalnız K",
+      "B) Yalnız L",
+      "C) Yalnız M",
+      "D) K ve L",
+      "E) L ve M"
+    ],
+    "cevap": "B) Yalnız L",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Normal çizgisi aynaya tam 90° (dik) olmalıdır. Kareli düzlemde eğimi a/b olan doğrunun dikmesi -b/a eğiminde olur.\n2) X aynası 1'e 1 (köşegen) eğimli, K'deki normal de ters köşegen (dik, doğru). Z aynası 1 sağa 2 yukarı eğimli, M'deki normal 2 sola 1 yukarı (dik, doğru).\n3) Y aynası 2 sağa 1 yukarı eğimli olduğundan normalinin 1 sağa 2 aşağı olması gerekirdi; L'deki çizgi 2 sağa 1 aşağı çizildiği için yanlıştır."
+  },
+  {
+    "id": "fiz_08_bs_img_005",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Düzlem aynaya X, Y ve Z ışınları şekildeki gibi gönderilmektedir.\nBuna göre, hangi ışınlar aynadan yansıdıktan sonra K noktasından geçer?",
+    "gorsel": "img/fiz_bs_p232_q5.jpg",
+    "siklar": [
+      "A) Yalnız X",
+      "B) Yalnız Y",
+      "C) X ve Y",
+      "D) X ve Z",
+      "E) X, Y ve Z"
+    ],
+    "cevap": "E) X, Y ve Z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Ayna 45° (köşegen) eğimlidir. Böyle bir aynada yansıyan ışının (yatay, düşey) adımları yer değiştirir.\n2) X ışını düşey yukarı (0, +1) gelir → yatay sağa (+1, 0) yansır ve K noktasından geçer.\n3) Y ışını (-1, +2) doğrultusunda gelir → (+2, -1) doğrultusunda yansıyıp K'den geçer. Z ışını (-2, +1) doğrultusunda gelir → (+1, -2) doğrultusunda yansıyıp K'den geçer. Üçü de K noktasından geçer."
+  },
+  {
+    "id": "fiz_08_bs_img_006",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "K ve L aynalarından oluşturulmuş optik düzeneğe I₁ ışını şekildeki gibi gönderilmiştir.\nI₁ ışını, K düzlem aynasından ikinci defa yansıdığında kendi üzerinden geri döndüğüne göre, α açısı kaç derecedir?",
+    "gorsel": "img/fiz_bs_p232_q6.jpg",
+    "siklar": [
+      "A) 10",
+      "B) 40",
+      "C) 50",
+      "D) 70",
+      "E) 80"
+    ],
+    "cevap": "A) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Işının K aynasından ikinci kez yansıdığında kendi üzerinden geri dönmesi için K'ye 90° (dik) gelmesi gerekir.\n2) K ve L aynaları arasındaki açı 40° olduğundan, dik gelen ışının oluşturduğu dik üçgende ışının L aynasıyla yaptığı açı 90° - 40° = 50° bulunur.\n3) L'den yansıma kanunu gereği gelen ışın da L ile 50° açı yapar. Üçgende bir dış açı kendine komşu olmayan iki iç açının toplamına eşit olduğundan 50° = 40° + α → α = 10° bulunur."
   }
 ]

@@ -139,6 +139,53 @@ def init_db():
         created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
     )''')
 
+    # 8. Profile-bazlı Yanlış Defteri (Gülse / Misafir ayrımı)
+    cursor.execute('''
+    CREATE TABLE IF NOT EXISTS profile_wrong_notebook (
+        profile TEXT NOT NULL DEFAULT 'gulse',
+        question_id TEXT NOT NULL,
+        wrong_count INTEGER DEFAULT 1,
+        correct_streak INTEGER DEFAULT 0,
+        last_wrong_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+        next_review_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+        mastered INTEGER DEFAULT 0,
+        notes TEXT,
+        PRIMARY KEY (profile, question_id)
+    )''')
+
+    # 9. Favori Sorular (Yıldızlı / Tekrar Bakacaklarım)
+    cursor.execute('''
+    CREATE TABLE IF NOT EXISTS favorites (
+        profile TEXT NOT NULL DEFAULT 'gulse',
+        question_id TEXT NOT NULL,
+        note TEXT DEFAULT '',
+        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+        PRIMARY KEY (profile, question_id)
+    )''')
+
+    # Güvenli şema göçleri (mevcut veriler korunur)
+    for alter_sql in [
+        "ALTER TABLE quizzes ADD COLUMN profile TEXT DEFAULT 'gulse'",
+        "ALTER TABLE quizzes ADD COLUMN blank_count INTEGER DEFAULT 0",
+        "ALTER TABLE attempts ADD COLUMN profile TEXT DEFAULT 'gulse'",
+        "ALTER TABLE attempts ADD COLUMN is_blank INTEGER DEFAULT 0",
+    ]:
+        try:
+            cursor.execute(alter_sql)
+        except Exception:
+            pass
+
+    # Eski wrong_notebook kayıtlarını 'gulse' profiline aktar (bir kez / güvenli)
+    try:
+        cursor.execute('''
+        INSERT OR IGNORE INTO profile_wrong_notebook
+            (profile, question_id, wrong_count, correct_streak, last_wrong_at, next_review_at, mastered, notes)
+        SELECT 'gulse', question_id, wrong_count, correct_streak, last_wrong_at, next_review_at, mastered, notes
+        FROM wrong_notebook
+        ''')
+    except Exception:
+        pass
+
     # Seed Subjects
     cursor.execute("INSERT OR IGNORE INTO subjects (id, name, slug, icon, description) VALUES (1, 'Matematik', 'matematik', '📐', 'YKS TYT Matematik Soru Bankası')")
     cursor.execute("INSERT OR IGNORE INTO subjects (id, name, slug, icon, description) VALUES (2, 'Biyoloji', 'biyoloji', '🧬', 'YKS TYT & AYT Biyoloji Soru Bahçesi')")
@@ -257,11 +304,15 @@ class AppHandler(BaseHTTPRequestHandler):
         self.send_header('Content-Length', '0')
         self.end_headers()
 
+    def get_profile(self):
+        p = (self.headers.get('X-Profile') or 'gulse').strip().lower()
+        return 'misafir' if p == 'misafir' else 'gulse'
+
     def end_headers(self):
         # CORS & Security headers
         self.send_header('Access-Control-Allow-Origin', '*')
         self.send_header('Access-Control-Allow-Methods', 'GET, POST, OPTIONS, PUT, DELETE')
-        self.send_header('Access-Control-Allow-Headers', 'Content-Type, Authorization')
+        self.send_header('Access-Control-Allow-Headers', 'Content-Type, Authorization, X-Profile')
         super().end_headers()
 
     def do_OPTIONS(self):
@@ -313,6 +364,8 @@ class AppHandler(BaseHTTPRequestHandler):
                     self.handle_get_analytics_overview()
                 elif path == "/api/notes":
                     self.handle_get_notes()
+                elif path == "/api/favorites":
+                    self.handle_get_favorites()
                 elif path.startswith("/api/quizzes/") and path.endswith("/result"):
                     quiz_id = int(path.split("/")[3])
                     self.handle_get_quiz_result(quiz_id)
@@ -345,6 +398,9 @@ class AppHandler(BaseHTTPRequestHandler):
             elif path == "/api/notes":
                 data = self.read_json_body()
                 self.handle_add_note(data)
+            elif path == "/api/favorites/toggle":
+                data = self.read_json_body()
+                self.handle_toggle_favorite(data)
             elif path == "/api/questions/manual":
                 data = self.read_json_body()
                 self.handle_add_manual_question(data)
@@ -360,6 +416,7 @@ class AppHandler(BaseHTTPRequestHandler):
     # ------------------ API HANDLERS ------------------
 
     def handle_get_subjects(self):
+        profile = self.get_profile()
         conn = get_db()
         cursor = conn.cursor()
         cursor.execute("SELECT * FROM subjects ORDER BY id ASC")
@@ -372,11 +429,13 @@ class AppHandler(BaseHTTPRequestHandler):
             cursor.execute('''
             SELECT 
                 COUNT(*) as total_attempts,
-                SUM(is_correct) as correct_attempts
+                COALESCE(SUM(a.is_correct), 0) as correct_attempts
             FROM attempts a
             JOIN questions q ON a.question_id = q.id
             WHERE q.subject_id = ?
-            ''', (subj["id"],))
+              AND COALESCE(a.profile, 'gulse') = ?
+              AND COALESCE(a.is_blank, 0) = 0
+            ''', (subj["id"], profile))
             stats = cursor.fetchone()
             tot = stats["total_attempts"] or 0
             cor = stats["correct_attempts"] or 0
@@ -384,18 +443,19 @@ class AppHandler(BaseHTTPRequestHandler):
             subj["correct_attempts"] = cor
             subj["accuracy_rate"] = round((cor / tot * 100), 1) if tot > 0 else 0
             
-            # Yanlış soru sayısı
+            # Yanlış soru sayısı (profile bazlı)
             cursor.execute('''
-            SELECT COUNT(*) as cnt FROM wrong_notebook w
+            SELECT COUNT(*) as cnt FROM profile_wrong_notebook w
             JOIN questions q ON w.question_id = q.id
-            WHERE q.subject_id = ? AND w.mastered = 0
-            ''', (subj["id"],))
+            WHERE q.subject_id = ? AND w.profile = ? AND w.mastered = 0
+            ''', (subj["id"], profile))
             subj["active_wrong_count"] = cursor.fetchone()["cnt"]
             
         conn.close()
-        self.json_response({"success": True, "subjects": subjects})
+        self.json_response({"success": True, "subjects": subjects, "profile": profile})
 
     def handle_get_topics(self, params):
+        profile = self.get_profile()
         conn = get_db()
         cursor = conn.cursor()
         
@@ -438,11 +498,13 @@ class AppHandler(BaseHTTPRequestHandler):
             cursor.execute('''
             SELECT 
                 COUNT(*) as total,
-                SUM(is_correct) as correct
+                COALESCE(SUM(a.is_correct), 0) as correct
             FROM attempts a
             JOIN questions q ON a.question_id = q.id
             WHERE q.topic_id = ?
-            ''', (t["id"],))
+              AND COALESCE(a.profile, 'gulse') = ?
+              AND COALESCE(a.is_blank, 0) = 0
+            ''', (t["id"], profile))
             stat = cursor.fetchone()
             tot = stat["total"] or 0
             cor = stat["correct"] or 0
@@ -455,24 +517,35 @@ class AppHandler(BaseHTTPRequestHandler):
         self.json_response({"success": True, "topics": filtered_topics})
 
     def handle_get_questions(self, params):
+        profile = self.get_profile()
         conn = get_db()
         cursor = conn.cursor()
         
-        query = "SELECT * FROM questions WHERE 1=1"
+        query = """
+            SELECT q.*, t.name as topic_name, s.name as subject_name
+            FROM questions q
+            LEFT JOIN topics t ON q.topic_id = t.id
+            LEFT JOIN subjects s ON q.subject_id = s.id
+            WHERE 1=1
+        """
         args = []
+
+        if "id" in params and params["id"][0]:
+            query += " AND q.id = ?"
+            args.append(str(params["id"][0]))
         
         if "subject" in params:
             subj_val = params["subject"][0]
             if subj_val != "all":
-                query += " AND subject_id IN (SELECT id FROM subjects WHERE slug = ? OR name LIKE ?)"
+                query += " AND q.subject_id IN (SELECT id FROM subjects WHERE slug = ? OR name LIKE ?)"
                 args.extend([subj_val, f"%{subj_val}%"])
                 
         if "topic_id" in params and params["topic_id"][0] != "all":
-            query += " AND topic_id = ?"
+            query += " AND q.topic_id = ?"
             args.append(int(params["topic_id"][0]))
             
         if "difficulty" in params and params["difficulty"][0] != "all":
-            query += " AND difficulty = ?"
+            query += " AND q.difficulty = ?"
             args.append(params["difficulty"][0])
             
         limit = int(params.get("limit", [50])[0])
@@ -481,12 +554,16 @@ class AppHandler(BaseHTTPRequestHandler):
         
         cursor.execute(query, tuple(args))
         rows = cursor.fetchall()
+
+        cursor.execute("SELECT question_id FROM favorites WHERE profile = ?", (profile,))
+        fav_ids = {r["question_id"] for r in cursor.fetchall()}
         
         questions = []
         for r in rows:
             item = dict(r)
             item["options"] = json.loads(item["options_json"])
             del item["options_json"]
+            item["is_favorite"] = item["id"] in fav_ids
             questions.append(item)
             
         conn.close()
@@ -494,21 +571,19 @@ class AppHandler(BaseHTTPRequestHandler):
 
     def handle_get_summaries(self, params):
         summaries = []
-        bio_path = os.path.join(DATA_DIR, "summaries", "biyoloji_ozetler.json")
-        math_path = os.path.join(DATA_DIR, "summaries", "matematik_ozetler.json")
-        
-        if os.path.exists(bio_path):
-            try:
-                with open(bio_path, "r", encoding="utf-8") as f:
-                    summaries.extend(json.load(f))
-            except Exception as e:
-                print(f"[Uyarı] Biyoloji özetleri okunamadı: {e}")
-        if os.path.exists(math_path):
-            try:
-                with open(math_path, "r", encoding="utf-8") as f:
-                    summaries.extend(json.load(f))
-            except Exception as e:
-                print(f"[Uyarı] Matematik özetleri okunamadı: {e}")
+        for fname in [
+            "biyoloji_ozetler.json",
+            "matematik_ozetler.json",
+            "kimya_ozetler.json",
+            "fizik_ozetler.json",
+        ]:
+            fpath = os.path.join(DATA_DIR, "summaries", fname)
+            if os.path.exists(fpath):
+                try:
+                    with open(fpath, "r", encoding="utf-8") as f:
+                        summaries.extend(json.load(f))
+                except Exception as e:
+                    print(f"[Uyarı] {fname} okunamadı: {e}")
                     
         topic_id = params.get("topic_id", [None])[0]
         subject_id = params.get("subject_id", [None])[0]
@@ -562,15 +637,19 @@ class AppHandler(BaseHTTPRequestHandler):
         self.json_response({"success": True, "summaries": summaries})
 
     def handle_start_quiz(self, data):
+        profile = self.get_profile()
         conn = get_db()
         cursor = conn.cursor()
         
         subject_id = data.get("subject_id")
         topic_id = data.get("topic_id")
         difficulty = data.get("difficulty")
-        mode = data.get("mode", "standard") # standard, topic, reinforcement, tyt_mini_deneme, temel_sinirsiz
+        mode = data.get("mode", "standard") # standard, topic, reinforcement, tyt_mini_deneme, tyt_fen_deneme, tyt_mat_deneme, temel_sinirsiz
         count = int(data.get("count", 10))
         exclude_ids = data.get("exclude_ids") or []
+
+        exam_mode = False
+        time_limit_seconds = None
         
         # Soru havuzunu hazırla
         q_pool = []
@@ -621,6 +700,8 @@ class AppHandler(BaseHTTPRequestHandler):
                     "source": gq["source"],
                 })
         elif mode == "tyt_mini_deneme":
+            exam_mode = True
+            time_limit_seconds = 420 # 7 dakika
             # 6 Soruluk TYT Biyoloji Prova Denemesi: 6 üniteden tam 1'er soru
             cursor.execute("SELECT id, name FROM topics WHERE subject_id = 2 ORDER BY id ASC")
             bio_topics = [dict(r) for r in cursor.fetchall()]
@@ -632,33 +713,135 @@ class AppHandler(BaseHTTPRequestHandler):
             for i, topic in enumerate(bio_topics):
                 target_diff = diff_patterns[i % len(diff_patterns)]
                 cursor.execute("""
-                    SELECT q.*, t.name as topic_name 
+                    SELECT q.*, t.name as topic_name, s.name as subject_name
                     FROM questions q 
-                    JOIN topics t ON q.topic_id = t.id 
+                    JOIN topics t ON q.topic_id = t.id
+                    JOIN subjects s ON q.subject_id = s.id
                     WHERE q.topic_id = ? AND q.difficulty LIKE ? 
-                    ORDER BY RANDOM() LIMIT 1
-                """, (topic["id"], f"%{target_diff}%"))
+                    ORDER BY
+                        CASE WHEN q.id NOT IN (SELECT DISTINCT question_id FROM attempts WHERE COALESCE(profile, 'gulse') = ?) THEN 0 ELSE 1 END,
+                        RANDOM()
+                    LIMIT 1
+                """, (topic["id"], f"%{target_diff}%", profile))
                 q_row = cursor.fetchone()
                 if not q_row:
                     cursor.execute("""
-                        SELECT q.*, t.name as topic_name 
+                        SELECT q.*, t.name as topic_name, s.name as subject_name
                         FROM questions q 
-                        JOIN topics t ON q.topic_id = t.id 
+                        JOIN topics t ON q.topic_id = t.id
+                        JOIN subjects s ON q.subject_id = s.id
                         WHERE q.topic_id = ? 
                         ORDER BY RANDOM() LIMIT 1
                     """, (topic["id"],))
                     q_row = cursor.fetchone()
                 if q_row:
                     q_pool.append(dict(q_row))
+        elif mode == "tyt_fen_deneme":
+            exam_mode = True
+            time_limit_seconds = 1200 # 20 dakika
+            # Gerçek TYT Fen dağılımı: 7 Fizik (4), 7 Kimya (3), 6 Biyoloji (2) = 20 soru
+            fen_plan = [(4, 7), (3, 7), (2, 6)]
+            picked_ids = set()
+            for s_id, needed in fen_plan:
+                cursor.execute("SELECT id FROM topics WHERE subject_id = ? ORDER BY RANDOM()", (s_id,))
+                topic_ids = [r["id"] for r in cursor.fetchall()]
+                sub_picked = []
+                # Önce farklı konulardan 1'er çözülmemiş soru seç
+                for tid in topic_ids:
+                    if len(sub_picked) >= needed:
+                        break
+                    cursor.execute("""
+                        SELECT q.*, t.name as topic_name, s.name as subject_name
+                        FROM questions q
+                        JOIN topics t ON q.topic_id = t.id
+                        JOIN subjects s ON q.subject_id = s.id
+                        WHERE q.topic_id = ? AND q.subject_id = ?
+                        ORDER BY
+                            CASE WHEN q.id NOT IN (SELECT DISTINCT question_id FROM attempts WHERE COALESCE(profile, 'gulse') = ?) THEN 0 ELSE 1 END,
+                            RANDOM()
+                        LIMIT 1
+                    """, (tid, s_id, profile))
+                    row = cursor.fetchone()
+                    if row and row["id"] not in picked_ids:
+                        sub_picked.append(dict(row))
+                        picked_ids.add(row["id"])
+                # Eksik kalırsa (ör. Biyoloji 6 ünite = tamam, ama Fizik/Kimya az ise) tamamla
+                if len(sub_picked) < needed:
+                    rem = needed - len(sub_picked)
+                    placeholders = ",".join(["?"] * len(picked_ids)) if picked_ids else "''"
+                    sql_fill = f"""
+                        SELECT q.*, t.name as topic_name, s.name as subject_name
+                        FROM questions q
+                        JOIN topics t ON q.topic_id = t.id
+                        JOIN subjects s ON q.subject_id = s.id
+                        WHERE q.subject_id = ? AND q.id NOT IN ({placeholders})
+                        ORDER BY
+                            CASE WHEN q.id NOT IN (SELECT DISTINCT question_id FROM attempts WHERE COALESCE(profile, 'gulse') = ?) THEN 0 ELSE 1 END,
+                            RANDOM()
+                        LIMIT ?
+                    """
+                    fill_args = (s_id, *picked_ids, profile, rem) if picked_ids else (s_id, profile, rem)
+                    cursor.execute(sql_fill, fill_args)
+                    for row in cursor.fetchall():
+                        sub_picked.append(dict(row))
+                        picked_ids.add(row["id"])
+                q_pool.extend(sub_picked)
+        elif mode == "tyt_mat_deneme":
+            exam_mode = True
+            time_limit_seconds = 1500 # 25 dakika
+            # 20 Soruluk TYT Matematik Mini Deneme (Temel hariç, konulara dengeli dağılım)
+            cursor.execute("SELECT id FROM topics WHERE subject_id = 1 ORDER BY RANDOM()")
+            math_topic_ids = [r["id"] for r in cursor.fetchall()]
+            picked_ids = set()
+            for tid in math_topic_ids:
+                if len(q_pool) >= 20:
+                    break
+                cursor.execute("""
+                    SELECT q.*, t.name as topic_name, s.name as subject_name
+                    FROM questions q
+                    JOIN topics t ON q.topic_id = t.id
+                    JOIN subjects s ON q.subject_id = s.id
+                    WHERE q.topic_id = ? AND q.subject_id = 1 AND q.difficulty != 'Temel'
+                    ORDER BY
+                        CASE WHEN q.id NOT IN (SELECT DISTINCT question_id FROM attempts WHERE COALESCE(profile, 'gulse') = ?) THEN 0 ELSE 1 END,
+                        RANDOM()
+                    LIMIT 1
+                """, (tid, profile))
+                row = cursor.fetchone()
+                if row and row["id"] not in picked_ids:
+                    q_pool.append(dict(row))
+                    picked_ids.add(row["id"])
+            if len(q_pool) < 20:
+                rem = 20 - len(q_pool)
+                placeholders = ",".join(["?"] * len(picked_ids)) if picked_ids else "''"
+                sql_fill = f"""
+                    SELECT q.*, t.name as topic_name, s.name as subject_name
+                    FROM questions q
+                    JOIN topics t ON q.topic_id = t.id
+                    JOIN subjects s ON q.subject_id = s.id
+                    WHERE q.subject_id = 1 AND q.difficulty != 'Temel' AND q.id NOT IN ({placeholders})
+                    ORDER BY
+                        CASE WHEN q.id NOT IN (SELECT DISTINCT question_id FROM attempts WHERE COALESCE(profile, 'gulse') = ?) THEN 0 ELSE 1 END,
+                        RANDOM()
+                    LIMIT ?
+                """
+                fill_args = (*picked_ids, profile, rem) if picked_ids else (profile, rem)
+                cursor.execute(sql_fill, fill_args)
+                for row in cursor.fetchall():
+                    q_pool.append(dict(row))
+                    picked_ids.add(row["id"])
         elif mode == "reinforcement":
-            # Yanlış defterindeki ve zayıf konulardaki soruları önceliklendir
+            # Yanlış defterindeki ve zayıf konulardaki soruları önceliklendir (profile bazlı)
             cursor.execute('''
-            SELECT q.* FROM wrong_notebook w
+            SELECT q.*, t.name as topic_name, s.name as subject_name
+            FROM profile_wrong_notebook w
             JOIN questions q ON w.question_id = q.id
-            WHERE (? IS NULL OR q.subject_id = ?) AND w.mastered = 0
+            LEFT JOIN topics t ON q.topic_id = t.id
+            LEFT JOIN subjects s ON q.subject_id = s.id
+            WHERE w.profile = ? AND (? IS NULL OR q.subject_id = ?) AND w.mastered = 0
             ORDER BY w.wrong_count DESC, w.next_review_at ASC
             LIMIT ?
-            ''', (subject_id, subject_id, count))
+            ''', (profile, subject_id, subject_id, count))
             q_pool = [dict(r) for r in cursor.fetchall()]
             
             # Eğer yanlış sorusu count'tan azsa, pekiştirme için ilgili konulardan soru ekle
@@ -667,16 +850,20 @@ class AppHandler(BaseHTTPRequestHandler):
                 existing_ids = [q["id"] for q in q_pool]
                 placeholders = ",".join(["?"] * len(existing_ids)) if existing_ids else "''"
                 cursor.execute(f'''
-                SELECT * FROM questions 
-                WHERE (? IS NULL OR subject_id = ?) AND id NOT IN ({placeholders})
+                SELECT q.*, t.name as topic_name, s.name as subject_name
+                FROM questions q
+                LEFT JOIN topics t ON q.topic_id = t.id
+                LEFT JOIN subjects s ON q.subject_id = s.id
+                WHERE (? IS NULL OR q.subject_id = ?) AND q.difficulty != 'Temel' AND q.id NOT IN ({placeholders})
                 ORDER BY RANDOM() LIMIT ?
                 ''', (subject_id, subject_id, *existing_ids, needed) if existing_ids else (subject_id, subject_id, needed))
                 q_pool.extend([dict(r) for r in cursor.fetchall()])
         else:
             query = """
-                SELECT q.*, t.name as topic_name
+                SELECT q.*, t.name as topic_name, s.name as subject_name
                 FROM questions q
                 LEFT JOIN topics t ON q.topic_id = t.id
+                LEFT JOIN subjects s ON q.subject_id = s.id
                 WHERE q.difficulty != 'Temel'
             """
             args = []
@@ -699,10 +886,11 @@ class AppHandler(BaseHTTPRequestHandler):
             # Önce hiç çözülmemiş soruları getir (çözdükçe yenilenen akış), sonra rastgele
             query += """
                 ORDER BY
-                    CASE WHEN q.id NOT IN (SELECT DISTINCT question_id FROM attempts) THEN 0 ELSE 1 END,
+                    CASE WHEN q.id NOT IN (SELECT DISTINCT question_id FROM attempts WHERE COALESCE(profile, 'gulse') = ?) THEN 0 ELSE 1 END,
                     RANDOM()
                 LIMIT ?
             """
+            args.append(profile)
             args.append(count)
             cursor.execute(query, tuple(args))
             q_pool = [dict(r) for r in cursor.fetchall()]
@@ -733,14 +921,18 @@ class AppHandler(BaseHTTPRequestHandler):
                 cursor.execute(query_reset, tuple(args_reset))
                 q_pool = [dict(r) for r in cursor.fetchall()]
             
+        cursor.execute("SELECT question_id FROM favorites WHERE profile = ?", (profile,))
+        fav_ids = {r["question_id"] for r in cursor.fetchall()}
+
         for q in q_pool:
             q["options"] = json.loads(q["options_json"])
             del q["options_json"]
+            q["is_favorite"] = q["id"] in fav_ids
             
         cursor.execute('''
-        INSERT INTO quizzes (subject_id, topic_id, mode, total_questions)
-        VALUES (?, ?, ?, ?)
-        ''', (subject_id, topic_id, mode, len(q_pool)))
+        INSERT INTO quizzes (subject_id, topic_id, mode, total_questions, profile, blank_count)
+        VALUES (?, ?, ?, ?, ?, 0)
+        ''', (subject_id, topic_id, mode, len(q_pool), profile))
         quiz_id = cursor.lastrowid
         conn.commit()
         conn.close()
@@ -749,17 +941,21 @@ class AppHandler(BaseHTTPRequestHandler):
             "success": True,
             "quiz_id": quiz_id,
             "mode": mode,
+            "exam_mode": exam_mode,
+            "time_limit_seconds": time_limit_seconds,
             "total_questions": len(q_pool),
             "questions": q_pool
         })
 
     def handle_quiz_answer(self, data):
+        profile = self.get_profile()
         conn = get_db()
         cursor = conn.cursor()
         
         quiz_id = data.get("quiz_id")
         question_id = str(data.get("question_id"))
-        selected_option = str(data.get("selected_option", "")).strip()
+        selected_option = str(data.get("selected_option") or "").strip()
+        is_blank = bool(data.get("is_blank")) or (selected_option == "")
         time_spent = int(data.get("time_spent", 0))
         
         cursor.execute("SELECT * FROM questions WHERE id = ?", (question_id,))
@@ -770,50 +966,53 @@ class AppHandler(BaseHTTPRequestHandler):
             return
             
         correct_option = str(q["correct_option"]).strip()
-        is_correct = 1 if (selected_option == correct_option) else 0
-        
-        # Attempt kaydet
-        cursor.execute('''
-        INSERT INTO attempts (quiz_id, question_id, selected_option, is_correct, time_spent_seconds)
-        VALUES (?, ?, ?, ?, ?)
-        ''', (quiz_id, question_id, selected_option, is_correct, time_spent))
-        
-        # Yanlış defteri & Spaced Repetition Güncellemesi
-        now = datetime.now()
-        if not is_correct:
-            # 1 gün sonra tekrar sor
-            next_review = now + timedelta(days=1)
-            cursor.execute('''
-            INSERT INTO wrong_notebook (question_id, wrong_count, correct_streak, last_wrong_at, next_review_at, mastered)
-            VALUES (?, 1, 0, ?, ?, 0)
-            ON CONFLICT(question_id) DO UPDATE SET
-                wrong_count = wrong_count + 1,
-                correct_streak = 0,
-                last_wrong_at = excluded.last_wrong_at,
-                next_review_at = excluded.next_review_at,
-                mastered = 0
-            ''', (question_id, now, next_review))
+        if is_blank:
+            is_correct = 0
         else:
-            # Doğru yaptıysa ve yanlış defterindeyse aralığı katla
-            cursor.execute("SELECT * FROM wrong_notebook WHERE question_id = ?", (question_id,))
-            wn_entry = cursor.fetchone()
-            if wn_entry:
-                streak = wn_entry["correct_streak"] + 1
-                mastered = 1 if streak >= 3 else 0
-                # Spaced intervals: 1 -> 3 -> 7 -> 14 gün
-                days = 3 if streak == 1 else (7 if streak == 2 else 14)
-                next_review = now + timedelta(days=days)
+            is_correct = 1 if (selected_option == correct_option) else 0
+        
+        # Attempt kaydet (profile ve is_blank dahil)
+        cursor.execute('''
+        INSERT INTO attempts (quiz_id, question_id, selected_option, is_correct, time_spent_seconds, profile, is_blank)
+        VALUES (?, ?, ?, ?, ?, ?, ?)
+        ''', (quiz_id, question_id, "" if is_blank else selected_option, is_correct, time_spent, profile, 1 if is_blank else 0))
+        
+        # Yanlış defteri & Spaced Repetition Güncellemesi (boş bırakılanlar yanlışa eklenmez!)
+        now = datetime.now()
+        if not is_blank:
+            if not is_correct:
+                next_review = now + timedelta(days=1)
                 cursor.execute('''
-                UPDATE wrong_notebook SET
-                    correct_streak = ?,
-                    next_review_at = ?,
-                    mastered = ?
-                WHERE question_id = ?
-                ''', (streak, next_review, mastered, question_id))
+                INSERT INTO profile_wrong_notebook (profile, question_id, wrong_count, correct_streak, last_wrong_at, next_review_at, mastered)
+                VALUES (?, ?, 1, 0, ?, ?, 0)
+                ON CONFLICT(profile, question_id) DO UPDATE SET
+                    wrong_count = wrong_count + 1,
+                    correct_streak = 0,
+                    last_wrong_at = excluded.last_wrong_at,
+                    next_review_at = excluded.next_review_at,
+                    mastered = 0
+                ''', (profile, question_id, now, next_review))
+            else:
+                cursor.execute("SELECT * FROM profile_wrong_notebook WHERE profile = ? AND question_id = ?", (profile, question_id))
+                wn_entry = cursor.fetchone()
+                if wn_entry:
+                    streak = wn_entry["correct_streak"] + 1
+                    mastered = 1 if streak >= 3 else 0
+                    days = 3 if streak == 1 else (7 if streak == 2 else 14)
+                    next_review = now + timedelta(days=days)
+                    cursor.execute('''
+                    UPDATE profile_wrong_notebook SET
+                        correct_streak = ?,
+                        next_review_at = ?,
+                        mastered = ?
+                    WHERE profile = ? AND question_id = ?
+                    ''', (streak, next_review, mastered, profile, question_id))
                 
         # Quiz güncellemesi
         if quiz_id:
-            if is_correct:
+            if is_blank:
+                cursor.execute("UPDATE quizzes SET blank_count = COALESCE(blank_count, 0) + 1, time_spent_seconds = time_spent_seconds + ? WHERE id = ?", (time_spent, quiz_id))
+            elif is_correct:
                 cursor.execute("UPDATE quizzes SET correct_count = correct_count + 1, time_spent_seconds = time_spent_seconds + ? WHERE id = ?", (time_spent, quiz_id))
             else:
                 cursor.execute("UPDATE quizzes SET wrong_count = wrong_count + 1, time_spent_seconds = time_spent_seconds + ? WHERE id = ?", (time_spent, quiz_id))
@@ -823,10 +1022,11 @@ class AppHandler(BaseHTTPRequestHandler):
         
         self.json_response({
             "success": True,
+            "is_blank": is_blank,
             "is_correct": bool(is_correct),
             "correct_option": correct_option,
             "explanation": q["explanation"],
-            "feedback_title": "Harika! Doğru Yaptın 🎉" if is_correct else "Canın sağ olsun aşkım ❤️",
+            "feedback_title": "Boş Bırakıldı ⏭️" if is_blank else ("Harika! Doğru Yaptın 🎉" if is_correct else "Canın sağ olsun aşkım ❤️"),
             "feedback_msg": q["explanation"] if q["explanation"] else ("Doğru cevap: " + correct_option)
         })
 
@@ -839,13 +1039,20 @@ class AppHandler(BaseHTTPRequestHandler):
         cursor.execute("UPDATE quizzes SET completed_at = ? WHERE id = ?", (now, quiz_id))
         
         cursor.execute("SELECT * FROM quizzes WHERE id = ?", (quiz_id,))
-        quiz = dict(cursor.fetchone())
+        quiz_row = cursor.fetchone()
+        if not quiz_row:
+            conn.close()
+            self.json_response({"error": "Quiz bulunamadı"}, status=404)
+            return
+        quiz = dict(quiz_row)
         
         cursor.execute('''
-        SELECT a.*, q.question_text, q.correct_option, q.explanation, t.name as topic_name
+        SELECT a.*, q.question_text, q.correct_option, q.explanation, q.subject_id,
+               t.name as topic_name, s.name as subject_name, s.icon as subject_icon
         FROM attempts a
         JOIN questions q ON a.question_id = q.id
         LEFT JOIN topics t ON q.topic_id = t.id
+        LEFT JOIN subjects s ON q.subject_id = s.id
         WHERE a.quiz_id = ?
         ORDER BY a.id ASC
         ''', (quiz_id,))
@@ -854,39 +1061,79 @@ class AppHandler(BaseHTTPRequestHandler):
         conn.commit()
         conn.close()
         
-        tot = quiz["correct_count"] + quiz["wrong_count"]
-        cor = quiz["correct_count"]
-        wrg = quiz["wrong_count"]
-        rate = round((cor / tot * 100), 1) if tot > 0 else 0
-        net_score = max(round(cor - (wrg * 0.25), 2), 0.0)
+        cor = quiz["correct_count"] or 0
+        wrg = quiz["wrong_count"] or 0
+        blk = quiz.get("blank_count") or 0
+        # Süre dolduysa cevaplanmamış kalan sorular da boş sayılır
+        total_q = quiz.get("total_questions") or (cor + wrg + blk)
+        unanswered = max(0, total_q - (cor + wrg + blk))
+        blk_total = blk + unanswered
+        answered = cor + wrg
+        rate = round((cor / answered * 100), 1) if answered > 0 else 0
+        net_score = round(cor - (wrg * 0.25), 2)
         
         unit_breakdown = []
+        subj_map = {}
         for att in attempts:
+            is_blk = bool(att.get("is_blank"))
+            is_cor = bool(att["is_correct"]) and not is_blk
+            s_name = att.get("subject_name") or "Genel"
+            s_icon = att.get("subject_icon") or "📚"
+            if s_name not in subj_map:
+                subj_map[s_name] = {"name": s_name, "icon": s_icon, "correct": 0, "wrong": 0, "blank": 0, "total": 0}
+            subj_map[s_name]["total"] += 1
+            if is_blk:
+                subj_map[s_name]["blank"] += 1
+            elif is_cor:
+                subj_map[s_name]["correct"] += 1
+            else:
+                subj_map[s_name]["wrong"] += 1
+
             unit_breakdown.append({
                 "topic_name": att.get("topic_name", ""),
-                "is_correct": bool(att["is_correct"]),
+                "subject_name": s_name,
+                "subject_id": att.get("subject_id"),
+                "question_text": att.get("question_text", ""),
+                "is_correct": is_cor,
+                "is_blank": is_blk,
                 "question_id": att["question_id"],
                 "correct_option": att["correct_option"],
                 "selected_option": att["selected_option"],
                 "explanation": att["explanation"]
             })
-            
+
+        subject_breakdown = list(subj_map.values())
+        mode = quiz.get("mode")
         custom_feedback = ""
-        if quiz.get("mode") == "tyt_mini_deneme":
+        if mode == "tyt_mini_deneme":
             if cor == 6:
                 custom_feedback = "MÜKEMMELSİN AŞKIM! 6'da 6 TYT Biyoloji Full! 200k değil ilk 50k bile gelir bu azimle! 🏆❤️"
-            elif cor == 5:
-                custom_feedback = "Harikasın bitanem! 6 sorudan 5'i doğru. Sadece 1 minik eksiğin var, hemen hap özetine bakıp kapatıyoruz! 🌟🌸"
-            elif cor >= 3:
-                custom_feedback = "Çok güzel bir prova sevgilim! Doğru sayımız artıyor. Hatalı soruların ünite özetini okuyup pekiştirelim, 6'da 6 çok yakın! 💪✨"
+            elif cor >= 4:
+                custom_feedback = f"Harika prova bitanem! {net_score:.2f} net yaptın. Yanlış ve boşlara hızlıca bakıp kapatıyoruz! 🌟🌸"
             else:
-                custom_feedback = "Hiç moralini bozma aşkım, yeni başladık ve her yanlış soru bizi gerçeğe ulaştıracak bir basamak. Yanlış defterine eklendi, birlikte başaracağız! 🫶🏻❤️"
+                custom_feedback = "Hiç moralini bozma aşkım, her deneme bizi 200k hedefine yaklaştıran dev bir adım. Birlikte başaracağız! 🫶🏻❤️"
+        elif mode == "tyt_fen_deneme":
+            if net_score >= 14:
+                custom_feedback = f"EFSANESİN AŞKIM! {net_score:.2f} TYT Fen neti 200k hedefinin ÇOK üstünde! Gurur duyuyorum seninle! 🏆🔥"
+            elif net_score >= 9:
+                custom_feedback = f"Süper gidiyorsun sevgilim! {net_score:.2f} Fen neti tam 200k bandı! Birkaç küçük tekrarla 15+ nete çıkarız! 🌟"
+            else:
+                custom_feedback = f"Harika bir deneme deneyimi bitanem ({net_score:.2f} net). Emin olmadıklarını boş bırakmak gerçek sınav refleksidir, adım adım yükseleceğiz! 💪❤️"
+        elif mode == "tyt_mat_deneme":
+            if net_score >= 14:
+                custom_feedback = f"WAOVV! {net_score:.2f} Matematik neti şahane! İlk 12 + Problemler oturmaya başlamış bile! 🏆📐"
+            elif net_score >= 8:
+                custom_feedback = f"Çok güzel ilerleme aşkım! {net_score:.2f} net yaptın. Yanlışlarını ve boşlarını inceleyelim, her hafta +2 net koyacağız! 🚀❤️"
+            else:
+                custom_feedback = f"Moral bozmak yok sevgilim ({net_score:.2f} net). Temel Matematik (♾️) moduyla pratik yapıp tekrar denersek farkı göreceksin! 🌱💪"
         
         self.json_response({
             "success": True,
             "quiz": quiz,
+            "blank_count": blk_total,
             "accuracy_rate": rate,
             "net_score": net_score,
+            "subject_breakdown": subject_breakdown,
             "unit_breakdown": unit_breakdown,
             "custom_feedback": custom_feedback,
             "attempts": attempts
@@ -919,6 +1166,7 @@ class AppHandler(BaseHTTPRequestHandler):
         self.json_response({"success": True, "quiz": quiz, "accuracy_rate": rate, "attempts": attempts})
 
     def handle_get_wrong_notebook(self, params):
+        profile = self.get_profile()
         conn = get_db()
         cursor = conn.cursor()
         
@@ -936,13 +1184,13 @@ class AppHandler(BaseHTTPRequestHandler):
             s.name as subject_name,
             s.icon as subject_icon,
             t.name as topic_name
-        FROM wrong_notebook w
+        FROM profile_wrong_notebook w
         JOIN questions q ON w.question_id = q.id
         JOIN subjects s ON q.subject_id = s.id
         JOIN topics t ON q.topic_id = t.id
-        WHERE w.mastered = 0
+        WHERE w.profile = ? AND w.mastered = 0
         '''
-        args = []
+        args = [profile]
         if subject_id:
             query += " AND q.subject_id = ?"
             args.append(subject_id)
@@ -961,26 +1209,78 @@ class AppHandler(BaseHTTPRequestHandler):
         conn.close()
         self.json_response({"success": True, "wrong_questions": wrongs, "count": len(wrongs)})
 
+    def handle_get_favorites(self):
+        profile = self.get_profile()
+        conn = get_db()
+        cursor = conn.cursor()
+        cursor.execute('''
+        SELECT 
+            f.question_id, f.note, f.created_at as favorited_at,
+            q.subject_id, q.topic_id, q.question_text, q.question_image,
+            q.options_json, q.correct_option, q.explanation, q.difficulty, q.source,
+            s.name as subject_name, s.icon as subject_icon,
+            t.name as topic_name
+        FROM favorites f
+        JOIN questions q ON f.question_id = q.id
+        JOIN subjects s ON q.subject_id = s.id
+        JOIN topics t ON q.topic_id = t.id
+        WHERE f.profile = ?
+        ORDER BY f.created_at DESC
+        ''', (profile,))
+        rows = cursor.fetchall()
+        favs = []
+        for r in rows:
+            item = dict(r)
+            item["options"] = json.loads(item["options_json"])
+            del item["options_json"]
+            favs.append(item)
+        conn.close()
+        self.json_response({"success": True, "favorites": favs, "count": len(favs)})
+
+    def handle_toggle_favorite(self, data):
+        profile = self.get_profile()
+        question_id = str(data.get("question_id") or "").strip()
+        note = str(data.get("note") or "").strip()
+        if not question_id:
+            self.json_response({"success": False, "error": "question_id gerekli"}, status=400)
+            return
+        conn = get_db()
+        cursor = conn.cursor()
+        cursor.execute("SELECT 1 FROM favorites WHERE profile = ? AND question_id = ?", (profile, question_id))
+        exists = cursor.fetchone()
+        if exists:
+            cursor.execute("DELETE FROM favorites WHERE profile = ? AND question_id = ?", (profile, question_id))
+            is_fav = False
+        else:
+            cursor.execute("INSERT INTO favorites (profile, question_id, note) VALUES (?, ?, ?)", (profile, question_id, note))
+            is_fav = True
+        cursor.execute("SELECT question_id FROM favorites WHERE profile = ?", (profile,))
+        fav_ids = [r["question_id"] for r in cursor.fetchall()]
+        conn.commit()
+        conn.close()
+        self.json_response({"success": True, "is_favorite": is_fav, "favorite_ids": fav_ids})
+
     def handle_get_reinforcement(self, params):
         """Pekiştirme oturumu için hedeflenmiş akıllı soru seçimi."""
+        profile = self.get_profile()
         conn = get_db()
         cursor = conn.cursor()
         
         limit = int(params.get("limit", [10])[0])
         subject_id = params.get("subject_id", [None])[0]
         
-        # 1. En çok yanlış yapılan sorular
+        # 1. En çok yanlış yapılan sorular (profile bazlı)
         query1 = '''
         SELECT q.*, w.wrong_count, t.name as topic_name, s.name as subject_name
-        FROM wrong_notebook w
+        FROM profile_wrong_notebook w
         JOIN questions q ON w.question_id = q.id
         JOIN topics t ON q.topic_id = t.id
         JOIN subjects s ON q.subject_id = s.id
-        WHERE w.mastered = 0 AND (? IS NULL OR q.subject_id = ?)
-        ORDER BY w.wrong_count DESC
+        WHERE w.profile = ? AND w.mastered = 0 AND (? IS NULL OR q.subject_id = ?)
+        ORDER BY w.wrong_count DESC, w.next_review_at ASC
         LIMIT ?
         '''
-        cursor.execute(query1, (subject_id, subject_id, limit))
+        cursor.execute(query1, (profile, subject_id, subject_id, limit))
         wrongs = [dict(r) for r in cursor.fetchall()]
         
         for q in wrongs:
@@ -992,17 +1292,20 @@ class AppHandler(BaseHTTPRequestHandler):
         self.json_response({"success": True, "questions": wrongs, "count": len(wrongs)})
 
     def handle_get_analytics_overview(self):
+        profile = self.get_profile()
         conn = get_db()
         cursor = conn.cursor()
         
-        # 1. Toplam İstatistikler
+        # 1. Toplam İstatistikler (boş bırakılanlar doğruluk oranını bozmasın)
         cursor.execute('''
         SELECT 
             COUNT(*) as total_attempts,
             COALESCE(SUM(is_correct), 0) as correct_attempts,
             COALESCE(SUM(time_spent_seconds), 0) as total_time
         FROM attempts
-        ''')
+        WHERE COALESCE(profile, 'gulse') = ?
+          AND COALESCE(is_blank, 0) = 0
+        ''', (profile,))
         stat = cursor.fetchone()
         tot = stat["total_attempts"] or 0
         cor = stat["correct_attempts"] or 0
@@ -1012,8 +1315,9 @@ class AppHandler(BaseHTTPRequestHandler):
         cursor.execute('''
         SELECT DISTINCT DATE(attempted_at) as d 
         FROM attempts 
+        WHERE COALESCE(profile, 'gulse') = ?
         ORDER BY d DESC
-        ''')
+        ''', (profile,))
         dates = [r["d"] for r in cursor.fetchall()]
         
         streak = 0
@@ -1055,7 +1359,9 @@ class AppHandler(BaseHTTPRequestHandler):
                 COALESCE(SUM(is_correct), 0) as correct
             FROM attempts 
             WHERE DATE(attempted_at) = ?
-            ''', (d_str,))
+              AND COALESCE(profile, 'gulse') = ?
+              AND COALESCE(is_blank, 0) = 0
+            ''', (d_str, profile))
             r = cursor.fetchone()
             cnt = r["count"] or 0
             c = r["correct"] or 0
@@ -1076,8 +1382,10 @@ class AppHandler(BaseHTTPRequestHandler):
         FROM subjects s
         LEFT JOIN questions q ON q.subject_id = s.id
         LEFT JOIN attempts a ON a.question_id = q.id
+            AND COALESCE(a.profile, 'gulse') = ?
+            AND COALESCE(a.is_blank, 0) = 0
         GROUP BY s.id
-        ''')
+        ''', (profile,))
         subj_stats = []
         for r in cursor.fetchall():
             s_tot = r["total"] or 0
@@ -1105,10 +1413,12 @@ class AppHandler(BaseHTTPRequestHandler):
         JOIN subjects s ON t.subject_id = s.id
         JOIN questions q ON q.topic_id = t.id
         JOIN attempts a ON a.question_id = q.id
+            AND COALESCE(a.profile, 'gulse') = ?
+            AND COALESCE(a.is_blank, 0) = 0
         GROUP BY t.id
         HAVING COUNT(a.id) >= 2
         ORDER BY (CAST(SUM(a.is_correct) AS FLOAT) / COUNT(a.id)) ASC
-        ''')
+        ''', (profile,))
         weak_topics = []
         for r in cursor.fetchall():
             t_tot = r["total"]
@@ -1123,16 +1433,31 @@ class AppHandler(BaseHTTPRequestHandler):
                 "rate": round((t_cor / t_tot * 100), 1)
             })
             
-        # 6. Daily Quest & 200k Target
+        # 6. Daily Quest & 200k Target + YKS Countdown
         today_str = date.today().isoformat()
-        cursor.execute("SELECT COUNT(*) as cnt FROM attempts WHERE DATE(attempted_at) = ?", (today_str,))
+        cursor.execute('''
+            SELECT COUNT(*) as cnt FROM attempts
+            WHERE DATE(attempted_at) = ? AND COALESCE(profile, 'gulse') = ? AND COALESCE(is_blank, 0) = 0
+        ''', (today_str, profile))
         today_solved = cursor.fetchone()["cnt"] or 0
 
-        cursor.execute("SELECT COUNT(*) as cnt FROM quizzes WHERE mode = 'tyt_mini_deneme' AND DATE(started_at) = ?", (today_str,))
+        cursor.execute('''
+            SELECT COUNT(*) as cnt FROM quizzes
+            WHERE mode IN ('tyt_mini_deneme', 'tyt_fen_deneme', 'tyt_mat_deneme')
+              AND DATE(started_at) = ?
+              AND COALESCE(profile, 'gulse') = ?
+        ''', (today_str, profile))
         today_mini_deneme = cursor.fetchone()["cnt"] or 0
 
-        cursor.execute("SELECT COUNT(*) as cnt FROM attempts a JOIN wrong_notebook w ON a.question_id = w.question_id WHERE DATE(a.attempted_at) = ?", (today_str,))
+        cursor.execute('''
+            SELECT COUNT(*) as cnt FROM attempts a
+            JOIN profile_wrong_notebook w ON a.question_id = w.question_id AND w.profile = ?
+            WHERE DATE(a.attempted_at) = ? AND COALESCE(a.profile, 'gulse') = ? AND COALESCE(a.is_blank, 0) = 0
+        ''', (profile, today_str, profile))
         today_reinforce = cursor.fetchone()["cnt"] or 0
+
+        cursor.execute("SELECT COUNT(*) as cnt FROM favorites WHERE profile = ?", (profile,))
+        fav_count = cursor.fetchone()["cnt"] or 0
 
         daily_quest = {
             "today_solved": today_solved,
@@ -1146,30 +1471,48 @@ class AppHandler(BaseHTTPRequestHandler):
             "reinforce_completed": today_reinforce >= 5
         }
 
-        goal_questions = 600
+        goal_questions = 2000
         progress_pct = min(round((tot / goal_questions) * 100, 1), 100) if goal_questions > 0 else 0
         rank_stage = "Temel Seviye 🚀"
-        if tot >= 450:
+        if tot >= 1500:
             rank_stage = "Dereceye Koşan Prenses 👑 (200k Hedefi Çok Yakın!)"
-        elif tot >= 300:
+        elif tot >= 900:
             rank_stage = "200k Adayı 🔥 (Harika İlerleme)"
-        elif tot >= 150:
+        elif tot >= 400:
             rank_stage = "Yolcu & Azimli 🌟 (Hızlanıyoruz)"
-        elif tot >= 50:
+        elif tot >= 100:
             rank_stage = "Temel Atıldı 💪"
+
+        # YKS Geri Sayım (Dinamik)
+        today_d = date.today()
+        if today_d > date(2026, 6, 21):
+            yks_date = date(2027, 6, 19)
+            yks_label = "YKS 2027"
+        else:
+            yks_date = date(2026, 6, 20)
+            yks_label = "YKS 2026"
+        days_left = max((yks_date - today_d).days, 0)
+        yks_countdown = {
+            "target_date": yks_date.isoformat(),
+            "days_left": days_left,
+            "label": yks_label
+        }
 
         target_200k = {
             "current_solved": tot,
             "goal_questions": goal_questions,
             "progress_pct": progress_pct,
             "rank_stage": rank_stage,
-            "target_rank": "200.000"
+            "target_rank": "200.000",
+            "yks_countdown": yks_countdown
         }
             
         conn.close()
         
         self.json_response({
             "success": True,
+            "profile": profile,
+            "favorites_count": fav_count,
             "overall": {
                 "total_solved": tot,
                 "total_correct": cor,

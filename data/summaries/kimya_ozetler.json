@@ -1,0 +1,377 @@
+[
+  {
+    "topic_id": 401,
+    "topic_name": "1. Kimya Bilimi",
+    "title": "Kimya Bilimi — 3 Dakikada Hap Bilgiler ⚗️",
+    "icon": "🧪",
+    "sections": [
+      {
+        "heading": "1. Simyadan Kimyaya & Alt Disiplinler",
+        "points": [
+          "<b>Simya:</b> Deneme-yanılma, teorik temeli yok, sistematik bilgi birikimi içermez. Ölümsüzlük iksiri & değersiz metalleri altına çevirme hedeflenmiştir.",
+          "<b>Kimya Alt Disiplinleri:</b> Organik (karbon bileşikleri), Anorganik (asit, baz, tuz, su, mineraller), Analitik (nitel/nicel analiz), Biyokimya (canlı kimyası), Fizikokimya (hız, enerji, denge), Polimer Kimyası (plastik, kauçuk, teflon), Endüstriyel Kimya."
+        ]
+      },
+      {
+        "heading": "2. Element Sembolleri & Yaygın Bileşikler",
+        "points": [
+          "<b>Element:</b> Tek cins atomdan oluşur, sembolle gösterilir (Na, Fe, Cu, Au, Ag, Hg, Pb, Sn, Zn).",
+          "<b>Önemli Yaygın Adlar:</b> H₂O (Su), HCl (Tuz ruhu), H₂SO₄ (Zaç yağı), HNO₃ (Kezzap), CH₃COOH (Sirke asidi), CaCO₃ (Kireç taşı), NaHCO₃ (Yemek sodası), NH₃ (Amonyak), Ca(OH)₂ (Sönmüş kireç), NaOH (Sud kostik), KOH (Potas kostik), CaO (Sönmemiş kireç), NaCl (Yemek tuzu)."
+        ]
+      },
+      {
+        "heading": "3. Güvenlik Uyarı İşaretleri & Cam Malzemeler",
+        "points": [
+          "<b>Güvenlik:</b> Yanıcı (alev), Yakıcı/Oksitleyici (O üstünde alev), Aşındırıcı/Korozif (el/yüzey damlası), Toksik/Zehirli (kafatası), Tahriş edici (ünlem), Patlayıcı (patlayan top), Radyoaktif (pervane), Çevreye zararlı (kuru ağaç/ölü balık).",
+          "<b>Laboratuvar Malzemeleri:</b> Beherglas (çözelti hazırlama/ısıtma), Erlenmayer (titrasyon), Büret (titrasyonda hacim ölçümü), Balon joje (kesin hacimli çözelti), Ayırma hunisi (zeytinyağı-su gibi sıvı-sıvı heterojen ayırma), Dereceli silindir/Mezür (sıvı hacmi)."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Bileşik vs Element:</b> İlk harf büyük + ikinci harf küçükse tek element (Co = Kobalt); iki büyük harf varsa bileşiktir (CO = Karbonmonoksit)!",
+      "💡 <b>Sud / Potas Kostik:</b> NaOH → <b>S</b>odyum → <b>S</b>ud kostik | KOH → <b>P</b>otasyum → <b>P</b>otas kostik."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı 1:</b> Yanıcı ile yakıcı (oksitleyici) sembollerini karıştırma! Yakıcıda alevin içinde 'O' harfi vardır.",
+      "⚠️ <b>ÖSYM Tuzağı 2:</b> Amonyak (NH₃) ve kireç taşı (CaCO₃) yaygın adı sık sorulur; CaO sönmemiş, Ca(OH)₂ sönmüş kireçtir."
+    ],
+    "motivation_quote": "Kimya Bilimi TYT'de en garanti +1 netin kapısı! Bu özetle soru kaçırman imkânsız bitanem! ⚗️🌸"
+  },
+  {
+    "topic_id": 402,
+    "topic_name": "2. Atom ve Periyodik Sistem",
+    "title": "Atom ve Periyodik Sistem — Hap Bilgiler ⚛️",
+    "icon": "⚛️",
+    "sections": [
+      {
+        "heading": "1. Atom Modelleri & Atom Altı Tanecikler",
+        "points": [
+          "<b>Modeller Sırası:</b> Dalton (içi dolu küre) → Thomson (üzümlü kek, elektron keşfi) → Rutherford (çekirdekli model, alfa saçılması) → Bohr (yörüngeli model, çizgi spektrumu) → Modern (orbital/bulut).",
+          "<b>Tanecik Hesabı:</b> Kütle No (A) = Proton (Z) + Nötron (N) | İyon Yükü = Proton (Z) - Elektron (e⁻).",
+          "<b>Kavramlar:</b> İzotop (p aynı, n farklı), İzoton (n aynı, p farklı), İzobar (A aynı, p farklı), İzoelektronik (e⁻ sayısı ve dizilişi aynı)."
+        ]
+      },
+      {
+        "heading": "2. Periyodik Sistemde Yer Bulma (İlk 20)",
+        "points": [
+          "Nötr atomun katman dizilimi yapılır: 2 - 8 - 8 - 2 kuralı. Katman sayısı = Periyot, son katmandaki elektron sayısı = A Grup numarası.",
+          "<b>İstisna:</b> ₂He (2 elektronlu) → 1. periyot 8A (soygaz) grubundadır, 2A değildir!"
+        ]
+      },
+      {
+        "heading": "3. Periyodik Özellikler (Soldan Sağa / Yukarıdan Aşağıya)",
+        "points": [
+          "<b>Atom Çapı:</b> Aynı periyotta soldan sağa AZALIR (kardan adam yan yatar), aynı grupta aşağı indikçe ARTAR.",
+          "<b>İyonlaşma Enerjisi (İE), Elektronegatiflik, Elektron İlgisi:</b> Genellikle soldan sağa ARTAR, aşağı indikçe AZALIR.",
+          "<b>İE İstisnası (3 aşağı 5 yukarı):</b> Aynı periyotta 1A < <b>3A < 2A</b> < 4A < <b>6A < 5A</b> < 7A < 8A.",
+          "<b>Metalik Özellik:</b> Sola ve aşağıya ARTAR. <b>Ametalik Özellik:</b> Sağa ve yukarıya ARTAR."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>İyonlaşma Enerjisi Sırası:</b> '3 Aşağı, 5 Yukarı' (2A > 3A ve 5A > 6A — küresel simetri yüzünden!).",
+      "💡 <b>Kardan Adam Kuralı:</b> Aşağı indikçe göbeği büyür (çap artar), burnu sağa doğru uzar ve incelir (çap azalır)."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı 1:</b> Elektronegatifliği en büyük element <b>F (Flor)</b>, elektron ilgisi en büyük element <b>Cl (Klor)</b>'dur.",
+      "⚠️ <b>ÖSYM Tuzağı 2:</b> İzotop atomların kimyasal özellikleri aynıdır (yalnızca nötrse!), fiziksel özellikleri farklıdır."
+    ],
+    "motivation_quote": "Kardan adamı ve 3 aşağı 5 yukarı kuralını bildin mi periyodik sistem soruları çerez gibi gelecek sevgilim! 💪✨"
+  },
+  {
+    "topic_id": 403,
+    "topic_name": "3. Kimyasal Türler Arası Etkileşimler",
+    "title": "Kimyasal Türler & Bağlar — Hap Bilgiler 🔗",
+    "icon": "🔗",
+    "sections": [
+      {
+        "heading": "1. Güçlü Etkileşimler (Atomlar Arası, >40 kJ/mol)",
+        "points": [
+          "<b>İyonik Bağ:</b> Metal + Ametal arasında elektron alışverişi. Kristal örgü yapılıdır, katı halde elektriği iletmez, sıvı/suda iletir. Erime noktası çok yüksektir.",
+          "<b>Kovalent Bağ:</b> Ametal + Ametal arasında elektron ortaklaşması. Aynı atomlar arası = Apolar kovalent (H₂, O₂, N₂); farklı atomlar arası = Polar kovalent (H₂O, HCl, NH₃).",
+          "<b>Metalik Bağ:</b> Metal atomları arasında 'elektron denizi' modeli. Tel-levha olma, parlaklık, elektrik iletkenliğini sağlar."
+        ]
+      },
+      {
+        "heading": "2. Molekül Polarlığı & Apolarlığı",
+        "points": [
+          "Merkez atomda ortaklanmamış elektron çifti varsa genellikle <b>POLAR</b> (H₂O, NH₃, H₂S).",
+          "Simetrik ve merkez atomda boş çift yoksa <b>APOLAR</b> (CH₄, CO₂, BF₃, CCl₄, BeH₂).",
+          "İki farklı atomdan oluşan her molekül polardır (HCl, CO, HF)."
+        ]
+      },
+      {
+        "heading": "3. Zayıf Etkileşimler (Moleküller Arası, <40 kJ/mol)",
+        "points": [
+          "<b>Hidrojen Bağı:</b> H'nin doğrudan <b>F, O, N</b> atomlarına bağlı olduğu moleküller arasında (H₂O, NH₃, HF, CH₃OH). Zayıfların EN güçlüsüdür!",
+          "<b>Dipol-Dipol:</b> Polar – Polar moleküller arasında.",
+          "<b>London Kuvvetleri:</b> Apolar moleküller ve soygazlarda (tüm moleküllerde vardır!). Elektron sayısı arttıkça London ve kaynama noktası artar."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Hidrojen Bağı Kodlaması:</b> <b>F O N</b> → 'Hi-dro-jen FON'u sever!' (F, O, N'ye bağlı H varsa H-bağı vardır).",
+      "💡 <b>Benzer Benzeri Çözer:</b> Polar polarda, apolar apolarda iyi çözünür."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı 1:</b> <b>Bağ polarlığı ≠ Molekül polarlığı!</b> CO₂ ve CH₄'te bağlar polardır ama molekül simetrik olduğu için APOLARDIR.",
+      "⚠️ <b>ÖSYM Tuzağı 2:</b> Fiziksel değişimde zayıf etkileşimler, kimyasal değişimde güçlü etkileşimler kopar/oluşur."
+    ],
+    "motivation_quote": "FON kuralı ve simetriyi kavradın mı bağlar ünitesi cepte aşkım! ❤️🧪"
+  },
+  {
+    "topic_id": 404,
+    "topic_name": "4. Maddenin Halleri",
+    "title": "Maddenin Halleri — Hap Bilgiler 💧",
+    "icon": "❄️",
+    "sections": [
+      {
+        "heading": "1. Katılar: Amorf ve Kristal",
+        "points": [
+          "<b>Amorf Katılar:</b> Belirli erime noktası yok (camsı geçiş sıcaklığı vardır), düzensiz istiflenmiştir (cam, plastik, kauçuk, tereyağı).",
+          "<b>Kristal Katılar:</b> İyonik (NaCl), Moleküler (buz, şeker, I₂), Kovalent (elmas, grafit, kuvars - SiO₂), Metalik (Fe, Cu, Au)."
+        ]
+      },
+      {
+        "heading": "2. Sıvılar: Viskozite, Buhar Basıncı, Kaynama",
+        "points": [
+          "<b>Viskozite:</b> Sıvının akmaya karşı gösterdiği direnç. Sıcaklık arttıkça AZALIR; moleküller arası çekim arttıkça ARTAR (bal > su).",
+          "<b>Buhar Basıncı:</b> Sıvının <b>C</b>insi, <b>S</b>ıcaklığı ve <b>S</b>af­sız­lı­ğına (CSS) bağlıdır! Yüzey alanına ve kap hacmine BAĞLI DEĞİLDİR.",
+          "<b>Kaynama:</b> Buhar basıncının dış basınca eşit olduğu andır. Yükseklere çıkıldıkça dış basınç düşer → kaynama noktası düşer."
+        ]
+      },
+      {
+        "heading": "3. Gazlar & Plazma",
+        "points": [
+          "Gazlar basınç, hacim, sıcaklık (Kelvin: K = °C + 273) ve mol sayısı ile tanımlanır. Sıkıştırılabilirler.",
+          "<b>Bağıl Nem:</b> Hissedilen sıcaklık bağıl nem yüksekse daha fazladır.",
+          "<b>Plazma:</b> İyonize olmuş gaz, serbest elektron ve iyon içerir, nötrdür ama elektriği iyi iletir (güneş, yıldırım, aurora, floresan)."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Buhar Basıncı Kodu:</b> <b>3S / CSS</b> → Cins, Sıcaklık, Safsızlık (bunun dışındaki hiçbir şey buhar basıncını değiştirmez!).",
+      "💡 <b>Kaynama ≠ Buharlaşma:</b> Buharlaşma her sıcaklıkta ve yüzeyde olur; kaynama belirli sıcaklıkta ve sıvının her yerinde olur."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı 1:</b> Elmas ve grafit karbonun allotroplarıdır ve <b>kovalent kristal</b>dir (moleküler değil!).",
+      "⚠️ <b>ÖSYM Tuzağı 2:</b> Kaynarken tüm saf sıvıların buhar basıncı aynı ortamda EŞİTTİR (dış basınca eşittir)."
+    ],
+    "motivation_quote": "CSS kuralını aklında tut, buhar basıncı sorularını saniyeler içinde patlat birtanem! 💧✨"
+  },
+  {
+    "topic_id": 405,
+    "topic_name": "5. Doğa ve Kimya",
+    "title": "Doğa ve Kimya — Hap Bilgiler 🌍",
+    "icon": "🌍",
+    "sections": [
+      {
+        "heading": "1. Su ve Hayat",
+        "points": [
+          "Dünyadaki suyun yaklaşık %97'si tuzlu su, %3'ü tatlı sudur. Tatlı suyun büyük kısmı buzullardadır.",
+          "<b>Sert Su:</b> Ca²⁺ ve Mg²⁺ iyonları fazladır. Sabun kolay köpürmez, çaydanlıkta kireç (CaCO₃) oluşturur, tadı acıdır.",
+          "<b>Yumuşak Su:</b> Ca²⁺/Mg²⁺ azdır. Sabun kolay köpürür, lezzetlidir, boruları tıkamaz."
+        ]
+      },
+      {
+        "heading": "2. Çevre Kimyası & Hava Kirleticileri",
+        "points": [
+          "<b>Sera Etkisi / Küresel Isınma:</b> Başta CO₂, CH₄, H₂O buharı ve CFC gazlarının kızılötesi ışınları tutması.",
+          "<b>Asit Yağmurları:</b> SO₂, SO₃, NO₂ gibi ametal oksitlerin yağmur suyuyla H₂SO₄ ve HNO₃ oluşturması (normal yağmur pH ≈ 5,6; asit yağmuru pH < 5,6).",
+          "<b>Ozon Tabakası İncelmesi:</b> CFC (kloroflorokarbon) gazları O₃ tabakasına zarar verir."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Sertlik İyonları:</b> <b>Ca</b>lcium ve <b>Mg</b>nezyum → 'Sert su <b>CaM</b> gibi kireç bağlar!' (Ca²⁺ ve Mg²⁺)."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> CO ve NO nötr oksittir, asit yağmuru yapmaz! Asit yağmuru yapanlar <b>asidik oksitler</b>dir (CO₂, SO₂, SO₃, NO₂)."
+    ],
+    "motivation_quote": "Doğa ve Kimya hem hızlı okunur hem de garanti net getirir. Harika gidiyorsun sevgilim! 🌿🌸"
+  },
+  {
+    "topic_id": 406,
+    "topic_name": "6. Kimyanın Temel Kanunları ve Mol",
+    "title": "Temel Kanunlar & Mol Kavramı — Hap Bilgiler ⚖️",
+    "icon": "⚖️",
+    "sections": [
+      {
+        "heading": "1. Kimyanın 3 Temel Kanunu",
+        "points": [
+          "<b>Kütlenin Korunumu (Lavoisier):</b> Toplam giren kütlesi = Toplam ürün kütlesi.",
+          "<b>Sabit Oranlar (Proust):</b> Bir bileşiği oluşturan elementlerin kütlece birleşme oranı daima sabittir (ör: H₂O'da mH/mO = 1/8).",
+          "<b>Katlı Oranlar (Dalton):</b> Aynı iki elementten oluşan iki farklı bileşikte, bir element sabitken diğerinin kütleleri arasındaki basit tam sayı oranı (NO₂ ile N₂O₄'te basit formül aynı olduğu için katlı oran YOKTUR!)."
+        ]
+      },
+      {
+        "heading": "2. Mol Kavramı Altın Formüller",
+        "points": [
+          "<b>Mol Sayısı:</b> n = m / MA (kütle / mol kütlesi)",
+          "<b>Tanecik Sayısı:</b> n = N / NA (Avogadro sayısı NA = 6,02 × 10²³)",
+          "<b>Gaz Hacmi (NK'da, 0 °C & 1 atm):</b> n = V / 22,4 litre",
+          "<b>Atomik Kütle Birimi:</b> 1 akb = 1 / NA gram → 1 mol H atomu = 1 g, 1 tane H atomu = 1 akb."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Katlı Oran Olmayan 3 Durum:</b> (1) 3 farklı element varsa, (2) farklı elementler varsa, (3) basit (kaba) formüller aynıysa (C₂H₄ ve C₃H₆)."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı 1:</b> NK'da 1 mol = 22,4 L kuralı <b>YALNIZCA GAZLAR</b> için geçerlidir (sıvı veya katı H₂O'ya uygulama!).",
+      "⚠️ <b>ÖSYM Tuzağı 2:</b> '1 mol O₂ molekülü' ile '1 mol O atomu' farklıdır: 1 mol O₂ = 2 mol O atomu = 32 g."
+    ],
+    "motivation_quote": "Mol üçgenini (n = m/MA = V/22,4 = N/NA) ezberledin mi kimyanın yarısı çözüldü aşkım! ⚖️💪"
+  },
+  {
+    "topic_id": 407,
+    "topic_name": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "title": "Kimyasal Tepkimeler & Hesaplamalar — Hap Bilgiler 🔥",
+    "icon": "🔥",
+    "sections": [
+      {
+        "heading": "1. Tepkimelerde Korunan / Değişebilenler",
+        "points": [
+          "<b>HER ZAMAN Korunan:</b> Atom türü, atom sayısı, toplam kütle, toplam proton/nötron/elektron sayısı, toplam yük.",
+          "<b>Değişebilen:</b> Mol sayısı, molekül sayısı, hacim, basınç, renk, koku, sıcaklık."
+        ]
+      },
+      {
+        "heading": "2. Tepkime Türleri",
+        "points": [
+          "<b>Yanma:</b> O₂ ile tepkime (genellikle ekzotermik; istisna: <b>N₂ yanması endotermik!</b>).",
+          "<b>Asit-Baz (Nötralleşme):</b> Asit + Baz → Tuz + Su. (H₂O oluşmuyorsa asit-baz tepkimesidir ama nötralleşme değildir; ör: NH₃ + HCl → NH₄Cl).",
+          "<b>Çözünme-Çökelme:</b> İki sulu çözelti karışınca suda çözünmeyen katı (çökelek) oluşur.",
+          "<b>Sentez (Birleşme):</b> A + B → AB | <b>Analiz (Ayrışma):</b> AB → A + B."
+        ]
+      },
+      {
+        "heading": "3. Artan Madde & Yüzde Verim",
+        "points": [
+          "Denklem katsayıları = mol oranlarıdır. Sınırlayıcı bileşen (tamamen biten madde) ürün miktarını belirler.",
+          "<b>% Verim = (Gerçek Ürün / Teorik Maksimum Ürün) × 100</b>"
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Sadece N₂ İstisna:</b> Tüm yanma tepkimeleri ısı verir (ekzotermik), yalnızca <b>Azotun (N₂) yanması</b> ısı alır (endotermik)!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> NH₃ + HCl → NH₄Cl tepkimesinde H₂O oluşmadığı için 'nötralleşme' değil, sadece 'asit-baz' tepkimesidir!"
+    ],
+    "motivation_quote": "Tepkime denkleştirme ve katsayı mantığını oturttun mu hesaplamalar çok keyifli! 🔥🌟"
+  },
+  {
+    "topic_id": 408,
+    "topic_name": "8. Karışımlar",
+    "title": "Karışımlar & Ayırma Yöntemleri — Hap Bilgiler 🥤",
+    "icon": "🥤",
+    "sections": [
+      {
+        "heading": "1. Karışım Türleri",
+        "points": [
+          "<b>Homojen (Çözelti):</b> Tek fazlı, her yerinde aynı özellik (tuzlu su, şekerli su, kolonya, hava, alaşımlar: pirinç, çelik, bronz). Tanecik boyutu < 1 nm.",
+          "<b>Kolloid:</b> Çıplak gözle homojen görünür ama mikroskopta/ışıkta heterojendir (süt, kan, jöle, duman). 1–1000 nm.",
+          "<b>Süspansiyon (Katı-Sıvı):</b> Türk kahvesi, tebeşir-su, ayran.",
+          "<b>Emülsiyon (Sıvı-Sıvı):</b> Zeytinyağı-su, benzin-su. <b>Aerosol (Katı/Sıvı-Gaz):</b> Sis, bulut, sprey, tozlu hava."
+        ]
+      },
+      {
+        "heading": "2. Derişim & Koligatif Özellikler",
+        "points": [
+          "<b>Kütlece % = (Çözünen / Toplam Çözelti) × 100</b>",
+          "<b>ppm = (mg çözünen) / (kg veya L çözelti)</b>",
+          "<b>Koligatif Özellikler (çözünen tanecik sayısına bağlı):</b> Uçucu olmayan katı (tuz/şeker) eklenince → Kaynama noktası YÜKSELİR, Donma noktası DÜŞER, Buhar basıncı DÜŞER."
+        ]
+      },
+      {
+        "heading": "3. Ayırma Yöntemleri",
+        "points": [
+          "<b>Tanecik Boyutu:</b> Eleme, Süzme (katı-sıvı heterojen), Diyaliz.",
+          "<b>Yoğunluk Farkı:</b> Ayırma hunisi (zeytinyağı-su), Aktarma, Yüzdürme (flütasyon).",
+          "<b>Kaynama Noktası Farkı:</b> Basit damıtma (tuzlu su), Ayrımsal damıtma (alkol-su, petrol)."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Süspansiyon vs Emülsiyon:</b> <b>S</b>üspansiyon = katı + <b>S</b>ıvı (çorba, kahve) | <b>E</b>mülsiyon = sıvı + sıvı (yağ + su)."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> 1 mol NaCl suda 2 mol iyon (Na⁺ + Cl⁻) verir; 1 mol şeker ise 1 mol molekül kalır. Tuzun donma noktasını düşürme etkisi şekerin 2 katıdır!"
+    ],
+    "motivation_quote": "Karışımlardan her yıl mutlaka 1 net var! Kola, süt, ayran, tuzlu su... Günlük hayattan düşünce çok kolay! 🥤❤️"
+  },
+  {
+    "topic_id": 409,
+    "topic_name": "9. Asitler, Bazlar ve Tuzlar",
+    "title": "Asitler, Bazlar & Tuzlar — Hap Bilgiler 🍋",
+    "icon": "🍋",
+    "sections": [
+      {
+        "heading": "1. Temel Özellikler & pH Cetveli (25 °C)",
+        "points": [
+          "<b>Asit (pH < 7):</b> Suda H⁺ verir, tadı ekşi, mavi turnusolu kırmızıya çevirir (HCl, H₂SO₄, HNO₃, CH₃COOH).",
+          "<b>Baz (pH > 7):</b> Suda OH⁻ verir, tadı acı, ele kayganlık verir, kırmızı turnusolu maviye çevirir (NaOH, KOH, Ca(OH)₂, NH₃).",
+          "<b>pH = 7:</b> Nötr (saf su, NaCl çözeltisi)."
+        ]
+      },
+      {
+        "heading": "2. Metal – Asit/Baz Tepkimeleri (ÖSYM Favorisi!)",
+        "points": [
+          "<b>Aktif Metaller (Na, K, Mg, Fe, Zn, Al):</b> Asitlerle tepkimeye girip <b>H₂ gazı</b> çıkarır.",
+          "<b>Yarı Soy Metaller (Cu, Hg, Ag):</b> HCl ile tepkime VERMEZ! Sadece oksijenli kuvvetli asitlerle (H₂SO₄ → SO₂, HNO₃ → NO/NO₂) tepkime verir.",
+          "<b>Soy Metaller (Au, Pt):</b> Hiçbir tek asitle tepkime vermez (sadece kral suyu).",
+          "<b>Amfoter Metaller (Al, Zn, Cr, Pb, Sn, Be):</b> Hem asitle hem kuvvetli bazla (NaOH, KOH) tepkimeye girip <b>H₂ gazı</b> çıkarır."
+        ]
+      },
+      {
+        "heading": "3. Oksitler & Önemli Tuzlar",
+        "points": [
+          "Ametal oksit (O zengin: CO₂, SO₂, NO₂) → <b>Asidik</b> | Metal oksit (CaO, Na₂O) → <b>Bazik</b> | Nötr (CO, NO, N₂O).",
+          "<b>Tuzlar:</b> NaCl (yemek tuzu), Na₂CO₃ (çamaşır sodası), NaHCO₃ (kabartma tozu / yemek sodası), CaCO₃ (kireç taşı), NH₄Cl (nişadır)."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Amfoter Metaller:</b> '<b>A</b>li <b>Z</b>eynep <b>C</b>a<b>r</b> <b>P</b>a<b>b</b>uç <b>S</b>a<b>n</b>a <b>Be</b>ğendi' (Al, Zn, Cr, Pb, Sn, Be).",
+      "💡 <b>Yarı Soy Metaller:</b> '<b>Cu</b>ma günü <b>H</b>a<b>g</b>ı <b>Ag</b>ladı' (Cu, Hg, Ag) → H₂ çıkarmaz!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı 1:</b> NH₃ formülünde OH yok ama <b>zayıf BAZ</b>dır! CH₃COOH formülünde OH var ama <b>zayıf ASİT</b>tir!",
+      "⚠️ <b>ÖSYM Tuzağı 2:</b> HF (hidroflorik asit) <b>camı aşındıran</b> tek asittir, plastik kapta saklanır."
+    ],
+    "motivation_quote": "Asit-baz tepkimeleri ve metal kodlamaları TYT'nin vazgeçilmezidir. Bunu bilen +1 neti cebine koyar! 🍋✨"
+  },
+  {
+    "topic_id": 410,
+    "topic_name": "10. Kimya Her Yerde",
+    "title": "Kimya Her Yerde — Hap Bilgiler 🧼",
+    "icon": "🧼",
+    "sections": [
+      {
+        "heading": "1. Temizlik Maddeleri: Sabun vs Deterjan",
+        "points": [
+          "<b>Sabun:</b> Doğal yağlardan üretilir, doğada kolay parçalanır, sert sularda iyi köpürmez. Sert sabun = Na (sodyum), Arap/yumuşak sabun = K (potasyum).",
+          "<b>Deterjan:</b> Petrokimya kökenli, sert suda bile köpürür, çevre kirliliği yapar.",
+          "Her ikisinde de <b>hidrofil (suyu seven polar baş)</b> ve <b>hidrofob (kiri seven apolar kuyruk)</b> uç vardır."
+        ]
+      },
+      {
+        "heading": "2. Hijyen, Polimerler & Gıda",
+        "points": [
+          "<b>Çamaşır Suyu:</b> NaClO (sodyum hipoklorit) | <b>Kireç Kaymağı:</b> Ca(OCl)₂. Çamaşır suyunu tuz ruhu (HCl) ile karıştırmak zehirli Cl₂ gazı çıkarır!",
+          "<b>Polimerler:</b> Teflon (PTFE - yapışmaz tava), PVC (boru/pencere), PET (şişe), PE (poşet), Kauçuk (lastik), Kevlar (kurşun geçirmez).",
+          "<b>Yağlar:</b> Doymuş (katı, tereyağı), Doymamış (sıvı, zeytinyağı). Sızma zeytinyağı en doğal olanıdır."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Sabun Kodlaması:</b> Na → <b>S</b>ert sabun (katı) | K → <b>K</b>rem/yumuşak/Arap sabunu (sıvı).",
+      "💡 <b>Kuyruk vs Baş:</b> Hidro<b>fob</b> = sudan korkar (kiri sever, apolar). Hidro<b>fil</b> = suyu sever (polar)."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> Sabun bitkisel/hayvansal yağdan, deterjan petrolden yapılır; ikisi de yüzey aktif maddedir ama deterjanın çevre zararı fazladır."
+    ],
+    "motivation_quote": "Son ünite ama en keyifli netlerden biri! Çayını al, 1 dakikada tekrar et ve soruları süpür bitanem! 🧼🌸"
+  }
+]

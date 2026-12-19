@@ -19,15 +19,49 @@ const appState = {
   infiniteSessionCorrect: 0,
   infiniteSessionWrong: 0,
   infiniteSessionTotal: 0,
+  lastExamMode: 'tyt_fen_deneme',
+  activeWrongTab: 'wrong',
 };
 
 // ---------------- INITIALIZATION ----------------
 window.addEventListener('DOMContentLoaded', async () => {
   applyThemeStyles();
+  updateProfileUI();
   setupEventListeners();
   await loadDashboardData();
   await loadSurpriseNotes();
 });
+
+function updateProfileUI() {
+  const profile = api.getProfile();
+  const btn = document.getElementById('profileToggleBtn');
+  const banner = document.getElementById('guestModeBanner');
+  if (btn) {
+    if (profile === 'misafir') {
+      btn.innerHTML = '🧪 Misafir';
+      btn.classList.add('bg-amber-500/30', 'border-amber-400/50');
+    } else {
+      btn.innerHTML = '🌸 Gülse';
+      btn.classList.remove('bg-amber-500/30', 'border-amber-400/50');
+    }
+  }
+  if (banner) {
+    banner.classList.toggle('hidden', profile !== 'misafir');
+  }
+}
+
+async function toggleProfile() {
+  const current = api.getProfile();
+  const next = current === 'gulse' ? 'misafir' : 'gulse';
+  api.setProfile(next);
+  updateProfileUI();
+  if (appState.activeView === 'dashboard') await loadDashboardData();
+  else if (appState.activeView === 'wrong_notebook') {
+    if (appState.activeWrongTab === 'favorites') await loadFavoritesData();
+    else await loadWrongNotebookData();
+  } else if (appState.activeView === 'analytics') await loadAnalyticsData();
+  else switchView('dashboard');
+}
 
 function setupEventListeners() {
   // Theme selector buttons
@@ -80,7 +114,10 @@ function switchView(viewId) {
 
   // Load view-specific data
   if (viewId === 'dashboard') loadDashboardData();
-  if (viewId === 'wrong_notebook') loadWrongNotebookData();
+  if (viewId === 'wrong_notebook') {
+    if (appState.activeWrongTab === 'favorites') loadFavoritesData();
+    else loadWrongNotebookData();
+  }
   if (viewId === 'analytics') loadAnalyticsData();
   if (viewId === 'pdf_upload') loadPdfUploadView();
 
@@ -112,10 +149,14 @@ function renderTarget200k(target) {
   const stageEl = document.getElementById('targetStageBadge');
   const countEl = document.getElementById('targetQuestionsSolved');
   const barEl = document.getElementById('targetProgressBar');
+  const cdEl = document.getElementById('yksCountdownBadge');
 
   if (stageEl) stageEl.innerText = target.rank_stage || 'Temel Seviye 🚀';
-  if (countEl) countEl.innerText = `${target.current_solved || 0} / ${target.goal_questions || 600} Soru`;
+  if (countEl) countEl.innerText = `${target.current_solved || 0} / ${target.goal_questions || 2000} Soru`;
   if (barEl) barEl.style.width = `${Math.max(target.progress_pct, 3)}%`;
+  if (cdEl && target.yks_countdown) {
+    cdEl.innerText = `⏳ ${target.yks_countdown.label}'ye ${target.yks_countdown.days_left} Gün`;
+  }
 }
 
 function renderDailyQuest(quest) {
@@ -302,37 +343,49 @@ async function startReinforcementQuiz(subjectId = null) {
   }
 }
 
+function isExamModeActive() {
+  if (!appState.activeQuiz) return false;
+  return Boolean(appState.activeQuiz.exam_mode) || ['tyt_mini_deneme', 'tyt_fen_deneme', 'tyt_mat_deneme'].includes(appState.activeQuiz.mode);
+}
+
+function formatClock(totalSec) {
+  const s = Math.max(0, totalSec);
+  const min = String(Math.floor(s / 60)).padStart(2, '0');
+  const sec = String(s % 60).padStart(2, '0');
+  return `${min}:${sec}`;
+}
+
 function setupQuizSession(quizData) {
   appState.activeQuiz = quizData;
   appState.quizIndex = 0;
   appState.isAnswerSubmitted = false;
 
-  const isDeneme = (appState.activeQuiz.mode === 'tyt_mini_deneme');
+  const isExam = isExamModeActive();
   clearInterval(appState.quizTimerInterval);
 
-  if (isDeneme) {
-    appState.quizTimer = 420; // 7 dakika = 420 saniye
+  if (isExam) {
+    appState.lastExamMode = quizData.mode || 'tyt_fen_deneme';
+    const limitSec = quizData.time_limit_seconds || (quizData.mode === 'tyt_mat_deneme' ? 1500 : (quizData.mode === 'tyt_fen_deneme' ? 1200 : 420));
+    appState.quizTimer = limitSec;
     const timerEl = document.getElementById('quizTimerDisplay');
     if (timerEl) {
-      timerEl.innerText = "07:00";
+      timerEl.innerText = formatClock(appState.quizTimer);
       timerEl.className = "text-emerald-400 font-bold font-mono";
     }
     appState.quizTimerInterval = setInterval(() => {
       appState.quizTimer--;
       if (appState.quizTimer <= 0) {
         clearInterval(appState.quizTimerInterval);
-        alert("⏱️ 7 Dakikalık Süreniz Doldu! Deneme tamamlanıyor...");
+        alert("⏱️ Deneme Süresi Doldu! Kalan sorular boş bırakılarak karnen hazırlanıyor...");
         finishQuizSession();
         return;
       }
-      const min = String(Math.floor(appState.quizTimer / 60)).padStart(2, '0');
-      const sec = String(appState.quizTimer % 60).padStart(2, '0');
       const timerEl = document.getElementById('quizTimerDisplay');
       if (timerEl) {
-        timerEl.innerText = `${min}:${sec}`;
+        timerEl.innerText = formatClock(appState.quizTimer);
         if (appState.quizTimer <= 60) {
           timerEl.className = "text-rose-500 font-black font-mono animate-pulse";
-        } else if (appState.quizTimer <= 120) {
+        } else if (appState.quizTimer <= 180) {
           timerEl.className = "text-amber-400 font-bold font-mono";
         } else {
           timerEl.className = "text-emerald-400 font-bold font-mono";
@@ -343,11 +396,9 @@ function setupQuizSession(quizData) {
     appState.quizTimer = 0;
     appState.quizTimerInterval = setInterval(() => {
       appState.quizTimer++;
-      const min = String(Math.floor(appState.quizTimer / 60)).padStart(2, '0');
-      const sec = String(appState.quizTimer % 60).padStart(2, '0');
       const timerEl = document.getElementById('quizTimerDisplay');
       if (timerEl) {
-        timerEl.innerText = `${min}:${sec}`;
+        timerEl.innerText = formatClock(appState.quizTimer);
         timerEl.className = "font-bold font-mono opacity-80";
       }
     }, 1000);
@@ -368,31 +419,53 @@ function renderCurrentQuestion() {
   appState.isAnswerSubmitted = false;
   appState.questionStartTime = Date.now();
 
-  const isDeneme = (appState.activeQuiz.mode === 'tyt_mini_deneme');
+  const isExam = isExamModeActive();
+  const subjectNames = { 1: 'Matematik', 2: 'Biyoloji', 3: 'Kimya', 4: 'Fizik' };
 
   // Question header tags
   const topicTag = document.getElementById('quizTopicTag');
   const diffTag = document.getElementById('quizDifficultyTag');
   const countTag = document.getElementById('quizProgressTag');
   const progressBar = document.getElementById('quizProgressBar');
+  const favBtn = document.getElementById('quizFavoriteBtn');
+  const hintBtn = document.getElementById('quizHintBtn');
+  const hintBox = document.getElementById('quizHintBox');
+  const examBar = document.getElementById('examActionBar');
 
   if (topicTag) {
-    if (isDeneme) {
-      topicTag.innerText = `🎯 TYT: ${q.topic_name || 'Biyoloji'}`;
+    if (isExam) {
+      const sLabel = q.subject_name || subjectNames[q.subject_id] || 'TYT';
+      topicTag.innerText = `🎯 ${sLabel}`;
       topicTag.className = "text-[11px] font-black px-3 py-1 rounded-full uppercase tracking-wider shadow-sm border bg-emerald-500/20 text-emerald-400 border-emerald-500/30";
     } else {
-      topicTag.innerText = q.topic_name || (q.subject_id === 1 ? 'Matematik' : 'Biyoloji');
+      topicTag.innerText = q.topic_name || q.subject_name || subjectNames[q.subject_id] || 'TYT';
       topicTag.className = "text-[11px] font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-sm border bg-black/20 dark:bg-white/10";
     }
   }
   if (diffTag) {
-    const diff = q.difficulty || 'Orta';
-    if (diff === 'Temel') diffTag.innerText = '🌱 Temel';
-    else if (diff === 'Kolay') diffTag.innerText = '🟢 Kolay';
-    else if (diff === 'Zor') diffTag.innerText = '🔴 Zor';
-    else if (diff.includes('ÖSYM') || diff.toLowerCase().includes('osym')) diffTag.innerText = '⭐ ÖSYM Tarzı';
-    else diffTag.innerText = '🟡 Orta';
+    if (isExam) {
+      diffTag.innerText = '📝 Sınav Modu';
+    } else {
+      const diff = q.difficulty || 'Orta';
+      if (diff === 'Temel') diffTag.innerText = '🌱 Temel';
+      else if (diff === 'Kolay') diffTag.innerText = '🟢 Kolay';
+      else if (diff === 'Zor') diffTag.innerText = '🔴 Zor';
+      else if (diff.includes('ÖSYM') || diff.toLowerCase().includes('osym')) diffTag.innerText = '⭐ ÖSYM Tarzı';
+      else diffTag.innerText = '🟡 Orta';
+    }
   }
+  if (favBtn) {
+    favBtn.innerText = q.is_favorite ? '⭐' : '☆';
+    favBtn.classList.toggle('border-amber-400/60', Boolean(q.is_favorite));
+    favBtn.classList.toggle('bg-amber-500/20', Boolean(q.is_favorite));
+  }
+  if (hintBtn) hintBtn.classList.toggle('hidden', isExam);
+  if (hintBox) {
+    hintBox.classList.add('hidden');
+    hintBox.innerText = '';
+  }
+  if (examBar) examBar.classList.toggle('hidden', !isExam);
+
   if (countTag) countTag.innerText = `${appState.quizIndex + 1} / ${appState.activeQuiz.questions.length}`;
   if (progressBar) {
     const pct = ((appState.quizIndex + 1) / appState.activeQuiz.questions.length) * 100;
@@ -441,16 +514,104 @@ function renderCurrentQuestion() {
   document.getElementById('quizNextBtn').classList.add('hidden');
 }
 
+function buildSpoilerFreeHint(explanation) {
+  if (!explanation) return "Sorudaki anahtar kavramları ve birimleri tek tek kontrol et; emin değilsen eleme yöntemiyle ilerle! 💪";
+  let txt = String(explanation)
+    .replace(/💡\s*Sıfırdan Adım Adım Çözüm:?/gi, '')
+    .replace(/doğru cevap[^.\n]*[.\n]?/gi, '')
+    .replace(/cevap\s*[:\-]?\s*[A-E]\b[^.\n]*/gi, '')
+    .replace(/\b[A-E]\)\s*/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  const sentences = txt.split(/(?<=[.!?])\s+/).filter(s => s.length > 15 && !/doğru|şıkkı|cevap/i.test(s));
+  if (sentences.length > 0) return sentences[0].slice(0, 180) + (sentences[0].length > 180 ? '...' : '');
+  return "Önce verilen bilgileri sırayla yaz ve temel kuralı hatırla; takılırsan şıkları tek tek test et!";
+}
+
+function showCurrentHint() {
+  if (!appState.activeQuiz) return;
+  const q = appState.activeQuiz.questions[appState.quizIndex];
+  if (!q) return;
+  const hintBox = document.getElementById('quizHintBox');
+  if (!hintBox) return;
+  hintBox.innerHTML = `<b>💡 İpucu:</b> ${buildSpoilerFreeHint(q.explanation)}`;
+  hintBox.classList.remove('hidden');
+}
+
+async function toggleCurrentFavorite() {
+  if (!appState.activeQuiz) return;
+  const q = appState.activeQuiz.questions[appState.quizIndex];
+  if (!q) return;
+  const res = await api.toggleFavorite(q.id);
+  if (res.success) {
+    q.is_favorite = res.is_favorite;
+    const favBtn = document.getElementById('quizFavoriteBtn');
+    if (favBtn) {
+      favBtn.innerText = q.is_favorite ? '⭐' : '☆';
+      favBtn.classList.toggle('border-amber-400/60', Boolean(q.is_favorite));
+      favBtn.classList.toggle('bg-amber-500/20', Boolean(q.is_favorite));
+    }
+  }
+}
+
+async function handleSkipQuestion() {
+  if (appState.isAnswerSubmitted || !appState.activeQuiz) return;
+  const q = appState.activeQuiz.questions[appState.quizIndex];
+  if (!q) return;
+  appState.isAnswerSubmitted = true;
+  const timeSpent = Math.round((Date.now() - appState.questionStartTime) / 1000);
+  await api.submitAnswer({
+    quiz_id: appState.activeQuiz.quiz_id,
+    question_id: q.id,
+    selected_option: '',
+    is_blank: true,
+    time_spent: timeSpent
+  });
+  appState.quizIndex++;
+  renderCurrentQuestion();
+}
+
 async function handleOptionClick(selectedOpt, clickedBtn, question) {
   if (appState.isAnswerSubmitted) return;
   appState.isAnswerSubmitted = true;
 
+  const isExam = isExamModeActive();
   const timeSpent = Math.round((Date.now() - appState.questionStartTime) / 1000);
+
+  if (isExam) {
+    // Sınav Modu: Cevap gösterme, sadece işaretle ve sıradaki soruya geç
+    document.querySelectorAll('#quizOptionsContainer button').forEach(btn => {
+      btn.disabled = true;
+      if (btn === clickedBtn) {
+        btn.style.borderColor = '#38bdf8';
+        btn.style.backgroundColor = 'rgba(56, 189, 248, 0.2)';
+        btn.querySelector('span').style.backgroundColor = '#0284c7';
+        btn.querySelector('span').style.color = '#ffffff';
+      } else {
+        btn.style.opacity = '0.5';
+      }
+    });
+
+    await api.submitAnswer({
+      quiz_id: appState.activeQuiz.quiz_id,
+      question_id: question.id,
+      selected_option: selectedOpt,
+      is_blank: false,
+      time_spent: timeSpent
+    });
+
+    setTimeout(() => {
+      appState.quizIndex++;
+      renderCurrentQuestion();
+    }, 260);
+    return;
+  }
 
   const res = await api.submitAnswer({
     quiz_id: appState.activeQuiz.quiz_id,
     question_id: question.id,
     selected_option: selectedOpt,
+    is_blank: false,
     time_spent: timeSpent
   });
 
@@ -537,7 +698,7 @@ async function finishQuizSession() {
 function renderQuizSummary(summaryData) {
   const quiz = summaryData.quiz;
 
-  if (quiz && quiz.mode === 'tyt_mini_deneme') {
+  if (quiz && ['tyt_mini_deneme', 'tyt_fen_deneme', 'tyt_mat_deneme'].includes(quiz.mode)) {
     renderDenemeResultModal(summaryData);
     return;
   }
@@ -603,62 +764,112 @@ function renderQuizSummary(summaryData) {
   `;
 }
 
-// ---------------- TYT MINI DENEME ----------------
-async function startTytMiniDeneme() {
+// ---------------- TYT DENEME MERKEZİ ----------------
+async function startTytExam(mode = 'tyt_fen_deneme') {
   const modal = document.getElementById('denemeResultModal');
   if (modal) modal.classList.add('hidden');
 
-  const res = await api.startMiniDeneme();
+  appState.lastExamMode = mode;
+  const res = await api.startExam(mode);
   if (res.success && res.questions && res.questions.length > 0) {
     setupQuizSession(res);
   } else {
-    alert("Mini deneme soruları hazırlanırken bir hata oluştu. Lütfen tekrar deneyin.");
+    alert("Deneme soruları hazırlanırken bir hata oluştu. Lütfen tekrar deneyin.");
   }
+}
+
+function startTytMiniDeneme() {
+  return startTytExam('tyt_mini_deneme');
+}
+
+function replayLastExam() {
+  return startTytExam(appState.lastExamMode || 'tyt_fen_deneme');
 }
 
 function renderDenemeResultModal(data) {
   const modal = document.getElementById('denemeResultModal');
   if (!modal) return;
 
-  const quiz = data.quiz;
+  const quiz = data.quiz || {};
   const net = data.net_score ?? 0;
-  const cor = quiz.correct_count;
-  const wrg = quiz.wrong_count;
+  const cor = quiz.correct_count || 0;
+  const wrg = quiz.wrong_count || 0;
+  const blk = data.blank_count ?? (quiz.blank_count || 0);
   const feedback = data.custom_feedback || "Harikasın sevgilim! Birlikte başaracağız! 🌸";
   const breakdown = data.unit_breakdown || [];
+  const subjBreakdown = data.subject_breakdown || [];
+
+  const subTitle = document.getElementById('denemeResultSubtitle');
+  if (subTitle) {
+    if (quiz.mode === 'tyt_fen_deneme') subTitle.innerText = '🧪 TYT FEN DENEMESİ (20 SORU) TAMAMLANDI';
+    else if (quiz.mode === 'tyt_mat_deneme') subTitle.innerText = '📐 TYT MATEMATİK DENEMESİ (20 SORU) TAMAMLANDI';
+    else subTitle.innerText = '🧬 TYT BİYOLOJİ PROVASI (6 SORU) TAMAMLANDI';
+  }
 
   document.getElementById('denemeResultCorrect').innerText = cor;
   document.getElementById('denemeResultWrong').innerText = wrg;
+  const blankEl = document.getElementById('denemeResultBlank');
+  if (blankEl) blankEl.innerText = blk;
   document.getElementById('denemeResultNet').innerText = Number(net).toFixed(2);
   document.getElementById('denemeResultFeedback').innerText = `"${feedback}"`;
+
+  const subjBox = document.getElementById('denemeSubjectSummary');
+  if (subjBox) {
+    if (subjBreakdown.length > 1) {
+      subjBox.classList.remove('hidden');
+      subjBox.innerHTML = subjBreakdown.map(s =>
+        `<span class="px-2.5 py-1 rounded-full bg-black/20 border border-white/10">${s.icon} ${s.name}: ${s.correct}D ${s.wrong}Y ${s.blank}B</span>`
+      ).join('');
+    } else {
+      subjBox.classList.add('hidden');
+      subjBox.innerHTML = '';
+    }
+  }
 
   const unitList = document.getElementById('denemeUnitList');
   if (unitList) {
     unitList.innerHTML = '';
     breakdown.forEach((item, idx) => {
       const isCor = item.is_correct;
-      const topicName = item.topic_name || `Ünite ${idx + 1}`;
+      const isBlk = item.is_blank;
+      const topicName = item.topic_name || `Soru ${idx + 1}`;
+      const subjId = item.subject_id || 2;
+      const safeTopic = topicName.replace(/'/g, "\\'");
+      const rowStyle = isCor
+        ? 'bg-emerald-500/10 border-emerald-500/20'
+        : (isBlk ? 'bg-sky-500/10 border-sky-500/25' : 'bg-rose-500/10 border-rose-500/20');
+      const icon = isCor ? '✅' : (isBlk ? '⏭️' : '❌');
+
       const row = document.createElement('div');
-      row.className = `p-2.5 rounded-xl border flex items-center justify-between text-xs ${isCor ? 'bg-emerald-500/10 border-emerald-500/20' : 'bg-rose-500/10 border-rose-500/20'}`;
+      row.className = `p-2.5 rounded-xl border flex flex-col gap-1.5 text-xs ${rowStyle}`;
       row.innerHTML = `
-        <div class="flex items-center gap-2">
-          <span>${isCor ? '✅' : '❌'}</span>
-          <span class="font-bold">${topicName}</span>
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 min-w-0">
+            <span>${icon}</span>
+            <span class="font-bold truncate">${idx + 1}. ${topicName}</span>
+          </div>
+          <div class="flex items-center gap-1 flex-shrink-0">
+            ${!isCor ? `
+              <button onclick="closeDenemeResultModal(); openSummaryModal(null, '${safeTopic}', ${subjId})" class="px-2 py-1 rounded-lg bg-amber-500/20 text-amber-300 font-bold hover:bg-amber-500/30 transition text-[10px]">
+                📖 Özet
+              </button>
+            ` : '<span class="text-emerald-400 font-bold text-[10px]">Tam Net!</span>'}
+          </div>
         </div>
-        <div>
-          ${!isCor ? `
-            <button onclick="closeDenemeResultModal(); openSummaryModal(null, '${topicName.replace(/'/g, "\\'")}', 2)" class="px-2 py-1 rounded-lg bg-rose-500/20 text-rose-300 font-bold hover:bg-rose-500/30 transition text-[11px]">
-              📖 Hap Özet Oku
-            </button>
-          ` : '<span class="text-emerald-400 font-bold text-[11px]">Tam Net!</span>'}
-        </div>
+        ${!isCor ? `
+          <div class="text-[11px] opacity-85 bg-black/20 p-2 rounded-lg leading-relaxed">
+            <div><b>Doğru:</b> <span class="text-emerald-300">${item.correct_option || ''}</span></div>
+            ${item.explanation ? `<div class="mt-1 opacity-90 whitespace-pre-line">💡 ${item.explanation}</div>` : ''}
+          </div>
+        ` : ''}
       `;
       unitList.appendChild(row);
     });
   }
 
   modal.classList.remove('hidden');
-  if (cor >= 4 && typeof triggerConfetti === 'function') {
+  const threshold = quiz.mode === 'tyt_mini_deneme' ? 4 : 10;
+  if (cor >= threshold && typeof triggerConfetti === 'function') {
     triggerConfetti();
   }
 }
@@ -741,11 +952,117 @@ async function loadWrongNotebookData() {
   });
 }
 
+function switchWrongTab(tab = 'wrong') {
+  appState.activeWrongTab = tab;
+  const wrongBtn = document.getElementById('wrongTabBtn');
+  const favBtn = document.getElementById('favTabBtn');
+  const wrongList = document.getElementById('wrongNotebookList');
+  const favList = document.getElementById('favoritesList');
+  const reinforceBtn = document.getElementById('wrongReinforceBtn');
+
+  if (tab === 'favorites') {
+    if (favBtn) {
+      favBtn.style.backgroundColor = '#D97706';
+      favBtn.style.color = '#FFFFFF';
+      favBtn.classList.remove('opacity-70');
+    }
+    if (wrongBtn) {
+      wrongBtn.style.backgroundColor = 'transparent';
+      wrongBtn.style.color = 'inherit';
+      wrongBtn.classList.add('opacity-70');
+    }
+    if (wrongList) wrongList.classList.add('hidden');
+    if (favList) favList.classList.remove('hidden');
+    if (reinforceBtn) reinforceBtn.classList.add('hidden');
+    loadFavoritesData();
+  } else {
+    if (wrongBtn) {
+      wrongBtn.style.backgroundColor = 'var(--primary, #722F37)';
+      wrongBtn.style.color = '#FFFFFF';
+      wrongBtn.classList.remove('opacity-70');
+    }
+    if (favBtn) {
+      favBtn.style.backgroundColor = 'transparent';
+      favBtn.style.color = 'inherit';
+      favBtn.classList.add('opacity-70');
+    }
+    if (favList) favList.classList.add('hidden');
+    if (wrongList) wrongList.classList.remove('hidden');
+    if (reinforceBtn) reinforceBtn.classList.remove('hidden');
+    loadWrongNotebookData();
+  }
+}
+
+async function loadFavoritesData() {
+  const container = document.getElementById('favoritesList');
+  if (!container) return;
+  container.innerHTML = '<div class="p-8 text-center opacity-60">Favoriler yükleniyor...</div>';
+
+  const res = await api.getFavorites();
+  if (!res.success || !res.favorites || res.favorites.length === 0) {
+    container.innerHTML = `
+      <div class="theme-card p-8 rounded-3xl border text-center flex flex-col items-center gap-3">
+        <div class="text-4xl">⭐</div>
+        <h3 class="text-lg font-bold">Henüz Favori Soru Yok</h3>
+        <p class="text-xs sm:text-sm opacity-75 max-w-sm">
+          Soru çözerken sağ üstteki <b>☆</b> yıldız ikonuna basarak önemli soruları buraya kaydedebilirsin!
+        </p>
+      </div>
+    `;
+    return;
+  }
+
+  container.innerHTML = '';
+  res.favorites.forEach(item => {
+    const card = document.createElement('div');
+    card.className = "theme-card p-5 rounded-3xl border shadow-md flex flex-col gap-3 transition hover:shadow-lg";
+    card.innerHTML = `
+      <div class="flex justify-between items-center text-xs gap-2">
+        <div class="flex items-center gap-1.5 flex-wrap">
+          <span class="px-2.5 py-1 rounded-full font-bold bg-black/20 dark:bg-white/10">
+            ${item.subject_icon || '📚'} ${item.topic_name}
+          </span>
+          <span class="px-2 py-1 rounded-md opacity-75 border">${item.difficulty || 'Orta'}</span>
+        </div>
+        <button onclick="removeFavoriteCard('${item.question_id}')" class="px-2.5 py-1 rounded-lg bg-amber-500/20 text-amber-300 font-bold hover:bg-amber-500/30 transition text-[11px]">
+          ⭐ Kaldır
+        </button>
+      </div>
+      <p class="text-sm sm:text-base font-semibold leading-relaxed whitespace-pre-line">${item.question_text}</p>
+      ${item.question_image ? `
+        <div class="max-h-48 overflow-hidden rounded-xl border flex justify-center p-2 bg-black/10">
+          <img src="${item.question_image}" class="max-h-44 object-contain">
+        </div>
+      ` : ''}
+      <div class="p-3.5 rounded-2xl bg-black/20 dark:bg-white/5 border border-black/10 dark:border-white/10 text-xs sm:text-sm">
+        <div class="text-emerald-400 font-bold mb-1">✅ Doğru Cevap: ${item.correct_option}</div>
+        <p class="opacity-90 italic whitespace-pre-line leading-relaxed text-xs">💡 ${item.explanation || ''}</p>
+      </div>
+      <div class="flex justify-end pt-1">
+        <button onclick="startSingleQuestionQuiz('${item.question_id}')" class="px-4 py-2 rounded-xl text-xs font-bold text-white shadow transition hover:opacity-90" style="background-color: var(--primary);">
+          Bu Soruyu Tekrar Çöz 🔄
+        </button>
+      </div>
+    `;
+    container.appendChild(card);
+  });
+}
+
+async function removeFavoriteCard(questionId) {
+  await api.toggleFavorite(questionId);
+  await loadFavoritesData();
+}
+
 async function startSingleQuestionQuiz(questionId) {
-  const res = await api.get(`/questions?limit=1`);
-  // Basit tek soru quiz başlat
+  const res = await api.getQuestionById(questionId);
+  if (!res.success || !res.questions || res.questions.length === 0) {
+    alert("Soru bulunamadı.");
+    return;
+  }
   const quizObj = {
     quiz_id: 0,
+    mode: 'single',
+    exam_mode: false,
     questions: [res.questions[0]]
   };
   setupQuizSession(quizObj);
@@ -1126,7 +1443,7 @@ async function openSummaryModal(topicId = null, topicName = '', subjectId = 2) {
   }
 
   const s = res.summary;
-  currentSummaryTopicId = s.topic_id;
+  currentSummaryTopicId = topicId || s.topic_id;
   if (titleEl) titleEl.innerText = s.title || s.topic_name;
   if (iconEl) iconEl.innerText = s.icon || '🧬';
 

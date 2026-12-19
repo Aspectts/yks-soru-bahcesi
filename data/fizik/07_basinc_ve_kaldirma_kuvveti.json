@@ -321,5 +321,124 @@
     ],
     "cevap": "B) I ve II",
     "aciklama": "Akışkanlar (sıvılar ve gazlar) içlerindeki cisimlere yukarı yönde bir kaldırma kuvveti uygular. I. İçi helyum dolu balonun ortalama özkütlesi havanınkinden küçük olduğu için havanın uyguladığı kaldırma kuvveti balonun ağırlığından büyük olur ve balon yükselir; bu durum gazların kaldırma kuvvetiyle ilgilidir. II. Gemiler çelik gibi ağır metallerden yapılsa da içlerindeki büyük hava boşlukları sayesinde ortalama özkütleleri suyun özkütlesinden küçük olur ve suyun uyguladığı kaldırma kuvveti gemiyi yüzdürür; bu durum sıvıların kaldırma kuvvetiyle ilgilidir. III. Kaza anında hava yastıklarının açılması ise çarpışma süresini uzatarak itme-momentum ilişkisi gereği vücuda etki eden ortalama kuvveti ve basıncı azaltmaya yöneliktir; kaldırma kuvvetiyle ilgili değildir. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_img_001",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Harun K bardağını suyla tamamen doldurmuştur. Bu durumda bardağın tabanındaki sıvı basıncı P, sıvı basınç kuvveti F olmaktadır.\nHarun, K bardağındaki suyu L bardağına boşalttığında P ve F nasıl değişir? (Bardakların yükseklikleri aynıdır.)",
+    "gorsel": "img/fiz_bs_p41_q1.jpg",
+    "siklar": [
+      "A) P: Azalır, F: Azalır",
+      "B) P: Azalır, F: Artar",
+      "C) P: Azalır, F: Değişmez",
+      "D) P: Artar, F: Azalır",
+      "E) P: Artar, F: Artar"
+    ],
+    "cevap": "A) P: Azalır, F: Azalır",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) K bardağı düzgün silindirik, L bardağı ise yukarı doğru genişleyen yapıdadır ve taban alanları (A) eşittir.\n2) Aynı miktardaki su yukarı doğru genişleyen L bardağına boşaltıldığında sıvı yüksekliği (h) azalır. Sıvı basıncı P = h·d·g olduğundan P azalır.\n3) Taban alanı A değişmediği için sıvı basınç kuvveti F = P·A da azalır."
+  },
+  {
+    "id": "fiz_07_bs_img_002",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Düşey kesiti verilen X, Y, Z kaplarının taban alanları eşit olup X kabındaki türdeş sıvının kap tabanındaki sıvı basıncı P'dir.\nX kabındaki sıvı Y kabına boşaltıldığında kap tabanındaki sıvı basıncı P₁, Z kabına boşaltıldığında P₂ olduğuna göre, P, P₁ ve P₂ arasındaki ilişki nedir?",
+    "gorsel": "img/fiz_bs_p41_q2.jpg",
+    "siklar": [
+      "A) P > P₁ > P₂",
+      "B) P₂ > P₁ > P",
+      "C) P₁ > P > P₂",
+      "D) P₁ > P₂ > P",
+      "E) P₂ > P > P₁"
+    ],
+    "cevap": "E) P₂ > P > P₁",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Sıvı basıncı P = h·d·g formülüyle bulunur. Aynı sıvı kullanıldığı için basınç doğrudan yüksekliğe (h) bağlıdır.\n2) Y kabı yukarı doğru genişlediği için sıvı yüksekliği X'e göre daha az olur (h₁ < h → P₁ < P).\n3) Z kabı yukarı doğru daraldığı için sıvı daha fazla yükselir (h₂ > h → P₂ > P). Sonuç olarak P₂ > P > P₁ bulunur."
+  },
+  {
+    "id": "fiz_07_bs_img_003",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Düşey kesiti verilen silindirik kabın içerisinde birbirine karışmayan K ve L sıvıları şekildeki gibi dengededir.\nY noktasındaki sıvı basıncı, X noktasındaki sıvı basıncının iki katı olduğuna göre K ve L sıvılarının kütleleri arasındaki ilişki nasıldır?",
+    "gorsel": "img/fiz_bs_p41_q3.jpg",
+    "siklar": [
+      "A) M_L = 2M_K",
+      "B) M_K = 2M_L",
+      "C) M_K = M_L",
+      "D) M_L = 4M_K",
+      "E) M_K = 4M_L"
+    ],
+    "cevap": "C) M_K = M_L",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) X noktasındaki basınç P_X = 2h·d_K·g olur. Y noktasındaki basınç P_Y = 2h·d_K·g + h·d_L·g'dir.\n2) P_Y = 2·P_X verildiğinden h·d_L·g = 2h·d_K·g → d_L = 2·d_K bulunur.\n3) Kap silindirik olduğundan hacimler yükseklikle orantılıdır: V_K = 2V, V_L = V. Kütleler M_K = d_K·2V ve M_L = (2d_K)·V olduğundan M_K = M_L eşittir."
+  },
+  {
+    "id": "fiz_07_bs_img_004",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Eşit bölmelere ayrılmış düzgün bir kap sabit debili musluk ile 9t sürede doldurulmaktadır.\nBuna göre musluk açıldıktan kaç t süre sonra K ve L noktalarındaki sıvı basınçları eşit olur?",
+    "gorsel": "img/fiz_bs_p42_q5.jpg",
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5",
+      "E) 6"
+    ],
+    "cevap": "E) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kap toplam 9 eşit bölmeden oluştuğu için her bir bölme 1t sürede dolar.\n2) İlk 3t sürede en alttaki 3 bölme dolar. Ardından 4. t süresinde sol orta bölme (K'nin üstündeki 1 bölme) dolar ve sıvı ara bölmenin üstünden sağ tarafa taşmaya başlar.\n3) Sağ orta kısımdaki 2 bölmenin dolması 2t daha sürer. Toplam 3t + 1t + 2t = 6t sonunda hem K hem L üzerinde 1 birim yükseklikte sıvı bulunur ve basınçları eşitlenir."
+  },
+  {
+    "id": "fiz_07_bs_img_005",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Düşey kesiti verilen taban alanları eşit K, L, M kaplarında aynı yükseklikte özdeş ve türdeş sıvılar bulunmaktadır.\nBuna göre, kap tabanlarındaki sıvı basınç kuvvetleri F_K, F_L ve F_M arasındaki ilişki nedir?",
+    "gorsel": "img/fiz_bs_p42_q6.jpg",
+    "siklar": [
+      "A) F_K = F_L = F_M",
+      "B) F_K > F_L > F_M",
+      "C) F_L > F_K = F_M",
+      "D) F_M > F_K > F_L",
+      "E) F_M > F_L > F_K"
+    ],
+    "cevap": "A) F_K = F_L = F_M",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kap tabanına etki eden sıvı basınç kuvveti F = h·d·g·S bağıntısıyla hesaplanır (kabın şeklinden bağımsızdır).\n2) Üç kapta da sıvı yüksekliği (h), sıvı özkütlesi (d) ve taban alanı (S) birbirine eşittir.\n3) Bu nedenle F_K = F_L = F_M olur."
+  },
+  {
+    "id": "fiz_07_bs_img_006",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Düşey kesiti verilen kapta birbiriyle karışmayan d ve 4d özkütleli sıvılar dengededir.\nBuna göre, K ve L noktalarındaki sıvı basınçları oranı P_K / P_L kaçtır?",
+    "gorsel": "img/fiz_bs_p42_q7.jpg",
+    "siklar": [
+      "A) 1/4",
+      "B) 1/3",
+      "C) 1/2",
+      "D) 2/3",
+      "E) 3/4"
+    ],
+    "cevap": "B) 1/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) K noktasının üzerinde sadece 2h yüksekliğinde d özkütleli sıvı vardır: P_K = 2h·d·g.\n2) L noktasının üzerinde hem üstteki hem alttaki sıvı vardır: P_L = 2h·d·g + h·(4d)·g = 6h·d·g.\n3) İkisinin oranı P_K / P_L = 2 / 6 = 1/3 bulunur."
+  },
+  {
+    "id": "fiz_07_bs_img_007",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Düşey kesiti verilen kapalı kap içerisinde türdeş sıvı dengededir.\nBuna göre, kap ters çevrilirse aşağıdaki yargılardan hangisi yanlış olur?",
+    "gorsel": "img/fiz_bs_p42_q8.jpg",
+    "siklar": [
+      "A) Kap tabanındaki sıvı basıncı artar.",
+      "B) Zemine uygulanan basınç artar.",
+      "C) Kap tabanındaki sıvı basınç kuvveti azalır.",
+      "D) Zemine göre sıvının potansiyel enerjisi azalır.",
+      "E) Zemine uygulanan basınç kuvveti değişmez."
+    ],
+    "cevap": "D) Zemine göre sıvının potansiyel enerjisi azalır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kap ters çevrildiğinde dar yüzey alta gelir; aynı hacimdeki sıvı daha yükseğe çıkar (h artar) → sıvı basıncı artar (A doğru) ve sıvının kütle merkezi yerden yükseldiği için potansiyel enerjisi ARTAR (D yanlış!).\n2) Toplam ağırlık değişmediği için zemine uygulanan basınç kuvveti değişmez (E doğru), temas alanı küçüldüğü için zemine uygulanan basınç artar (B doğru).\n3) İlk durumda tabana etkiyen sıvı basınç kuvveti G_sıvı'dan büyükken ters çevrilince G_sıvı'dan küçük hale gelir; yani azalır (C doğru)."
   }
 ]

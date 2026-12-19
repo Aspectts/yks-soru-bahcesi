@@ -1,0 +1,19 @@
+{
+  "name": "Gülse'nin Soru Bahçesi — YKS Hazırlık",
+  "short_name": "Soru Bahçesi",
+  "description": "Gülse için özel TYT Matematik, Biyoloji, Kimya ve Fizik çalışma ve deneme platformu.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#121212",
+  "theme_color": "#722F37",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/img/icon-512.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

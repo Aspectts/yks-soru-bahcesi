@@ -7,6 +7,8 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="theme-color" content="#722F37">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="apple-touch-icon" href="/img/icon-512.svg">
   <title>Gülse'nin Soru Bahçesi 🌸 | YKS Hazırlık Sistemi</title>
   
   <!-- TailwindCSS CDN -->
@@ -45,6 +47,11 @@
 
         <!-- Header Actions -->
         <div class="flex items-center gap-1.5">
+          <!-- Profil Seçici (Gülse / Misafir) -->
+          <button id="profileToggleBtn" onclick="toggleProfile()" title="Profil Değiştir (Veriler Ayrı Tutulur)" class="px-2.5 h-9 rounded-xl text-[11px] font-bold flex items-center gap-1 bg-black/20 hover:bg-black/35 transition shadow-sm border border-white/20 whitespace-nowrap">
+            🌸 Gülse
+          </button>
+
           <!-- Ses Aç/Kapat Butonu -->
           <button id="soundToggleBtn" title="Sesler Açık" class="w-9 h-9 rounded-xl text-base flex items-center justify-center bg-black/20 hover:bg-black/35 transition shadow-sm border border-white/20">
             🔔
@@ -77,42 +84,53 @@
       </div>
     </header>
 
+    <!-- Misafir Modu Uyarı Şeridi -->
+    <div id="guestModeBanner" class="hidden px-4 py-2 text-[11px] font-bold text-center bg-amber-500/20 text-amber-300 border-b border-amber-500/30">
+      🧪 Misafir / Test Profilindesin — Gülse'nin verileri ve istatistikleri tamamen ayrı tutulur.
+    </div>
+
     <!-- ==================== VIEW 1: DASHBOARD ==================== -->
     <div id="view-dashboard" class="app-view p-5 sm:p-6 flex flex-col gap-5">
       
-      <!-- 6 Soruluk TYT Biyoloji Prova Denemesi Hero Kartı -->
+      <!-- Gerçek TYT Deneme Merkezi Hero Kartı -->
       <div class="theme-card p-5 rounded-3xl border shadow-xl relative overflow-hidden bg-gradient-to-br from-emerald-600/15 via-teal-500/10 to-transparent border-emerald-500/30">
-        <div class="flex justify-between items-start mb-3">
+        <div class="flex justify-between items-start mb-2.5 gap-2">
           <div class="flex items-center gap-2">
             <span class="text-2xl p-2 rounded-2xl bg-emerald-500/20 text-emerald-400">🎯</span>
             <div>
-              <span class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-400">GERÇEK TYT PROVASI</span>
-              <h3 class="text-base sm:text-lg font-black leading-tight">6 Soruluk TYT Biyoloji Denemesi</h3>
+              <span class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-400">GERÇEK SINAV MODU</span>
+              <h3 class="text-base sm:text-lg font-black leading-tight">TYT Deneme Merkezi</h3>
             </div>
           </div>
-          <span class="text-xs font-mono font-bold px-2.5 py-1 rounded-xl bg-black/30 text-amber-400 border border-amber-400/30 flex items-center gap-1">
-            ⏱️ 07:00
+          <span class="text-[10px] font-bold px-2 py-1 rounded-xl bg-black/30 text-amber-300 border border-amber-400/30 whitespace-nowrap">
+            4Y = 1D Net
           </span>
         </div>
         <p class="text-xs opacity-85 leading-relaxed mb-3.5">
-          ÖSYM formatında 6 üniteden tam 1'er soru: <b>2 Kolay, 2 Orta, 1 Zor, 1 ÖSYM Tarzı</b>. 7 dakika süreli gerçek sınav simülasyonu!
+          Anında cevap gösterilmez, <b>Boş Bırakma</b> aktiftir. Süre bitince veya bitirdiğinde <b>Doğru / Yanlış / Boş / Net</b> karnesi ve çözümler açılır!
         </p>
-        <div class="flex items-center justify-between gap-2 pt-2 border-t border-black/10 dark:border-white/10">
-          <div class="flex items-center gap-1.5 text-[11px] opacity-75">
-            <span>🧬 6 Ünite</span>
-            <span>•</span>
-            <span>⚡ Hızlı Net Analizi</span>
-          </div>
-          <button onclick="startTytMiniDeneme()" class="px-5 py-2.5 rounded-2xl font-black text-xs text-white shadow-lg transition transform active:scale-95 bg-emerald-600 hover:bg-emerald-500 flex items-center gap-1.5">
-            <span>Denemeyi Başlat</span>
-            <span>🚀</span>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-2 border-t border-black/10 dark:border-white/10">
+          <button onclick="startTytExam('tyt_fen_deneme')" class="p-3 rounded-2xl font-bold text-xs text-white shadow-lg transition transform active:scale-95 bg-sky-600 hover:bg-sky-500 flex flex-col items-center gap-0.5 text-center">
+            <span class="text-base">🧪</span>
+            <span>TYT Fen Denemesi</span>
+            <span class="text-[10px] opacity-85 font-normal">20 Soru • 20 dk</span>
+          </button>
+          <button onclick="startTytExam('tyt_mat_deneme')" class="p-3 rounded-2xl font-bold text-xs text-white shadow-lg transition transform active:scale-95 bg-indigo-600 hover:bg-indigo-500 flex flex-col items-center gap-0.5 text-center">
+            <span class="text-base">📐</span>
+            <span>TYT Mat Denemesi</span>
+            <span class="text-[10px] opacity-85 font-normal">20 Soru • 25 dk</span>
+          </button>
+          <button onclick="startTytExam('tyt_mini_deneme')" class="p-3 rounded-2xl font-bold text-xs text-white shadow-lg transition transform active:scale-95 bg-emerald-600 hover:bg-emerald-500 flex flex-col items-center gap-0.5 text-center">
+            <span class="text-base">🧬</span>
+            <span>Biyoloji Mini</span>
+            <span class="text-[10px] opacity-85 font-normal">6 Soru • 7 dk</span>
           </button>
         </div>
       </div>
 
-      <!-- 200k Hedef İlerleme & Günün Görevi Kartı -->
+      <!-- 200k Hedef İlerleme & YKS Geri Sayım & Günün Görevi Kartı -->
       <div class="theme-card p-5 rounded-3xl border shadow-md flex flex-col gap-3.5">
-        <div class="flex justify-between items-center">
+        <div class="flex justify-between items-center gap-2 flex-wrap">
           <div class="flex items-center gap-2">
             <span class="text-xl">🌟</span>
             <div>
@@ -120,7 +138,12 @@
               <div id="targetStageBadge" class="text-xs font-bold text-amber-400">Temel Seviye 🚀</div>
             </div>
           </div>
-          <span id="targetQuestionsSolved" class="text-xs font-mono font-bold opacity-75">0 / 600 Soru</span>
+          <div class="flex items-center gap-2">
+            <span id="yksCountdownBadge" class="text-[11px] font-bold px-2.5 py-1 rounded-xl bg-rose-500/15 text-rose-300 border border-rose-500/30 whitespace-nowrap">
+              ⏳ YKS'ye -- Gün
+            </span>
+            <span id="targetQuestionsSolved" class="text-xs font-mono font-bold opacity-75">0 / 2000 Soru</span>
+          </div>
         </div>
 
         <!-- İlerleme Çubuğu -->
@@ -139,7 +162,7 @@
             <div id="questItemDeneme" class="flex items-center justify-between p-2 rounded-xl bg-black/10 dark:bg-white/5 border border-black/5 dark:border-white/5">
               <span class="flex items-center gap-2">
                 <span id="questCheckDeneme" class="text-sm">⭕</span>
-                <span>1 Adet TYT Biyoloji Mini Denemesi Çöz</span>
+                <span>1 Adet TYT Denemesi Çöz (Fen / Mat / Bio)</span>
               </span>
               <span id="questCountDeneme" class="text-[11px] font-mono opacity-70">0/1</span>
             </div>
@@ -242,6 +265,9 @@
         </div>
 
         <div class="flex items-center gap-2">
+          <button id="quizFavoriteBtn" onclick="toggleCurrentFavorite()" class="w-8 h-8 rounded-lg flex items-center justify-center border border-white/15 bg-black/20 hover:bg-amber-500/20 transition text-sm" title="Favorilere Ekle / Çıkar">
+            ☆
+          </button>
           <div class="text-xs font-mono font-bold opacity-80 flex items-center gap-1">
             <span>⏱️</span>
             <span id="quizTimerDisplay">00:00</span>
@@ -267,6 +293,24 @@
         <p id="quizQuestionText" class="text-base sm:text-lg font-semibold leading-relaxed whitespace-pre-line"></p>
       </div>
 
+      <!-- İpucu ve Sınav Modu Aksiyon Çubuğu -->
+      <div class="flex items-center justify-between gap-2 mb-3 flex-wrap">
+        <button id="quizHintBtn" onclick="showCurrentHint()" class="px-3 py-1.5 rounded-xl text-[11px] font-bold border border-amber-500/40 bg-amber-500/10 text-amber-300 hover:bg-amber-500/20 transition">
+          💡 İpucu Al
+        </button>
+        <div id="examActionBar" class="hidden flex items-center gap-2 ml-auto">
+          <button id="quizSkipBtn" onclick="handleSkipQuestion()" class="px-3.5 py-2 rounded-xl text-xs font-bold border border-amber-500/40 bg-amber-500/15 text-amber-300 hover:bg-amber-500/25 transition">
+            ⏭️ Boş Bırak (4Y=1D)
+          </button>
+          <button onclick="finishQuizSession()" class="px-3 py-2 rounded-xl text-xs font-bold border border-rose-500/40 bg-rose-500/15 text-rose-300 hover:bg-rose-500/25 transition">
+            🏁 Bitir
+          </button>
+        </div>
+      </div>
+
+      <!-- İpucu Kutusu -->
+      <div id="quizHintBox" class="hidden mb-3 p-3 rounded-2xl border border-amber-500/30 bg-amber-500/10 text-amber-200 text-xs leading-relaxed"></div>
+
       <!-- Seçenekler Listesi (5 Şıklı YKS Formatı) -->
       <div id="quizOptionsContainer" class="flex flex-col gap-2.5 mb-4">
         <!-- Dinamik Seçenek Butonları -->
@@ -287,20 +331,35 @@
       </button>
     </div>
 
-    <!-- ==================== VIEW 3: WRONG NOTEBOOK ==================== -->
+    <!-- ==================== VIEW 3: WRONG NOTEBOOK & FAVORITES ==================== -->
     <div id="view-wrong_notebook" class="app-view hidden p-5 sm:p-6 flex flex-col gap-4">
-      <div class="flex justify-between items-center border-b pb-3 border-black/10 dark:border-white/10">
+      <div class="flex justify-between items-center border-b pb-3 border-black/10 dark:border-white/10 gap-2">
         <div>
-          <h2 class="text-lg font-bold flex items-center gap-2">📕 Yanlış Soru Defteri</h2>
-          <p class="text-xs opacity-75">Hata yaptığın sorular burada birikir, pekiştirilince mastered olur.</p>
+          <h2 class="text-lg font-bold flex items-center gap-2">📕 Defterim</h2>
+          <p class="text-xs opacity-75">Yanlış yaptığın ve yıldızladığın sorular burada.</p>
         </div>
-        <button onclick="startReinforcementQuiz()" class="px-3.5 py-2 rounded-xl text-xs font-bold text-white shadow" style="background-color: var(--primary);">
+        <button id="wrongReinforceBtn" onclick="startReinforcementQuiz()" class="px-3.5 py-2 rounded-xl text-xs font-bold text-white shadow whitespace-nowrap" style="background-color: var(--primary);">
           Hepsini Pekiştir 🎯
+        </button>
+      </div>
+
+      <!-- Sekme Seçici: Yanlışlarım / Favorilerim -->
+      <div class="flex gap-2 p-1 rounded-2xl bg-black/10 dark:bg-white/5 border border-black/10 dark:border-white/10">
+        <button id="wrongTabBtn" onclick="switchWrongTab('wrong')" class="flex-1 py-2 px-3 rounded-xl font-bold text-xs transition text-center text-white shadow-sm" style="background-color: var(--primary, #722F37);">
+          📕 Yanlışlarım
+        </button>
+        <button id="favTabBtn" onclick="switchWrongTab('favorites')" class="flex-1 py-2 px-3 rounded-xl font-bold text-xs transition text-center opacity-70 hover:opacity-100">
+          ⭐ Favorilerim
         </button>
       </div>
 
       <!-- Yanlış Sorular Listesi -->
       <div id="wrongNotebookList" class="flex flex-col gap-3.5">
+        <!-- JS ile doldurulur -->
+      </div>
+
+      <!-- Favori Sorular Listesi -->
+      <div id="favoritesList" class="hidden flex flex-col gap-3.5">
         <!-- JS ile doldurulur -->
       </div>
     </div>
@@ -505,42 +564,49 @@
       
       <div class="text-4xl animate-bounce">🏆</div>
       <div>
-        <span class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-400">TYT BİYOLOJİ PROVASI TAMAMLANDI</span>
+        <span id="denemeResultSubtitle" class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-400">TYT DENEME PROVASI TAMAMLANDI</span>
         <h3 class="text-xl sm:text-2xl font-black mt-1">Deneme Karnesi</h3>
       </div>
 
-      <!-- Net & Puan Kartı -->
-      <div class="grid grid-cols-3 gap-2 p-3.5 rounded-2xl bg-black/20 dark:bg-white/5 border border-black/10 dark:border-white/10">
+      <!-- Net & Puan Kartı (4 Sütun: Doğru / Yanlış / Boş / Net) -->
+      <div class="grid grid-cols-4 gap-2 p-3 rounded-2xl bg-black/20 dark:bg-white/5 border border-black/10 dark:border-white/10">
         <div>
           <div class="text-[10px] opacity-70">Doğru</div>
-          <div id="denemeResultCorrect" class="text-xl font-black text-emerald-400">0</div>
+          <div id="denemeResultCorrect" class="text-lg sm:text-xl font-black text-emerald-400">0</div>
         </div>
         <div>
           <div class="text-[10px] opacity-70">Yanlış</div>
-          <div id="denemeResultWrong" class="text-xl font-black text-rose-400">0</div>
+          <div id="denemeResultWrong" class="text-lg sm:text-xl font-black text-rose-400">0</div>
+        </div>
+        <div>
+          <div class="text-[10px] opacity-70">Boş</div>
+          <div id="denemeResultBlank" class="text-lg sm:text-xl font-black text-sky-300">0</div>
         </div>
         <div>
           <div class="text-[10px] opacity-70">TYT Net</div>
-          <div id="denemeResultNet" class="text-xl font-black text-amber-400">0.00</div>
+          <div id="denemeResultNet" class="text-lg sm:text-xl font-black text-amber-400">0.00</div>
         </div>
       </div>
+
+      <!-- Ders Bazlı Özet Rozetleri (Fen Denemesi için) -->
+      <div id="denemeSubjectSummary" class="hidden flex items-center justify-center gap-2 flex-wrap text-[11px] font-bold"></div>
 
       <!-- Gülse'ye Özel Motivasyon Mesajı -->
       <div id="denemeResultFeedback" class="p-3.5 rounded-2xl bg-rose-500/10 border border-rose-500/20 text-xs sm:text-sm font-semibold text-rose-300 italic">
         "Harikasın bitanem! Her deneme bizi 200k hedefine bir adım daha yaklaştırıyor. 🌸"
       </div>
 
-      <!-- 6 Ünite Diagnostic Raporu -->
+      <!-- Ünite / Soru Analiz Raporu -->
       <div class="text-left">
-        <h4 class="text-xs font-bold uppercase tracking-wider opacity-75 mb-2">📋 Ünite Analiz Tablosu</h4>
-        <div id="denemeUnitList" class="flex flex-col gap-2 max-h-48 overflow-y-auto pr-1">
-          <!-- JS ile doldurulur: Ünite adı, Doğru/Yanlış ikonu, Hap Özet oku butonu -->
+        <h4 class="text-xs font-bold uppercase tracking-wider opacity-75 mb-2">📋 Soru & Çözüm Analizi</h4>
+        <div id="denemeUnitList" class="flex flex-col gap-2 max-h-56 overflow-y-auto pr-1">
+          <!-- JS ile doldurulur -->
         </div>
       </div>
 
       <!-- Action Butonları -->
       <div class="grid grid-cols-2 gap-2 pt-2 border-t border-black/10 dark:border-white/10">
-        <button onclick="startTytMiniDeneme()" class="py-3 px-3 rounded-xl font-bold text-xs text-white shadow-md bg-emerald-600 hover:bg-emerald-500 transition transform active:scale-95">
+        <button id="denemeReplayBtn" onclick="replayLastExam()" class="py-3 px-3 rounded-xl font-bold text-xs text-white shadow-md bg-emerald-600 hover:bg-emerald-500 transition transform active:scale-95">
           Yeni Bir Deneme Çöz 🔄
         </button>
         <button onclick="closeDenemeResultModal()" class="py-3 px-3 rounded-xl font-semibold text-xs border hover:opacity-80 transition">
