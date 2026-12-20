@@ -1,0 +1,195 @@
+[
+  {
+    "topic_id": 601,
+    "topic_name": "1. Sözcükte ve Cümlede Anlam",
+    "title": "Sözcükte ve Cümlede Anlam — Hap Bilgiler 📖",
+    "icon": "🔤",
+    "sections": [
+      {
+        "heading": "1. Sözcükte Anlam Türleri",
+        "points": [
+          "<b>Gerçek (Temel) Anlam:</b> Sözcüğün akla ilk gelen sözlük anlamıdır.",
+          "<b>Mecaz Anlam:</b> Gerçek anlamından tamamen uzaklaşarak kazandığı yeni anlamdır (ör: 'soğuk davranış', 'kalbimi kırdın').",
+          "<b>Terim Anlam:</b> Bilim, sanat, spor veya meslek dalına özgü özel anlam (ör: 'perde', 'uyak', 'kök', 'açı').",
+          "<b>Somut ↔ Soyut:</b> Beş duyudan en az biriyle algılanabilen somut; algılanamayan soyuttur."
+        ]
+      },
+      {
+        "heading": "2. Cümlede Anlam İlişkileri",
+        "points": [
+          "<b>Neden-Sonuç:</b> Her iki yargı da gerçekleşmiştir ('...-diği için', '...-den dolayı').",
+          "<b>Amaç-Sonuç:</b> Amaç henüz gerçekleşmemiştir ('...-mek için', '...-sin diye' → yerine 'amacıyla' getirilebiliyorsa amaç-sonuçtur!).",
+          "<b>Koşul-Sonuç:</b> Bir yargının gerçekleşmesi diğerine bağlıdır ('-se/-sa', 'yeter ki', 'koşuluyla').",
+          "<b>Üslup (Biçem) vs İçerik:</b> 'Nasıl anlatmış?' → Üslup | 'Ne anlatmış?' → İçerik."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Amaç mı Neden mi?</b> '-mek için' yerine <b>'amacıyla'</b> yaz; anlamlıysa <b>Amaç-Sonuç</b>, olmuyorsa <b>Neden-Sonuç</b>!",
+      "💡 <b>Üslup vs İçerik:</b> <b>Ü</b>slup = dil, anlatım, sözcük seçimi (<b>Nasıl?</b>) | <b>İ</b>çerik = konu, olay (<b>Ne?</b>)."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> Söz öbeği sorularında kendi bildiğin anlamı değil, <b>parçanın bağlamındaki</b> anlamı seç! Altı çizili sözden önceki ve sonraki cümleyi mutlaka birlikte oku."
+    ],
+    "motivation_quote": "Sözcük ve cümlede anlam her TYT'nin ilk 7-8 sorusu! Sakin ve dikkatli okuyunca hepsi cepte sevgilim! 📖🌸"
+  },
+  {
+    "topic_id": 602,
+    "topic_name": "2. Anlatım Biçimleri ve Düşünceyi Geliştirme",
+    "title": "Anlatım Biçimleri & Düşünceyi Geliştirme — Hap Bilgiler ✍️",
+    "icon": "✍️",
+    "sections": [
+      {
+        "heading": "1. Dört Temel Anlatım Biçimi",
+        "points": [
+          "<b>Açıklama:</b> Nesnel bilgi verme, öğretme amacı taşır (ansiklopedi, ders kitabı havası).",
+          "<b>Tartışma:</b> Yazar bir düşünceye karşı çıkar, kendi fikrini savunur ('bence', 'oysa', 'sanıldığı gibi değil', soru cümleleri).",
+          "<b>Betimleme:</b> Sözcüklerle resim çizer; sıfatlar, renkler, duraganlık vardır.",
+          "<b>Öyküleme:</b> Olay, yer, zaman, kişi ve hareket akışı (video gibi) vardır."
+        ]
+      },
+      {
+        "heading": "2. Düşünceyi Geliştirme Yolları",
+        "points": [
+          "<b>Tanımlama:</b> 'Nedir?' sorusuna yanıt verir ('... denir', '...-dir').",
+          "<b>Örneklendirme:</b> Somutlamak için yazar, eser, durum adları sıralanır.",
+          "<b>Tanık Gösterme:</b> Uzman bir kişinin adı + tırnak içinde <b>sözü (alıntı)</b> birlikte verilir!",
+          "<b>Karşılaştırma:</b> 'en, daha, kadar, oysa, ise' gibi sözcüklerle iki durum kıyaslanır.",
+          "<b>Sayısal Verilerden Yararlanma:</b> İstatistik, yüzde, yıl, sayı içeren veriler kullanılır."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Betimleme vs Öyküleme:</b> Betimleme = <b>Fotoğraf</b> (durağan) | Öyküleme = <b>Video</b> (hareket/olay var).",
+      "💡 <b>Tanık Gösterme vs Örneklendirme:</b> Sadece isim varsa <b>Örneklendirme</b>; isim + tırnaklı <b>söz</b> varsa <b>Tanık Gösterme</b>!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> Ünlü bir yazarın adını anıp sözünü yazmadıysa bu tanık gösterme DEĞİLDİR, yalnızca örneklendirmedir!"
+    ],
+    "motivation_quote": "Fotoğraf mı video mu? İsim mi alıntı mı? Bu iki soruyla anlatım sorularını 20 saniyede çözersin aşkım! ✍️✨"
+  },
+  {
+    "topic_id": 603,
+    "topic_name": "3. Paragrafta Yapı, Boşluk ve Diyalog",
+    "title": "Paragrafta Yapı, Boşluk & Diyalog — Hap Bilgiler 🧩",
+    "icon": "🧩",
+    "sections": [
+      {
+        "heading": "1. İki Paragrafa Bölme & Akışı Bozan Cümle",
+        "points": [
+          "<b>İki Paragrafa Bölme:</b> Konunun <b>bakış açısı veya odak noktası değiştiği</b> ilk cümle yeni paragrafın başıdır (genellikle 'bu, o, söz konusu' gibi önceki cümleye bağlı bağlaçlarla başlamaz!).",
+          "<b>Akışı Bozan Cümle:</b> Tüm paragraf aynı yönü anlatırken araya başka bir alt konudan bahseden cümle girer. Çıkarıldığında öncesiyle sonrası birbirine pürüzsüz bağlanır!"
+        ]
+      },
+      {
+        "heading": "2. Boşluk Tamamlama & Cümle Sıralama",
+        "points": [
+          "Boşluk <b>başta</b> ise genel giriş cümlesi; <b>ortada</b> ise önceki ve sonraki cümlenin anahtar kelimesini birbirine bağlayan köprü cümle; <b>sonda</b> ise özet/sonuç cümlesi seçilir.",
+          "Sıralama sorularında ilk cümle asla 'Bu yüzden, ancak, ayrıca, çünkü' gibi gönderme ifadeleriyle başlamaz. İşaret zamirleri ('bu yaklaşım', 'söz edilen yazar') önceki cümleyi ele verir!"
+        ]
+      },
+      {
+        "heading": "3. Diyalog / Röportaj Soruları",
+        "points": [
+          "Cevabın <b>ilk iki cümlesine</b> odaklan! Soru genelde cevabın ilk cümlesinde doğrudan yanıtlanır, son cümle ise ayrıntıdır."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Kanca Kelime Tekniği:</b> Her cümlenin sonundaki kelimeyi bir sonraki cümlenin başındaki <b>kanca kelimeyle</b> (bu, o, söz konusu, aynı) eşleştir!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> Boşluk tamamlamada sadece öncesini değil, boşluktan <b>hemen sonraki cümleyi</b> de kontrol et; çoğu çeldirici öncesiyle uyumlu ama sonrasıyla kopuktur!"
+    ],
+    "motivation_quote": "Paragrafta yapı tam bir yapboz oyunu! Kanca kelimeleri yakaladın mı hepsi tık tık oturur bitanem! 🧩💪"
+  },
+  {
+    "topic_id": 604,
+    "topic_name": "4. Paragrafta Konu ve Ana Düşünce",
+    "title": "Konu & Ana Düşünce — Hap Bilgiler 🎯",
+    "icon": "🎯",
+    "sections": [
+      {
+        "heading": "1. Konu vs Ana Düşünce vs Başlık",
+        "points": [
+          "<b>Konu:</b> Paragrafın 'neyden' söz ettiğidir (kısa tamlama).",
+          "<b>Ana Düşünce:</b> Yazarın okuyucuya vermek istediği <b>asıl mesaj / yargı</b>dır (tam cümle).",
+          "<b>Başlık:</b> Konuyu ve ana fikri kapsayan en özlü ifadedir."
+        ]
+      },
+      {
+        "heading": "2. Ana Düşünce Nerede Gizlenir?",
+        "points": [
+          "<b>Son cümleler</b> (tümevarım) ve <b>ilk 1–2 cümle</b> (tümdengelim) en çok ana düşünce barındırır.",
+          "<b>Kırılma Bağlaçları:</b> 'Ama, fakat, oysa, ne var ki, aslında, kısacası, sonuç olarak' ifadelerinden <b>HEMEN SONRA</b> gelen cümle %90 ana düşüncedir!"
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Önce Soru Kökü:</b> Önce koyu yazılan soru kökünü oku, sonra metni tara; böylece beynin ne aradığını bilir ve 2 kat hızlanırsın!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı 1:</b> <b>Çok dar</b> (sadece bir örneği anlatan) ve <b>çok geniş</b> (paragrafta olmayan genelleme yapan) şıkları hemen ele!",
+      "⚠️ <b>ÖSYM Tuzağı 2:</b> 'Tüm, her zaman, kesinlikle, yalnızca' gibi aşırı kesin şıklara ekstra şüpheyle yaklaş."
+    ],
+    "motivation_quote": "Kırılma bağlacından sonrasını yakaladın mı ana düşünce soruları avucunun içinde sevgilim! 🎯🌸"
+  },
+  {
+    "topic_id": 605,
+    "topic_name": "5. Paragrafta Yardımcı Düşünceler",
+    "title": "Yardımcı Düşünceler (Değinilmemiştir) — Hap Bilgiler 🔍",
+    "icon": "🔍",
+    "sections": [
+      {
+        "heading": "1. Olumsuz Kök Stratejisi ('Değinilmemiştir / Çıkarılamaz')",
+        "points": [
+          "1. Önce <b>soru kökünü</b> oku (olumsuz olduğunu yuvarlak içine al!).",
+          "2. Şıkları kısaca anahtar kelimelere indirge (aklında 5 küçük etiket tut).",
+          "3. Paragrafı okurken bulduğun şıkkı <b>anında çiz</b>; sona kalan şık doğru cevaptır!"
+        ]
+      },
+      {
+        "heading": "2. Eş Anlamlı Gizleme (Parafraz)",
+        "points": [
+          "ÖSYM metindeki ifadeyi şıkta birebir vermez, eş anlamlısıyla gizler (ör: 'eskimeyen' → 'çağları aşan', 'okura bırakan' → 'yoruma açık')."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Ele-Bul Taktiği:</b> Metni bir kez okuyup şıkları tek tek elemeye çalış; her şık için metni baştan okuma!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> 'Değinilmemiştir' şıkkı genellikle kulağa <b>çok mantıklı ve doğru gelen</b> ama paragrafın <b>içinde geçmeyen</b> bir bilgidir! Dışarıdan kendi genel kültürünü katma!"
+    ],
+    "motivation_quote": "Dışarıdan bilgi katmak yok, sadece metnin dediğine güven! Çok yüksek net yapacaksın aşkım! 🔍❤️"
+  },
+  {
+    "topic_id": 606,
+    "topic_name": "6. Karma, Tematik ve Hız Paragrafları",
+    "title": "Karma, Tematik & Hız Paragrafları — Hap Bilgiler ⏱️",
+    "icon": "⏱️",
+    "sections": [
+      {
+        "heading": "1. 200k İçin Altın Paragraf Süre Hedefi",
+        "points": [
+          "TYT'de ~25-28 anlam sorusu vardır. İdeal hız: <b>soru başına 45–60 saniye</b>.",
+          "Her gün <b>15 soruluk Paragraf Rutini</b> (15 dk) çözmek hem okuma dayanıklılığını hem de zaman yönetimini 3 haftada uçurur!"
+        ]
+      },
+      {
+        "heading": "2. Odak Koruma & Çoklu Sorular",
+        "points": [
+          "Uzun felsefi/bilimsel metinlerde 'dudak kıpırdatmadan' ve her cümlenin özünü 2 kelimeyle yakalayarak oku.",
+          "Aynı parçaya bağlı 2'li sorularda önce iki sorunun da kökünü oku, parçayı tek seferde analiz et."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Turlama Kuralı:</b> Bir paragrafta 90 saniyeyi geçtiysen ve iki şık arasında kaldıysan <b>işaretle/boş bırak</b>, sonra temiz kafayla dön!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> Yorgun gözle 'çıkarılamaz' yerine 'çıkarılabilir' okumamak için soru kökündeki <b>olumsuzluk ekini</b> mutlaka vurgulu oku!"
+    ],
+    "motivation_quote": "Her gün 15 paragraf = 200k hedefinin en sağlam sigortası! Kronometreyi başlat ve parçala birtanem! ⏱️🏆"
+  }
+]

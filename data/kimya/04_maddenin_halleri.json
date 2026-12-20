@@ -2072,5 +2072,532 @@
     ],
     "cevap": "150",
     "aciklama": "Bir ortamda yağmurun yağabilmesi (su buharının yoğuşmaya başlaması) için havanın neme doyması, yani bağıl nemin %100'e ulaşması gerekir. Bu durumda su buharının kısmi basıncı, o sıcaklıktaki denge buhar basıncına eşit olmalıdır.\n\nÖnce verilenlerden 30°C'deki denge buhar basıncını bulalım:\nBağıl Nem (%) = (Kısmi Buhar Basıncı / Denge Buhar Basıncı) × 100\n40 = (60 / Denge Buhar Basıncı) × 100\nDenge Buhar Basıncı = (60 × 100) / 40 = 150 mmHg\n\nDolayısıyla aynı ortamda yağmurun yağabilmesi için suyun buhar basıncının 150 mmHg olması gerekir. Doğru cevap 150'dir."
+  },
+  {
+    "id": "kim_04_orb_vis_001",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Silisyum dioksit (SiO₂), doğada kristal ya da amorf (biçimsiz) halde bulunabilir. Aşağıda SiO₂'nin iki farklı yapısı verilmiştir.\n\nBuna göre;\nI. Elementlerin bağlanma şekilleri oluşturduğu katı türlerini belirler.\nII. Kuvartz belirli bir geometrik düzene sahip olduğu için kristal katıdır.\nIII. Cam ve kuvartzın fiziksel özellikleri birbirinden farklıdır.\nyargılarından hangilerine ulaşılabilir?",
+    "gorsel": "img/kim_orb_p120_q3.jpg",
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Görselde aynı bileşik olan silisyum dioksitin (SiO₂) iki farklı katı hâli karşılaştırılmaktadır:\n• Soldaki kristal SiO₂ (kuvars), Si ve O atomlarının belirli ve tekrarlayan bir geometrik düzene göre bağlanmasıyla oluşmuştur. Bu nedenle kristal katıdır (II doğru).\n• Sağdaki amorf SiO₂ (cam) yapısında ise atomlar gelişigüzel dizilmiştir. Aynı elementlerin farklı bağlanma ve dizilim şekilleri farklı katı türlerini (kristal ve amorf) oluşturur (I doğru).\n• İç yapıları ve atom dizilimleri farklı olduğu için cam ve kuvarsın erime davranışı, sertlik ve kırılma gibi fiziksel özellikleri de birbirinden farklıdır (III doğru).\nDoğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_vis_002",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Grafit ve elmas, karbon atomunun allotroplarıdır.\nBu maddelerle ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_orb_p121_q7.jpg",
+    "siklar": [
+      "A) Elmas, grafite göre çok daha serttir.",
+      "B) Her ikisi de ağ örgülü kovalent kristal yapıdadır.",
+      "C) Her ikisi de elektriği iletir.",
+      "D) Elmasın erime noktası daha yüksektir.",
+      "E) Grafitte her karbon atomu üç tane karbona bağlanarak tabakalı bir yapı oluşturur."
+    ],
+    "cevap": "C) Her ikisi de elektriği iletir.",
+    "aciklama": "Elmas ve grafit, karbon (C) elementinin ağ örgülü kovalent kristal yapılı allotroplarıdır (B doğru).\n• Elmas yapısında her karbon atomu dört komşu karbon atomuna güçlü kovalent bağlarla bağlanarak üç boyutlu çok sert bir ağ oluşturur. Bu nedenle elmas grafitten çok daha serttir ve erime noktası daha yüksektir (A ve D doğru).\n• Elmas yapısında serbest (hareketli) elektron bulunmadığı için elektriği iletmez.\n• Grafitte ise her karbon atomu üç karbona bağlanarak altıgen halkalardan oluşan tabakalar kurar (E doğru). Tabakalar arasındaki serbest elektronlar sayesinde grafit elektriği iletir. Dolayısıyla her ikisinin de elektriği ilettiği bilgisi yanlıştır (C yanlış).\nDoğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_vis_003",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Yukarıda verilen kristal türü ve etkileşim türü eşleştirmelerinden hangileri yanlış yapılmıştır?",
+    "gorsel": "img/kim_orb_p121_q11.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Kristal katılarda tanecikleri bir arada tutan temel etkileşim türleri şunlardır:\n• I. Kovalent kristaller (elmas, kuvars gibi): Atomları bir arada tutan etkileşim güçlü kovalent bağlardır; Van der Waals etkileşimleri değildir. (I yanlış)\n• II. Metalik kristaller (demir, bakır gibi): Metal katyonları ile elektron denizi arasındaki metalik bağ ile bir arada tutulur. (II doğru)\n• III. Moleküler kristaller (buz, kuru buz, şeker gibi): Molekülleri bir arada tutan etkileşimler zayıf moleküller arası kuvvetlerdir (hidrojen bağı, dipol–dipol, London kuvvetleri); iyonik bağ değildir. (III yanlış)\nYanlış eşleştirmeler I ve III olduğundan doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_vis_004",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "İyonik ve moleküler kristallerin erime noktaları farkını incelemek için metal kaşıklara tuz ve şeker koyularak ısıtılmaya başlanıyor.\n\nBu deney sonuçlarıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_orb_p121_q12.jpg",
+    "siklar": [
+      "A) Şeker tuzdan önce erimeye başlar.",
+      "B) Deneyde üç farklı kristal türü kullanılmıştır.",
+      "C) Tuz iyonik, şeker moleküler, kaşık ise metalik katıdır.",
+      "D) Deneydeki kristal katıların belirli bir erime noktası vardır.",
+      "E) Moleküler kristallerin erime noktaları, iyonik kristallerden yüksektir."
+    ],
+    "cevap": "E) Moleküler kristallerin erime noktaları, iyonik kristallerden yüksektir.",
+    "aciklama": "Deney düzeneğinde tuz (NaCl) iyonik kristal, şeker moleküler kristal, metal kaşık ise metalik kristaldir (C doğru); yani deneyde üç farklı kristal türü yer alır (B doğru). Tüm kristal katıların belirli ve sabit bir erime noktası vardır (D doğru).\nMum aleviyle ısıtıldığında zayıf moleküller arası etkileşimlere (hidrojen bağları vb.) sahip olan şeker kısa sürede erirken, zıt yüklü iyonlar arasındaki güçlü elektrostatik çekim kuvvetleri nedeniyle iyonik kristal olan tuz çok yüksek sıcaklıklarda erir ve mum aleviyle erimez (A doğru).\nDolayısıyla moleküler kristallerin erime noktalarının iyonik kristallerden yüksek olduğu ifadesi yanlıştır (E yanlış).\nDoğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_vis_005",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Tabloda moleküler ve kovalent kristallerden bazılarının erime sıcaklıkları verilmiştir.\n\nBuna göre,\nI. Moleküler katıların erime sıcaklıkları, kovalent katıların erime sıcaklıklarına göre daha düşüktür.\nII. Kovalent bağlar, London kuvvetlerinden daha kuvvetlidir.\nIII. Elmas ve kuvartz katısında güçlü etkileşimler, iyot ve naftalin katısında zayıf etkileşimler görülür.\n\nyargılarından hangilerine ulaşılabilir?",
+    "gorsel": "img/kim_orb_p122_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Katılar, taneciklerini bir arada tutan etkileşimlerin türüne göre sınıflandırılır. Tabloyu incelediğimizde:\n- Elmas (3547 °C) ve kuvartz (1785 °C) kovalent bağlarla bir arada tutulan kovalent kristallerdir. İyot (113,7 °C) ve naftalin (80,2 °C) ise tanecikleri arasında London kuvvetleri bulunan moleküler kristallerdir. Buna göre moleküler katıların erime sıcaklıkları kovalent katılara göre çok daha düşüktür (I. yargı doğru).\n- Erime sıcaklığı, tanecikler arasındaki çekim kuvvetinin bir ölçüsüdür. Kovalent bağlı katıların erime sıcaklıkları çok yüksek olduğu için kovalent bağların London kuvvetlerinden daha kuvvetli olduğu sonucuna ulaşılır (II. yargı doğru).\n- Kovalent bağ güçlü bir kimyasal etkileşim, London kuvveti ise zayıf bir moleküller arası etkileşimdir. Dolayısıyla elmas ve kuvartzda güçlü etkileşimler, iyot ve naftalinde zayıf etkileşimler görülür (III. yargı doğru).\n\nDoğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_vis_006",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Yukarıda bazı maddelerin kristal türleri verilmiştir. Bu eşleştirmelerden hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p123_q11.jpg",
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız III",
+    "aciklama": "Maddelerin kristal türlerini belirlerken tanecikleri bir arada tutan etkileşim türüne bakarız:\n- I. SiO₂ (kuvartz): Atomların üç boyutlu ağ örgü yapısında kovalent bağlarla bağlanmasıyla oluşan kovalent kristaldir. Moleküler kristal değildir (I yanlış).\n- II. Naftalin (C₁₀H₈): Moleküllerinin arasında zayıf London kuvvetleri bulunan moleküler bir katıdır. Kovalent kristal değildir (II yanlış).\n- III. NaCl (sofra tuzu): Na⁺ ve Cl⁻ iyonları arasındaki elektrostatik çekim (iyonik bağ) ile oluşan iyonik bir kristaldir (III doğru).\n\nDoğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_vis_007",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Yukarıda iyonik bileşiklerin kristal yapılarına ait bazı görseller verilmiştir.\n\nBuna göre;\nI. İyonik bileşikler farklı örgü yapılarına sahip olabilir.\nII. Kristal yapılarda tanecikler düzenli bir şekilde sıralanmıştır.\nIII. Kristal yapılar, birim hücrelerin kendini tekrarlaması sonucunda oluşur.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p123_q12.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "İyonik katılar, zıt yüklü iyonların elektrostatik çekim kuvvetiyle bir araya gelmesiyle oluşan kristal yapılardır. Görseller incelendiğinde:\n- NaCl, CsCl ve ZnS iyonik bileşiklerinin birbirinden farklı geometrik dizilimlere sahip olduğu görülmektedir. Yani iyonik bileşikler farklı örgü yapılarına sahip olabilir (I. yargı doğru).\n- Tüm görsellerde iyonların rastgele değil, belirli ve düzenli bir geometrik düzende sıralandığı açıkça görülür (II. yargı doğru).\n- Her bileşiğin altında gösterilen en küçük tekrar birimine birim hücre denir; üstteki büyük kristal örgü yapıları bu birim hücrelerin üç boyutlu uzayda kendini tekrarlamasıyla oluşur (III. yargı doğru).\n\nDoğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_04_orb_vis_008",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Gazlar ile ilgili hesaplamalarda kullanılan birimlerden hangileri yanlıştır?",
+    "gorsel": "img/kim_orb_p130_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) III ve IV",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Gazlarla ilgili hesaplamalarda (örneğin P·V = n·R·T ideal gaz denkleminde) kullanılan standart birimler şunlardır: Basınç (P) için atm, Hacim (V) için litre (L), Madde miktarı (n) için mol ve Sıcaklık (T) için mutlak sıcaklık birimi olan Kelvin (K) kullanılır. Tabloda I. öncülde basınç birimi olarak mmHg (atmosfere çevrilmelidir) ve II. öncülde sıcaklık birimi olarak °C (Kelvine çevrilmelidir: T(K) = t(°C) + 273) verildiği için I ve II yanlıştır. III (L) ve IV (mol) ise doğrudur. Doğru cevap C) I ve II seçeneğidir."
+  },
+  {
+    "id": "kim_04_orb_vis_009",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Şekildeki pistonlu kapta bir miktar He gazı bulunmaktadır.\nHareketli piston sabit sıcaklıkta bir miktar aşağı itilirse gaza ait,\nI. Basınç\nII. Hacim\nIII. Mol sayısı\nözelliklerinden hangilerinde artma olur?",
+    "gorsel": "img/kim_orb_p130_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Kaba gaz eklenmediği veya kaptan gaz çıkarılmadığı için gazın mol sayısı (n) değişmez (III yanlıştır). Hareketli piston sabit sıcaklıkta aşağı itildiğinde gazın kapladığı hacim (V) azalır (II yanlıştır). Sabit sıcaklıkta (T sabit) ve sabit mol sayısında hacim azaldığında gaz tanecikleri birim zamanda kap çeperlerine daha sık çarpar ve P·V = sabit (Boyle Yasası) gereği gaz basıncı artar (I doğrudur). Doğru cevap A) Yalnız I seçeneğidir."
+  },
+  {
+    "id": "kim_04_orb_vis_010",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Şekildeki kaplar arasındaki musluk açılarak sabit sıcaklıkta yeterince bekleniyor.\nBuna göre,\nI. Gazın son hacmi 5L olur.\nII. Kaptaki son basınç 120 mmHg'dan küçük olur.\nIII. He gazı homojen olarak tüm kabı doldurur.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p131_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Gazlar bulundukları kabın tamamını homojen olarak doldurur (III doğrudur). Musluk açıldığında He gazı 3 L ve 2 L hacimli her iki kaba da yayılır, bu nedenle gazın son hacmi 3 + 2 = 5 L olur (I doğrudur). Sabit sıcaklıkta gazın mol sayısı değişmeden hacmi 3 L'den 5 L'ye çıktığı için Boyle Yasası'na (P₁·V₁ = P₂·V₂) göre 120 × 3 = P₂ × 5 işleminden son basınç 72 mmHg bulunur; yani son basınç 120 mmHg'dan küçüktür (II doğrudur). Doğru cevap E) I, II ve III seçeneğidir."
+  },
+  {
+    "id": "kim_04_orb_vis_011",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki tabloda erime ve kaynama noktaları verilen X, Y ve Z saf maddelerinin sıcaklıkları –9 °C'dan 129 °C'ya çıkarılıyor.\nBu sıcaklık değişiminde başlangıçta sıvı iken gaz fazına geçen maddeler hangileridir?",
+    "gorsel": "img/kim_orb_p132_q2.jpg",
+    "siklar": [
+      "A) Yalnız X",
+      "B) Yalnız Y",
+      "C) Yalnız Z",
+      "D) Y ve Z",
+      "E) X ve Y"
+    ],
+    "cevap": "D) Y ve Z",
+    "aciklama": "Bir saf madde, erime noktasının (E.N) altında katı, erime ve kaynama noktaları arasında sıvı, kaynama noktasının (K.N) üzerinde gaz haldedir. Başlangıç sıcaklığı olan –9 °C'ta:\n• X maddesi: –9 °C < 25 °C (E.N) olduğu için başlangıçta katıdır.\n• Y maddesi: –10 °C < –9 °C < 115 °C olduğu için başlangıçta sıvıdır. 129 °C > 115 °C (K.N) olduğundan son durumda gaz fazına geçer.\n• Z maddesi: –45 °C < –9 °C < 125 °C olduğu için başlangıçta sıvıdır. 129 °C > 125 °C (K.N) olduğundan son durumda gaz fazına geçer.\nBu nedenle başlangıçta sıvı iken gaz fazına geçenler Y ve Z maddeleridir."
+  },
+  {
+    "id": "kim_04_orb_vis_012",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Saf bir sıvının ısıtılmasına ait zaman–sıcaklık grafiği verilmiştir.\nBuna göre;\nI. 25°C'de kaynamıştır.\nII. t₁ ve t₂ aralığında kinetik enerjisi artmıştır.\nIII. Buharlaşma 25°C'de başlar.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p132_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Grafik saf bir sıvının ısıtılmasına aittir. Saf sıvılar ısıtılırken kaynama noktasında sıcaklık sabit kalır.\n• I. yargı: t₁ ile t₂ aralığında sıcaklık 25 °C'ta sabit kaldığı için sıvının kaynama noktası 25 °C'tır (Doğru).\n• II. yargı: Hal değişimi sırasında (t₁–t₂ aralığı) sıcaklık sabit olduğundan ortalama kinetik enerji değişmez, potansiyel enerji artar (Yanlış).\n• III. yargı: Buharlaşma sıvı yüzeyinde her sıcaklıkta gerçekleşir; 25 °C'ta başlayan olay buharlaşma değil kaynamadır (Yanlış).\nDoğru cevap Yalnız I'dir."
+  },
+  {
+    "id": "kim_04_orb_vis_013",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Sabit basınç altında ısıtılan saf X maddesinin sıcaklık – zaman grafiği yukarıda verilmiştir.\nBuna göre, X maddesine ilişkin olarak aşağıda verilenlerden hangisi yanlıştır?",
+    "gorsel": "img/kim_orb_p132_q4.jpg",
+    "siklar": [
+      "A) Madde II. ve IV. bölgelerde hal değiştirir.",
+      "B) I. ve IV. bölgelerde maddenin moleküler yapısı bozulur.",
+      "C) Kaynama sıcaklığı t₃ °C'dur.",
+      "D) t₁ °C sıcaklığında madde katı halde bulunur.",
+      "E) Donma sıcaklığı t₂ °C'dur."
+    ],
+    "cevap": "B) I. ve IV. bölgelerde maddenin moleküler yapısı bozulur.",
+    "aciklama": "Saf bir maddenin ısınma grafiğinde iki kez sıcaklık sabit kalıyorsa (II. ve IV. bölgeler), madde başlangıçta katı haldedir. I. bölgede katı ısınır, II. bölgede t₂ °C'ta erir (aynı zamanda donma sıcaklığıdır), III. bölgede sıvı ısınır, IV. bölgede t₃ °C'ta kaynar, V. bölgede gaz ısınır.\nIsınma ve hal değişimi olayları fiziksel değişimlerdir; maddenin moleküler yapısı bozulmaz. Bu nedenle B seçeneği yanlıştır."
+  },
+  {
+    "id": "kim_04_orb_vis_014",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki tabloda erime ve kaynama noktaları verilen saf X, Y ve Z maddelerinin sıcaklıkları 10 °C'den başlayarak 90 °C'ye kadar çıkarılıyor.\nBuna göre, tabloda verilen maddelerden hangilerinin hal değişim grafiği yukarıdaki gibi olur?",
+    "gorsel": "img/kim_orb_p132_q5.jpg",
+    "siklar": [
+      "A) Yalnız X",
+      "B) Yalnız Y",
+      "C) Yalnız Z",
+      "D) X ve Y",
+      "E) Y ve Z"
+    ],
+    "cevap": "B) Yalnız Y",
+    "aciklama": "Verilen grafikte sıcaklık 10 °C'tan 90 °C'a çıkarılırken iki adet sabit sıcaklık basamağı (yani iki hal değişimi: erime ve kaynama) görülmektedir. Bunun gerçekleşebilmesi için maddenin hem erime noktasının (EN) hem de kaynama noktasının (KN) 10 °C ile 90 °C aralığında olması gerekir.\n• X: EN = 5 °C, KN = 42 °C → 10–90 °C aralığında sadece 1 kez hal değiştirir (kaynar).\n• Y: EN = 18 °C, KN = 84 °C → 10–90 °C aralığında hem 18 °C'ta erir hem 84 °C'ta kaynar (2 hal değişimi).\n• Z: EN = 42 °C, KN = 160 °C → 10–90 °C aralığında sadece 1 kez hal değiştirir (erir).\nBu nedenle grafik Yalnız Y maddesine aittir."
+  },
+  {
+    "id": "kim_04_orb_vis_015",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Bir maddenin ısıtılmasına ait aşağıda verilen sıcaklık–zaman grafiği;\nI. Tuzlu su\nII. Katı haldeki saf kurşun\nIII. Sıvı haldeki saf etil alkol\nmaddelerden hangilerine ait olamaz?",
+    "gorsel": "img/kim_orb_p133_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Grafikte sıcaklığın sabit kaldığı iki farklı hal değişimi bölgesi bulunmaktadır. Bu grafik, başlangıçta katı halde olan ve ısıtıldığında önce eriyip sonra kaynayan saf bir maddeye aittir.\n• I. Tuzlu su: Bir karışımdır; karışımların hal değişimi sırasında sıcaklığı sabit kalmaz, grafikteki gibi yatay düzlükler oluşmaz (Olamaz).\n• II. Katı haldeki saf kurşun: Saf katı olduğu için ısıtıldığında önce erir (1. düzlük), sonra kaynar (2. düzlük) (Olabilir).\n• III. Sıvı haldeki saf etil alkol: Başlangıçta sıvı olduğu için ısıtıldığında yalnızca kaynama sırasında bir kez sıcaklık sabit kalır, grafikte ise iki düzlük vardır (Olamaz).\nSonuç olarak grafik I ve III'e ait olamaz."
+  },
+  {
+    "id": "kim_04_orb_vis_016",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Yukarıda saf X katısının ısıtılmasıyla ilgili sıcaklık–zaman grafiği verilmiştir.\nBuna göre,\nI. 5. dakikada erimeye başlar.\nII. 1. bölgede ortalama kinetik enerji, 2. bölgede potansiyel enerji artar.\nIII. X katısının kütlesi artarsa, T₁ sıcaklığı da artar.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p133_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Başlangıçta katı halde olan saf X maddesi ısıtıldığında:\n• I. yargı: 5. dakikada sıcaklık T₁ değerine ulaşmış ve sabit kalmıştır. Bu an katının erimeye başladığı andır (Doğru).\n• II. yargı: 1. bölgede sıcaklık arttığı için taneciklerin ortalama kinetik enerjisi artar. 2. bölgede hal değişimi gerçekleştiğinden sıcaklık (kinetik enerji) sabit kalır, potansiyel enerji artar (Doğru).\n• III. yargı: Erime sıcaklığı (T₁) maddeler için ayırt edici bir özelliktir ve madde miktarına (kütleye) bağlı değildir; kütle artarsa sadece erime süresi uzar, T₁ değişmez (Yanlış).\nDoğru yargılar I ve II'dir."
+  },
+  {
+    "id": "kim_04_orb_vis_017",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "10 gram saf X katısının sıcaklık – zaman grafiği yukarıda verilmiştir.\nMadde miktarı iki katına çıkarılırsa a ve b değerleri nasıl değişir?",
+    "gorsel": "img/kim_orb_p133_q11.jpg",
+    "siklar": [
+      "A) a: Artar, b: Azalır",
+      "B) a: Artar, b: Değişmez",
+      "C) a: Değişmez, b: Azalır",
+      "D) a: Değişmez, b: Değişmez",
+      "E) a: Değişmez, b: Artar"
+    ],
+    "cevap": "E) a: Değişmez, b: Artar",
+    "aciklama": "Grafikte 'a' değeri saf X katısının erime sıcaklığını, 'b' değeri ise katının erime sıcaklığına ulaşması için geçen süreyi göstermektedir.\n• Erime sıcaklığı (a), saf maddeler için ayırt edici bir özelliktir ve madde miktarına bağlı değildir. Bu nedenle madde miktarı iki katına çıkarıldığında a değeri değişmez.\n• Madde miktarı iki katına çıkarıldığında aynı sıcaklık artışını sağlamak için gereken ısı miktarı ve dolayısıyla aynı ısıtıcıyla geçen süre (b) artar (iki katına çıkar).\nDoğru seçenek E'dir."
+  },
+  {
+    "id": "kim_04_orb_vis_018",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Sabit basınçta, saf bir katının ısı – sıcaklık grafiği yukarıda verilmiştir.\nBuna göre aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_orb_p134_q1.jpg",
+    "siklar": [
+      "A) Katının erime sıcaklığı 25°C' dir.",
+      "B) 80 kal ısı verildiğinde katı tamamen sıvı hale geçer.",
+      "C) Kaynama sıcaklığı 85°C' dir.",
+      "D) 100 kal ısı verildiğinde tamamen gaz hale geçer.",
+      "E) Madde iki kez hal değiştirir."
+    ],
+    "cevap": "D) 100 kal ısı verildiğinde tamamen gaz hale geçer.",
+    "aciklama": "Saf bir katının ısınma grafiğinde sıcaklığın sabit kaldığı yatay bölgeler hal değişimini gösterir. Birinci yatay bölge (25 °C) erime sıcaklığını, ikinci yatay bölge (85 °C) kaynama sıcaklığını verir (A ve C doğru). Katı 30 kal ısıda erimeye başlar ve 80 kal ısıda tamamen sıvı hale geçer (B doğru). Madde bir kez eriyip bir kez kaynadığı için iki kez hal değiştirir (E doğru). Ancak 85 °C'deki kaynama 100 kal ısıda başlar ve 400 kal ısıda tamamlanır; dolayısıyla 100 kal ısı verildiğinde madde henüz gaz hale tamamen geçmemiş, yeni kaynamaya başlamıştır (D yanlış)."
+  },
+  {
+    "id": "kim_04_orb_vis_019",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Saf suyun 1 atm dış basınç altında ısıtılmasına ait sıcaklık – zaman grafiği yukarıda verilmiştir.\nBu olayla ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_orb_p134_q2.jpg",
+    "siklar": [
+      "A) 100 °C suyun kaynama noktasıdır.",
+      "B) Suyun miktarı artırılırsa kaynama sıcaklığı da artar.",
+      "C) III. bölgede su tamamen buhar haline geçmiştir.",
+      "D) Suyun miktarı azaltılırsa 10 dakikadan önce kaynamaya başlar.",
+      "E) Kaynama sırasında sıcaklık sabittir."
+    ],
+    "cevap": "B) Suyun miktarı artırılırsa kaynama sıcaklığı da artar.",
+    "aciklama": "Saf suyun 1 atm dış basınç altındaki ısınma grafiğinde sıcaklığın sabit kaldığı II. bölge (100 °C) suyun kaynama noktasıdır (A ve E doğru). III. bölgede sıcaklık tekrar artmaya başladığı için su tamamen buhar (gaz) haline geçmiştir (C doğru). Suyun miktarı azaltılırsa kaynama noktasına ulaşmak için gereken ısı ve süre azalacağından 10 dakikadan önce kaynamaya başlar (D doğru). Ancak kaynama sıcaklığı madde miktarına bağlı olmayan ayırt edici bir özelliktir; suyun miktarı artırılırsa sadece kaynamaya başlama süresi uzar, kaynama sıcaklığı (100 °C) değişmez (B yanlış)."
+  },
+  {
+    "id": "kim_04_orb_vis_020",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki grafikte saf bir katının ısınma eğrisi verilmiştir.\nBuna göre,\nI. T sıcaklığı erime noktasıdır.\nII. Q₁ ve Q₂ arasında potansiyel enerjisi sabittir.\nIII. Q₂ ve Q₃ arasında kinetik enerjisi artmıştır.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p134_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "Grafikte düşey eksen verilen ısıyı, yatay eksen ise sıcaklığı göstermektedir. Başlangıçta katı haldeki maddenin sıcaklığı artarken (0–Q₁ arası), T sıcaklığına ulaşıldığında alınan ısı Q₁'den Q₂'ye çıkmasına rağmen sıcaklık T'de sabit kalmıştır. Bu durum T sıcaklığında hal değişimi (erime) gerçekleştiğini gösterir; dolayısıyla T erime noktasıdır (I doğru). Q₁–Q₂ aralığında hal değişimi yaşandığı için sıcaklık (kinetik enerji) sabit kalırken, alınan ısı tanecikler arası çekimleri zayıflatmaya harcandığından potansiyel enerji artar (II yanlış). Q₂–Q₃ aralığında ise maddenin sıcaklığı T'nin üzerine çıktığı için ortalama kinetik enerjisi artmıştır (III doğru)."
+  },
+  {
+    "id": "kim_04_orb_vis_021",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Farklı sıcaklıklardaki farklı X ve Y sıvıları bir kap içerisinde karıştırılıyor ve bir süre bekleniyor.\nSıvıların zamanla sıcaklıklarındaki değişim grafikteki gibi olduğuna göre,\nI. X sıvısı, Y sıvısına ısı vermiştir.\nII. Y sıvısı kaynamıştır.\nIII. Son durumda sıcaklıkları eşittir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p134_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Başlangıçta sıcaklığı daha yüksek olan X sıvısının sıcaklığı zamanla azaldığına göre ısı veren madde X'tir; yani X sıvısı Y sıvısına ısı vermiştir (I doğru). Y sıvısı X'ten ısı almasına rağmen sıcaklığı sabit kalmıştır. Bir sıvı ısı aldığı halde sıcaklığı değişmiyorsa kaynama sıcaklığındadır ve aldığı ısıyı hal değiştirmek (kaynamak) için kullanmaktadır (II doğru). Grafiğin kesikli çizgiyle gösterilen son anında X ve Y çizgileri aynı sıcaklık değerinde birleştiği için son durumda ısıl denge sağlanmış ve sıcaklıkları eşit olmuştur (III doğru)."
+  },
+  {
+    "id": "kim_04_orb_vis_022",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Sabit basınçta altında soğutulan saf A maddesinin sıcaklık–zaman grafiği verilmiştir.\nBuna göre, X maddesine ilişkin aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_orb_p135_q5.jpg",
+    "siklar": [
+      "A) Erime noktası 32°C'dir.",
+      "B) Kaynama noktası 114°C'dir.",
+      "C) I. bölgede kinetik enerjisi artmıştır.",
+      "D) II. ve IV. bölgelerde hal değiştirir.",
+      "E) Oda sıcaklığında madde katı halde bulunur."
+    ],
+    "cevap": "C) I. bölgede kinetik enerjisi artmıştır.",
+    "aciklama": "Saf bir maddenin soğuma grafiğinde sıcaklığın sabit kaldığı II. ve IV. bölgelerde hal değişimi gerçekleşir (D doğru). İlk hal değişimi (114 °C) yoğuşma/kaynama noktasını, ikinci hal değişimi (32 °C) ise donma/erime noktasını verir (A ve B doğru). Oda sıcaklığı (yaklaşık 25 °C) donma noktası olan 32 °C'nin altında olduğu için madde oda sıcaklığında katı haldedir (E doğru). Ancak I. bölgede madde soğuyarak sıcaklığı düştüğü için ortalama kinetik enerjisi artmamış, aksine azalmıştır (C yanlış)."
+  },
+  {
+    "id": "kim_04_orb_vis_023",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Tabloda X, Y ve Z maddelerinin erime ve kaynama noktaları verilmiştir.\nBuna göre, X, Y ve Z maddeleri ile ilgili aşağıda verilenlerden hangisi doğrudur?",
+    "gorsel": "img/kim_orb_p135_q6.jpg",
+    "siklar": [
+      "A) X, –15 °C'ta en düzensiz fiziksel haline sahiptir.",
+      "B) Y, 25 °C'ta sıkıştırılabilir.",
+      "C) 30 °C'ta Z'nin fiziksel halinin sıcaklığı arttıkça viskozitesi artar.",
+      "D) Genleşme, 80 °C'ta üç madde için de ayırt edici özellik değildir.",
+      "E) X, 10 °C'ta sıvı haldedir."
+    ],
+    "cevap": "D) Genleşme, 80 °C'ta üç madde için de ayırt edici özellik değildir.",
+    "aciklama": "Tabloya göre maddelerin fiziksel hallerini inceleyelim:\n- X (EN: –45 °C, KN: 8 °C): –15 °C'de sıvı haldedir, en düzensiz hali gaz halidir (A yanlış). 10 °C'de kaynama noktasını geçtiği için gaz haldedir (E yanlış).\n- Y (EN: 34 °C, KN: 76 °C): 25 °C'de erime noktasının altında olduğundan katı haldedir ve katılar sıkıştırılamaz (B yanlış).\n- Z (EN: –15 °C, KN: 56 °C): 30 °C'de sıvı haldedir; sıvıların sıcaklığı arttıkça tanecikler arası çekim azalacağından akıcılık artar, viskozite azalır (C yanlış).\n- 80 °C sıcaklık her üç maddenin de kaynama noktasından büyük olduğu için (80 > 8, 76, 56) üç madde de gaz haldedir. Genleşme tüm gazlarda aynı oranda gerçekleştiğinden gazlar için ayırt edici bir özellik değildir (D doğru)."
+  },
+  {
+    "id": "kim_04_orb_vis_024",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki grafikte, I ve II numaralı ok yönüyle ilgili,\nI. 1. ok yönünde kinetik enerji sürekli artar.\nII. 2. ok yönünde toplam enerji azalır.\nIII. 1. ok yönünde düzensizlik azalır.\nifadelerinden hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p135_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Grafikte 1. ok ısınma yönünü, 2. ok ise soğuma yönünü göstermektedir. 1. ok yönünde ilerlerken yatay hal değişim bölgelerinde sıcaklık sabit kalır; bu yüzden kinetik enerji sürekli artmaz, hal değişimi sırasında sabit kalır (I yanlış). 1. ok yönünde madde katıdan sıvıya ve gaza doğru ilerlediği için düzensizlik azalmaz, aksine artar (III yanlış). 2. ok yönünde ise madde dışarıya ısı vererek soğuduğu için toplam enerjisi (kinetik ve potansiyel enerjilerin toplamı) azalır (II doğru)."
+  },
+  {
+    "id": "kim_04_orb_vis_025",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Yukarıda, X ve Y katılarının sabit basınç altında özdeş ısıtıcılarla ısıtılması ile ilgili grafikler verilmiştir.\nBu grafiklere göre;\nI. X amorf katıdır.\nII. Y kristal katıdır.\nIII. a–b aralığı Y katısının hal değiştirme aralığıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p135_q8.jpg",
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "X katısı ısıtıldığında belirli ve sabit bir erime sıcaklığı göstermeyip zamanla sürekli yumuşayarak sıcaklığı yükselmiştir; bu özellik amorf katılara (örneğin cam, plastik, tereyağı) aittir (I doğru). Y katısının grafiğinde ise a–b aralığında sıcaklık sabit kalmıştır; sabit bir erime noktasına sahip olan katılar kristal katılardır (II doğru) ve sıcaklığın sabit kaldığı a–b aralığı Y katısının hal değiştirme (erime) aralığıdır (III doğru)."
+  },
+  {
+    "id": "kim_04_ayd_vis_001",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Saf X maddesine ait sıcaklık - zaman grafiği şekildeki gibidir.\n\nBuna göre;\nI. 5. aralıktan sonra X maddesi hal değiştirebilir.\nII. Kinetik enerjinin arttığı aralıklarda madde hal değiştirmektedir.\nIII. Maddenin özkütlesi 2. ve 4. aralıklarda birbirine eşittir.\n\nyargılarından hangileri yanlıştır?",
+    "gorsel": "img/kim_ayd_p121_q1.jpg",
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Saf katı bir maddenin ısınma grafiğinde sıcaklık artışı olan I., III. ve V. aralıklarda madde sırasıyla katı, sıvı ve gaz halindedir; bu aralıklarda sıcaklık arttığı için ortalama kinetik enerji artar ve madde hal değiştirmez (II. yargı yanlıştır). Yatay olan II. (erime: katı + sıvı) ve IV. (kaynama: sıvı + gaz) aralıklarda ise sıcaklık sabit kalırken madde hal değiştirir; IV. aralıktaki gaz hacmi II. aralıktaki hacimden çok daha büyük olduğu için özkütleler eşit değildir (III. yargı yanlıştır). V. aralıkta madde artık gaz halindedir ve ısıtılmaya devam edildiğinde yeni bir hal değişimi gerçekleşmez (I. yargı yanlıştır). Bu nedenle üç yargı da yanlıştır."
+  },
+  {
+    "id": "kim_04_ayd_vis_002",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Bir miktar X katısının sabit basınç altında ısıtılmasına ait sıcaklık - ısı grafiği aşağıdaki gibidir.\n\nX katısının kütlesi bilindiğine göre;\nI. Erime süresi\nII. Erime ısısı\nIII. Öz ısısı\n\nniceliklerinden hangileri hesaplanabilir?",
+    "gorsel": "img/kim_ayd_p121_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) II ve III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) II ve III",
+    "aciklama": "Grafiğin yatay ekseni zaman değil, verilen ısı miktarıdır (kkal). Isıtıcının birim zamanda verdiği ısı (gücü) bilinmediği için erime süresi hesaplanamaz (I hesaplanamaz). Erime sırasında (70 °C sabit sıcaklıkta) maddeye verilen ısı Q_erime = 40 - 10 = 30 kkal'dir; Q_erime = m · L_erime formülünde kütle (m) bilindiği için erime ısısı (L_erime) hesaplanabilir (II hesaplanabilir). Katının 50 °C'den 70 °C'ye ısınması için gereken ısı Q = 10 kkal ve ΔT = 20 °C olduğundan, Q = m · c · ΔT formülünden katının öz ısısı (c) da hesaplanabilir (III hesaplanabilir)."
+  },
+  {
+    "id": "kim_04_ayd_vis_003",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki grafik saf sıvı bir maddenin ısı-sıcaklık değişimini göstermektedir.\n\nVerilen grafiğe göre aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_ayd_p121_q3.jpg",
+    "siklar": [
+      "A) B noktasında sıvının buhar basıncı açık hava basıncına eşittir.",
+      "B) B-C arasında sıvının özkütlesi değişmemiştir.",
+      "C) A-B arasında taneciklerin kinetik enerjisi artmıştır.",
+      "D) A-B arasında madde heterojen, B-C arasında homojendir.",
+      "E) A-B arasında sıvının buhar basıncı artar."
+    ],
+    "cevap": "D) A-B arasında madde heterojen, B-C arasında homojendir.",
+    "aciklama": "Saf bir sıvının ısı-sıcaklık grafiğinde A-B aralığında sıvı ısınmakta, B noktasında kaynamaya başlamakta ve B-C aralığında kaynama süresince sıcaklık sabit kalmaktadır. B noktasında kaynama başladığı için buhar basıncı açık hava basıncına eşittir (A doğru). B-C aralığında sıcaklık sabit olduğundan kalan sıvının özkütlesi değişmez (B doğru). A-B aralığında sıcaklık arttığı için taneciklerin ortalama kinetik enerjisi ve sıvının buhar basıncı artar (C ve E doğru). Ancak A-B aralığında madde tek fazlı (sıvı) olduğu için homojen, B-C aralığında ise sıvı ve gaz birlikte bulunduğu için heterojen görünümlüdür; D seçeneği tam tersini söylediği için yanlıştır."
+  },
+  {
+    "id": "kim_04_ayd_vis_004",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "X, Y ve Z sıvılarından X in moleküller arası çekim kuvveti en büyük, Y nin ise buhar basıncı en yüksek olduğu biliniyor.\n\nYukarıdaki grafik X, Y ve Z sıvılarından oluşmuş karışımın sıcaklık - zaman değişimini göstermektedir.\n\nBuna göre, aşağıdakilerden hangisi söylenemez?",
+    "gorsel": "img/kim_ayd_p121_q4.jpg",
+    "siklar": [
+      "A) I. bölgede kinetik enerji artmaktadır.",
+      "B) II. bölgede X kaynamaktadır.",
+      "C) t₂ °C de Y kaynamaktadır.",
+      "D) IV. bölgede Z kaynamaktadır.",
+      "E) III. bölgede (X + Z) karışımı ısınmaktadır."
+    ],
+    "cevap": "B) II. bölgede X kaynamaktadır.",
+    "aciklama": "Moleküller arası çekim kuvveti büyük olan sıvının buhar basıncı düşük, kaynama noktası yüksektir. X'in çekim kuvveti en büyük olduğu için kaynama noktası en yüksektir; Y'nin buhar basıncı en yüksek olduğu için kaynama noktası en düşüktür. Dolayısıyla kaynama noktaları sırası Y < Z < X şeklindedir. Karışım ısıtılırken I. bölgede sıcaklık ve kinetik enerji artar. II. bölgede (t₂ °C'de) kaynama noktası en düşük olan Y sıvısı kaynayarak karışımdan ayrılır; bu nedenle II. bölgede X değil Y kaynamaktadır (B söylenemez). III. bölgede kalan (X + Z) karışımı ısınır ve IV. bölgede (t₁ °C'de) Z kaynamaya başlar."
+  },
+  {
+    "id": "kim_04_ayd_vis_005",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Şekilde bir miktar Mg katısının 1 atm basınç altında sıcaklık - zaman grafiği verilmiştir.\n\nBuna göre, X uzunluğunu artırmak için;\nI. Mg örneğinin kütlesini arttırmak\nII. Isıtıcının gücünü artırmak\nIII. Eritme kabının içine Mg ile aynı sıcaklıkta başka bir metal ilave etmek\n\nişlemlerinden hangileri tek başına yapılabilir?",
+    "gorsel": "img/kim_ayd_p122_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Grafikteki X uzunluğu, Mg katısının 650 °C'deki erime süresini göstermektedir. Mg örneğinin kütlesi (m) artırılırsa tamamen erimesi için gereken ısı (Q = m · L_erime) artacağından erime süresi X artar (I doğru). Isıtıcının gücü artırılırsa birim zamanda daha fazla ısı verileceği için erime süresi kısalır, yani X azalır (II yanlış). Eritme kabına aynı sıcaklıkta başka bir metal eklenmesi, kaptaki toplam madde/metal miktarını ve erime sürecinde alınan toplam ısı gereksinimini artırarak erime süresinin (X'in) uzamasına yol açar (III doğru)."
+  },
+  {
+    "id": "kim_04_ayd_vis_006",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "4. Maddenin Halleri",
+    "seviye": "Orta",
+    "soru": "Eşit kütleli X ve Y sıvılarının aynı ortamdaki özdeş ısıtıcılar ile ısıtılmalarına ait ısınma grafiği şekildeki gibidir.\n\nM_X > M_Y olduğuna göre;\nI. Molar buharlaşma ısıları X > Y dir.\nII. Buharlaşma ısıları X > Y dir.\nIII. Isınma ısıları Y > X dir.\n\nyargılarından hangileri doğrudur?\n(M_X: X in mol kütlesi, M_Y: Y nin mol kütlesi)",
+    "gorsel": "img/kim_ayd_p122_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Eşit kütleli (m_X = m_Y) iki sıvı özdeş ısıtıcılarla ısıtıldığında, kaynamaya gelene kadar aynı sıcaklık artışı (ΔT) için Y sıvısına daha fazla ısı verildiği (Y doğrusunun eğiminin daha küçük olduğu) görülür. Q = m · c · ΔT olduğundan, ısınma ısıları (m · c) arasında Y > X ilişkisi vardır (III doğru). Grafikte X ve Y'nin kaynama sırasındaki yatay uzunlukları (toplam buharlaşma ısıları Q_b = m · L_b) birbirine eşit veya Y'nin daha uzun görüldüğünden, kütleleri eşit olan X ve Y'nin birim kütle başına buharlaşma ısıları için X > Y denemez (II yanlış). Mol sayıları n = m / M olduğundan ve M_X > M_Y verildiğinden, eşit kütlelerde mol sayısı n_X < n_Y olur; bu durumda 1 mol sıvıyı buharlaştırmak için gereken ısı (molar buharlaşma ısısı = Q_b / n) X > Y olur (I doğru)."
   }
 ]

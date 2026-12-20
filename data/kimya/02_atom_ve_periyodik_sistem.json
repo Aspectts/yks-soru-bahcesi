@@ -2361,5 +2361,736 @@
     ],
     "cevap": "A) K, L, M",
     "aciklama": "Aynı periyotta 3 element bulunduğundan bu periyot en az 2. periyottur. Tepkimeye girme yatkınlığı olmayan K elementi 8A grubunda (soygaz) yer alır ve periyodun en sağında olduğu için atom numarası en büyüktür. Bulunduğu periyottaki en aktif ametal olan L ise 7A grubunda (halojen) yer alır. M elementi de aynı periyotta 7A'dan daha solda bulunacağından atom numaralarının büyükten küçüğe sıralaması K, L, M şeklindedir."
+  },
+  {
+    "id": "kim_02_orb_vis_001",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Nötr X, Y, Z ve T atomlarına ait proton sayısı nötron sayısı grafiği aşağıda verilmiştir.\nBuna göre, aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_orb_p47_q8.jpg",
+    "siklar": [
+      "A) Atom numarası en büyük olan T'dir.",
+      "B) X ve Z'nin çekirdek yükleri aynıdır.",
+      "C) Y ve Z izobardır.",
+      "D) Z ve T'nin kimyasal özellikleri aynıdır.",
+      "E) Z ve T izotondur."
+    ],
+    "cevap": "D) Z ve T'nin kimyasal özellikleri aynıdır.",
+    "aciklama": "Grafikten atomların proton sayısı (p) ve nötron sayısı (n) değerlerini okuyalım: X(p=a, n=b), Y(p=a+1, n=b+1), Z(p=a, n=b+2) ve T(p=a+2, n=b+2). Bir atomun kimyasal özelliği proton sayısına (çekirdek yüküne) ve elektron sayısına bağlıdır. Nötr atomlarda proton sayısı elektron sayısına eşittir. Z'nin proton sayısı a, T'nin proton sayısı ise a+2 olduğundan Z ve T farklı elementlere ait atomlardır; dolayısıyla kimyasal özellikleri aynı olamaz. Diğer seçeneklere bakarsak: Atom numarası (proton sayısı) en büyük olan T'dir (a+2). X ve Z'nin proton sayıları eşit (a) olduğu için çekirdek yükleri aynıdır. Y ve Z'nin kütle numaraları eşit (p+n = a+b+2), proton sayıları farklı olduğundan izobardırlar. Z ve T'nin nötron sayıları eşit (b+2), proton sayıları farklı olduğundan izotondurlar. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "kim_02_orb_vis_002",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Bir elementin atom numaraları aynı, kütle numaraları farklı çeşitlerine o elementin izotopları denir.\nBuna göre, yukarıdaki grafikte verilenlerden hangileri izotop atomlara aittir?",
+    "gorsel": "img/kim_orb_p47_q10.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "İzotop atomlar, proton sayıları (atom numaraları) aynı, nötron sayıları ve dolayısıyla kütle numaraları farklı olan atomlardır. Verilen grafikte yatay eksen proton sayısını, düşey eksen ise nötron sayısını göstermektedir. Proton sayısının sabit kalıp nötron sayısının değiştiği çizgi, proton sayısı eksenine dik (nötron sayısı eksenine paralel) olan II numaralı doğrudur. I numaralı doğruda proton ve nötron sayılarının toplamı (kütle numarası) sabit olduğu için izobar atomları, III numaralı doğruda ise nötron sayısı sabit olup proton sayısı değiştiği için izoton atomları temsil eder. Bu nedenle izotop atomlara ait olan yalnız II'dir. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_02_orb_vis_003",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "X, Y ve Z atomlarının nötron sayıları ve kütle numaraları tabloda verilmiştir.\nBuna göre aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_orb_p48_q5.jpg",
+    "siklar": [
+      "A) X'in atom numarası 35'tir.",
+      "B) X ve Z izotondur.",
+      "C) X ve Y izotoptur.",
+      "D) Z²⁻ iyonun elektron sayısı 38'dir.",
+      "E) X⁻ ile Z²⁻ izoelektroniktir."
+    ],
+    "cevap": "D) Z²⁻ iyonun elektron sayısı 38'dir.",
+    "aciklama": "Bir atomda kütle numarası, proton sayısı (atom numarası) ile nötron sayısının toplamına eşittir: Kütle numarası = Proton sayısı + Nötron sayısı.\n\nTablodaki atomların proton sayılarını bulalım:\n• X için: Proton sayısı = 80 - 45 = 35\n• Y için: Proton sayısı = 77 - 42 = 35\n• Z için: Proton sayısı = 79 - 45 = 34\n\nŞimdi şıkları inceleyelim:\n• A) X'in atom numarası (proton sayısı) 35'tir. (Doğru)\n• B) İzoton taneciklerin nötron sayıları aynı, proton sayıları farklıdır. X ve Z'nin nötron sayıları 45, proton sayıları farklı (35 ve 34) olduğu için izotondur. (Doğru)\n• C) İzotop atomların proton sayıları aynı, nötron sayıları farklıdır. X ve Y'nin proton sayıları 35, nötron sayıları farklı (45 ve 42) olduğu için izotoptur. (Doğru)\n• D) Z'nin proton sayısı 34'tür. Z²⁻ iyonu 2 elektron almış hâldedir; bu nedenle elektron sayısı 34 + 2 = 36 olur, 38 değildir. (Yanlış)\n• E) X⁻ iyonunun elektron sayısı 35 + 1 = 36, Z²⁻ iyonunun elektron sayısı 34 + 2 = 36'dır. Proton sayıları farklı, elektron sayıları (ve dizilimleri) aynı olduğu için izoelektroniktir. (Doğru)"
+  },
+  {
+    "id": "kim_02_orb_vis_004",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Xⁿ iyonu, X atomuna dönüşürken proton sayısının elektron sayısına oranının değişimi aşağıdaki grafikte verilmiştir.\nBuna göre,\nI. Xⁿ katyondur.\nII. Çekirdek yükü azalmıştır.\nIII. Hacmi azalmıştır.\nifadelerinden hangileri yanlıştır?",
+    "gorsel": "img/kim_orb_p49_q11.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Grafik proton sayısının elektron sayısına oranını (ps/es) göstermektedir. Nötr bir atomda proton sayısı elektron sayısına eşit olduğu için ps/es = 1 olur.\n\n• I. Başlangıçta Xⁿ iyonunun ps/es oranı 1'den büyüktür. Yani proton sayısı elektron sayısından fazladır (ps > es). Artı yüklü bu tanecik katyondur (n > 0). Dolayısıyla I. ifade doğrudur.\n• II. Bir iyon nötr atoma dönüşürken yalnızca elektron sayısı değişir; çekirdekteki proton sayısı (çekirdek yükü) kesinlikle değişmez. Xⁿ iyonu elektron alarak nötr X atomuna dönüşmüştür. Bu nedenle \"çekirdek yükü azalmıştır\" ifadesi yanlıştır.\n• III. Katyon halindeki Xⁿ iyonu elektron aldığında proton başına düşen çekim kuvveti azalır ve elektronlar arası itme artar; bunun sonucunda taneciğin hacmi artar. \"Hacmi azalmıştır\" ifadesi yanlıştır.\n\nYanlış olan ifadeler II ve III'tür."
+  },
+  {
+    "id": "kim_02_orb_vis_005",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Yukarıda verilen periyodik sistemde yer alan X, Y, Z ve T elementleri ile ilgili, aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_orb_p50_q2.jpg",
+    "siklar": [
+      "A) X, 1 A grubu elementidir.",
+      "B) Z, bir halojendir.",
+      "C) T, kararlı elektron dağılımına sahiptir.",
+      "D) X ve Y'nin kimyasal özellikleri benzerdir.",
+      "E) Y ve Z ametaldir."
+    ],
+    "cevap": "D) X ve Y'nin kimyasal özellikleri benzerdir.",
+    "aciklama": "Periyodik sistemde yatay sıralara periyot, dikey sütunlara grup denir. Görseldeki periyodik tablo kesitine baktığımızda:\n• X elementi 2. periyot 1A grubunda yer alan bir alkali metaldir (Lityum).\n• Y elementi 2. periyot 5A grubunda yer alan bir ametaldir (Azot).\n• Z elementi 3. periyot 7A grubunda yer alan bir halojendir (Klor), dolayısıyla ametaldir.\n• T elementi 2. periyot 8A grubunda yer alan bir soygazdır (Neon), kararlı elektron dağılımına (oktet) sahiptir.\n\nAynı gruptaki elementler genellikle benzer kimyasal özellik gösterir. X (1A grubunda metal) ve Y (5A grubunda ametal) farklı gruplarda ve farklı element sınıflarında oldukları için kimyasal özellikleri benzer değildir. Bu nedenle D seçeneği yanlıştır."
+  },
+  {
+    "id": "kim_02_orb_vis_006",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Katman elektron dağılımı yukarıda verilen X elementi ile ilgili,\nI. Periyodik sistemde 6. periyotta bulunur.\nII. Periyodik sistemde 6A grubunda yer alır.\nIII. Ametaldir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p50_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "Bir elementin periyodik sistemdeki yerini bulmak için nötr atomunun katman elektron dağılımına bakarız:\n• Katman (yörünge) sayısı periyot numarasını verir. X elementinin 3 katmanı (2, 8, 6) olduğu için 3. periyotta bulunur. (I. yargı yanlıştır.)\n• Son katmandaki elektron sayısı (değerlik elektron sayısı) A grubu elementleri için grup numarasını verir. Son katmanda 6 elektron olduğu için X elementi 6A grubundadır. (II. yargı doğrudur.)\n• Son katmanında 5, 6 veya 7 elektron bulunduran elementler genellikle ametaldir (6A grubundaki bu element Kükürt, S₁₆'dır ve ametaldir). (III. yargı doğrudur.)\n\nBu durumda doğru yargılar II ve III'tür."
+  },
+  {
+    "id": "kim_02_orb_vis_007",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Katman elektron dağılımı verilen tanecik ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_orb_p51_q7.jpg",
+    "siklar": [
+      "A) -1 yüklü anyondur.",
+      "B) ²⁰₉X ile izotoptur.",
+      "C) Periyodik sistemde 2. periyotta bulunur.",
+      "D) IUPAC'a göre 7. grupta yer alır.",
+      "E) Değerlik elektron sayısı 7'dir."
+    ],
+    "cevap": "D) IUPAC'a göre 7. grupta yer alır.",
+    "aciklama": "Verilen atom modelinin çekirdeğinde 9 proton (9p) ve 10 nötron (10n) vardır. Katmanlarında ise içte 2, dışta 8 olmak üzere toplam 10 elektron bulunmaktadır.\n• İyon yükü = Proton sayısı - Elektron sayısı = 9 - 10 = -1 olduğu için -1 yüklü anyondur (A doğru).\n• İzotop atomların proton sayıları aynı, nötron (veya kütle) numaraları farklıdır. Taneciğimizin kütle numarası 9 + 10 = 19'dur (¹⁹₉X). ²⁰₉X ile proton sayıları (9) aynı, nötron sayıları (10 ve 11) farklı olduğu için izotopturlar (B doğru).\n• Periyodik sistemdeki yeri nötr hâline (9 proton = 9 elektron) göre bulunur: 2 - 7 şeklinde 2 katmanlıdır, yani 2. periyottadır (C doğru) ve değerlik elektron sayısı 7'dir (E doğru).\n• Nötr atom 7A grubundadır. Ancak IUPAC (1'den 18'e kadar olan) sistemine göre 7A grubu 7. grup değil, 17. gruptur. Bu yüzden D seçeneği yanlıştır."
+  },
+  {
+    "id": "kim_02_orb_vis_008",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Yandaki şekilde periyodik sistemin bir kesiti verilmiştir.\nY elementi 2. periyot 6A grubunda yer aldığına göre, aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_orb_p52_q1.jpg",
+    "siklar": [
+      "A) Z, 3. periyot 5A grubu elementidir.",
+      "B) X ve Y benzer kimyasal özellik gösterir.",
+      "C) Atom numarası en büyük olan T'dir.",
+      "D) Z ve T aynı periyotta yer alır.",
+      "E) X ve Z'nin değerlik elektron sayısı aynıdır."
+    ],
+    "cevap": "B) X ve Y benzer kimyasal özellik gösterir.",
+    "aciklama": "Y elementi 2. periyot 6A grubunda yer aldığına göre periyodik sistem kesitindeki diğer elementlerin konumları şöyledir:\n- Y'nin solundaki X: 2. periyot 5A grubundadır.\n- X'in altındaki Z: 3. periyot 5A grubundadır (A doğru).\n- Y'nin altındaki T: 3. periyot 6A grubundadır.\nPeriyodik sistemde aşağı ve sağa gidildikçe atom numarası arttığından en sağ altta bulunan T'nin atom numarası en büyüktür (C doğru). Z ve T aynı yatay sırada yer aldığı için aynı periyottadır (D doğru). X ve Z aynı grupta (5A) bulunduğu için değerlik elektron sayıları (5) aynıdır (E doğru). Benzer kimyasal özellik aynı periyotta değil, aynı gruptaki elementler arasında görülür; X ve Y aynı periyotta (farklı gruplarda) olduğu için benzer kimyasal özellik göstermez. Bu nedenle B seçeneği yanlıştır."
+  },
+  {
+    "id": "kim_02_orb_vis_009",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki grafikte element sayılarının periyotlara dağılımı verilmiştir.\n\nBu grafiğe göre;\n( ) Her periyottaki element sayısı aynıdır.\n( ) 4. Periyotta element sayısındaki artışın nedeni, bu periyotta geçiş metallerinin de bulunmasıdır.\n( ) Periyot numarası arttıkça, o periyotta bulunan element sayısı da genellikle artmıştır.\n\nyukarıdaki ifadeler sırasıyla doğru (D), yanlış (Y) olarak işaretlendiğinde aşağıdakilerden hangisine ulaşılır?",
+    "gorsel": "img/kim_orb_p52_q3.jpg",
+    "siklar": [
+      "A) D D D",
+      "B) Y D Y",
+      "C) D Y D",
+      "D) Y D D",
+      "E) Y Y Y"
+    ],
+    "cevap": "D) Y D D",
+    "aciklama": "Grafik incelendiğinde her periyottaki sütun boyunun aynı olmadığı (1. periyotta 2, 2. ve 3. periyotlarda 8, 4. ve 5. periyotlarda 18, 6. ve 7. periyotlarda 32 element bulunduğu) görülür. Bu yüzden ilk ifade yanlıştır (Y).\n4. periyotta element sayısının 8'den 18'e yükselmesinin nedeni, bu periyottan itibaren B grubu elementlerinin yani geçiş metallerinin de bulunmasıdır. İkinci ifade doğrudur (D).\n1. periyottan 7. periyoda doğru gidildikçe sütun yükseklikleri (2, 8, 8, 18, 18, 32, 32) genel olarak artış göstermiştir. Üçüncü ifade doğrudur (D).\nSıralama Y D D olduğundan doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_02_orb_vis_010",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Bazı elementlerin periyodik sistemdeki yerleri verilmiştir.\n• Değerlik elektron sayısı 2'dir.\n• Katman elektron dağılımında son elektronlar 3. katmanda yer alır.\n\nYukarıda özellikleri verilen element aşağıdakilerden hangisidir?",
+    "gorsel": "img/kim_orb_p52_q6.jpg",
+    "siklar": [
+      "A) X",
+      "B) Y",
+      "C) Z",
+      "D) T",
+      "E) Q"
+    ],
+    "cevap": "A) X",
+    "aciklama": "Katman elektron dağılımında son elektronların 3. katmanda yer alması, elementin 3. periyotta (3. yatay sırada) bulunduğunu gösterir. Tabloda 3. periyotta yalnızca X ve T elementleri vardır (Q elementi 1. periyottadır).\nDeğerlik elektron sayısı 2 olan baş grup elementi 2A grubunda yer alır. 3. periyot 2A grubunda bulunan element X'tir (T elementi 6A grubunda olduğu için değerlik elektron sayısı 6'dır). Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "kim_02_orb_vis_011",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Yukarıda bazı elementlerin periyodik tablodaki yerleri verilmiştir.\n\nBuna göre aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_orb_p53_q9.jpg",
+    "siklar": [
+      "A) F, bir elektron vererek kendisine en yakın soygaza benzer.",
+      "B) Mg, elektriği iletir.",
+      "C) Mn, geçiş metalidir.",
+      "D) Si, yarı metaldir.",
+      "E) H, 1 elektron alarak dubletini tamamlar."
+    ],
+    "cevap": "A) F, bir elektron vererek kendisine en yakın soygaza benzer.",
+    "aciklama": "Periyodik tablodaki konumlara göre elementleri inceleyelim:\n- F (Flor) 2. periyot 7A grubunda yer alan bir ametaldir. Son katmanında 7 elektron bulunduğu için kendine en yakın soygaza (Neon) benzemek adına 1 elektron vermez, 1 elektron alır. Bu nedenle A seçeneği yanlıştır.\n- Mg (Magnezyum) 2A grubunda bulunan bir metaldir ve metaller elektriği iletir (B doğru).\n- Mn (Mangan) B grubu bölgesinde bulunan bir geçiş metalidir (C doğru).\n- Si (Silisyum) 3. periyot 4A grubunda yer alan bir yarı metaldir (D doğru).\n- H (Hidrojen) 1. periyotta bulunur; 1 elektron alarak son katmanını 2 elektrona (Helyum düzenine, yani dublete) tamamlar (E doğru)."
+  },
+  {
+    "id": "kim_02_orb_vis_012",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Aşağıda bazı element atomları, bu atomlara ait elektronların bulunduğu katmanlar ve elektron sayıları verilmiştir.\n\nBu elementlerden hangisi en az sayıda elektron alarak kendine en yakın soygazın elektron dizilimine ulaşır?",
+    "gorsel": "img/kim_orb_p53_q10.jpg",
+    "siklar": [
+      "A) Bor",
+      "B) Karbon",
+      "C) Azot",
+      "D) Oksijen",
+      "E) Flor"
+    ],
+    "cevap": "E) Flor",
+    "aciklama": "Tablodaki elementlerin tümü 2 katmanlıdır. Elektron alarak ulaşabilecekleri en yakın soygazın elektron dizilimi 2 - 8 (Neon) şeklindedir. Bunun için 2. katmandaki elektron sayılarını 8'e tamamlamaları gerekir:\n- Bor (B): 2 - 3 → 5 elektron almalıdır.\n- Karbon (C): 2 - 4 → 4 elektron almalıdır.\n- Azot (N): 2 - 5 → 3 elektron almalıdır.\n- Oksijen (O): 2 - 6 → 2 elektron almalıdır.\n- Flor (F): 2 - 7 → 1 elektron almalıdır.\nEn az sayıda (1 adet) elektron alarak soygaz elektron dizilimine ulaşan element Flor'dur. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_02_orb_vis_013",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Bazı A grubu elementlerinin grup ve periyot numaraları aşağıdaki grafikte verilmiştir.\n\nBuna göre,\nI. X ve Y metaldir.\nII. Z³⁻ ve T¹⁻ oktetini tamamlamıştır.\nIII. Q'nun atom numarası 8'dir.\n\nyargılarından hangileri yanlıştır?",
+    "gorsel": "img/kim_orb_p53_q11.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "Grafikteki koordinatlardan elementlerin grup ve periyotları okunur:\n- X: 4. periyot 1A grubundadır (metaldir).\n- Y: 3. periyot 3A grubundadır (Al, metaldir). Dolayısıyla I. yargı doğrudur.\n- Z: 2. periyot 5A grubundadır (2 - 5). 3 elektron alarak Z³⁻ iyonunu oluşturduğunda dizilimi 2 - 8 olur ve oktetini tamamlar.\n- T: 3. periyot 7A grubundadır (2 - 8 - 7). 1 elektron alarak T¹⁻ iyonunu oluşturduğunda dizilimi 2 - 8 - 8 olur ve oktetini tamamlar. Dolayısıyla II. yargı doğrudur.\n- Q: 1. periyot 8A grubundadır. 1. periyot 8A grubunda bulunan soygaz Helyum'dur (He) ve atom numarası 8 değil, 2'dir. Dolayısıyla III. yargı yanlıştır.\nYanlış olan yargı sorulduğundan doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_02_orb_vis_014",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "X taneciğinin şematik gösterimi yanda verilmiştir.\n\nBuna göre X taneciği ile ilgili,\nI. –3 yüklü bir anyondur.\nII. Periyodik tabloda 2. periyot 5A grubunda bulunur.\nIII. Kütle numarası 15'tir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p53_q12.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Şematik gösterime göre X taneciğinin çekirdeğinde 7 proton (7p) ve 8 nötron (8n) bulunmaktadır. Çekirdek çevresindeki katmanlarda ise 1. katmanda 2, 2. katmanda 8 olmak üzere toplam 10 elektron yer almaktadır.\n- İyon yükü = Proton sayısı – Elektron sayısı = 7 – 10 = –3 olduğundan tanecik –3 yüklü bir anyondur (I doğru).\n- Periyodik tablodaki yer nötr atomun proton sayısına (7) göre belirlenir. Katman elektron dağılımı 2 – 5 olduğundan nötr X atomu 2. periyot 5A grubunda bulunur (II doğru).\n- Kütle numarası = Proton sayısı + Nötron sayısı = 7 + 8 = 15'tir (III doğru).\nTüm yargılar doğru olduğu için cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_02_orb_vis_015",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki grafikte X ve Y atomlarına ait katmanlar ve içerdikleri elektron sayıları verilmiştir.\nBuna göre,\nI. X ve Y aynı elemente ait atomlardır.\nII. X uyarılmış hal, Y ise temel halde bulunan atomlardır.\nIII. X, Y'den daha yüksek enerjilidir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p54_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Grafikten atomların katmanlarındaki elektron sayılarını toplayalım:\n• X atomu: 2 + 8 + 3 + 1 = 14 elektrona sahiptir. Nötr atomda elektron sayısı proton (atom) sayısına eşit olduğundan X'in atom numarası 14'tür.\n• Y atomu: 2 + 8 + 4 = 14 elektrona sahiptir. Dolayısıyla Y'nin de atom numarası 14'tür.\n\nI. Proton sayıları (14) aynı olduğu için X ve Y aynı elemente ait atomlardır. (Doğru)\nII. 14 elektronlu bir atomun temel hal (en kararlı) dizilimi 2 - 8 - 4 şeklindedir; bu durum Y atomuna aittir. X atomunda ise 3. katmandan 1 elektron daha yüksek enerjili 4. katmana geçmiştir (2 - 8 - 3 - 1), bu yüzden X uyarılmış haldedir. (Doğru)\nIII. Uyarılmış haldeki atom dışarıdan enerji aldığı için temel haldeki atomdan daha yüksek enerjilidir; yani X, Y'den daha yüksek enerjilidir. (Doğru)\n\nBu nedenle doğru cevap E) I, II ve III olur."
+  },
+  {
+    "id": "kim_02_orb_vis_016",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Bazı elementlerin periyodik sistemdeki yerleri verilmiştir.\nBuna göre,\n• Değerlik elektron sayısı 7'dir.\n• Katman elektron dağılımında değerlik elektronları 3. katmanda yer alır.\nyukarıda özellikleri verilen element aşağıdakilerden hangisidir?",
+    "gorsel": "img/kim_orb_p54_q6.jpg",
+    "siklar": [
+      "A) X",
+      "B) Y",
+      "C) Z",
+      "D) T",
+      "E) Q"
+    ],
+    "cevap": "D) T",
+    "aciklama": "Periyodik sistemde yer bulma kurallarını hatırlayalım:\n• Katman sayısı periyot numarasını verir. Değerlik elektronları 3. katmanda yer aldığına göre bu element 3. periyotta (üstten 3. yatay sıra) bulunmalıdır. Şekilde 3. yatay sırada Y ve T elementleri vardır.\n• Değerlik elektron sayısı 7 olduğuna göre (helyum hariç) bu element 7A grubunda (en sağdaki 8A grubunun hemen solundaki dikey sütun) yer alır.\n\n3. periyot ve 7A grubunun kesiştiği yerde T elementi bulunmaktadır. (X: 2. periyot 1A, Y: 3. periyot 2A, Q: 2. periyot 8A, Z: 4. periyot 7A grubundadır.)\n\nBu nedenle doğru cevap D) T olur."
+  },
+  {
+    "id": "kim_02_orb_vis_017",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "₃Li elementinin bir atomuna ait elektronların bulunduğu katmanlar ve elektron sayıları;\nşeklindedir.\nBuna göre;\nI. Li elementi uyarılmış haldedir.\nII. Emisyon yaparak kararlı hale geçer.\nIII. Li elementi 3. periyot 1A grubunda bulunur.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p55_q11.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Atom numarası 3 olan nötr Li atomunun 3 elektronu vardır. Temel halde (en düşük enerjili kararlı durumda) katmanlar içten dışa doğru dolar: 1. katmana en fazla 2 elektron, kalan 1 elektron ise 2. katmana yerleşir (2 - 1).\n\nTabloda ise 2. katman boş bırakılarak 1 elektronun 3. katmana geçtiği görülmektedir (2 - 0 - 1):\nI. Bir elektron daha yüksek enerjili bir katmana geçtiği için Li elementi uyarılmış haldedir. (Doğru)\nII. Uyarılmış hal kararsızdır; atom aldığı enerjiyi ışık/foton olarak dışarı verip (emisyon yaparak) temel hale yani kararlı hale geri döner. (Doğru)\nIII. Elementlerin periyodik tablodaki yeri her zaman temel hal elektron dizilimine göre bulunur. Temel hal dizilimi 2 - 1 olduğu için Li, 2. periyot 1A grubunda yer alır, 3. periyotta değil. (Yanlış)\n\nBu nedenle doğru cevap D) I ve II olur."
+  },
+  {
+    "id": "kim_02_orb_vis_018",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Yukarıda verilen atom çiftleri ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_orb_p66_q1.jpg",
+    "siklar": [
+      "A) I. atom çifti izotop atomlardır.",
+      "B) II. atom çifti izoton atomlardır.",
+      "C) III. atom çifti izobar atomlardır.",
+      "D) ³⁷₁₇Cl⁻ ve ³⁹₁₉K⁺ iyonları izoelektroniktir.",
+      "E) I'deki atom çiftinin kimyasal özellikleri farklıdır."
+    ],
+    "cevap": "E) I'deki atom çiftinin kimyasal özellikleri farklıdır.",
+    "aciklama": "Atom çiftlerini tek tek inceleyelim:\n• I. çift (¹₁H ve ³₁T): Proton sayıları aynı (1), nötron sayıları farklıdır (0 ve 2). Proton sayısı aynı, nötron sayısı farklı atomlara izotop denir. İzotop atomların proton ve elektron sayıları aynı olduğu için kimyasal özellikleri aynıdır (fiziksel özellikleri farklıdır). Bu nedenle E seçeneği yanlıştır.\n• II. çift (³⁷₁₇Cl ve ³⁹₁₉K): Nötron sayıları 37 - 17 = 20 ve 39 - 19 = 20'dir. Nötron sayıları aynı, proton sayıları farklı olduğundan izoton atomlardır (B doğru).\n• III. çift (⁴⁰₁₈Ar ve ⁴⁰₂₀Ca): Kütle numaraları aynı (40), proton sayıları farklı olduğundan izobar atomlardır (C doğru).\n• D seçeneği: ³⁷₁₇Cl⁻ iyonunda 17 + 1 = 18 elektron, ³⁹₁₉K⁺ iyonunda 19 - 1 = 18 elektron bulunur. Elektron sayıları ve dizilimleri (2-8-8) aynı, proton sayıları farklı olduğundan izoelektroniktirler (D doğru)."
+  },
+  {
+    "id": "kim_02_orb_vis_019",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "X, Y ve Z elementlerine ait atomların katman elektron dağılımları aşağıdaki tabloda verilmiştir.\n\nBuna göre, X, Y ve Z elementleri ile ilgili;\nI. X, 2 elektron vererek oktetini tamamlar.\nII. Y, periyodik tabloda 2A grubunda yer alır.\nIII. Z, IUPAC sistemine göre 1. grupta bulunur.\nyargılarından hangileri yanlıştır?",
+    "gorsel": "img/kim_orb_p66_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Tablodaki katman elektron dağılımlarını inceleyelim:\n• X: 2 - 6 dağılımına sahiptir (atom numarası 8). Son katmanında 6 elektron bulunduğu için kararlı oktet yapısına (8 elektrona) ulaşmak için 2 elektron almalıdır; 2 elektron vererek değil. Bu yüzden I. yargı yanlıştır.\n• Y: 2 - 8 - 2 dağılımına sahiptir. 3 katmanı ve son katmanında 2 değerlik elektronu olduğu için 3. periyot 2A grubunda yer alır. II. yargı doğrudur.\n• Z: 2 - 1 - 1 şeklinde verilmiştir. Toplam elektron sayısı 4'tür. İkinci katman dolmadan üçüncü katmana elektron geçtiği için bu atom uyarılmış haldedir. Periyodik tablodaki yeri temel hal elektron dağılımına (2 - 2) göre belirlenir; yani Z elementi 2. periyot 2A (IUPAC sistemine göre 2. grup) elementidir, 1. grupta bulunmaz. III. yargı yanlıştır.\nYanlış olanlar I ve III'tür."
+  },
+  {
+    "id": "kim_02_orb_vis_020",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "He elementi, değerlik elektron sayısı 2 olmasına rağmen hidrojenin yanına değil, bulunduğu periyodun en sağına yerleştirilmiştir.\nBunun sebebi aşağıdakilerden hangisidir?",
+    "gorsel": "img/kim_orb_p66_q4.jpg",
+    "siklar": [
+      "A) Atom çapının çok küçük olması",
+      "B) Oda koşullarında gaz halinde olması",
+      "C) Elektron içeren 1 katmanı olması",
+      "D) Nötron sayısının hidrojenden 2 fazla olması",
+      "E) Soy gazlarla benzer kimyasal özelliklere sahip olması"
+    ],
+    "cevap": "E) Soy gazlarla benzer kimyasal özelliklere sahip olması",
+    "aciklama": "Periyodik sistemde elementler benzer kimyasal özellik göstermelerine göre aynı dikey sütunlara (gruplara) yerleştirilir. Helyum (₂He) atomunun 1. katmanında 2 değerlik elektronu vardır; ancak 1. katman en fazla 2 elektron alabildiği için katmanı tamamen doludur (dublet kararlılığı). Bu nedenle He, 2A grubu metalleri gibi davranmaz; tepkimeye girme isteği olmayan soy gazlarla benzer kimyasal özellikler gösterdiğinden 1. periyodun en sağına, 8A (soy gazlar) grubunun en üstüne yerleştirilir."
+  },
+  {
+    "id": "kim_02_orb_vis_021",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Şekilde X ve Y elementleri arasında oluşan XY₂ bileşiğinin katman elektron dizilimi verilmiştir.\nBuna göre X ve Y elementlerinin periyodik tablodaki yerleri aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": "img/kim_orb_p66_q5.jpg",
+    "siklar": [
+      "A) X: 2. Periyot 7A grubu, Y: 2. Periyot 6A grubu",
+      "B) X: 2. Periyot 6A grubu, Y: 2. Periyot 7A grubu",
+      "C) X: 2. Periyot 2A grubu, Y: 3. Periyot 3A grubu",
+      "D) X: 3. Periyot 4A grubu, Y: 3. Periyot 6A grubu",
+      "E) X: 3. Periyot 6A grubu, Y: 3. Periyot 4A grubu"
+    ],
+    "cevap": "B) X: 2. Periyot 6A grubu, Y: 2. Periyot 7A grubu",
+    "aciklama": "Şekildeki kovalent bağlı XY₂ molekülünde atomların ortaklaşa kullandığı ve kullanmadığı elektronları sayalım:\n• Ortadaki X atomunun 2 elektron katmanı vardır (2. periyot). İç katmanında 2 elektron bulunur. Dış katmanında toplam 8 elektron görülür; bunların 1'er tanesi sağdaki ve soldaki Y atomlarıyla ortaklaşa kullanılmıştır. Dolayısıyla X'in kendi dış katman elektronu 8 - 2 = 6 tanedir (6A grubu). Yani X: 2. periyot 6A grubundadır.\n• Kenarlardaki Y atomlarının da 2 katmanı vardır (2. periyot). İç katmanlarında 2 elektron bulunur. Dış katmanlarındaki 8 elektrondan 1 tanesi X'ten ortaklaşa gelmiştir; dolayısıyla Y'nin kendi değerlik elektronu 8 - 1 = 7 tanedir (7A grubu). Yani Y: 2. periyot 7A grubundadır."
+  },
+  {
+    "id": "kim_02_orb_vis_022",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Yukarıdaki şekilde görülen hayali terazilere çeşitli atomlar koyularak atomların kütlelerinin birbirleriyle ilişkisi öğrenilmeye çalışılmıştır.\nBuna göre şekildeki terazilerden hangileri dengede kalır? (¹₁H, ⁴₂He, ⁹₄Be, ¹⁶₈O)",
+    "gorsel": "img/kim_orb_p67_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Verilen atomların kütle numaraları sırasıyla H = 1, He = 4, Be = 9 ve O = 16'dır. Terazilerin iki kefesindeki toplam kütleleri karşılaştıralım:\n• I. terazi: Sol kefede H + H = 1 + 1 = 2; sağ kefede He = 4 vardır. Kütleler eşit olmadığı için dengede kalmaz.\n• II. terazi: Sol kefede He + He + H = 4 + 4 + 1 = 9; sağ kefede Be = 9 vardır. İki kefe eşit olduğu için dengede kalır.\n• III. terazi: Sol kefede Be + Be = 9 + 9 = 18; sağ kefede O = 16 vardır. Kütleler eşit olmadığı için dengede kalmaz.\nDolayısıyla yalnızca II. terazi dengede kalır."
+  },
+  {
+    "id": "kim_02_orb_vis_023",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Aşağıdaki tabloda bazı elementler ve atom numaraları verilmiştir.\n\nGrafikte yer alan X, Y ve Z elementleriyle ilgili;\nI. X elementi ısı ve elektriği iyi iletir.\nII. Y elementi periyodik tabloda 3. periyot 1A grubunda bulunur.\nIII. Z elementinin katman elektron diziliminde son yörüngesinde 8 elektron bulunur ve oktetini tamamlamıştır.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p67_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "Grafikten elementlerin atom numaralarını okuyup katman elektron dizilimlerini yazalım:\n• X (atom no = 12): 2 - 8 - 2 şeklindedir. 3. periyot 2A grubu elementidir, yani metaldir. Metaller ısı ve elektriği iyi iletir. I. yargı doğrudur.\n• Y (atom no = 19): 2 - 8 - 8 - 1 şeklindedir. 4 katmanı olduğu için 4. periyot 1A grubunda yer alır (3. periyotta değil). II. yargı yanlıştır.\n• Z (atom no = 10): 2 - 8 şeklindedir. Son katmanında 8 elektron vardır ve oktetini tamamlamış bir soy gazdır. III. yargı doğrudur.\nDoğru yargılar I ve III'tür."
+  },
+  {
+    "id": "kim_02_orb_vis_024",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "X, Y ve Z elementlerinin katman sayıları ve değerlik elektron sayıları tabloda verilmiştir.\n\nBuna göre;\nI. Y, 2.periyot 7A grubundadır.\nII. Z soygazdır.\nIII. X in atom numarası 10'dur.\nX, Y ve Z elementleriyle ilgili verilen bilgilerden hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p67_q9.jpg",
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) II ve III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız II",
+    "aciklama": "Katman sayısı periyot numarasını, değerlik elektron sayısı (helyum hariç) A grubu numarasını verir:\n• X: 2 katman, 4 değerlik elektronu → elektron dizilimi 2 - 4 şeklindedir. Atom numarası 2 + 4 = 6'dır (10 değildir). III. yargı yanlıştır.\n• Y: 3 katman, 7 değerlik elektronu → 3. periyot 7A grubundadır (2. periyot değil). I. yargı yanlıştır.\n• Z: 2 katman, 8 değerlik elektronu → elektron dizilimi 2 - 8 şeklindedir. 2. periyot 8A grubunda bulunan bir soy gazdır. II. yargı doğrudur.\nYalnız II doğrudur."
+  },
+  {
+    "id": "kim_02_orb_vis_025",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "X, Y ve Z taneciklerinin proton sayısı – iyon yükü grafiği yukarıda verilmiştir.\nBuna göre X, Y ve Z tanecikleri ile ilgili,\nI. X ve Z izoelektronik taneciklerdir.\nII. Y'nin katman elektron dizilişi 2–5 şeklindedir.\nIII. Z katyon, Y anyondur.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p67_q11.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Bir tanecikte Elektron Sayısı = Proton Sayısı - İyon Yükü formülü geçerlidir. Grafikteki tanecikleri inceleyelim:\n• X: Atom numarası 12, iyon yükü +2 → Elektron sayısı = 12 - 2 = 10'dur (dizilimi 2 - 8).\n• Y: Atom numarası 7, iyon yükü +2 → Elektron sayısı = 7 - 2 = 5'tir (dizilimi 2 - 3).\n• Z: Atom numarası 7, iyon yükü -3 → Elektron sayısı = 7 - (-3) = 10'dur (dizilimi 2 - 8).\n\nYargıları değerlendirelim:\n• I: X ve Z'nin proton sayıları farklı (12 ve 7), elektron sayıları ve dizilimleri aynı (10, 2 - 8) olduğundan izoelektronik taneciklerdir. Doğrudur.\n• II: Y iyonunun elektron sayısı 5 olduğu için elektron dizilişi 2 - 3 şeklindedir (2 - 5 nötr halin dizilimidir). Yanlıştır.\n• III: Pozitif yüklü Y (+2) katyon, negatif yüklü Z (-3) anyondur; yargıda tam tersi verilmiştir. Yanlıştır.\nYalnız I doğrudur."
+  },
+  {
+    "id": "kim_02_orb_vis_026",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Yukarıda periyodik sistemde yerleri gösterilen F, Cl ve Br element atomlarıyla ilgili,\nI. Elektron ilgisi en yüksek olan Cl'dir.\nII. Elektronegatifliği en yüksek olan F'dir.\nIII. Atom hacmi en büyük olan Br'dir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p68_q2.jpg",
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Periyodik sistemde F, Cl ve Br elementleri 7A (17. grup - halojenler) grubunda yukarıdan aşağıya doğru sıralanmıştır.\n• I. İfade: Aynı grupta yukarı çıkıldıkça elektron ilgisi genellikle artar; ancak F atomunun hacmi çok küçük olduğu için son katmanındaki elektronlar arası itme kuvveti fazladır. Bu istisnai durum nedeniyle periyodik sistemde elektron ilgisi en büyük olan element Cl'dir. (Doğru)\n• II. İfade: Aynı grupta yukarı doğru çıkıldıkça atom çapı küçülür ve bağ elektronlarını çekme gücü (elektronegatiflik) artar. Periyodik sistemde elektronegatifliği en yüksek olan element F'dir. (Doğru)\n• III. İfade: Aynı grupta aşağı doğru inildikçe enerji seviyesi (katman sayısı) arttığından atom hacmi artar. En altta yer alan Br'nin atom hacmi en büyüktür. (Doğru)\nBu nedenle I, II ve III doğrudur."
+  },
+  {
+    "id": "kim_02_orb_vis_027",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Yukarıdaki tabloya göre izotop, izoton ve izoelektronik olan tanecik çiftleri aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": "img/kim_orb_p68_q5.jpg",
+    "siklar": [
+      "A) İzotop: Y ve Z, İzoton: X ve Y, İzoelektronik: X ve Z",
+      "B) İzotop: X ve Z, İzoton: X ve Y, İzoelektronik: Y ve Z",
+      "C) İzotop: X ve Z, İzoton: Y ve Z, İzoelektronik: X ve Y",
+      "D) İzotop: Z ve Y, İzoton: X ve Y, İzoelektronik: Y ve Z",
+      "E) İzotop: Z ve Y, İzoton: X ve Z, İzoelektronik: X ve Y"
+    ],
+    "cevap": "C) İzotop: X ve Z, İzoton: Y ve Z, İzoelektronik: X ve Y",
+    "aciklama": "Grafikten taneciklerin proton, nötron ve elektron sayılarını okuyalım:\n• X: proton = 6, nötron = 5, elektron = 7\n• Y: proton = 7, nötron = 8, elektron = 7\n• Z: proton = 6, nötron = 8, elektron = 9\n\nTanımları uygulayalım:\n• İzotop: Proton sayıları aynı, nötron (ve kütle) sayıları farklı olan taneciklerdir. X (6 proton, 5 nötron) ve Z (6 proton, 8 nötron) izotoptur.\n• İzoton: Nötron sayıları aynı, proton sayıları farklı olan taneciklerdir. Y (8 nötron, 7 proton) ve Z (8 nötron, 6 proton) izotondur.\n• İzoelektronik: Elektron sayıları (ve elektron dizilimleri) aynı, proton sayıları farklı olan taneciklerdir. X (7 elektron, 6 proton) ve Y (7 elektron, 7 proton) izoelektroniktir.\n\nDoğru eşleştirme C şıkkında verilmiştir."
+  },
+  {
+    "id": "kim_02_orb_vis_028",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Yukarıdaki tabloda verilen X, Y ve Z maddeleri aşağıdakilerden hangisi olabilir?",
+    "gorsel": "img/kim_orb_p69_q6.jpg",
+    "siklar": [
+      "A) X: Ametal, Y: Yarı metal, Z: Metal",
+      "B) X: Metal, Y: Ametal, Z: Yarı metal",
+      "C) X: Yarı metal, Y: Metal, Z: Ametal",
+      "D) X: Metal, Y: Yarı metal, Z: Ametal",
+      "E) X: Yarı metal, Y: Ametal, Z: Metal"
+    ],
+    "cevap": "B) X: Metal, Y: Ametal, Z: Yarı metal",
+    "aciklama": "Tablodaki özellikleri inceleyelim:\n• X: Kendi aralarında bileşik oluşturmazlar, ancak homojen karışım olan alaşım oluştururlar. Bu özellik metallere aittir. (X = Metal)\n• Y: Katı halde kırılgandırlar, işlenemezler; bu nedenle tel ve levha haline getirilemezler. Bu özellik ametallere aittir. (Y = Ametal)\n• Z: Fiziksel özellikleri açısından hem metallere hem ametallere benzerler; yüzeyleri parlak veya mat olabilir. Bu özellik yarı metallere aittir. (Z = Yarı metal)\n\nBuna göre X: Metal, Y: Ametal, Z: Yarı metal olmalıdır."
+  },
+  {
+    "id": "kim_02_orb_vis_029",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Cl atomunun atom numarası 17 ortalama atom kütlesi 35,5'tur.\nBuna göre klor elementiyle ilgili,\nI. Çekirdek yükü 17'dir.\nII. 34,5 tane nötron içerir.\nIII. Doğada farklı izotopları vardır.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p69_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "• I. İfade: Bir elementin atom numarası, çekirdeğindeki proton sayısına eşittir ve buna çekirdek yükü de denir. Cl atomunun atom numarası 17 olduğu için çekirdek yükü 17'dir. (Doğru)\n• II. İfade: 35,5 değeri Cl'nin tek bir atomunun kütle numarası değil, doğadaki izotoplarının bolluk yüzdelerine göre hesaplanmış ortalama atom kütlesidir. Atomların nötron sayısı her zaman tam sayıdır (³⁵Cl için 18, ³⁷Cl için 20 nötron gibi); kesirli bir nötron sayısı olamaz. (Yanlış)\n• III. İfade: Ortalama atom kütlesinin 35,5 gibi tam sayı olmayan bir değer çıkması, klorun doğada farklı kütle numaralı izotoplarının (³⁵Cl ve ³⁷Cl) bulunduğunu kanıtlar. (Doğru)\nBu nedenle doğru cevap I ve III'tür."
+  },
+  {
+    "id": "kim_02_orb_vis_030",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Periyodik tablodaki ilk 20 element atomunun birinci iyonlaşma enerjilerinin atom numarası ile değişimi yukarıda verilmiştir.\nBuna göre,\nI. 1. iyonlaşma enerjisi en büyük olan element He'dir.\nII. Aynı periyotta atom numarası arttıkça 1. iyonlaşma enerjisi artar.\nIII. Aynı gruptan aşağı doğru inildikçe 1. iyonlaşma enerjisi azalır.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": "img/kim_orb_p69_q10.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Grafiği ve periyodik eğilimleri inceleyelim:\n• I. İfade: Grafikteki en yüksek tepe noktası He elementine aittir. Periyot numarası arttıkça soygazların (He > Ne > Ar) 1. iyonlaşma enerjisi azaldığından tüm elementler içinde 1. iyonlaşma enerjisi en büyük olan element kesinlikle He'dir. (Doğru)\n• II. İfade: Aynı periyotta soldan sağa (atom numarası arttıkça) gidildikçe 1. iyonlaşma enerjisi genellikle artar, ancak küresel simetri nedeniyle 2A > 3A (örneğin Be > B, Mg > Al) ve 5A > 6A (örneğin N > O, P > S) istisnaları vardır. Grafikte de bu düşüşler açıkça görülmektedir. Dolayısıyla \"her zaman artar\" ifadesi kesin doğru değildir. (Yanlış)\n• III. İfade: Aynı grupta yukarıdan aşağı inildikçe atom çapı büyür, değerlik elektronlarının çekirdeğe olan uzaklığı artar ve elektron koparmak kolaylaşır. Bu nedenle 1. iyonlaşma enerjisi kesinlikle azalır (örneğin Li > Na > K veya He > Ne > Ar). (Doğru)\nDoğru cevap I ve III'tür."
+  },
+  {
+    "id": "kim_02_ayd_vis_001",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Periyodik tablodaki elementlerle ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_ayd_p55_q1.jpg",
+    "siklar": [
+      "A) Y, 3 elektron vererek, M ise 1 elektron alarak aynı soygaz elektron düzenine sahip olurlar.",
+      "B) T nin değerlik elektron sayısı 2 dir.",
+      "C) Z, geçiş elementidir.",
+      "D) Çapı en büyük olan X elementidir.",
+      "E) M doğada serbest halde diatomik halde bulunur."
+    ],
+    "cevap": "A) Y, 3 elektron vererek, M ise 1 elektron alarak aynı soygaz elektron düzenine sahip olurlar.",
+    "aciklama": "Periyodik tabloda yer alan elementlerin konumlarını belirleyelim:\n- T: 1. periyot 8A grubunda yer alan helyumdur (He). Değerlik elektron sayısı 2'dir (B doğru).\n- Y: 3. periyot 3A grubundadır (elektron dizilimi: 2, 8, 3). 3 elektron vererek Y³⁺ iyonuna dönüşür ve 2. periyot soygazı olan neon (2, 8) elektron düzenine ulaşır.\n- M: 3. periyot 7A grubunda bulunan bir halojendir (elektron dizilimi: 2, 8, 7). 1 elektron alarak M⁻ iyonuna dönüşür ve 3. periyot soygazı olan argon (2, 8, 8) elektron düzenine ulaşır. Dolayısıyla Y ve M aynı soygaz elektron düzenine sahip olmazlar (A yanlış). Ayrıca M bir halojen olduğundan doğada serbest halde iki atomlu (diatomik, M₂) moleküller halinde bulunur (E doğru).\n- Z: 4. periyot B grubunda yer alan bir geçiş elementidir (C doğru).\n- X: 4. periyot 1A grubundadır. Atom çapı periyodik tabloda aynı grupta yukarıdan aşağıya ve aynı periyotta sağdan sola doğru artar; bu nedenle verilen elementler içinde çapı en büyük olan X'tir (D doğru).\n\nDoğru cevap A seçeneğidir."
+  },
+  {
+    "id": "kim_02_ayd_vis_002",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Orta",
+    "soru": "Periyodik cetvelde yerleri belirtilen elementler ile ilgili aşağıdaki yargılardan hangisi yanlıştır?",
+    "gorsel": "img/kim_ayd_p58_q12.jpg",
+    "siklar": [
+      "A) X alkali metaldir.",
+      "B) M ve Y nin değerlik elektron sayısı aynıdır.",
+      "C) T ve Z ametaldir.",
+      "D) Q, 2. periyot 3A grubundadır.",
+      "E) X, bir elektron verdiğinde, T ise bir elektron aldığında aynı soygaz elektron düzeninde olurlar."
+    ],
+    "cevap": "E) X, bir elektron verdiğinde, T ise bir elektron aldığında aynı soygaz elektron düzeninde olurlar.",
+    "aciklama": "Periyodik cetvelde yerleri verilen elementlerin periyot (satır) ve grup (sütun) numaralarını belirleyelim:\n- Y: 1. periyot 8A grubundaki helyum (₂He) elementidir; değerlik elektron sayısı 2'dir.\n- X: 2. periyot 1A grubundaki lityum (₃Li) elementidir. 1A grubundaki bir metal olduğu için alkali metaldir (A doğru).\n- M: 2. periyot 2A grubundadır (₄Be). Değerlik elektron sayısı 2 olduğu için Y (₂He) ile değerlik elektron sayıları aynıdır (B doğru).\n- Q: 2. periyot 3A grubunda yer alır (D doğru).\n- T (2. periyot 7A, ₉F) ve Z (4. periyot 7A, ₃₅Br) halojen grubu elementleri olup her ikisi de ametaldir (C doğru).\n- X (₃Li) 1 elektron verdiğinde X⁺ iyonunun 2 elektronu kalır ve 1. periyot soygazı olan ₂He elektron düzenine ulaşır. T (₉F) ise 1 elektron aldığında T⁻ iyonunun 10 elektronu olur ve 2. periyot soygazı olan ₁₀Ne elektron düzenine ulaşır. Aynı soygaz elektron düzeninde olmadıkları için E seçeneği yanlıştır."
+  },
+  {
+    "id": "kim_02_ayd_vis_003",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Periyodik tabloda yer alan elementlerin özellikleri için aşağıdaki yargılardan hangisi yanlıştır?",
+    "gorsel": "img/kim_ayd_p63_q2.jpg",
+    "siklar": [
+      "A) Elektron ilgisi I yönünde genellikle artar.",
+      "B) Katman sayısı II yönünde artar.",
+      "C) Atom çapı III yönünde artar.",
+      "D) İyonlaşma enerjisi II yönünde azalır.",
+      "E) Elementlerin oksitlerinin asidik karakteri I yönünde genellikle artar."
+    ],
+    "cevap": "C) Atom çapı III yönünde artar.",
+    "aciklama": "Periyodik tabloda okların yönleri: I soldan sağa (aynı periyotta), II yukarıdan aşağıya (aynı grupta), III aşağıdan yukarıya (aynı grupta) doğrudur. Aynı grupta yukarıdan aşağıya inildikçe (II yönünde) katman sayısı artar, atom çapı büyür ve değerlik elektronları çekirdekten uzaklaştığı için iyonlaşma enerjisi azalır (B ve D doğru). Aşağıdan yukarıya çıkıldıkça (III yönünde) katman sayısı azaldığı için atom çapı artmaz, aksine azalır; bu nedenle C yanlıştır. Aynı periyotta soldan sağa gidildikçe (I yönünde) ametalik özellik arttığı için elektron ilgisi ve oksitlerin asidik karakteri genellikle artar (A ve E doğru)."
+  },
+  {
+    "id": "kim_02_ayd_vis_004",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "İyonlaşma enerjileri verilen A, B ve C baş grup elementleri ile ilgili yargılardan hangisi yanlıştır?",
+    "gorsel": "img/kim_ayd_p63_q3.jpg",
+    "siklar": [
+      "A) A elementi, toprak alkali metalidir.",
+      "B) B ile C kararlı bileşiklerinde oktetlerini tamamlar.",
+      "C) C nin değerlik elektron sayısı 4 ten fazla olabilir.",
+      "D) A elementinin oksiti bazik özellik gösterir.",
+      "E) B elementi 1. yatay sıranın 1. elementidir."
+    ],
+    "cevap": "B) B ile C kararlı bileşiklerinde oktetlerini tamamlar.",
+    "aciklama": "Baş grup (A grubu) elementlerinin iyonlaşma enerjileri (İ.E) incelenirken en büyük kat artışının (en az 3,5 kat) olduğu aralık değerlik elektron sayısını ve grup numarasını verir. A elementinde 2. İ.E (254) ile 3. İ.E (898) arasında 3,5 kattan fazla sıçrama olduğu için A, 2A grubundadır (toprak alkali metali; oksitleri baziktir, A ve D doğru). B elementinin yalnızca 1. İ.E değeri (72) bulunduğu için toplam 1 elektronu vardır; yani 1. periyot 1A grubundaki hidrojen (₁H) elementidir (E doğru). Hidrojen kararlı bileşiklerinde 2 elektrona ulaşarak dubletini tamamlar, oktetini tamamlayamaz; dolayısıyla B şıkkı yanlıştır. C elementinin ilk 4 İ.E değeri arasında 3,5 katlık büyük bir sıçrama olmadığından değerlik elektron sayısı 4 veya 4'ten fazla olabilir (C doğru)."
+  },
+  {
+    "id": "kim_02_ayd_vis_005",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "İyonlaşma enerjileri verilen ve baş grup elementi olan X, Y ve Z ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_ayd_p63_q6.jpg",
+    "siklar": [
+      "A) X, alkali metal elementidir.",
+      "B) Y nin oksiti bazik özellik gösterir.",
+      "C) Z bileşiklerinde +2 değerlik alır.",
+      "D) Atom numaraları arasında X > Y ilişkisi vardır.",
+      "E) X ve Y elementlerinin atom çapları arasında Y > X ilişkisi vardır."
+    ],
+    "cevap": "D) Atom numaraları arasında X > Y ilişkisi vardır.",
+    "aciklama": "İyonlaşma enerjilerindeki en büyük sıçrama (≥ 3,5 kat) grup numarasını verir. X ve Y elementlerinin her ikisinde de 1. İ.E'den 2. İ.E'ye geçerken çok büyük artış vardır (X: 119 → 1091; Y: 100 → 734). Her ikisinin de en az 4 elektronu bulunduğu için hidrojen olamazlar; yani ikisi de 1A grubu alkali metalidir (A doğru, oksitleri baziktir -> B doğru). Aynı grupta yukarıdan aşağıya inildikçe iyonlaşma enerjisi azalır, atom çapı ve atom numarası artar. 1. İ.E(X) = 119 > 1. İ.E(Y) = 100 olduğundan X daha üst periyotta, Y daha alt periyottadır. Bu nedenle atom çapı ve atom numarası Y > X şeklindedir; E doğru, D yanlıştır. Z elementinde ise en büyük sıçrama 2. İ.E (274) ile 3. İ.E (1180) arasındadır; yani Z 2A grubundadır ve bileşiklerinde +2 değerlik alır (C doğru)."
+  },
+  {
+    "id": "kim_02_ayd_vis_006",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Yukarıdaki periyodik tabloya göre;\nI. Elektronegatifliği en büyük element\nII. Ametal olan elementler\nIII. Bileşiklerinde farklı pozitif değerlik alabilen elementler\naşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": "img/kim_ayd_p64_q7.jpg",
+    "siklar": [
+      "A) I: T, II: X, Z, T, III: Y, Z",
+      "B) I: X, II: X, Y, III: Y",
+      "C) I: T, II: Z, T, III: Y, Z",
+      "D) I: T, II: X, Z, T, III: X",
+      "E) I: Z, II: X, Y, Z, III: Z, T"
+    ],
+    "cevap": "A) I: T, II: X, Z, T, III: Y, Z",
+    "aciklama": "Periyodik tablo kesitindeki elementlerin yerleri: X (1. periyot 1A → hidrojen, ametal), Y (4. periyot 4B → geçiş metali), Z (2. periyot 5A → azot, ametal), T (2. periyot 7A → flor, ametal). I) Periyodik sistemde elektronegatifliği en büyük element 2. periyot 7A grubundaki flor (T) elementidir. II) X (hidrojen), Z (azot) ve T (flor) ametal; Y ise B grubu geçiş metalidir. III) Geçiş metalleri (Y) ve 5A grubundaki azot gibi ametaller (Z) bileşiklerinde farklı pozitif değerlikler alabilir; ancak T (flor) bileşiklerinde yalnızca -1 değerlik alır, X (hidrojen) ise yalnızca +1 veya -1 değerlik alır. Buna göre I: T, II: X, Z, T, III: Y, Z olmalıdır."
+  },
+  {
+    "id": "kim_02_ayd_vis_007",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Yukarıdaki periyodik cetvele göre;\n• 1 yönünde oksitlerin asidik özelliği genellikle artar.\n• 2 yönünde atom çapı azalır.\n• 3 yönünde elektron ilgisi genellikle artar.\n• 4 yönünde iyonlaşma enerjisi azalır.\n• 2 ve 4 yönünde değerlik elektron sayısı genellikle değişmez.\nyargılarından kaç tanesi doğrudur?",
+    "gorsel": "img/kim_ayd_p64_q10.jpg",
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "Periyodik cetvelde 1 yönü soldan sağa, 3 yönü sağdan sola (aynı periyot); 2 yönü aşağıdan yukarıya, 4 yönü yukarıdan aşağıya (aynı grup) doğrudur.\n1. yargı: Aynı periyotta soldan sağa (1 yönünde) ametalik özellik arttığından oksitlerin asidik özelliği genellikle artar (Doğru).\n2. yargı: Aynı grupta yukarı çıkıldıkça (2 yönünde) katman sayısı azaldığı için atom çapı azalır (Doğru).\n3. yargı: Elektron ilgisi aynı periyotta soldan sağa genellikle artar; bu nedenle sağdan sola (3 yönünde) genellikle azalır (Yanlış).\n4. yargı: Aynı grupta aşağı inildikçe (4 yönünde) atom çapı büyüdüğü için iyonlaşma enerjisi azalır (Doğru).\n5. yargı: Aynı grupta (2 ve 4 yönünde) değerlik elektron sayısı genellikle değişmez; 8A grubundaki He istisnası nedeniyle \"genellikle\" ifadesi doğrudur (Doğru).\nToplam 4 yargı doğrudur."
+  },
+  {
+    "id": "kim_02_ayd_vis_008",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Şekildeki periyodik tabloda 1 ve 2 ile gösterilen oklar yönünde baş grup elementleri için aşağıda verilen niceliklerden hangisinin değişimi doğru verilmiştir? (Seçeneklerde değerler sırasıyla 1 yönü ve 2 yönü içindir.)",
+    "gorsel": "img/kim_ayd_p65_q1.jpg",
+    "siklar": [
+      "A) Değerlik elektron sayısı — 1 yönü: değişmez, 2 yönü: artar",
+      "B) İyonlaşma enerjisi — 1 yönü: artar, 2 yönü: azalır",
+      "C) Atom numarası — 1 yönü: artar, 2 yönü: artar",
+      "D) Elektropozitiflik — 1 yönü: azalır, 2 yönü: azalır",
+      "E) Atom çapı — 1 yönü: artar, 2 yönü: artar"
+    ],
+    "cevap": "D) Elektropozitiflik — 1 yönü: azalır, 2 yönü: azalır",
+    "aciklama": "Periyodik tabloda 1 yönü aynı periyotta soldan sağa, 2 yönü ise aynı grupta aşağıdan yukarıya doğrudur. Soldan sağa (1 yönünde) ve aşağıdan yukarıya (2 yönünde) atom çapı küçülür, değerlik elektronlarını tutma isteği artar ve metalik özellik (elektropozitiflik) azalır. Diğer seçeneklerde: 1 yönünde değerlik elektron sayısı artar (2 yönünde değişmez); 2 yönünde iyonlaşma enerjisi artar (1 yönünde genellikle artar); 2 yönünde atom numarası azalır; hem 1 hem 2 yönünde atom çapı azalır."
+  },
+  {
+    "id": "kim_02_ayd_vis_009",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Periyodik cetvelin bir kesitinden alınan A, B, C, D, E elementlerinden A, 2. yatay sıranın 4. elementidir.\n\nBu elementlere ilişkin aşağıdaki yargılardan hangisi yanlıştır?",
+    "gorsel": "img/kim_ayd_p65_q5.jpg",
+    "siklar": [
+      "A) A, ametal özellik gösterir.",
+      "B) A ve D nin kimyasal özellikleri benzerdir.",
+      "C) 1. iyonlaşma enerjileri C > B > A dır.",
+      "D) E, 3. yatay sıranın 6. elementidir.",
+      "E) Çekirdek yükü en az olan element A dır."
+    ],
+    "cevap": "C) 1. iyonlaşma enerjileri C > B > A dır.",
+    "aciklama": "2. yatay sıra (2. periyot) sadece baş grup (A grubu) elementlerini içerir; bu sıranın 4. elementi 4A grubundaki karbondur (A = 2. periyot 4A). Buna göre B = 2. periyot 5A, C = 2. periyot 6A, D = 3. periyot 4A ve E = 3. periyot 6A elementidir. Aynı periyotta soldan sağa iyonlaşma enerjisi genellikle artar; ancak 5A grubundaki elementler küresel simetri özelliği gösterdiğinden 1. iyonlaşma enerjisi 6A grubundan büyüktür (B > C > A). Bu nedenle C > B > A ifadesi yanlıştır."
+  },
+  {
+    "id": "kim_02_ayd_vis_010",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "A grubunda bulunan X, Y ve Z elementlerinin iyonlaşma enerjileri kkal/mol olarak tabloda gösterilmiştir.\n\nBuna göre;\nI. X ve Y metalik özellik gösterirler.\nII. Z nin değerlik elektron sayısı 4 tür.\nIII. X ile Z arasında bileşik oluşur.\n\nifadelerinden hangileri kesinlikle doğrudur?",
+    "gorsel": "img/kim_ayd_p66_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "İyonlaşma enerjilerindeki ani (yaklaşık 3,5–4 kattan büyük) sıçrama elementin grup numarasını verir. X elementinde 1. İ.E (118) ile 2. İ.E (1091) arasında yaklaşık 9 kat artış olduğundan X, 1A grubundadır; 4 iyonlaşma enerjisi değeri bulunduğu için H olamaz, kesinlikle alkali metaldir. Y elementinde 2. İ.E (347) ile 3. İ.E (1852) arasında büyük sıçrama olduğundan Y, 2A grubu toprak alkali metalidir. Dolayısıyla I. yargı kesinlikle doğrudur. Z'nin ilk 4 iyonlaşma enerjisinde büyük sıçrama görülmediğinden değerlik elektron sayısı 4 veya daha büyük (4A, 5A, 6A, 7A ya da 8A) olabilir; bu yüzden II kesin değildir. Z'nin soygaz (8A) veya metal (örneğin 4A metali) olma ihtimali bulunduğundan X ile bileşik oluşturup oluşturmayacağı (III) da kesin değildir."
+  },
+  {
+    "id": "kim_02_ayd_vis_011",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Periyodik tabloda verilen elementler ile ilgili;\nI. Metal olan elementler\nII. İyonlaşma enerjisi en büyük olan element\nIII. Oksijence zengin bileşiklerinin asidik özellik gösterdiği elementler\n\naşağıdaki gruplandırmalardan hangileri doğrudur? (Seçeneklerde sütunlar sırasıyla I, II ve III numaralı grupları göstermektedir.)",
+    "gorsel": "img/kim_ayd_p66_q8.jpg",
+    "siklar": [
+      "A) I: X, Y, Z, T — II: K — III: L, M",
+      "B) I: Y, Z, T — II: K — III: L, M",
+      "C) I: X, T — II: L, K — III: M",
+      "D) I: T — II: Y — III: X, Y, Z",
+      "E) I: Y, Z, T — II: X — III: L"
+    ],
+    "cevap": "B) I: Y, Z, T — II: K — III: L, M",
+    "aciklama": "Periyodik tablodaki yerlerine göre X 1. periyot 1A grubundaki hidrojen (ametal), Y 4. periyot 1A grubundaki alkali metal, Z 4. periyot 2A grubundaki toprak alkali metal, T ise B grubunda bulunan geçiş metalidir. K 1. periyot 8A grubundaki helyum (soygaz), M ve L ise 5A grubunda yer alan ametallerdir (azot ve fosfor). Buna göre: I. Metal olanlar Y, Z ve T'dir (X ametaldir). II. Çapı en küçük ve kararlı soygaz yapısında olan K (He), 1. iyonlaşma enerjisi en büyük elementtir. III. Ametallerin oksijence zengin oksitleri asidik özellik gösterdiğinden L ve M bu gruba girer."
+  },
+  {
+    "id": "kim_02_ayd_vis_012",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "X, Y ve Z elementlerinin iyonlaşma enerjileri tablodaki gibidir.\n\nBuna göre;\nI. Z, 5A grubu elementidir.\nII. X, 2. periyot 2A grubu elementidir.\nIII. Y elementi bileşiklerinde +1 değerlik alır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_ayd_p66_q9.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Tabloda X'in sadece ilk 4 iyonlaşma enerjisi verilmiş, 5. ve 6. değerler çizgi (–) ile gösterilmiştir; bu durum X'in toplam 4 elektronu olduğunu, yani atom numarasının 4 (₄Be: 2, 2) olup 2. periyot 2A grubunda yer aldığını gösterir (II doğru). Y'de E₁ (118) ile E₂ (1091) arasında büyük sıçrama olduğundan Y, 1A grubu alkali metalidir ve bileşiklerinde daima +1 değerlik alır (III doğru). Z'de ise E₅ (2258) ile E₆ (12727) arasında 5 katı aşan bir sıçrama görüldüğünden Z'nin değerlik elektron sayısı 5'tir, yani 5A grubu elementidir (I doğru)."
+  },
+  {
+    "id": "kim_02_ayd_vis_013",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "2. Atom ve Periyodik Sistem",
+    "seviye": "Zor",
+    "soru": "Periyodik sistemin belirli bir kesitinde bulunan K, L, M, N elementlerinden L elementi 3. periyodun 15. elementi olduğuna göre;\nI. Atom çapı en büyük olan K dır.\nII. M nin 1. iyonlaşma enerjisi N den küçüktür.\nIII. Elektronegatifliği en fazla olan element N dir.\nIV. L elementi ametaldir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_ayd_p66_q10.jpg",
+    "siklar": [
+      "A) I, II ve III",
+      "B) II ve III",
+      "C) II, III ve IV",
+      "D) I, III ve IV",
+      "E) Yalnız III"
+    ],
+    "cevap": "C) II, III ve IV",
+    "aciklama": "Soruda L'nin 3. periyodun 15. grup (5A grubu, atom numarası 15 olan fosfor) elementi olduğu kastedilmektedir. 4 sütunlu kesite göre L (3. periyot 5A) sol üstte yer aldığından M 4. periyot 6A, N 4. periyot 7A ve K 3. periyot 8A (soygaz) grubundadır. Buna göre: I. K 3. periyotta ve en sağda olduğundan atom çapı en büyük değil, en küçüktür (en büyük çap 4. periyotta daha soldaki M'dedir), I yanlıştır. II. Aynı periyotta 6A'dan 7A'ya geçerken iyonlaşma enerjisi arttığından M < N'dir, II doğrudur. III. Soygaz olan K'nin elektronegatifliği sıfır kabul edildiğinden 7A grubundaki N'nin elektronegatifliği en fazladır, III doğrudur. IV. 3. periyot 5A grubundaki L (fosfor) ametaldir, IV doğrudur."
   }
 ]

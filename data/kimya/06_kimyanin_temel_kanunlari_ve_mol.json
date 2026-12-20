@@ -2922,5 +2922,294 @@
     ],
     "cevap": "D) 9",
     "aciklama": "Mol kütleleri: M(CH₄) = 12 + 4 = 16 g/mol, M(C₂H₆) = 2 × 12 + 6 = 30 g/mol'dür.\nCH₄ mol sayısına x, C₂H₆ mol sayısına y diyelim:\n1) Toplam kütle: 16x + 30y = 17\n2) Toplam hidrojen molü: 4x + 6y = 3,8\nİkinci denklemi 4 ile çarpıp birinciden çıkaralım:\n(16x + 30y) - (16x + 24y) = 17 - 15,2 → 6y = 1,8 → y = 0,3 mol C₂H₆ bulunur.\nKarışımdaki C₂H₆ kütlesi = 0,3 × 30 = 9 gramdır."
+  },
+  {
+    "id": "kim_06_orb_vis_001",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "X ve Y elementleri arasında üç farklı bileşik oluşmaktadır.\nBileşiklerdeki X ve Y kütleleri aşağıdaki gibidir.\nI. Bileşik XY olduğuna göre II. ve III. bileşiklerin formülleri aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": "img/kim_orb_p170_q2.jpg",
+    "siklar": [
+      "A) II. Bileşik: XY₂, III. Bileşik: X₂Y",
+      "B) II. Bileşik: X₂Y, III. Bileşik: XY",
+      "C) II. Bileşik: XY₂, III. Bileşik: X₂Y₅",
+      "D) II. Bileşik: X₂Y₅, III. Bileşik: XY",
+      "E) II. Bileşik: X₂Y, III. Bileşik: X₂Y₅"
+    ],
+    "cevap": "C) II. Bileşik: XY₂, III. Bileşik: X₂Y₅",
+    "aciklama": "Tabloya göre I. bileşiğin formülü XY'dir ve içinde 5,6 g X ile 6,4 g Y bulunmaktadır. Bu durum, 1 birim X atomunun kütlesinin 5,6 ile, 1 birim Y atomunun kütlesinin ise 6,4 ile orantılı olduğunu gösterir.\n- II. bileşikte 1,4 g X ve 3,2 g Y vardır. Kütleleri I. bileşikteki birim kütlelere bölersek: X sayısı = 1,4 / 5,6 = 1/4, Y sayısı = 3,2 / 6,4 = 1/2 olur. X : Y oranı (1/4) : (1/2) = 1 : 2 olduğundan II. bileşiğin formülü XY₂'dir.\n- III. bileşikte 2,8 g X ve 8 g Y vardır. Aynı şekilde bölersek: X sayısı = 2,8 / 5,6 = 1/2, Y sayısı = 8 / 6,4 = 5/4 olur. X : Y oranı (1/2) : (5/4) = 2 : 5 olduğundan III. bileşiğin formülü X₂Y₅'tir.\nDoğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_vis_002",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "X ve Y elementlerinden oluşan iki farklı bileşikte X ve Y'nin kütleleri aşağıdaki grafikte verilmiştir.\nI. bileşiğin formülü XY olduğuna göre, II. bileşiğin formülü aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": "img/kim_orb_p170_q5.jpg",
+    "siklar": [
+      "A) X₂Y",
+      "B) XY₂",
+      "C) X₂Y₃",
+      "D) X₃Y₂",
+      "E) X₃Y₄"
+    ],
+    "cevap": "C) X₂Y₃",
+    "aciklama": "Grafikteki birim kareleri incelediğimizde yatay eksenin (Y'nin kütlesi) her karede 4 g, dikey eksenin (X'in kütlesi) ise her karede 7 g arttığını görürüz (2 kare = 14 g, 4 kare = 28 g).\n- I. bileşik doğrusu (4 g Y, 14 g X) noktasından geçmektedir. Bu bileşiğin formülü XY olduğuna göre 1 birim X atomunun kütlesi 14 g ile, 1 birim Y atomunun kütlesi 4 g ile orantılıdır.\n- II. bileşik doğrusu ise (12 g Y, 28 g X) noktasından geçmektedir.\nII. bileşikteki atom oranını bulmak için kütleleri birim atom kütlelerine bölelim:\nX sayısı = 28 / 14 = 2\nY sayısı = 12 / 4 = 3\nBuna göre II. bileşiğin formülü X₂Y₃ olur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_vis_003",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Kimyanın bilim olma sürecine katkı sağlayan pek çok bilim insanı bulunmaktadır. Bu bilim insanlarının en önemlilerinden sayılan Antoine Lavoisier, Joseph Proust ve John Dalton'ın buldukları kanunlar kimyanın temelini oluşturur. Bu kanunlara kimyanın temel kanunları denir.\nYukarıda bilim insanlarının bulduğu kanunlar X, Y ve Z ile gösterilmiştir.\nBu kanunlar aşağıdakilerin hangisinde doğru olarak eşleştirilmiştir?",
+    "gorsel": "img/kim_orb_p172_q3.jpg",
+    "siklar": [
+      "A) X: Kütle korunumu, Y: Sabit oranlar, Z: Katlı oranlar",
+      "B) X: Sabit oranlar, Y: Kütle korunumu, Z: Katlı oranlar",
+      "C) X: Katlı oranlar, Y: Sabit oranlar, Z: Kütle korunumu",
+      "D) X: Kütle korunumu, Y: Katlı oranlar, Z: Sabit oranlar",
+      "E) X: Katlı oranlar, Y: Kütle korunumu, Z: Sabit oranlar"
+    ],
+    "cevap": "A) X: Kütle korunumu, Y: Sabit oranlar, Z: Katlı oranlar",
+    "aciklama": "Kimyanın temel kanunlarını bulan bilim insanları şunlardır:\n1) Antoine Lavoisier: Kütlenin Korunumu Kanunu (X) — Tepkimeye giren maddelerin toplam kütlesi, oluşan ürünlerin toplam kütlesine eşittir.\n2) Joseph Proust: Sabit Oranlar Kanunu (Y) — Bir bileşiği oluşturan elementlerin kütleleri arasında sabit bir oran vardır.\n3) John Dalton: Katlı Oranlar Kanunu (Z) — İki element birden fazla bileşik oluşturuyorsa, elementlerden birinin sabit kütlesi ile birleşen diğer elementin kütleleri arasında basit bir tam sayılı oran vardır.\nBuna göre doğru eşleştirme X: Kütle korunumu, Y: Sabit oranlar, Z: Katlı oranlar şeklinde A şıkkındadır."
+  },
+  {
+    "id": "kim_06_orb_vis_004",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "X₂Y₃ bileşiğinde, oluşan bileşiğin kütlesinin, X'in kütlesi ile değişimi aşağıdaki grafikte verilmiştir.\nBuna göre, 21 gram X₂Y₃ bileşiği oluşması için kaçar gram X ve Y elementleri birleşmelidir?",
+    "gorsel": "img/kim_orb_p172_q5.jpg",
+    "siklar": [
+      "A) 9,8 g X; 11,2 g Y",
+      "B) 11,2 g X; 9,8 g Y",
+      "C) 9 g X; 12 g Y",
+      "D) 12 g X; 9 g Y",
+      "E) 14 g X; 7 g Y"
+    ],
+    "cevap": "A) 9,8 g X; 11,2 g Y",
+    "aciklama": "Grafiğe göre 15 g X₂Y₃ bileşiği oluştuğunda 7 g X harcanır (veya 30 g bileşikte 14 g X vardır).\nKütlenin korunumu gereği bileşikteki Y kütlesi: 15 - 7 = 8 g Y'dir.\nYani bileşikteki sabit kütle oranları: 7 g X ve 8 g Y birleşerek 15 g bileşik oluşturur.\nBizden 21 g X₂Y₃ bileşiği oluşması isteniyor. 21 g, 15 g'ın 21/15 = 1,4 katıdır.\nO halde her iki elementten de 1,4 kat alınmalıdır:\n- X kütlesi = 7 × 1,4 = 9,8 g\n- Y kütlesi = 8 × 1,4 = 11,2 g\n(Kontrol: 9,8 + 11,2 = 21 g). Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_vis_005",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Fe ile S arasında iki farklı bileşik oluşabilir. Bu bileşiklerin içerdiği Fe ve S kütleleri tabloda verilmiştir.\nBuna göre, eşit miktarlarda Fe ile birleşen, 1. bileşikteki S ile 2. bileşikteki S arasındaki katlı oran kaçtır?",
+    "gorsel": "img/kim_orb_p173_q7.jpg",
+    "siklar": [
+      "A) 2/3",
+      "B) 1/3",
+      "C) 1/2",
+      "D) 3/4",
+      "E) 2"
+    ],
+    "cevap": "A) 2/3",
+    "aciklama": "Katlı oranı bulmak için elementlerden birinin (soruda Fe'nin) kütlesini eşitlememiz gerekir.\nTabloya göre:\n- 1. bileşikte: 7 g Fe ile 4 g S birleşmiştir.\n- 2. bileşikte: 14 g Fe ile 12 g S birleşmiştir.\nFe miktarlarını eşitlemek için 1. bileşikteki kütleleri 2 ile çarpalım:\n- 1. bileşik (genişletilmiş): 14 g Fe ile 8 g S birleşir.\n- 2. bileşik: 14 g Fe ile 12 g S birleşir.\nEşit miktarda Fe (14 g) ile birleşen 1. bileşikteki S kütlesinin 2. bileşikteki S kütlesine oranı: 8 / 12 = 2/3 olur. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_vis_006",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "X ve Y elementleri arasında oluşan iki farklı bileşiğin içerdiği elementlerin kütleleri aşağıdaki grafikte verilmiştir.\nI. Bileşiğin formülü XY₄ olduğuna göre, II. bileşiğin formülü nedir?",
+    "gorsel": "img/kim_orb_p173_q8.jpg",
+    "siklar": [
+      "A) XY",
+      "B) XY₂",
+      "C) X₂Y",
+      "D) XY₃",
+      "E) X₃Y₄"
+    ],
+    "cevap": "E) X₃Y₄",
+    "aciklama": "Grafikten iki bileşiğin kütle değerlerini okuyalım:\n- I. bileşikte: 6 g X ile 2 g Y birleşmiştir.\n- II. bileşikte: 18 g X ile 2 g Y birleşmiştir.\nI. bileşiğin formülü XY₄ olduğundan, bu bileşikte 1 tane X atomu 6 g'a, 4 tane Y atomu ise 2 g'a karşılık gelir.\nII. bileşikte yine 2 g Y (yani 4 tane Y atomu) bulunurken X kütlesi 18 g'dır.\n6 g X = 1 atom X ise, 18 g X = 18 / 6 = 3 atom X'e karşılık gelir.\nDolayısıyla II. bileşiğin formülü X₃Y₄ olur. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_vis_007",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Şekildeki ağzı kapalı cam kapta hava ve birkaç tane çivi bulunmaktadır. Bir süre sonra, çivilerin paslandığı gözlenmiştir.\n\nBu olayda,\nI. Toplam kütle artmıştır.\nII. Gaz kütlesi azalmıştır.\nIII. Katı kütlesi değişmemiştir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p174_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Çivinin paslanması, demirin havadaki oksijen gazı (O₂) ile kimyasal tepkimeye girerek demir(III) oksit katısını oluşturması olayıdır.\n\n• I. Yanlış: Kaptaki olay ağzı kapalı bir kapta gerçekleştiği için Kütlenin Korunumu Kanunu gereğince sistemin toplam kütlesi değişmez (korunur).\n• II. Doğru: Havadaki O₂ gazı tepkimeye girip harcandığı için kaptaki gaz kütlesi azalır.\n• III. Yanlış: Katı haldeki demir, oksijenle birleşerek pas (katı) oluşturduğundan katı kütlesi artar.\n\nBu nedenle yalnızca II. yargı doğrudur."
+  },
+  {
+    "id": "kim_06_orb_vis_008",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "X ve Y elementleri arasında X₂Y₃ bileşiğinin oluşumuna ait elementlerin kütlelerinin zamanla değişimini gösteren grafik aşağıda verilmiştir.\n\nBuna göre,\nI. X elementinin tamamı tükenmiştir.\nII. 76 gram X₂Y₃ bileşiği oluşmuştur.\nIII. Elementlerin kütlece birleşme oranı m_X / m_Y = 7 / 12 'dir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p174_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Grafiğe göre başlangıçta X ve Y elementlerinden 48'er gram vardır.\n\n• Y'nin kütlesi 48 gramdan 0'a inmiştir; yani 48 g Y'nin tamamı tükenmiştir.\n• X'in kütlesi 48 gramdan 20 grama inmiştir; yani 48 - 20 = 28 g X harcanmış, 20 g X artmıştır. Dolayısıyla I. yargı yanlıştır.\n• Tepkimede harcanan kütleler toplamı oluşan bileşiğin kütlesini verir: 28 g X + 48 g Y = 76 g X₂Y₃ bileşiği oluşmuştur. II. yargı doğrudur.\n• Bileşikteki elementlerin kütlece birleşme oranı m_X / m_Y = 28 / 48 = 7 / 12 olur (4 ile sadeleştirildiğinde). III. yargı doğrudur.\n\nDoğru cevap II ve III'tür."
+  },
+  {
+    "id": "kim_06_orb_vis_009",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki grafikte X₂Y bileşiğinin oluşumu sırasında, Y'nin kütlesine karşılık X₂Y'nin kütlesindeki değişim görülmektedir.\n\nBuna göre, aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_orb_p174_q5.jpg",
+    "siklar": [
+      "A) 2 gram Y artmıştır.",
+      "B) 7 gram X tepkimeye girmiştir.",
+      "C) Bileşikteki kütlece birleşme oranı X / Y = 5 / 6 'dır.",
+      "D) Toplam kütle korunmuştur.",
+      "E) Daha fazla X₂Y elde edebilmek için kaba X eklenmelidir."
+    ],
+    "cevap": "C) Bileşikteki kütlece birleşme oranı X / Y = 5 / 6 'dır.",
+    "aciklama": "Grafik incelendiğinde eklenen Y kütlesi 4 grama ulaşana kadar X₂Y bileşiğinin kütlesinin 11 grama çıktığı, Y kütlesi 4 gramdan 6 grama çıkarıldığında ise bileşik kütlesinin 11 gramda sabit kaldığı görülür.\n\n• A) Doğru: 6 g Y konulmuş ancak 4 g'ı tepkimeye girdiği için 6 - 4 = 2 g Y artmıştır.\n• B) Doğru: Oluşan 11 g bileşiğin 4 g'ı Y olduğuna göre 11 - 4 = 7 g X tepkimeye girmiştir.\n• C) Yanlış: Bileşikteki kütlece birleşme oranı m_X / m_Y = 7 / 4 olmalıdır (5 / 6 değil).\n• D) Doğru: Tüm kimyasal tepkimelerde toplam kütle korunur.\n• E) Doğru: Ortamda artan Y bulunduğu, X ise tükendiği için daha fazla bileşik oluşturmak adına kaba X eklenmelidir."
+  },
+  {
+    "id": "kim_06_orb_vis_010",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Kapalı bir kaptaki KClO₃ katısı ısıtıldığında,\nKClO₃(k) → KCl(k) + 3/2 O₂(g)\ntepkimesi gerçekleşiyor.\n\nBu olayla ilgili çizilen grafiklerden hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p175_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Kapalı bir kapta gerçekleşen KClO₃(k) → KCl(k) + 3/2 O₂(g) ayrışma tepkimesini inceleyelim:\n\n• I. Grafik (Doğru): Kap kapalı olduğu için dışarıya madde çıkışı olmaz; Kütlenin Korunumu Kanunu gereği toplam kütle zamanla sabit kalır.\n• II. Grafik (Yanlış): Başlangıçtaki KClO₃ katısı parçalanırken O₂ gazı açığa çıktığı için katı kütlesi azalır; ancak ürünlerde KCl katısı oluştuğundan katı kütlesi sıfıra inmez, belirli bir değerde sabitlenir.\n• III. Grafik (Yanlış): Kimyasal tepkimelerde toplam atom sayısı ve türü her zaman korunur, yani atom sayısı zamanla artmaz, sabit kalır.\n\nBu nedenle yalnızca I. grafik doğrudur."
+  },
+  {
+    "id": "kim_06_orb_vis_011",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Azot ve oksijen elementlerinden oluşan iki farklı bileşikteki N ve O kütleleri tabloda verilmiştir.\n\nBuna göre tabloda yer alan m kaç gramdır?",
+    "gorsel": "img/kim_orb_p175_q10.jpg",
+    "siklar": [
+      "A) 0,4",
+      "B) 0,8",
+      "C) 1,6",
+      "D) 2,4",
+      "E) 3,2"
+    ],
+    "cevap": "B) 0,8",
+    "aciklama": "Katlı Oranlar Kanunu'na göre aynı elementlerden oluşan bileşiklerde bir elementin kütlesi sabit tutulduğunda diğer elementin kütleleri oranı, formüllerdeki atom sayıları oranına eşittir.\n\n• Birinci bileşik NO₂'de 2,8 g N ile 6,4 g O birleşmiştir. Azot miktarı yarıya (1,4 g'a) indirilirse NO₂ bileşiğinde 3,2 g O bulunur.\n• Eşit miktarda N içeren formüller karşılaştırıldığında NO₂ (yani N₂O₄) bileşiğinde 4 birim O varken, ikinci bileşik N₂O'da 1 birim O vardır.\n• Dolayısıyla 1,4 g N ile birleşen O kütlesi NO₂'de 3,2 g ise N₂O'da bunun 4'te 1'i kadar olur: m = 3,2 / 4 = 0,8 gramdır."
+  },
+  {
+    "id": "kim_06_orb_vis_012",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Aşağıda CaCl₂ ve Na₂SO₄ çözeltilerinin tepkimesiyle ilgili bir deney görseli verilmiştir.\n\nİlk olarak içinde Na₂SO₄ çözeltisi bulunan erlene içinde CaCl₂ çözeltisi bulunan deney tüpü dikkatlice yerleştiriliyor. Erlenin ağzı mantar tıpa ile kapatılarak tartılıyor. Ardından deney tüpündeki ve erlendeki çözeltiler karışacak şekilde erlen ters çevriliyor. Erlen içerisinde tepkime gerçekleşiyor ve CaSO₄ katısı çöküyor. Son olarak tekrar tartım yapılıyor.\n\nBu deneyi yapan araştırmacı,\nI. Kütlenin korunumu yasası\nII. Sabit oranlar yasası\nIII. Katlı oranlar yasası\nyukarıda verilen temel yasalardan hangilerini ispatlamıştır?",
+    "gorsel": "img/kim_orb_p175_q12.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Deneyde ağzı mantar tıpa ile kapatılmış kapalı bir kapta iki çözelti karıştırılarak kimyasal tepkime (çökelme) gerçekleştirilmiş ve tepkime öncesi ile tepkime sonrası toplam kütlenin terazide aynı değerde kaldığı ölçülmüştür.\n\n• I. Doğru: Tepkime öncesi ve sonrası toplam kütlenin değişmediğinin gösterilmesi doğrudan Kütlenin Korunumu Yasası'nı ispatlar.\n• II ve III. Yanlış: Deneyde bileşiklerdeki elementlerin kütlece birleşme oranları veya aynı elementlerin oluşturduğu farklı bileşikler karşılaştırılmadığı için Sabit Oranlar ve Katlı Oranlar yasaları ispatlanmamıştır.\n\nDoğru cevap Yalnız I'dir."
+  },
+  {
+    "id": "kim_06_orb_vis_013",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "X ve Y elementlerinin birleşmesi ile formülleri farklı XₘYₙ bileşikleri oluşmaktadır.\nYukarıda XₘYₙ bileşiklerinin kütlelerine karşılık, harcanan X miktarı grafikleri verilmiştir.\nBuna göre bu bileşiklerdeki Y elementlerinin kütle oranları arasındaki ilişki aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": "img/kim_orb_p176_q2.jpg",
+    "siklar": [
+      "A) I > II > III",
+      "B) I > III > II",
+      "C) II > III > I",
+      "D) II > I > III",
+      "E) III > II > I"
+    ],
+    "cevap": "C) II > III > I",
+    "aciklama": "Sabit Oranlar Kanunu'na göre her bileşikte elementlerin kütlece birleşme oranı sabittir. Grafiklerden her bileşikteki Y kütlesini (Bileşik kütlesi - X kütlesi) ve Y'nin bileşikteki kütle oranını bulalım:\n• I. Bileşik: 22 g bileşikte 14 g X varsa Y = 22 - 14 = 8 g'dır. Y'nin kütle oranı = 8/22 = 4/11 ≈ 0,36.\n• II. Bileşik: 54 g bileşikte 14 g X varsa Y = 54 - 14 = 40 g'dır. Y'nin kütle oranı = 40/54 = 20/27 ≈ 0,74.\n• III. Bileşik: 78 g bileşikte 28 g X varsa Y = 78 - 28 = 50 g'dır. Y'nin kütle oranı = 50/78 = 25/39 ≈ 0,64.\n(Aynı sonucu sabit X = 14 g için karşılaştırarak da görebiliriz: I'de 8 g Y, II'de 40 g Y, III'te 50/2 = 25 g Y vardır.)\nBuna göre Y elementinin kütle oranları arasındaki ilişki II > III > I olur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_vis_014",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Yarısına kadar sofra tuzu ile dolu bir tuzluk, aynı tuz ile tamamen dolduruluyor.\nBuna göre aşağıdaki niceliklerden hangisi değişmez?",
+    "gorsel": "img/kim_orb_p176_q4.jpg",
+    "siklar": [
+      "A) Tuzluktaki tuz kütlesi",
+      "B) Toplam iyon sayısı",
+      "C) Tuzluktaki sodyum miktarı",
+      "D) Tuzluktaki klor miktarı",
+      "E) Sofra tuzunu oluşturan elementlerin kütlece yüzdeleri"
+    ],
+    "cevap": "E) Sofra tuzunu oluşturan elementlerin kütlece yüzdeleri",
+    "aciklama": "Tuzluğa aynı sofra tuzu (NaCl) eklendiğinde tuzluktaki toplam tuz kütlesi, buna bağlı olarak toplam iyon sayısı (Na⁺ ve Cl⁻), sodyum miktarı ve klor miktarı artar. Ancak Sabit Oranlar Kanunu gereği bir saf maddenin (bileşiğin) miktarı ne kadar değişirse değişsin, o bileşiği oluşturan elementlerin kütlece birleşme oranı ve kütlece yüzdeleri değişmez. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_vis_015",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki grafikte X ve Y elementleri arasında oluşan bileşiklerde, Y'nin kütlesi ile bileşik kütlesi aralarındaki ilişki verilmiştir.\nBuna göre, I. bileşiğin formülü X₂Y₃ olduğuna göre II. bileşiğin formülü aşağıdakilerden hangisidir?",
+    "gorsel": "img/kim_orb_p176_q5.jpg",
+    "siklar": [
+      "A) XY",
+      "B) X₂Y",
+      "C) XY₂",
+      "D) X₂Y₅",
+      "E) X₃Y₂"
+    ],
+    "cevap": "C) XY₂",
+    "aciklama": "Grafikten her iki bileşikteki X ve Y kütlelerini bulalım (X kütlesi = Bileşik kütlesi - Y kütlesi):\n• I. Bileşik (X₂Y₃): Y = 4,8 g iken bileşik 15,8 g'dır. X = 15,8 - 4,8 = 11,0 g olur. Formül X₂Y₃ olduğuna göre 2 tane X → 11,0 g (1X = 5,5 g ile orantılı), 3 tane Y → 4,8 g (1Y = 1,6 g ile orantılı) olarak alınabilir.\n• II. Bileşik: Y = 3,2 g iken bileşik 8,7 g'dır. X = 8,7 - 3,2 = 5,5 g olur.\nII. bileşikteki atom sayıları oranı: X için 5,5 / 5,5 = 1, Y için 3,2 / 1,6 = 2 bulunur. Dolayısıyla II. bileşiğin formülü XY₂'dir. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_06_orb_vis_016",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki iki farklı deneyde X ve Y'nin başlangıç miktarları ile X ve Y'den tam verimle oluşan ürünlerin kütleleri verilmiştir.\nBuna göre,\nI. Her iki deneyde de X artmıştır.\nII. Deneyler sonucunda oluşan ürünlerin formülleri aynıdır.\nIII. I. deneyde oluşan ürün ile, II. deneyde oluşan üründeki X'ler arasındaki katlı oran 1/2'dir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p177_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Kütlenin Korunumu Kanunu'na göre harcanan madde kütlelerinin toplamı oluşan ürün kütlesine eşittir:\n• 1. Deney: Başlangıç toplamı = 40 + 8 = 48 g, ürün = 40 g ise 48 - 40 = 8 g madde artmıştır. Başlangıçta sadece 8 g Y olduğu ve bileşik oluşumu için Y harcanmak zorunda olduğu için Y tamamen tükenmiştir (8 g Y harcanır), artan madde X'tir (8 g X artar, 32 g X harcanır).\n• 2. Deney: Başlangıç toplamı = 150 + 16 = 166 g, ürün = 144 g ise 166 - 144 = 22 g madde artmıştır. Y başlangıçta 16 g olduğundan 22 g Y artamaz; dolayısıyla Y tamamen tükenmiştir (16 g Y harcanır), 22 g X artmıştır (128 g X harcanır).\nÖncülleri inceleyelim:\nI. Her iki deneyde de X artmıştır (1. deneyde 8 g, 2. deneyde 22 g). Doğru.\nII. 1. deneyde X/Y = 32/8 = 4, 2. deneyde X/Y = 128/16 = 8'dir. Kütlece birleşme oranları farklı olduğu için formüller aynı değildir. Yanlış.\nIII. Y miktarını 16 g'da eşitlersek I. üründe 32 × 2 = 64 g X, II. üründe 128 g X bulunur. X'ler arasındaki katlı oran = 64/128 = 1/2'dir. Doğru.\nCevap I ve III (C şıkkı) olur."
+  },
+  {
+    "id": "kim_06_orb_vis_017",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "6. Kimyanın Temel Kanunları ve Mol",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki grafikte X ve Y den oluşan iki farklı bileşikte elementlerin kütleleri hakkında bilgiler verilmiştir.\nI. Bileşiğin formülü XY olduğuna göre XaYb bileşiğinin formülü aşağıdakilerden hangisidir?",
+    "gorsel": "img/kim_orb_p177_q9.jpg",
+    "siklar": [
+      "A) X₂Y",
+      "B) XY₂",
+      "C) X₃Y",
+      "D) X₂Y₃",
+      "E) XY₃"
+    ],
+    "cevap": "D) X₂Y₃",
+    "aciklama": "Sütun grafiğinden her iki bileşikteki X ve Y kütlelerini okuyalım (Y kütlesi = Bileşik kütlesi - X kütlesi):\n• I. Bileşik (XY): X kütlesi = 56 g, bileşik kütlesi = 72 g ise Y kütlesi = 72 - 56 = 16 g'dır. Formülü XY olduğundan 1 birim X → 56 g, 1 birim Y → 16 g ile orantılıdır.\n• II. Bileşik (XaYb): X kütlesi = 112 g, bileşik kütlesi = 160 g ise Y kütlesi = 160 - 112 = 48 g'dır.\nAtom sayıları oranı: a = 112 / 56 = 2, b = 48 / 16 = 3 bulunur.\nDolayısıyla II. bileşiğin formülü X₂Y₃'tür. Doğru cevap D şıkkıdır."
   }
 ]

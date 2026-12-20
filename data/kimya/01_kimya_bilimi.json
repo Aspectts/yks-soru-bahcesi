@@ -2140,5 +2140,549 @@
     ],
     "cevap": "A) Yalnız I",
     "aciklama": "Verilen özellikleri tek tek yorumlayalım:\n• X: Sabit basınçta belirli bir kaynama noktası olan sıvılar saf maddedir. Ancak X bir element (örneğin oda koşullarında sıvı olan cıva veya brom) ya da bir bileşik (örneğin su) olabilir. Bu yüzden X'in saf madde olduğu kesin, fakat element veya bileşik olduğu kesin değildir (III kesin değil).\n• Y: Aynı cins atomlardan oluşan saf madde kesinlikle elementtir (II yanlış).\n• Z: Aynı cins moleküllerden oluşması saf madde olduğunu, moleküllerinin farklı cins atomlar içermesi ise kesinlikle bileşik olduğunu gösterir.\nSonuç olarak yalnızca I. yargı kesinlikle doğrudur."
+  },
+  {
+    "id": "kim_01_orb_vis_001",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki elementler için verilen sembollerden kaç tanesi doğrudur?",
+    "gorsel": "img/kim_orb_p18_q1.jpg",
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "Elementler uluslararası alanda genellikle Latince veya İngilizce adlarının ilk bir ya da iki harfiyle sembolize edilir; ilk harf daima büyük, varsa ikinci harf küçük yazılır. Tablodaki elementlerin doğru sembolleri şöyledir:\n• Berilyum → Be (Doğru)\n• Bor → B (Doğru)\n• Fosfor → P olmalıdır; F sembolü Flor elementine aittir (Yanlış)\n• Potasyum → K olmalıdır; P sembolü Fosfor elementine aittir (Yanlış)\n• Kalsiyum → Ca olmalıdır; K sembolü Potasyum elementine aittir (Yanlış)\nBuna göre verilen sembollerden yalnızca 2 tanesi (Berilyum ve Bor) doğrudur."
+  },
+  {
+    "id": "kim_01_orb_vis_002",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Ece sabah okula gitmek üzere saat 06:00'da kalkıyor.\nBuna göre Ece uyandığında, duvarında asılı bulunan element saatinin akrep ve yelkovanı hangi elementleri göstermektedir? (Akrep - Yelkovan)",
+    "gorsel": "img/kim_orb_p19_q9.jpg",
+    "siklar": [
+      "A) Helyum - Sodyum",
+      "B) Sodyum - Helyum",
+      "C) Karbon - Neon",
+      "D) Neon - Azot",
+      "E) Karbon - Magnezyum"
+    ],
+    "cevap": "E) Karbon - Magnezyum",
+    "aciklama": "Bir analog saatte akrep (kısa kol) saati, yelkovan (uzun kol) ise dakikayı gösterir. Saat tam 06:00 olduğunda akrep 6'yı, yelkovan ise 12'yi gösterir.\nGörseldeki element saatine baktığımızda:\n• 6 numaranın yerinde C sembolü vardır; C, Karbon elementinin sembolüdür.\n• 12 numaranın yerinde Mg sembolü vardır; Mg, Magnezyum elementinin sembolüdür.\nDolayısıyla saat 06:00'da akrep Karbon'u, yelkovan Magnezyum'u gösterir."
+  },
+  {
+    "id": "kim_01_orb_vis_003",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Yukarıda bazı bileşiklerin yaygın adları ve formülleri verilmiştir.\nBu yaygın adlar ve formüller eşleştirildiğinde hangi bileşik dışarıda kalır?",
+    "gorsel": "img/kim_orb_p19_q12.jpg",
+    "siklar": [
+      "A) Sud kostik",
+      "B) Yemek tuzu",
+      "C) Yemek sodası",
+      "D) Kezzap",
+      "E) Amonyak"
+    ],
+    "cevap": "D) Kezzap",
+    "aciklama": "Yaygın adları verilen bileşiklerin kimyasal formülleri şu şekildedir:\n• Sud kostik (sodyum hidroksit) → NaOH (tabloda var)\n• Yemek tuzu (sodyum klorür) → NaCl (tabloda var)\n• Yemek sodası (sodyum bikarbonat) → NaHCO₃ (tabloda var)\n• Amonyak → NH₃ (tabloda var)\n• Kezzap (nitrik asit) → HNO₃\nFormül sütununda HNO₃ bulunmadığı için Kezzap dışarıda kalır."
+  },
+  {
+    "id": "kim_01_orb_vis_004",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Yanda verilen güvenlik işareti ile ilgili,\nI. Yanıcı kimyasal madde sembolüdür.\nII. Madde alevden uzak tutulmalıdır.\nIII. Madde alev aldığında kolayca söndürülebilir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p20_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Verilen güvenlik piktogramı, alev simgesi içerdiği için 'yanıcı madde' uyarı işaretidir (I. yargı doğrudur). Yanıcı maddeler ısı, kıvılcım ve açık alevden uzak tutulmalıdır (II. yargı doğrudur). Bu tür maddeler tutuştuğunda hızlı ve şiddetli yanar, söndürülmesi kolay değildir; hatta bazıları su ile söndürülemez (III. yargı yanlıştır). Bu nedenle doğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_01_orb_vis_005",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Kimyasal maddelerin insan sağlığına ve çevreye zararlı etkilerine dikkat çekmek için güvenlik amaçlı temel uyarı işaretleri kullanılır.\nBuna göre;\nşeklinde gösterilen uyarı işaretinin anlamı aşağıdakilerden hangisidir?",
+    "gorsel": "img/kim_orb_p20_q4.jpg",
+    "siklar": [
+      "A) Yanıcı madde",
+      "B) Aşındırıcı (korozif) madde",
+      "C) Radyoaktif madde",
+      "D) Patlayıcı madde",
+      "E) Zehirli madde"
+    ],
+    "cevap": "B) Aşındırıcı (korozif) madde",
+    "aciklama": "Görselde iki deney tüpünden damlayan sıvının hem yüzeyleri hem de insan elini aşındırdığı gösterilmektedir. Bu piktogram, temas ettiği yüzeyleri ve canlı dokuları tahrip eden 'aşındırıcı (korozif) madde' uyarı işaretidir. Kuvvetli asitler ve bazlar bu sembolle gösterilir."
+  },
+  {
+    "id": "kim_01_orb_vis_006",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Metanol hem zehirli hem de yanıcı bir kimyasal maddedir.\nİçerisinde metanol bulunan bir şişe üzerinde,\nyukarıdaki güvenlik sembollerinden hangileri bulunmalıdır?",
+    "gorsel": "img/kim_orb_p20_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Verilen piktogramların anlamları şunlardır:\nI. Kurukafa ve çapraz kemikler: Zehirli (toksik) madde.\nII. Alev sembolü: Yanıcı madde.\nIII. Daire üzerinde alev sembolü: Yakıcı (oksitleyici) madde.\nMetanol hem zehirli hem de yanıcı bir madde olduğu için şişe üzerinde I ve II numaralı güvenlik sembolleri bulunmalıdır."
+  },
+  {
+    "id": "kim_01_orb_vis_007",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Yukarıda verilen güvenlik işaretlerinin bulunduğu şişedeki kimyasallardan hangilerini kullanırken uygun bir maske takmak gerekir?",
+    "gorsel": "img/kim_orb_p21_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Güvenlik işaretlerini inceleyelim:\nI. Ciddi sağlık tehlikesi (kanserojen, mutajen veya solunum yolu hassaslaştırıcı): Solunduğunda ağır sağlık sorunlarına yol açtığı için uygun maske takılmalıdır.\nII. Zehirli (toksik) madde: Buharının solunması zehirlenmeye neden olabileceğinden uygun maske takılmalıdır.\nIII. Patlayıcı madde: Darbe, sürtünme ve ısı etkisinde patlama riski taşır; doğrudan solunum maskesi gerektiren bir uyarı değildir.\nBu nedenle I ve II numaralı maddeler kullanılırken uygun maske takmak gerekir."
+  },
+  {
+    "id": "kim_01_orb_vis_008",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki güvenlik işaretlerinden hangilerinin etkisi doğru verilmiştir?",
+    "gorsel": "img/kim_orb_p21_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Tablodaki piktogramları inceleyelim:\nI. Ünlem (!) işareti, tahriş edici veya zararlı madde anlamına gelir; 'çevre kirliliği' (çevreye zararlı) sembolü ise ölü balık ve kurumuş ağaç şeklindedir. Dolayısıyla I yanlıştır.\nII. Alev sembolü 'yanıcı' maddeyi ifade eder; doğrudur.\nIII. İnsan silüeti üzerinde yıldız bulunan sembol ciddi sağlık tehlikesini (kanserojen madde vb.) ifade eder; doğrudur.\nSonuç olarak II ve III doğru verilmiştir."
+  },
+  {
+    "id": "kim_01_orb_vis_009",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Yukarıda verilen güvenlik işaretlerinin temsil ettiği maddelerden hangileri insan sağlığına zararlıdır?",
+    "gorsel": "img/kim_orb_p21_q9.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Verilen piktogramların tümü insan sağlığı açısından zarar oluşturur:\nI. Tahriş edici/zararlı madde: Cilt, göz ve solunum yollarında tahrişe neden olarak doğrudan insan sağlığına zarar verir.\nII. Çevreye zararlı madde: Su, toprak ve havaya karışarak ekotoksik etki yapar ve çevre ile besin zinciri yoluyla insan sağlığını da olumsuz etkiler.\nIII. Radyoaktif madde: Yaydığı iyonlaştırıcı ışınlar canlı hücrelerde kalıcı hasara ve kansere yol açar.\nBu nedenle I, II ve III insan sağlığına zararlıdır."
+  },
+  {
+    "id": "kim_01_orb_vis_010",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Yandaki şekilde asit-baz titrasyonu için kullanılan bir deney seti görülmektedir.\nBu deney setinde kullanılan cam malzemeler aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": "img/kim_orb_p22_q2.jpg",
+    "siklar": [
+      "A) 1: Büret, 2: Erlen",
+      "B) 1: Erlen, 2: Mezür",
+      "C) 1: Büret, 2: Beher",
+      "D) 1: Erlen, 2: Büret",
+      "E) 1: Mezür, 2: Erlen"
+    ],
+    "cevap": "A) 1: Büret, 2: Erlen",
+    "aciklama": "Titrasyon düzeneklerinde damla damla sıvı eklemek ve harcanan hacmi hassas ölçmek için musluklu ve dereceli cam boru kullanılır; bu 1 numaralı malzeme bürettir. Altına yerleştirilen, konik biçimi sayesinde karıştırma sırasında sıvının sıçramasını önleyen 2 numaralı kap ise erlenmayerdir (erlen). Bu nedenle 1: Büret, 2: Erlen olur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "kim_01_orb_vis_011",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Laboratuvarda sıvı çözeltileri hazırlamak için kullanılan, yanda şekli verilen cam malzemenin adı aşağıdakilerden hangisidir?",
+    "gorsel": "img/kim_orb_p22_q3.jpg",
+    "siklar": [
+      "A) Erlen",
+      "B) Beher",
+      "C) Balon joje",
+      "D) Büret",
+      "E) Pipet"
+    ],
+    "cevap": "C) Balon joje",
+    "aciklama": "Şekilde ince uzun boyunlu, boyun kısmında tek bir hacim çizgisi bulunan ve alt kısmı küresel yapıda olan cam kap görülmektedir. Laboratuvarda belirli derişimde ve hassas hacimde sıvı çözeltiler hazırlamak için kullanılan bu malzemenin adı balon jojedir. Erlen konik, beher silindirik kaplardır; büret musluklu ince boru, pipet ise az miktarda sıvı aktarmaya yarayan ince cam borudur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_01_orb_vis_012",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki laboratuvar araç gereçlerinin adları aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": "img/kim_orb_p22_q4.jpg",
+    "siklar": [
+      "A) I: Mezür, II: Beher, III: Erlen",
+      "B) I: Mezür, II: Erlen, III: Beher",
+      "C) I: Beher, II: Erlen, III: Mezür",
+      "D) I: Erlen, II: Beher, III: Mezür",
+      "E) I: Erlen, II: Mezür, III: Beher"
+    ],
+    "cevap": "B) I: Mezür, II: Erlen, III: Beher",
+    "aciklama": "Görsellerdeki cam malzemeleri şekil ve görevlerine göre tanıyalım: I numaralı malzeme, üzerinde hacim çizgileri bulunan ince uzun silindirik yapıdaki mezürdür (dereceli silindir) ve sıvı hacimlerini ölçmede kullanılır. II numaralı malzeme, tabanı geniş olup ağzına doğru daralan konik şekilli erlenden (erlenmayer) oluşur ve özellikle titrasyon ile çözelti karıştırmada kullanılır. III numaralı malzeme ise geniş ağızlı silindirik beherdir (beherglas). Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "kim_01_orb_vis_013",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Nevzat öğretmen laboratuarda, yukarıda görülen üç farklı işlemi yapmaktadır.\n1. işlem: Süzme işlemi yaparak katı–sıvı heterojen karışımı birbirinden ayırmaktadır.\n2. işlem: Yoğunluk farkından yararlanarak iki farklı sıvıyı birbirinden ayırmaktadır.\n3. işlem: Çözelti hazırlamak için sıvı bir maddeyi cam malzemeye boşaltmaktadır.\nNevzat öğretmen bu işlemleri yaparken aşağıdaki laboratuvar malzemelerinden hangisini kullanmamıştır?",
+    "gorsel": "img/kim_orb_p23_q8.jpg",
+    "siklar": [
+      "A) Huni",
+      "B) Beherglas",
+      "C) Ayırma Hunisi",
+      "D) Büret",
+      "E) Erlenmayer"
+    ],
+    "cevap": "D) Büret",
+    "aciklama": "Görsellerdeki malzemeleri tek tek inceleyelim: 1. işlemde üstteki beherglastaki (B) katı-sıvı karışım, süzgeç kâğıdı yerleştirilmiş huni (A) üzerinden alttaki erlenmayere (E) süzülmektedir. 2. işlemde yoğunluk farkıyla sıvıları ayırmak için M musluklu ayırma hunisi (C) kullanılmaktadır. 3. işlemde ise damlalık yardımıyla sıvı aktarılmaktadır. Bu işlemlerin hiçbirinde titrasyonlarda kullanılan dereceli ve musluklu uzun cam boru olan büret yer almamaktadır. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_01_orb_vis_014",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Şekildeki görselde verilen a, b ve c maddeleri ile ilgili tabloda bazı özelliklerin karşılaştırması yapılmıştır.\nBu özelliklerden kaç tanesi yanlış işaretlenmiştir?\n(✓: doğru, ×: yanlış)",
+    "gorsel": "img/kim_orb_p28_q5.jpg",
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "Görseldeki modeller incelendiğinde; a farklı türde atomlar içerdiği için bir bileşik molekülü (örneğin H₂O), b aynı türde üç atomun birleşmesiyle oluştuğu için moleküler yapılı bir element (örneğin O₃), c ise tek atomdan oluştuğu için atomik yapılı bir elementtir (örneğin He veya Fe). Tablodaki satırları tek tek kontrol edelim:\n1. \"Tek cins atom içerir\": a farklı tür atom içerdiğinden ×, b ve c tek cins atom içerdiğinden ✓ işareti doğrudur.\n2. \"Saf maddedir\": Hem elementler hem de bileşikler saf (arı) maddelerdir. Bu nedenle a (bileşik) ve b (element) için × konulması yanlıştır (2 hata); c için ✓ doğrudur.\n3. \"Formülle gösterilir\": Bileşikler (a) ve çok atomlu/moleküler elementler (b) formülle gösterildiği için ✓ doğrudur; atomik elementler (c) ise sembolle gösterildiğinden × doğrudur.\nSonuç olarak tabloda toplam 2 özellik yanlış işaretlenmiştir."
+  },
+  {
+    "id": "kim_01_orb_vis_015",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Aynı koşullarda bulunan yukarıdaki saf bakır örnekleri ile ilgili,\nI. Kütle\nII. Özkütle\nIII. İçerdikleri atom türü\nözelliklerinden hangileri kesinlikle aynıdır?",
+    "gorsel": "img/kim_orb_p29_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Görseldeki bakır tel, bakır levha ve bakır bilye aynı koşullarda bulunan saf bakır (Cu) örnekleridir.\n- I. Kütle: Madde miktarına bağlı ortak bir özelliktir; farklı şekil ve miktarlardaki bu örneklerin kütleleri aynı olmak zorunda değildir.\n- II. Özkütle: Saf maddeler için aynı sıcaklık ve basınç altında ayırt edici bir özelliktir; üçü de aynı koşullardaki saf bakır olduğundan özkütleleri kesinlikle aynıdır.\n- III. İçerdikleri atom türü: Üç örnek de saf bakır elementi olduğu için tamamı yalnızca bakır (Cu) atomlarından oluşur; atom türleri kesinlikle aynıdır.\nBu nedenle II ve III kesinlikle aynıdır."
+  },
+  {
+    "id": "kim_01_orb_vis_016",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Ambalajının üstünde yandaki sembol olan bir kimyasal madde için;\nI. Doğaya bırakıldığında zararlı etkileri yıllarca sürer.\nII. Bu maddenin atıkları dikkatlice lavaboya dökülmelidir.\nIII. Başka kimyasal maddelerle aynı atık kabında toplanmalıdır.\nifadelerinden hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p29_q10.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Yandaki sembol (ölü balık ve kurumuş ağaç), \"çevreye zararlı (ekotoksik)\" madde güvenlik uyarı işaretidir.\n- I. Bu tür maddeler toprağa veya suya karıştığında canlılara zarar verir ve zararlı etkileri yıllarca sürebilir (Doğru).\n- II. Çevreye zararlı kimyasal atıklar kesinlikle lavaboya dökülmemelidir; kanalizasyon yoluyla su kaynaklarını kirletir (Yanlış).\n- III. Farklı kimyasal maddeler birbiriyle tehlikeli tepkimeler verebileceğinden rastgele aynı atık kabında toplanmamalı, türlerine göre ayrı atık kaplarında biriktirilmelidir (Yanlış).\nBu nedenle yalnızca I doğrudur."
+  },
+  {
+    "id": "kim_01_orb_vis_017",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Aristo elementleri ikişer ikişer karşılıklı olarak birbirinin zıttı olan dört özellikle ilişkilendirmiştir.\n\nAristo'nun bu sınıflandırmasındaki ıslaklık kavramı günümüzde kullanılan akışkanlık, sıcaklık kavramı düzensizlik olarak kabul edilirse aşağıdakilerden hangisi yanlış olur?",
+    "gorsel": "img/kim_orb_p30_q1.jpg",
+    "siklar": [
+      "A) Kuru özelliği akışkan olmayan, soğuk özelliği ise düzenli hali ifade eder.",
+      "B) Toprak akışkan olmayan düzenli haldedir.",
+      "C) Su ve ateş akışkan özellik gösterir.",
+      "D) Su, düzenli ve akışkan haldedir.",
+      "E) Hava düzensiz ve akışkan haldedir."
+    ],
+    "cevap": "C) Su ve ateş akışkan özellik gösterir.",
+    "aciklama": "Aristo'ya göre dört temel element (Hava, Su, Toprak, Ateş) ikişer özellikle eşleştirilir: Hava (Sıcak, Islak), Su (Islak, Soğuk), Toprak (Soğuk, Kuru), Ateş (Sıcak, Kuru). Soruda 'ıslak' kavramı akışkanlık olarak tanımlandığından zıttı olan 'kuru' akışkan olmayanı; 'sıcak' kavramı düzensizlik olarak tanımlandığından zıttı olan 'soğuk' düzenli hali ifade eder. Buna göre Su ıslak olduğu için akışkandır, ancak Ateş kuru (akışkan olmayan) özelliktedir. Bu nedenle C seçeneği yanlıştır."
+  },
+  {
+    "id": "kim_01_orb_vis_018",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Yukarıda verilen damıtma (destilasyon) düzeneğinde aşağıdaki laboratuar malzemelerinden hangisi yoktur?",
+    "gorsel": "img/kim_orb_p30_q5.jpg",
+    "siklar": [
+      "A) İspirto Ocağı",
+      "B) Erlenmayer",
+      "C) Cam balon",
+      "D) Termometre",
+      "E) Ayırma hunisi"
+    ],
+    "cevap": "E) Ayırma hunisi",
+    "aciklama": "Şekildeki basit damıtma (destilasyon) düzeneği incelendiğinde; sol altta ısıtma için ispirto ocağı, üzerinde kaynatılan karışımın konulduğu cam balon, buhar sıcaklığını ölçmek için termometre ve sağ altta yoğunlaşan sıvının toplandığı erlenmayer yer almaktadır. Birbiriyle karışmayan sıvıları ayırmak için kullanılan ayırma hunisi ise bu düzenekte bulunmamaktadır."
+  },
+  {
+    "id": "kim_01_orb_vis_019",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "Şekildeki görselde bazı element ve bileşiklerin modelleri verilmiştir. Modellerdeki her bir küre bir element atomunu temsil etmektedir.\n\nBuna göre aşağıdaki maddelerden hangisi bu modellerden biri ile gösterilemez?",
+    "gorsel": "img/kim_orb_p31_q7.jpg",
+    "siklar": [
+      "A) O₃",
+      "B) He",
+      "C) HCl",
+      "D) N₂",
+      "E) C₂H₄"
+    ],
+    "cevap": "D) N₂",
+    "aciklama": "Görseldeki dört kutu incelendiğinde: Sol üst kutuda tekli yeşil küreler tek atomlu elementi (He), sağ üst kutuda farklı renkli ikişer küreden oluşan yapılar iki farklı atomlu bileşiği (HCl), sol alt kutuda aynı renkli üçer küreden oluşan yapılar üç atomlu elementi (O₃), sağ alt kutuda 2 kırmızı ve 4 mavi küreden oluşan yapılar ise 6 atomlu bileşiği (C₂H₄) temsil eder. N₂ ise aynı cins 2 atomdan (aynı renkli 2 küreden) oluşan diatomik bir elementtir ve verilen modeller arasında böyle bir gösterim yoktur."
+  },
+  {
+    "id": "kim_01_orb_vis_020",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Orta",
+    "soru": "İçinde bulunduğu tüpün üzerinde yukarıdaki güvenlik işaretleri olan gaz aşağıdakilerden hangisi olabilir?",
+    "gorsel": "img/kim_orb_p31_q9.jpg",
+    "siklar": [
+      "A) O₂",
+      "B) H₂",
+      "C) CO₂",
+      "D) He",
+      "E) HCN"
+    ],
+    "cevap": "B) H₂",
+    "aciklama": "Görselde verilen piktogramlar sırasıyla 'Yanıcı madde' ve 'Patlayıcı madde' uyarı işaretleridir. Seçenekler incelendiğinde: O₂ yakıcıdır (yanıcı değildir), CO₂ yanmaz ve söndürücüdür, He soygaz olduğu için tepkimeye girmez, HCN ise öncelikli olarak çok zehirli (toksik) bir maddedir. Hidrojen gazı (H₂) ise hem yanıcı hem de hava ile karıştığında patlayıcı özelliğe sahip bir gazdır."
+  },
+  {
+    "id": "kim_01_ayd_vis_001",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Verilen tehlike ve uyarı işareti;\nI. NH₃\nII. HCN\nIII. NaCl\nmaddelerinden hangilerinin şişesi üzerinde bulunmalıdır?",
+    "gorsel": "img/kim_ayd_p19_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Sarı zemin üzerindeki kuru kafa ve çapraz kemik işareti \"toksik (zehirli) madde\" anlamına gelir ve solunduğunda, yutulduğunda ya da deriden emildiğinde zehirlenmeye yol açan maddelerin şişelerinde bulunur.\nI. NH₃ (amonyak): Zehirli ve tahriş edici bir gazdır; bu nedenle şişesinde toksik/zehirli madde işareti yer alır.\nII. HCN (hidrojen siyanür): Çok güçlü bir zehirdir; şişesinde bu işaret bulunmalıdır.\nIII. NaCl (sodyum klorür / yemek tuzu): Zehirli bir madde değildir; bu işaret bulunmaz.\nDolayısıyla doğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_01_ayd_vis_002",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Hidroklorik asit çözeltisinin şişesinin üzerine tehlike ve uyarı işaretlerini yapıştırmaya çalışan bir öğrenci yukarıdaki sembollerden hangilerini kullanmaz?",
+    "gorsel": "img/kim_ayd_p19_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Verilen uyarı işaretlerinin anlamları sırasıyla şöyledir:\nI. Çevreye zararlı (ekotoksik) madde: Toprağa ve sucul canlılara zarar veren maddelerde kullanılır.\nII. Yanıcı madde: Kolay tutuşabilen ve alev alabilen maddelerde kullanılır.\nIII. Aşındırıcı (korozif) madde: Canlı dokuları, metalleri ve yüzeyleri aşındıran maddelerde kullanılır.\n\nHidroklorik asit (HCl, tuz ruhu) kuvvetli bir asit olduğu için aşındırıcı (III) ve çevreye zararlı (I) özellik taşır, ancak yanıcı değildir. Bu nedenle öğrenci II numaralı yanıcı madde sembolünü kullanmaz."
+  },
+  {
+    "id": "kim_01_ayd_vis_003",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Yukarıda verilen semboller laboratuvarda çalışırken alınması gereken güvenlik önlemlerine ilişkindir.\nBuna göre, aşağıdakilerden hangisi verilen piktogramların anlamı değildir?",
+    "gorsel": "img/kim_ayd_p19_q6.jpg",
+    "siklar": [
+      "A) Kesici - delici gereç uyarısı",
+      "B) Yüz ve gözün zarar görebileceği uyarısı",
+      "C) Yapılacak işlemde ısıtıcı ya da sıcak bir yüzeyin olduğu uyarısı",
+      "D) Cam malzemenin kırılmamasına özen gösterme",
+      "E) Yangın çıkmaması için dikkatli olunması uyarısı"
+    ],
+    "cevap": "E) Yangın çıkmaması için dikkatli olunması uyarısı",
+    "aciklama": "Verilen piktogramlar soldan sağa doğru incelendiğinde:\n1. Kuru kafa işaretli şişe: Zehirli kimyasal madde uyarısı\n2. Neşter/bistüri: Kesici - delici gereç uyarısı (A)\n3. Erlenmayer ve balon: Cam malzemenin kırılmamasına özen gösterme (D)\n4. El üzerinde dalgalı çizgiler: Yapılacak işlemde ısıtıcı ya da sıcak bir yüzeyin olduğu uyarısı (C)\n5. Göz simgesi: Yüz ve gözün zarar görebileceği uyarısı (B)\n\nGörseller arasında yangın veya alevle ilgili bir sembol bulunmadığından E seçeneği verilen piktogramların anlamı değildir."
+  },
+  {
+    "id": "kim_01_ayd_vis_004",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Kimyasal maddelerin zararlarının kolay bir şekilde algılanabilmesi için uluslararası tehlike uyarı işaretleri kullanılır.\nBuna göre, yukarıdaki sembolün anlamı aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": "img/kim_ayd_p20_q7.jpg",
+    "siklar": [
+      "A) Toksik maddeler",
+      "B) Yanıcı maddeler",
+      "C) Tahriş edici maddeler",
+      "D) Çevreye zararlı kimyasal madde",
+      "E) Yakıcı kimyasal madde"
+    ],
+    "cevap": "C) Tahriş edici maddeler",
+    "aciklama": "Sarı zemin üzerinde ünlem (!) işareti bulunan sembol, temas edildiğinde ciltte, gözde veya solunum yollarında tahrişe ve alerjik reaksiyonlara yol açabilen \"tahriş edici maddeler\" anlamına gelir. Toksik maddeler kuru kafa, yanıcı maddeler alev, yakıcı maddeler üzerinde alev bulunan daire, çevreye zararlı maddeler ise kuru ağaç ve ölü balık sembolü ile gösterilir."
+  },
+  {
+    "id": "kim_01_ayd_vis_005",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Yanda güvenlik işaretlerinden biri verilmiştir.\nBu güvenlik işareti ile ilgili;\nI. Görüldüğü yerlere yaklaşılmamalıdır.\nII. Hastanelerin görüntüleme birimlerinde bulunur.\nIII. Çok ısı açığa çıktığı anlamına gelir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_ayd_p20_q10.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Görseldeki üçgen sembol \"radyoaktif madde / radyasyon tehlikesi\" uyarı işaretidir.\nI. Radyasyon canlı hücrelere zarar verip kalıcı sağlık sorunlarına yol açabileceğinden bu işaretin görüldüğü alanlara yaklaşılmamalıdır (Doğru).\nII. Röntgen, tomografi gibi görüntüleme cihazlarının bulunduğu hastanelerin radyoloji/görüntüleme birimlerinde kullanılır (Doğru).\nIII. Bu işaret çok ısı açığa çıktığını değil, radyasyon tehlikesi bulunduğunu gösterir (Yanlış).\nBu nedenle doğru cevap I ve II'dir."
+  },
+  {
+    "id": "kim_01_ayd_vis_006",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Müjde, laboratuvarda çalışırken fenol maddesinin katısı ile temas etmiştir. Ayrıca fenol buharını solumuştur.\n\nFenol şişesinin üzerinde sembollerini gören Müjde;\nI. Ellerini bol su ile yıkamalı\nII. Laboratuvarı havalandırmalı ve ortamdan uzaklaşmalı\nIII. Toksikoloji birimi bulunan en yakın hastaneye gidip durumunu anlatmalı\n\nyukarıdakilerden hangilerini yapmalıdır?",
+    "gorsel": "img/kim_ayd_p21_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Fenol şişesinin üzerindeki iki güvenlik işareti şunlardır:\n1) Ünlem (!) işareti: Tahriş edici (zararlı) madde uyarısıdır. Cilt ile temas edildiğinde temas eden bölge bol su ile yıkanmalıdır (I. öncül doğru).\n2) Kurukafa ve çapraz kemik işareti: Zehirli (toksik) madde uyarısıdır. Zehirli madde buharı solunduğunda laboratuvar havalandırılmalı, ortamdan uzaklaşılmalı (II. öncül doğru) ve zehirlenme şüphesiyle toksikoloji birimi bulunan en yakın hastaneye gidilmelidir (III. öncül doğru).\n\nDolayısıyla üç önlem de uygulanmalıdır. Doğru cevap E'dir."
+  },
+  {
+    "id": "kim_01_ayd_vis_007",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Triklorofenon; deri ile temas ettiğinde şişme, soyulma ve sivilce oluşumuna neden olur. Ayrıca çok az miktarda bile alındığında dolaşım sisteminde sıkıntılar çıkarabilir.\n\nBuna göre, triklorofenon şişelerinin üzerinde güvenlik işaretlerinden (piktogram) hangileri bulunmalıdır?",
+    "gorsel": "img/kim_ayd_p21_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "Soruda verilen bilgilere göre güvenlik işaretlerini eşleştirelim:\n- Deri ile temasta şişme, soyulma ve sivilce oluşumuna yol açması maddenin tahriş edici olduğunu gösterir. Bu nedenle I numaralı ünlem (!) işareti (tahriş edici madde) bulunmalıdır.\n- Çok az miktarda bile alındığında dolaşım sisteminde sıkıntılar çıkarması maddenin zehirli (toksik) olduğunu gösterir. Bu nedenle III numaralı kurukafa ve çapraz kemik işareti (zehirli madde) bulunmalıdır.\n- II numaralı işaret radyoaktif madde uyarısıdır; soruda radyasyonla ilgili bir özellik belirtilmemiştir.\n\nBu nedenle şişelerin üzerinde I ve III numaralı işaretler bulunmalıdır. Doğru cevap E'dir."
+  },
+  {
+    "id": "kim_01_ayd_vis_008",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Market ve bakkallarda satılan lavabo sabunlarının üzerinde güvenlik işaretlerinden hangileri bulunmaz?",
+    "gorsel": "img/kim_ayd_p22_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Verilen güvenlik işaretlerinin anlamları:\n- I: Zehirli (toksik) madde (kurukafa ve çapraz kemikler)\n- II: Aşındırıcı (korozif) madde (el ve yüzey üzerine damlayan sıvı)\n- III: Yakıcı (oksitleyici) madde (daire üzerinde alev)\n\nGünlük hayatta market ve bakkallarda satılan temizlik/lavabo sabunlarında zehirli (I) ve yakıcı/oksitleyici (III) madde uyarı işaretleri bulunmaz; bu ürünler bazik/tahriş edici karakter gösterebildiğinden II numaralı işaret bulunabilir. Dolayısıyla bulunmayan işaretler I ve III'tür. Doğru cevap D'dir."
+  },
+  {
+    "id": "kim_01_ayd_vis_009",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Şişesinin üzerinde yandaki sembol bulunan bir madde için;\nI. Aşındırıcıdır.\nII. Cilde ve göze temas etmemelidir.\nIII. Metal kaplar içinde saklanır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_ayd_p22_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Görseldeki sembol, el ve bir yüzey üzerine damlayan sıvının aşındırma etkisini gösteren \"aşındırıcı (korozif) madde\" işaretidir.\n- I. Bu işaret maddenin aşındırıcı olduğunu gösterir (doğru).\n- II. Canlı dokulara zarar verdiği için cilde ve göze temas etmemelidir (doğru).\n- III. Korozif maddeler metalleri de aşındırdığı için metal kaplar içinde saklanmaz; cam veya uygun plastik kaplarda saklanır (yanlış).\n\nBu nedenle I ve II numaralı yargılar doğrudur. Doğru cevap D'dir."
+  },
+  {
+    "id": "kim_01_ayd_vis_010",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Yukarıdaki sembollerden hangileri kimyasal bir maddenin şişesinin üzerinde bulunabilir?",
+    "gorsel": "img/kim_ayd_p22_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Verilen üç sembol de kimyasal maddelerin şişelerinde yer alan temel güvenlik uyarı işaretleridir:\n- I: Zehirli (toksik) madde uyarısıdır.\n- II: Aşındırıcı (korozif) madde uyarısıdır.\n- III: Çevreye zararlı (ekotoksik) madde uyarısıdır.\n\nDolayısıyla I, II ve III sembollerinin tamamı kimyasal bir maddenin şişesinin üzerinde bulunabilir. Doğru cevap E'dir."
+  },
+  {
+    "id": "kim_01_ayd_vis_011",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Kimyasal bir maddenin etiketinde verilen sembol bulunuyorsa, bu madde ile çalışıldığında;\nI. Maddenin üzerini kalın bir plastik ile kapatmak.\nII. Bu maddenin bulunduğu ortamlarda kontrolsüz dolaşmamak.\nIII. Bu tür maddeleri doğaya gelişigüzel bırakmamak.\n\nönlemlerinden hangileri uygulanmalıdır?",
+    "gorsel": "img/kim_ayd_p22_q9.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "Görseldeki işaret \"radyoaktif madde\" uyarı sembolüdür.\n- I. Radyoaktif ışınlar yüksek enerjilidir ve kalın plastik ile durdurulamaz; koruma için kurşun veya kalın beton gibi zırhlayıcı malzemeler kullanılır (yanlış).\n- II. Radyasyon maruziyetini önlemek için bu maddelerin bulunduğu ortamlarda kontrolsüz dolaşılmamalıdır (doğru).\n- III. Çevre ve insan sağlığına uzun süreli ciddi zararlar verdiği için radyoaktif atıklar doğaya gelişigüzel bırakılmamalıdır (doğru).\n\nBu nedenle II ve III numaralı önlemler uygulanmalıdır. Doğru cevap E'dir."
+  },
+  {
+    "id": "kim_01_ayd_vis_012",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "1. Kimya Bilimi",
+    "seviye": "Kolay",
+    "soru": "Ni - Cd (Nikel - Kadmiyum) pilleri günümüzde çok yaygın bir kullanım alanına sahiptir.\n\nNi - Cd pillerinin zararlı olduğu bilindiğine göre bu pillerin ambalajlarının üzerinde uyarı işaretlerinden hangileri olmalıdır?",
+    "gorsel": "img/kim_ayd_p22_q10.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Ni - Cd (Nikel - Kadmiyum) pilleri içerdikleri ağır metaller (özellikle kadmiyum) nedeniyle canlı sağlığı için zehirli (toksik) etki gösterir. Bu nedenle ambalajlarının üzerinde:\n- I numaralı \"zehirli (toksik) madde\" (kurukafa ve çapraz kemikler) uyarı işareti bulunmalıdır.\n- II numaralı işaret \"radyoaktif madde\", III numaralı işaret ise \"yakıcı (oksitleyici) madde\" işaretidir; piller radyoaktif veya yakıcı değildir.\n\nDolayısıyla yalnızca I numaralı uyarı işareti olmalıdır. Doğru cevap A'dır."
   }
 ]

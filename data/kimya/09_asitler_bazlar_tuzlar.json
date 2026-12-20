@@ -1919,5 +1919,379 @@
     ],
     "cevap": "B) Suda çözündüğünde H₃O⁺ sayısını artırır.",
     "aciklama": "Magnezyum hidroksit [Mg(OH)₂] bir bazdır. Seçenekleri inceleyelim:\n- A) Magnezyum karbonatın (MgCO₃) ısıtılmasıyla MgO oluşur, MgO'nun suyla tepkimesinden de Mg(OH)₂ elde edilir. (Doğru)\n- B) Bazlar suda çözündüğünde hidroksit (OH⁻) iyonu sayısını artırır, hidronyum (H₃O⁺) iyonu sayısını ise azaltır. H₃O⁺ sayısını artıran maddeler asitlerdir. (Yanlış)\n- C) Mg(OH)₂ suda az çözünür ve suyla oluşturduğu beyaz süspansiyona \"magnezya sütü\" denir. (Doğru)\n- D) Mide asidini nötrleştirdiği için antiasit (mide ilacı) yapımında kullanılır. (Doğru)\n- E) Bazik özellik gösterdiği için 25 °C'ta sulu çözeltisinin pH değeri 7'den büyüktür. (Doğru)\n\nYanlış olan yargı B seçeneğidir."
+  },
+  {
+    "id": "kim_09_ayd_vis_001",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Yukarıda verilen eşit hacimdeki çözeltilerden kaç tanesinin oda koşullarında OH⁻ iyonu sayısı H⁺ iyonu sayısından fazladır?",
+    "gorsel": "img/kim_ayd_p215_q8.jpg",
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "Oda koşullarında (25 °C) bir sulu çözeltide OH⁻ iyonu sayısının H⁺ iyonu sayısından fazla olması, çözeltinin bazik özellik gösterdiği (pH > 7) anlamına gelir. Kaplardaki maddeleri inceleyelim: 1) NH₃ (amonyak) zayıf bir bazdır, sulu çözeltisi baziktir (OH⁻ > H⁺). 2) Na₂CO₃ (sodyum karbonat) kuvvetli baz (NaOH) ile zayıf asidin (H₂CO₃) tepkimesinden oluşan bazik bir tuzdur, sulu çözeltisi baziktir (OH⁻ > H⁺). 3) HCl kuvvetli asittir (H⁺ > OH⁻). 4) CO₂ asidik oksittir, suda karbonik asit (H₂CO₃) oluşturarak asidik çözelti verir (H⁺ > OH⁻). 5) C₂H₅OH (etanol) moleküler çözünen nötr bir maddedir (H⁺ = OH⁻). Dolayısıyla 2 çözeltide OH⁻ sayısı H⁺ sayısından fazladır."
+  },
+  {
+    "id": "kim_09_ayd_vis_002",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Yukarıda oda koşullarında hazırlanan X, Y ve Z çözeltileri ile ilgili;\n• X çözeltisinde H⁺ sayısı OH⁻ sayısından fazladır.\n• Y çözeltisinde pH = 7 dir.\n• Z ile X nötralleşme tepkimesi vermektedir.\nbilgileri verilmektedir.\nBu çözeltiler asit, baz ve tuz çözeltileri olduğuna göre, aşağıdaki seçeneklerden hangisinde türleri doğru verilmiştir?",
+    "gorsel": "img/kim_ayd_p215_q10.jpg",
+    "siklar": [
+      "A) Asit: X, Baz: Y, Tuz: Z",
+      "B) Asit: Y, Baz: X, Tuz: Z",
+      "C) Asit: Y, Baz: Z, Tuz: X",
+      "D) Asit: Z, Baz: X, Tuz: Y",
+      "E) Asit: X, Baz: Z, Tuz: Y"
+    ],
+    "cevap": "E) Asit: X, Baz: Z, Tuz: Y",
+    "aciklama": "Verilen bilgileri adım adım değerlendirelim: 1) Sulu çözeltide H⁺ iyonu sayısı OH⁻ iyonu sayısından fazlaysa çözelti asidiktir; bu nedenle X bir asittir. 2) Oda koşullarında (25 °C) pH = 7 olması çözeltinin nötr olduğunu gösterir; verilen türler asit, baz ve tuz olduğundan Y nötr tuz çözeltisidir. 3) Nötralleşme tepkimesi asit ile baz arasında gerçekleşir. X asit olduğu için onunla nötralleşme tepkimesi veren Z çözeltisi bazdır. Buna göre Asit: X, Baz: Z, Tuz: Y olur."
+  },
+  {
+    "id": "kim_09_ayd_vis_003",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki tabloda (✓) tepkimenin oluştuğunu (✗) tepkimesinin oluşmadığını göstermektedir.\nBuna göre, X, Y, Z ve T elementleri aşağıdaki seçeneklerde verilenlerden hangileri olabilir?",
+    "gorsel": "img/kim_ayd_p216_q3.jpg",
+    "siklar": [
+      "A) X: Hg, Y: Zn, Z: Ag, T: Pt",
+      "B) X: Na, Y: Al, Z: Cu, T: Au",
+      "C) X: Na, Y: Zn, Z: Ag, T: Mg",
+      "D) X: K, Y: Mg, Z: Cu, T: Au",
+      "E) X: Mg, Y: Zn, Z: Pt, T: Au"
+    ],
+    "cevap": "B) X: Na, Y: Al, Z: Cu, T: Au",
+    "aciklama": "Metallerin asit, baz ve su ile tepkime özelliklerine göre sınıflandırılmasını kullanalım: • X: HCl, HNO₃ ve su (H₂O) ile tepkime veriyor, baz (KOH) ile tepkime vermiyor. Su ile soğukta tepkime verebilen çok aktif bir metaldir (1A grubundan Na veya K gibi). • Y: Hem asitlerle (HCl, HNO₃) hem de kuvvetli bazla (KOH) tepkime veriyor, suyla vermiyor. Hem asit hem kuvvetli bazla tepkime veren metaller amfoter metallerdir (Al, Zn, Cr, Pb, Sn, Be). • Z: Oksijensiz asit olan HCl ile tepkime vermiyor, kuvvetli yükseltgen asit olan HNO₃ ile tepkime veriyor. Bu özellik yarı soy metallere (Cu, Hg, Ag) aittir. • T: Hiçbir asit, baz ve su ile tek başına tepkime vermiyor. Bu özellik tam soy metallere (Au, Pt) aittir. Seçenekler incelendiğinde X: Na, Y: Al, Z: Cu, T: Au tüm koşulları sağlar."
+  },
+  {
+    "id": "kim_09_ayd_vis_004",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki kaplarda bulunan sulu çözeltilere Zn metali atıldığında hangi kaplarda zamanla H₂ gazı açığa çıkar?",
+    "gorsel": "img/kim_ayd_p216_q5.jpg",
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) II ve III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) II ve III",
+    "aciklama": "Çinko (Zn) amfoter bir metaldir. Amfoter metaller tüm asitlerle ve yalnızca kuvvetli bazların sulu çözeltileriyle tepkimeye girerek H₂ gazı açığa çıkarır; zayıf bazlarla tepkime vermezler. Kaplardaki çözeltilere bakalım: • I. kap (NH₃ çözeltisi): Amonyak zayıf bir bazdır, bu nedenle Zn ile tepkime vermez ve H₂ gazı çıkmaz. • II. kap (H₂SO₄ çözeltisi): Sülfürik asit kuvvetli bir asittir, Zn ile tepkimeye girerek H₂ gazı oluşturur. • III. kap (KOH çözeltisi): Potasyum hidroksit kuvvetli bir bazdır, amfoter metal olan Zn ile tepkimeye girerek H₂ gazı oluşturur. Dolayısıyla II ve III. kaplarda H₂ gazı açığa çıkar."
+  },
+  {
+    "id": "kim_09_ayd_vis_005",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Fenolftalein indikatörü asidik ortamda renksiz bazik ortamda pembe renk verir.\nYukarıda kaplarda bulunan maddelerden hangilerine fenolftalein damlatılırsa çözelti rengi değişmez?",
+    "gorsel": "img/kim_ayd_p216_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Fenolftalein indikatörü asidik (ve nötr) ortamlarda renksiz kaldığı için asidik çözeltilere damlatıldığında renk değişimi gözlenmez; bazik ortamlarda ise pembe renk verir. Kaplardaki maddelerin asit-baz özelliğini inceleyelim: • I. kap (Mide öz suyu): Hidroklorik asit (HCl) içerir, yani asidiktir. Renk değişmez. • II. kap (Elma suyu): Malik asit içerir, yani asidiktir. Renk değişmez. • III. kap (Amonyak çözeltisi): NH₃ zayıf bir bazdır, fenolftalein damlatıldığında pembe renge döner. Bu nedenle I ve II. kaplarda çözelti rengi değişmez."
+  },
+  {
+    "id": "kim_09_ayd_vis_006",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "X, Y, Z bileşikleri borulardan kaplardaki çözeltilere gönderildiğinde X gazı I. kapta, Y gazı II. kapta tepkimeye giriyor. Z gazı ise etkilenmeden çıkıyor.\n\nBuna göre, aşağıda verilen bilgilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_ayd_p217_q7.jpg",
+    "siklar": [
+      "A) X in sulu çözeltisi asidiktir.",
+      "B) Y nin sulu çözeltisi baziktir.",
+      "C) X, NH₃ gazı olabilir.",
+      "D) Z, NO ya da CO gazı olabilir.",
+      "E) X ile Y nin sulu çözeltileri karıştırılırsa nötralleşme tepkimesi verir."
+    ],
+    "cevap": "C) X, NH₃ gazı olabilir.",
+    "aciklama": "I. kapta kuvvetli bir baz olan KOH, II. kapta ise kuvvetli bir asit olan HCl çözeltisi bulunmaktadır. Asitler bazlarla, bazlar ise asitlerle tepkimeye girer.\n- X gazı I. kaptaki KOH (baz) ile tepkimeye girdiğine göre X asidik özellik gösterir; yani sulu çözeltisi asidiktir (A doğru).\n- Y gazı II. kaptaki HCl (asit) ile tepkimeye girdiğine göre Y bazik özellik gösterir; yani sulu çözeltisi baziktir (B doğru).\n- Z gazı her iki kapta da tepkime vermeden çıktığına göre nötr bir gaz veya nötr oksittir (NO, CO gibi; D doğru).\n- X (asit) ile Y (baz) sulu çözeltileri karıştırıldığında asit-baz (nötralleşme) tepkimesi verir (E doğru).\n- C şıkkında X'in NH₃ olabileceği söylenmiştir; ancak NH₃ zayıf bir bazdır, KOH (baz) ile tepkime vermez, II. kaptaki HCl ile tepkime verirdi. Bu nedenle C yanlıştır."
+  },
+  {
+    "id": "kim_09_ayd_vis_007",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki kaplarda verilen metaller üzerine belirtilen çözeltiler ilave edilmektedir.\n\nBuna göre, kaplarda açığa çıkan gazlardan hangileri NaOH ın sulu çözeltisinden geçirildiğinde nötralleşme tepkimesi olur?",
+    "gorsel": "img/kim_ayd_p217_q8.jpg",
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I ve III"
+    ],
+    "cevap": "A) Yalnız II",
+    "aciklama": "Açığa çıkan gazın NaOH (kuvvetli baz) çözeltisinden geçirildiğinde nötralleşme tepkimesi verebilmesi için asidik özellikte (örneğin bir asit oksit) olması gerekir.\n- I. kap: Zn aktif (ve amfoter) bir metaldir. HCl asidi ile tepkimesinden H₂ gazı açığa çıkar (Zn + 2HCl → ZnCl₂ + H₂). H₂ gazı nötr olduğu için NaOH ile nötralleşme tepkimesi vermez.\n- II. kap: MgCO₃ bir karbonat bileşiğidir. Asitlerle (H₂SO₄) tepkimeye girdiğinde CO₂ gazı açığa çıkar (MgCO₃ + H₂SO₄ → MgSO₄ + H₂O + CO₂). CO₂ ametalin oksijence zengin bileşiği olduğundan asit oksittir ve baz olan NaOH ile nötralleşme tepkimesi verir.\n- III. kap: Cu yarı soy metaldir. Seyreltik HNO₃ ile tepkimesinden NO gazı açığa çıkar. NO oksijence fakir bir nötr oksit olduğundan NaOH bazıyla tepkime vermez.\nDolayısıyla yalnızca II. kaptaki gaz NaOH ile nötralleşme tepkimesi verir."
+  },
+  {
+    "id": "kim_09_ayd_vis_008",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Yukarıda bulunan çözeltilere X, Y, Z metalleri atıldığında I. ve III. kaplarda H₂ gazı, II. kapta NO₂ gazı açığa çıkıyor.\n\nBuna göre;\n  I. X, amfoter metaldir.\n II. Y, Cu metali olabilir.\nIII. Z metali Au ve Pt metallerinden biri olabilir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_ayd_p218_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Kaplarda gerçekleşen tepkimeleri inceleyelim:\n- I. kapta kuvvetli baz olan NaOH vardır. Bazlarla yalnızca amfoter metaller (Zn, Al, Cr, Pb, Sn, Be) tepkimeye girerek H₂ gazı açığa çıkarır. Dolayısıyla X kesinlikle amfoter bir metaldir (I. yargı doğru).\n- II. kapta HNO₃ çözeltisi vardır ve NO₂ gazı açığa çıkmıştır. Yarı soy metaller (Cu, Hg, Ag) derişik HNO₃ ile tepkimeye girdiğinde NO₂ gazı açığa çıkarır. Dolayısıyla Y metali Cu olabilir (II. yargı doğru).\n- III. kapta HCl çözeltisi vardır ve H₂ gazı açığa çıkmıştır. Tam soy metaller olan Au ve Pt hiçbir tekli asitle (HCl dahil) tepkime vermez; yalnızca kral suyu ile tepkime verir. Bu nedenle Z metali Au veya Pt olamaz (III. yargı yanlış).\nDoğru yargılar I ve II'dir."
+  },
+  {
+    "id": "kim_09_ayd_vis_009",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Yukarıda verilen çözeltilerden hangilerini bulundukları kapta saklamak uygun değildir?",
+    "gorsel": "img/kim_ayd_p218_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Bir çözeltinin bulunduğu kapla tepkimeye girmemesi gerekir; tepkime veriyorsa o kapta saklamak uygun değildir.\n- I. kap: HF (hidroflorik asit), \"cam asidi\" olarak bilinir ve camın yapısındaki SiO₂ ile tepkimeye girerek camı aşındırır. Bu nedenle HF çözeltisi cam kapta saklanamaz.\n- II. kap: Çelik alaşımının ana bileşeni aktif bir metal olan demirdir (Fe). HNO₃ çözeltisi çelikle (Fe ile) tepkimeye girerek kabı aşındıracağından çelik kapta saklanması uygun değildir.\n- III. kap: Çinko (Zn) amfoter bir metaldir ve kuvvetli bir baz olan NaOH çözeltisi ile tepkimeye girerek H₂ gazı çıkarır, kabı aşındırır. Bu nedenle çinko kapta saklanamaz.\nSonuç olarak her üç çözeltiyi de bulundukları kapta saklamak uygun değildir."
+  },
+  {
+    "id": "kim_09_orb_vis_001",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "İçinde Y çözeltisi bulunan erlene birkaç damla indikatör damlatılıyor. Çözelti kırmızı renk alıyor. Daha sonra büret yardımıyla erlendeki Y çözeltisi üzerine damla damla X çözeltisi ekleniyor. Erlendeki çözeltinin rengi bir süre sonra önce sarıya sonra maviye dönüşüyor. Sonra büretin musluğu kapatılıyor.\n\nBuna göre kaplardaki çözeltiler ve indikatörle ilgili,\nI. Tepkimeden önce erlendeki çözelti (Y çözeltisi) asidiktir.\nII. Erlene damlatılan indikatör bromtimol mavisidir.\nIII. X çözeltisi bazik özellik gösterir.\nverilen ifadelerden hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p280_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "İndikatörler (belirteçler) ortamın asitliğine veya bazlığına göre renk değiştiren maddelerdir. Tabloya baktığımızda asidik ortamda kırmızı, nötr ortamda sarı ve bazik ortamda mavi renk alan tek indikatörün bromtimol mavisi olduğunu görürüz (II. ifade doğrudur). Başlangıçta Y çözeltisine indikatör damlatıldığında çözelti kırmızı renk aldığına göre Y çözeltisi asidiktir (I. ifade doğrudur). Üzerine büretten damla damla X çözeltisi eklendiğinde çözeltinin önce nötrleşerek sarıya, ardından bazikleşerek maviye dönmesi X çözeltisinin bazik özellikte olduğunu gösterir (III. ifade doğrudur). Bu nedenle her üç ifade de doğrudur."
+  },
+  {
+    "id": "kim_09_orb_vis_002",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki sistemde musluklar açılıyor, çözeltiler kaplara boşaltılıyor ve musluklar kapatılıyor.\n\nBuna göre, B kabında hangi gazlar toplanır?",
+    "gorsel": "img/kim_orb_p281_q8.jpg",
+    "siklar": [
+      "A) H₂ – NO₂",
+      "B) CO₂ – NO₂",
+      "C) H₂ – NO",
+      "D) H₂ – CO₂",
+      "E) CO – NO₂"
+    ],
+    "cevap": "D) H₂ – CO₂",
+    "aciklama": "A kabında aktif bir metal olan kalsiyum (Ca) bulunmaktadır. Üzerine HCl asit çözeltisi eklendiğinde aktif metallerin asitlerle tepkimesinden hidrojen gazı (H₂) açığa çıkar: Ca(k) + 2HCl(suda) → CaCl₂(suda) + H₂(g). C kabında ise karbonatlı bir bileşik olan kalsiyum karbonat (CaCO₃) bulunmaktadır. Karbonatlı bileşikler asitlerle (HNO₃) tepkimeye girdiğinde tuz ve suyun yanında karbondioksit gazı (CO₂) açığa çıkar: CaCO₃(k) + 2HNO₃(suda) → Ca(NO₃)₂(suda) + H₂O(s) + CO₂(g). Oluşan H₂ ve CO₂ gazları bağlantı borularından geçerek ortadaki B kabında toplanır."
+  },
+  {
+    "id": "kim_09_orb_vis_003",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Yukarıda kaplarda bulunan çözeltilere üstlerinde görülen maddeler ekleniyor.\n\nBuna göre, hangi çözeltilerin pH'ları zamanla artar?",
+    "gorsel": "img/kim_orb_p281_q9.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Bir çözeltinin asitliği azalıp nötre ya da baza yaklaştıkça pH değeri artar; bazlığı azaldıkça ise pH değeri düşer. I. kapta asidik HCl çözeltisine amfoter (aktif) metal olan Zn(k) eklenmiştir. Tepkime (Zn + 2HCl → ZnCl₂ + H₂) sırasında H⁺ iyonları tüketildiği için asitlik azalır ve pH zamanla artar. II. kapta bazik NaOH çözeltisine amfoter metal olan Zn(k) eklenmiştir. Kuvvetli baz ile amfoter metal tepkimeye girerken (Zn + 2NaOH → Na₂ZnO₂ + H₂) ortamdaki OH⁻ iyonları harcanır, bu yüzden bazlık azalır ve pH zamanla düşer. III. kapta asidik HCl çözeltisine baz olan NaOH(k) eklendiğinde nötralleşme tepkimesi gerçekleşir, asitlik azalır ve pH zamanla artar. Sonuç olarak I ve III numaralı kaplarda pH artar."
+  },
+  {
+    "id": "kim_09_orb_vis_004",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Bir kimyager laboratuvardaki eski dolapları temizlerken aşağıdaki şişeyle karşılaşıyor.\n\nŞişenin üzerindeki etikette yalnızca derişik .......... çözeltisi yazısını okuyabiliyor. Bu çözeltinin ne olduğunu anlamak için aşağıdaki deneyleri yapıyor.\n• Bir deney tüpüne birkaç damla çözelti alıp suyla seyreltiyor. Ardından turnusol boyası damlattığında kırmızı renk aldığını görüyor.\n• Bir başka deney tüpüne bir miktar çözelti alıp içine bakır parçası atıyor. Herhangi bir değişiklik gözlemlemiyor. Bakır parçalarını alıp magnezyum parçaları attığında gaz çıkışı olduğunu görüyor.\n\nBuna göre şişedeki çözelti aşağıdaki maddelerden hangisi ile hazırlanmış olabilir?",
+    "gorsel": "img/kim_orb_p281_q12.jpg",
+    "siklar": [
+      "A) HCl",
+      "B) H₂SO₄",
+      "C) NaCl",
+      "D) NaOH",
+      "E) Şeker"
+    ],
+    "cevap": "A) HCl",
+    "aciklama": "Turnusol boyasını kırmızıya çevirmesi çözeltinin asidik olduğunu kanıtlar; bu nedenle nötr olan NaCl ve şeker ile bazik olan NaOH elenir. Geriye asit olan HCl ve H₂SO₄ kalır. Bakır (Cu) yarı soy bir metaldir ve yalnızca yapısında oksijen bulunan kuvvetli yükseltgen asitlerin derişik çözeltileriyle (derişik H₂SO₄ veya HNO₃) tepkime verir; oksijensiz asit olan HCl ile tepkime vermez. Şişedeki derişik çözelti bakırla tepkime vermediği için H₂SO₄ olamaz, HCl olmalıdır. Magnezyum (Mg) ise aktif bir metal olduğu için HCl ile tepkimeye girerek H₂ gazı çıkarır."
+  },
+  {
+    "id": "kim_09_orb_vis_005",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Oda sıcaklığındaki saf suya üzerindeki sodyum metali (Na) atılıyor. Sodyum metalinin tamamı patlayarak tepkimeye giriyor ve çözelti ısınıyor.\nBuna göre tepkimeyle ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_orb_p282_q4.jpg",
+    "siklar": [
+      "A) Ekzotermiktir.",
+      "B) H₂ gazı açığa çıkar.",
+      "C) Oluşan çözelti bazik özellik gösterir.",
+      "D) Tepkimeden sonra oluşan çözeltinin çözücüsü buharlaştırılırsa geride sodyum (Na) metali kalır.",
+      "E) Sodyum metali aktif bir metaldir."
+    ],
+    "cevap": "D) Tepkimeden sonra oluşan çözeltinin çözücüsü buharlaştırılırsa geride sodyum (Na) metali kalır.",
+    "aciklama": "Sodyum (Na) 1A grubunda yer alan aktif bir alkali metaldir ve oda sıcaklığındaki saf suyla bile hızlı ve ekzotermik (ısı açığa çıkaran) bir tepkime verir:\n2Na(k) + 2H₂O(s) → 2NaOH(suda) + H₂(g) + ısı\nBu tepkimede çözelti ısındığı için olay ekzotermiktir (A doğru), H₂ gazı açığa çıkar (B doğru) ve oluşan NaOH maddesi çözeltiye bazik özellik kazandırır (C doğru). Sodyum metali aktif bir metaldir (E doğru). Ancak tepkimede sodyum metalinin tamamı harcanıp NaOH bileşiğine dönüştüğü için çözeltinin suyu buharlaştırıldığında geride Na metali değil, NaOH katısı kalır. Bu nedenle D seçeneği yanlıştır."
+  },
+  {
+    "id": "kim_09_orb_vis_006",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki Zn, Mg ve Ca'dan yapılmış kaplardan hangileri zamanla aşınır?",
+    "gorsel": "img/kim_orb_p282_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Bir metal kabın aşınması, içindeki çözeltiyle kimyasal tepkimeye girmesi demektir:\n• I. kapta Zn (çinko) aktif ve amfoter bir metaldir. İçindeki HNO₃ (nitrik asit) kuvvetli bir asit olduğu için Zn ile tepkimeye girer ve kap aşınır.\n• II. kapta Mg (magnezyum) aktif bir metaldir. İçindeki HCl (hidroklorik asit) ile tepkimeye girerek MgCl₂ tuzu ve H₂ gazı oluşturur, yani kap aşınır.\n• III. kapta (görselde Cu olarak verilmiştir) Cu (bakır) yarı soy metaldir ve amfoter değildir; NaOH gibi bazlarla tepkime vermez, bu yüzden aşınmaz.\nSonuç olarak I ve II numaralı kaplar zamanla aşınır. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_09_orb_vis_007",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki çözeltilerden hangisine NaOH çözeltisi eklendiğinde nötralleşme tepkimesi gerçekleşir?",
+    "gorsel": "img/kim_orb_p283_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Nötralleşme tepkimesi asit ile baz arasında gerçekleşir. Soruda kaplara eklenen NaOH çözeltisi kuvvetli bir bazdır; bu nedenle nötralleşme tepkimesi gerçekleşebilmesi için kaptaki çözeltinin asidik olması gerekir.\nOda sıcaklığında (25 °C) pH ölçeğine göre:\n• pH < 7 ise çözelti asidiktir.\n• pH = 7 ise çözelti nötrdür.\n• pH > 7 ise çözelti baziktir.\nBuna göre I. kaptaki çözeltinin pH değeri 2 olduğu için asidiktir ve NaOH ile nötralleşme tepkimesi verir. II. kap nötr (pH = 7), III. kap ise bazik (pH = 13) olduğundan NaOH ile nötralleşme tepkimesi gerçekleşmez. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "kim_09_orb_vis_008",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Yukarıdaki kaplarda bulunan çözeltilere aynı sıcaklıkta saf su eklenirse pH değerleri nasıl değişir?",
+    "gorsel": "img/kim_orb_p294_q4.jpg",
+    "siklar": [
+      "A) I: Artar, II: Azalır, III: Artar",
+      "B) I: Artar, II: Azalır, III: Değişmez",
+      "C) I: Azalır, II: Artar, III: Değişmez",
+      "D) I: Azalır, II: Değişmez, III: Artar",
+      "E) I: Değişmez, II: Artar, III: Azalır"
+    ],
+    "cevap": "C) I: Azalır, II: Artar, III: Değişmez",
+    "aciklama": "Çözeltilerin pH değeri asitlik ve bazlık kuvvetine (H⁺ ve OH⁻ derişimlerine) bağlıdır:\n• I. kapta bazik bir çözelti olan NaOH vardır (pH > 7). Aynı sıcaklıkta saf su eklendiğinde çözelti seyrelir, OH⁻ derişimi ve bazlık azalır; bu nedenle pH değeri 7'ye yaklaşarak azalır.\n• II. kapta asidik bir çözelti olan HNO₃ vardır (pH < 7). Aynı sıcaklıkta saf su eklendiğinde çözelti seyrelir, H⁺ derişimi ve asitlik azalır; bu nedenle pH değeri 7'ye yaklaşarak artar.\n• III. kapta nötr saf su vardır (pH = 7). Aynı sıcaklıkta yine saf su eklendiğinde nötrlük değişmeyeceği için pH değeri değişmez.\n\nDoğru sıralama: I: Azalır, II: Artar, III: Değişmez (C)."
+  },
+  {
+    "id": "kim_09_orb_vis_009",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Yukarıda verilen pH skalasındaki a, b ve c noktalarında bulunan çözeltiler ile ilgili,\nI. a noktasındaki çözelti asidiktir.\nII. b noktasında yalnızca saf su bulunabilir.\nIII. a ve c noktalarındaki çözeltiler belirli oranlarda karıştırıldığında pH'ı 7 olan çözelti elde edilebilir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p295_q10.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "Oda sıcaklığında (25 °C) pH skalasında 0–7 arası asidik, 7 nötr, 7–14 arası ise bazik ortamı gösterir:\n• I. Doğru: a noktası 0 ile 7 arasında (pH < 7) yer aldığı için bu noktadaki çözelti asidiktir.\n• II. Yanlış: b noktası pH = 7 (nötr) noktasıdır. Ancak pH = 7 olan bir çözelti yalnızca saf su olmak zorunda değildir; NaCl, KNO₃ gibi nötr tuzların sulu çözeltilerinin pH değeri de 7'dir.\n• III. Doğru: a noktasındaki asidik çözelti ile c noktasındaki (7 < pH < 14) bazik çözelti uygun oranlarda karıştırılırsa nötralleşme tepkimesi sonucu pH değeri 7 olan nötr bir çözelti elde edilebilir.\n\nBuna göre I ve III numaralı yargılar doğrudur (E)."
+  },
+  {
+    "id": "kim_09_orb_vis_010",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Yukarıdaki düzenekte sodyum karbonat katısı üzerine büret yardımıyla hidroklorik asit çözeltisi ekleniyor. Oluşan yeni karışımda gaz kabarcıkları gözleniyor.\nBuna göre;\nI. Oluşan gaz CO₂ gazıdır.\nII. Kireçli su bulunan kapta asit baz tepkimesi gerçekleşir.\nIII. Kireç suyunda bulanma gözlenir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p296_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Sodyum karbonat (Na₂CO₃), bazik özellik gösteren bir karbonat tuzudur. Karbonatlı bileşikler asitlerle tepkimeye girdiğinde tuz, su ve karbondioksit (CO₂) gazı açığa çıkarır: Na₂CO₃(k) + 2HCl(suda) → 2NaCl(suda) + CO₂(g) + H₂O(s). Bu nedenle oluşan gaz CO₂ gazıdır (I. yargı doğru). CO₂ ametal oksit olup asidik özellik gösterir (asidik oksit). İkinci kapta bulunan kireçli su yani kalsiyum hidroksit [Ca(OH)₂(suda)] ise baziktir. Asidik oksit olan CO₂ ile baz olan kireçli su arasında asit-baz tepkimesi gerçekleşir: CO₂(g) + Ca(OH)₂(suda) → CaCO₃(k) + H₂O(s) (II. yargı doğru). Bu tepkime sonucunda suda çözünmeyen beyaz renkli CaCO₃ katısı oluştuğu için kireç suyunda bulanma gözlenir (III. yargı doğru)."
+  },
+  {
+    "id": "kim_09_orb_vis_011",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Yukarıdaki kapta bulunan NaOH çözeltisine;\nI. Saf su\nII. Mg(k)\nIII. NaCl(suda)\nIV. Zn(k)\nV. NH₃(suda)\nmaddeleri ekleniyor.\nBuna göre eklenen maddelerden hangisi kaptaki OH⁻ iyon sayısının azalmasına neden olur?",
+    "gorsel": "img/kim_orb_p297_q6.jpg",
+    "siklar": [
+      "A) I",
+      "B) II",
+      "C) III",
+      "D) IV",
+      "E) V"
+    ],
+    "cevap": "D) IV",
+    "aciklama": "Kaptaki NaOH kuvvetli bir bazdır ve çözeltide OH⁻ iyonları içerir. Soruda derişim değil, OH⁻ iyon sayısının azalması sorulduğu için NaOH ile tepkimeye girerek OH⁻ iyonlarını tüketen bir madde aranmalıdır.\n- I (Saf su): Çözeltiyi seyreltir; OH⁻ derişimi azalır ancak kaptaki OH⁻ iyon sayısı azalmaz.\n- II [Mg(k)]: Aktif bir metaldir fakat amfoter değildir; bazlarla tepkime vermez.\n- III [NaCl(suda)]: Nötr bir tuzdur, NaOH ile tepkime vermez.\n- IV [Zn(k)]: Çinko (Zn) amfoter bir metaldir. Amfoter metaller (Al, Zn, Cr, Sn, Pb, Be) kuvvetli bazlarla tepkimeye girerek tuz ve H₂ gazı oluşturur: Zn(k) + 2NaOH(suda) → Na₂ZnO₂(suda) + H₂(g). Bu tepkimede OH⁻ iyonları harcandığı için kaptaki OH⁻ iyon sayısı azalır.\n- V [NH₃(suda)]: Zayıf bazdır, OH⁻ iyonlarını tüketmez."
+  },
+  {
+    "id": "kim_09_orb_vis_012",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Yukarıdaki düzenekte musluklar açılarak maddeler etkileştirilmekte ve oluşan gazlar KOH çözeltisine gönderilmektedir.\nBuna göre KOH çözeltisi üzerinde hangi gazların toplanması beklenir?",
+    "gorsel": "img/kim_orb_p297_q7.jpg",
+    "siklar": [
+      "A) H₂",
+      "B) O₂",
+      "C) CO₂",
+      "D) CO₂ ve SO₂",
+      "E) SO₂ ve H₂"
+    ],
+    "cevap": "A) H₂",
+    "aciklama": "Düzenekteki iki bölmede gerçekleşen tepkimeleri inceleyelim:\n1. Soldaki kapta karbonat tuzu olan CaCO₃(k) üzerine HCl(suda) eklenir: CaCO₃(k) + 2HCl(suda) → CaCl₂(suda) + CO₂(g) + H₂O(s). Buradan CO₂ gazı açığa çıkar.\n2. Ortadaki kapta aktif metal olan Ca(k) üzerine H₂SO₄(suda) asidi eklenir. Aktif metaller asitlerle tepkimeye girerek tuz ve H₂ gazı oluşturur: Ca(k) + H₂SO₄(suda) → CaSO₄(suda) + H₂(g). Buradan H₂ gazı açığa çıkar.\nOluşan CO₂ ve H₂ gazları kuvvetli bir baz olan KOH(suda) çözeltisinden geçirilir. CO₂ asidik oksit olduğu için bazik KOH çözeltisiyle tepkimeye girer ve çözeltide tutulur (CO₂ + 2KOH → K₂CO₃ + H₂O). H₂ gazı ise nötr karakterli olduğu için KOH çözeltisiyle tepkime vermez ve çözeltiden geçerek üst kısımda toplanır."
+  },
+  {
+    "id": "kim_09_orb_vis_013",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "9. Asitler, Bazlar ve Tuzlar",
+    "seviye": "Zor",
+    "soru": "Yukarıdaki tabloda X, Y ve Z metallerinden HCl, HNO₃ ve NaOH çözeltileri ile tepkime verenler (+), vermeyenler (–) ile gösterilmiştir.\nBuna göre X, Y ve Z metalleri aşağıdaki seçeneklerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": "img/kim_orb_p297_q8.jpg",
+    "siklar": [
+      "A) X: Ag, Y: Zn, Z: Mg",
+      "B) X: Cu, Y: Ca, Z: Ag",
+      "C) X: Zn, Y: Ag, Z: Cu",
+      "D) X: Ag, Y: Al, Z: Zn",
+      "E) X: Zn, Y: Cu, Z: Ag"
+    ],
+    "cevap": "A) X: Ag, Y: Zn, Z: Mg",
+    "aciklama": "Tablodaki tepkime davranışlarına göre metallerin sınıflandırılması:\n- X metali: Oksijensiz asit olan HCl ve kuvvetli baz olan NaOH ile tepkime vermiyor, yalnızca oksijenli ve yükseltgen bir asit olan HNO₃ ile tepkime veriyor. Bu özellik yarı soy metallere (Cu, Hg, Ag) aittir.\n- Y metali: Hem asitlerle (HCl, HNO₃) hem de kuvvetli bazla (NaOH) tepkime veriyor. Hem asit hem de kuvvetli bazlarla tepkime veren metaller amfoter metallerdir (Al, Zn, Cr, Sn, Pb, Be).\n- Z metali: Asitlerle (HCl, HNO₃) tepkime veriyor fakat bazla (NaOH) tepkime vermiyor. Bu metal amfoter olmayan aktif bir metal olmalıdır (örneğin Mg, Ca, Fe).\nSeçenekler incelendiğinde X = Ag (yarı soy), Y = Zn (amfoter) ve Z = Mg (amfoter olmayan aktif metal) yalnızca A seçeneğinde doğru verilmiştir. (D seçeneğinde Z için verilen Zn amfoter olduğundan NaOH ile de tepkime verirdi.)"
   }
 ]

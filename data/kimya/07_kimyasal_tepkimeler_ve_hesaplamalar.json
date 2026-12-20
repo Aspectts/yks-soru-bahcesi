@@ -2276,5 +2276,107 @@
     ],
     "cevap": "E) I, II ve III",
     "aciklama": "H₂O'nun mol kütlesi 18 g/mol olduğundan 3,6 gram H₂O, 3,6 / 18 = 0,2 moldür. Denklem katsayılarına göre 2 mol H₂O oluşurken 1 mol Cu harcanır ve 1 mol XO₂ oluşur; dolayısıyla 0,2 mol H₂O oluştuğunda 0,1 mol Cu tepkimeye girer (I doğru) ve 0,1 mol XO₂ oluşur. 0,1 mol XO₂ = 6,4 gram ise 1 mol XO₂ = 64 gramdır; buradan X + 2×16 = 64 → X = 32 g/mol bulunur (III doğru). II. öncül için 12,8 gram Cu, 12,8 / 64 = 0,2 moldür. 0,2 mol Cu ile tam verimle 0,4 mol H₂XO₄ tepkimeye girer ve 0,5 - 0,4 = 0,1 mol H₂XO₄ artar. H₂XO₄'ün mol kütlesi 2×1 + 32 + 4×16 = 98 g/mol olduğundan artan miktar 0,1 × 98 = 9,8 gramdır (II doğru). Böylece I, II ve III doğrudur."
+  },
+  {
+    "id": "kim_07_orb_vis_001",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Yer kabuğundan çıkarılan cevher doğrudan metal üretimine tabi tutulamaz. Metal üretim işleminden önce cevher içindeki bazı maddelerin uzaklaştırılması gerekir.\nPirit (FeS₂) ve Hematit (Fe₂O₃) cevherlerinden 200'er gram alınarak saflaştırma işlemi yapıldığında 1'er mol saf pirit ve hematit elde edildiğine göre bu cevher örnekleri % kaç saflıktadır?\n(O: 16, S: 32, Fe: 56 g/mol)",
+    "gorsel": "img/kim_orb_p214_q5.jpg",
+    "siklar": [
+      "A) Pirit: 40, Hematit: 80",
+      "B) Pirit: 60, Hematit: 80",
+      "C) Pirit: 60, Hematit: 60",
+      "D) Pirit: 80, Hematit: 40",
+      "E) Pirit: 80, Hematit: 80"
+    ],
+    "cevap": "B) Pirit: 60, Hematit: 80",
+    "aciklama": "Saflık yüzdesi, karışımdaki saf madde kütlesinin toplam cevher kütlesine oranının 100 ile çarpılmasıyla bulunur.\n1) Pirit (FeS₂) için:\n• Mol kütlesi = 56 + 2 × 32 = 120 g/mol\n• 1 mol saf FeS₂ = 120 gramdır.\n• 200 g cevherde 120 g saf pirit bulunduğuna göre saflık yüzdesi = (120 / 200) × 100 = %60'tır.\n2) Hematit (Fe₂O₃) için:\n• Mol kütlesi = 2 × 56 + 3 × 16 = 112 + 48 = 160 g/mol\n• 1 mol saf Fe₂O₃ = 160 gramdır.\n• 200 g cevherde 160 g saf hematit bulunduğuna göre saflık yüzdesi = (160 / 200) × 100 = %80'dir.\nDoğru cevap B seçeneğidir."
+  },
+  {
+    "id": "kim_07_orb_vis_002",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "X + Y ⟶ Z\nTepkimesine ait, maddelerin kütlelerinin zamanla değişimini gösteren grafik yukarıda verilmiştir.\nBuna göre,\nI. Tepkime tam verimle gerçekleşmiştir.\nII. Y'nin kütlece % 25'i artmıştır.\nIII. 20 gram Z oluşmuştur.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p215_q8.jpg",
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Grafikten tepkime öncesi (t = 0) ve tepkime sonu (t anı) kütle değerlerini okuyalım:\n• Başlangıçta: X = 12 g, Y = 12 g, Z = 0 g\n• Tepkime sonunda: X = 0 g (tamamı harcanmış), Y = 4 g kalmış (12 - 4 = 8 g harcanmış), Z = m gram oluşmuş.\nÖncülleri inceleyelim:\n• I. Tepkimede girenlerden en az biri (X) tamamen tükendiği için tepkime tam verimle gerçekleşmiştir. (Doğru)\n• II. Başlangıçtaki 12 g Y'nin 4 gramı artmıştır. Artan kütle yüzdesi = (4 / 12) × 100 = %33,3 olur, %25 değildir. (Yanlış)\n• III. Kütlenin Korunumu Kanunu'na göre harcanan kütlelerin toplamı oluşan ürünün kütlesine eşittir: 12 g + 8 g = 20 g Z oluşmuştur. (Doğru)\nBuna göre I ve III doğrudur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_07_orb_vis_003",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Yukarıda bir tepkimenin gerçek ve teorik verimini gösteren kütle zaman grafiği verilmiştir.\nBu grafiğe göre tepkime % kaç verimle gerçekleşmiştir?",
+    "gorsel": "img/kim_orb_p215_q10.jpg",
+    "siklar": [
+      "A) 20",
+      "B) 40",
+      "C) 50",
+      "D) 75",
+      "E) 80"
+    ],
+    "cevap": "C) 50",
+    "aciklama": "Bir tepkimede elde edilebilecek en fazla madde miktarına teorik verim, deney sonucunda gerçekten elde edilen madde miktarına ise gerçek verim denir. Yüzde verim şöyle hesaplanır:\n% Verim = (Gerçek verim / Teorik verim) × 100\nGrafikte aynı zaman için (örneğin 40. saniyede) oluşan madde kütlelerini okuyalım:\n• Teorik verim = 40 g\n• Gerçek verim = 20 g\n% Verim = (20 / 40) × 100 = %50 bulunur. (20. saniyede de 10 / 20 oranından yine %50 elde edilir.)\nDoğru cevap C seçeneğidir."
+  },
+  {
+    "id": "kim_07_orb_vis_004",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "Eşit kütlelerdeki X ve Y elementleri tepkimeye girerek bileşik oluşturmaktadır. Tepkime süresince X ve Y elementlerinin kütlelerindeki değişim aşağıdaki grafikte gösterilmiştir.\n\nBuna göre, oluşan bileşiğin formülü aşağıdakilerden hangisidir? (X: 24, Y: 14 g/mol)",
+    "gorsel": "img/kim_orb_p217_q7.jpg",
+    "siklar": [
+      "A) X₂Y₃",
+      "B) X₃Y₂",
+      "C) X₃Y",
+      "D) XY₃",
+      "E) XY"
+    ],
+    "cevap": "B) X₃Y₂",
+    "aciklama": "Grafiğe göre başlangıçta hem X hem de Y elementinden 36'şar gram alınmıştır. Tepkime sonunda X tamamen tükenmiş (36 g harcanmış), Y'den ise 22 g artmıştır. Buna göre harcanan Y kütlesi 36 - 22 = 14 gramdır. Harcanan maddelerin mol sayıları n = m / Mₐ formülüyle bulunur: n(X) = 36 / 24 = 1,5 mol ve n(Y) = 14 / 14 = 1 mol. Bileşiğin formülü, elementlerin tepkimeye giren mol sayılarının en küçük tam sayılarla ifade edilmiş oranıdır. X : Y = 1,5 : 1 oranını 2 ile genişletirsek 3 : 2 elde edilir; dolayısıyla bileşiğin formülü X₃Y₂ olur."
+  },
+  {
+    "id": "kim_07_orb_vis_005",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "N₂ ve O₂ gazlarının tepkimesinde maddelerin mol sayılarının zamanla değişim grafiği verilmiştir.\n\nBuna göre oluşan X bileşiğinin formülü nedir?",
+    "gorsel": "img/kim_orb_p217_q8.jpg",
+    "siklar": [
+      "A) NO",
+      "B) N₂O₄",
+      "C) N₂O",
+      "D) N₂O₃",
+      "E) N₂O₅"
+    ],
+    "cevap": "B) N₂O₄",
+    "aciklama": "Grafikte zamanla mol sayısı azalan N₂ ve O₂ tepkimeye giren maddeler, mol sayısı 0'dan artan X ise oluşan üründür. N₂ gazı 0,4 molden 0 mole düştüğü için 0,4 mol harcanmıştır. O₂ gazı 1,2 molden 0,4 mole düştüğü için 1,2 - 0,4 = 0,8 mol harcanmıştır. Aynı sürede 0,4 mol X bileşiği oluşmuştur. Mol sayılarını en küçük tam sayılara çevirmek için tüm değerleri 0,4'e bölersek tepkime denklemi 1 N₂ + 2 O₂ → 1 X olur. Tepkimede atom sayısı korunduğundan 1 mol X bileşiğinde 2 mol N atomu ve 2 × 2 = 4 mol O atomu bulunur; yani X bileşiğinin formülü N₂O₄'tür."
+  },
+  {
+    "id": "kim_07_orb_vis_006",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "7. Kimyasal Tepkimeler ve Hesaplamalar",
+    "seviye": "Orta",
+    "soru": "KCl ve KClO₃ katılarından oluşan 40 gramlık karışım bir deney tüpüne koyularak şekildeki düzenekte ısıtılıyor.\n\nTepkime tamamlandığında NK'da 6,72 L O₂ gazı oluştuğuna göre karışımdaki KCl katısının kütlece %'si kaçtır?\n\n(KCl: 74, KClO₃: 122 g/mol)",
+    "gorsel": "img/kim_orb_p218_q2.jpg",
+    "siklar": [
+      "A) 39",
+      "B) 40",
+      "C) 41",
+      "D) 45",
+      "E) 48"
+    ],
+    "cevap": "A) 39",
+    "aciklama": "Bu düzenekte ısıtma işlemi yapıldığında karışımdaki KCl katısı bozunmazken KClO₃ katısı ısı etkisiyle parçalanarak KCl katısı ve O₂ gazı oluşturur:\n2KClO₃(k) → 2KCl(k) + 3O₂(g)\n\n1. Adım (O₂ gazının mol sayısını bulma): Normal koşullarda (NK) 1 mol gaz 22,4 L hacim kaplar. Buna göre açığa çıkan O₂ gazının mol sayısı:\nn(O₂) = 6,72 / 22,4 = 0,3 mol\n\n2. Adım (KClO₃ katısının mol sayısını ve kütlesini bulma): Tepkime denklemine göre 3 mol O₂ gazı oluşması için 2 mol KClO₃ ayrışmalıdır. O hâlde 0,3 mol O₂ oluştuğunda tepkimeye giren KClO₃ miktarı:\nn(KClO₃) = 0,3 × (2 / 3) = 0,2 mol\nKClO₃'ın mol kütlesi 122 g/mol olduğundan karışımdaki KClO₃ kütlesi:\nm(KClO₃) = 0,2 × 122 = 24,4 g\n\n3. Adım (KCl katısının kütlesini ve kütlece yüzdesini bulma): Karışım toplam 40 g olduğu için karışımdaki KCl kütlesi:\nm(KCl) = 40 - 24,4 = 15,6 g\nKütlece % KCl = (15,6 / 40) × 100 = %39 bulunur. Doğru cevap A seçeneğidir."
   }
 ]

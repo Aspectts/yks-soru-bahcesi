@@ -423,5 +423,1297 @@
     ],
     "cevap": "B) I ve II",
     "aciklama": "Adezyon farklı cins moleküllerin birbirini çekmesi, kohezyon aynı cins moleküllerin birbirini çekmesi, yüzey gerilimi ise kohezyon etkisiyle sıvı yüzeyinde oluşan gerginliktir.\nI. Havlu kâğıdın suyu emmesi, kılcallık (adezyon ve kohezyon) olayıdır; örnek verilebilir.\nII. Bazı böceklerin su üzerinde yürüyebilmesi, suyun yüzey gerilimi sayesindedir; örnek verilebilir.\nIII. Gemilerin yüzmesi sıvıların kaldırma kuvveti ve ortalama özkütle ile ilgilidir.\nIV. Seyahat balonlarının hareketi gazların kaldırma kuvveti ve özkütle farkı ile ilgilidir.\nBu nedenle doğru cevap I ve II (B) şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_vis_001",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Bazı sıvıların özkütleleri Tablo-1'de, kütle-hacim değerleri belirlenen sıvılar ise Tablo-2'de verilmiştir. Buna göre, K, L ve M sıvıları Tablo-1'de verilen sıvılardan hangileridir?",
+    "gorsel": "img/fiz_bs_p15_q1.jpg",
+    "siklar": [
+      "A) K: Zeytinyağı, L: Su, M: Aseton",
+      "B) K: Zeytinyağı, L: Eter, M: Su",
+      "C) K: Eter, L: Zeytinyağı, M: Su",
+      "D) K: Aseton, L: Zeytinyağı, M: Su",
+      "E) K: Eter, L: Aseton, M: Zeytinyağı"
+    ],
+    "cevap": "B) K: Zeytinyağı, L: Eter, M: Su",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Özkütle (d), bir maddenin birim hacminin kütlesidir ve d = m / V formülüyle hesaplanır (m: kütle, V: hacim).\n2. Tablo-2'deki her bir sıvının özkütlesini hesaplayalım:\n   • K sıvısı: d_K = 180 g / 200 cm³ = 0,9 g/cm³ → Tablo-1'e göre Zeytinyağı.\n   • L sıvısı: d_L = 70 g / 100 cm³ = 0,7 g/cm³ → Tablo-1'e göre Eter.\n   • M sıvısı: d_M = 150 g / 150 cm³ = 1 g/cm³ → Tablo-1'e göre Su.\n3. Sırasıyla K = Zeytinyağı, L = Eter, M = Su olduğundan doğru yanıt B seçeneğidir."
+  },
+  {
+    "id": "fiz_02_bs_vis_002",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "K sıvısının kütle - hacim grafiği aşağıdaki gibidir. K sıvısının, 5 cm³ iken özkütlesi d₁ ve 15 cm³ iken özkütlesi d₂ olduğuna göre, d₁ / d₂ oranı kaçtır?",
+    "gorsel": "img/fiz_bs_p15_q2.jpg",
+    "siklar": [
+      "A) 1/4",
+      "B) 1/3",
+      "C) 1",
+      "D) 3",
+      "E) 4"
+    ],
+    "cevap": "C) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Özkütle, d = m / V bağıntısı ile bulunur ve sabit sıcaklık ile basınç altında saf bir maddenin özkütlesi madde miktarına (hacmine) bağlı değildir, sabittir.\n2. Bunu grafikten de doğrudan doğrulayabiliriz:\n   • Hacim 5 cm³ iken kütle 20 g'dır → d₁ = 20 / 5 = 4 g/cm³.\n   • Hacim 15 cm³ iken kütle 60 g'dır → d₂ = 60 / 15 = 4 g/cm³.\n3. İki değerin oranı: d₁ / d₂ = 4 / 4 = 1 olur. Doğru yanıt C seçeneğidir."
+  },
+  {
+    "id": "fiz_02_bs_vis_003",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "X ve Y sıvılarının kütle hacim grafiği şekilde verilmiştir. Buna göre, X sıvısının özkütlesinin (d_X), Y sıvısının özkütlesine (d_Y) oranı, d_X / d_Y kaçtır?",
+    "gorsel": "img/fiz_bs_p16_q6.jpg",
+    "siklar": [
+      "A) 8",
+      "B) 4",
+      "C) 2",
+      "D) 1",
+      "E) 0,5"
+    ],
+    "cevap": "B) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Kütle-hacim grafiğinde herhangi bir noktanın kütle değerini hacim değerine bölerek özkütleyi (d = m / V) buluruz.\n2. Grafikteki köşe noktalarını okuyalım:\n   • X sıvısı için hacim 2V iken kütle 4m'dir → d_X = 4m / (2V) = 2 · (m / V).\n   • Y sıvısı için hacim 4V iken kütle 2m'dir → d_Y = 2m / (4V) = ½ · (m / V).\n3. İki özkütlenin oranı:\n   d_X / d_Y = 2 / (½) = 4 bulunur. Doğru yanıt B seçeneğidir."
+  },
+  {
+    "id": "fiz_02_bs_vis_004",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki tabloda bazı maddelerin T sıcaklığındaki özkütleleri sıralanmıştır. Alkolün, aynı sıcaklık ve basınçtaki özkütlesi yaklaşık 0,8 g/cm³ olduğuna göre, alkolün içerisine bırakılan hangi maddelerin alkolün yüzeyine çıkması beklenir?",
+    "gorsel": "img/fiz_bs_p16_q8.jpg",
+    "siklar": [
+      "A) Tahta",
+      "B) Cam",
+      "C) Kâğıt ve cam",
+      "D) Tahta ve kâğıt",
+      "E) Kum ve cam"
+    ],
+    "cevap": "A) Tahta",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Bir katı cisim sıvı içerisine bırakıldığında, cismin özkütlesi sıvının özkütlesinden küçükse cisim sıvı yüzeyine çıkar (yüzer); büyükse dibe batar.\n2. Alkolün özkütlesi 0,8 g/cm³ verilmiştir. Tablodaki maddeleri bu değerle karşılaştıralım:\n   • Cam: 2,5 g/cm³ > 0,8 g/cm³ (batar)\n   • Kâğıt: 0,9 g/cm³ > 0,8 g/cm³ (batar)\n   • Kum: 1,3 g/cm³ > 0,8 g/cm³ (batar)\n   • Tahta: 0,7 g/cm³ < 0,8 g/cm³ (yüzeye çıkar)\n3. Özkütlesi alkolden küçük olan tek madde tahta olduğu için doğru yanıt A seçeneğidir."
+  },
+  {
+    "id": "fiz_02_bs_vis_005",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Tabloda K, L, M saf maddelerinin kütle, hacim ve sıcaklık değerleri verilmiştir. Buna göre, maddeler ile ilgili yapılan yorumlardan hangisi doğru olabilir? (Maddelerin sıcaklık artışları ile doğru orantılı genleştikleri kabul edilecektir.)",
+    "gorsel": "img/fiz_bs_p17_q3.jpg",
+    "siklar": [
+      "A) Üçü de farklı cins maddedir.",
+      "B) Üçü de aynı cins maddedir.",
+      "C) K ve L aynı, M farklı cins maddedir.",
+      "D) L ve M aynı, K farklı cins maddedir.",
+      "E) K ve M aynı, L farklı cins maddedir."
+    ],
+    "cevap": "D) L ve M aynı, K farklı cins maddedir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Özkütle saf maddeler için aynı sıcaklık ve basınç altında ayırt edici bir özelliktir (d = m / V).\n2. Tablodaki her maddenin kendi sıcaklığındaki özkütlesini hesaplayalım:\n   • K (10 °C'ta): d_K = 20 g / 40 cm³ = 0,5 g/cm³\n   • L (10 °C'ta): d_L = 20 g / 35 cm³ = 4 / 7 ≈ 0,57 g/cm³\n   • M (20 °C'ta): d_M = 16 g / 32 cm³ = 0,5 g/cm³\n3. K ve L aynı sıcaklıkta (10 °C) farklı özkütle değerlerine sahip olduğu için kesinlikle farklı cins maddelerdir.\n4. M maddesi 20 °C'ta 0,5 g/cm³ özkütleye sahiptir. Sıcaklığı 10 °C'a düşürüldüğünde M büzülür (hacmi azalır) ve özkütlesi artarak 0,5 g/cm³'ten büyük olur.\n5. Dolayısıyla 10 °C sıcaklıkta M'nin özkütlesi K'ninkine (0,5 g/cm³) eşit olamaz ama L'ninkine (0,57 g/cm³) eşit olabilir. Bu durumda L ve M aynı, K farklı cins madde olabilir.\nDoğru cevap D) L ve M aynı, K farklı cins maddedir. olur."
+  },
+  {
+    "id": "fiz_02_bs_vis_006",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Kütlesi 500 gram olan dereceli bir kapta 220 mL hacimli su varken, taban uzunluğu 3 cm olan kare prizma şeklideki bir metal parçası bırakıldığında sistemin toplam kütlesi 792 gram oluyor. Cismin özkütlesi 2 g/cm³ olduğuna göre yüksekliği kaç cm³ tür? (d_su = 1 g/cm³, kaptan sıvı taşmamaktadır.)",
+    "gorsel": "img/fiz_bs_p17_q4.jpg",
+    "siklar": [
+      "A) 4",
+      "B) 7",
+      "C) 8",
+      "D) 9",
+      "E) 12"
+    ],
+    "cevap": "A) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Başlangıçtaki suyun kütlesini bulalım (1 mL = 1 cm³):\n   m_su = V_su · d_su = 220 cm³ × 1 g/cm³ = 220 g.\n2. Başlangıçtaki kap + su toplam kütlesi:\n   500 g + 220 g = 720 g.\n3. Kaba metal parçası bırakıldığında sıvı taşmadığına göre toplam kütle artışı cismin kütlesini verir:\n   m_cisim = 792 g - 720 g = 72 g.\n4. Cismin hacmini özkütle formülünden (d = m / V → V = m / d) bulalım:\n   V_cisim = 72 g / 2 g/cm³ = 36 cm³.\n5. Cisim taban kenarı 3 cm olan kare prizma olduğuna göre yüksekliği (h):\n   V_cisim = a · a · h → 36 = 3 × 3 × h → 36 = 9 · h → h = 4 cm bulunur (soruda yükseklik birimi basım hatasıyla cm³ yazılmıştır).\nDoğru cevap A) 4 olur."
+  },
+  {
+    "id": "fiz_02_bs_vis_007",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Düşey kesiti Şekil - I'deki gibi olan kabın içerisinde bir miktar gaz ve sızdırmaz, sürtünmesiz piston üzerinde m kütlesi varken kaptaki gazın hacmi V, gazın kütlesi M ve özkütlesi d dir. Daha sonra piston üzerine bir tane daha m kütlesi bırakıldığında kap Şekil II'deki gibi dengeye geliyor. Kaptaki gaz hal değiştirmediğine ve sıcaklık sabit kaldığına göre, ikinci kütle eklendiğinde V, M ve d değerleri nasıl değişir?",
+    "gorsel": "img/fiz_bs_p18_q5.jpg",
+    "siklar": [
+      "A) V: Azalır, M: Değişmez, d: Artar",
+      "B) V: Azalır, M: Azalır, d: Değişmez",
+      "C) V: Değişmez, M: Değişmez, d: Değişmez",
+      "D) V: Azalır, M: Artar, d: Artar",
+      "E) V: Azalır, M: Değişmez, d: Azalır"
+    ],
+    "cevap": "A) V: Azalır, M: Değişmez, d: Artar",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Hacim (V): Piston üzerine bir tane daha m kütlesi eklendiğinde gaz üzerindeki basınç artar ve piston aşağı doğru hareket eder. Bu nedenle gazın kapladığı hacim V azalır.\n2. Kütle (M): Piston sızdırmaz olduğu için kaba gaz girişi veya kaptan gaz çıkışı yoktur. Bu nedenle gazın kütlesi M değişmez.\n3. Özkütle (d): Özkütle formülü d = M / V şeklindedir. Gazın kütlesi M sabit kalırken hacmi V azaldığı için özkütle d artar.\nDoğru cevap A) V: Azalır, M: Değişmez, d: Artar olur."
+  },
+  {
+    "id": "fiz_02_bs_vis_008",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Sabit sıcaklık ve basınç altında K ve L maddelerine ait kütle - hacim grafiği şekilde verilmiştir. K'nin hacmi V_K, L'ninki V_L olup, V_K / V_L = 3 olduğuna göre, cisimlerin kütleleri M_K / M_L oranı kaçtır?",
+    "gorsel": "img/fiz_bs_p18_q7.jpg",
+    "siklar": [
+      "A) 6",
+      "B) 9",
+      "C) 12",
+      "D) 18",
+      "E) 24"
+    ],
+    "cevap": "D) 18",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Kütle - hacim grafiğinden K ve L maddelerinin özkütlelerini (d = m / V) okuyalım:\n   • K doğrusu (V, 2m) noktasından geçiyor → d_K = 2m / V.\n   • L doğrusu (3V, m) noktasından geçiyor → d_L = m / (3V).\n2. Özkütlelerin oranını bulalım:\n   d_K / d_L = (2m / V) / (m / 3V) = 2 × 3 = 6.\n3. Kütle formülü M = d · V olduğundan kütlelerin oranı:\n   M_K / M_L = (d_K / d_L) × (V_K / V_L) = 6 × 3 = 18 bulunur.\nDoğru cevap D) 18 olur."
+  },
+  {
+    "id": "fiz_02_bs_vis_009",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Bir sıvının kütle - hacim grafiği şekildeki gibidir. Buna göre, grafiğin I, II, III bölümlerinin hangilerinde ok yönünde sıvının özkütlesi azalmıştır?",
+    "gorsel": "img/fiz_bs_p18_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Kütle - hacim grafiğinde herhangi bir noktanın orijine (0, 0) olan doğrusunun eğimi, o andaki özkütleyi (d = Kütle / Hacim) verir.\n2. Bölümleri tek tek inceleyelim:\n   • I. bölüm: Doğrunun uzantısı orijinden (0, 0) geçmektedir. Kütle ve hacim aynı oranda arttığı için özkütle değişmez (sabittir).\n   • II. bölüm: Kütle 4m değerinde sabit kalırken hacim 3V'den 5V'ye artmaktadır. d = m / V formülüne göre kütle sabit, hacim arttığı için özkütle azalır.\n   • III. bölüm: Doğrunun uzantısı yine orijinden (0, 0) geçmektedir. Kütle ve hacim aynı oranda azaldığı için özkütle değişmez (sabittir).\n3. Dolayısıyla sıvının özkütlesi yalnızca II. bölümde azalmıştır.\nDoğru cevap B) Yalnız II olur."
+  },
+  {
+    "id": "fiz_02_bs_vis_010",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Hacimleri 10 V olan şekildeki kaplarda K kabında 3d özkütleli 4V hacimli, L kabında 2d özkütleli 6V hacimli sıvılar bulunmaktadır.\n\nK kabına d₁, L kabına d₂ özkütleli sıvılardan kaplar doluncaya kadar ilave ediliyor.\n\nSon durumda kaplardaki sıvı kütleleri eşit olduğuna göre,\nI. Kaplara doldurulan d₁ ve d₂ özkütleli sıvıların kütleleri eşittir.\nII. d₁ özkütlesi, d₂ özkütlesinden küçüktür.\nIII. Başlangıçta kaplardaki sıvıların kütleleri eşittir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p21_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Başlangıçtaki sıvı kütlelerini m = d · V formülüyle hesaplayalım:\n   • K kabındaki sıvı: m_K = 3d · 4V = 12dV\n   • L kabındaki sıvı: m_L = 2d · 6V = 12dV\n   Başlangıçta her iki kaptaki sıvı kütleleri eşittir. (III. yargı doğru)\n2. Kapların tamamı 10V hacimli olduğundan doluncaya kadar eklenecek hacimler:\n   • K kabına eklenen hacim: 10V - 4V = 6V (eklenen kütle = 6V · d₁)\n   • L kabına eklenen hacim: 10V - 6V = 4V (eklenen kütle = 4V · d₂)\n3. Son durumda kaplardaki toplam kütleler eşit olduğuna göre:\n   12dV + 6V · d₁ = 12dV + 4V · d₂  ⇒  6V · d₁ = 4V · d₂\n   Bu eşitlik, kaplara eklenen d₁ ve d₂ özkütleli sıvıların kütlelerinin eşit olduğunu gösterir. (I. yargı doğru)\n4. 6d₁ = 4d₂ eşitliğinden 3d₁ = 2d₂ elde edilir; yani d₁ < d₂ dir. (II. yargı doğru)\nDoğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_vis_011",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Her birinin kütlesi 40 g olan özdeş dört metal bilye özkütlesi 3g/cm³ olan sıvı ile dolu taşırma kabına atıldığında 30 cm³ sıvı taşıyor.\n\nBuna göre,\nI. Bir bilyenin hacmi 10 cm³ tür.\nII. Bilyelerin özkütlesi 3,5g/cm³ tür.\nIII. Taşırma kabındaki kütle artışı 70 gramdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p21_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Şekle baktığımızda taşma düzeyini gösteren kesikli çizginin altında 2 bilyenin tamamı, üstteki 2 bilyenin ise yarısı sıvı içindedir. Yani sıvı içinde kalan toplam bilye hacmi 1V + 1V + ½V + ½V = 3V kadardır.\n2. Taşırma kabı ağzına kadar dolu olduğu için taşan sıvının hacmi batan hacme eşittir:\n   3V = 30 cm³  ⇒  V = 10 cm³ (bir bilyenin hacmi). (I. yargı doğru)\n3. Bir bilyenin kütlesi 40 g, hacmi 10 cm³ olduğuna göre özkütlesi:\n   d = m / V = 40 / 10 = 4 g/cm³ tür. (3,5 g/cm³ değildir; II. yargı yanlış)\n4. Kaba 4 bilye atıldığı için eklenen toplam kütle: 4 × 40 g = 160 g.\n   Taşan sıvının kütlesi: m_taşan = d_sıvı · V_taşan = 3 × 30 = 90 g.\n   Taşırma kabındaki net kütle artışı: 160 g - 90 g = 70 g olur. (III. yargı doğru)\nDoğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_026",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "İnsanlar, ihtiyaçlarına cevap verecek şekilde eşyaları geliştirirken özkütlesi daha büyük veya daha küçük olan malzemeleri tercih edebilir.\n\nBuna göre;\nI. dört kişilik yemek masasının altı kişilik daha büyük bir masayla değiştirilmesi,\nII. çiçek vazosunun rüzgârdan savrulmaması için daha ağır ama aynı boyut ve biçimde olan başka bir vazoyla değiştirilmesi,\nIII. hafif bir tatlı kaşığının daha ağır bir kaşıkla değiştirilmesi\neylemlerinden hangileri kesinlikle özkütlesi daha büyük yeni bir eşya yapımını gerektirir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nÖzkütle d = m / V formülüyle bulunur. Bir maddenin kesinlikle daha büyük özkütleli olabilmesi için aynı hacimde kütlesinin artması gerekir.\n• I. Masa 4 kişilikten 6 kişiliğe büyütüldüğünde hacmi de artar; aynı malzemeden (aynı özkütleden) yapılmış olabilir. Kesin değildir.\n• II. Vazo \"aynı boyut ve biçimde\" (yani hacmi V sabit) ama \"daha ağır\" (yani kütlesi m daha büyük) olduğundan d = m / V gereği özkütlesi kesinlikle daha büyüktür.\n• III. Tatlı kaşığı daha ağır yapılırken boyutu ve hacmi artırılarak aynı malzemeden üretilmiş olabilir. Kesin değildir.\nDoğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_vis_012",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "K, L ve M kaplarında bir miktar sıvı vardır. K sıvısı ısıtılıyor, L sıvısına aynı sıvıdan aynı sıcaklıkta sıvı ilave ediliyor ve M sıvısından dışarıya biraz sıvı dökülüyor.\n\nKaplardaki sıvıların kütle - hacim grafiği I, II ve III te verildiğine göre, bu grafiklerden I, II ve III hangi kaplara aittir?\n(Buharlaşma ve kaptan sıvı taşması ihmal ediliyor.)",
+    "gorsel": "img/fiz_bs_p22_q5.jpg",
+    "siklar": [
+      "A) I: K, II: L, III: M",
+      "B) I: K, II: M, III: L",
+      "C) I: L, II: K, III: M",
+      "D) I: L, II: M, III: K",
+      "E) I: M, II: K, III: L"
+    ],
+    "cevap": "C) I: L, II: K, III: M",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. L kabına aynı sıvıdan aynı sıcaklıkta sıvı eklendiğinde kütle ve hacim doğru orantılı olarak artar (özkütle sabit kalır). Bu durum I. grafikteki gibi orijinden dışarı doğru artan doğrusal grafikle gösterilir. Yani I → L kabıdır.\n2. K sıvısı ısıtıldığında madde eklenip çıkarılmadığı için kütle sabit kalır, ancak sıvı genleştiği için hacmi artar. Bu durum II. grafikteki gibi kütlenin sabit kalıp hacmin arttığı yatay okla gösterilir. Yani II → K kabıdır.\n3. M sıvısından dışarıya sıvı döküldüğünde hem kütle hem hacim doğru orantılı olarak azalır (özkütle sabit kalır). Bu durum III. grafikteki gibi orijine doğru geri inen okla gösterilir. Yani III → M kabıdır.\nDoğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_027",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Bir kabın tamamı d özkütleli sıvı ile doludur. Sıvının yarısı dökülüp kalan kısmın yarısı 2d özkütleli sıvı ile diğer yarısı 4d özkütleli sıvı ile dolduruluyor.\n\nSon durumda karışımın kütlesi ilk durumdakinin kaç katıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3/2",
+      "B) 2",
+      "C) 5/2",
+      "D) 3",
+      "E) 7/2"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. İşlemleri kolaylaştırmak için kabın toplam hacmine 4V diyelim.\n2. Başlangıçta kabın tamamı d özkütleli sıvıyla dolu olduğundan ilk kütle:\n   m_ilk = 4V · d = 4dV\n3. Sıvının yarısı (2V hacmi) döküldüğünde kapta 2V hacminde d özkütleli sıvı kalır:\n   m_kalan = 2V · d = 2dV\n4. Boşalan 2V lik kısmın yarısı (V hacmi) 2d özkütleli sıvıyla, diğer yarısı (V hacmi) 4d özkütleli sıvıyla doldurulur. Eklenen kütleler:\n   • 2d özkütleli sıvıdan: V · 2d = 2dV\n   • 4d özkütleli sıvıdan: V · 4d = 4dV\n5. Son durumdaki toplam kütle:\n   m_son = 2dV + 2dV + 4dV = 8dV\n6. Oran: m_son / m_ilk = 8dV / 4dV = 2 katıdır.\nDoğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_028",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Bilgi: Maddelerin bir kısmının özkütlesi sıcaklığı ile ters orantılıdır.\n\nYukarıdaki bilgiye göre,\nI. Kışın hava sıcaklığı 0 °C iken göllerin diplerindeki sıcaklık +4 °C dir.\nII. Deniz akıntılarında sıcak suyun üstten soğuk suyun alttan akmasıdır.\nIII. 0 °C de buza tuz dökülünce erimesidir.\nyargılarından hangileri örnek verilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nVerilen bilgiye göre sıcaklık arttıkça özkütle azalmalı, sıcaklık azaldıkça özkütle artmalıdır (ters orantı).\n• I. Suyun 0 °C ile +4 °C arasındaki davranışı özel bir durumdur: 0 °C tan +4 °C a çıkarken suyun özkütlesi artar (ters orantılı değil, bu aralıkta doğru orantılıdır). Bu nedenle örnek verilemez.\n• II. Denizlerde sıcak suyun özkütlesi soğuk suyunkinden küçük olduğu için sıcak su üstten, soğuk su alttan akar. Sıcaklık ile özkütle ters orantılıdır, örnek verilebilir.\n• III. 0 °C ta buza tuz dökülünce erimesi, safsızlığın donma noktasını düşürmesiyle ilgilidir; özkütle-sıcaklık ters orantısına örnek değildir.\nDoğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_vis_013",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Plastik birçok kimyasal formüle sahip özel bir molekül grubunun adıdır. Bu moleküller, kimyasal özelliklerine ve kullanım amaçlarına göre kodlanmıştır. Bu ürün hangi madde ile üretilmişse onun kodu üzerine yazılır.\n\nAşağıda bazı plastik türlerinin kimyasal özelliklerine göre kodları ve özkütle değerleri verilmiştir.\n\nTablodaki verilere göre,\nI. PET ve PVC koduna sahip ürünler su kaynaklarının derinliklerinde bulunabilirler.\nII. LDPE ve PP koduna sahip ürünler su kaynaklarının yüzeylerinde bulunabilirler.\nIII. PS koduna sahip ürünler sağlığa zararlıdır.\nyargılarından hangileri söylenebilir?\n(Su özkütlesi 1 g/cm³ tür.)",
+    "gorsel": "img/fiz_bs_p22_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nSuyun özkütlesi 1 g/cm³ tür. Bir cismin suda batması (derinlikte bulunması) için özkütlesinin 1 g/cm³ ten büyük, yüzmesi (yüzeyde bulunması) için 1 g/cm³ ten küçük olması gerekir.\n• I. Tabloya göre PET (1,30 - 1,33 g/cm³) ve PVC (1,32 - 1,42 g/cm³) plastiklerinin özkütlesi sudan büyüktür; suda batarak su kaynaklarının derinliklerinde bulunabilirler. (I. yargı doğru)\n• II. Tabloya göre LDPE (0,91 - 0,93 g/cm³) ve PP (0,90 - 0,92 g/cm³) plastiklerinin özkütlesi sudan küçüktür; suda yüzerek su kaynaklarının yüzeylerinde bulunabilirler. (II. yargı doğru)\n• III. Tabloda plastiklerin yalnızca kullanıldığı ürünler, kodları ve özkütleleri verilmiştir; sağlığa zararlı olup olmadıklarına dair bir bilgi yoktur. (III. yargı söylenemez)\nDoğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_vis_014",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Şekilde, boyalı su içine daldırılan ince kâğıt parçasında, kılcallığın etkisiyle sıvının yükselişi gösterilmektedir.\n\nBuna göre, yukarıdaki durumların hangilerinde aynı olayın etkisi vardır?",
+    "gorsel": "img/fiz_bs_p23_q1.jpg",
+    "siklar": [
+      "A) Yalnız K",
+      "B) Yalnız L",
+      "C) Yalnız M",
+      "D) L ve M",
+      "E) K, L ve M"
+    ],
+    "cevap": "D) L ve M",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Sorudaki ilk görselde sıvının ince kâğıt gözeneklerinde yükselmesi kılcallık olayını gösterir. Kılcallık, adezyon ve kohezyon kuvvetlerinin etkisiyle sıvının ince boru veya gözeneklerde yükselmesi ya da alçalmasıdır. K durumunda su damlalarının yüzeyde durması adezyon ve yüzey gerilimi ile ilgilidir, kılcallık değildir. L durumunda gazyağının fitildeki ince boşluklarda yükselmesi ve M durumunda suyun ağacın ince odun borularında üst dallara taşınması kılcallık olayıdır. Doğru cevap D) L ve M şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_vis_015",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Özdeş tüplerin içindeki farklı sıvıların durumu aşağıda görülmektedir.\n\nBuna göre, her bir kap için sıvı molekülleri arasındaki kohezyon kuvveti (F_kh) ve sıvı ile tüp arasındaki adezyon (F_ad) kuvvetlerinin büyüklükleri ile ilgili,\nI. K kabında F_ad > F_kh dir.\nII. L kabında F_ad = F_kh dir.\nIII. M kabında F_kh > F_ad dir.\nyorumlarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p23_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Sıvı molekülleri arasındaki çekim kuvvetine kohezyon (F_kh), sıvı ile kap/tüp yüzeyi arasındaki çekim kuvvetine adezyon (F_ad) denir. K kabında sıvı ince tüpte yükselmiş ve yüzeyi içbükey olmuştur; bu durum tüpün sıvıyı daha çok çektiğini yani F_ad > F_kh olduğunu gösterir (I doğru). L kabında sıvı seviyesi değişmemiş ve yüzey düz kalmıştır; yani F_ad = F_kh dir (II doğru). M kabında sıvı tüpte alçalmış ve yüzeyi dışbükey olmuştur; sıvı molekülleri birbirini daha çok çektiği için F_kh > F_ad dir (III doğru). Doğru cevap E) I, II ve III şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_vis_016",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Şekilde gösterilen su damlasının üzerindeki K ve L noktaları ile içindeki M noktasında, bir moleküle etki eden kohezyon kuvvetlerinin büyüklükleri F_K, F_L ve F_M dir.\n\nBuna göre, bu büyüklükler arasındaki sıralama aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": "img/fiz_bs_p23_q3.jpg",
+    "siklar": [
+      "A) F_K = F_L > F_M",
+      "B) F_K > F_L > F_M",
+      "C) F_M > F_K = F_L",
+      "D) F_K = F_L = F_M",
+      "E) F_M > F_L > F_K"
+    ],
+    "cevap": "A) F_K = F_L > F_M",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Sıvının içindeki M noktasında bulunan bir molekül, her yönden diğer su molekülleri tarafından eşit büyüklükte kohezyon kuvvetleriyle çekilir. Bu kuvvetler birbirini dengelediği için bileşke kohezyon kuvveti F_M sıfır olur. Yüzeydeki K ve L noktalarında ise moleküllerin dış tarafında su molekülü yoktur; sadece sıvının iç tarafına doğru net bir çekim kuvveti etki eder (yüzey geriliminin nedeni budur). Her ikisi de aynı sıvının yüzeyinde olduğu için F_K = F_L > F_M sıralaması elde edilir. Doğru cevap A) F_K = F_L > F_M şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_vis_017",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Aşağıda Şekil I'de su yüzeyine bırakılan kâğıt parçaları görülmektedir. Su yüzeyine sıvı sabun damlatıldığında Şekil II'deki durum oluşmaktadır.\n\nYapılan gözlemle ilgili,\nI. Kâğıt parçalarının su yüzeyinde durmalarının nedeni yüzey gerilimidir.\nII. Sıvı sabun su yüzeyindeki gerilimi azaltmıştır.\nIII. Kâğıt parçaları yüzey geriliminin azalmadığı bölgelere hareket etmiştir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p23_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Kâğıt parçaları su yüzeyindeki moleküllerin birbirini çekerek oluşturduğu gergin zar etkisi, yani yüzey gerilimi sayesinde su yüzeyinde kalır (I doğru). Suya sabun veya deterjan eklenmesi su molekülleri arasındaki kohezyonu zayıflatır ve yüzey gerilimini azaltır (II doğru). Ortaya sabun damlatıldığında ortadaki yüzey gerilimi düşer, kenarlardaki büyük yüzey gerilimi kâğıt parçalarını yüzey geriliminin azalmadığı kenar bölgelere doğru çeker (III doğru). Doğru cevap E) I, II ve III şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_vis_018",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Aşağıda bir küp için bazı grafikler çizilmiştir.\n\nBuna göre, bu grafiklerden hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p23_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Kenar uzunluğu a olan bir küp için:\n- Kesit alanı = a² dir. Kenar uzunluğu ile karesel olarak arttığı için grafik doğrusal değil, yukarı kıvrılan parabol şeklinde olmalıdır. Bu yüzden I. grafik yanlıştır.\n- Hacim = a³ tür. Kenar uzunluğu arttıkça hacim çok hızlı (küpsel) artar; II. grafikteki eğri bu artışı doğru gösterir.\n- Kesit alanı / Hacim = a² / a³ = 1 / a dır. Kenar uzunluğu arttıkça bu oran ters orantılı olarak azalır; III. grafikteki azalan eğri doğrudur.\nBuna göre doğru cevap D) II ve III şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_029",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "I. Ağacın üst yapraklarına suyun ulaşması\nII. Peçetenin suyu emmesi\nIII. Gazyağı lambasında fitilde yakıtın yükselmesi\n\nYukarıdaki örneklerden hangileri kılcallık ile ilişkilendirilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Kılcallık, sıvıların adezyon ve kohezyon kuvvetlerinin etkisiyle ince borularda veya gözenekli yapılarda yükselmesi ya da alçalmasıdır.\nI. Ağacın köklerindeki suyun ince odun borularıyla üst yapraklara çıkması kılcallıktır.\nII. Peçetenin gözenekleri ince kılcal kanallar gibi davranarak suyu emer (kılcallık).\nIII. Gazyağının fitil lifleri arasındaki boşluklarda yukarı tırmanması kılcallıktır.\nÜç örnek de kılcallık ile ilişkilidir. Doğru cevap E) I, II ve III şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_vis_019",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Aynı maddeden yapılmış taban alanları eşit X, Y, Z cisimlerinin boyları şekildeki gibidir.\n\nBuna göre, düzgün X, Y, Z katılarının ağırlıklarına oranla dayanıklılıkları D_X, D_Y ve D_Z arasındaki ilişki nedir?",
+    "gorsel": "img/fiz_bs_p24_q7.jpg",
+    "siklar": [
+      "A) D_X > D_Y > D_Z",
+      "B) D_X > D_Z > D_Y",
+      "C) D_X = D_Y = D_Z",
+      "D) D_Z > D_X > D_Y",
+      "E) D_Z > D_Y > D_X"
+    ],
+    "cevap": "E) D_Z > D_Y > D_X",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Aynı maddeden yapılmış düzgün geometrik katıların kendi ağırlıklarına oranla dayanıklılığı D = Kesit Alanı / Hacim = S / (S · h) = 1 / h bağıntısıyla bulunur. Yani dayanıklılık yükseklikle (boy ile) ters orantılıdır. Şekilde boylar arasında X > Y > Z ilişkisi olduğu görülmektedir. Boyu en kısa olan Z en dayanıklı, boyu en uzun olan X en az dayanıklıdır. Dolayısıyla sıralama D_Z > D_Y > D_X olur. Doğru cevap E) D_Z > D_Y > D_X şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_vis_020",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "K, L, M silindirlerinin hacim-kesit alanı değerleri şekildeki grafikte verilmiştir.\n\nBuna göre, aynı maddeden yapılmış silindirlerin ağırlıklarına oranla dayanıklılıkları arasındaki büyüklük ilişkisi nedir?",
+    "gorsel": "img/fiz_bs_p24_q8.jpg",
+    "siklar": [
+      "A) K > L > M",
+      "B) L > K > M",
+      "C) K > M > L",
+      "D) M > K > L",
+      "E) M > L > K"
+    ],
+    "cevap": "D) M > K > L",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Aynı maddeden yapılmış silindirlerin ağırlıklarına oranla dayanıklılığı Kesit Alanı / Hacim oranıyla doğru orantılıdır. Grafikteki değerleri yerine yazarsak:\n- K için: 3S / 5V = 0,6 (S/V)\n- L için: S / 3V ≈ 0,33 (S/V)\n- M için: 2S / 2V = 1,0 (S/V)\nBu oranları büyükten küçüğe sıraladığımızda M > K > L elde edilir. Doğru cevap D) M > K > L şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_vis_021",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Kirli bir kazağı yıkarken sıcak su ve deterjan kullanılır.\n\nBu olay, yukarıdaki bilgilerin hangileri kullanılarak açıklanabilir?",
+    "gorsel": "img/fiz_bs_p24_q9.jpg",
+    "siklar": [
+      "A) Yalnız K",
+      "B) Yalnız L",
+      "C) Yalnız M",
+      "D) K ve M",
+      "E) K, L ve M"
+    ],
+    "cevap": "E) K, L ve M",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Çamaşır yıkarken sıcak su ve deterjan kullanılmasının amacı suyun kazağı ve kiri daha kolay ıslatıp gözeneklere nüfuz etmesini sağlamaktır. Sıcaklık artışı yüzey gerilimini azaltır (K). Deterjan ise su molekülleri arasındaki kohezyon kuvvetini düşürür (L). Kohezyon kuvveti azaldığında su ile kumaş/kir arasındaki adezyon kuvveti kohezyondan büyük hale gelir ve su cismi ıslatarak temizler (M). Dolayısıyla olayın açıklanmasında K, L ve M bilgilerinin tamamı kullanılır. Doğru cevap E) K, L ve M şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_030",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Günlük hayatta karşılaşılabilecek;\nI. yağmur damlasının küresel şekil alma eğilimi,\nII. bazı böceklerin göllerdeki suyun yüzeyinde rahatça yürüyebilmeleri,\nIII. bir yüzeye pipetle bırakılan farklı cins sıvı damlalarının farklı şekiller alması\nolaylarından hangileri yüzey geriliminin bir sonucudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Yüzey gerilimi, sıvı yüzeyinin esnek bir zar gibi davranarak yüzey alanını en küçük değerde tutma eğilimidir:\nI. Aynı hacimdeki en küçük yüzey alanına sahip geometrik şekil küredir; yağmur damlasının küresel şekil alma eğilimi yüzey geriliminin sonucudur.\nII. Bazı böceklerin su yüzeyinde batmadan yürüyebilmesi yüzey geriliminin oluşturduğu direnç sayesinde gerçekleşir.\nIII. Farklı cins sıvıların kohezyon kuvvetleri ve buna bağlı yüzey gerilimleri farklı olduğu için aynı yüzeye bırakılan damlaları farklı şekiller (daha basık veya daha küresel) alır.\nÜç olay da yüzey geriliminin sonucudur. Doğru cevap E) I, II ve III şıkkıdır."
+  },
+  {
+    "id": "fiz_02_bs_vis_022",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Kapalı kabın içinde sıvı ve gaz varken sıvı yüzeyine yavaşça bırakılan ataç sıvı yüzeyinde dengede kalıyor.\n\nBuna göre,\nI. K musluğundan kaba gaz pompalanırsa yüzey gerilimi azaldığı için ataç sıvı içine düşebilir.\nII. L musluğu yavaşça açılıp sıvı akışı sağlanırsa yüzey gerilimi artacağından denge durumu değişmez.\nIII. Ortamın sıcaklığı arttırılırsa ataç sıvı tabanına batabilir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p25_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Özkütlesi sıvıdan büyük olan ataç, sıvı yüzeyindeki moleküllerin birbirini çekmesiyle oluşan yüzey gerilimi sayesinde batmadan dengede kalır. Yüzey gerilimini etkileyen faktörleri inceleyelim:\n• I. yargı: K musluğundan kaba gaz pompalanırsa sıvı üzerindeki gaz basıncı artar. Gaz basıncının artması sıvının yüzey gerilimini azaltır; bu nedenle ataç sıvı içine düşebilir (Doğru).\n• II. yargı: L musluğu yavaşça açılıp sıvı akışı sağlanırsa kaptaki gazın hacmi artar, gaz basıncı azalır. Üstteki gaz basıncı azaldığı için yüzey gerilimi artar ve ataç yüzeyde kalmaya devam eder, denge durumu değişmez (Doğru).\n• III. yargı: Ortamın sıcaklığı arttırılırsa sıvı moleküllerinin kinetik enerjisi artar, kohezyon ve yüzey gerilimi azalır. Bu durumda ataç sıvı tabanına batabilir (Doğru).\nDolayısıyla üç yargı da doğrudur. Doğru cevap E) I, II ve III olur."
+  },
+  {
+    "id": "fiz_02_bs_vis_023",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "K, L, M sıvılarının molekülleri arasında oluşan kohezyon ve özdeş kılcal borularla aralarında oluşan adezyon kuvvetlerinin sütun grafikleri şekildeki gibidir.\n\nBuna göre K, L ve M sıvılarının kılcal borulardaki yükselme durumlarından hangileri doğru gösterilmiştir?",
+    "gorsel": "img/fiz_bs_p25_q3.jpg",
+    "siklar": [
+      "A) Yalnız K",
+      "B) Yalnız L",
+      "C) Yalnız M",
+      "D) K ve M",
+      "E) K, L ve M"
+    ],
+    "cevap": "E) K, L ve M",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Kılcal boruda sıvının yükselip alçalması adezyon (sıvı-boru arası çekim) ve kohezyon (sıvı molekülleri arası çekim) kuvvetlerinin büyüklük ilişkisine bağlıdır:\n• Adezyon > Kohezyon ise sıvı boruyu ıslatır ve kılcal boruda yükselir.\n• Kohezyon > Adezyon ise sıvı boruyu ıslatmaz ve kılcal boruda alçalır.\n• Adezyon = Kohezyon ise kılcal borudaki sıvı seviyesi kaptaki seviye ile aynı kalır.\nGrafiklerden her sıvı için değerleri okuyalım:\n• K sıvısı: Adezyon = 3F, Kohezyon = 2F → Adezyon > Kohezyon olduğu için boruda h kadar yükselmesi doğrudur.\n• L sıvısı: Adezyon = 2F, Kohezyon = 3F → Kohezyon > Adezyon olduğu için boruda h kadar alçalması doğrudur.\n• M sıvısı: Adezyon = F, Kohezyon = F → Adezyon = Kohezyon olduğu için boruda aynı seviyede kalması doğrudur.\nDolayısıyla K, L ve M kaplarındaki gösterimlerin tamamı doğrudur. Doğru cevap E) K, L ve M olur."
+  },
+  {
+    "id": "fiz_02_bs_vis_024",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Düzgün kesitli K, L ve M cisimlerine ait kesit alanı ve yükseklik grafiği şekildeki gibidir.\n\nAynı maddeden yapılan cisimler için,\nI. Cisimler silindir şeklinde bir yapıya sahipse en dayanıklı olan M'dir.\nII. K cismi silindir, L dikdörtgen prizma ise K, L'den daha dayanıklıdır.\nIII. Cisimlerin dayanıklılıkları şekillerine bağlı değildir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p26_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Aynı maddeden yapılmış düzgün kesitli (silindir, dikdörtgenler prizması, küp gibi) katı cisimlerin kendi ağırlıklarına karşı dayanıklılığı:\nDayanıklılık = Kesit Alanı / Hacim = S / (S · h) = 1 / h şeklindedir.\nGrafikten cisimlerin yüksekliklerini okuyalım: h_K = 3h, h_L = 2h, h_M = h.\n• I. yargı: Üç cisim de silindir şeklindeyse dayanıklılıkları 1 / (3h), 1 / (2h) ve 1 / h olur. Yüksekliği en küçük olan M'nin dayanıklılığı en büyüktür (Doğru).\n• II. yargı: K silindir, L dikdörtgenler prizması olsa bile ikisi de düzgün kesitli olduğu için dayanıklılıkları yine 1 / h ile bulunur. h_L < h_K olduğundan L, K'den daha dayanıklıdır; yani K, L'den daha dayanıklı değildir (Yanlış).\n• III. yargı: Cisimlerin dayanıklılığı kesit alanı / hacim oranına bağlı olduğu için geometrik şekillerine (örneğin koni, küre veya silindir olmasına) bağlıdır (Yanlış).\nBu nedenle doğru cevap A) Yalnız I olur."
+  },
+  {
+    "id": "fiz_02_bs_vis_025",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Doğum günü için arkadaşına sürpriz yapmak isteyen Zeynep, pastayı, Şekil - I deki gibi tek katlı ve büyük yapmak yerine Şekil - II deki gibi beş parça halinde üst üste yerleştiriyor.\n\nAncak Zeynep pastayı bitirdikten kısa bir süre sonra pastanın çöktüğünü gözlemliyor.\nDerya : Pastanın ağırlığı arttığı için çökmüştür.\nDamla : Pastanın dayanıklılığı azaldığı için çökmüştür.\nSevgi : Pastanın hacmi arttığı için çökmüştür.\nBuna göre hangi öğrencilerin yorumları tek başına pastanın çökmesini doğru açıklayabilir?",
+    "gorsel": "img/fiz_bs_p26_q6.jpg",
+    "siklar": [
+      "A) Yalnız Derya",
+      "B) Yalnız Damla",
+      "C) Yalnız Sevgi",
+      "D) Derya ve Damla",
+      "E) Derya ve Sevgi"
+    ],
+    "cevap": "B) Yalnız Damla",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Katı bir cismin kendi ağırlığına karşı dayanıklılığı yaklaşık olarak Kesit Alanı / Hacim oranıyla (düzgün cisimlerde 1 / h ile) belirlenir.\nZeynep aynı pastayı tek katlı ve geniş yapmak yerine (Şekil - I) dar kesitli 5 parçayı üst üste koyarak (Şekil - II) toplam yüksekliği arttırmış, kesit alanını ise küçültmüştür.\n• Pastanın yüksekliği arttığı için kendi ağırlığına karşı dayanıklılığı azalmıştır ve bu yüzden çökmüştür. Bu durumu doğru açıklayan kişi Damla'dır.\n• Ağırlık veya hacim tek başına çökme nedeni değildir; ayrıca aynı miktar malzemeyle iki pasta da eşit ağırlık ve hacimde olabilir. Derya ve Sevgi'nin yorumları tek başına doğru açıklama yapamaz.\nDoğru cevap B) Yalnız Damla olur."
+  },
+  {
+    "id": "fiz_02_bs_031",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Zor",
+    "soru": "I. Koltukların ayakları neden bir sandalye ayağı kadar uzun değildir?\nII. Asansörlere neden binebilecek maksimum kişi sayısı belirlenir?\nIII. Bina yapımı esnasında neden binayı taşıyan kolonlar çok kalın yapılır?\nYukarıdaki ifadelerden hangileri dayanıklılık ile ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Katı cisimlerin dayanıklılığı iki durumda incelenir: Kendi ağırlığına karşı dayanıklılık (Kesit alanı / Hacim = 1 / yükseklik) ve dış kuvvete karşı dayanıklılık (kesit alanıyla doğru orantılıdır). I. ifadede koltuk sandalyeye göre daha ağır olduğu için ayaklarının yüksekliği kısa tutularak (1 / h) dayanıklılık artırılır. II. ifadede asansör halatlarının kesit alanının taşıyabileceği maksimum yük (dış kuvvete karşı dayanıklılık) belirlenir. III. ifadede bina kolonlarının kesit alanı büyütülerek taşıma dayanıklılığı artırılır. Dolayısıyla üç ifade de dayanıklılık ile ilgilidir. Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_02_bs_032",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Zor",
+    "soru": "Bir kare prizmanın taban boyutları 2 kat artırılıp yüksekliği yarıya indirilirse prizmanın kendi ağırlığına karşı dayanıklılığı öncekinin kaç katına çıkar?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 4",
+      "D) 8",
+      "E) 16"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Düzgün geometrik cisimlerin (prizma, silindir, küp) kendi ağırlığına karşı dayanıklılığı D = Kesit Alanı / Hacim formülüyle bulunur. Taban alanı S, yüksekliği h olan bir kare prizmada Hacim = S · h olduğundan, D = S / (S · h) = 1 / h olur. Yani aynı maddeden yapılmış düzgün bir prizmanın kendi ağırlığına karşı dayanıklılığı taban boyutlarından bağımsızdır, sadece yüksekliğiyle ters orantılıdır. Yükseklik yarıya indirilirse (h → h/2), dayanıklılık D' = 1 / (h/2) = 2 · (1 / h) = 2D olur ve 2 katına çıkar. Doğru cevap B'dir."
+  },
+  {
+    "id": "fiz_02_bs_vis_026",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Zor",
+    "soru": "Aynı maddeden yapılmış K ve L cisimlerinin boyutları şekilde verilmiştir.\nK kare prizmasının kendi ağırlığına karşı dayanıklılığı D_K, L silindirinin kendi ağırlığına karşı dayanıklılığı D_L'dir.\nBuna göre, D_K / D_L oranı kaçtır?",
+    "gorsel": "img/fiz_bs_p29_q3.jpg",
+    "siklar": [
+      "A) 1",
+      "B) 1/2",
+      "C) 1/4",
+      "D) 1/5",
+      "E) 1/10"
+    ],
+    "cevap": "D) 1/5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Aynı maddeden yapılmış düzgün prizma ve silindirlerin kendi ağırlığına karşı dayanıklılığı Kesit Alanı / Hacim = 1 / h ile orantılıdır (taban kenarı a veya yarıçap r sonucu etkilemez). K kare prizmasının yüksekliği h_K = 20 cm olduğundan dayanıklılığı D_K = 1 / 20 ile orantılıdır. L silindirinin yüksekliği h_L = 4 cm olduğundan dayanıklılığı D_L = 1 / 4 ile orantılıdır. Oranlarsak: D_K / D_L = (1/20) / (1/4) = 4 / 20 = 1/5 bulunur. Doğru cevap D'dir."
+  },
+  {
+    "id": "fiz_02_bs_vis_027",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Zor",
+    "soru": "Aynı maddeden yapılmış K ve L küplerinin hacimleri sırasıyla V_K ve V_L, kendi ağırlıklarına karşı dayanıklılıkları sırasıyla D_K ve D_L'dir.\nV_K / V_L = 1/27 olduğuna göre, D_K / D_L oranı kaçtır?",
+    "gorsel": "img/fiz_bs_p29_q4.jpg",
+    "siklar": [
+      "A) 8",
+      "B) 4",
+      "C) 3",
+      "D) 2",
+      "E) 1"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Bir küpün bir kenar uzunluğu a ise hacmi V = a³ olur. Soruda V_K / V_L = 1/27 verildiğine göre (a_K / a_L)³ = 1/27 = (1/3)³ olur; buradan kenar uzunlukları oranı a_K / a_L = 1/3 bulunur. Aynı maddeden yapılmış küplerin kendi ağırlığına karşı dayanıklılığı yükseklikleri (yani kenar uzunlukları) ile ters orantılıdır: D = 1 / a. Buna göre D_K / D_L = (1 / a_K) / (1 / a_L) = a_L / a_K = 3 bulunur. Doğru cevap C'dir."
+  },
+  {
+    "id": "fiz_02_bs_033",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Zor",
+    "soru": "TYT kursunda bir fizik dersi sonrası öğrenciler kendi aralarında aynı malzemeden boşluksuz olarak yapılmış eşit kütleli silindirlerin dayanıklılığı ile ilgili olarak konuşmaktadır.\nBerna: Eşit yarıçaplı olanların kendi ağırlıklarına karşı dayanıklılıkları da eşittir.\nKardelen: Yükseklikleri arttıkça kendi ağırlıklarına karşı dayanıklılıkları da artar.\nSebahat: Eşit yarıçaplı olanların yükseklikleri de eşittir.\nBuna göre, hangi öğrencilerin yorumları doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Berna",
+      "B) Sebahat",
+      "C) Kardelen",
+      "D) Berna ve Sebahat",
+      "E) Kardelen ve Berna"
+    ],
+    "cevap": "D) Berna ve Sebahat",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Silindirler aynı malzemeden (özkütle d aynı) ve eşit kütleli (m aynı) yapıldığına göre hacimleri V = m / d eşit olmalıdır. Silindirin hacmi V = π · r² · h olduğundan, eşit yarıçaplı (r aynı) silindirlerin hacimlerinin eşit olması için yükseklikleri (h) de eşit olmak zorundadır (Sebahat doğru). Silindirin kendi ağırlığına karşı dayanıklılığı D = 1 / h olduğundan, yüksekliği eşit olanların dayanıklılıkları da eşittir (Berna doğru). Yükseklik h arttıkça 1 / h küçüleceği için dayanıklılık artmaz, azalır (Kardelen yanlış). Doğru cevap D'dir."
+  },
+  {
+    "id": "fiz_02_bs_034",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Zor",
+    "soru": "Sıvıların çok ince kılcal yapıların içinde adezyon ve kohezyon kuvvetlerinin etkisiyle yükselmesine kılcallık denir.\nBuna göre,\nI. Kâğıt peçetenin sıvıyı emmesi\nII. Kontakt lensin göze yapışması\nIII. Kesme şekerde çayın yükselmesi\nIV. Yere düşen cıva damlalarının küresel şekil alması\nolaylarından hangilerinde kılcallık etkisi vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) II ve III",
+      "C) I ve III",
+      "D) III ve IV",
+      "E) I, II ve IV"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Kılcallık, sıvıların çok ince gözenekler veya kılcal borular içinde adezyon ve kohezyon kuvvetlerinin etkisiyle yükselmesi ya da alçalması olayıdır. I. Kâğıt peçetenin lifleri arasındaki ince boşluklarda sıvıyı emmesi kılcallıktır. II. Kontakt lensin göze yapışması farklı iki maddenin birbirini tutması yani adezyondur (kılcallık değildir). III. Kesme şekerin gözeneklerinde çayın yükselmesi kılcallıktır. IV. Cıva damlalarının küresel şekil alması kohezyon ve yüzey gerilimi sonucudur (kılcallık değildir). Dolayısıyla I ve III kılcallık olayıdır. Doğru cevap C'dir."
+  },
+  {
+    "id": "fiz_02_bs_035",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Zor",
+    "soru": "Farklı cins moleküllerinin birbirine yapışmasını sağlayan çekim kuvvetine adezyon (yapışma) denir.\nBuna göre, aşağıdakilerden hangisi adezyona örnek olarak gösterilemez?",
+    "gorsel": null,
+    "siklar": [
+      "A) Islak çay tabağının çay bardağına yapışması",
+      "B) Balın bal kavanozundan çıkarılan tahta kaşığa yapışması",
+      "C) Denizden çıktıktan sonra su damlacıklarının vücuda yapışması",
+      "D) Boyanın duvara yapışması",
+      "E) Musluktan akan suyun dağılmadan akması"
+    ],
+    "cevap": "E) Musluktan akan suyun dağılmadan akması",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Adezyon (yapışma), farklı cins moleküller arasındaki çekim kuvvetidir. A'da su-tabak-bardak, B'de bal-tahta kaşık, C'de su-vücut, D'de boya-duvar arasında farklı maddeler birbirine yapıştığı için adezyon etkilidir. E şıkkında ise musluktan akan suyun dağılmadan bir arada akması, aynı cins su moleküllerinin birbirini çekmesinden kaynaklanır ve bu kuvvet kohezyondur. Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_02_bs_036",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Zor",
+    "soru": "Farklı cins maddelerin atomları ve molekülleri arasında olduğu gibi bir maddenin kendi molekülleri arasında da çekim kuvveti vardır. Bu kuvvete kohezyon (birbirini tutma) denir.\nKohezyon kuvveti ile ilgili olarak,\nI. Sadece sıvılarda vardır.\nII. Katılarda en büyüktür.\nIII. Gazlarda ihmal edilecek kadar küçüktür.\nyukarıdakilerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Kohezyon (birbirini tutma), aynı cins moleküller arasındaki çekim kuvvetidir ve maddenin tüm hâllerinde (katı, sıvı, gaz) bulunur; bu yüzden I. yargı yanlıştır. Katılarda moleküller arası mesafe en az ve bağlar en güçlü olduğundan kohezyon kuvveti en büyüktür (II doğru). Gazlarda ise moleküller birbirinden çok uzak olduğu için kohezyon kuvveti ihmal edilecek kadar küçüktür (III doğru). Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_02_bs_037",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Zor",
+    "soru": "Bir fizik dersinde madde ve özellikleri ünitesi bittikten sonra öğrenciler kendi aralarında konuşuyor.\nDudu: Sıvıların bir arada durmasını sağlayan kuvvet kohezyondur.\nSerra: Kohezyon kuvveti katıların belirli bir şekil almasını sağlar.\nZeynep: Yere düşen cıva damlalarının küresel şekil alması kohezyon kuvveti sayesinde olur.\nKübra: Cıvanın adezyonu kohezyonundan büyük olduğu için değdiği her yeri ıslatır.\nÖzge: Cıvanın kohezyonu büyük olduğu için bir tüpün içine konulduğunda yüzeyi dış bükey olur.\nBuna göre, hangi öğrencinin yorumu yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Dudu",
+      "B) Serra",
+      "C) Zeynep",
+      "D) Kübra",
+      "E) Özge"
+    ],
+    "cevap": "D) Kübra",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Sıvıların dağılmadan bir arada durmasını ve katıların belirli bir şekle sahip olmasını aynı cins moleküller arasındaki kohezyon kuvveti sağlar (Dudu ve Serra doğru). Cıva damlalarının küresel şekil alması ve cam tüpte dış bükey (tümsek) görünmesi kohezyonunun adezyonundan çok büyük olmasındandır (Zeynep ve Özge doğru). Ancak cıvanın kohezyonu adezyonundan büyük olduğu için değdiği yüzeyleri ıslatmaz; Kübra bunun tam tersini söylediği için yanlıştır. Doğru cevap D'dir."
+  },
+  {
+    "id": "fiz_02_bs_vis_028",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Zor",
+    "soru": "Muslukta asılı duran su damlası şekildeki gibidir.\nBuna göre, K ve L noktaları için,\nI. K noktasında etkili olan kuvvet adezyondur.\nII. L noktasında etkili olan kuvvet kohezyondur.\nIII. L noktasında etkili olan kuvvet adezyondur.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p30_q10.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: K noktası su damlasının musluk ucuna tutunduğu yerdir. Burada farklı iki cins madde (su molekülleri ile musluk molekülleri) birbirine yapıştığı için etkili olan kuvvet adezyondur (I doğru). L noktası ise su damlasının alt ucudur; damlanın kopmadan bir arada asılı kalmasını aynı cins su molekülleri arasındaki çekim kuvveti yani kohezyon sağlar (II doğru, III yanlış). Doğru cevap D'dir."
+  },
+  {
+    "id": "fiz_02_bs_038",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Zor",
+    "soru": "(2021 / MSÜ) Ağırlığı 10 N olan bir çelik tencere, yüzeyi ıslak yatay bir mutfak tezgâhının üzerine konulmuştur.\nDefne, bu tencereyi düşey doğrultuda yukarıya doğru kaldırmaya çalışırken;\n• tencereyi tezgâhtan ayırabilmesi için uygulaması gereken minimum kuvvetin büyüklüğü,\n• tencere tezgâhtan ayrılmadan hemen önceki anda tencere tabanı ile ıslak tezgâh yüzeyi arasındaki etkileşmenin türü\naşağıdakilerden hangisindeki gibi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Minimum kuvvet: 10 N | Etkileşiminin türü: Tutma (Kohezyon)",
+      "B) Minimum kuvvet: 10 N | Etkileşiminin türü: Yapışma (Adezyon)",
+      "C) Minimum kuvvet: 10 N den fazla | Etkileşiminin türü: Yapışma (Adezyon)",
+      "D) Minimum kuvvet: 10 N den fazla | Etkileşiminin türü: Tutma (Kohezyon)",
+      "E) Minimum kuvvet: 10 N den az | Etkileşiminin türü: Tutma (Kohezyon)"
+    ],
+    "cevap": "C) Minimum kuvvet: 10 N den fazla | Etkileşiminin türü: Yapışma (Adezyon)",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Çelik tencerenin ağırlığı 10 N'dır. Tezgâh yüzeyi ıslak olduğu için tencere tabanı ile ıslak yüzeydeki su arasında farklı cins moleküllerin birbirini çekmesiyle adezyon (yapışma) kuvveti oluşur. Bu nedenle tencereyi tezgâhtan ayırabilmek için hem tencerenin 10 N'lık ağırlığını hem de adezyon kuvvetini yenmek gerekir; yani uygulanması gereken minimum kuvvet 10 N'dan fazla olur ve etkileşimin türü Yapışma (Adezyon) olur. Doğru cevap C'dir."
+  },
+  {
+    "id": "fiz_02_345_001",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Katı maddeler ile ilgili,\nI. Belirli şekli ve hacimleri vardır.\nII. Eylemsizlik kuralına uyar ve akışkan değildir.\nIII. Tanecikleri birbirinden bağımsız hareket edebilir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Katı maddelerin tanecikleri birbirine çok yakın ve düzenli dizilmiştir; bu yüzden belirli bir şekilleri ve belirli bir hacimleri vardır (I doğru). Kütleli her madde gibi katılar da eylemsizlik özelliğine sahiptir ve akışkan değillerdir (II doğru). Katı tanecikleri yalnızca bulundukları konumda titreşim hareketi yapar, birbirinden bağımsız öteleme hareketi yapamaz (III yanlış)."
+  },
+  {
+    "id": "fiz_02_345_002",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Sıvı maddeler ile ilgili,\nI. Moleküller arası uzaklık katılara göre daha fazladır.\nII. Belirli bir şekil ve hacimleri vardır.\nIII. Öteleme hareketi yapabilirler.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Sıvıların tanecikleri arasındaki boşluk genellikle katılara göre daha fazladır (I doğru). Sıvıların belirli bir hacimleri vardır ancak belirli bir şekilleri yoktur; içine konuldukları kabın şeklini alırlar (II yanlış). Sıvı molekülleri titreşim hareketinin yanı sıra birbiri üzerinden kayarak öteleme (yer değiştirme) hareketi de yapabilirler (III doğru)."
+  },
+  {
+    "id": "fiz_02_345_003",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Bir öğrenci aldığı bir proje çalışmasında arkadaşlarına \"madde ve özellikleri\" ile ilgili sunum yapmaktadır.\nÖğrenci yaptığı sunumda,\nI. Bir cismin Dünya ve Ay'da ölçülen kütlesi birbirine eşittir.\nII. Hacim maddelerin tüm halleri için ortak özelliktir.\nIII. Özkütle niceliğinin Uluslararası SI birim sistemindeki birimi g/cm³ tür.\ncümlelerini kullanmıştır.\nBuna göre, bu cümlelerdeki bilgilerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Kütle değişmeyen madde miktarıdır ve yerçekimine bağlı olmadığı için Dünya'da da Ay'da da aynı değerde ölçülür (I doğru). Hacim; katı, sıvı, gaz ve plazma dahil maddelerin tüm halleri için ortak bir özelliktir (II doğru). Uluslararası SI birim sisteminde kütle birimi kilogram (kg), hacim birimi metreküp (m³) olduğundan özkütlenin SI birimi kg/m³ tür, g/cm³ değildir (III yanlış)."
+  },
+  {
+    "id": "fiz_02_345_004",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Kütle kavramı ile ilgili,\nI. Eşit kollu terazi ile ölçülür.\nII. SI birim sisteminde birimi kg dır.\nIII. Tüm maddeler için ortak özelliktir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Kütle, eşit kollu terazi kullanılarak ölçülür (I doğru). Uluslararası SI birim sisteminde kütlenin temel birimi kilogramdır (kg) (II doğru). Evrendeki tüm maddelerin kütlesi vardır; yani kütle maddeler için ortak özelliktir (III doğru)."
+  },
+  {
+    "id": "fiz_02_345_005",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Yoğunluğu 0,6 g/cm³ olan maddeden yapılmış, dış hacmi 230 cm³ olan içi boş bir cismin kütlesi 120 gramdır.\nBuna göre, cismin içinde bulunan boşluğun hacmi kaç cm³ tür?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 20",
+      "C) 30",
+      "D) 40",
+      "E) 60"
+    ],
+    "cevap": "C) 30",
+    "aciklama": "Özkütle formülü d = m / V olduğundan, cismin yapıldığı gerçek maddenin hacmi V_madde = m / d = 120 / 0,6 = 200 cm³ bulunur. Cismin dış hacmi 230 cm³ olduğu için içindeki boşluğun hacmi V_boşluk = 230 - 200 = 30 cm³ olur."
+  },
+  {
+    "id": "fiz_02_345_006",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "X ve Y maddelere ait ayırt edici özellik, Z ise maddelere ait ortak özelliktir.\nBuna göre, X, Y, Z için,\nI. X: Özkütle, Y: Ağırlık, Z: Eylemsizlik\nII. X: Kütle, Y: Özkütle, Z: Çözünürlük\nIII. X: Çözünürlük, Y: Özkütle, Z: Boşluklu yapı\nile verilenlerden hangileri doğru olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "Soruda X ve Y'nin ayırt edici özellik, Z'nin ise ortak özellik olması isteniyor. I'de ağırlık ayırt edici özellik değildir (yerçekimine bağlıdır), bu yüzden yanlış. II'de kütle ortak özelliktir (ayırt edici değildir) ve çözünürlük ayırt edici özelliktir (ortak değildir), bu yüzden yanlış. III'te ise çözünürlük ve özkütle maddeler için ayırt edici özellik, boşluklu yapı ise tüm maddeler için ortak özelliktir; bu nedenle yalnızca III doğrudur."
+  },
+  {
+    "id": "fiz_02_345_007",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Aşağıda kütle ile ilgili bazı birim dönüşümleri yapılmıştır.\nI. 0,6 t = 6.10⁵ mg\nII. 20 kg = 2.10⁻² t\nIII. 10⁴ mg = 10 kg\nBuna göre, hangi birim dönüşümleri doğrudur?\n(t: ton, kg: kilogram, mg: miligram)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız II",
+    "aciklama": "Kütle birimlerinde 1 t = 1000 kg (10³ kg), 1 kg = 1000 g (10³ g) ve 1 g = 1000 mg (10³ mg) olduğundan 1 t = 10⁹ mg ve 1 kg = 10⁶ mg olur. Buna göre: I. 0,6 t = 0,6 × 10⁹ mg = 6 × 10⁸ mg olmalıydı (yanlış). II. 20 kg = 20 / 1000 t = 0,02 t = 2 × 10⁻² t (doğru). III. 10⁴ mg = 10⁴ / 10⁶ kg = 10⁻² kg olmalıydı (yanlış)."
+  },
+  {
+    "id": "fiz_02_345_008",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Küp şeklindeki içi dolu bir cisim, içinde 140 cm³ su bulunan dereceli bir kaba atıldığında, dereceli kaptaki suyun 167 cm³ seviyesine çıktığı gözlemleniyor.\nCisim tamamen su içinde kaldığına göre, cismin bir kenarının uzunluğu kaç dm dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 3",
+      "B) 2",
+      "C) 0,6",
+      "D) 0,3",
+      "E) 0,1"
+    ],
+    "cevap": "D) 0,3",
+    "aciklama": "Cisim tamamen su içinde kaldığı için yükselttiği su miktarı cismin kendi hacmine eşittir: V = 167 - 140 = 27 cm³. Küpün hacmi bir kenar uzunluğu a olmak üzere V = a³ olduğundan a³ = 27 cm³ ve buradan a = 3 cm bulunur. Soruda uzunluk desimetre (dm) cinsinden istendiği için 1 dm = 10 cm dönüşümüyle 3 cm = 0,3 dm elde edilir."
+  },
+  {
+    "id": "fiz_02_345_009",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Aynı sıcaklıktaki bir bardak su ile bir bardak zeytinyağı ile ilgili,\nI. Tanecikli yapıda olma\nII. Birim hacimdeki kütle miktarı\nIII. Eylemsizlik yasasına uyma\nözelliklerinden hangileri, her ikisi için de ortak özelliktir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Maddelerin özellikleri ortak ve ayırt edici özellikler olarak ikiye ayrılır. Tüm maddeler atom ve moleküllerden oluştuğu için tanecikli yapıdadır (I doğru). Ayrıca kütlesi olan her madde hareket durumunu koruma eğilimindedir, yani eylemsizlik yasasına uyar (III doğru). Birim hacimdeki kütle miktarı ise özkütle demektir; özkütle maddeler için ayırt edici bir özelliktir ve aynı sıcaklıktaki su ile zeytinyağının özkütleleri farklıdır (II yanlış). Doğru cevap D) I ve III'tür."
+  },
+  {
+    "id": "fiz_02_345_010",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Nezihe Hanım, oyuncakçıdan aldığı aynı tür ve aynı renkte olan oyun hamurlarını oğluna verip ondan hamurlarla değişik şekiller yapmasını istiyor. Oğlu da hamurları kullanarak içleri dolu silindir ve prizma şekilleri yapıyor.\nOrtamın sıcaklığı sabit olduğuna göre, bu iki şekle ait;\nI. kütle\nII. hacim\nIII. özkütle\nniceliklerinden hangileri kesinlikle eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "Oyun hamurlarından yapılan silindir ve prizma şekillerinde ne kadar hamur kullanıldığı belirtilmediği için bu iki şeklin kütleleri ve hacimleri farklı olabilir; dolayısıyla I ve II kesinlikle eşit değildir. Ancak iki şekil de aynı tür maddeden yapıldığı ve ortam sıcaklığı sabit olduğu için, madde için ayırt edici bir özellik olan özkütleleri kesinlikle birbirine eşittir. Doğru cevap C) Yalnız III'tür."
+  },
+  {
+    "id": "fiz_02_345_011",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Taban yarıçapı 3 cm olan silindir şeklindeki boş bir kabı, 6 cm yüksekliğine kadar su ile doldurabilmek için, 540 damla su gerekmektedir.\nBuna göre, 1 damlanın hacmi kaç cm³ tür?\n(π = 3 alınız.)",
+    "gorsel": null,
+    "siklar": [
+      "A) 0,0003",
+      "B) 0,0002",
+      "C) 0,001",
+      "D) 0,03",
+      "E) 0,3"
+    ],
+    "cevap": "E) 0,3",
+    "aciklama": "Silindir şeklindeki kabın 6 cm yüksekliğe kadar olan hacmini V = π × r² × h formülüyle hesaplayalım. Burada π = 3, r = 3 cm ve h = 6 cm olduğuna göre V = 3 × 3² × 6 = 3 × 9 × 6 = 162 cm³ olur. Bu hacmi 540 damla doldurduğuna göre 1 damlanın hacmi 162 / 540 = 3 / 10 = 0,3 cm³ olarak bulunur. Doğru cevap E) 0,3'tür."
+  },
+  {
+    "id": "fiz_02_345_012",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "K, L ve M maddelerinin hacimleri tablodaki gibidir:\nK: 3,2 m³\nL: 78000 mm³\nM: 200 L\nBuna göre, bu maddelerin hacimleri arasındaki ilişki aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) L > K > M",
+      "B) K > M > L",
+      "C) M > K > L",
+      "D) K > L > M",
+      "E) M > L > K"
+    ],
+    "cevap": "B) K > M > L",
+    "aciklama": "Hacimleri karşılaştırabilmek için hepsini aynı birime (örneğin litreye, yani dm³'e) çevirelim. 1 m³ = 1000 L olduğundan K = 3,2 × 1000 = 3200 L olur. M zaten 200 L'dir. 1 L = 1 dm³ = 1000 cm³ = 1000000 mm³ olduğundan L = 78000 mm³ = 0,078 L olur. Bu durumda sıralama K (3200 L) > M (200 L) > L (0,078 L) şeklindedir. Doğru cevap B) K > M > L'dir."
+  },
+  {
+    "id": "fiz_02_345_013",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Bir arabanın, dikdörtgen prizması şeklindeki benzin deposunun boyutları 0,4 m, 0,3 m, 0,6 m dir.\nBuna göre, benzinin 1 litresinin birim fiyatı 5 TL olduğu bir zamanda aracının deposunu doldurmak isteyen bir kişi, kaç TL lik bir ödeme yapmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 900",
+      "B) 720",
+      "C) 360",
+      "D) 180",
+      "E) 90"
+    ],
+    "cevap": "C) 360",
+    "aciklama": "Dikdörtgen prizmasının hacmi üç kenar uzunluğunun çarpımıyla bulunur: V = 0,4 m × 0,3 m × 0,6 m = 0,072 m³. 1 m³ = 1000 litre olduğundan deponun hacmi 0,072 × 1000 = 72 litredir. Benzinin litresi 5 TL olduğu için ödenecek toplam tutar 72 × 5 = 360 TL olur. Doğru cevap C) 360'tır."
+  },
+  {
+    "id": "fiz_02_345_014",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Kenar uzunlukları 8 cm ve 10 cm olan bir prizmanın yüksekliği 12 cm dir. Prizma ağzına kadar su dolu iken içine yarıçapı 2 cm olan özdeş demir kürelerden 10 tane atılıyor.\nBuna göre, ulaşılan son durumda, kaptan taşan su hacminin, kap içinde kalan su hacmine oranı kaçtır?\n(π = 3 alınız.)",
+    "gorsel": null,
+    "siklar": [
+      "A) 9/10",
+      "B) 4/5",
+      "C) 3/5",
+      "D) 1/2",
+      "E) 2/3"
+    ],
+    "cevap": "D) 1/2",
+    "aciklama": "Başlangıçta ağzına kadar su dolu prizmanın hacmi V_kap = 8 × 10 × 12 = 960 cm³'tür. İçine atılan 1 adet demir kürenin hacmi V_küre = (4/3) × π × r³ = (4/3) × 3 × 2³ = 4 × 8 = 32 cm³ olur. 10 adet küre atıldığında toplam 10 × 32 = 320 cm³ su taşar. Kapta kalan su hacmi ise 960 - 320 = 640 cm³'tür. Taşan su hacminin kalan su hacmine oranı 320 / 640 = 1/2 bulunur. Doğru cevap D) 1/2'dir."
+  },
+  {
+    "id": "fiz_02_345_015",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Özkütle niceliği ile ilgili,\nI. Aynı sıcaklıkta, farklı cins sıvıların özkütleleri farklıdır.\nII. Sabit sıcaklıkta, bir maddenin kütlesi artarsa, özkütlesi değişmez.\nIII. Yeterince geniş bir kapta, birbirine karışmayan sıvılar varsa, en üstteki sıvının özkütlesi en küçüktür.\nyargılarından hangileri doğru olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Özkütle (d = m / V), bir maddenin birim hacminin kütlesidir ve sabit sıcaklık ile basınç altında maddeler için ayırt edici bir özelliktir.\n• I. yargı: Özkütle ayırt edici bir özellik olduğu için aynı sıcaklıkta farklı cins sıvıların özkütleleri farklı olabilir (doğru olabilir).\n• II. yargı: Sabit sıcaklıkta bir maddenin kütlesi artırıldığında hacmi de aynı oranda artar; bu nedenle kütle/hacim oranı yani özkütlesi değişmez (doğru).\n• III. yargı: Birbirine karışmayan sıvılar aynı kaba konulduğunda özkütlesi en büyük olan sıvı en altta, en küçük olan sıvı ise en üstte yer alır (doğru).\nÜç yargı da doğru olabileceği için cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_02_345_016",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Katı bir madde için aşağıdaki iki durum verilmiştir.\n1. durum: Maddenin kütlesi sabit iken özkütlesi artıyor.\n2. durum: Maddenin kütlesi artarken özkütlesi değişmiyor.\nBuna göre, bu durumlar gerçekleşirken, maddenin sıcaklığının değişimi için ne söylenebilir? (Ortamdaki basınç değişmiyor.)",
+    "gorsel": null,
+    "siklar": [
+      "A) 1. durum: Artar - 2. durum: Azalır",
+      "B) 1. durum: Artar - 2. durum: Değişmez",
+      "C) 1. durum: Azalır - 2. durum: Değişmez",
+      "D) 1. durum: Azalır - 2. durum: Artar",
+      "E) 1. durum: Değişmez - 2. durum: Artar"
+    ],
+    "cevap": "C) 1. durum: Azalır - 2. durum: Değişmez",
+    "aciklama": "Özkütle, kütle ile hacmin oranıdır (d = m / V).\n• 1. durum: Kütle (m) sabit iken özkütlenin (d) artması için hacmin (V) azalması gerekir. Ortamdaki basınç sabitken katı bir maddenin hacminin azalması (büzüşmesi), sıcaklığının azalması ile gerçekleşir.\n• 2. durum: Maddenin kütlesi artarken özkütlesinin değişmemesi, hacminin de kütle ile aynı oranda arttığını gösterir. Sabit basınçta özkütlenin değişmemesi için sıcaklığın sabit kalması (değişmemesi) gerekir.\nBu nedenle 1. durumda sıcaklık azalır, 2. durumda değişmez. Cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_02_345_017",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "K, L, M, N, P sıvılarının özkütleleri sırasıyla K: 6d, L: 8d, M: 4d, N: 9d, P: 10d olarak verilmiştir.\nBuna göre,\nI. K ve M sıvısı\nII. L ve P sıvısı\nIII. M ve N sıvısı\nikililerinden hangilerinin türdeş bir şekilde karışımının özkütlesi 5d olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Türdeş (homojen) olarak karışabilen iki sıvının oluşturduğu karışımın özkütlesi, her zaman karıştırılan sıvıların özkütleleri arasında bir değer alır (küçük özkütle < karışım özkütlesi < büyük özkütle).\n• I. K (6d) ve M (4d): Karışımın özkütlesi 4d ile 6d arasında olur. 5d bu aralıkta olduğu için olabilir.\n• II. L (8d) ve P (10d): Karışımın özkütlesi 8d ile 10d arasında olur. 5d bu aralıkta olmadığı için olamaz.\n• III. M (4d) ve N (9d): Karışımın özkütlesi 4d ile 9d arasında olur. 5d bu aralıkta olduğu için olabilir.\nBu nedenle cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_02_345_018",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Canlıların kendi ağırlıklarına karşı dayanıklılıkları ile ilgili,\n\nI. Canlının kendi ağırlığına karşı dayanıklılığı, boyutları ile ters orantılıdır.\nII. Küçük boyutlu bir canlı; aynı canlının daha büyük boyutlusuna göre, belli bir yükseklikten yere düşmeye karşı daha dayanıklıdır.\nIII. Bir karınca, kendi ağırlığının birkaç katı büyüklüğünde bir cismi taşıyabiliyorken, bir fil bunu yapamaz.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Katı bir cismin veya canlının kendi ağırlığına karşı dayanıklılığı, kesit alanının hacmine (veya ağırlığına) oranı ile doğru orantılıdır. Boyutlar L katına çıktığında kesit alanı L² katına, hacim ve ağırlık ise L³ katına çıkar. Bu nedenle dayanıklılık L² / L³ = 1 / L oranında değişir; yani canlının boyutları arttıkça kendi ağırlığına karşı dayanıklılığı ters orantılı olarak azalır (I doğru). Küçük boyutlu canlıların dayanıklılığı daha büyük olduğundan yüksekten düşmeye karşı daha dirençlidirler (II doğru). Aynı nedenle küçük boyutlu bir karınca kendi ağırlığının birkaç katını kaldırabilirken, çok büyük kütleli bir fil kendi ağırlığına oranla çok daha düşük yük taşıyabilir (III doğru). Cevap: E) I, II ve III."
+  },
+  {
+    "id": "fiz_02_345_019",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Aşağıda günlük yaşamda karşılaşılan bazı uygulamalar verilmiştir.\n\nI. Asansör ve teleferiklerde, taşıma halatlarının sağlam bir maddeden yapılması\nII. Koltukların ayaklarının sandalye ayaklarına göre daha kısa yapılması\nIII. İnşaat yapımında, esneme ve kırılma katsayıları uygun malzemeler kullanılması\n\nBuna göre, bu uygulamalardan hangilerinde maddelerin dayanıklılık özelliği düşünülmüş olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Dayanıklılık, katı maddelerin dış kuvvetlere ve kendi ağırlıklarına karşı şeklini koruyabilme, kopmaya ve kırılmaya direnebilme özelliğidir. Asansör ve teleferik halatlarının kopmaması için yüksek dayanıklılığa sahip sağlam maddelerden yapılması gerekir (I doğru). Düzgün katı cisimlerde kendi ağırlığına karşı dayanıklılık 1 / yükseklik ile orantılıdır; daha ağır yük taşıyan koltukların ayaklarının kısa tutulması dayanıklılığı artırır (II doğru). İnşaatlarda yapıların güvenli olması için esneme ve kırılmaya karşı dayanıklı malzemeler seçilir (III doğru). Cevap: E) I, II ve III."
+  },
+  {
+    "id": "fiz_02_345_020",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Kolay",
+    "soru": "Bir canlının boyutları arttıkça kendi ağırlığına karşı dayanıklılığı azalır.\n\nBuna göre,\n\nI. Aynı yükseklikten bırakılan fil ve kedinin yere düştüğünde kemiklerinin daha fazla zarar görmesi\nII. 1 yaşındaki aslanın kendi ağırlığına karşı dayanıklılığının, 4 yaşındaki aslana göre daha büyük olması\nIII. Boyutu büyük canlıların ağırlıklarına oranla enerji ihtiyacının daha az olması\n\nile verilenlerden hangisi bu duruma örnek olarak gösterilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Canlıların boyutları büyüdükçe ağırlıkları hacimle (L³) artarken, kemik ve kas kesit alanları (L²) daha yavaş artar; bu yüzden kendi ağırlıklarına karşı dayanıklılıkları (1 / L) azalır. Aynı yükseklikten düştüklerinde büyük boyutlu filin küçük boyutlu kediye kıyasla kemiklerinin daha fazla zarar görmesi bu durumun bir sonucudur (I doğru). 1 yaşındaki aslan, 4 yaşındaki aslandan daha küçük boyutlu olduğu için kendi ağırlığına karşı dayanıklılığı daha büyüktür (II doğru). Büyük canlıların birim kütle başına enerji ihtiyacının daha az olması ise yüzey alanı / hacim oranının küçülmesiyle ısı kaybının azalmasına bağlıdır; kendi ağırlığına karşı dayanıklılıkla ilgili değildir (III yanlış). Cevap: B) I ve II."
+  },
+  {
+    "id": "fiz_02_345_021",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Meltem, salata yapmak için buzdolabından çıkardığı marulları su dolu bir kaba attığında marul üzerindeki toprak parçalarının kap tabanına çöktüğünü fark ediyor.\n\nBuna göre, Meltem'in yaptığı gözlemde toprak parçalarının kap tabanına çökmesi toprağın hangi fiziksel özelliğinden kaynaklanmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kütle",
+      "B) İletkenlik",
+      "C) Özkütle",
+      "D) Sıcaklık",
+      "E) Eylemsizlik"
+    ],
+    "cevap": "C) Özkütle",
+    "aciklama": "Bir maddenin birim hacminin kütlesine özkütle (yoğunluk) denir (d = m / V). Bir sıvı içerisine bırakılan katı cisimlerin özkütlesi sıvının özkütlesinden büyükse cisimler sıvının dibine batar, küçükse yüzer. Toprak parçalarının su dolu kabın tabanına çökmesi, toprağın özkütlesinin suyun özkütlesinden büyük olmasından, yani özkütle özelliğinden kaynaklanır. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "fiz_02_345_022",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Düzgün genleşen katı bir cismin sıcaklığı artırılırsa, boyutlarında da artış gözlenir.\nİçleri dolu ve suda erimeyen K, L, M cisimlerinin kütle, hacim ve sıcaklık değerleri şöyledir:\nK cismi: Kütle = 20 g, Hacim = 20 cm³, Sıcaklık = 20 °C\nL cismi: Kütle = 20 g, Hacim = 18 cm³, Sıcaklık = 10 °C\nM cismi: Kütle = 40 g, Hacim = 40 cm³, Sıcaklık = 40 °C\n\nBuna göre, hangi cisimlerin sıcaklığı 30 °C'ye getirilirse, özkütlesi 1'den küçük olabilir? (Hal değişimi yoktur.)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız K",
+      "B) Yalnız L",
+      "C) Yalnız M",
+      "D) K ve L",
+      "E) L ve M"
+    ],
+    "cevap": "D) K ve L",
+    "aciklama": "Özkütle, kütlenin hacme bölünmesiyle bulunur (d = m / V). Sıcaklık artınca katı cisimler genleşir; kütleleri sabit kalırken hacimleri artar ve özkütleleri azalır. Sıcaklık azalınca ise büzülerek hacimleri küçülür ve özkütleleri artar.\n• K cismi: Başlangıçta 20 °C'de d_K = 20 / 20 = 1 g/cm³'tür. Sıcaklığı 30 °C'ye çıkarıldığında hacmi artacağı için özkütlesi 1 g/cm³'ten küçük olur.\n• L cismi: Başlangıçta 10 °C'de d_L = 20 / 18 ≈ 1,11 g/cm³'tür. Sıcaklığı 30 °C'ye çıkarıldığında yeterince genleşirse hacmi 20 cm³'ü geçebilir, dolayısıyla özkütlesi 1 g/cm³'ten küçük olabilir.\n• M cismi: Başlangıçta 40 °C'de d_M = 40 / 40 = 1 g/cm³'tür. Sıcaklığı 30 °C'ye düşürüldüğünde büzülerek hacmi azalır, bu yüzden özkütlesi 1 g/cm³'ten büyük olur.\nBuna göre K ve L cisimlerinin özkütlesi 1'den küçük olabilir. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_02_345_023",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Bilgi: Kürenin hacmi V = (4/3)πr³ bağıntısı ile hesaplanır.\n\nDış yarıçapı 1 cm, özkütlesi 4 g/cm³ olan metal bir kürenin, içindeki boşluk ile beraber ortalama özkütlesi 1 g/cm³'tür.\n\nBuna göre, kürenin içindeki boşluğun hacmi kaç cm³'tür? (π = 3 alınız.)",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 5",
+      "C) 4",
+      "D) 3",
+      "E) 2"
+    ],
+    "cevap": "D) 3",
+    "aciklama": "Önce kürenin dış yarıçapını kullanarak boşluk dahil toplam hacmini bulalım:\nV_toplam = (4/3) × π × r³ = (4/3) × 3 × 1³ = 4 cm³.\nKürenin ortalama özkütlesi d_ort = m / V_toplam formülüyle bulunur. Boşluğun kütlesi olmadığı için toplam kütle yalnızca metal kısmın kütlesine eşittir:\nm = d_ort × V_toplam = 1 × 4 = 4 g.\nŞimdi metalin kendi özkütlesini (4 g/cm³) kullanarak sadece metal kısmın hacmini hesaplayalım:\nV_metal = m / d_metal = 4 / 4 = 1 cm³.\nToplam hacimden metalin hacmini çıkarırsak içindeki boşluğun hacmini buluruz:\nV_boşluk = V_toplam - V_metal = 4 - 1 = 3 cm³.\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_02_345_024",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "I. Petrolden benzin elde edilmesi\nII. Porselen yapımı\nIII. Yumurtanın tazeliğinin kontrol edilmesi\n\nYukarıdaki uygulamaların hangilerinde, iki farklı maddenin özkütlelerinin farklı olmasından yararlanılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Özkütle, maddeler için ayırt edici bir özelliktir ve günlük yaşamda pek çok alanda maddeleri birbirinden ayırmak veya kalite kontrolü yapmak için kullanılır. Petrolden benzin elde edilirken ham petrol bileşenlerinin ayrılmasında, porselen yapımında hamurun (kil, kuvars vb.) kıvam ve saflık ayarında ve yumurtanın tazeliğinin tuzlu suda batıp yüzmesiyle kontrol edilmesinde iki farklı maddenin özkütle farkından yararlanılır. Bu nedenle her üç ifade de doğrudur."
+  },
+  {
+    "id": "fiz_02_345_025",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Evlerde kullanılan su damacanalarının üzerinde bulunan etiketlerde “19 litre” yazmaktadır.\n\nBuna göre etikette 19 litre yerine,\n\nI. 19 dm³\nII. 19000 cm³\nIII. 0,019 mL\n\nile verilenlerden hangileri yazılmış olursa, aynı hacim değerinden bahsedilmiş olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Sıvı hacmi dönüşümlerinde temel eşitlik 1 litre = 1 dm³ = 1000 cm³ = 1000 mL şeklindedir. Buna göre 19 litre:\n• 19 × 1 dm³ = 19 dm³ olur (I doğru).\n• 19 × 1000 cm³ = 19000 cm³ olur (II doğru).\n• 19 × 1000 mL = 19000 mL olur; 0,019 mL değildir (III yanlış, 0,019 m³ olmalıydı).\nDolayısıyla I ve II aynı hacim değerini ifade eder."
+  },
+  {
+    "id": "fiz_02_345_026",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Duru, dışarıdan eve girdiğinde mutfakta bulunan piknik tüpünden gaz sızdığını ve sızan gazın evin tüm odalarına dağıldığını gözlemliyor. Daha sonra tabana yakın bölgelerde gaz yoğunluğunun fazla olduğunu hisseden Duru, oluşabilecek tehlikelere karşı tüm odaların camlarını açıp, yerleri süpürge ile süpürüyor.\n\nBuna göre, Duru’nun yaptığı gözlem ve uygulamaya dayanarak;\n\nI. Tüpten sızan gazın özkütlesi, havanın özkütlesinden büyüktür.\nII. Gazların belirli bir şekil ve hacimleri yoktur.\nIII. Gazlar akışkandır.\n\nsonuçlarından hangilerine ulaşılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Sızan gazın tabana yakın bölgelerde birikmesi, özkütlesinin havanın özkütlesinden büyük olduğunu gösterir (özkütlesi büyük olan akışkan altta kalır, I doğru). Gazın mutfaktan evin tüm odalarına yayılması, gazların belirli bir şekil ve hacme sahip olmayıp bulundukları hacmi tamamen doldurduklarını ve akışkan olduklarını kanıtlar (II ve III doğru). Bu yüzden üç sonuca da ulaşılabilir."
+  },
+  {
+    "id": "fiz_02_345_027",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Zeynep, evde hazırladığı ayranı soğuması için buzdolabına koymadan önce, hacmi 400 cm³ olan bardaklar kullanarak hacmi 2 litre olan cam sürahiye doldurmak istiyor.\n\nBuna göre Zeynep, sürahiyi ağzına kadar doldurmak için bardakla kaç kez ayran koymalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 10",
+      "C) 20",
+      "D) 50",
+      "E) 500"
+    ],
+    "cevap": "A) 5",
+    "aciklama": "Öncelikle birimleri eşitleyelim: 1 litre = 1000 cm³ olduğundan, 2 litre = 2 × 1000 = 2000 cm³ olur. Her bir bardak 400 cm³ ayran aldığına göre, sürahiyi doldurmak için gereken bardak sayısı: 2000 cm³ / 400 cm³ = 5 kez olarak bulunur."
+  },
+  {
+    "id": "fiz_02_345_028",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Aşağıda günlük yaşamda yapılan bazı eylemler verilmiştir.\n\n• LPG ile çalışan bir aracın deposunu doldurmak\n• Bir odaya eşya yerleştirmek\n• Sürahiye su doldurmak\n\nBuna göre, bu eylemler yapılırken eylemin çokluğunu belirleyen maddelerin hangi özelliğidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sıcaklık",
+      "B) Hacim",
+      "C) Kütle",
+      "D) Özkütle",
+      "E) Eylemsizlik"
+    ],
+    "cevap": "B) Hacim",
+    "aciklama": "Bir aracın deposunu yakıtla doldurmak, bir odaya eşya sığdırmak ve bir sürahiye su doldurmak; tamamen kapların veya ortamın içinde kaplanan yer miktarı ile ilgilidir. Maddenin uzayda kapladığı yere hacim denir. Bu nedenle bu eylemlerin sınırını ve çokluğunu belirleyen özellik hacimdir."
+  },
+  {
+    "id": "fiz_02_345_029",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Çisem, salata yapmak için kullanacağı marulları içinde su bulunan geniş bir kaba attıktan sonra marulların daha iyi dezenfekte olması için kaba, hacmi suyunkinden daha az olacak şekilde sirke döküp kapta homojen sirkeli su karışımı oluşturuyor.\n\nSirkenin özkütlesi suyunkinden büyük olduğuna göre,\n\nI. Sirkeli suyun özkütlesi, suyunkinden büyüktür.\nII. Sirkeli suyun özkütlesi, sirkenin özkütlesine daha yakındır.\nIII. Kaba dökülen sirkenin kütlesi, suyunkinden küçüktür.\n\nyargılarından hangileri kesinlikle doğrudur?\n(Sirke ve su arasında ısı alışverişi olmamaktadır.)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve III",
+      "C) Yalnız II",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Homojen bir karışımın özkütlesi, her zaman karışıma giren sıvıların özkütleleri arasında bir değer alır. Sirkenin özkütlesi sudan büyük olduğu için sirkeli su karışımının özkütlesi sudan büyük, sirkeden küçük olur (I kesinlikle doğrudur). Karışımın özkütlesi hacmi fazla olan sıvının özkütlesine daha yakındır; eklenen sirke hacmi su hacminden az olduğundan karışımın özkütlesi suya daha yakındır (II yanlıştır). Kütle = Özkütle × Hacim olduğundan, sirkenin hacmi küçük ancak özkütlesi büyüktür; bu yüzden sirke kütlesinin su kütlesinden küçük olup olmadığı kesin bilinemez (III kesin değildir)."
+  },
+  {
+    "id": "fiz_02_345_030",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Çevremizde gerçekleşen bazı olaylar aşağıdaki gibi verilmiştir.\n\nI. Yağmurlu bir günde yolda yürürken pantolon paçalarının ıslanmasından sonra bu ıslaklığın bir süre sonra yukarı doğru tırmanması\nII. Ağaçların yapraklarına, köklerinden aldığı suyun ulaşması\nIII. Ucundan suya değdirilen peçetenin bir süre sonra tüm yüzeyinin ıslanması\n\nBuna göre, bu olaylardan hangilerinin gerçekleşmesinde kılcallık etkisi vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Kılcallık (kapilarite), bir sıvının ince borular veya dar gözenekler içinde adezyon ve kohezyon kuvvetlerinin etkisiyle yükselmesi ya da alçalması olayıdır. I. durumda pantolon kumaşındaki ince lif boşluklarında su yukarı doğru tırmanır. II. durumda köklerden alınan su, ağaç gövdesindeki çok ince odun boruları boyunca yukarı taşınırken kılcallık etkilidir. III. durumda peçetedeki lif boşlukları ince kılcal kanallar gibi davranarak suyun tüm yüzeye yayılmasını sağlar. Bu nedenle her üç olayda da kılcallık etkisi vardır."
+  },
+  {
+    "id": "fiz_02_345_031",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Hakan, deneysel bir çalışmada, X, Y ve Z eylemlerini yapıyor.\n\nX: Bir bardaktaki suyu boş bir tencereye döküyor.\nY: Külçe altını eritiyor.\nZ: Bir cismi kutuplardan ekvatora götürüyor.\n\nBuna göre Hakan'ın yaptığı eylemlerde maddelere ait değiştirdiği özellikler ile ilgili;\n\nI. X: Şekil, Y: Hacim, Z: Kütle\nII. X: Hacim, Y: Özkütle, Z: Ağırlık\nIII. X: Şekil, Y: Hacim, Z: Ağırlık\n\nile verilenlerden hangileri, her üç eylem için de doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "X eyleminde sıvılar bulundukları kabın şeklini aldığı için bardaktaki su tencereye dökülünce şekli değişir, ancak hacmi değişmez (I ve III'teki Şekil doğru, II'deki Hacim yanlıştır). Y eyleminde katı altın eridiğinde tanecikler arası uzaklık değiştiği için hacmi ve özkütlesi değişir. Z eyleminde bir cisim kutuplardan ekvatora götürüldüğünde değişmeyen madde miktarı olan kütle sabit kalır; ancak Dünya'nın yer çekimi ivmesi ekvatorda daha küçük olduğu için cismin ağırlığı (G = m × g) azalarak değişir. Dolayısıyla her üç eylem için de doğru olan satır yalnız III'tür."
+  },
+  {
+    "id": "fiz_02_345_032",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Sinan, arabasıyla yolculuk yaparken araba lastiğinin havasının biraz düşük olduğunu farkedip bir benzinlikte durarak lastiğe hava basıyor.\n\nHava basma işleminden sonra lastik içinde bulunan havanın,\nI. Özkütle\nII. Kütle\nIII. Ağırlık\n\nniceliklerinden hangileri artmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Lastiğe hava basıldığında lastik içindeki hava miktarı arttığı için havanın kütlesi artar. Ağırlık kütle ile doğru orantılı (G = m × g) olduğundan kütlenin artması ağırlığı da artırır. Lastiğin hacmi içindeki basınca bağlı olarak çok az değişse de içeri giren gaz miktarı arttığı için birim hacimdeki madde miktarı, yani havanın özkütlesi (d = m / V) de artar. Dolayısıyla I, II ve III niceliklerinin tamamı artmıştır."
+  },
+  {
+    "id": "fiz_02_345_033",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Bir evin üç çocuğundan Güray, Koray ve Nihal, annelerine çamaşır yıkanışı ile ilgili aşağıdaki tavsiyelerde bulunuyor.\n\nGüray: Çamaşırları 30 °C de değil 60 °C de yıkamalısın.\nKoray: Çamaşırları yıkarken deterjan kullanmalısın.\nNihal: Evde deterjan kalmadığında, çamaşırları, suya tuz dökerek de yıkayabilirsin.\n\nBuna göre anne, hangi çocuğunun tavsiyesine uyarsa çamaşırlar üzerindeki kirleri daha kolay çıkartabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız Koray",
+      "B) Güray ve Koray",
+      "C) Güray ve Nihal",
+      "D) Koray ve Nihal",
+      "E) Koray, Güray ve Nihal"
+    ],
+    "cevap": "B) Güray ve Koray",
+    "aciklama": "Çamaşırlardaki kirlerin kolay çıkması için suyun kumaş gözeneklerine daha rahat sızması, yani suyun yüzey geriliminin azaltılması gerekir. Sıcaklığı artırmak (30 °C'den 60 °C'ye çıkarmak) ve suya deterjan eklemek yüzey gerilimini azaltır; bu yüzden Güray ve Koray'ın tavsiyeleri temizliği kolaylaştırır. Suya tuz eklemek ise suyun yüzey gerilimini artıracağı için Nihal'in tavsiyesi kirlerin çıkmasını kolaylaştırmaz."
+  },
+  {
+    "id": "fiz_02_345_034",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "I. Kan tahlili yapmak amacıyla iğne ile delinen parmağa, şeffaf bir maddeden yapılmış ince bir tüpü dokundurduğumuzda, parmaktan çıkan kanın, tüpün içine doğru hızla ilerlemesi\nII. Bazı özel kumaşların, üzerinde su ve kiri barındırmaması\nIII. Bir havuzdaki kaydırağa, kaydırağın üst kısmından su göndererek, kaydırağın kayganlaşmasının sağlanması\n\nYukarıda geçen ve günlük hayatta karşılaştığımız olayların hangilerinde kılcallık etkisi vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Kılcallık, sıvının çok ince bir boru veya dar boşluk içinde kendiliğinden ilerlemesi olayıdır. I. olayda parmağa dokundurulan ince tüpün içine kanın hızla çekilmesi kılcallık etkisiyledir. II. olayda kumaşın suyu ve kiri tutmaması adezyon kuvvetinin kohezyondan küçük olması (ıslatmama) ile ilgilidir. III. olayda kaydırağa su gönderilmesi sürtünmeyi azaltarak kayganlık sağlamak içindir. Bu yüzden kılcallık etkisi yalnız I. olayda vardır."
+  },
+  {
+    "id": "fiz_02_345_035",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "2. Madde ve Özellikleri",
+    "seviye": "Orta",
+    "soru": "Günlük yaşamda karşılaşılan bazı olaylar aşağıdaki gibidir.\n\nI. Teflon tavalara konulan suyun tavanın yüzeyini ıslatmaması\nII. Mutfakta tezgah üzerine damlayan meyve suyunun dağılarak tezgahı ıslatması\nIII. Kek hamuruna daldırılan tahta bir kaşığın ucuna hamurun yapışması\n\nBuna göre, bu olaylardan hangilerinde kohezyon kuvveti adezyon kuvvetine göre daha etkili olmuştur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Aynı cins moleküllerin birbirini çekmesine kohezyon, farklı cins moleküllerin birbirini çekmesine adezyon denir. Kohezyon adezyondan büyükse sıvı yüzeyi ıslatmaz ve dağılmadan durur; adezyon kohezyondan büyükse sıvı yüzeye yayılır ve yapışır. I. olayda suyun teflon tavayı ıslatmaması kohezyonun adezyondan büyük olduğunu gösterir. II. olayda meyve suyunun tezgaha yayılıp ıslatması ve III. olayda hamurun tahta kaşığa yapışması ise adezyon kuvvetinin kohezyondan daha etkili olduğunu gösterir."
   }
 ]

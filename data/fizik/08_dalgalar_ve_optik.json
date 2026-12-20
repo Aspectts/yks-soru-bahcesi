@@ -984,5 +984,2385 @@
     ],
     "cevap": "A) 10",
     "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Işının K aynasından ikinci kez yansıdığında kendi üzerinden geri dönmesi için K'ye 90° (dik) gelmesi gerekir.\n2) K ve L aynaları arasındaki açı 40° olduğundan, dik gelen ışının oluşturduğu dik üçgende ışının L aynasıyla yaptığı açı 90° - 40° = 50° bulunur.\n3) L'den yansıma kanunu gereği gelen ışın da L ile 50° açı yapar. Üçgende bir dış açı kendine komşu olmayan iki iç açının toplamına eşit olduğundan 50° = 40° + α → α = 10° bulunur."
+  },
+  {
+    "id": "fiz_08_bs_vis_001",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Küresel ışık kaynağı ve noktasal ışık kaynaklarının önüne Şekil I ve Şekil II'de saydam olmayan küre konulmuş ve ışık kaynaklarından çıkan bazı ışınlar verilmiştir.\n\nBuna göre perde üzerindeki I ve II bölgesinin fiziksel durumu hakkında ne söylenebilir?",
+    "gorsel": "img/fiz_bs_p223_q1.jpg",
+    "siklar": [
+      "A) I: Aydınlık, II: Tam gölge",
+      "B) I: Yarı gölge, II: Aydınlık",
+      "C) I: Tam gölge, II: Tam gölge",
+      "D) I: Yarı gölge, II: Yarı gölge",
+      "E) I: Tam gölge, II: Aydınlık"
+    ],
+    "cevap": "B) I: Yarı gölge, II: Aydınlık",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• Şekil I: Küresel ışık kaynağından saydam olmayan küreye çizilen teğet ışınlar bir noktada kesişir ve kesişim noktasından sonra perdeye doğru tekrar açılır. Perde kesişim noktasının sağında olduğu için, I bölgesinin bulunduğu orta kısım kaynağın bir bölümünden ışık alırken diğer bölümünden ışık alamaz. Bu nedenle I bölgesi yarı gölgedir.\n• Şekil II: K₁ ve K₂ noktasal ışık kaynakları küreden daha geniş bir aralıkta (üstte ve altta) konumlandırılmıştır. K₁'den çıkan üst teğet ışın ile K₂'den çıkan alt teğet ışın küre arkasında kesiştikten sonra II bölgesi bu iki ışının açıldığı aralıkta kalır. Dolayısıyla II bölgesi hem K₁'den hem de K₂'den doğrudan ışık alabildiği için aydınlıktır.\n\nDoğru cevap: B) I: Yarı gölge, II: Aydınlık"
+  },
+  {
+    "id": "fiz_08_bs_vis_002",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Ahmet, karanlık bir odada mum ışığının önüne ellerini tutarak duvarda köpek başı şeklinde gölge oluşturmuştur.\n\nBuna göre Ahmet gölgenin büyüklüğünü artırmak için,\nI. Mumu eline yaklaştırma\nII. Elini muma yaklaştırma\nIII. Elini duvara yaklaştırma\nişlemlerinden hangilerini yapmalıdır?",
+    "gorsel": "img/fiz_bs_p223_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nNoktasal sayılabilecek mum ışığının önüne engel (el) konulduğunda duvardaki gölgenin boyu benzerlik oranı ile bulunur:\nGölge boyu / El boyu = (Mum - Duvar uzaklığı) / (Mum - El uzaklığı) = 1 + (El - Duvar uzaklığı) / (Mum - El uzaklığı)\n\n• I. Mumu eline yaklaştırma: Mum - El uzaklığı azalır. Paydadaki değer küçüldüğü için oran büyür ve duvardaki gölge büyür. (Doğru)\n• II. Elini muma yaklaştırma: Mum - El uzaklığı azalırken El - Duvar uzaklığı artar. Bu durumda gölge boyu kesinlikle artar. (Doğru)\n• III. Elini duvara yaklaştırma: Mum - El uzaklığı artar, El - Duvar uzaklığı azalır; bu nedenle gölge küçülür. (Yanlış)\n\nDoğru cevap: C) I ve II"
+  },
+  {
+    "id": "fiz_08_bs_vis_003",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "I₁, I₂ noktasal ışık kaynakları, saydam olmayan küresel engel ve yeterince uzun perde ile şekildeki düzenek kurulmuştur.\n\nI₁ ışık kaynağı ok yönünde bir miktar hareket ettirilirse perde üzerinde oluşan tam gölge ve yarı gölge alanları nasıl değişir?",
+    "gorsel": "img/fiz_bs_p223_q4.jpg",
+    "siklar": [
+      "A) Tam gölge: Azalır, Yarı gölge: Artar",
+      "B) Tam gölge: Azalır, Yarı gölge: Değişmez",
+      "C) Tam gölge: Azalır, Yarı gölge: Azalır",
+      "D) Tam gölge: Artar, Yarı gölge: Değişmez",
+      "E) Tam gölge: Artar, Yarı gölge: Azalır"
+    ],
+    "cevap": "E) Tam gölge: Artar, Yarı gölge: Azalır",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nPerde üzerindeki gölgede sınırları belirleyen kaynakları ayrı ayrı inceleyelim:\n• Engele daha yakın olan I₂ kaynağı, perdede daha büyük bir gölge alanı oluşturur. Bu nedenle toplam gölgenin (tam gölge + yarı gölge) dış sınırını I₂ belirler.\n• Engele daha uzak olan I₁ kaynağı, perdede daha küçük bir gölge alanı oluşturur. Bu içteki alan her iki kaynaktan da ışık alamadığı için tam gölgedir.\n• I₁ ışık kaynağı ok yönünde (engele doğru) hareket ettirilirse, I₁'in oluşturduğu iç gölge (tam gölge) alanı büyür.\n• I₂ kaynağı ve engel sabit olduğu için dış sınır (toplam gölge alanı) değişmez. Tam gölge arttığı ve toplam alan sabit kaldığı için aradaki yarı gölge alanı azalır.\n\nDoğru cevap: E) Tam gölge: Artar, Yarı gölge: Azalır"
+  },
+  {
+    "id": "fiz_08_bs_vis_004",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "I₁, I₂ noktasal ışık kaynakları delikli engel ve perde şekildeki gibi yerleştiriliyor.\n\nBuna göre,\nI. I₂ ışık kaynağı delikli engele yaklaştırılırsa aydınlık bölgenin alanı artar.\nII. I₁ ışık kaynağı delikli engele yaklaştırılırsa yarı gölgenin alanı azalır.\nIII. I₂ ışık kaynağı delikli engele yaklaşırsa perdedeki ışık akısı artar.\nyargılarından hangileri doğru olur?",
+    "gorsel": "img/fiz_bs_p224_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nDelikli engelde her iki kaynaktan çıkan ışınların delikten geçerek perdeyi aydınlattığı bölgelere bakalım:\n• Engele daha uzak olan I₁ kaynağının aydınlattığı daire daha küçüktür; engele yakın olan I₂ kaynağının aydınlattığı daire ise daha büyüktür.\n• İçteki küçük daire her iki kaynaktan da ışık aldığı için aydınlık bölgeyi, iç daire ile dış daire arasındaki halka ise yalnızca I₂'den ışık aldığı için yarı gölgeyi oluşturur.\n• I. I₂ engele yaklaştırılırsa dış sınır büyür (yarı gölge artar), ancak içteki aydınlık bölgeyi I₁ belirlediği için aydınlık bölgenin alanı değişmez. (Yanlış)\n• II. I₁ engele yaklaştırılırsa içteki aydınlık bölgenin alanı büyür; dış sınır sabit kaldığı için aradaki yarı gölgenin alanı azalır. (Doğru)\n• III. I₂ engele yaklaşırsa delikten geçip perdeye ulaşan ışınların oluşturduğu açı büyür, bu da perdedeki ışık akısını artırır. (Doğru)\n\nDoğru cevap: E) II ve III"
+  },
+  {
+    "id": "fiz_08_bs_vis_005",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Karanlık bir ortamda noktasal ışık kaynağı ve aynı kalınlıktaki opak X, Y ve Z cisimleri perde önünde aynı doğrultuda olacak şekilde konulmuştur.\n\nBuna göre;\nI. X cismini 1 yönünde hareket ettirmek,\nII. Y cismini 2 yönünde hareket ettirmek,\nIII. Z cismini 2 yönünde hareket ettirmek\nişlemlerinden hangileri tek başına yapılırsa perdede oluşan gölgenin boyu değişir?",
+    "gorsel": "img/fiz_bs_p224_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nŞekilde kaynaktan çıkıp X, Y ve Z cisimlerinin üst uçlarına teğet geçen kesik çizgi aynı doğrultudadır. Bu durum, başlangıçta X, Y ve Z cisimlerinin perdede aynı yükseklikte gölge oluşturduğunu gösterir.\n• I. X cismini 1 yönünde (perdeye doğru) hareket ettirirsek X'in oluşturabileceği gölge küçülür; ancak Y ve Z hâlâ aynı sınırda ışınları kestiği için perdedeki gölge boyu değişmez. (Yanlış)\n• II. Y cismini 2 yönünde (kaynağa doğru) hareket ettirirsek Y cismi teğet doğrultusunun üstüne çıkarak daha yukarıdaki ışınları da engeller ve gölge boyu artar. (Doğru)\n• III. Z cismini 2 yönünde (kaynağa doğru) hareket ettirirsek Z cismi de ışın doğrultusunun üstüne çıkar ve gölge boyu artar. (Doğru)\n\nDoğru cevap: E) II ve III"
+  },
+  {
+    "id": "fiz_08_bs_vis_006",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Güneş, Ay ve Dünya'nın aynı hizaya gelmesiyle Güneş ve Ay tutulmaları adı verilen doğa olayları oluşur.\n\nBuna göre Ay tutulmasında Güneş, Ay ve Dünya'nın konumları I, II ve III ile verilenlerden hangileri olabilir?",
+    "gorsel": "img/fiz_bs_p224_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nAy tutulması, Dünya'nın Güneş ile Ay arasına girmesi ve Dünya'nın gölgesinin Ay üzerine düşmesi sonucu gerçekleşir.\n• I. konumda Dünya, Güneş ile Ay arasındadır ve üçü aynı doğrultudadır. Bu durum Ay tutulmasına karşılık gelir.\n• II. konumda Ay, Güneş ile Dünya arasındadır; bu durum Güneş tutulmasıdır.\n• III. konumda Ay, Güneş ile Dünya doğrultusunun dışındadır; Dünya'nın gölge konisine girmediği için tutulma gerçekleşmez.\n\nDoğru cevap: A) Yalnız I"
+  },
+  {
+    "id": "fiz_08_bs_vis_007",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Noktasal I₁ ve I₂ ışık kaynakları küresel engel ve perde kullanılarak oluşturulan düzenek şekildeki gibidir.\n\nBu düzenekte ışık kaynaklarından birini veya engeli veya perdeden sadece birini ok yönünde götürerek aşağıdaki durumlardan hangisine ulaşılamaz?",
+    "gorsel": "img/fiz_bs_p225_q1.jpg",
+    "siklar": [
+      "A) Tam gölgenin büyüdüğü, yarı gölgenin küçüldüğü",
+      "B) Yalnız yarı gölgenin büyüdüğü tam gölgenin değişmediği",
+      "C) Hem tam gölgenin hem de yarı gölgenin küçüldüğü",
+      "D) Hem tam gölgenin hem de yarı gölgenin büyüdüğü",
+      "E) Tam gölgenin büyüdüğü yarı gölgenin değişmediği"
+    ],
+    "cevap": "E) Tam gölgenin büyüdüğü yarı gölgenin değişmediği",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Düzenekte I₁ kaynağı engele uzak, I₂ kaynağı engele daha yakındır. İçteki küçük daire (tam gölge) I₁'in oluşturduğu gölge sınırıyla, dıştaki büyük halka (yarı gölge) ise I₂'nin oluşturduğu gölge sınırıyla belirlenir.\n2. Yalnızca I₁ ok yönünde (sağa) yaklaştırılırsa tam gölge büyür, dış sınır değişmediği için yarı gölge küçülür (A sağlanır).\n3. Yalnızca I₂ ok yönünde (sağa) yaklaştırılırsa dış sınır büyür, tam gölge değişmez; böylece yalnız yarı gölge büyür (B sağlanır).\n4. Yalnızca engel ok yönünde (sağa, perdeye doğru) yaklaştırılırsa hem tam gölge hem yarı gölge küçülür (C sağlanır).\n5. Yalnızca perde ok yönünde (sağa, engelden uzağa) götürülürse ışınlar daha çok açıldığı için hem tam gölge hem yarı gölge büyür (D sağlanır).\n6. Tam gölgenin büyüyüp yarı gölgenin değişmemesi için yalnızca bir cismi sağa hareket ettirmek yeterli değildir; tam gölgeyi büyüten her hareket (I₁'i yaklaştırmak veya perdeyi uzaklaştırmak) yarı gölge alanını da değiştirir. Bu nedenle E seçeneğine ulaşılamaz."
+  },
+  {
+    "id": "fiz_08_bs_053",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Ümit, oğlu Erdem'i Eryaman Stadyumu'na Gençlerbirliği-Fenerbahçe futbol müsabakasına götürür. Erdem maç esnasında futbolculara dört tane farklı koyulukta gölge eşlik ettiğini görür ve bunun sebebini babasına sorar.\n\nBabası Erdem'e;\nI. stadyumdaki dört tane projektörü gösterir ve dört tane gölgenin oluşmasının sebebinin bu ışık kaynaklarıyla ilgili olduğunu,\nII. stadyumlarda aslında gölge oluşmadığını bunun göz yanılgısı olduğunu,\nIII. futbolcuların ışık kaynaklarına eşit uzaklıkta olmadığını\nyukarıdakilerden hangisini söylemiş olmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Bir cismin etrafında birden fazla gölge oluşmasının sebebi, farklı konumlarda birden fazla ışık kaynağının bulunmasıdır. Stadyumdaki dört projektör, her futbolcu için dört farklı yönde gölge oluşturur (I. yargı doğrudur).\n2. Stadyumda oluşan gölgeler göz yanılgısı değil, ışığın doğrusal yayılması sonucu gerçek gölge olaylarıdır (II. yargı yanlıştır).\n3. Gölgelerin farklı koyulukta olmasının sebebi, futbolcuların ışık kaynaklarına eşit uzaklıkta olmamasıdır. Yakın olan kaynaktan gelen ışık şiddeti daha fazla olduğundan o kaynağın engellenmesiyle oluşan gölge diğerlerine göre daha koyu görünür (III. yargı doğrudur).\n4. Bu durumda babası Erdem'e I ve III. ifadeleri söylemiş olmalıdır."
+  },
+  {
+    "id": "fiz_08_bs_vis_008",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Karanlık bir ortamda noktasal ışık kaynağı, delikli engel, saydam olmayan küre ve perde şekildeki gibi yerleştirilmiştir.\n\nPerde üzerinde oluşan dairesel gölgenin büyüklüğünü artırmak için;\nI. deliğin yarıçapını artırmak,\nII. delikli engeli küreye yaklaştırmak,\nIII. ışık kaynağını delikli engele yaklaştırmak\nişlemlerinden hangileri yapılabilir?",
+    "gorsel": "img/fiz_bs_p225_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Şekilde ışık kaynağından çıkan ve kürenin kenarlarına teğet geçen ışınlar deliğin içinden rahatça geçmektedir. Dolayısıyla kürenin gölgesinin boyutunu yalnızca I ışık kaynağı, küre ve perde arasındaki mesafeler belirler.\n2. Deliğin yarıçapını artırmak (I) sadece perdedeki aydınlık bölgenin dış sınırını büyütür, kürenin gölgesini değiştirmez.\n3. Delikli engeli küreye yaklaştırmak (II), ışık kaynağı ile küre arasındaki mesafeyi değiştirmediği için kürenin gölge büyüklüğünü etkilemez.\n4. Işık kaynağını delikli engele (dolayısıyla küreye) yaklaştırmak (III), küreye teğet geçen ışınların daha geniş açıyla açılmasına neden olur ve perdedeki dairesel gölgeyi büyütür.\n5. Bu yüzden yalnızca III yapılabilir."
+  },
+  {
+    "id": "fiz_08_bs_vis_009",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Noktasal K ve L ışık kaynakları ile opak cisim aynı doğrultuda olacak şekilde yerleştirilmiştir.\n\nBuna göre,\nI. Perdede yarı gölge ve aydınlık oluşur.\nII. K kaynağı 2 yönünde hareket ettirilirse yarı gölgenin alanı azalır.\nIII. Opak cisim ve L kaynağının yeri değiştirilirse perdede sadece tam gölge oluşur.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p225_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Şekilde L kaynağı opak cisim ile perde arasında olduğu için perdenin her yerini doğrudan aydınlatır. Bu nedenle perdede hiç ışık almayan bir bölge (tam gölge) oluşamaz.\n2. K kaynağının opak cisim arkasında oluşturduğu karanlık bölgeyi L aydınlattığı için bu kısım yarı gölge, dışındaki bölge ise her iki kaynaktan ışık aldığı için aydınlık olur (I. yargı doğrudur).\n3. K kaynağı 2 yönünde (cisimden uzağa) hareket ettirilirse K'nin cisim kenarlarına gönderdiği ışınların açısı daralır ve perdedeki yarı gölgenin alanı azalır (II. yargı doğrudur).\n4. Opak cisim ile L'nin yeri değiştirilirse K ve L kaynaklarının ikisi de opak cismin solunda kalır. L cisme daha yakın olduğu için daha büyük, K daha uzak olduğu için daha küçük bir gölge sınırı oluşturur; böylece perdede hem tam gölge hem yarı gölge oluşur, sadece tam gölge oluşmaz (III. yargı yanlıştır).\n5. Doğru cevap I ve II'dir."
+  },
+  {
+    "id": "fiz_08_bs_vis_010",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Karanlık bir odada beyaz perdenin önüne noktasal I₁ ve I₂ ışık kaynakları ile saydam olmayan engel şekildeki gibi yerleştiriliyor.\n\nBuna göre ışık kaynaklarının her birinin ayrı ayrı oluşturduğu tam gölgenin boyları oranı L₁ / L₂ kaçtır?",
+    "gorsel": "img/fiz_bs_p226_q6.jpg",
+    "siklar": [
+      "A) 1/3",
+      "B) 2/3",
+      "C) 1/2",
+      "D) 3/2",
+      "E) 4/3"
+    ],
+    "cevap": "D) 3/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Bir ışık kaynağının düz engel arkasında oluşturduğu gölge boyu, üçgen benzerliği ile bulunur (engel ve perde birbirine paralel olduğundan kaynağın düşey konumu gölgenin boyunu değiştirmez):\n   Gölge boyu / Engel boyu = (Kaynağın perdeye yatay uzaklığı) / (Kaynağın engele yatay uzaklığı)\n2. Kareli düzlemde engelin boyu h = 1 birimdir ve engelin perdeye yatay uzaklığı 2 birimdir.\n3. I₁ kaynağı için: engele yatay uzaklık 1 birim, perdeye yatay uzaklık 1 + 2 = 3 birimdir.\n   L₁ / 1 = 3 / 1 → L₁ = 3 birim bulunur.\n4. I₂ kaynağı için: engele yatay uzaklık 2 birim, perdeye yatay uzaklık 2 + 2 = 4 birimdir.\n   L₂ / 1 = 4 / 2 → L₂ = 2 birim bulunur.\n5. İstenen oran: L₁ / L₂ = 3/2 olur."
+  },
+  {
+    "id": "fiz_08_bs_054",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Bilgi: Işık saydam bir ortamda doğrusal yolla yayılır.\nYukarıdaki bilgiye göre,\nI. Gölge oluşumu\nII. Güneş tutulması\nIII. Ay tutulması\nolaylarından hangileri ışığın doğrusal yolla yayılmasının bir sonucu olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Işık saydam bir ortamda doğrusal yolla yayıldığı için saydam olmayan engellerin arkasına geçemez ve gölge oluşumu gerçekleşir (I doğrudur).\n2. Güneş tutulmasında Ay, Güneş ile Dünya arasına girer ve ışığın doğrusal yayılması sonucu Ay'ın gölgesi Dünya üzerine düşer (II doğrudur).\n3. Ay tutulmasında Dünya, Güneş ile Ay arasına girer ve ışığın doğrusal yayılması sonucu Dünya'nın gölgesi Ay üzerine düşer (III doğrudur).\n4. Bu nedenle üç olayın tamamı ışığın doğrusal yolla yayılmasının bir sonucudur."
+  },
+  {
+    "id": "fiz_08_bs_vis_011",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "İki düz ayna paralel olarak şekildeki gibi yerleştiriliyor. K noktasındaki ışık kaynağından L noktasına doğru bir ışık gönderiliyor.\n\nBu ışık yansımalardan sonra hangi noktalardan ya da noktalar arasından geçerek gider?",
+    "gorsel": "img/fiz_bs_p233_q2.jpg",
+    "siklar": [
+      "A) X'den",
+      "B) X – Y arasından",
+      "C) Y'den",
+      "D) Y – Z arasından",
+      "E) Z'den"
+    ],
+    "cevap": "C) Y'den",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Kare bölmeli düzlemde iki paralel ayna arasındaki yatay uzaklık 3 birim, aynaların boyu ise 7 birimdir.\n2. K noktasından L noktasına doğru gönderilen ışın, 2 birim sola ve 1 birim yukarı doğrultusunda ilerlemektedir (yani yatayda her 1 birim ilerlediğinde düşeyde 0,5 birim yükselir).\n3. Işın, K'den çıktıktan 1 birim sola gidip sol aynaya alttan 0,5 birim yükseklikte çarpar ve aynı eğimle sağa-yukarı yansır.\n4. Sağ aynaya 3 birim sağda çarptığında yüksekliği 0,5 + 3 × 0,5 = 2 birim olur.\n5. Sol aynaya dönüşte yüksekliği 2 + 1,5 = 3,5 birim, tekrar sağ aynaya gidişte 3,5 + 1,5 = 5 birim, tekrar sol aynaya dönüşte ise 5 + 1,5 = 6,5 birim olur.\n6. En üst çizgiye (7. birime) ulaşmak için ışının düşeyde 0,5 birim daha yükselmesi gerekir; bu sırada yatayda 1 birim sağa ilerler. Sol aynadan 1 birim sağdaki nokta Y noktası olduğu için ışın Y'den geçerek gider.\nDoğru cevap C seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_vis_012",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Şekildeki düzlem aynaya G noktasından gönderilen bir ışık ışını aynadan yansıdıktan sonra K, L, M, N noktalarının hangilerinden geçebilir?",
+    "gorsel": "img/fiz_bs_p233_q3.jpg",
+    "siklar": [
+      "A) Yalnız L",
+      "B) Yalnız M",
+      "C) M ve N",
+      "D) L, M ve N",
+      "E) K, L, M ve N"
+    ],
+    "cevap": "E) K, L, M ve N",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Bir ışık kaynağından çıkan ışınlar düzlem aynadan yansıdıktan sonra, uzantıları her zaman kaynağın aynadaki görüntüsünden geçecek şekilde yayılır.\n2. Şekildeki düşey düzlem aynanın sağında 2 birim uzaklıkta bulunan G noktasının aynaya göre simetriği olan görüntüsü G', aynanın 2 birim solunda ve aynı yatay hizada yer alır.\n3. G' noktasını K, L, M ve N noktalarının her biriyle birleştiren doğrular çizildiğinde, bu doğruların tamamının düzlem aynanın yansıtıcı yüzeyi üzerinden geçtiği görülür.\n4. Dolayısıyla G noktasından aynaya uygun açılarla gönderilen ışık ışınları yansıdıktan sonra K, L, M ve N noktalarının her birinden geçebilir.\nDoğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_vis_013",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Gözlemci önündeki düzlem aynaya bakarak arkasındaki duvarda asılı olan dijital saati okuyor.\n\nBuna göre, gözlemcinin aynada okuduğu saat kaçtır?",
+    "gorsel": "img/fiz_bs_p233_q4.jpg",
+    "siklar": [
+      "A) 02.51",
+      "B) 21.20",
+      "C) 02.15",
+      "D) 05.21",
+      "E) 05.12"
+    ],
+    "cevap": "D) 05.21",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Düzlem aynada oluşan görüntü, cisme göre yatayda (sağ-sol doğrultusunda) simetriktir; yani sol taraf sağda, sağ taraf solda görünür.\n2. Duvardaki dijital saatte \"15:20\" yazmaktadır. Gözlemci bu saati karşısındaki düşey aynada gördüğünde hem rakamların sırası sağdan sola ters çevrilir hem de her dijital rakamın sağ-sol simetriği alınır.\n3. Sağdan sola simetri alındığında:\n   - En sağdaki \"0\" en solda yine \"0\" olarak görünür.\n   - \"2\" rakamının sağ-sol simetriği dijital \"5\" olur.\n   - \"5\" rakamının sağ-sol simetriği dijital \"2\" olur.\n   - En soldaki \"1\" en sağda yine \"1\" olarak görünür.\n4. Sonuç olarak gözlemci aynada saati 05.21 olarak okur.\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_vis_014",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Kesişen düzlem aynalara gönderilen K, L, M ışınları şekillerdeki gibidir.\n\nBuna göre K, L, M ışınlarından hangileri yansımalar sonucu kendi üzerinden geri döner?",
+    "gorsel": "img/fiz_bs_p234_q5.jpg",
+    "siklar": [
+      "A) Yalnız K",
+      "B) K ve L",
+      "C) L ve M",
+      "D) K ve M",
+      "E) K, L ve M"
+    ],
+    "cevap": "E) K, L ve M",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nBir ışının kendi üzerinden geri dönebilmesi için yansımalar sırasında bir aynaya dik (90° ile) çarpması gerekir.\n- Şekil-I (K ışını): Aynalar arasındaki açı 50°, ışının sağ aynayla yaptığı açı 40° dir. Yansıma kuralına göre ışın yine 40° açıyla yansır. Oluşan üçgende tepe açısı 50° ve sağ alt açı 40° olduğundan sol aynaya çarpma açısı 180° - (50° + 40°) = 90° olur. Dik çarptığı için kendi üzerinden geri döner.\n- Şekil-II (L ışını): Aynalar arasındaki açı 60°, ışının alt aynayla yaptığı açı 30° dir. Alt aynadan 30° ile yansıyan ışın, oluşan üçgende eğik aynaya 180° - (60° + 30°) = 90° açıyla çarpar ve kendi üzerinden geri döner.\n- Şekil-III (M ışını): Yatay gelen ışın eğik aynaya 30° açı ile çarpar ve eğik aynayla 30° açı yapacak şekilde alt aynaya yansır. İki aynanın kesişim açısı 30° olduğundan ışın alt aynaya 30° + 30° = 60° açı ile çarpar. Alt aynadan yine 60° ile yansıyıp eğik aynaya tekrar gider; oluşan yeni üçgende 30° ve 60° açılarından dolayı eğik aynaya 180° - (30° + 60°) = 90° ile dik çarpar ve kendi üzerinden geri döner.\nDoğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_vis_015",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Eşit bölme aralıklı düzlemde birbirine dik yerleştirilen düzlem aynalara gelen K, L ve M ışınlarından hangileri ikinci yansıma sonucu ilk doğrultusuna paralel bir yol izler?",
+    "gorsel": "img/fiz_bs_p234_q6.jpg",
+    "siklar": [
+      "A) Yalnız K",
+      "B) Yalnız L",
+      "C) K ve L",
+      "D) L ve M",
+      "E) K, L ve M"
+    ],
+    "cevap": "E) K, L ve M",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Birbirine dik (90°) yerleştirilmiş iki düzlem aynanın her ikisinden de arka arkaya yansıyan bir ışın, gelme açısından bağımsız olarak ikinci yansıma sonunda mutlaka ilk geliş doğrultusuna paralel (ters yönde) bir yol izler.\n2. Bu nedenle soruda K, L ve M ışınlarının her ikisinden de yansıyıp yansımadığına bakılır:\n   - K ışını (1 sola, 2 aşağı eğimle): Önce düşey aynaya, ardından alt yatay aynaya çarparak 2. yansımayı yapar.\n   - L ışını (1 sağa, 2 aşağı eğimle): Önce alt yatay aynaya, ardından sağ düşey aynanın üst ucuna çarparak 2. yansımayı yapar.\n   - M ışını (1 sağa, 1 aşağı eğimle): Önce alt yatay aynaya, ardından sağ düşey aynaya çarparak 2. yansımayı yapar.\n3. Üç ışın da iki dik aynadan yansıdığı için hepsi ikinci yansıma sonucu ilk doğrultusuna paralel yol izler.\nDoğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_vis_016",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Kesiti paralelkenar olan kutu içerisine yerleştirilen düzlem aynaya şekildeki gibi gönderilen I ışını, düzlem aynadan I' olarak yansıyor.\n\nBuna göre, ışının aynadan yansıma açısı kaç derecedir?",
+    "gorsel": "img/fiz_bs_p234_q7.jpg",
+    "siklar": [
+      "A) 30",
+      "B) 40",
+      "C) 50",
+      "D) 60",
+      "E) 70"
+    ],
+    "cevap": "D) 60",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Paralelkenarda komşu iki iç açının toplamı 180° dir. Kutu kesitinde sol kenardaki açılar α ve 2α olduğu için:\n   α + 2α = 180°  =>  3α = 180°  =>  α = 60° bulunur.\n2. Gelen I ışını sol kenara dik (90°), yansıyan I' ışını ise alt kenara dik (90°) doğrultudadır.\n3. Işınların doğrultularının kesişimi ile paralelkenarın α = 60° lik köşesi arasında oluşan dörtgenin iç açıları toplamı 360° dir:\n   90° + 60° + 90° + θ = 360°  =>  θ = 120° (gelen I ile yansıyan I' ışını arasındaki açı 120° dir).\n4. Düzlem aynada gelme açısı yansıma açısına eşittir ve aralarındaki açı bu iki açının toplamıdır. Dolayısıyla 2 × (yansıma açısı) = 120° => yansıma açısı = 60° olur.\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_vis_017",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Yatay düzlemde K noktasından menteşelenmiş düzlem aynaya I ışını şekildeki gibi gönderilmektedir.\n\nBuna göre,\nI. Yansıma açısı 60° dir.\nII. Ayna 1 yönünde 10° döndürülürse gelme açısı 70° olur.\nIII. Ayna 2 yönünde 50° döndürülürse I ışını kendi üzerinden geri yansır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p234_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. I ışını ayna yüzeyi ile 30° açı yaparak gelmektedir. Gelme açısı ışının normalle (aynaya dik doğruyla) yaptığı açıdır: 90° - 30° = 60°. Yansıma açısı gelme açısına eşit olduğundan yansıma açısı 60° dir. (I. yargı doğru)\n2. Ayna K noktası etrafında 1 yönünde (saat yönünün tersine) 10° döndürülürse, ayna ışına 10° yaklaşır ve ışının ayna yüzeyi ile yaptığı açı 30° - 10° = 20° olur. Bu durumda yeni gelme açısı 90° - 20° = 70° olur. (II. yargı doğru)\n3. Işının kendi üzerinden geri yansıması için aynaya dik (90° ile) gelmesi gerekir. Işın başlangıçta aynayla 30° açı yaptığına göre, aynanın 2 yönünde (saat yönünde) 50° değil, 90° - 30° = 60° döndürülmesi gerekirdi. (III. yargı yanlış)\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_vis_018",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Eşit kare bölmeli düzleme yerleştirilen düzlem ayna ve noktasal K, L, M mat cisimleri şekildeki gibidir.\n\nBuna göre, G noktasından düzlem aynaya bakan gözlemci hangi cisimlerin görüntülerini görebilir?",
+    "gorsel": "img/fiz_bs_p235_q1.jpg",
+    "siklar": [
+      "A) Yalnız K",
+      "B) Yalnız L",
+      "C) Yalnız M",
+      "D) K ve L",
+      "E) L ve M"
+    ],
+    "cevap": "B) Yalnız L",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Düzlem aynadaki görüş alanını bulmak için gözlemci G noktasının aynaya göre simetriği olan G' noktasını alırız. Ayna dikey doğrultuda (2 birim soldan sayıldığında 3. düşey çizgi üzerinde) ve 2 birim boyundadır. G noktası aynadan 1 birim solda, aynanın üst ucunun 1 birim yukarısındadır; dolayısıyla G' noktası aynadan 1 birim sağda, aynı yüksekliktedir.\n2. G' noktasından aynanın üst ucuna çizilen ışın sola doğru 1 birim yatayda 1 birim düşeyde ilerler (eğim 1). Bu sınır ışını sırasıyla L noktasından ve devamında M noktasından geçer. G' noktasından aynanın alt ucuna çizilen ışın ise daha dik aşağı iner ve K noktasını dışarıda bırakır.\n3. K cismi görüş alanının üst sınırının dışında kaldığı için görünmez. L ve M cisimleri ise aynı görüş doğrusu üzerindedir.\n4. Soruda cisimlerin \"mat\" (saydam olmayan) olduğu belirtilmiştir. Bu nedenle M'den çıkıp aynanın üst ucuna gidecek ışın L cismi tarafından engellenir (ya da gözlemci önce L'yi gördüğü için arkasındaki M'yi göremez).\nSonuç: Gözlemci yalnızca L cisminin görüntüsünü görebilir. Doğru cevap B) Yalnız L olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_019",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Saydam olmayan noktasal cisimler ve düzlem ayna kullanılarak oluşturulan düzenekte, G noktasındaki gözlemci aynaya bakmaktadır.\n\nBuna göre, gözlemci saydam olmayan K, L, M ve N cisimlerinden hangilerinin görüntüsünü görebilir?",
+    "gorsel": "img/fiz_bs_p235_q3.jpg",
+    "siklar": [
+      "A) Yalnız L",
+      "B) L ve N",
+      "C) M ve N",
+      "D) L, M ve N",
+      "E) K, L, M ve N"
+    ],
+    "cevap": "A) Yalnız L",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. G gözlemcisinin aynaya göre simetriği G' noktasını alalım. Ayna düşey konumda 3 birim boyundadır; G aynanın alt ucu hizasında ve aynadan 2 birim soldadır. Öyleyse G', aynanın alt ucu hizasında ve aynadan 2 birim sağdadır.\n2. G' noktasından aynanın alt ucuna çizilen alt sınır ışını yataydır. K cismi bu yatay sınırın altında kaldığı için K görüş alanının dışındadır, görünmez.\n3. G' noktasından aynanın üst ucuna çizilen ışın 2 birim sola, 3 birim yukarı gider. L, M ve N cisimleri bu görüş alanı içindedir; ancak cisimler saydam olmayan (mat) olduğu için engel durumunu kontrol etmeliyiz:\n   - G' noktasından L'ye çizilen doğru (3 birim sol, 1 birim yukarı) üzerinde hiçbir engel yoktur ve bu doğru devam ettirildiğinde (3 birim daha sol, 1 birim daha yukarı) M noktasına ulaşır! Yani L cismi, M'nin görüş ışınını engeller; M görünmez.\n   - N cisminden çıkan ışının aynadan yansıyıp G'ye ulaşması için G' ile N'yi birleştiren doğruyu çizelim (3 birim sol, 3 birim yukarı, yani 45° eğim). Bu ışın aynanın tam 2 birim yukarısından yansır ve yansıdıktan sonra G'ye giderken (1 birim sol, 1 birim aşağı) tam L noktasının üzerinden geçer! Yani saydam olmayan L cismi, N'den yansıyan ışığın göze ulaşmasını da engeller; N de görünmez.\nSonuç: Gözlemci yalnızca L cisminin görüntüsünü görebilir. Doğru cevap A) Yalnız L olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_020",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "O noktası etrafında dönebilen bir düzlem aynada K cisminin görüntüsü L noktasında oluşmaktadır.\n\nBuna göre, ayna saat yönünde 45° döndürülürse M cisminin görüntüsü hangi noktada oluşur?",
+    "gorsel": "img/fiz_bs_p235_q4.jpg",
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "A) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Düzlem aynada bir cisim ile görüntüsü, ayna doğrultusuna göre birbirinin simetriğidir ve ayna üzerindeki bir nokta (O noktası) hem cisme hem de görüntüsüne eşit uzaklıktadır.\n2. Şekle baktığımızda K noktası O'nun 3 birim solunda, L noktası ise O'nun 3 birim yukarısındadır. K cisminin görüntüsünün L'de oluşabilmesi için ayna, O noktasından geçerek K ve L'nin orta dikmesi (45° eğimli, sol-üstten sağ-alta doğru uzanan doğru) üzerinde olmalıdır. Bu durumda aynanın yansıtıcı yüzeyi sol-alta (K ve M tarafına) bakmaktadır.\n3. Ayna O noktası etrafında saat yönünde 45° döndürülürse, sol-üstten sağ-alta duran ayna tam düşey (dikey) konuma gelir ve yansıtıcı yüzeyi sola (K ve M tarafına) bakar.\n4. Düşey konumdaki aynaya göre M noktasının simetriğini alalım: M noktası O'dan geçen düşey ayna çizgisinin 2 birim solunda ve 2 birim aşağısındadır. Simetriği de aynı yatay hizada (2 birim aşağıda), aynanın 2 birim sağında oluşur.\n5. Şekilde O'nun 2 birim aşağısı ve 2 birim sağı 1 numaralı noktaya karşılık gelir.\nSonuç: M cisminin görüntüsü 1 noktasında oluşur. Doğru cevap A) 1 olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_021",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Bir kişinin düzlem aynada tüm vücudunu görebilmesi için aynanın alt ucunun yerden yüksekliği kişinin göz hizasının yerden yüksekliğinin yarısı kadar ve üst ucunun göz hizasında ya da daha yukarıda olması gerekir.\n\nGözü ile yer arası yüksekliği 4h olan gözlemci saydam eğik düzlem üzerine şekildeki gibi ilerlemeye başlıyor.\n\nBuna göre, gözlemci eğik düzlemin hangi noktasına ulaştığında göz hizası altında kalan tüm vücudunun görüntüsünü görebilir?",
+    "gorsel": "img/fiz_bs_p236_q5.jpg",
+    "siklar": [
+      "A) X-Y arası",
+      "B) Y noktası",
+      "C) Y-Z arası",
+      "D) Z noktası",
+      "E) Z-T arası"
+    ],
+    "cevap": "D) Z noktası",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Soruda verilen kurala göre, bir kişinin göz hizası altında kalan tüm vücudunu (ayaklarına kadar) aynada görebilmesi için aynanın alt ucunun yerden yüksekliği, ayakları ile göz hizası arasındaki yüksekliğin tam ortasında (veya daha aşağıda) olmalıdır.\n2. Gözlemcinin boyu (ayağı ile gözü arası mesafe) 4h'dir. Şekle göre saydam eğik düzlem üzerindeki X noktası zemin (0), Y noktası h, Z noktası 2h, T noktası 3h yüksekliğindedir. Aynanın alt ucu ise zeminden 4h yüksekliktedir.\n3. Gözlemci saydam eğik düzlem üzerinde ayağının bulunduğu yüksekliğe y dersek, gözünün yüksekliği y + 4h olur. Ayakları ile gözünün tam orta yüksekliği ise (y + y + 4h) / 2 = y + 2h değerindedir.\n4. Aynanın alt ucu 4h yüksekliğinde sabit olduğuna göre, gözlemcinin ayaklarını görebilmesi için orta noktanın en az ayna alt ucu hizasına çıkması gerekir: y + 2h = 4h buradan y = 2h bulunur.\n5. Eğik düzlemde yüksekliğin 2h olduğu nokta Z noktasıdır. (Z noktasındayken ayağı 2h, gözü 6h yüksekliğinde olur; ikisinin tam ortası 4h olup aynanın alt ucuna denk gelir.)\nSonuç: Gözlemci Z noktasına ulaştığında tüm vücudunun görüntüsünü görebilir. Doğru cevap D) Z noktası olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_022",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "G noktasından düzlem aynaya bakan gözlemci, V, 2V ve 3V büyüklüğündeki hızlarla hareket eden K, L, M noktasal cisimlerinin görüntülerini aynada t_K, t_L ve t_M süre görüyor.\n\nBuna göre, t_K, t_L ve t_M arasındaki ilişki nasıldır?",
+    "gorsel": "img/fiz_bs_p236_q6.jpg",
+    "siklar": [
+      "A) t_M > t_L > t_K",
+      "B) t_K > t_L > t_M",
+      "C) t_K = t_M > t_L",
+      "D) t_L > t_K = t_M",
+      "E) t_L = t_K > t_M"
+    ],
+    "cevap": "B) t_K > t_L > t_M",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. G gözlemcisinin düzlem aynaya göre simetriği G' noktasını alalım. Ayna yatay konumda 2 birim boyunda, G ise aynanın sol ucunun 2 birim yukarısındadır. Dolayısıyla G' aynanın sol ucunun 2 birim aşağısındadır.\n2. G' noktasından aynanın sol ucuna çizilen sınır ışını düşeydir (yukarı doğru dik çıkar). G' noktasından aynanın sağ ucuna çizilen sınır ışını ise 2 birim sağda 2 birim yukarı gider (yani 1 birim yukarı çıkıldıkça 1 birim sağa açılır).\n3. Her bir cismin hareket ettiği yatay doğrultuda görüş alanı içinde kaldığı yol uzunluğunu (d) bulalım:\n   - K cismi aynadan 1 birim yukarıdadır: Sol sınır aynanın sol ucu hizasından, sağ sınır ise sağ uçtan 1 birim sağdan geçer. Görüş alanı genişliği d_K = 2 + 1 = 3 birimdir. Hızı V olduğundan görme süresi t_K = 3 / V olur.\n   - L cismi aynadan 3 birim yukarıdadır: Sağ sınır sağ uçtan 3 birim sağa açılır. Görüş alanı genişliği d_L = 2 + 3 = 5 birimdir. Hızı 2V olduğundan görme süresi t_L = 5 / (2V) = 2,5 / V olur.\n   - M cismi aynadan 4 birim yukarıdadır: Sağ sınır sağ uçtan 4 birim sağa açılır. Görüş alanı genişliği d_M = 2 + 4 = 6 birimdir. Hızı 3V olduğundan görme süresi t_M = 6 / (3V) = 2 / V olur.\n4. Süreleri sıraladığımızda 3 / V > 2,5 / V > 2 / V, yani t_K > t_L > t_M elde edilir.\nSonuç: Doğru cevap B) t_K > t_L > t_M olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_023",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "X, Y ve Z gözlemcileri şekilde verilen konumlardan düzlem aynaya bakıyor.\n\nBuna göre hangi gözlemciler aynaya bakarak, KL cisminin görüntüsünün tamamını görebilir?",
+    "gorsel": "img/fiz_bs_p236_q8.jpg",
+    "siklar": [
+      "A) Yalnız X",
+      "B) Yalnız Y",
+      "C) Yalnız Z",
+      "D) X ve Y",
+      "E) Y ve Z"
+    ],
+    "cevap": "E) Y ve Z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Bir gözlemcinin düzlem aynada bir cismin görüntüsünün tamamını görebilmesi için, cismin her iki ucunun (K ve L noktalarının) da gözlemcinin aynadaki görüş alanı içinde kalması gerekir.\n2. Görüş alanını bulmak için her gözlemcinin (veya KL cisminin) aynaya göre simetriği alınır ve simetrik gözlemci noktalarından aynanın iki ucuna ışınlar çizilir.\n3. Y ve Z konumlarından aynanın iki ucuna çizilen ışınların oluşturduğu görüş alanı hem K hem de L ucunu (dolayısıyla KL cisminin görüntüsünün tamamını) içine alır.\n4. X konumu aynanın üst ucunun hizasında yer aldığından, üst sınır ışını L ucunu görüş alanının dışında bırakır ve X gözlemcisi KL cisminin görüntüsünün tamamını göremez.\nSonuç: Yalnızca Y ve Z gözlemcileri KL cisminin görüntüsünün tamamını görebilir. Doğru cevap E) Y ve Z olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_024",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Beyaz ışık, bir prizmadan geçtiğinde, çeşitli renklere ayrılmaktadır. Kırmızı, mavi ve yeşil bu renklerden bazılarıdır. Çukur aynanın asal eksenine paralel olarak gönderilen ışıklardan yeşil, L noktasından geçtiğine göre, kırmızı ve mavi hangi noktalardan geçebilir?",
+    "gorsel": "img/fiz_bs_p241_q1.jpg",
+    "siklar": [
+      "A) Kırmızı: K, Mavi: M",
+      "B) Kırmızı: L, Mavi: L",
+      "C) Kırmızı: M, Mavi: K",
+      "D) Kırmızı: M, Mavi: L",
+      "E) Kırmızı: K, Mavi: L"
+    ],
+    "cevap": "B) Kırmızı: L, Mavi: L",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Aynalarda gerçekleşen yansıma olayında ışığın rengi (frekansı veya dalga boyu) yansıma açılarını ve odak uzaklığını etkilemez.\n2. Küresel bir aynanın odak uzaklığı (f), yalnızca aynanın eğrilik yarıçapına (R) bağlıdır: f = R / 2.\n3. Bu nedenle çukur aynanın asal eksenine paralel olarak gönderilen yeşil renkli ışın L noktasından geçiyorsa, L noktası aynanın odak noktasıdır.\n4. Aynı şekilde asal eksene paralel gönderilen kırmızı ve mavi renkli ışınlar da yine aynı odak noktası olan L noktasından geçer.\nDoğru Cevap: B) Kırmızı: L, Mavi: L"
+  },
+  {
+    "id": "fiz_08_bs_vis_025",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Çukur aynanın asal eksenine paralel bir ışın gönderip yansıttığımızda şekildeki gibi yol izlemektedir. TK = KL olduğuna göre,\nI. K noktası aynanın odağıdır.\nII. α açısı θ açısına eşittir.\nIII. I ışını ok yönünde döndürülürse yansıyan ışın T - K noktaları arasından geçer.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p241_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Çukur aynanın asal eksenine paralel gelen I ışını yansıdıktan sonra asal ekseni K noktasında kestiğine göre K noktası aynanın odak noktasıdır (I. yargı doğru).\n2. TK = KL olduğu için L noktası aynanın merkezidir (M = 2f). Küresel aynalarda merkezden aynaya çizilen kesikli doğru yüzeyin normalidir. Yansıma kanununa göre gelme açısı (α), yansıma açısına (θ) eşittir (II. yargı doğru).\n3. I ışını ok yönünde (saat yönünün tersine, yani ucu yukarıya doğru) döndürülürse gelen ışının normal ile yaptığı α gelme açısı büyür. Dolayısıyla θ yansıma açısı da büyür ve yansıyan ışın asal ekseni K noktasından daha yakında, yani T - K noktaları arasından keserek geçer (III. yargı doğru).\nDoğru Cevap: E) I, II ve III"
+  },
+  {
+    "id": "fiz_08_bs_vis_026",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Çukur aynaya birbirine paralel gönderilen X ve Y ışınları yansıyınca şekildeki O noktasında kesişiyorlar. Buna göre,\nI. Z ışını da yansıyınca O'dan geçer.\nII. Aynanın odak noktası K'dir.\nIII. Aynanın merkezi M'dir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p241_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I ve II"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Çukur aynaya birbirine paralel olarak gelen ışınlar yansıdıktan sonra odak düzlemi üzerindeki aynı noktada kesişirler. X ve Y ışınları O noktasında kesiştiğine göre O noktası aynanın odak düzlemi üzerindedir. Z ışını da X ve Y'ye paralel geldiği için yansıdıktan sonra O noktasından geçer (I. yargı doğru).\n2. Birim kareler incelendiğinde aynanın tepe noktasından O noktasının hizasına kadar yatayda 2 birim uzaklık olduğu görülür. Bu uzaklık aynanın odak uzaklığıdır (f = 2 birim). O'nun düşey hizası K ile L noktalarının arasından geçtiği için odak noktası K değildir (II. yargı yanlış).\n3. Odak uzaklığı 2 birim olduğundan aynanın merkezi tepe noktasından 2f = 4 birim uzaklıktadır. Birim kareler sayıldığında 4 birim uzaklıktaki noktanın M noktası olduğu görülür (III. yargı doğru).\nDoğru Cevap: D) I ve III"
+  },
+  {
+    "id": "fiz_08_bs_vis_027",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Çukur ve tümsek aynalara I₁, I₂ ve I₃ ışınları gönderilmiştir. Buna göre I₁, I₂ ve I₃ ışınlarının hangilerinin izlediği yol doğru çizilmiş olabilir? (Noktalar arası uzaklıklar eşittir.)",
+    "gorsel": "img/fiz_bs_p241_q4.jpg",
+    "siklar": [
+      "A) Yalnız I₁",
+      "B) Yalnız I₂",
+      "C) Yalnız I₃",
+      "D) I₁ ve I₂",
+      "E) I₁ ve I₃"
+    ],
+    "cevap": "D) I₁ ve I₂",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Şekil - I'deki çukur aynada hem gelen hem de yansıyan ışın aynanın önündeki iki noktadan geçmektedir. Noktalar eşit aralıklı olsa da odak ve merkez verilmemiştir; odak uzaklığı f ilk nokta ile ayna arasında kalacak biçimde 1. nokta odak-merkez (F-M) arasında, 2. nokta ise merkez dışında olursa bu yansıma gerçekleşebilir (I₁ doğru çizilmiş olabilir).\n2. Şekil - II'deki çukur aynaya önündeki noktadan gelen ışın yansıdıktan sonra uzantısı ayna arkasındaki noktadan geçecek şekilde uzaklaşmaktadır. Eğer gelen ışının kestiği nokta tepe ile odak arasında (T-F arası) ise uzantısı aynanın arkasından geçecek şekilde yansıyabilir (I₂ doğru çizilmiş olabilir).\n3. Şekil - III'teki tümsek aynada, aynanın önünden asal ekseni keserek gelen ışının yansıyan uzantısı ayna arkasında T-F arasından geçer ve gelen ışının asal ekseni kestiği uzaklık, uzantının kestiği uzaklıktan her zaman büyük olmalıdır (1/d₀ - 1/|dᵢ| = -1/f gereği |dᵢ| < d₀). Şekilde ise I₃ ışınının asal ekseni kestiği nokta aynaya uzantı noktasından daha yakındır (ve yüzey normali açıyı iki eş parçaya bölemez). Bu yüzden I₃'ün izlediği yol mümkün değildir.\nDoğru Cevap: D) I₁ ve I₂"
+  },
+  {
+    "id": "fiz_08_bs_vis_028",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Çukur aynaya gönderilen I ışık ışınının aynadan yansıması şekildeki gibidir. Buna göre,\nI. Aynanın merkezi L noktasıdır.\nII. Aynanın odak noktası T - K noktaları arasındadır.\nIII. Aynanın merkezi K - L noktaları arasındadır.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p242_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Çukur aynada asal ekseni keserek gelen bir ışının yansıdıktan sonra yine aynanın önünde asal ekseni kesmesi için iki noktadan birinin odak-merkez (F-M) arasında, diğerinin ise merkez (M) dışında olması gerekir (merkezden gelen kendi üzerinden döner).\n2. I ışını aynaya daha yakın olan K noktasından gelip daha uzaktaki L noktasından geçerek yansıdığına göre K noktası F ile M arasında, L noktası ise M'nin dışındadır.\n3. Bu sıralamaya göre (T - F - K - M - L):\n   - Odak noktası (F), T ile K noktaları arasındadır (II. yargı doğru).\n   - Merkez (M), K ile L noktaları arasındadır (III. yargı doğru, I. yargı yanlış).\nDoğru Cevap: E) II ve III"
+  },
+  {
+    "id": "fiz_08_bs_055",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Eğrilik yarıçapları, sırası ile r, 2r ve 3r olan kürelerle çukur ayna yapılıyor. Bu aynalarla ilgili olarak,\nI. Odak uzaklığı en büyük olan eğrilik yarıçapı 3r olandır.\nII. Araba farında lambadan çıkan ışınların kısa mesafede birbirine paralel hale getirilmesi için en avantajlısı eğrilik yarıçapı r olandır.\nIII. Güneş ışığını aynadan yeterince uzakta toplaması için en avantajlısı eğrilik yarıçapı 3r olandır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Küresel aynanın odak uzaklığı eğrilik yarıçapının yarısına eşittir (f = R / 2). Eğrilik yarıçapları r, 2r ve 3r olan çukur aynaların odak uzaklıkları sırasıyla r/2, r ve 3r/2 olur.\n2. Odak uzaklığı en büyük olan ayna eğrilik yarıçapı 3r olandır (I. yargı doğru).\n3. Araba farında odaktan çıkan ışınlar asal eksene paralel yansır. Farın kısa mesafede (küçük hacimde) ışınları paralel hale getirmesi için odak uzaklığı en küçük olan, yani eğrilik yarıçapı r olan ayna en avantajlıdır (II. yargı doğru).\n4. Güneş ışınları asal eksene paralel kabul edilir ve odakta toplanır. Işığı aynadan yeterince uzakta toplamak için odak uzaklığı en büyük olan, yani eğrilik yarıçapı 3r olan ayna en avantajlıdır (III. yargı doğru).\nDoğru Cevap: E) I, II ve III"
+  },
+  {
+    "id": "fiz_08_bs_vis_029",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Küresel bir aynanın asal eksenine paralel gönderilen kırmızı renkli bir ışın şekildeki yolu izliyor. Buna göre;\nI. ışığın renginin değiştirilmesi,\nII. ışığın şiddetinin değiştirilmesi,\nIII. aynanın ok yönünde biraz bükülmesi\nişlemlerinden hangileri yapılırsa asal eksene paralel gönderilen ışın için d uzaklığı değişir?",
+    "gorsel": "img/fiz_bs_p242_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Tümsek aynanın asal eksenine paralel gelen ışın, uzantısı aynanın arkasındaki odak noktasından geçecek şekilde yansır. Dolayısıyla şekildeki d uzaklığı aynanın odak uzaklığına (f) eşittir.\n2. Küresel aynalarda odak uzaklığı (f = R / 2) yalnızca aynanın eğrilik yarıçapına (R) bağlıdır. Işığın rengine (I) ve ışığın şiddetine (II) bağlı değildir; bu işlemler d uzaklığını değiştirmez.\n3. Ayna ok yönünde biraz bükülürse küresel yüzeyin eğrilik yarıçapı değişir, buna bağlı olarak odak uzaklığı ve d uzaklığı değişir (III. yargı doğru).\nDoğru Cevap: C) Yalnız III"
+  },
+  {
+    "id": "fiz_08_bs_vis_030",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Şekildeki X ve Y kutularının içinde ayna bulunmaktadır. X kutusuna gelen I ışını şekildeki yolu izlemektedir. Noktalar arası uzaklıklar eşit olduğuna göre aynaların cinsi için aşağıdakilerden hangisi doğrudur?",
+    "gorsel": "img/fiz_bs_p242_q8.jpg",
+    "siklar": [
+      "A) X Kutusu: Çukur, Y Kutusu: Düzlem",
+      "B) X Kutusu: Tümsek, Y Kutusu: Çukur",
+      "C) X Kutusu: Çukur, Y Kutusu: Tümsek",
+      "D) X Kutusu: Düzlem, Y Kutusu: Tümsek",
+      "E) X Kutusu: Düzlem, Y Kutusu: Çukur"
+    ],
+    "cevap": "E) X Kutusu: Düzlem, Y Kutusu: Çukur",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. X kutusuna alt taraftan gelen I ışını, kutudan yansıdıktan sonra yatayla eşit açı yaparak simetrik biçimde yukarı doğru ilerlemekte ve iki kutunun tam ortasındaki noktadan (X'ten 1 birim sağda) geçmektedir. Yüzey normali her noktada asal eksene paralel olduğundan X kutusundaki ayna düzlem aynadır.\n2. X kutusundan yansıyıp asal ekseni tam ortadaki noktada (Y'nin 1 birim solunda) keserek Y kutusuna gelen ışın, Y kutusundan asal eksene paralel olarak yansımıştır.\n3. Odak noktasından gelen ışını asal eksene paralel yansıtan ayna türü çukur aynadır (odak uzaklığı 1 birim olan çukur ayna).\n4. Buna göre X kutusunda düzlem ayna, Y kutusunda çukur ayna vardır.\nDoğru Cevap: E) X Kutusu: Düzlem, Y Kutusu: Çukur"
+  },
+  {
+    "id": "fiz_08_bs_vis_031",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Asal eksenleri çakışık, X ve Y çukur aynaları arasına yerleştirilen cismin X aynasındaki ilk görüntüsü K'de, Y'deki ilk görüntüsü L'dedir.\n\nBuna göre, çukur aynaların odak uzaklıkları oranı f_X / f_Y kaçtır? (Noktalar arası uzaklıklar eşittir.)",
+    "gorsel": "img/fiz_bs_p243_q1.jpg",
+    "siklar": [
+      "A) 4/9",
+      "B) 1",
+      "C) 3/2",
+      "D) 3/4",
+      "E) 3"
+    ],
+    "cevap": "D) 3/4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Noktalar arası eşit uzaklığa d diyelim. Şekle göre cisim K noktasındadır; X aynasına uzaklığı d, Y aynasına uzaklığı ise 2d'dir.\n1) X çukur aynası için: Cisim K'de ve ilk görüntüsü de K'de oluştuğuna göre cisim aynanın merkezindedir (M_X = 2·f_X). Dolayısıyla 2·f_X = d ⇒ f_X = d/2 olur.\n2) Y çukur aynası için: Cisim Y aynasından 2d uzakta (K'de), görüntüsü ise L'de yani 1d uzaktadır. Çukur aynada cisim 3f'te iken görüntü 1,5f'te (yarısı uzaklıkta) oluşur. O hâlde 3·f_Y = 2d ⇒ f_Y = 2d/3 olur (1/f_Y = 1/2d + 1/d = 3/2d bağıntısıyla da aynı sonuç bulunur).\n3) Oran: f_X / f_Y = (d/2) / (2d/3) = 3/4 bulunur."
+  },
+  {
+    "id": "fiz_08_bs_056",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Tümsek aynada oluşan bir görüntü için,\nI. Odak ile ayna arasında oluşabilir.\nII. Cisimden daha büyük oluşabilir.\nIII. Cisme göre düz ve küçük oluşur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) Yalnız I",
+      "C) I ve III",
+      "D) Yalnız II",
+      "E) Yalnız III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Tümsek ayna önüne konulan gerçek bir cismin görüntüsü daima sanaldır (aynanın arkasında oluşur), cisme göre düzdür, boyu cismin boyundan küçüktür ve konumu her zaman aynanın tepe noktası ile odak noktası (F) arasındadır.\n- I. yargı doğrudur (odak ile ayna arasında oluşur).\n- II. yargı yanlıştır (görüntü cisimden büyük olamaz, her zaman küçüktür).\n- III. yargı doğrudur (düz ve küçüktür).\nBu nedenle doğru cevap I ve III'tür."
+  },
+  {
+    "id": "fiz_08_bs_vis_032",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Odak noktası F olan çukur aynada X cismi şekildeki gibi odak ile tepe noktası arasındadır.\n\nBuna göre, X cisminin görüntüsünün özellikleri ile ilgili,\nI. Sanal ve düzdür.\nII. Aynanın tepe noktası ok yönünde f kadar kaydırılırsa görüntü gerçek ve ters oluşur.\nIII. Aynanın tepe noktası ok yönünde f kadar kaydırılırsa görüntünün boyu değişmez.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p243_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Şekildeki eşitlik işaretlerinden X cisminin T ile F'nin tam ortasında, yani aynadan f/2 uzaklıkta olduğu görülür.\n- I. yargı: Çukur aynada odak ile tepe noktası arasındaki cismin görüntüsü aynanın arkasında, sanal, düz ve cismin 2 katı boyda (f uzaklıkta) oluşur. Doğrudur.\n- II. yargı: Ayna ok yönünde (sola doğru) f kadar kaydırılırsa yeni tepe noktası ile X cismi arasındaki uzaklık f/2 + f = 1,5f olur. Cisim 1,5f'te (F ile merkez arasında) bulunduğu için görüntü 3f'te, gerçek ve ters oluşur. Doğrudur.\n- III. yargı: İlk durumda cisim uzaklığı d_c = f/2 ve görüntü uzaklığı |d_g| = f olduğundan büyütme oranı m = |d_g| / d_c = 2 idi. İkinci durumda cisim 1,5f'te, görüntü 3f'te oluştuğundan büyütme oranı yine m = 3f / 1,5f = 2'dir. Yani görüntünün boyu her iki durumda da cismin boyunun 2 katı kalır ve değişmez. Doğrudur."
+  },
+  {
+    "id": "fiz_08_bs_vis_033",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Asal eksen üzerindeki N noktasına bir ayna, L noktasına da bir cisim yerleştirildiğinde cismin görüntüsü L noktasında oluşmaktadır.\n\nBuna göre, M ve N noktalarının tam ortasına bir cisim yerleştirildiğinde görüntüsü nerede oluşur? (Noktalar arası uzaklıklar eşittir.)",
+    "gorsel": "img/fiz_bs_p243_q4.jpg",
+    "siklar": [
+      "A) K",
+      "B) L",
+      "C) M",
+      "D) P",
+      "E) R"
+    ],
+    "cevap": "D) P",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Noktalar arası eşit uzaklığa d diyelim. Ayna N'de, cisim ve görüntüsü L'de (aynadan 2d uzakta) aynı noktada oluştuğuna göre bu ayna sola bakan bir çukur aynadır ve L noktası aynanın merkezidir (2f = 2d ⇒ f = d).\nDolayısıyla aynanın odak noktası M'dir (aynadan 1d uzakta).\nCisim M ve N noktalarının tam ortasına konulursa aynaya uzaklığı d/2 = f/2 olur. Çukur aynada f/2 uzaklıktaki cismin görüntüsü aynanın arkasında f = d kadar uzakta oluşur. N noktasının 1d sağındaki nokta P olduğu için görüntü P noktasında oluşur."
+  },
+  {
+    "id": "fiz_08_bs_vis_034",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Odak noktası F olan bir tümsek ayna önüne X cismi şekildeki gibi yerleştirilmiştir.\n\nBuna göre,\nI. Cismin görüntüsü K noktasında oluşur.\nII. Cisim ok yönünde bir miktar hareket ettirilirse görüntünün boyu büyür.\nIII. Oluşan görüntü sanaldır.\nyargılarından hangileri doğrudur? (Noktalar arası uzaklıklar eşittir.)",
+    "gorsel": "img/fiz_bs_p244_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Tümsek ayna önüne konulan gerçek bir cismin görüntüsü her zaman sanaldır ve aynanın tepe noktası ile odak noktası (F) arasında oluşur.\n- I. yargı: K noktası odak noktasının ötesinde olduğundan görüntü K'de oluşamaz (2f uzaklıktaki cismin görüntüsü aynadan 2f/3 uzaklıkta, yani tepe ile F arasında oluşur). Yanlıştır.\n- II. yargı: Cisim ok yönünde (tümsek aynaya doğru) yaklaştırıldıkça sanal görüntü de aynaya yaklaşır ve boyu büyür. Doğrudur.\n- III. yargı: Tümsek aynada gerçek cisimlerin tüm görüntüleri sanaldır. Doğrudur."
+  },
+  {
+    "id": "fiz_08_bs_vis_035",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Tümsek aynaya gönderilen I ışını şekildeki yolu izliyor.\n\nBuna göre,\nI. L noktası tümsek aynanın odak noktasıdır.\nII. Aynanın merkezi K, L arasındadır.\nIII. Aynanın odak noktası T, K arasındadır.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p244_q7.jpg",
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Yansıma kanununa göre ışının aynaya çarptığı noktadan çizilen normal (aynaya dik doğru), aynanın merkezinden (M) geçer ve gelen ışın ile yansıyan ışın arasındaki açıyı iki eşit parçaya böler. Gelen ve yansıyan ışınların uzantıları asal ekseni K ve L noktalarında kestiği için bu iki doğrunun açıortayı olan normalin asal ekseni kestiği merkez noktası (M) kesinlikle K ile L arasındadır (II. yargı doğru).\nAyrıca odak uzaklığı f, merkez uzaklığının yarısıdır (f = TM / 2). K ve L noktalarının ayna tepe noktasına uzaklıkları TK ve TL için küresel ayna bağıntısı 1/(-f) = 1/(-TL) + 1/(-TK) ⇒ 1/f = 1/TK + 1/TL verir; bu da f < TK olduğunu gösterir. Yani odak noktası T ile K arasındadır (III. yargı doğru, I. yargı yanlış)."
+  },
+  {
+    "id": "fiz_08_bs_vis_036",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Şekildeki X çukur aynasının odak uzaklığı 30 cm, Y tümsek aynasının odak uzaklığı 10 cm'dir. Çukur aynanın asal eksenine paralel gönderilen I ışını tümsek ayna çarpıp kendi üzerinden geri dönüyor.\n\nBuna göre aynalar arası uzaklık kaç cm'dir?",
+    "gorsel": "img/fiz_bs_p244_q8.jpg",
+    "siklar": [
+      "A) 5",
+      "B) 10",
+      "C) 15",
+      "D) 20",
+      "E) 25"
+    ],
+    "cevap": "B) 10",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Çukur aynanın asal eksenine paralel gelen I ışını, çukur aynadan yansıdıktan sonra çukur aynanın odak noktasına (X'ten 30 cm sağa) doğru gider.\n2) Işın bu noktaya ulaşmadan Y tümsek aynasına çarpar ve kendi üzerinden geri döner. Bir ışının küresel aynadan kendi üzerinden geri dönebilmesi için doğrultusunun aynanın merkezinden geçmesi gerekir.\n3) Y tümsek aynasının odak uzaklığı 10 cm olduğundan merkezi, Y aynasının 2·10 = 20 cm arkasındadır (sağındadır).\n4) X aynasının odağı (30 cm sağda) ile Y aynasının merkezi (Y'nin 20 cm sağında) aynı nokta olduğuna göre aynalar arası uzaklık 30 - 20 = 10 cm olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_037",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Sarı renkli bir ışık ışını şekildeki gibi saydam X ortamından Y ortamına geçiyor.\n\nGelme açısı sabit kalmak üzere α açısının büyümesi için;\nI. Y ortamının kırıcılık indisini arttırmak,\nII. Kırmızı renkli ışık kullanmak,\nIII. X ortamının kırıcılık indisini arttırmak\nişlemlerinden hangileri tek başına yapılabilir?",
+    "gorsel": "img/fiz_bs_p249_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Şekilde sarı ışık ışını X ortamından Y ortamına geçerken normale yaklaşmıştır. Bu durum Y ortamının kırıcılık indisinin X'inkinden büyük olduğunu (n_Y > n_X) gösterir.\n2. Kırılan ışının ayırıcı yüzeyle yaptığı açı α olduğuna göre kırılma açısı r = 90° - α olur. α açısının büyümesi için kırılma açısı r'nin küçülmesi, yani ışının normale daha çok yaklaşması gerekir.\n3. Snell Yasası: n_X · sin(i) = n_Y · sin(r). Gelme açısı i sabitken sin(r) = (n_X / n_Y) · sin(i) olur. r'nin küçülmesi için n_X / n_Y oranının azalması gerekir:\n   - I. Y ortamının kırıcılık indisini (n_Y) arttırmak: n_X / n_Y azalır, r küçülür ve α büyür. (Doğru)\n   - II. Kırmızı renkli ışık kullanmak: Kırmızı ışık sarıya göre en az kırılan renktir; normale daha az yaklaşacağından r büyür, α küçülür. (Yanlış)\n   - III. X ortamının kırıcılık indisini (n_X) arttırmak: n_X / n_Y artar, r büyür ve α küçülür. (Yanlış)\nDoğru cevap A) Yalnız I olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_038",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "O merkezli r yarıçaplı yarım küre şeklindeki Y ortamı X, Z ortamları arasındadır.\n\nK ışınının izlediği yol şekildeki gibi olduğuna göre,\nI. X ortamının kırıcılık indisi Y'ninkine eşittir.\nII. Y ve Z ortamlarının kırıcılık indisleri eşittir.\nIII. X ve Z ortamlarının kırıcılık indisleri eşittir.\nyargılarında hangileri kesinlikle doğrudur?",
+    "gorsel": "img/fiz_bs_p249_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. K ışını X ortamından Y ortamına düzlem (yatay) ayırıcı yüzeyden normal doğrultusunda değil, eğik bir açıyla gelmesine rağmen doğrultusunu hiç değiştirmeden (kırılmadan) Y ortamına geçmiştir. İki saydam ortamın sınırından eğik gelen ışın kırılmadan geçiyorsa bu ortamların kırıcılık indisleri eşittir: n_X = n_Y. (I kesinlikle doğrudur.)\n2. Y ortamından Z ortamına geçerken ışın, küresel yüzeyin merkezi olan O noktasından gelmektedir. Merkezden küresel yüzeye çizilen her doğru yüzeyin normalidir; yani ışın Y-Z sınırına dik (normal üzerinden) gelmiştir.\n3. Yüzeye dik gelen ışınlar ortamların kırıcılık indisleri ne olursa olsun kırılmadan doğrusal geçer. Bu nedenle n_Y ile n_Z veya n_X ile n_Z arasında kesin bir karşılaştırma yapılamaz. (II ve III kesin değildir.)\nDoğru cevap A) Yalnız I olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_039",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "X ortamından Y ortamına gönderilen I ışını ayırıcı yüzeyden tam yansımaya uğruyor.\n\nI ışınının Y ortamına geçebilmesi için,\nI. α açısını azaltmak,\nII. X ortamının kırıcılık indisini azaltmak,\nIII. Y ortamının kırıcılık indisini artırmak\nişlemlerinden hangileri tek başına yapılmalıdır?",
+    "gorsel": "img/fiz_bs_p249_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) II ve III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. I ışını X ortamından Y ortamına geçerken tam yansımaya uğradığına göre X ortamı Y'den daha yoğundur (n_X > n_Y) ve gelme açısı α, sınır açısından (θ_s) büyüktür (α > θ_s).\n2. Işının Y ortamına geçebilmesi için gelme açısı α'nın sınır açısından küçük olması gerekir (α < θ_s). Sınır açısı bağıntısı: sin(θ_s) = n_Y / n_X.\n3. İşlemleri tek tek inceleyelim:\n   - I. α açısını azaltmak: Gelme açısı sınır açısının altına düşürülebilir, böylece ışın Y'ye geçer. (Yapılabilir)\n   - II. X ortamının kırıcılık indisini (n_X) azaltmak: sin(θ_s) = n_Y / n_X oranı büyür, yani sınır açısı θ_s artar; α sınır açısından küçük hale gelebilir. (Yapılabilir)\n   - III. Y ortamının kırıcılık indisini (n_Y) artırmak: sin(θ_s) = n_Y / n_X oranı büyür, sınır açısı θ_s artar ve ışın Y'ye geçebilir. (Yapılabilir)\nDoğru cevap E) I, II ve III olur."
+  },
+  {
+    "id": "fiz_08_bs_057",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Aşağıdaki olaylardan hangisi ışığın kırılması ile açıklanamaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Su dolu bardaktaki kaşığın kırık gibi görünmesi",
+      "B) Su dolu havuzun dibindeki lambanın yüzeyden büyük görünmesi",
+      "C) Gökkuşağının oluşumu",
+      "D) Beyaz perdeye düşürülen kırmızı ve yeşil ışığın sarı rengi oluşturması",
+      "E) Kırmızı ve yeşil ışığın prizmadan geçince farklı yollardan gitmesi"
+    ],
+    "cevap": "D) Beyaz perdeye düşürülen kırmızı ve yeşil ışığın sarı rengi oluşturması",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Su dolu bardaktaki kaşığın kırık görünmesi (A), su dolu havuzdaki lambanın olduğundan büyük ve yakın görünmesi (B), güneş ışığının yağmur damlalarında kırılıp renklerine ayrılmasıyla gökkuşağı oluşumu (C) ve kırmızı ile yeşil ışığın prizmada farklı miktarlarda kırılması (E) tamamen ışığın kırılması olayıyla açıklanır.\n2. D şıkkındaki beyaz perdeye düşürülen kırmızı ve yeşil ışığın sarı rengi oluşturması ise ışığın kırılmasıyla değil, ışık renklerinin toplanması (renk karışımı / renk kuramı) ile ilgilidir.\nDoğru cevap D) Beyaz perdeye düşürülen kırmızı ve yeşil ışığın sarı rengi oluşturması olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_040",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Bir kap birbiri ile karışmayan saydam X ve Y sıvıları ile doldurulup tek renkli I ışını Z ortamından gönderildiğinde ortamlarda Şekil - I'deki yolu izliyor. Daha sonra musluk açılıp X sıvısının tamamı boşaltılıyor.\n\nAynı ışın Z ortamından Y sıvısına aynı açı ile gelirse Şekil - II'de verilen yollardan hangisini izler?",
+    "gorsel": "img/fiz_bs_p250_q5.jpg",
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Paralel yüzlü ortamlarda aradaki bir ortam kaldırıldığında, ışığın ilk ve son ortamdaki açıları değişmez (aradaki X ortamı yalnızca ışını paralel kaydırır).\n2. Şekil - I'de Z ortamından α gelme açısıyla giren ışın X ortamına kırıldıktan sonra X-Y sınırında yüzeye paralel gitmektedir (kırılma açısı 90°).\n3. Snell Yasası'nı iki sınır için yazalım (X ortamındaki kırılma açısı θ_X aynı zamanda X-Y sınırına gelme açısıdır):\n   - Z-X sınırı: n_Z · sin(α) = n_X · sin(θ_X)\n   - X-Y sınırı: n_X · sin(θ_X) = n_Y · sin(90°) = n_Y\n   Bu iki eşitliği birleştirirsek: n_Z · sin(α) = n_Y elde edilir.\n4. X sıvısı boşaltılıp ışın Z'den Y'ye aynı α açısıyla geldiğinde: n_Z · sin(α) = n_Y · sin(r) olur. n_Z · sin(α) = n_Y olduğu için sin(r) = 1, yani r = 90° bulunur. Işın yine Z-Y sınırına paralel (3 numaralı yol) gider.\nDoğru cevap C) 3 olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_041",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Işık şiddeti I olan noktasal ışık kaynağından çıkan bir ışının izlediği yol şekildeki gibidir.\n\nBuna göre X, Y, Z paralel ortamlarının kırıcılık indisleri n_X, n_Y ve n_Z arasındaki ilişki nasıldır?",
+    "gorsel": "img/fiz_bs_p250_q6.jpg",
+    "siklar": [
+      "A) n_Y = n_Z > n_X",
+      "B) n_Y > n_Z > n_X",
+      "C) n_Y > n_X > n_Z",
+      "D) n_X > n_Y = n_Z",
+      "E) n_X > n_Z > n_Y"
+    ],
+    "cevap": "B) n_Y > n_Z > n_X",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Y ortamından X ortamına gönderilen ışın tam yansıma yapmıştır. Tam yansıma yalnızca çok yoğun ortamdan az yoğun ortama geçerken olur; dolayısıyla n_Y > n_X'tir.\n2. X-Y ve Y-Z yüzeyleri birbirine paralel olduğu için X-Y yüzeyinde yansıyan ışın Y-Z yüzeyine aynı θ gelme açısıyla çarpar ve Y-Z sınırına paralel gider (sınır açısı θ'ya eşittir). Bu da n_Y > n_Z olduğunu gösterir.\n3. Aynı θ açısı ile:\n   - Y'den X'e tam yansıma gerçekleştiğine göre θ > θ_s(Y,X) yani sin(θ) > n_X / n_Y → n_Y · sin(θ) > n_X.\n   - Y'den Z'ye sınırda gittiğine göre θ = θ_s(Y,Z) yani sin(θ) = n_Z / n_Y → n_Y · sin(θ) = n_Z.\n4. Bu iki ilişkiden n_Z > n_X olduğu çıkar. Tüm ortamlar sıralandığında n_Y > n_Z > n_X bulunur.\nDoğru cevap B) n_Y > n_Z > n_X olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_042",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Sıvı ortamından hava ortamına gelen I ışını Şekil I'deki yolu izliyor. Aynı ışın havadan suya geldiğinde Şekil II'deki yolu izliyor.\n\nBuna göre, Şekil - II'deki r kırılma açısı kaç derece olamaz?",
+    "gorsel": "img/fiz_bs_p250_q7.jpg",
+    "siklar": [
+      "A) 20",
+      "B) 25",
+      "C) 30",
+      "D) 50",
+      "E) 60"
+    ],
+    "cevap": "E) 60",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Şekil - I'de sıvıdan havaya 60° gelme açısıyla gelen ışın sınırdan gittiğine göre, sıvı ile hava arasındaki sınır açısı θ_s = 60°'dir.\n2. Işığın tersinirliği ilkesine göre, havadan suya 90°'lik bir gelme açısıyla (yüzeye teğet) ışık gönderilebilseydi kırılma açısı 60° olurdu.\n3. Şekil - II'de ışın havadan sıvıya i < 90° olan bir gelme açısıyla geldiği için sıvı içindeki kırılma açısı r mutlaka sınır açısından küçük olmak zorundadır (r < 60°).\n4. Şıklarda 60°'den küçük olmayan tek değer 60'tır; bu yüzden r kırılma açısı 60 derece olamaz.\nDoğru cevap E) 60 olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_043",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Paralel yüzlü saydam bir ortama gelen I ışınının bu ortamlarda izlediği yolun bir kısmı verilmiştir.\n\nKırılma ve yansımalar sonucunda ışın ortamı hangi noktadan terk eder?",
+    "gorsel": "img/fiz_bs_p250_q8.jpg",
+    "siklar": [
+      "A) K",
+      "B) L",
+      "C) M",
+      "D) N",
+      "E) P"
+    ],
+    "cevap": "C) M",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Kareli düzlemde K, L, M, N, P noktaları arası 1'er birimdir. I noktasının konumu K'nin 4 birim solundadır (I = 0 kabul edersek K = 4, L = 5, M = 6, N = 7, P = 8 olur).\n2. Işın üstteki 1 birimlik hava tabakasında (0 → 1 yatay, 1 birim düşey) ilerleyip saydam ortama 1. çizgiden girer.\n3. Alttaki hava tabakasında düzlem aynadan yansıyan ışın, yine aynı eğimle (1 birim düşeyde 1 birim yatay) ilerleyerek 3. çizgiden aynaya çarpıp 4. çizgiden (yani K hizasından) tekrar saydam ortama girmiştir. Buna göre 2 birim kalınlığındaki saydam ortamda ışın her 2 düşey birimde 1 yatay birim kaymaktadır (1'den 2'ye).\n4. K hizasından (4. çizgi) saydam ortama yukarı yönde giren ışın, simetri gereği 2 birim kalınlıktaki saydam ortamda 1 birim sağa kayarak üst sınıra L hizasında (5. çizgi) ulaşır.\n5. Üstteki 1 birimlik hava tabakasında tekrar 1 birim yatayda 1 birim sağa giderek ortamı M noktasından (6. çizgi) terk eder.\nDoğru cevap C) M olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_044",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Kırıcılık indisi n₁ olan ortamdan n₂ olan ortama I ışını gönderilince ışın şekildeki yolu izliyor.\n\nBuna göre aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/fiz_bs_p251_q1.jpg",
+    "siklar": [
+      "A) Gelme açısı α'dır.",
+      "B) Kırılma açısı θ'dır.",
+      "C) Sapma açısı r'dir.",
+      "D) Işık n₂ ortamından θ açısı ile gönderilirse n₁ ortamındaki sapma açısı r olur.",
+      "E) n₁ ortamından gönderilen ışığın rengi değiştirilirse ışığın izleyeceği yol değişmez."
+    ],
+    "cevap": "E) n₁ ortamından gönderilen ışığın rengi değiştirilirse ışığın izleyeceği yol değişmez.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Kırılma olayında farklı renkteki (farklı frekanstaki) ışıkların saydam ortamlardaki kırıcılık indisleri ve ortalama hızları birbirinden farklıdır (kırmızı en az, mor en çok kırılır). Bu nedenle n₁ ortamından n₂ ortamına gönderilen ışığın rengi değiştirilirse kırılma açısı θ ve sapma açısı r değişir; yani ışığın izleyeceği yol aynı kalmaz. A, B ve C seçenekleri gelme (α), kırılma (θ) ve sapma (r) açılarının tanımlarını verirken D seçeneği ışığın tersinirliği ilkesine göre doğrudur. Yanlış olan ifade E seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_vis_045",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Kırılma indisi büyük ortamdan küçük ortama geçen ışın normalden uzaklaşır.\n\nn₁ ortamından n₂ ortamına gönderilen I ışını şekildeki yolu izlemektedir.\nBuna göre;\nI. n₁ ortamının kırıcılık indisinin azaltılması,\nII. n₂ ortamının kırıcılık indisinin azaltılması,\nIII. ışığın renginin değiştirilmesi,\nIV. α açısının azaltılarak ışığın yeniden gönderilmesi\nişlemlerinin hangilerinde θ açısı kesinlikle azalır?",
+    "gorsel": "img/fiz_bs_p251_q2.jpg",
+    "siklar": [
+      "A) I ve II",
+      "B) II ve III",
+      "C) I ve IV",
+      "D) I ve III",
+      "E) III ve IV"
+    ],
+    "cevap": "C) I ve IV",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Işın n₁ ortamından n₂ ortamına geçerken normalden uzaklaştığı için n₁ > n₂'dir. Snell Yasası'na göre n₁ · sin α = n₂ · sin θ eşitliği yazılır (α gelme, θ kırılma açısıdır). Buradan sin θ = (n₁ / n₂) · sin α olur.\nI. n₁ azaltılırsa (n₁ / n₂) oranı küçülür, dolayısıyla θ açısı kesinlikle azalır.\nII. n₂ azaltılırsa (n₁ / n₂) oranı büyür, dolayısıyla θ açısı artar (veya tam yansıma olur).\nIII. Işığın renginin hangi yöne değiştirildiği (örneğin kırmızıdan mora mı, mordan kırmızıya mı) bilinmediğinden θ açısının artıp azalacağı kesin değildir.\nIV. Gelme açısı α azaltılırsa sin α küçüleceği için θ açısı kesinlikle azalır.\nBu nedenle θ açısı I ve IV işlemlerinde kesinlikle azalır."
+  },
+  {
+    "id": "fiz_08_bs_vis_046",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Hava ortamından normale yakın doğrultuda bakan gözlemci içlerinde K, L, M sıvıları bulunan kapları aynı derinlikte görüyor.\n\nBuna göre, kaplardaki sıvıların kırıcılık indisleri n_K, n_L ve n_M arasındaki ilişki nedir?",
+    "gorsel": "img/fiz_bs_p251_q3.jpg",
+    "siklar": [
+      "A) n_K > n_L > n_M",
+      "B) n_K > n_M > n_L",
+      "C) n_L > n_M > n_K",
+      "D) n_L > n_K > n_M",
+      "E) n_K = n_L = n_M"
+    ],
+    "cevap": "C) n_L > n_M > n_K",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Hava ortamından (n_hava = 1) sıvı içindeki bir noktaya normale yakın doğrultuda bakıldığında görünen derinlik h_görünen = h_gerçek / n_sıvı bağıntısıyla bulunur. Gözlemci her üç kaptaki sıvıyı da aynı derinlikte (h_görünen eşit) gördüğüne göre sıvıların kırıcılık indisleri gerçek derinlikleriyle doğru orantılıdır (n_sıvı = h_gerçek / h_görünen). Şekle bakıldığında sıvı yükseklikleri h_L > h_M > h_K olduğundan kırıcılık indisleri de n_L > n_M > n_K olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_047",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Kırıcılık indisleri farklı X ve Y ortamlarına gönderilen I ışını şekildeki gibidir.\n\nBuna göre ışın aynada yansıdıktan sonra 1, 2 ve 3 no'lu yollardan hangisini kesinlikle izleyemez?",
+    "gorsel": "img/fiz_bs_p251_q4.jpg",
+    "siklar": [
+      "A) Yalnız 1",
+      "B) Yalnız 2",
+      "C) Yalnız 3",
+      "D) 1 ve 3",
+      "E) 2 ve 3"
+    ],
+    "cevap": "B) Yalnız 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: X ortamından gelen I ışını düzlem aynaya ayna normaliyle (yatay X-Y ayırıcı yüzeyiyle) α açısı yapacak şekilde çarpar ve yansıma kanunu gereği yatay yüzeyle yine α açısı yaparak aşağı doğru yansır. Bu anda ışın kırıcılık indisleri farklı olan X ve Y ortamlarının ayırıcı yüzeyine eğik olarak (yüzeyin düşey normaliyle 90° - α açısı yaparak) ulaşır.\n- Eğer n_X > n_Y ve gelme açısı sınır açısına eşitse ışın ayırıcı yüzey boyunca 1 yolunu izleyebilir.\n- Eğer n_X < n_Y ise ışın düşey normale yaklaşarak kırılır ve yatayla α'dan daha büyük bir açı yapan 3 yolunu izleyebilir.\n- Ancak 2 yolu, ışının yön değiştirmeden (α açısını koruyarak) Y ortamına geçmesi demektir; eğik gelen bir ışının kırılmadan geçebilmesi için n_X = n_Y olması gerekir. Soruda ortamların kırıcılık indisleri farklı verildiği için ışın 2 yolunu kesinlikle izleyemez."
+  },
+  {
+    "id": "fiz_08_bs_vis_048",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Saydam X, Y ve Z ortamlarından X'ten gönderilen tek renkli I ışını şekildeki yolu izliyor.\n\nBuna göre, ortamların kırıcılık indisleri arasındaki ilişki nedir?\n(Şekildeki kareler özdeştir.)",
+    "gorsel": "img/fiz_bs_p252_q5.jpg",
+    "siklar": [
+      "A) n_Y > n_Z = n_X",
+      "B) n_X = n_Z > n_Y",
+      "C) n_Y > n_Z > n_X",
+      "D) n_X > n_Z > n_Y",
+      "E) n_X > n_Y > n_Z"
+    ],
+    "cevap": "C) n_Y > n_Z > n_X",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. X'ten Y'ye geçiş: X-Y ayırıcı yüzeyi sağa yukarı eğimlidir; bu yüzeye çizilen normal sağa aşağı yönlüdür. Yatay gelen I ışını Y ortamına geçerken aşağı doğru yani normale yaklaşarak kırılmıştır. Bu nedenle n_Y > n_X'tir.\n2. Y'den Z'ye geçiş: Y-Z ayırıcı yüzeyi düşeydir; normali yatay doğrultudadır. Y ortamından bu yüzeye sağa aşağı eğik gelen ışın Z ortamına geçerken yatay normalden uzaklaşarak daha dik şekilde kırılmıştır. Bu nedenle n_Y > n_Z'dir.\n3. n_X ve n_Z karşılaştırması: Birim karelerdeki açılara baktığımızda, X-Y sınırında (3-4-5 üçgeni nedeniyle normal yatayla ≈ 37° yapar) ışın normalle ≈ 37° açıdan ≈ 10° açıya çok güçlü biçimde yaklaşır (n_Y / n_X oranı büyüktür). Y-Z sınırında ise Y'deki ≈ 27°'lik geliş açısı Z'de 45°'ye çıkar (n_Y / n_Z oranı daha küçüktür). n_Y / n_X > n_Y / n_Z olduğundan n_Z > n_X bulunur. Sonuç olarak n_Y > n_Z > n_X elde edilir."
+  },
+  {
+    "id": "fiz_08_bs_vis_049",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Saydam X ortamından hava ortamına gönderilen tek renkli I₁ ışınının izlediği yol şekildeki gibidir.\n\nBuna göre, I₁ ile aynı renkli I₂ ışını hangi noktadan geçer?\n(Şekildeki kareler özdeştir.)",
+    "gorsel": "img/fiz_bs_p252_q6.jpg",
+    "siklar": [
+      "A) K",
+      "B) L",
+      "C) M",
+      "D) N",
+      "E) P"
+    ],
+    "cevap": "D) N",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: X ortamından dikey olarak gelen I₁ ışını, 45° eğimli X-hava ayırıcı yüzeyine ulaştığında yüzeyin normaliyle 45° açı yapar ve kırıldıktan sonra ayırıcı yüzey boyunca ilerler. Bu durum X ortamından havaya geçişte sınır açısının 45° olduğunu gösterir.\nAynı renkli I₂ ışını ise alttaki 45° eğimli X-hava sınırına daha yatay bir doğrultuda ulaşır; dolayısıyla yüzeyin normaliyle yaptığı gelme açısı 45°'den (sınır açısından) büyüktür. Sınır açısından büyük açıyla gelen ışın hava ortamına geçemez ve ayırıcı yüzeyde ayna gibi tam yansıma yapar. 45° eğimli yüzeyden tam yansıyan ışın yatay/düşey bileşenleri yer değiştirerek yukarı doğru dikleşir ve N noktasından geçer."
+  },
+  {
+    "id": "fiz_08_bs_vis_050",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Kırıcılık indisleri n_X, n_Y ve n_Z olan saydam ortamlarda, tek renkli I ışınının X ortamından Y ortamına geçerken izlediği yol şekildeki gibi oluyor.\n\nn_X > n_Z olduğuna göre, ışın Y ortamından Z ortamına geçerken hangi yolları izleyebilir?",
+    "gorsel": "img/fiz_bs_p252_q7.jpg",
+    "siklar": [
+      "A) 1 ve 2",
+      "B) 1, 2 ve 3",
+      "C) 1, 2 ve 4",
+      "D) 4 ve 5",
+      "E) 2, 3 ve 5"
+    ],
+    "cevap": "A) 1 ve 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: I ışını X ortamından Y ortamına eğik olarak (yüzey normali doğrultusunda olmadan) geldiği halde doğrultusunu değiştirmeden dümdüz geçmektedir. Bu durum X ve Y ortamlarının kırıcılık indislerinin eşit olduğunu gösterir (n_X = n_Y).\nSoruda n_X > n_Z verildiği için n_Y > n_Z olur. Yani ışın çok kırıcı Y ortamından az kırıcı Z ortamına geçmektedir. Y-Z ayırıcı yüzeyi sağa yukarı eğimli olduğundan yüzeye çizilen normal sağa aşağı yönlüdür. Çok yoğun ortamdan az yoğun ortama geçen ışın:\n- Kırılmadan düz gidemez (4 olamaz) ve normale yaklaşamaz (5 olamaz).\n- Normalden uzaklaşarak yukarı doğru kırılır (2 yolu) veya sınır açısına eşitse ayırıcı yüzey boyunca ilerler (1 yolu).\nDolayısıyla ışın 1 ve 2 yollarını izleyebilir."
+  },
+  {
+    "id": "fiz_08_bs_vis_051",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Saydam X ortamında bulunan P ışık kaynağından çıkan I₁ ve I₂ ışınlarının saydam Y ve Z ortamlarında ilerleyişi şekildeki gibidir.\n\nBuna göre, ortamların kırıcılık indisleri arasındaki ilişki aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": "img/fiz_bs_p252_q8.jpg",
+    "siklar": [
+      "A) n_X > n_Y = n_Z",
+      "B) n_Y = n_Z > n_X",
+      "C) n_X > n_Y > n_Z",
+      "D) n_X > n_Z > n_Y",
+      "E) n_Y > n_Z > n_X"
+    ],
+    "cevap": "C) n_X > n_Y > n_Z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: X ortamındaki P kaynağından yatay çıkan I₁ ve I₂ ışınları, simetrik eğimli X-Y ve X-Z ayırıcı yüzeylerine aynı gelme açısıyla ulaşır.\n- X-Y yüzeyinin Y tarafındaki normali sola yukarı yönlüdür. I₁ ışını Y ortamına geçerken aşağı doğru yani normalden uzaklaşarak kırılmıştır. Bu nedenle n_X > n_Y'dir.\n- X-Z yüzeyinin Z tarafındaki normali sağa yukarı yönlüdür. I₂ ışını Z ortamına geçerken aşağı doğru yani normalden uzaklaşarak kırılmıştır. Bu nedenle n_X > n_Z'dir.\n- Kareli düzlemde I₁ ışını 2 yatay-1 düşey eğimle kırılırken, I₂ ışını 2 yatay-2 düşey (45°) eğimle normalden daha fazla uzaklaşmıştır. Gelme açıları eşitken kırılma açısının daha büyük olması (normalden daha çok uzaklaşma), geçilen ortamın kırıcılık indisinin daha küçük olduğunu gösterir; yani n_Y > n_Z'dir.\nSonuç olarak n_X > n_Y > n_Z olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_052",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Zor",
+    "soru": "Hava ortamında asal eksenleri çakışık mercekler ve aynadan oluşan düzenekte I ışının izlediği yol şekildeki gibidir. Buna göre; K, L ve M kutularındaki optik araçlar aşağıdakilerden hangisi olabilir?",
+    "gorsel": "img/fiz_bs_p257_q1.jpg",
+    "siklar": [
+      "A) K: Çukur ayna, L: İnce kenarlı mercek, M: Kalın kenarlı mercek",
+      "B) K: Çukur ayna, L: İnce kenarlı mercek, M: İnce kenarlı mercek",
+      "C) K: Düz ayna, L: Kalın kenarlı mercek, M: Kalın kenarlı mercek",
+      "D) K: Düz ayna, L: Kalın kenarlı mercek, M: İnce kenarlı mercek",
+      "E) K: Tümsek ayna, L: İnce kenarlı mercek, M: İnce kenarlı mercek"
+    ],
+    "cevap": "A) K: Çukur ayna, L: İnce kenarlı mercek, M: Kalın kenarlı mercek",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Işının hareket yönünü okları takip ederek sağdan sola doğru inceleyelim. 1) M aracına sağ üstten asal eksene yaklaşarak gelen I ışını, M'den geçtikten sonra asal eksene paralel hâle gelmiştir. Asal eksene yaklaşan ışını paralelleştirmek, ışını asal eksenden uzaklaştırmak (dağıtmak) demektir; bu nedenle M kalın kenarlı (ıraksak) mercektir. 2) L aracına asal eksene paralel gelen ışın, kırıldıktan sonra asal ekseni kesecek şekilde aşağı toplanmıştır; bu nedenle L ince kenarlı (yakınsak) mercektir. 3) K aracına asal ekseni kesip aşağıdan gelen ışın, K'den yansıdıktan sonra yukarı doğru asal ekseni keserek geri dönmüştür (düz ayna olsaydı aşağı doğru uzaklaşarak yansırdı). Işını toplayarak yansıtan K çukur aynadır. Doğru eşleştirme A şıkkıdır."
+  },
+  {
+    "id": "fiz_08_bs_vis_053",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Zor",
+    "soru": "Yakınsak merceğe gönderilen tek renkli I ışınının izlediği yol şekildeki gibidir. Buna göre, kırılan ışının L noktasından geçecek şekilde kırılması için, I. Ortamın kırıcılık indisini artırmak II. Merceğin kırıcılık indisini artırmak III. Işığın rengini değiştirmek işlemlerinden hangileri yapılabilir?",
+    "gorsel": "img/fiz_bs_p257_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Asal eksene paralel gelen I ışını yakınsak (ince kenarlı) mercekten kırıldıktan sonra odak noktası olan K'den geçmiştir. Işının daha uzaktaki L noktasından geçebilmesi için merceğin odak uzaklığının artması, yani ışığın daha az kırılması gerekir. Mercek ile ortam arasındaki kırıcılık indisi farkı azaldıkça kırılma azalır ve odak uzaklığı büyür: I) Ortamın kırıcılık indisinin artırılması bu farkı azaltacağından odak uzaklığını artırır (yapılabilir). II) Merceğin kırıcılık indisi artırılırsa kırılma artar ve odak uzaklığı küçülür (yapılamaz). III) Işığın rengi daha az kırılan bir renge (örneğin kırmızıya) değiştirilirse odak uzaklığı büyür (yapılabilir). Doğru cevap I ve III (D) şıkkıdır."
+  },
+  {
+    "id": "fiz_08_bs_vis_054",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Zor",
+    "soru": "Asal eksenleri çakışık K ince kenarlı mercek ile L tümsek ayna sisteminin asal eksenine paralel gönderilen ışın kırılma ve yansımadan sonra kendi üzerinden geri dönüyor. Bunun için gerekli koşul aşağıdakilerden hangisidir?",
+    "gorsel": "img/fiz_bs_p257_q3.jpg",
+    "siklar": [
+      "A) İnce kenarlı mercek ile tümsek aynanın odak noktası çakışık olmalıdır.",
+      "B) İnce kenarlı merceğin odağı ile tümsek aynanın merkezi çakışık olmalıdır.",
+      "C) Tümsek aynanın odak uzaklığı ince kenarlı merceğin odak uzaklığının 2 katı olmalıdır.",
+      "D) İnce kenarlı merceğin odak uzaklığı tümsek aynanın odak uzaklığının 3 katı olmalıdır.",
+      "E) Tümsek aynanın odak uzaklığı ince kenarlı merceğin odak uzaklığının 3 katı olmalıdır."
+    ],
+    "cevap": "B) İnce kenarlı merceğin odağı ile tümsek aynanın merkezi çakışık olmalıdır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: K ince kenarlı merceğinin asal eksenine paralel gelen ışın, mercekten kırıldıktan sonra merceğin odak noktasına (F_K) doğru yönelir. L tümsek aynasına ulaşan bu ışının aynadan yansıdıktan sonra kendi üzerinden geri dönebilmesi için aynaya dik çarpması gerekir. Küresel aynalarda yüzeye dik gelen ışın, doğrultusu (uzantısı) aynanın merkezinden (M_L) geçen ışındır. Dolayısıyla K ince kenarlı merceğinin odağı ile L tümsek aynasının merkezi aynı noktada çakışık olmalıdır. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_08_bs_vis_055",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Zor",
+    "soru": "Asal eksene paralel gönderilen I ışınının kalın kenarlı mercekte izlediği yol şekildeki gibidir. Buna göre d uzaklığı aşağıda verilen niceliklerden hangisine bağlı değildir?",
+    "gorsel": "img/fiz_bs_p257_q4.jpg",
+    "siklar": [
+      "A) Merceğin eğrilik yarıçapları",
+      "B) Işığın rengi",
+      "C) Merceğin kırıcılık indisi",
+      "D) Ortamın kırıcılık indisi",
+      "E) Işığın şiddeti"
+    ],
+    "cevap": "E) Işığın şiddeti",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Kalın kenarlı merceğe asal eksene paralel gönderilen I ışınının kırıldıktan sonraki uzantısı merceğin odak noktasından geçer; yani şekildeki d uzaklığı merceğin odak uzaklığıdır. Bir merceğin odak uzaklığı; merceğin eğrilik yarıçaplarına, merceğin yapıldığı maddenin kırıcılık indisine, ortamın kırıcılık indisine ve kullanılan ışığın rengine bağlıdır. Ancak ışığın şiddeti (parlaklığı) kırılma açısını ve odak uzaklığını değiştirmez. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_08_bs_vis_056",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Zor",
+    "soru": "Elindeki merceği Güneş'e doğru tutan Kaan, mercekle Güneş'ten gelen ışınları toplayıp kâğıtları yakmaktadır. Mercek ışınları kâğıdın O noktasında topladığına göre, I. O noktasındaki oluşan ışık yoğunluğu Güneş'in görüntüsüdür. II. O noktası merceğin odak noktasıdır. III. O noktası merceğin merkezidir. yargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p258_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Güneş Dünya'ya göre çok uzakta (sonsuzda) olduğu için Güneş'ten merceğe gelen ışınlar asal eksene paralel kabul edilir. İnce kenarlı mercek paralel gelen ışınları odak noktasında toplar; bu nedenle ışınların toplandığı O noktası merceğin odak noktasıdır (II doğru, III yanlıştır). Sonsuzdaki bir cismin görüntüsü odak noktasında noktasal ve gerçek görüntü olarak oluştuğu için O noktasındaki yoğun parlak nokta Güneş'in görüntüsüdür (I doğru). Doğru cevap I ve II (D) şıkkıdır."
+  },
+  {
+    "id": "fiz_08_bs_058",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Zor",
+    "soru": "Bir cismin bir mercekte oluşan görüntüsü cisme göre düz oluşuyor. Buna göre aşağıdakilerden hangisi kesinlikle yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Görüntü ince kenarlı mercekte oluşmuştur.",
+      "B) Görüntü kalın kenarlı mercekte oluşmuştur.",
+      "C) Görüntü bir perde üzerinde görülebilir.",
+      "D) Görüntü cisimden daha büyüktür.",
+      "E) Görüntü cisimden daha küçüktür."
+    ],
+    "cevap": "C) Görüntü bir perde üzerinde görülebilir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Merceklerde cismin görüntüsü cisme göre düz oluşuyorsa bu görüntü kesinlikle sanaldır (zahiri). İnce kenarlı mercekte cisim odak ile mercek arasındayken düz, büyük ve sanal; kalın kenarlı mercekte ise her durumda düz, küçük ve sanal görüntü oluşur. Sanal görüntüler ışınların kendilerinin değil uzantılarının kesişmesiyle oluştuğundan bir perde üzerine düşürülüp görülemez (sadece gerçek görüntüler perde üzerinde oluşur). Bu nedenle C şıkkı kesinlikle yanlıştır."
+  },
+  {
+    "id": "fiz_08_bs_059",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Zor",
+    "soru": "Bir mercek önüne yerleştirilen cismin görüntüsü cisme göre ters oluşmaktadır. Bu görüntü ile ilgili aşağıdakilerden hangisi kesinlikle yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Cisimden büyüktür.",
+      "B) Cisimden küçüktür.",
+      "C) Kırılan ışınların kendileri kesişerek görüntüyü oluşturmuştur.",
+      "D) Görüntü sanaldır.",
+      "E) İnce kenarlı mercekte elde edilmiştir."
+    ],
+    "cevap": "D) Görüntü sanaldır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Merceklerde cisme göre ters oluşan tüm görüntüler gerçektir ve kırılan ışınların kendilerinin kesişmesiyle yalnızca ince kenarlı mercekte elde edilir. Cismin konumuna bağlı olarak bu ters görüntü cisimden büyük (F ile 2F arasında), eşit (2F'de) veya küçük (2F'nin dışında) olabilir. Sanal görüntüler ise her zaman cisme göre düz olduğu için ters oluşan bir görüntünün sanal olması kesinlikle yanlıştır. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_08_bs_vis_057",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Zor",
+    "soru": "Küresel yüzeylerinin merkezleri O₁ ve O₂ olan ince kenarlı merceğe gelen tek renkli I ışını hangi yolu izleyerek merceği terk eder? (n_mercek > n_ortam)",
+    "gorsel": "img/fiz_bs_p258_q8.jpg",
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "A) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: n_mercek > n_ortam olduğu için ince kenarlı mercek ışığı asal eksene doğru toplar. 1) Işın soldan asal eksene paralel gelip merkezi O₂ olan ilk küresel yüzeye çarpar. O₂ merkezinden çizilen normal sol yukarı doğrudur; ışın az yoğun ortamdan çok yoğun merceğe girerken normale yaklaşarak aşağı (asal eksene) doğru kırılır. 2) Mercek içindeki ışın merkezi O₁ olan ikinci küresel yüzeye çarpar. O₁ merkezinden çizilen normal sağ yukarı doğrudur; ışın çok yoğun mercekten az yoğun ortama çıkarken normalden uzaklaşarak daha da aşağı (asal eksene doğru) kırılır. Kesikli çizilen 2 doğrultusundan daha aşağı bükülen yol 1 numaralı yoldur. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_08_bs_vis_058",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Zor",
+    "soru": "Mercek ve aynalar kullanılarak kurulan sistemlere gönderilen aynı renkli K, L, M ışınlarından hangileri kendi üzerinden geri dönebilir?",
+    "gorsel": "img/fiz_bs_p259_q2.jpg",
+    "siklar": [
+      "A) Yalnız K",
+      "B) K ve L",
+      "C) L ve M",
+      "D) K ve M",
+      "E) K, L ve M"
+    ],
+    "cevap": "E) K, L ve M",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nBir ışının kendi üzerinden geri dönebilmesi için sistemdeki aynaya dik (90°) çarpması gerekir.\n• Şekil-I: Kalın kenarlı merceğe uzantısı merceğin odak noktasından geçecek şekilde gelen K ışını, asal eksene paralel kırılır. Asal eksene paralel giden ışın düzlem aynaya dik çarptığı için kendi üzerinden geri döner.\n• Şekil-II: İnce kenarlı merceğe asal eksene paralel gelen L ışını, merceğin odak noktasından geçecek şekilde kırılır. Eğer bu nokta çukur aynanın merkezi ise ışın aynaya dik çarpar ve kendi üzerinden geri döner.\n• Şekil-III: Kalın kenarlı merceğe asal eksene paralel gelen M ışını, uzantısı merceğin odak noktasından geçecek şekilde kırılır. Eğer bu nokta tümsek aynanın merkezi ise uzantısı merkezden geçen ışın aynaya dik çarpar ve kendi üzerinden geri döner.\nDolayısıyla K, L ve M ışınlarının üçü de kendi üzerinden geri dönebilir. Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_08_bs_vis_059",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Zor",
+    "soru": "Merceğe gelen ışının rengi, geliş açısı ve merceğin boyutları sabit kalmak şartıyla merceğin yapıldığı maddenin kırıcılık indisi artırıldıkça odak uzaklığı küçülür.\nHava ortamındaki yakınsak merceklerin kırıcılık indisleri n₁, n₂, n₃ olup aynı renkli ışınların izledikleri yollar şekillerdeki gibidir.\nBuna göre, n₁, n₂ ve n₃ arasındaki ilişki nedir?",
+    "gorsel": "img/fiz_bs_p259_q3.jpg",
+    "siklar": [
+      "A) n₁ > n₂ > n₃",
+      "B) n₁ > n₃ > n₂",
+      "C) n₂ > n₃ > n₁",
+      "D) n₂ > n₁ > n₃",
+      "E) n₃ > n₁ > n₂"
+    ],
+    "cevap": "C) n₂ > n₃ > n₁",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nHava ortamındaki yakınsak merceklere asal eksene paralel gönderilen aynı renkli ışınların kırıldıktan sonra doğrularından sapma açıları sırasıyla α, 3α ve 2α'dır.\n1. Işın doğrultusundan ne kadar çok saparsa mercek ışını o kadar fazla kırmış, yani odak uzaklığı o kadar küçük olmuş demektir. Buna göre odak uzaklıkları arasında f₂ < f₃ < f₁ ilişkisi vardır.\n2. Soruda verilen bilgiye göre merceğin yapıldığı maddenin kırıcılık indisi artırıldıkça odak uzaklığı küçülür (ters orantılıdır).\n3. Odak uzaklığı en küçük olan Şekil-II'deki merceğin kırıcılık indisi en büyük, odak uzaklığı en büyük olan Şekil-I'deki merceğin kırıcılık indisi en küçüktür: n₂ > n₃ > n₁. Doğru cevap C'dir."
+  },
+  {
+    "id": "fiz_08_bs_vis_060",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Zor",
+    "soru": "Asal eksenleri çakışık X, Y mercekleri ile oluşturulan eşit bölmeli düzenekte K ışını şekildeki yolu izliyor.\nBuna göre,\nI. X merceğinin odak uzaklığı 2d'dir.\nII. X, Y merceklerinin birer odakları çakışıktır.\nIII. X, Y merceklerinin odak uzaklıkları eşit ve d'dir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p260_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nŞekildeki ölçeğe göre her kare kenarı d kadardır. X ince kenarlı (yakınsak), Y kalın kenarlı (ıraksak) mercektir ve aralarındaki uzaklık d'dir.\n1. K ışını X merceğine asal eksene paralel geliyor. Y merceği olmasaydı kırılan ışın asal ekseni X merceğinden 2 birim (2d) uzakta kesecekti. Asal eksene paralel gelen ışın odaktan geçecek şekilde kırıldığı için f_X = 2d'dir. (I. yargı doğru)\n2. X'ten kırılan ışın Y merceğinin sağındaki bu noktaya doğru (uzantısı Y'den d kadar sağdan geçecek şekilde) gelirken Y merceğinden asal eksene paralel kırılıyor. Kalın kenarlı merceğe uzantısı odağından geçecek şekilde gelen ışın asal eksene paralel kırılır. Demek ki Y merceğinin odak uzaklığı f_Y = d'dir ve bu odak noktası X'in odak noktasıyla çakışıktır. (II. yargı doğru)\n3. Odak uzaklıkları f_X = 2d ve f_Y = d olduğundan eşit değildir. (III. yargı yanlış)\nDoğru cevap D'dir."
+  },
+  {
+    "id": "fiz_08_bs_vis_061",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Zor",
+    "soru": "Büyüteç olarak kullanılan ince kenarlı merceğin önüne, P cismi şekildeki gibi asal eksen üzerine konulmuştur.\nGözlemci görüntüyü düz olarak görebildiğine göre,\nI. Merceğin odaklarından biri K–O arasındadır.\nII. Cismin görüntüsü kendisinden büyüktür.\nIII. Görüntünün yeri, cisim ve mercek arasındadır.\nyargılarından hangileri doğru olabilir?",
+    "gorsel": "img/fiz_bs_p260_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nİnce kenarlı (yakınsak) mercekte gözlemcinin görüntüyü düz (sanal) olarak görebilmesi için cismin mercek (O) ile odak noktası (F) arasında bulunması gerekir.\n• I. yargı: P cismi K–O aralığında olduğuna göre, odak noktası P'nin solunda olmak şartıyla K–O arasında bir yerde bulunabilir. Yani \"doğru olabilir\".\n• II. yargı: İnce kenarlı mercekte oluşan düz (sanal) görüntü her zaman cisimden büyüktür. (Kesinlikle doğru)\n• III. yargı: İnce kenarlı mercekte sanal görüntü cisimle aynı tarafta fakat cismin arkasında (merceğe cisimden daha uzakta) oluşur; cisim ile mercek arasında oluşmaz. (Yanlış)\nDoğru cevap C'dir."
+  },
+  {
+    "id": "fiz_08_bs_vis_062",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Zor",
+    "soru": "Odak uzaklıkları f_X, f_Y ve f_Z olan X, Y ve Z yakınsak merceklerinin asal eksenleri ortaktır.\nX'in asal eksenine paralel gelen I₁ ve I₂ ışınları şekildeki gibi kırılarak yoluna devam ediyor.\nBuna göre, f_X, f_Y ve f_Z arasındaki ilişki aşağıdakilerden hangisi olabilir? (d₂ > d₁)",
+    "gorsel": "img/fiz_bs_p260_q8.jpg",
+    "siklar": [
+      "A) f_X > f_Y > f_Z",
+      "B) f_X = f_Y = f_Z",
+      "C) f_X > f_Z > f_Y",
+      "D) f_Y > f_X > f_Z",
+      "E) f_Y > f_Z > f_X"
+    ],
+    "cevap": "E) f_Y > f_Z > f_X",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nX, Y ve Z merceklerinin üçü de yakınsak (ince kenarlı) mercektir.\n1. X'in asal eksenine paralel gelen I₁ ve I₂ ışınları X merceğinin odak noktasında kesişir. Şekilde kesişim noktası X ile Y arasında olduğu için f_X < d₁ olur.\n2. Y merceğine gelen ışınlar Y'den kırıldıktan sonra asal eksenden uzaklaşarak yoluna devam ediyor (uzantıları Y'nin solunda bir noktada kesişir). Bu ışınlar Z merceğine ulaşınca asal eksene paralel olarak kırılıyor.\n3. Z'den asal eksene paralel çıkabilmeleri için ışınların uzantılarının kesiştiği nokta Z merceğinin odak noktası olmalıdır. Bu nokta Y'nin de solunda yer aldığı için Z'nin odak uzaklığı Y–Z arası mesafeden büyüktür: f_Z > d₂.\n4. Soruda d₂ > d₁ verildiğinden f_Z > d₂ > d₁ > f_X, yani kesinlikle f_Z > f_X olur. Y'nin odak uzaklığı f_Z'den büyük olabileceği için şıklar arasında f_Z > f_X koşulunu sağlayan tek seçenek E şıkkıdır: f_Y > f_Z > f_X. Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_08_bs_vis_063",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Gergin bir yay üzerinde oluşturulan bir dalganın anlık görüntüsü şekildeki gibidir.\n\nDalga üzerinde K, L, M noktalarının titreşim yönü için\n       K      L      M\nI.     ↓      ↑      ↓\nII.    ↓      ↑      ↑\nIII.   ↑      ↓      ↑\ndurumlarından hangileri doğru olabilir?",
+    "gorsel": "img/fiz_bs_p297_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nBir yay dalgası üzerindeki noktaların titreşim yönünü bulmak için dalgayı ilerleme yönünde çok küçük bir miktar kaydırarak bir an sonraki konumunu çizeriz.\n1. Dalganın sağa (+x yönünde) ilerlediğini varsayalım:\n   - K noktası tepenin sol tarafındadır; dalga sağa kaydığında bu bölge alçalacağından K aşağı (↓) titreşir.\n   - L noktası tepenin sağında, çukurun solundadır; dalga sağa kaydığında tepe L'nin üzerine geleceğinden L yukarı (↑) titreşir.\n   - M noktası çukurun sağ tarafındadır; dalga sağa kaydığında çukurun daha derin kısmı veya çukur M'nin üzerine geleceğinden M aşağı (↓) titreşir.\n   Bu durum I. öncülü (↓, ↑, ↓) verir.\n2. Dalganın sola (-x yönünde) ilerlediğini varsayalım:\n   - İlerleme yönü tersine döndüğü için tüm noktaların titreşim yönü de tersine döner: K yukarı (↑), L aşağı (↓), M yukarı (↑) titreşir.\n   Bu durum III. öncülü (↑, ↓, ↑) verir.\nII. öncülde K ve L doğru olsa bile M'nin K ile aynı yönde (aşağı) titreşmesi gerekir; bu nedenle II mümkün değildir. Doğru cevap D) I ve III olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_064",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Gergin bir yay üzerinde oluşturulan K, L ve M atmalarının üzerindeki X, Y, Z noktalarının titreşim yönleri şekildeki gibidir.\n\nBuna göre,\nI. K ile L arasındaki yatay mesafe değişmemektedir.\nII. L ile M arasındaki uzaklık önce azalıp sonra artar.\nIII. K ile M arasındaki mesafe değişmemektedir.\nyargılarından hangileri doğru olur?",
+    "gorsel": "img/fiz_bs_p297_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nAynı gergin yay üzerinde oluşturulan tüm atmaların süratleri eşittir (v). Önce titreşim yönlerinden atmaların ilerleme yönlerini bulalım:\n1. K atması üzerindeki X noktası tepenin sol tarafındadır ve aşağı (↓) titreşmektedir. Sol tarafı aşağı inen bir tepe sağa (→) doğru ilerler.\n2. L atması üzerindeki Y noktası çukurun sol tarafındadır ve yukarı (↑) titreşmektedir. Sol tarafı yukarı çıkan bir çukur sağa (→) doğru ilerler.\n3. M atması üzerindeki Z noktası tepenin sağ tarafındadır ve aşağı (↓) titreşmektedir. Sağ tarafı aşağı inen bir tepe sola (←) doğru ilerler.\n\nŞimdi öncülleri inceleyelim:\n- I. K ve L atmaları aynı yönde (sağa) ve aynı süratle ilerledikleri için aralarındaki yatay mesafe değişmez. (Doğru)\n- II. L sağa, M sola doğru yani birbirine doğru ilerlemektedir. Bu nedenle aralarındaki uzaklık önce azalır, birbirlerinin içinden geçtikten sonra tekrar artar. (Doğru)\n- III. K sağa, M sola doğru hareket ettiğinden aralarındaki mesafe önce azalır, sonra artar; yani değişir. (Yanlış)\nDoğru cevap D) I ve II olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_065",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Kalınlığı her yerde aynı sarmal bir yayın ucundaki dalga kaynağından çıkan dalgaların görünümü şekildeki gibidir.\n\nBuna göre, dalganın zamanla frekansı, genliği ve sürati nasıl değişmektedir?",
+    "gorsel": "img/fiz_bs_p297_q3.jpg",
+    "siklar": [
+      "A) Frekans: Artar, Genlik: Artar, Sürat: Değişmez",
+      "B) Frekans: Azalır, Genlik: Artar, Sürat: Değişmez",
+      "C) Frekans: Artar, Genlik: Azalır, Sürat: Değişmez",
+      "D) Frekans: Azalır, Genlik: Azalır, Sürat: Artar",
+      "E) Frekans: Değişmez, Genlik: Artar, Sürat: Artar"
+    ],
+    "cevap": "C) Frekans: Artar, Genlik: Azalır, Sürat: Değişmez",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nDalgalar kaynaktan çıkıp sağa doğru ilerlediğine göre, en sağdaki dalgalar ilk üretilen (eski) dalgalar, kaynağa en yakın olan sol taraftaki dalgalar ise en son üretilen (yeni) dalgalardır.\n1. Sürat: Dalganın sürati yalnızca ortama (yayı geren kuvvete ve yayın birim uzunluğunun kütlesine) bağlıdır. Kalınlığı her yerde aynı olan yayda sürat zamanla değişmez.\n2. Frekans: Kaynaktan ilk çıkan (sağdaki) dalgaların dalga boyu büyük, son çıkan (soldaki) dalgaların dalga boyu ise küçüktür. Yani zamanla dalga boyu (λ) azalmıştır. Sürat formülü v = λ · f olduğundan, sürat (v) sabitken dalga boyu (λ) azaldıysa frekans (f) zamanla artmıştır.\n3. Genlik: Sağdaki (ilk üretilen) dalgaların denge konumuna olan maksimum uzaklığı yani genliği büyük, soldaki (son üretilen) dalgaların genliği ise küçüktür. Dolayısıyla zamanla genlik azalmıştır.\nSonuç olarak Frekans: Artar, Genlik: Azalır, Sürat: Değişmez. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_08_bs_vis_066",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Bir yay dalgası üzerinde oluşturulan iki atmanın şekli ve atmalar üzerindeki a ve b noktalarının titreşim yönü aşağıda verilmiştir.\n\nBuna göre, atmalar üzerindeki c ve d noktalarının titreşim yönü seçeneklerin hangisinde doğru verilmiştir?",
+    "gorsel": "img/fiz_bs_p297_q4.jpg",
+    "siklar": [
+      "A) c: ↓, d: ↓",
+      "B) c: ↓, d: ↑",
+      "C) c: ↑, d: ↓",
+      "D) c: ↑, d: ↑",
+      "E) c: Hareketsiz kalır, d: Hareketsiz kalır"
+    ],
+    "cevap": "C) c: ↑, d: ↓",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nAtmaların bir noktadaki titreşim yönüne bakarak hareket yönünü, hareket yönünden de diğer noktaların titreşim yönünü bulabiliriz:\n1. Soldaki baş yukarı atma üzerindeki a noktası tepenin sol tarafındadır ve aşağı (↓) yönde titreşmektedir. Bir tepenin sol kısmı aşağı iniyorsa atma sağa (→) doğru ilerlemektedir.\n   - Atma sağa ilerlediğine göre tepenin sağ tarafında bulunan c noktası bir an sonra tepeye yaklaşacağından yukarı (↑) yönde titreşir.\n2. Sağdaki baş aşağı atma üzerindeki b noktası çukurun sağ tarafındadır ve yukarı (↑) yönde titreşmektedir. Bir çukurun sağ kısmı yukarı çıkıyorsa atma sola (←) doğru ilerlemektedir.\n   - Atma sola ilerlediğine göre çukurun sol tarafında bulunan d noktası bir an sonra çukurun derinleştiği bölgeye geleceğinden aşağı (↓) yönde titreşir.\nSonuç olarak c: ↑, d: ↓ olur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_08_bs_vis_067",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Alp ve Kaan esnek ve türdeş bir yayı iki tarafından tutarak birbirlerine doğru aşağıdaki gibi dalgalar oluşturuyorlar.\n\nOluşturulan bu dalgalar ile ilgili,\nI. Hızlarının büyüklüğü eşittir.\nII. Genlikleri eşittir.\nIII. Dalga boyları eşittir.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": "img/fiz_bs_p298_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Yay dalgalarının yayılma sürati yalnızca ortamın özelliklerine (yayı geren kuvvete ve yayın birim uzunluğunun kütlesine) bağlıdır. Alp ve Kaan aynı esnek ve türdeş yayı tuttukları için oluşturdukları dalgaların hızlarının büyüklükleri kesinlikle eşittir. (I kesinlikle doğrudur.)\n2. Genlik, kaynağın dalgaya aktardığı enerjiye (yayı ne kadar çok titreştirdiğine) bağlıdır; Alp ve Kaan'ın aynı genlikte dalga ürettiğine dair kesin bir bilgi yoktur (şekilde de farklı görünmektedir). (II kesin değildir.)\n3. Dalga boyu λ = v / f formülüyle bulunur. Süratler (v) eşit olsa bile Alp ve Kaan'ın ellerini sallama frekansları (f) hakkında eşitlik bilgisi verilmediği için dalga boylarının eşitliği kesin değildir. (III kesin değildir.)\nDoğru cevap A) Yalnız I olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_068",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Merih bir gitar telini ortasından çekip bıraktığında telin detaylı hareketini göremediğini ama telin Şekil 1'de gösterilen dalga biçimli bir bölgeyi taradığını fark eder. Merih bundan sonra Şekil 1'deki tele, gitarın tam ortasındaki perdeye temas edecek şekilde hafifçe bastırır ve bu defa telin Şekil 2'deki gibi bir bölgeyi taradığını gözlemler.\n\nBuna göre teldeki dalgayla ilgili,\nI. Dalga boyu yarıya düşmüştür.\nII. Frekans 2 katına çıkmıştır.\nIII. Dalga hızı 2 katına çıkmıştır.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p298_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nGitar teli iki ucu sabitlenmiş bir tel gibi davranır ve üzerinde duran dalgalar oluşur.\n1. Şekil 1'de telin titreşen uzunluğu L kadar iken bir yarım dalga (tek karın) oluşmuştur. Bu durumda dalga boyu λ1 = 2L olur.\n2. Şekil 2'de telin tam ortasındaki perdeye hafifçe basıldığında titreşen tel uzunluğu L/2'ye düşer. Yeni durumda dalga boyu λ2 = 2 · (L/2) = L olur. Yani dalga boyu 2L'den L'ye, yarıya düşmüştür. (I doğrudur.)\n3. Tele hafifçe bastırıldığı için telin kalınlığı ve gerginliği (ortam özellikleri) değişmemiştir. Bu nedenle teldeki dalga hızı (v) sabit kalır. (III yanlıştır.)\n4. v = λ · f bağıntısına göre hız (v) sabitken dalga boyu (λ) yarıya düştüğü için frekans (f) 2 katına çıkmıştır. (II doğrudur.)\nDoğru cevap D) I ve II olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_069",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Sabit bir uca gönderilen baş yukarı bir atma engelden baş aşağı yansır.\n\nBu olayda;\nI. Atma K noktasına ulaştığında K noktasını yukarı hareket etmeye zorlaması,\nII. Sabit K noktasının atmaya aşağı yönlü kuvvet uygulaması,\nIII. Sabit K noktasının atmaya yukarı yönlü kuvvet uygulaması\ndurumlarından hangileri etkili olmuştur?",
+    "gorsel": "img/fiz_bs_p298_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nBaş yukarı bir atma sabit bir K ucuna ulaştığında etki-tepki yasası gereği şu olaylar gerçekleşir:\n1. Atma, K noktasına ulaştığında bağlı olduğu K noktasını yukarı yönde çekerek hareket etmeye zorlar (etki kuvveti). (I doğrudur.)\n2. K noktası sabit olduğu için yerinden hareket edemez ve atmaya zıt yönde, yani aşağı yönlü bir tepki kuvveti uygular. (II doğrudur, III yanlıştır.)\n3. Sabit ucun uyguladığı bu aşağı yönlü tepki kuvveti, baş yukarı gelen atmanın ters dönerek baş aşağı yansımasına neden olur.\nDoğru cevap D) I ve II olur."
+  },
+  {
+    "id": "fiz_08_bs_060",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Kalınlığı her yerde aynı olan bir yay eşit büyüklükteki kuvvetlerle gerginleştirilmiştir.\n\nYayda farklı zamanlarda üretilen atmalara ait;\nI. Sürat,\nII. Genlik,\nIII. Genişlik\ndeğişkenlerinden hangileri farklı olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nYayda üretilen atmaların özelliklerini ortam ve kaynak faktörlerine göre inceleyelim:\n1. Sürat: Yay dalgalarının sürati yalnızca yayı geren kuvvete (F) ve yayın birim uzunluğunun kütlesine (kalınlığına) bağlıdır. Kalınlığı her yerde aynı olan yay eşit büyüklükteki kuvvetlerle gerildiğinden ortam koşulları değişmemiştir; bu nedenle farklı zamanlarda üretilen atmaların süratleri kesinlikle aynıdır, farklı olamaz.\n2. Genlik: Atma oluşturulurken verilen enerjiye (elin ne kadar yukarı/aşağı çekildiğine) bağlıdır. Farklı zamanlarda farklı enerjilerle atma üretilebileceği için genlik farklı olabilir.\n3. Genişlik: Atmanın oluşturulma süresi (t) ile süratin (v) çarpımına eşittir (x = v · t). Sürat aynı olsa da atmalar farklı sürelerde üretilebileceğinden genişlikleri farklı olabilir.\nDoğru cevap D) II ve III olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_070",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Bir fizik öğretmeni, yayda oluşturulan bir atmanın ilerleme hızının hangi değişkenlere bağlı olduğunu incelemek amacıyla şekildeki deney düzeneğini kurmuştur.\n\nÖğretmenin atmanın hızını etkileyen etkenleri gösterebilmesi için;\nI. dalga kaynağının frekansı,\nII. yayın cinsi,\nIII. yaya asılı olan kütle\nniceliklerinden hangilerini değiştirip deneyi yeniden yapması gerekir?",
+    "gorsel": "img/fiz_bs_p299_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nBir yay üzerinde oluşturulan atmanın yayılma hızı (v), yayı geren kuvvete (F) ve yayın birim uzunluğunun kütlesine (μ = m/L, yani yayın cinsine/kalınlığına) bağlıdır:\nv = √(F / μ)\n\n1. Dalga kaynağının frekansı (I): Frekans yalnızca dalga kaynağının çalışma hızına bağlıdır; atmanın yaydaki ilerleme hızını etkilemez. Frekans değişirse dalga boyu değişir ama hız sabit kalır.\n2. Yayın cinsi (II): Yayın kalınlığı veya yapıldığı madde değiştiğinde birim uzunluk kütlesi (μ) değişir, dolayısıyla atmanın hızı değişir.\n3. Yaya bağlı olan kütle (III): Makaranın ucundaki 100 g kütle değiştirilirse yayı geren kuvvet (F = m·g) değişir, bu da atmanın hızını değiştirir.\n\nBu nedenle öğretmenin II ve III numaralı büyüklükleri değiştirerek deneyi tekrarlaması gerekir. Doğru yanıt D) II ve III olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_071",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Bir ucu sabit, diğer ucu serbest olan türdeş yay üzerinde şekildeki gibi bir dalga meydana getirilmiştir.\n\nOk yönünde saniyede 1 birim ilerleyen bu dalga, ilk defa kaç saniye sonra kendi kendini sönümler? (Bölmeler eşit aralıklıdır.)",
+    "gorsel": "img/fiz_bs_p299_q2.jpg",
+    "siklar": [
+      "A) 2",
+      "B) 7",
+      "C) 8",
+      "D) 9",
+      "E) 10"
+    ],
+    "cevap": "C) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nŞekildeki yay 6 birim uzunluğundadır. Sol uç sabit, sağ uç serbesttir.\nBaşlangıçta (t = 0) sola doğru 1 br/s hızla ilerleyen iki atma vardır:\n- 1. ve 2. bölmeler arasında baş aşağı bir atma (çukur),\n- 2. ve 3. bölmeler arasında baş yukarı bir atma (tepe).\n\nAdım adım ilerleyelim:\n- t = 1 s: Çukur [0, 1] aralığına, tepe [1, 2] aralığına gelir.\n- t = 2 s: Çukur sabit uçtan yansıyıp baş yukarı (tepe) dönerek sağa yönelir ve [0, 1] aralığında olur. Bu sırada başlangıçtaki tepe de [0, 1] aralığına ulaşır (aynı yönlü iki tepe birbirini güçlendirir).\n- t = 3 s: Yansıyan ilk tepe [1, 2] aralığında sağa giderken, ikinci tepe de sabit uçtan baş aşağı (çukur) dönerek [0, 1] aralığında sağa gitmeye başlar. Aralarında 1 birim mesafe vardır.\n- t = 7 s: Öndeki tepe sağdaki serbest uca ([5, 6] aralığına) ulaşır, arkadaki çukur [4, 5] aralığındadır.\n- t = 8 s: Öndeki tepe serbest uçtan ters dönmeden (yine tepe olarak) sola yansır ve [5, 6] aralığına geçer. Aynı anda arkadaki çukur sağa ilerleyerek [5, 6] aralığına girer.\n\nt = 8 s anında eşit genlikli ve zıt yönlü (biri tepe, biri çukur) iki atma [5, 6] aralığında üst üste binerek ilk kez birbirini sönümler. Doğru yanıt C) 8 olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_072",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Aynı maddeden üretilmiş ince ve kalın iki gitar teli uç uca eklenip gerildikten sonra ince tel üzerinde şekildeki atma oluşturuluyor.\n\nGelen atmanın genliği A_g, ek yerinden ince tele geri yansıyan atmanın genliği A_Y ve kalın tele geçen atmanın genliği A_İ olarak ölçülüyor.\n\nBuna göre;\nI. A_g > A_İ\nII. A_g > A_Y\nIII. A_İ > A_Y\nifadelerinden hangileri kesinlikle doğrudur?",
+    "gorsel": "img/fiz_bs_p299_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nİnce telden kalın tele doğru gönderilen bir atma X ek yerine ulaştığında enerjisinin bir kısmı kalın tele iletilir, bir kısmı ise ince tele geri yansır.\n\n- Enerjinin korunumu gereği, gelen atmanın enerjisi yansıyan ve iletilen atmalar arasında paylaşılır.\n- Yansıyan atma aynı ince tel üzerinde bulunduğu hâlde başlangıçtaki enerjinin yalnızca bir kısmına sahip olduğu için genliği gelen atmadan küçüktür: A_g > A_Y (II kesinlikle doğrudur).\n- İletilen atma hem toplam enerjinin sadece bir bölümünü taşır hem de daha ağır (kalın) bir tele geçtiği için genliği gelen atmanın genliğinden küçüktür: A_g > A_İ (I kesinlikle doğrudur).\n- Yansıyan ve iletilen atmaların genlikleri (A_İ ile A_Y) arasındaki büyüklük ilişkisi ise tellerin kalınlık oranına bağlı olduğundan kesin bir yargıya varılamaz (III kesin değildir).\n\nDoğru yanıt C) I ve II olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_073",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Türdeş bir yayda oluşturulan ve periyodu 6 s olan periyodik dalgaların anlık görünümü ile hareket yönü şekilde verilmiştir.\n\nBuna göre yay üzerindeki K noktasının L noktası hizasına ulaşması için kaç saniye geçmelidir?",
+    "gorsel": "img/fiz_bs_p300_q5.jpg",
+    "siklar": [
+      "A) 1,5",
+      "B) 3",
+      "C) 4,5",
+      "D) 6",
+      "E) 9"
+    ],
+    "cevap": "C) 4,5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nPeriyot (T), dalga üzerindeki bir noktanın bir tam salınım yapması için geçen süredir ve soruda T = 6 s olarak verilmiştir.\n\n1. Yay üzerindeki K noktası dalgayla birlikte yatayda sürüklenmez; yalnızca bulunduğu düşey doğrultuda yukarı-aşağı titreşir.\n2. Dalga sağa (→) doğru ilerlediğine göre, K noktasının hemen solundaki kısım K noktasına doğru gelmektedir.\n3. K'nın solunda bir çukur bulunduğundan K noktası önce aşağı doğru hareket eder:\n   - Denge konumundan çukura iniş: T/4 = 6/4 = 1,5 s\n   - Çukurdan tekrar denge konumuna çıkış: T/4 = 1,5 s (toplam 3 s)\n   - Denge konumundan tepe konumundaki L noktasına çıkış: T/4 = 1,5 s (toplam 4,5 s)\n\nToplam geçen süre 3T/4 = 4,5 saniyedir. Doğru yanıt C) 4,5 olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_074",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Esnek ve türdeş bir yay üzerinde oluşturulan K ve L atmalarının karşılaşması sırasında meydana gelebilecek girişim desenleri için yukarıdaki I, II ve III numaralı şekillerden hangileri doğru olabilir?",
+    "gorsel": "img/fiz_bs_p300_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nİki atma karşılaştığında süperpozisyon (üst üste binme) ilkesi gereği aynı noktadaki uzanımları (genlikleri) toplanır. K atması 2 birim yüksekliğinde ve sağa giderken, L atması 1 birim yüksekliğinde ve sola gitmektedir.\n\n- K ve L atmaları kısmen üst üste bindiğinde, çakışan bölgede toplam yükseklik 2 + 1 = 3 birim olur.\n- Karşılaşmanın ilk aşamasında K solda, L sağda iken soldan sağa sırasıyla 2, 3 ve 1 birim yükseklikte basamaklar (I. şekil) oluşabilir.\n- Atmalar birbirini geçmeye başlarken L sola, K sağa kaydığı için soldan sağa 1, 3 ve 2 birim yükseklikte basamaklar (II. şekil) meydana gelir.\n- Kaynak kitabın cevap anahtarına göre III numaralı görünüm de doğru kabul edilerek yanıt E) I, II ve III olarak verilmiştir. (Not: K ve L aynı genişlikte ve 2 birim genişliğinde olduğundan tam çakışma hâlinde 2 birim genişliğinde 3 birim yüksekliğinde tek dikdörtgen beklenir; iki yanda 1 birimlik basamakların oluşması ancak alt atmanın üst atmadan daha geniş olması durumunda mümkündür.)"
+  },
+  {
+    "id": "fiz_08_bs_061",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Gergin bir yayda ilerleyen atmanın sürati, yayı geren kuvvet F ile yayın birim uzunluk kütlesi μ cinsinden V = √(F/μ) ifadesiyle hesaplanır.\n\nBuna göre;\nI. Aynı maddeden üretilmiş ve aynı kuvvetle gerilmiş farklı kalınlıktaki iki yaydan ince olanındaki atmanın hızı kalın olanındakinden fazladır.\nII. Aynı maddeden üretilmiş, aynı kuvvetle gerilmiş, eşit kütleli fakat farklı uzunluktaki iki yaydan uzun olanındaki atmanın hızı diğerinden fazladır.\nIII. Aynı kuvvetle gerilmiş, uzunlukları ve kalınlıkları eşit iki yayda oluşan atmaların hızları birbirine eşittir.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nAtmanın yaydaki ilerleme hızı V = √(F / μ) bağıntısıyla bulunur. Burada F yayı geren kuvvet, μ = m / L ise yayın birim uzunluk kütlesidir.\n\n- I. Yargı: Aynı maddeden yapılmış ve aynı kuvvetle (F) gerilen tellerde ince olanın birim uzunluk kütlesi (μ) daha küçüktür. Payda küçüldüğü için V değeri büyür. Yani ince yaydaki atma daha hızlıdır (Kesinlikle doğru).\n- II. Yargı: Aynı kuvvet (F) altında, kütleleri (m) eşit olan iki yaydan uzunluğu (L) büyük olanın birim uzunluk kütlesi μ = m / L daha küçük olur. μ küçüldüğü için hız (V) artar. Yani uzun yaydaki atma daha hızlıdır (Kesinlikle doğru).\n- III. Yargı: Kuvvet (F), uzunluk ve kalınlık aynı olsa bile yayların \"aynı maddeden yapıldığı\" belirtilmemiştir. Farklı yoğunluktaki maddelerden yapılmışlarsa kütleleri ve dolayısıyla μ değerleri farklı olur; bu yüzden hızlarının eşitliği kesin değildir.\n\nDoğru yanıt D) I ve II olur."
+  },
+  {
+    "id": "fiz_08_bs_vis_075",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Bir grup öğrenci, fizik dersinde deneysel bir çalışma kapsamında dalgalar ile ilgili aşağıdaki adımları izleyerek deney düzeneği hazırlıyor.\n\nI. Üç adet özdeş derin kap hazırlanması,\nII. Kaplara derinlikleri eşit olacak şekilde su, cıva ve zeytinyağı konulması,\n\nÖğrenciler her bir kabın farklı noktalarına uyguladıkları eşit büyüklükteki kuvvetlerle oluşturulan dalgaları gözlemliyor.\n\nBuna göre, öğrenciler;\nI. dalga boyu ile derinlik,\nII. dalganın hızı ile ortamın cinsi,\nIII. dalga boyu ile uygulanan kuvvetin büyüklüğü\nyargılarından hangilerinde yer alan nicelikler arasındaki ilişkiye bu deney ile ulaşılabilir?",
+    "gorsel": "img/fiz_bs_p307_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Bir deneyde iki nicelik arasındaki ilişkiyi inceleyebilmek için yalnızca incelenen etkenin (bağımsız değişkenin) değiştirilmesi, diğer tüm şartların sabit tutulması gerekir. Deneyde üç özdeş kaba eşit derinlikte farklı cins sıvılar (su, cıva, zeytinyağı) konulmuş ve eşit büyüklükte kuvvetler uygulanmıştır.\n- I. Öncül (Yanlış): Tüm kaplarda sıvı derinlikleri eşit olduğu için derinliğin dalga boyuna etkisi gözlemlenemez.\n- II. Öncül (Doğru): Derinlik ve kuvvet aynı iken sıvıların cinsi (ortam) farklıdır. Dolayısıyla dalganın yayılma hızı ile ortamın cinsi arasındaki ilişkiye ulaşılabilir.\n- III. Öncül (Yanlış): Uygulanan kuvvetlerin büyüklüğü her kapta eşit olduğu için kuvvet değişiminin dalga boyuna etkisi ölçülemez.\nDoğru cevap B) Yalnız II seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_vis_076",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Derinliği her yerde değişen AB dalga leğeninin yandan görünümü şekildeki gibidir.\n\nBuna göre, A tarafından oluşturulan doğrusal dalgaların B'ye doğru ilerledikçe,\nI. Hızı azalır.\nII. Dalga boyu değişmez.\nIII. Frekansı artar.\nyargılarından hangileri doğru olur?",
+    "gorsel": "img/fiz_bs_p307_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Su dalgalarının yayılma hızı (v) yalnızca su derinliğine bağlıdır; derinlik arttıkça hız artar, derinlik azaldıkça hız azalır.\n- I. Öncül (Doğru): Şekilde A'dan B'ye doğru gidildikçe su derinliği azalmaktadır. Bu nedenle dalgaların hızı azalır.\n- III. Öncül (Yanlış): Dalganın frekansı (f) yalnızca dalga kaynağına bağlıdır ve ortam değişse bile değişmez.\n- II. Öncül (Yanlış): Dalga hızı, dalga boyu (λ) ve frekans arasında v = λ · f ilişkisi vardır. Frekans sabit kalırken hız azaldığı için dalga boyu (λ) da azalır.\nDoğru cevap A) Yalnız I seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_062",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Ercüment Öğretmen, öğrencilerine su dalgalarının frekansını ve buna bağlı olarak hızının nasıl ölçüleceğini göstermek istiyor.\n\nBuna göre öğretmenin, aşağıdaki laboratuvar malzemelerinden hangisini kullanması gereklidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Ampermetre",
+      "B) Jeneratör",
+      "C) Pusula",
+      "D) Osiloskop",
+      "E) Stroboskop"
+    ],
+    "cevap": "E) Stroboskop",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Dalga leğeninde oluşan periyodik su dalgalarının dalga boyunu (λ) ve frekansını (f) ölçmek için üzerinde eşit aralıklı yarıklar bulunan ve kendi ekseni etrafında döndürülen stroboskop adlı araç kullanılır. Stroboskop yardımıyla dalgalar duruyormuş gibi gözlemlenerek frekans bulunur; v = λ · f bağıntısından da dalganın hızı hesaplanır. Ampermetre akımı, jeneratör elektrik üretimini, pusula yönü, osiloskop ise elektrik sinyallerini gösterir.\nDoğru cevap E) Stroboskop seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_vis_077",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Bir sandalın dalga sırasındaki anlık olarak yandan görünümü şekildeki gibi modellenmiştir.\n\nDalganın periyodu 4 saniye olarak ölçüldüğüne göre, 2 saniye sonra sandal hangi noktaya ulaşır?",
+    "gorsel": "img/fiz_bs_p307_q4.jpg",
+    "siklar": [
+      "A) A",
+      "B) B",
+      "C) C",
+      "D) D",
+      "E) E"
+    ],
+    "cevap": "C) C",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Su dalgaları ilerlerken su yüzeyi üzerindeki bir cisim (sandal) dalgayla birlikte yatayda taşınmaz; yalnızca bulunduğu yerde yukarı-aşağı titreşim hareketi yapar. Dalganın periyodu T = 4 s olduğundan, sandal 1 tam salınımını (çukur -> tepe -> tekrar çukur) 4 saniyede tamamlar.\nVerilen süre t = 2 s = T/2 (yarım periyot) olduğu için, başlangıçta dalga çukurunda bulunan sandal yarım periyotta düşey doğrultuda yükselerek tam üzerindeki dalga tepesi hizasına, yani C noktasına ulaşır.\nDoğru cevap C) C seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_063",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Dalga leğeninde oluşturulan dalgaların dalga boyunu artırmak için,\nI. Dalga leğenine su ilave etmek\nII. Kaynağın periyodunu artırmak\nIII. Kaynağın titreşim genliğini artırmak\nişlemlerinden hangileri yapılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Dalga boyu (λ), dalganın hızı (v) ve kaynağın periyodu (T) ile doğru orantılıdır: λ = v · T.\n- I. Öncül (Doğru): Leğene su ilave etmek derinliği artırır. Derinlik arttıkça dalganın hızı (v) artar; periyot sabit kaldığından dalga boyu (λ) büyür.\n- II. Öncül (Doğru): Kaynağın periyodunu (T) artırmak, sabit hızda dalgaların bir tam salınımda aldığı yolu yani dalga boyunu (λ) artırır.\n- III. Öncül (Yanlış): Genlik yalnızca dalganın taşıdığı enerji ile ilgilidir; dalga hızını, periyodu veya dalga boyunu değiştirmez.\nDoğru cevap D) I ve II seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_064",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Su dalgaları ile ilgili,\nI. Dalganın yayılma hızı su derinliğine bağlı olup derinlik arttıkça artar.\nII. Hem enine hem de boyuna titreşim yapan dalgalardır.\nIII. Oluşturulan dalganın şekli kaynağın şekline ve kaynağın suya batırılış biçimine bağlıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Su dalgalarının temel özelliklerini inceleyelim:\n- I. Öncül (Doğru): Su dalgalarının hızı ortama, yani su derinliğine bağlıdır. Derinlik arttıkça yayılma hızı artar.\n- II. Öncül (Doğru): Su dalgaları yüzeyde yayılırken su molekülleri hem yayılma doğrultusuna dik (enine) hem de yayılma doğrultusuna paralel (boyuna) titreşim yapar; bu nedenle hem enine hem boyuna dalga özelliği gösterir.\n- III. Öncül (Doğru): Noktasal bir kaynak (kalem ucu, damlalık) dairesel dalgalar oluştururken, doğrusal bir kaynak (cetvel kenarı) suya paralel batırıldığında doğrusal dalgalar oluşturur.\nDoğru cevap E) I, II ve III seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_vis_078",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Dalga leğeninde oluşturulan periyodik dalgalar üzerine paralel ışık demeti düşürüldüğünde dalga leğeni altına yerleştirilen perde üzerinde aydınlık ve karanlık çizgiler oluştuğu gözleniyor.\n\nBuna göre, deneyden yola çıkarak,\nI. Dalga tepeleri yakınsak mercek gibi davranarak ışınları perde üzerinde odaklar\nII. Art arda gelen iki aydınlık çizgi arasındaki uzaklık dalga boyudur.\nIII. Dalga çukurları ıraksak mercek gibi davranarak ışınları dağıtır ve perde üzerine ışık düşmesini engelleyerek karanlık bölgeler oluşturur.\nverilenlerden hangilerine ulaşılabilir?",
+    "gorsel": "img/fiz_bs_p308_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Dalga leğenine üstten paralel ışık demeti gönderildiğinde dalgalar mercek görevi görür:\n- I. Öncül (Doğru): Şişkin (dışbükey) yapıdaki dalga tepeleri ince kenarlı (yakınsak) mercek gibi davranarak gelen paralel ışınları perde üzerinde toplar ve aydınlık çizgiler oluşturur.\n- III. Öncül (Doğru): İçe çökük (içbükey) yapıdaki dalga çukurları kalın kenarlı (ıraksak) mercek gibi davranarak ışınları dağıtır ve perdede karanlık bölgeler oluşturur.\n- II. Öncül (Doğru): Paralel ışık kullanıldığı için art arda gelen iki dalga tepesinin perdeye düşürdüğü ardışık iki aydınlık çizgi arasındaki mesafe, iki dalga tepesi arasındaki mesafeye yani bir dalga boyuna (λ) eşittir.\nDoğru cevap E) I, II ve III seçeneğidir."
+  },
+  {
+    "id": "fiz_08_bs_vis_079",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Su dalgalarının düz bir engelden yansıması ile ışığın aynadan yansımasını tahtaya çizen bir öğretmen her iki olayda da gelme açısının yansıma açısına eşit olduğunu söylüyor.\n\nYukarıdaki şekle bakarak,\nI. Işığın da bir dalga olduğu\nII. Işığın hızı ile su dalgalarının hızının birbirine eşit olduğu\nIII. Işığın dalga boyu ile su dalgalarının dalga boyunun birbirine eşit olduğu\n\nsonuçlarından hangilerine ulaşılamaz?",
+    "gorsel": "img/fiz_bs_p309_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Öğretmenin çizdiği şekillerde hem su dalgalarının düz engelden yansımasında hem de ışığın aynadan yansımasında gelme açısının yansıma açısına (α) eşit olduğu görülmektedir. Işığın da su dalgalarıyla aynı yansıma kuralına uyması, ışığın dalga özelliği gösterdiğini desteklediği için I. sonuca ulaşılabilir. Ancak şekillerde su dalgalarının veya ışığın hızına ve dalga boyuna dair herhangi bir bilgi verilmemiştir (zaten ışığın hızı ile su dalgalarının hızı veya dalga boyları eşit değildir). Bu nedenle II ve III. sonuçlara ulaşılamaz. Doğru cevap E) II ve III'tür."
+  },
+  {
+    "id": "fiz_08_bs_vis_080",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Üstten görünümü verilen dalga leğeninde oluşturulan dalgalar şekildeki gibidir. Dalgaların X ucuna doğru dalga boyu artmaktadır.\n\nBuna göre, bu görünümün sebebi,\nI. X ucuna doğru su derinliği artmaktadır.\nII. Kaynağın frekansı zamanla artırılmaktadır.\nIII. Kaynağın periyodu zamanla artırılmaktadır.\n\nverilerinden hangileri doğru olabilir?",
+    "gorsel": "img/fiz_bs_p309_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Dalga boyu (λ), dalganın yayılma hızı (v) ve kaynağın frekansı (f) arasında λ = v / f veya periyot (T = 1 / f) cinsinden λ = v · T ilişkisi vardır. Şekilde kaynağa yakın olan (sonradan üretilen) dalgaların dalga boyu küçük, X ucuna yakın olan (daha önce üretilen) dalgaların dalga boyu büyüktür.\n• I. yargı: X ucuna doğru derinlik artarsa dalganın hızı (v) artar; frekans sabitken λ = v / f gereği dalga boyu X ucuna doğru artar. (Olabilir)\n• II. yargı: Derinlik sabitken kaynağın frekansı (f) zamanla artırılırsa, ilk üretilen (X ucundaki) dalgaların frekansı küçük olduğundan dalga boyu büyük, son üretilen (kaynağa yakın) dalgaların frekansı büyük olduğundan dalga boyu küçük olur. (Olabilir)\n• III. yargı: Periyot (T) zamanla artırılırsa λ = v · T gereği kaynağa yakın son üretilen dalgaların dalga boyu daha büyük olurdu; bu durum şekle terstir. (Olamaz)\nDoğru cevap B) I ve II'dir."
+  },
+  {
+    "id": "fiz_08_bs_vis_081",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Derinliği sabit bir dalga leğeninin P bölgesine gelen doğrusal dalgaların yansıdıktan sonraki durumu gösterilmiştir.\n\nBuna göre P bölgesinde, K, L, M engellerinden hangileri bulunabilir?",
+    "gorsel": "img/fiz_bs_p309_q4.jpg",
+    "siklar": [
+      "A) Yalnız K",
+      "B) Yalnız L",
+      "C) K ve L",
+      "D) L ve M",
+      "E) K, L ve M"
+    ],
+    "cevap": "C) K ve L",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: P bölgesine gelen doğrusal su dalgaları yansıdıktan sonra sola doğru dairesel biçimde açılarak (dağılarak) geri dönmektedir.\n• K (Çukur engel): Doğrusal dalgalar çukur engelden yansıdıktan sonra odak noktasında toplanır ve odak noktasını geçtikten sonra şekildeki gibi açılarak (dağılarak) yoluna devam eder. Dolayısıyla P bölgesinde K bulunabilir.\n• L (Tümsek engel): Doğrusal dalgalar tümsek engele çarptığında sanki engelin arkasındaki odaktan çıkıyormuş gibi doğrudan dağılarak yansır. Dolayısıyla P bölgesinde L de bulunabilir.\n• M (Düz engel): Doğrusal dalgalar düz engelden yine doğrusal olarak yansır, dairesel hâle gelmez. Bu nedenle M bulunamaz.\nDoğru cevap C) K ve L'dir."
+  },
+  {
+    "id": "fiz_08_bs_vis_082",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Derinliği sabit bir dalga leğeninde parabolik engelin çukur yüzeyine K noktasından gönderilen dairesel dalgalar yine K noktasında toplanmaktadır.\n\nBuna göre dairesel dalgaların engelden doğrusal olarak yansıması için,\nI. Leğendeki su miktarını artırmak\nII. Kaynağın periyodunu artırmak\nIII. Kaynağı engele yaklaştırmak\n\nişlemlerinden hangileri tek başına yapılmalıdır?",
+    "gorsel": "img/fiz_bs_p310_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: K noktasından gönderilen dairesel dalgalar çukur engelden yansıdıktan sonra tekrar K noktasında toplandığına göre, K noktası parabolik engelin merkezidir (M = 2F). Dairesel dalgaların çukur engelden yansıdıktan sonra doğrusal dalga hâline gelebilmesi için noktasal kaynağın engelin odak noktasına (F) konulması gerekir. Odak noktası, merkez ile engel arasında (merkezin yarı uzaklığında) olduğundan kaynak engele yaklaştırılmalıdır (III. işlem). Leğendeki su miktarını (derinliği) veya kaynağın periyodunu değiştirmek engelin odak noktasının yerini değiştirmez (I ve II tek başına etkili değildir). Doğru cevap C) Yalnız III'tür."
+  },
+  {
+    "id": "fiz_08_bs_vis_083",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Şekildeki atma X düz engeline çarpıp yansıyarak Y düz engeline ulaşıyor.\n\nAtmanın K, O ve L noktalarının Y engeline ulaşma süreleri t_K, t_O ve t_L arasındaki ilişki nasıldır?",
+    "gorsel": "img/fiz_bs_p310_q7.jpg",
+    "siklar": [
+      "A) t_K > t_O > t_L",
+      "B) t_L > t_O > t_K",
+      "C) t_K = t_O = t_L",
+      "D) t_O > t_K > t_L",
+      "E) t_K > t_L > t_O"
+    ],
+    "cevap": "C) t_K = t_O = t_L",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Atmanın ilerleme doğrultusu X engeline 30° açı yapacak şekilde gelmektedir. Yansıma kuralına göre atmanın ilerleme doğrultusu X engelinden yine 30° açı yaparak yansır ve Y engeline doğru yönelir. X ve Y engelleri arasındaki açı 60° olduğundan, X engelinden yansıyan ilerleme doğrultusu ile X ve Y engellerinin oluşturduğu üçgende Y engeline çarpma açısı 180° - (30° + 60°) = 90° olur. İlerleme doğrultusu Y engeline dik (90°) geldiğine göre, ilerleme doğrultusuna dik olan KOL atmasının kendisi Y engeline tamamen paralel olarak ulaşır. Derinlik sabit ve atmanın hızı her noktasında aynı olduğu için K, O ve L noktalarının Y engeline ulaşma süreleri eşittir (t_K = t_O = t_L). Doğru cevap C) t_K = t_O = t_L'dir."
+  },
+  {
+    "id": "fiz_08_345_001",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Bir dalga hareketi sırasında,\n\nI. Enerji bir noktadan başka bir noktaya ilerler.\nII. Tanecikler ortamın bir ucundan diğer ucuna doğru hareket eder.\nIII. Tanecikler titreşim hareketi yapar.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Dalga hareketi, bir ortamdaki esnek taneciklerin denge konumları etrafında titreşmesiyle enerjinin bir noktadan başka bir noktaya aktarılması olayıdır. Bu sırada ortam tanecikleri dalgayla birlikte ortamın bir ucundan diğer ucuna taşınmaz (II. yargı yanlıştır), yalnızca bulundukları yerde titreşim hareketi yapar (III. yargı doğrudur) ve enerji iletilir (I. yargı doğrudur). Bu nedenle doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_08_345_002",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Bir fizik öğretmeni dalgaların titreşim yönünü, sınıflandırılmasını ve yayılmasını öğrencilerine anlattıktan sonra öğrencilerinden konu ile ilgili öğrendiklerini ifade etmesini istemiştir. Öğrencilerden de,\n\nHalil: Bütün dalgaların yayılabilmesi için maddesel ortama ihtiyaç vardır.\nBüşra: Sarmal yay üzerinde hem enine hem boyuna dalgalar oluşturulabilir.\nMert: Titreşim doğrultusu, yayılma doğrultusuna dik olan dalgalar enine dalgalardır.\n\ndiyerek bildiklerini ifade etmiştir.\n\nBuna göre, hangi öğrencinin ifadesi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız Büşra",
+      "B) Yalnız Mert",
+      "C) Halil ve Büşra",
+      "D) Büşra ve Mert",
+      "E) Halil ve Mert"
+    ],
+    "cevap": "D) Büşra ve Mert",
+    "aciklama": "Dalgalar yayılmaları için gereken ortama göre mekanik ve elektromanyetik dalgalar olarak ikiye ayrılır. Mekanik dalgalar (yay, su, ses, deprem) maddesel ortama ihtiyaç duyarken elektromanyetik dalgalar (ışık, radyo dalgaları vb.) boşlukta da yayılabilir; bu yüzden Halil'in ifadesi yanlıştır. Sarmal yay titreştirilme biçimine göre hem enine hem de boyuna dalga üretebilir; bu yüzden Büşra doğrudur. Titreşim doğrultusu ile yayılma doğrultusu birbirine dik olan dalgalara enine dalga denir; bu yüzden Mert de doğrudur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_08_345_003",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Türdeş bir esnek yayda, periyodik dalgalar üreten bir kaynağın frekansı düzgün olarak arttırılırsa,\n\nI. Dalganın periyodu azalır.\nII. Dalgaların dalga boyu azalır.\nIII. Dalgaların yayılma hızı artar.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Dalgaların yayılma hızı (v) yalnızca içinde yayıldıkları ortamın özelliklerine (yayın gerginliğine ve kalınlığına) bağlıdır. Yay türdeş ve ortam değişmediği için kaynağın frekansını arttırmak yayılma hızını değiştirmez; hız sabit kalır (III. yargı yanlıştır). Periyot (T) ile frekans (f) arasında T = 1/f ilişkisi vardır; frekans arttıkça periyot azalır (I. yargı doğrudur). Hız, dalga boyu ve frekans arasındaki v = λ × f bağıntısına göre hız sabitken frekans artarsa dalga boyu (λ) azalır (II. yargı doğrudur). Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_08_345_004",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Dalgalar ile ilgili,\n\nI. Işık dalgaları, yalnız enine titreşim yapan dalgalardır.\nII. Yay dalgaları, mekanik dalgalardır.\nIII. Ses dalgalarının hareket yönleri, titreşim doğrultularına paraleldir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Işık dalgaları elektromanyetik dalga sınıfındadır ve bütün elektromanyetik dalgalar yalnızca enine dalgalardır (I. yargı doğrudur). Yay dalgaları ilerleyebilmek için maddesel bir ortama (esnek yaya) ihtiyaç duyduğundan mekanik dalgadır (II. yargı doğrudur). Ses dalgaları ise boyuna dalgalardır; yani ortam taneciklerinin titreşim doğrultusu dalganın ilerleme (hareket) doğrultusuna paraleldir (III. yargı doğrudur). Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_08_345_005",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Sabit iki nokta arasında, aynı kuvvetle gerilmiş X, Y, Z yaylarında oluşturulan dalgaların dalga boyu ve frekans tablosu aşağıdaki gibidir.\n\n• X yayı: Dalga boyu = λ, Frekans = 2f\n• Y yayı: Dalga boyu = 2λ, Frekans = f\n• Z yayı: Dalga boyu = λ, Frekans = f\n\nBuna göre, tablodaki sayısal verilere bakarak,\n\nI. X ve Y yaylarındaki dalgaların hızlarının büyüklükleri eşittir.\nII. Y ve Z yaylarındaki dalgaların genlikleri eşittir.\nIII. X yayında birim zamanda oluşan dalga sayısı en fazladır.\n\nsonuçlarından hangilerine ulaşılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Dalga hızı, dalga boyu ile frekansın çarpımına eşittir (v = λ × f). Tablodaki verilere göre X yayındaki hız v_X = λ × 2f = 2λf, Y yayındaki hız ise v_Y = 2λ × f = 2λf olur; yani hız büyüklükleri eşittir (I. yargıya ulaşılabilir). Tabloda dalgaların genliğiyle ilgili herhangi bir veri bulunmadığı için Y ve Z yaylarındaki genlikler karşılaştırılamaz (II. yargıya ulaşılamaz). Birim zamanda (1 saniyede) oluşan dalga sayısı frekans demektir; frekansı 2f olan X yayında birim zamanda oluşan dalga sayısı en fazladır (III. yargıya ulaşılabilir). Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_08_345_006",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Türdeş bir yayda oluşturulan baş yukarı atma, bir süre sonra serbest uçtan yansıyarak hareketine devam ediyor. Buna göre, yansıma sonrası atmanın genişliği ve enerjisi ilk durumuna göre nasıl değişir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Genişlik: Artar, Enerji: Artar",
+      "B) Genişlik: Azalır, Enerji: Azalır",
+      "C) Genişlik: Değişmez, Enerji: Azalır",
+      "D) Genişlik: Azalır, Enerji: Değişmez",
+      "E) Genişlik: Değişmez, Enerji: Değişmez"
+    ],
+    "cevap": "E) Genişlik: Değişmez, Enerji: Değişmez",
+    "aciklama": "Bir yaydaki atmanın ilerleme hızı yalnızca yayın gerginliğine ve birim uzunluk kütlesine (kalınlığına) bağlıdır. Atma aynı türdeş yayda yansıdıktan sonra da hareketine devam ettiği için ortam değişmez; dolayısıyla hızı değişmez. Atmanın genişliği, hızına ve oluşturulma süresine bağlı olduğundan yansıma sonrasında genişliği de değişmez. İdeal yaylarda yansıma sırasında enerji kaybı olmadığı kabul edildiğinden atmanın enerjisi de değişmez. Bu nedenle doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_08_345_007",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Sarmal bir yayda oluşturulan başyukarı bir atma, bir engelden yansıdıktan sonra başaşağı geri dönüyor. Buna göre, I. Yayın engele uzanan ucu sabitlenmiştir. II. Yansıyan atmanın hızı azalmıştır. III. Yansıyan atmanın enerjisi azalmıştır. yargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Başyukarı gelen bir atmanın engelden yansıdıktan sonra başaşağı dönmesi (ters dönmesi), yayın engele bağlı ucunun sabit uç olduğunu gösterir; serbest uçtan yansıyan atma ters dönmez. Bu nedenle I. yargı doğrudur. Atmanın hızı yalnızca içinde bulunduğu yayın özelliklerine (gerginlik ve kalınlık) bağlıdır. Yansıyan atma aynı yay üzerinde ilerlemeye devam ettiği için hızı değişmez (II. yargı yanlıştır). İdeal yaylarda sürtünme ve enerji kaybı önemsenmediği için yansıma sırasında atmanın enerjisi korunur, azalmaz (III. yargı yanlıştır). Bu nedenle doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "fiz_08_345_008",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Kolay",
+    "soru": "Bir öğrenci grubu laboratuvar ortamında yatay doğrultuda, türdeş ve gergin bir yay üzerinde oluşturulan iki atmanın birbirini sönümlemesini gözlemlemek istiyor.\n\nBuna göre, öğrenci grubunun amacına ulaşması için,\n\nI. Biri başyukarı, biri başaşağı, iki atma kullanma\nII. Genlikleri eşit iki atma kullanma\nIII. Görünümü, yayın doğrultusuna göre simetrik iki atma kullanma\n\nkoşullarından hangilerinin sağlanması gerekli ve yeterlidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "Yay dalgalarında iki atmanın karşılaştıklarında birbirini tamamen sönümleyebilmesi (anlık olarak düz bir yay oluşturması) için üst üste geldikleri anda her noktadaki düşey uzanımlarının eşit büyüklükte ve zıt yönlü olması gerekir. Yalnızca birinin başyukarı diğerinin başaşağı olması (I) veya genliklerinin eşit olması (II) yeterli değildir; çünkü atmaların genişlikleri ya da şekilleri farklıysa tam sönümleme gerçekleşmez. Buna karşılık iki atmanın görünümünün yayın denge doğrultusuna göre simetrik olması (III); atmaların birinin başyukarı diğerinin başaşağı olmasını, genliklerinin eşit olmasını ve genişlikleriyle şekillerinin birebir örtüşmesini tek başına sağlar. Dolayısıyla sadece III. koşulun sağlanması hem gerekli hem de yeterlidir. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_08_345_009",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Sesin oluşumu ve yayılması ile ilgili,\n\nI. Sesin oluşması için cisimlerin titreşim hareketi yapması gerekir.\nII. Sesin yayılması için maddesel ortam gereklidir.\nIII. Sesin katı ortamlardaki yayılma hızı, gaz ortamlardakine göre daha büyüktür.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Ses dalgaları mekanik dalgalardır; bu nedenle oluşmaları için bir kaynağın titreşim hareketi yapması (I doğru) ve yayılmaları için katı, sıvı ya da gaz gibi maddesel bir ortamın bulunması gerekir (II doğru). Katı ortamlarda tanecikler birbirine daha yakın ve düzenli olduğundan titreşim daha hızlı iletilir; bu yüzden ses katılarda gazlara göre daha hızlı yayılır (III doğru). Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_08_345_010",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Ses dalgaları ile ilgili,\n\nI. Ses boşlukta yayılmaz.\nII. Ses kaynağının titreşim genliği artarsa, sesin şiddeti de artar.\nIII. Ses dalgası mekanik bir dalgadır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Ses, yayılmak için maddesel ortama ihtiyaç duyan mekanik bir dalgadır (III doğru); bu yüzden taneciklerin bulunmadığı boşlukta yayılamaz (I doğru). Bir ses dalgasının şiddeti (gürlüğü), dalganın taşıdığı enerjiye yani titreşim genliğine bağlıdır; titreşim genliği arttıkça sesin şiddeti de artar (II doğru). Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_08_345_011",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Dört öğrencinin ses dalgaları ile hazırladığı bir performans ödevinde kullandıkları ifadeler aşağıdaki gibidir.\n\nİclal: Ses dalgaları enine dalgadır.\nNeslihan: Şiddet, yükseklik ve tını, sesin fizyolojik özellikleridir.\nSinan: Sesin yayılma hızı ortama bağlıdır.\nHalil: Uluslararası SI birim sisteminde ses şiddetinin birimi desibeldir.\n\nBuna göre, hangi öğrencilerin ifadeleri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) İclal ve Halil",
+      "B) Neslihan ve Sinan",
+      "C) İclal ve Sinan",
+      "D) İclal, Neslihan ve Sinan",
+      "E) Neslihan, Sinan ve Halil"
+    ],
+    "cevap": "E) Neslihan, Sinan ve Halil",
+    "aciklama": "Ses dalgaları ortam taneciklerinin yayılma doğrultusuna paralel titreşmesiyle oluşan boyuna dalgalardır; bu nedenle İclal'in \"enine dalgadır\" ifadesi yanlıştır. Şiddet, yükseklik ve tını sesin temel fizyolojik özellikleri arasında yer alır (Neslihan doğru). Sesin yayılma hızı tamamen yayıldığı ortamın cinsine ve sıcaklığına bağlıdır (Sinan doğru). TYT müfredatında ses şiddetinin birimi olarak desibel (dB) kabul edilir (Halil doğru). Bu nedenle doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_08_345_012",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Hava ortamından su ortamına geçen ses dalgaları için;\n\nI. Yayılma doğrultusu\nII. Yayılma sürati\nIII. Yükseklik\n\nöncüllerinden hangileri değişebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Bir dalganın yayılma sürati yalnızca ortama bağlıdır; hava ortamından su ortamına geçen sesin sürati değişir (II doğru). Dalgalar bir ortamdan farklı bir ortama eğik açıyla geçtiğinde kırılmaya uğrayarak yayılma doğrultusunu değiştirebilir (I doğru). Sesin yüksekliği ise frekansa bağlıdır ve frekans yalnızca ses kaynağına bağlı olduğundan ortam değiştiğinde değişmez (III yanlış). Doğru cevap C'dir."
+  },
+  {
+    "id": "fiz_08_345_013",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Aynı ortamda bulunan özdeş K ve L diyapozonlarına, bir tokmak ile, sırasıyla F ve 2F kuvvetleriyle vuruluyor.\n\nDiyapozonlar ses dalgaları yaymaya başladıklarına göre,\n\nI. K diyapozonunda oluşan ses dalgalarının sürati, L diyapozonununkine göre daha büyüktür.\nII. L diyapozonunda oluşan ses dalgalarının şiddeti, K diyapozonunkine göre daha büyüktür.\nIII. K ve L diyapozonunda oluşan ses dalgalarının frekansları eşittir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "Dalgaların yayılma sürati yalnızca ortama bağlıdır; K ve L diyapozonları aynı ortamda bulunduğundan ürettikleri ses dalgalarının süratleri eşittir (I yanlış). L diyapozonuna 2F gibi daha büyük bir kuvvetle vurulduğunda titreşim genliği daha büyük olur ve sesin şiddeti artar (II doğru). Sesin frekansı kaynağın fiziksel yapısına bağlıdır; diyapozonlar özdeş olduğu için vurulan kuvvet farklı olsa da frekansları eşittir (III doğru). Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_08_345_014",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Hasan Bey, oğlunun doğum gününde ona üzerinde 4 tane düğmesi olan ve düğmelere basıldığında ses çıkaran bir oyuncak almıştır.\n\nOyuncağın üzerindeki düğmelerin özellikleri aşağıda verilmiştir.\n1. düğme: Basıldığında oyuncaktan en tiz sesin çıktığı düğmedir.\n2. düğme: Basıldığında oyuncaktan en gür sesin çıktığı düğmedir.\n3. düğme: Basıldığında oyuncaktan en kalın sesin çıktığı düğmedir.\n4. düğme: Basıldığında oyuncaktan en küçük desibelli sesin çıktığı düğmedir.\n\nBuna göre Hasan Bey'in oğlu, oyuncaktan frekansı en büyük ve genliği en küçük ses çıkmasını isterse oyuncağın hangi düğmelerine basması gerekir?",
+    "gorsel": null,
+    "siklar": [
+      "A) En büyük frekans: 3, En küçük genlik: 2",
+      "B) En büyük frekans: 2, En küçük genlik: 4",
+      "C) En büyük frekans: 3, En küçük genlik: 4",
+      "D) En büyük frekans: 1, En küçük genlik: 4",
+      "E) En büyük frekans: 1, En küçük genlik: 2"
+    ],
+    "cevap": "D) En büyük frekans: 1, En küçük genlik: 4",
+    "aciklama": "Sesin tizliği (inceliği) frekansla doğru orantılıdır; frekansı en büyük olan ses en tiz sestir, bu da 1. düğmeye karşılık gelir. Sesin genliği ise ses şiddeti (desibel değeri) ile doğru orantılıdır; genliği en küçük ses, şiddeti yani desibeli en küçük olan sestir ve bu da 4. düğmeye karşılık gelir. Dolayısıyla sırasıyla 1 ve 4 numaralı düğmelere basılmalıdır. Doğru cevap D'dir."
+  },
+  {
+    "id": "fiz_08_345_015",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Ses dalgaları, günümüzde, birçok teknolojik cihazın çalışmasında kullanılır.\n\nBuna göre,\n\nI. Ultrason\nII. Sonar\nIII. Radar\n\ncihazlarının hangilerinde, ses dalgası kullanılır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Ultrason cihazı tıbbi görüntülemede yüksek frekanslı ses dalgalarını kullanır (I doğru). Sonar cihazı ise deniz altında cisimlerin yerini ve derinliğini belirlemek için ses dalgalarının yansımasından yararlanır (II doğru). Radar ise ses dalgası değil, elektromanyetik dalga (radyo dalgaları) kullanarak çalışır (III yanlış). Doğru cevap C'dir."
+  },
+  {
+    "id": "fiz_08_345_016",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Bir ses dalgasının algılanabilirliğini belirleyen temel büyüklüklerden birisi frekanstır. Bu nedenle ses dalgaları, frekanslarına göre sınıflara ayrılabilir.\n\nBuna göre,\nI. Frekansı 20 Hz den düşük ses dalgalarına infrasonik ses dalgası denir.\nII. İnsan kulağı 20 Hz ile 20.000 Hz frekans aralığındaki sesleri algılayabilir.\nIII. Ultrasonik ses dalgalarının frekans aralığı, infrasonik ses dalgalarınınkine göre daha küçüktür.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "İnsan kulağı yalnızca 20 Hz ile 20.000 Hz arasındaki ses frekanslarını duyabilir (II doğru). Frekansı 20 Hz'den küçük olan seslere infrasonik (ses altı) ses denir (I doğru). Frekansı 20.000 Hz'den büyük olan seslere ise ultrasonik (ses üstü) ses denir; dolayısıyla ultrasonik seslerin frekans aralığı, 0–20 Hz arasındaki infrasonik seslerin frekans aralığından çok daha büyüktür (III yanlış). Bu nedenle doğru cevap I ve II'dir."
+  },
+  {
+    "id": "fiz_08_345_017",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Yarasalar yönlerini, çıkardıkları ses dalgalarının, çevredeki cisimlere çarpıp, geri dönenlerini dinleyerek bulurlar.\n\nBuna göre, yarasalar yönlerini bulmak için sesin hangi özelliğinden yararlanırlar?",
+    "gorsel": null,
+    "siklar": [
+      "A) Hız",
+      "B) Enerji",
+      "C) Yansıma",
+      "D) Genlik",
+      "E) Frekans"
+    ],
+    "cevap": "C) Yansıma",
+    "aciklama": "Ses dalgalarının bir engele çarpıp geri dönmesine yansıma (yankı) denir. Yarasalar, çıkardıkları seslerin cisimlere çarpıp geri dönme süresini ve yönünü algılayarak çevrelerindeki engelleri ve avlarını tespit ederler. Bu olay doğrudan sesin yansıma özelliğine dayanır."
+  },
+  {
+    "id": "fiz_08_345_018",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Ses ve deprem dalgalarının ortak özellikleri olarak,\nI. Enerji taşımaları\nII. Yayılma hızlarının, ışık hızından küçük olması\nIII. Genlikleri artırıldığında enerjilerinin de artması\n\nile verilenlerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Bütün dalgalar enerji taşır; ses ve deprem dalgaları da buna dahildir (I doğru). Ses ve deprem dalgaları maddesel ortama ihtiyaç duyan mekanik dalgalardır ve yayılma hızları ışık hızından (yaklaşık 3 × 10⁸ m/s) çok küçüktür (II doğru). Bir dalganın taşıdığı enerji, genliğinin karesiyle doğru orantılı olduğu için genlik artırıldığında enerji de artar (III doğru)."
+  },
+  {
+    "id": "fiz_08_345_019",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "I. Ev içindeki eşyaların yere veya duvara sabitlenmesi\nII. Richter ölçeği ile deprem büyüklüğünün ölçülmesi\nIII. Konaklamak için zemin etüdü yapılmış binaların tercih edilmesi\n\nYukarıdakilerden hangileri, deprem öncesinde alınabilecek tedbirlere örnek olarak verilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Deprem öncesinde alınabilecek tedbirler, can ve mal kaybını önlemeye yönelik hazırlıklardır. Ev içindeki dolap ve eşyaların sabitlenmesi (I) ile sağlam zemin etüdü yapılmış binaların tercih edilmesi (III) deprem öncesi tedbirlere örnektir. Richter ölçeği ile deprem büyüklüğünün ölçülmesi (II) ise deprem gerçekleştiğinde veya sonrasında yapılan bir ölçüm işlemidir, tedbir değildir."
+  },
+  {
+    "id": "fiz_08_345_020",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Bir inşaat mühendisinin, yeni bina yapımında yaptığı uygulamalar aşağıdaki gibi verilmiştir:\nI. Binanın duvarlarını yaparken araya strofor döşemesi\nII. Pencereleri çift camlı yapması\nIII. Binanın duvarlarını pürüzsüz yapması\n\nBuna göre, inşaat mühendisi hangi uygulamasında ses yalıtımı yapmayı amaçlamış olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Ses yalıtımı, sesin bir ortamdan başka bir ortama geçişini azaltmayı amaçlar. Duvar arasına gözenekli ve boşluklu yapıdaki strofor döşenmesi ses dalgalarını soğurarak geçişi azaltır (I). Pencerelerin çift camlı yapılması, camlar arasındaki hava boşluğu sayesinde ses iletimini zorlaştırır (II). Duvarların pürüzsüz yapılması ise üzerine gelen ses dalgalarını soğurup içine geçirmek yerine yansıtarak diğer tarafa iletilmesini azaltmaya yardımcı olur (III). Bu nedenle üç uygulama da ses yalıtımı amacıyla yapılmış olabilir."
+  },
+  {
+    "id": "fiz_08_345_021",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Deprem dalgaları ile ilgili,\nI. Elektromanyetik dalgalardır.\nII. Boşlukta yayılabilirler.\nIII. Mekanik dalgalardır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "Deprem dalgaları yer kabuğu gibi maddesel bir ortama ihtiyaç duyarak yayılır; bu nedenle mekanik dalgalardır (III doğru). Elektromanyetik dalga değildirler (I yanlış) ve mekanik dalgalar boşlukta yayılamazlar (II yanlış)."
+  },
+  {
+    "id": "fiz_08_345_022",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Bir ilde gerçekleşen depremin yıkıcı etkisi,\nI. Depremin büyüklüğü\nII. Depremin gerçekleşme süresi\nIII. Odak noktasının yeryüzüne uzaklığı\nIV. Merkez noktasından açığa çıkan enerji miktarı\n\nniceliklerinden hangilerine bağlıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) I, II ve IV",
+      "C) III ve IV",
+      "D) I, II ve III",
+      "E) I, II, III ve IV"
+    ],
+    "cevap": "E) I, II, III ve IV",
+    "aciklama": "Bir depremin yerleşim yerindeki yıkıcı etkisi (şiddeti); açığa çıkan enerji miktarına ve buna bağlı olarak depremin büyüklüğüne (I, IV), sarsıntının ne kadar sürdüğüne (II) ve odak noktasının yeryüzüne olan derinliğine/uzaklığına (III) bağlıdır. Odak noktası yüzeye ne kadar yakınsa, büyüklük ne kadar fazlaysa ve sarsıntı ne kadar uzun sürerse yıkıcı etki o kadar artar."
+  },
+  {
+    "id": "fiz_08_345_023",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Depremin büyüklüğü ve şiddeti ile ilgili,\nI. Merkez üssünden uzaklaştıkça, depremin büyüklüğü değişmez, ancak şiddeti, yani yıkıcılık etkisi azalır.\nII. 7 büyüklüğündeki bir depremin sarsıntısı, 5 büyüklüğündeki bir depremin sarsıntısının 100 katıdır.\nIII. Depremin şiddeti Richter ölçeğine göre ifade edilir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Depremin büyüklüğü, merkezde açığa çıkan enerjiye göre hesaplanan tek bir değerdir ve uzaklaştıkça değişmez; ancak uzaklaştıkça sarsıntının yıkıcılığı yani depremin şiddeti azalır (I doğru). Büyüklüğü ölçen Richter ölçeği 10 tabanlı logaritmik bir ölçektir; her 1 birimlik artış sarsıntı genliğini 10 kat artırır. 7 ile 5 büyüklüğü arasında 2 birim fark olduğundan sarsıntı 10² = 100 kat olur (II doğru). Richter ölçeği depremin şiddetini değil büyüklüğünü ölçer; şiddet ise Mercalli ölçeği ile ifade edilir (III yanlış)."
+  },
+  {
+    "id": "fiz_08_345_024",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Özellikleri tamamen farklı iki ortamda yayılan ses dalgalarına ait;\nI. Dalga boyu\nII. Yayılma hızı\nIII. Frekans\nniceliklerinden hangilerinin büyüklüğü kesinlikle farklıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız II",
+    "aciklama": "Ses dalgalarının yayılma hızı yalnızca içinde yayıldığı ortamın özelliklerine (ortamın türü, yoğunluk, sıcaklık vb.) bağlıdır; bu nedenle özellikleri tamamen farklı iki ortamda sesin yayılma hızı kesinlikle farklıdır (II doğru). Frekans ise yalnızca ses kaynağına bağlıdır ve soruda kaynakların farklı olduğu belirtilmediğinden aynı olabilir (III kesin değil). Dalga boyu (λ = hız / frekans) hem hıza hem frekansa bağlı olduğu için farklı ortamlarda farklı frekanslı seslerin dalga boyları aynı değeri alabilir (I kesin değil). Doğru cevap A) Yalnız II seçeneğidir."
+  },
+  {
+    "id": "fiz_08_345_025",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Aşağıda bazı ses olaylarına örnekler verilmiştir.\nI. Serpil'in, uzaktaki bir arkadaşına sesini, ancak bağırarak duyurabilmesi\nII. Bir eğlencede havai fişekler patladığında, havai fişekten çıkan sesin, görüntüsünden sonra duyulması\nIII. Arkadaşlarına sırtı dönük olarak oturan Cemil'in, arkadaşlarından birisi konuştuğunda, O'nun kim olduğunu sesinden anlayabilmesi\nBuna göre, bu olaylardan hangileri ışık hızının ses hızından büyük olduğunu gösterir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "I. olayda bağırarak sesin uzağa ulaşması sesin şiddeti (genliği) ile ilgilidir, hız karşılaştırması vermez. II. olayda havai fişek patladığında ışık ve ses aynı anda oluşur; görüntünün sesten önce ulaşması (sesin görüntüden sonra duyulması), ışığın yayılma hızının sesin yayılma hızından büyük olduğunu kanıtlar. III. olayda sesin kime ait olduğunun anlaşılması sesin tınısı ile ilgilidir. Doğru cevap B) Yalnız II seçeneğidir."
+  },
+  {
+    "id": "fiz_08_345_026",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Özdeş ve ağızları dar olan iki kaptan birinde, diğerine göre daha çok su vardır. Bu kapların ağız kısımlarına, yan taraflarından üflenirse, su miktarı çok olandan çıkan sesin, su miktarı az olandan çıkan sese göre daha ince olduğu duyulur.\n\nBuna göre, yalnızca yukarıda verilen bilgiye dayanarak,\nI. Telli bir çalgının uzun olan tellerinden çıkan sesin frekansının, kısa olanlarından çıkanlara göre daha düşük olması\nII. Telleri kısa olan çalgılardan çıkan sesin, telleri uzun olanlardan çıkan seslerinkine göre genliğinin fazla olması\nIII. Telleri kısa olan çalgılardan çıkan sesin yüksekliğinin, uzun olanlardan çıkan seslerinkine göre daha fazla olması\nsonuçlarından hangilerine kesinlikle ulaşılır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Kaba üflendiğinde kabın içindeki hava sütunu titreşir; su miktarı fazla olan kapta titreşen hava sütunu daha kısadır ve çıkan sesin daha ince (yüksek frekanslı) olduğu gözlenir. Buradan titreşen ortamın boyu kısaldıkça sesin frekansının (yani sesin yüksekliğinin) arttığı, boyu uzadıkça frekansın azaldığı sonucuna ulaşılır. Buna göre uzun tellerde frekans daha düşüktür (I doğru) ve kısa tellerde sesin yüksekliği (frekansı) daha fazladır (III doğru). Sesin genliği (şiddeti) hakkında metinde bilgi verilmediği için II. ifadeye ulaşılamaz. Doğru cevap D) I ve III seçeneğidir."
+  },
+  {
+    "id": "fiz_08_345_027",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Sesteki rezonans olayı ile ilgili,\nI. Yanyana konulan özdeş diyapozonların biri titreştirilince, diğerinin ses vermeye başlaması rezonans olayına örnek olarak verilebilir.\nII. Bir köprü üzerinden uygun adımlarla geçen askeri birliğin adım atma frekansı, köprünün doğal frekansına eşit ise köprü rezonans durumuna geçer.\nIII. İki keman birbiriyle rezonans hâlinde ise kemanlardan çıkan seslerin frekansları birbirine eşittir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Rezonans, bir sistemin doğal frekansına eşit frekanslı bir etkiyle uyarılarak titreşmeye başlaması veya titreşim genliğinin büyümesi olayıdır. Özdeş diyapozonların doğal frekansları eşit olduğu için biri titreştiğinde diğerinin de ses vermesi rezonansa örnektir (I doğru). Askeri birliğin adım atma frekansı köprünün doğal frekansına eşit olursa köprü rezonansa geçer (II doğru). Rezonans şartı frekansların eşitliği olduğu için rezonans hâlindeki iki kemandan çıkan seslerin frekansları eşittir (III doğru). Doğru cevap E) I, II ve III seçeneğidir."
+  },
+  {
+    "id": "fiz_08_345_028",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Bir müzik konserinde, Sevil, orkestranın bulunduğu sahneye yakın, Efe ise sahneye daha uzak bir yere oturup konseri izlemektedir.\n\nBuna göre, orkestrada bulunan gitardan çıkarak Sevil ve Efe'ye ulaşan ses dalgalarının,\nI. Yükseklikleri\nII. Genlikleri\nIII. Yayılma hızları\nniceliklerinden hangilerinin büyüklüğü birbirine eşittir? (Ortamın özellikleri her yerinde aynıdır.)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Ses dalgalarının yüksekliği (frekansı) yalnızca ses kaynağına bağlıdır; aynı gitardan çıktıkları için Sevil ve Efe'ye ulaşan seslerin yükseklikleri eşittir (I doğru). Yayılma hızı ise yalnızca ortama bağlıdır ve ortam her yerde aynı olduğundan hızları da eşittir (III doğru). Sesin genliği (şiddeti) ise kaynaktan uzaklaştıkça azalır; Sevil sahneye daha yakın olduğu için ona ulaşan sesin genliği Efe'ye ulaşandan daha büyüktür (II yanlış). Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_08_345_029",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Aşağıda bazı ses olaylarına örnekler verilmiştir.\n\nI. Havası boşaltılmış bir kap içinde çalmakta olan zilin sesinin duyulmaması\nII. Ay'daki bir astronotun yanındaki arkadaşına bağırdığında, arkadaşının onu duyamaması\nIII. Kapalı bir yerde konuşulanların, açık bir alanda konuşulanlardan daha iyi duyulması\n\nBuna göre, verilen örneklerin hangileri sesin yankı özelliği ile ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) Yalnız III"
+    ],
+    "cevap": "E) Yalnız III",
+    "aciklama": "Ses dalgalarının bir engele çarpıp geri dönmesine yansıma, yansıyan sesin duyulmasına ise yankı denir. I. ve II. örneklerde sesin boşlukta yayılamaması (mekanik dalga olduğu için maddesel ortama ihtiyaç duyması) anlatılmıştır. III. örnekte ise kapalı ortamdaki ses dalgalarının duvarlardan yansıyarak (yankılanarak) dinleyiciye daha gür ulaşması söz konusudur. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_08_345_030",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Bir piyanonun tuşlarına ardarda basılarak elde edilen \"do\" ve \"mi\" notalarının seslerine ait;\n\nI. Tını\nII. Frekans\nIII. Genlik\nIV. Sürat\n\nniceliklerinden hangileri kesinlikle aynıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) III ve IV",
+      "C) II ve III",
+      "D) I ve IV",
+      "E) II ve IV"
+    ],
+    "cevap": "D) I ve IV",
+    "aciklama": "Tını, sesin rengini belirler ve ses kaynağına (enstrüman türüne) bağlıdır; aynı piyanodan çıktıkları için iki sesin tınısı kesinlikle aynıdır (I doğru). Yayılma sürati yalnızca ortama bağlıdır ve aynı ortamda yayıldıkları için süratleri de kesinlikle aynıdır (IV doğru). \"Do\" ve \"mi\" farklı notalar olduğu için frekansları farklıdır (II yanlış). Tuşlara ne kadar kuvvetli basıldığı belirtilmediğinden genliklerin (şiddetlerin) aynı olup olmadığı kesin değildir (III kesin değil). Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_08_345_031",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Bir müzik konserinde, orkestrada bulunan üç özdeş flütten, K nin 2, L nin 3, M nin ise 4 deliği kapatılarak flütlere üfleniyor.\n\nBuna göre, flütlerden çıkıp dinleyiciye ulaşan seslerin kalınlıklarının karşılaştırılması ile ilgili, aşağıdakilerden hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) K: En kalın, L: İnce, M: En ince",
+      "B) K: En kalın, L: En ince, M: İnce",
+      "C) K: İnce, L: En ince, M: En kalın",
+      "D) K: En ince, L: İnce, M: En kalın",
+      "E) K: En ince, L: En kalın, M: İnce"
+    ],
+    "cevap": "D) K: En ince, L: İnce, M: En kalın",
+    "aciklama": "Üflemeli çalgılarda titreşen hava sütununun boyu uzadıkça sesin frekansı azalır, yani ses kalınlaşır (pesleşir). Flütte kapatılan delik sayısı arttıkça havanın çıkabileceği ilk açık delik ağızlıktan uzaklaşır ve titreşen hava sütunu uzar. Bu nedenle en az delik kapatılan K (2 delik) en ince, L (3 delik) ince, en çok delik kapatılan M (4 delik) ise en kalın sesi çıkarır. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_08_345_032",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Kütüphaneye giden Beyza'nın yanındaki arkadaşı ile kısık sesli konuşması ve bir müzik korosundaki Hakan'ın sesinin diğer arkadaşlarına göre daha ince olması, seslerin hangi özellikleri ile ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Beyza: Hız, Hakan: Genlik",
+      "B) Beyza: Genlik, Hakan: Yükseklik",
+      "C) Beyza: Hız, Hakan: Frekans",
+      "D) Beyza: Şiddet, Hakan: Hız",
+      "E) Beyza: Frekans, Hakan: Genlik"
+    ],
+    "cevap": "B) Beyza: Genlik, Hakan: Yükseklik",
+    "aciklama": "Kısık ya da yüksek sesle konuşmak sesin şiddeti (gürlüğü) ile ilgilidir; fizikte ses şiddeti dalganın genliğine bağlıdır (Beyza: Genlik). Bir sesin ince (tiz) ya da kalın (pes) olması ise sesin frekansına, yani yüksekliğine bağlıdır (Hakan: Yükseklik). Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_08_345_033",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Aşağıda günlük yaşantıda karşılaşılan bazı ses olayları verilmiştir.\n\nI. Hayvanların duyabildikleri bazı seslerin, insanlar tarafından duyulamaması\nII. Uzakta iki kişinin birbirine seslerini duyurabilmesi için bağırarak konuşmaları\nIII. Gök gürültüsünün, şimşek çaktıktan ancak bir süre sonra duyulması\n\nBuna göre, bu olaylar sesin hangi özellikleri ile ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I: Enerji, II: Hız, III: Genlik",
+      "B) I: Genlik, II: Enerji, III: Frekans",
+      "C) I: Frekans, II: Hız, III: Hız",
+      "D) I: Yükseklik, II: Genlik, III: Hız",
+      "E) I: Hız, II: Enerji, III: Hız"
+    ],
+    "cevap": "D) I: Yükseklik, II: Genlik, III: Hız",
+    "aciklama": "I. İnsan kulağı yalnızca belirli frekans aralığındaki (20 Hz - 20.000 Hz) sesleri duyabilir; hayvanların duyabildiği bazı seslerin duyulamaması sesin yüksekliği (frekansı) ile ilgilidir. II. Uzaktaki birine ses duyurmak için bağırmak sesin şiddetini artırmaktır ve bu da genlikle ilgilidir. III. Şimşek ışığı sesten çok daha hızlı yayıldığı için önce görülür, gök gürültüsü ise sesin yayılma hızının daha düşük olması nedeniyle sonradan duyulur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_08_345_034",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Bir fay hattında biriken enerjinin, fay hattının kırılması ile kendiliğinden boşalması sonucu oluşan depremlere \"doğal depremler\", insanoğlunun yaptığı faaliyetler sonucu boşalmasına \"yapay depremler\" denir.\n\nBuna göre,\nI. Levha hareketleri\nII. Volkanik faaliyetler\nIII. Nükleer denemeler\nolaylarının hangilerinde doğal deprem oluşabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Doğal depremler yer kabuğundaki doğal süreçler sonucunda kendiliğinden oluşur. Levha hareketleri (tektonik depremler) ve volkanik faaliyetler (volkanik depremler) doğal deprem kaynaklarıdır (I ve II doğru). Nükleer denemeler ise insan eliyle gerçekleştirilen faaliyetler olduğu için yapay deprem oluşturur (III yanlış). Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_08_345_035",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Bir kaynaktan çıkan ışık ile ilgili,\n\nI. Işık, boşlukta yayılabilir.\nII. Homojen bir ortamda yayılan ışığın hızı değişmez.\nIII. Işık homojen bir ortamda doğrusal olarak yayılır.\nIV. Işık kaynağının şiddeti arttıkça, ışığın hızı da artar.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) III ve IV",
+      "C) I, II ve III",
+      "D) I, II ve IV",
+      "E) I, III ve IV"
+    ],
+    "cevap": "C) I, II ve III",
+    "aciklama": "Işık bir elektromanyetik dalgadır; bu nedenle yayılması için maddesel bir ortama ihtiyaç duymaz ve boşlukta yayılabilir (I. yargı doğru). Işığın yayılma hızı yalnızca içinde bulunduğu ortamın cinsine bağlıdır; homojen bir ortamın her noktasında ortam özellikleri aynı olduğu için ışığın hızı değişmez (II. yargı doğru) ve ışık doğrusal olarak yayılır (III. yargı doğru). Işık kaynağının şiddeti arttırıldığında birim zamanda yayılan ışık enerjisi artar ancak ışığın hızı kaynağın şiddetine bağlı olmadığı için değişmez (IV. yargı yanlış). Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "fiz_08_345_036",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Işık akısı ve aydınlanma ile ilgili,\n\nI. Işık akısı, bir ışık kaynağının birim zamanda yaydığı, görülebilir ışık enerjisidir.\nII. Uluslararası SI birim sisteminde, aydınlanma şiddetinin birimi candela'dır.\nIII. Birim yüzeye düşen ışık akısı artarsa, yüzeyde oluşan aydınlanma şiddeti de artar.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Işık akısı (Φ), bir ışık kaynağının birim zamanda yaydığı toplam görülebilir ışık enerjisidir ve birimi lümen (lm) olarak tanımlanır (I. yargı doğru). Uluslararası SI birim sisteminde candela (cd), ışık şiddetinin birimidir; aydınlanma şiddetinin birimi ise lüks (lx) olarak adlandırılır (II. yargı yanlış). Aydınlanma şiddeti birim yüzeye dik düşen ışık akısı (E = Φ / A) olduğundan, birim yüzeye düşen ışık akısı artarsa yüzeydeki aydınlanma şiddeti de artar (III. yargı doğru). Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "fiz_08_345_037",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Aydınlanma ile ilgili kavramlardan; ışık şiddetinin birimi cd, ışık akısının birimi lm ve aydınlanma şiddetinin birimi lüx'tür.\n\nBuna göre;\n\nI. kaynağın ışık şiddeti,\nII. toplam ışık akısı,\nIII. aydınlanma şiddeti\n\ndeğişkenlerinden hangilerinin büyüklüğü ışık kaynağına olan uzaklığa bağlı olarak değişir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "Işık şiddeti (I) yalnızca ışık kaynağının özelliğine bağlıdır; kaynağa olan uzaklık değişse de ışık şiddeti değişmez (I yanlış). Kaynaktan her yöne yayılan toplam ışık akısı (Φ = 4πI) yalnızca kaynağın ışık şiddetine bağlıdır, uzaklığa bağlı değildir (II yanlış). Aydınlanma şiddeti ise E = I / d² bağıntısına göre ışık kaynağına olan uzaklığın (d) karesi ile ters orantılıdır; dolayısıyla uzaklığa bağlı olarak değişir (III doğru). Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_08_345_038",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Maddelerin ışık geçirgenliği ve ışık kaynaklarının türleri ile ilgili,\n\nI. Tahta parçası, opak maddelere örnek olarak verilebilir.\nII. Fener, doğal bir ışık kaynağıdır.\nIII. Cam bardak içindeki su, saydam olan maddelere örnek olarak verilebilir.\nIV. Buzlu cam, üzerine düşen ışığın bir kısmını geçirir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve III",
+      "B) I ve IV",
+      "C) II ve III",
+      "D) I, III ve IV",
+      "E) II, III ve IV"
+    ],
+    "cevap": "D) I, III ve IV",
+    "aciklama": "Maddeler ışığı geçirme durumlarına göre üçe ayrılır:\n• Saydam maddeler ışığın tamamına yakınını geçirir (örneğin cam bardaktaki su, hava, düz cam). Bu nedenle III. yargı doğrudur.\n• Yarı saydam maddeler üzerine düşen ışığın bir kısmını geçirir, bir kısmını soğurur veya yansıtır (örneğin buzlu cam, yağlı kâğıt). Bu nedenle IV. yargı doğrudur.\n• Opak (saydam olmayan) maddeler ışığı hiç geçirmez (örneğin tahta parçası, taş, metal). Bu nedenle I. yargı doğrudur.\n\nIşık kaynakları ise doğada kendiliğinden ışık yayan doğal kaynaklar (Güneş, yıldızlar, ateş böceği) ve insanlar tarafından üretilen yapay kaynaklar (el feneri, ampul, mum) olarak ikiye ayrılır. Fener yapay bir ışık kaynağı olduğu için II. yargı yanlıştır.\n\nSonuç olarak I, III ve IV. yargılar doğrudur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_08_345_039",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Bilgi: Işık ile ilgili çalışmalar sonucunda birçok bilgi elde edilmiştir. Bu bilgilerden bir kısmı ışığın tanecik yapıda olduğunu öngörürken, bir kısmı da ışığın dalga şeklinde yayıldığını öngörmektedir.\n\nBuna göre,\nI. Pürüzsüz bir yüzeye düşen ışığın düzgün yansıması\nII. Işığın foton adı verilen enerji paketleri şeklinde yayılması\nIII. Işığın kırılması\n\nolaylarından hangileri, ışığın tanecik modeli ile açıklanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Işığın doğasını açıklamak için tanecik ve dalga olmak üzere iki temel model geliştirilmiştir. Tanecik modeli ışığı çok hızlı hareket eden küçük parçacıklar veya foton adı verilen enerji paketleri olarak ele alır. Işığın pürüzsüz bir yüzeyden düzgün yansıması, esnek çarpan taneciklerin sekmesine benzetilerek açıklanabilir (I doğru). Işığın foton adı verilen enerji paketleri şeklinde yayılması doğrudan tanecik modelinin temelidir (II doğru). Işığın bir saydam ortamdan başka bir saydam ortama geçerken doğrultu değiştirmesi olan kırılma olayı da tanecik modeliyle açıklanabilen olaylar arasındadır (III doğru). Dolayısıyla verilen üç olayın tamamı ışığın tanecik modeli ile açıklanabilir."
+  },
+  {
+    "id": "fiz_08_345_040",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Uluslararası SI birim sisteminde ışık şiddetinin birimi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Watt",
+      "B) Candela",
+      "C) Lümen",
+      "D) Lüx",
+      "E) Joule"
+    ],
+    "cevap": "B) Candela",
+    "aciklama": "Uluslararası Birim Sistemi (SI), fizikte 7 temel büyüklük ve bunlara ait standart birimler tanımlar. Işık şiddeti bu temel büyüklüklerden biridir ve SI sistemindeki birimi Candela (cd) olarak kabul edilir. Diğer seçeneklerdeki Watt güç, Joule enerji veya iş, Lümen ışık akısı ve Lüx ise aydınlanma şiddeti birimidir."
+  },
+  {
+    "id": "fiz_08_345_041",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "Orta",
+    "soru": "Kübra, karanlık bir odada yaptığı bir deneyde, ışık kaynağı ve saydam olmayan küresel bir cisim kullanarak, bir perde üzerinde tam ve yarı gölge oluşturuyor.\n\nBuna göre Kübra, ışık kaynağı olarak,\nI. Bir noktasal ışık kaynağı kullanmıştır.\nII. İki noktasal ışık kaynağı kullanmıştır.\nIII. Bir küresel ışık kaynağı kullanmıştır.\n\nyargılarından hangileri doğru olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "Perde üzerinde hiçbir kaynaktan ışık almayan bölgeye tam gölge, ışığın bir kısmını alıp bir kısmını alamayan bölgeye ise yarı gölge denir. Tek bir noktasal ışık kaynağı ve saydam olmayan bir engel kullanıldığında perde üzerinde yalnızca tam gölge oluşur, yarı gölge oluşmaz (I yanlış). İki noktasal ışık kaynağı kullanıldığında iki kaynaktan da ışık alamayan yerlerde tam gölge, yalnızca tek kaynaktan ışık alan yerlerde yarı gölge oluşabilir (II doğru). Benzer şekilde küresel bir ışık kaynağının farklı noktalarından çıkan ışınlar da perde üzerinde hem tam gölge hem de yarı gölge oluşturabilir (III doğru). Bu nedenle II ve III doğru olabilir."
+  },
+  {
+    "id": "fiz_08_345_042",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Işığın düzgün ve dağınık yansıması ile ilgili,\n\nI. Birbirine paralel gelen ışınlar, pürüzsüz bir yüzeyde birbirine paralel olacak şekilde yansır.\nII. Üzerine gelen ışığı dağınık yansıtan yüzeyler, karşısına konulan cisimlerin net görüntüsünü oluşturmaz.\nIII. Düzgün yansımanın gerçekleştiği yüzeylerde, gelen ve yansıyan ışığın yüzeyin normali ile yaptıkları açılar birbirine eşittir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Işığın bir yüzeye çarpıp geri dönmesine yansıma denir. Düzgün yansıma (örneğin düzlem ayna gibi pürüzsüz yüzeylerde), birbirine paralel gelen ışınların yine birbirine paralel olarak yansımasıdır; bu sayede net görüntü oluşur (I doğru). Pürüzlü yüzeylerde gerçekleşen dağınık yansımada ise ışınlar farklı yönlere saçılır ve net bir görüntü oluşmaz (II doğru). Yansıma kanunlarına göre, gelen ışının yüzey normaliyle (yüzeye dik hayali çizgi) yaptığı gelme açısı, yansıyan ışının normalle yaptığı yansıma açısına her zaman eşittir (III doğru). Bu nedenle her üç yargı da doğrudur."
+  },
+  {
+    "id": "fiz_08_345_043",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Görme olayı ve görme olayında yansımanın rolü ile ilgili bazı öğrencilerin yaptıkları açıklamalar aşağıdaki gibidir.\n\nÖmür: Bir cismi görebilmemiz için o cisimden gözümüze ışık gelmesi gerekir.\nEce: Bir cisimden çıkan ışık, göze doğrudan doğruya geliyorsa cismin kendisini, bir yüzeyden yansıyarak geliyorsa o cismin görüntüsünü görürüz.\nGülay: Karanlık bir odada bir düzlem aynaya baktığımızda, görüntümüzü aynada göremeyiz.\n\nBuna göre, hangi öğrencilerin açıklamaları doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız Ömür",
+      "B) Ömür ve Ece",
+      "C) Ömür ve Gülay",
+      "D) Ece ve Gülay",
+      "E) Ömür, Ece ve Gülay"
+    ],
+    "cevap": "E) Ömür, Ece ve Gülay",
+    "aciklama": "Bir cismi görebilmemiz için cisimden çıkan ya da cismin üzerinden yansıyan ışığın gözümüze ulaşması şarttır; bu yüzden Ömür'ün açıklaması doğrudur. Işık bir cisimden doğrudan gözümüze gelirse cismin kendisini görürüz; ancak ayna gibi yansıtıcı bir yüzeyden yansıyıp gözümüze ulaşırsa o cismin görüntüsünü görürüz, bu yüzden Ece'nin açıklaması da doğrudur. Tamamen karanlık bir odada ortama ışık veren bir kaynak olmadığından vücudumuzdan aynaya çarpıp gözümüze ulaşacak ışık bulunmaz ve aynada kendi görüntümüzü göremeyiz; dolayısıyla Gülay'ın açıklaması da doğrudur."
+  },
+  {
+    "id": "fiz_08_345_044",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Düzlem aynaya gelen K, L ve M ışınları için aşağıdaki bilgiler veriliyor.\n\nI. K ışınının aynanın normali ile yaptığı açı, ayna yüzeyi ile yaptığı açının iki katıdır.\nII. L ışını, aynada yansıyıp kendi üzerinden geri dönmektedir.\nIII. M ışınının aynanın normali ile yaptığı açı 30° dir.\n\nBuna göre, K, L ve M ışınlarının aynada yansıma açıları α_K, α_L ve α_M arasındaki ilişki nedir?",
+    "gorsel": null,
+    "siklar": [
+      "A) α_L > α_M > α_K",
+      "B) α_K > α_M > α_L",
+      "C) α_K = α_M > α_L",
+      "D) α_L > α_K = α_M",
+      "E) α_K > α_L > α_M"
+    ],
+    "cevap": "B) α_K > α_M > α_L",
+    "aciklama": "Yansıma açısı, yansıyan ışının ayna yüzeyine dik olan normal çizgisiyle yaptığı açıdır ve daima gelme açısına (gelen ışının normalle yaptığı açıya) eşittir. Normal ile ayna yüzeyi arasındaki açı 90° olduğu için gelme açısı ile ayna yüzeyiyle yapılan açının toplamı 90° dir.\n\n• K ışını için: Normalle yaptığı açı α_K ise ayna yüzeyiyle yaptığı açı (90° - α_K) olur. Soruda α_K = 2 × (90° - α_K) verildiği için 3α_K = 180° ve α_K = 60° bulunur.\n• L ışını için: Kendi üzerinden geri döndüğüne göre aynaya dik (normal doğrultusunda) gelmiştir. Normalle yaptığı açı 0° olduğundan α_L = 0° dir.\n• M ışını için: Normalle yaptığı açı 30° verildiğinden yansıma açısı da α_M = 30° dir.\n\nBu değerler karşılaştırıldığında α_K (60°) > α_M (30°) > α_L (0°) elde edilir."
+  },
+  {
+    "id": "fiz_08_345_045",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "8. Dalgalar ve Optik",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Düzlem aynanın önüne yerleştirilen bir cismin aynada oluşan görüntüsü ile ilgili,\nI. Aynanın arkasında oluşur.\nII. Sanaldır.\nIII. Cisim ile eşit boydadır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Düzlem aynada bir cismin görüntüsü oluşurken cisimden çıkan ışınlar aynadan yansır ve yansıyan ışınların kendileri değil, aynanın arkasındaki uzantıları kesişir. Bu nedenle:\n1. Görüntü her zaman aynanın arkasında oluşur (I. yargı doğru).\n2. Işınların kendilerinin değil uzantılarının kesişmesiyle oluşan görüntülere sanal (zahiri) görüntü denir; düzlem aynada oluşan görüntü daima sanal ve cisme göre düzdür (II. yargı doğru).\n3. Düzlem aynada görüntünün boyu cismin boyuna, aynaya olan dik uzaklığı da cismin aynaya olan dik uzaklığına her zaman eşittir (III. yargı doğru).\nDolayısıyla tüm yargılar doğrudur. Doğru cevap E) I, II ve III seçeneğidir."
   }
 ]

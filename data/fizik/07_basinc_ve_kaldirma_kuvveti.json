@@ -440,5 +440,1671 @@
     ],
     "cevap": "D) Zemine göre sıvının potansiyel enerjisi azalır.",
     "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1) Kap ters çevrildiğinde dar yüzey alta gelir; aynı hacimdeki sıvı daha yükseğe çıkar (h artar) → sıvı basıncı artar (A doğru) ve sıvının kütle merkezi yerden yükseldiği için potansiyel enerjisi ARTAR (D yanlış!).\n2) Toplam ağırlık değişmediği için zemine uygulanan basınç kuvveti değişmez (E doğru), temas alanı küçüldüğü için zemine uygulanan basınç artar (B doğru).\n3) İlk durumda tabana etkiyen sıvı basınç kuvveti G_sıvı'dan büyükken ters çevrilince G_sıvı'dan küçük hale gelir; yani azalır (C doğru)."
+  },
+  {
+    "id": "fiz_07_bs_020",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "I. Araç lastiklerinin kalın yapılması\nII. Dağcıların karda rahat yürümesi için ayaklarına leken giymeleri\nIII. Futbolcu kramponlarının altına vida takılması\nYukarıda verilen durumların hangilerinde basıncın azaltılması hedeflenmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I, II ve III",
+      "B) II ve III",
+      "C) I ve III",
+      "D) I ve II",
+      "E) Yalnız II"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nKatılarda basınç, cismin ağırlığının (G) temas yüzey alanına (S) bölünmesiyle bulunur (P = G / S). Yani ağırlık sabitken temas yüzeyi büyürse basınç azalır, temas yüzeyi küçülürse basınç artar.\n• I. Araç lastiklerinin kalın (geniş) yapılması temas yüzey alanını artırır, böylece yola yapılan basıncı azaltır. (Doğru)\n• II. Dağcıların ayaklarına leken (kar ayakkabısı) giymesi karla temas eden yüzeyi büyütür, basıncı azaltarak kara batmayı önler. (Doğru)\n• III. Futbolcu kramponlarının altına vida takılması temas yüzey alanını küçültür, basıncı artırarak çime daha iyi tutunmayı sağlar. (Yanlış)\nBu nedenle I ve II'de basıncın azaltılması hedeflenmiştir. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_vis_001",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Türdeş X, Y, Z katı cisimleri şekildeki gibi olup taralı kısımları kesilerek alınıyor.\n\nBuna göre, hangi cisimlerin yere yaptığı basınç yarıya iner?",
+    "gorsel": "img/fiz_bs_p33_q3.jpg",
+    "siklar": [
+      "A) Yalnız X",
+      "B) X ve Y",
+      "C) X ve Z",
+      "D) Y ve Z",
+      "E) X, Y ve Z"
+    ],
+    "cevap": "C) X ve Z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nKatı basıncı P = G / S (Ağırlık / Taban Alanı) ile bulunur. Başlangıçta her cismin ağırlığına G, taban alanına S ve basıncına P = G / S diyelim:\n• X cismi: Yatay olarak tam ortadan kesilip üst yarısı atılıyor. Taban alanı S aynı kalırken ağırlık yarıya iner (G / 2). Yeni basınç (G / 2) / S = P / 2 olur (yarıya iner).\n• Y cismi: Düşey olarak tam ortadan kesilip sağ yarısı atılıyor. Hem ağırlık (G / 2) hem de taban alanı (S / 2) yarıya iner. Yeni basınç (G / 2) / (S / 2) = G / S = P olur (değişmez).\n• Z cismi: Köşegeni boyunca kesilip üstteki yarı parça atılıyor. Taban alanı S değişmezken ağırlık yarıya iner (G / 2). Yeni basınç (G / 2) / S = P / 2 olur (yarıya iner).\nBuna göre X ve Z cisimlerinin yere yaptığı basınç yarıya iner. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_vis_002",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Fizik öğretmeni katılarda basınç ve basınç kuvveti kavramını açıkladıktan sonra masada duran fizik kitabını I konumundan II konumuna getirerek öğrencilerine kitabın masaya yaptığı basınç ve basınç kuvvetinin nasıl değiştiğini sormuştur.\nBuna göre öğretmenin sorduğu sorunun cevabı nasıl olmalıdır?",
+    "gorsel": "img/fiz_bs_p33_q4.jpg",
+    "siklar": [
+      "A) Basınç: Artmıştır., Basınç Kuvveti: Değişmemiştir.",
+      "B) Basınç: Artmıştır., Basınç Kuvveti: Azalmıştır.",
+      "C) Basınç: Azalmıştır., Basınç Kuvveti: Değişmemiştir.",
+      "D) Basınç: Azalmıştır., Basınç Kuvveti: Artmıştır.",
+      "E) Basınç: Değişmemiştir., Basınç Kuvveti: Değişmemiştir."
+    ],
+    "cevap": "C) Basınç: Azalmıştır., Basınç Kuvveti: Değişmemiştir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nYatay yüzeydeki katı bir cismin zemine uyguladığı basınç kuvveti cismin ağırlığına eşittir (F = G).\n• Kitap kapalı durumdan (I) açık duruma (II) getirildiğinde kitabın kütlesi ve ağırlığı (G) değişmez. Bu nedenle masaya yapılan basınç kuvveti değişmemiştir.\n• Kitap açıldığında masaya temas eden yüzey alanı (S) artar. Katı basıncı P = G / S olduğundan, ağırlık sabit kalıp temas yüzeyi arttığı için basınç azalmıştır.\nDoğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_vis_003",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Cisimlerin yatay zemine yaptığı basınç ve basınç kuvvetinin değişimini inceleyen bir öğrenci aşağıdaki deney düzeneklerini kullanarak cisimleri farklı durumlarda yatay zemine yerleştiriyor.\n\nBuna göre, her bir şekilde verilen cisimlerin basınç ve basınç kuvvetleri karşılaştırıldığında,\nI. Şekil - I de basınçlar farklı basınç kuvvetleri aynıdır.\nII. Şekil - II de basınçlar ve basınç kuvvetleri farklıdır.\nIII. Şekil - III te basınçlar ve basınç kuvvetleri aynıdır.\nifadelerinden hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p34_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nYatay zemindeki katılarda basınç kuvveti ağırlığa (F = G), basınç ise P = G / S oranına eşittir.\n• Şekil - I: Şişe ters çevrildiğinde ağırlık değişmediği için basınç kuvveti aynıdır. Ancak şişenin ağız kısmı tabanından daha dar olduğu için temas yüzeyi küçülür ve basınç artar; yani basınçlar farklı, basınç kuvvetleri aynıdır. (I doğru)\n• Şekil - II: Bir tuğlanın üzerine özdeş ikinci tuğla konulunca toplam ağırlık 2 katına çıkar (2G), taban alanı S sabit kalır. Böylece hem basınç kuvveti (2G) hem de basınç (2G / S) artar; ikisi de farklıdır. (II doğru)\n• Şekil - III: Kum saati ters çevrildiğinde toplam ağırlık da alt taban alanı da özdeş olduğundan değişmez. Dolayısıyla basınç da basınç kuvveti de aynıdır. (III doğru)\nDoğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_vis_004",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Şekildeki düzgün türdeş içi dolu prizmanın zemine yaptığı basınç P'dir.\nPrizmanın taralı kısmı kesilip atılırsa kalan parçanın zemine yaptığı basınç kaç P olur?",
+    "gorsel": "img/fiz_bs_p34_q6.jpg",
+    "siklar": [
+      "A) 1/4",
+      "B) 1/2",
+      "C) 4/5",
+      "D) 2/3",
+      "E) 3/4"
+    ],
+    "cevap": "C) 4/5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nDüzgün ve türdeş dik prizmalarda zemine yapılan basınç, P = h · d · g formülüyle doğrudan yüksekliğe (h) bağlı olarak bulunabilir (aynı sonucu P = G / S oranı da verir).\n• Başlangıçta prizmanın toplam yüksekliği h + 4h = 5h olduğu için zemine yaptığı basınç 5h ile orantılıdır: P = 5h · d · g.\n• Üstteki h yüksekliğindeki taralı parça kesilip atıldığında kalan parçanın taban alanı değişmez, yüksekliği ise 4h olur.\n• Kalan parçanın basıncı P' = 4h · d · g olur. Oranladığımızda P' / P = 4h / 5h = 4/5 bulunur, yani kalan parçanın basıncı (4/5)P olur.\nDoğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_vis_005",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Prizma şeklinde yapılan K, L, M harfleri şekildeki gibi dururken oklar yönünde çevrilerek yan yatırılıyor.\nBuna göre hangi harflerin yere yaptıkları basınç ilk duruma göre artar?",
+    "gorsel": "img/fiz_bs_p34_q7.jpg",
+    "siklar": [
+      "A) Yalnız K",
+      "B) Yalnız L",
+      "C) K ve L",
+      "D) L ve M",
+      "E) K ve M"
+    ],
+    "cevap": "C) K ve L",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nHarfler oklar yönünde (saat yönünde) yan yatırıldığında ağırlıkları (G) değişmez. Katı basıncı P = G / S olduğundan, yere değen temas yüzey alanı (S) azalırsa basınç artar.\n• K harfi: İlk durumda sol kalın dikey gövdenin tabanı ve sağ alt bacağın ucu yere değmektedir. Sağa yatırıldığında sadece sağdaki iki açık kolun ince uçları yere değer. Temas yüzeyi azaldığı için basınç artar.\n• L harfi: İlk durumda geniş alt tabanı tamamen yere oturur. Sağa yatırıldığında ise sadece üst dikey kolun ucu ile alt yatay kolun sağ ucu yere değer. Temas yüzeyi azaldığı için basınç artar.\n• M harfi: İlk durumda sadece alttaki iki ince bacağın uçları yere değer. Sağa yatırıldığında sağdaki uzun düz kenarın tamamı yere oturur. Temas yüzeyi büyüdüğü için basınç azalır.\nBuna göre K ve L harflerinin basıncı artar. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_vis_006",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Şişirilmiş bir çocuk balonu Şekil - I de bir çiviye bastırılınca patlıyor. Aynı balon Şekil - II de çok sayıdaki aynı seviyede özdeş çivilere bastırılınca patlamıyor.\nBuna göre balonun ikinci durumda patlamamasının nedeni;\nI. Çivi sayısı arttıkça basıncın azalması\nII. Çivi sayısı arttıkça temas yüzeyinin artması\nIII. Balondaki gazın basıncının artması\nifadelerinden hangileri olabilir?",
+    "gorsel": "img/fiz_bs_p34_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nHer iki durumda da balona yukarıdan aynı F kuvvetiyle bastırılmaktadır. Basınç P = F / S formülü ile bulunur.\n• Şekil - I'de tüm kuvvet tek bir çivi ucuna (çok küçük bir temas yüzeyine) bindiği için oluşan basınç çok büyüktür ve balon patlar.\n• Şekil - II'de ise çivi sayısı çok fazla olduğu için kuvvetin dağıldığı toplam temas yüzeyi artar (II doğru).\n• Temas yüzeyi arttığı için çivilerin balona uyguladığı basınç azalır ve balon patlamaz (I doğru).\n• Balonun içindeki gaz basıncının artması patlamama nedeni değildir (III yanlış).\nDoğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_vis_007",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Aynı maddelerden yapılmış içleri dolu silindir şeklindeki cisimlerin ağırlıkları arasında G₃ > G₂ > G₁ ilişkisi vardır.\nCisimlerin yere yaptığı basınçlar sırası ile P₁, P₂ ve P₃ arasındaki ilişki aşağıdakilerden hangisidir?",
+    "gorsel": "img/fiz_bs_p35_q2.jpg",
+    "siklar": [
+      "A) P₁ > P₂ > P₃",
+      "B) P₃ > P₂ > P₁",
+      "C) P₃ > P₂ = P₁",
+      "D) P₂ > P₁ > P₃",
+      "E) P₁ = P₂ = P₃"
+    ],
+    "cevap": "C) P₃ > P₂ = P₁",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Düzgün kesitli (tabanından tavanına kadar kesit alanı değişmeyen) katı cisimlerin yatay zemine uyguladığı basınç P = h · d · g formülüyle de hesaplanabilir. Burada h cismin yüksekliği, d özkütlesi, g ise yer çekimi ivmesidir.\n1. Cisimler aynı maddeden yapıldığı için özkütleleri eşittir (d₁ = d₂ = d₃ = d). Yer çekimi ivmesi g de aynıdır.\n2. Dolayısıyla basınçları sadece yüksekliklerine (h) bağlıdır.\n3. Şekle baktığımızda 1 ve 2 numaralı silindirlerin yüksekliklerinin eşit olduğu, 3 numaralı silindirin yüksekliğinin ise onlardan büyük olduğu görülür (h₃ > h₂ = h₁).\nBu durumda basınçlar arasındaki ilişki P₃ > P₂ = P₁ olur. Doğru cevap C) P₃ > P₂ = P₁'dir."
+  },
+  {
+    "id": "fiz_07_bs_vis_008",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Yatay düzlemdeki türdeş ve küp şeklindeki bir cisme ait basınç-zaman grafiği şekildeki gibidir.\n\n0-t aralığında cisme etkiyen net kuvvet sıfır olduğuna göre;\nI. 0-t zaman aralığında basınç kuvveti sabittir.\nII. t-2t zaman aralığında cisme ağırlığı ile aynı yönlü, değeri zamanla artan kuvvet uygulanmıştır.\nIII. 2t-3t zaman aralığında cisme ağırlık vektörü ile zıt yönlü sabit kuvvet uygulanmaktadır.\n\nyargılarından hangileri doğru olabilir?",
+    "gorsel": "img/fiz_bs_p35_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Küp şeklindeki cismin yatay düzleme değen taban alanı (S) sabittir. Katılarda basınç P = F_basınç / S olduğundan, basınç kuvveti F_basınç = P · S olur. S sabit olduğu için basınç kuvveti doğrudan basınçla doğru orantılıdır.\n• I. 0-t aralığında grafikte basınç sabit (2 birim) görünmektedir. S de sabit olduğundan basınç kuvveti (P · S) sabittir. (I doğru)\n• II. t-2t aralığında basınç 2 birimden 3 birime doğru düzgün artmaktadır. Cismin ağırlığı değişmediğine göre, cisme ağırlığı ile aynı yönlü (aşağı doğru) ve değeri zamanla artan bir kuvvet uygulanırsa yüzeye etkiyen dik kuvvet ve basınç artar. (II doğru olabilir)\n• III. 2t-3t aralığında basınç 1 birime düşüp sabit kalmıştır. 0-t aralığında net kuvvet sıfır iken basınç 2 birim olduğundan, bu aralıkta cisme ağırlığına zıt yönlü (yukarı doğru) ve ağırlığından küçük sabit bir kuvvet uygulanırsa yere etkiyen dik kuvvet azalır ve sabit kalır. (III doğru olabilir)\nBuna göre I, II ve III yargılarının hepsi doğru olabilir. Doğru cevap E) I, II ve III'tür."
+  },
+  {
+    "id": "fiz_07_bs_vis_009",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Kesitleri Şekil-I ve Şekil-II'deki gibi olan X, Y ve Z katı cisimleriyle kurulmuş sistemlerin zemine uyguladıkları basınçlar eşittir.\n\nCisimlerin ağırlıkları G_X, G_Y ve G_Z olduğuna göre;\nI. G_X > G_Y dir.\nII. G_Z > G_Y dir.\nIII. G_Z > G_X tir.\n\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": "img/fiz_bs_p35_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Katı basıncı P = Toplam Ağırlık / Taban Alanı formülüyle bulunur.\n1. Şekil-I'de zemine değen yüzey X'in dar tabanıdır (alanına S₁ diyelim). Toplam ağırlık G_X + G_Y olduğundan basınç P₁ = (G_X + G_Y) / S₁ olur.\n2. Şekil-II'de zemine değen yüzey Z'nin geniş tabanıdır (alanına S₂ diyelim). Şekilden Z'nin taban alanının X'in dar taban alanından büyük olduğu açıkça görülür (S₂ > S₁). Toplam ağırlık G_X + G_Z olduğundan basınç P₂ = (G_X + G_Z) / S₂ olur.\n3. Soruda basınçların eşit olduğu verilmiştir (P₁ = P₂):\n(G_X + G_Y) / S₁ = (G_X + G_Z) / S₂\n4. Paydadaki S₂ > S₁ olduğu için eşitliğin sağlanması adına paydaki toplam ağırlıkların da aynı yönde büyük olması gerekir:\nG_X + G_Z > G_X + G_Y\nHer iki taraftan G_X çıkarıldığında G_Z > G_Y kesinlikle bulunur (II kesin doğru).\nG_X ile G_Y veya G_Z arasındaki oran bilinmediğinden I ve III hakkında kesin yorum yapılamaz. Doğru cevap B) Yalnız II'dir."
+  },
+  {
+    "id": "fiz_07_bs_vis_010",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Şekildeki X prizmasının boyutları 6a × 3a × 2a, Y prizmasının boyutları 4a × 2a × a'dır.\nAynı maddeden yapılan bu prizmalar değişik şekillerde üst üste konulunca yere uygulanan en büyük basınç P₁, en küçük basınç P₂ oluyor.\n\nBuna göre, P₁ / P₂ oranı kaçtır?",
+    "gorsel": "img/fiz_bs_p36_q5.jpg",
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 6",
+      "D) 9",
+      "E) 18"
+    ],
+    "cevap": "D) 9",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Prizmalar üst üste konulduğunda yere etki eden toplam ağırlık (G_toplam = G_X + G_Y) her durumda sabittir. Katı basıncı P = G_toplam / S olduğundan:\n• En büyük basınç (P₁), yere değen yüzey alanının en küçük (S_min) olduğu durumda oluşur.\n• En küçük basınç (P₂), yere değen yüzey alanının en büyük (S_max) olduğu durumda oluşur.\nPrizmaların yüzey alanlarını hesaplayalım:\n• X prizması (6a × 3a × 2a): Yüzey alanları 18a², 12a² ve 6a² olur. En büyük yüzeyi S_max = 18a²'dir.\n• Y prizması (4a × 2a × a): Yüzey alanları 8a², 4a² ve 2a² olur. En küçük yüzeyi S_min = 2a²'dir.\nY prizması en küçük yüzeyi (2a²) üzerine zemine konulup X üzerine konulursa en büyük basınç P₁ = G_toplam / 2a² elde edilir.\nX prizması en büyük yüzeyi (18a²) üzerine zemine konulup Y üzerine konulursa en küçük basınç P₂ = G_toplam / 18a² elde edilir.\nOranlarsak: P₁ / P₂ = (G_toplam / 2a²) / (G_toplam / 18a²) = 18a² / 2a² = 9 bulunur. Doğru cevap D) 9'dur."
+  },
+  {
+    "id": "fiz_07_bs_vis_011",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Özdeş birbirine yapıştırılmış 6 küp şekildeki zemin üzerinde iken cismin yatay zemine yaptığı basınç P'dir.\n\nBuna göre, P basıncı,\nI. S kesilip çıkartılırsa artar.\nII. L kesilip çıkartılırsa azalır.\nIII. K ve N çıkartılırsa değişmez.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p36_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Özdeş küplerin her birinin ağırlığına G, bir yüzeyinin alanına A diyelim.\nBaşlangıçta toplam 6 küp (ağırlık 6G) ve zemine değen 3 küp (taban alanı 3A) vardır. Başlangıç basıncı P = 6G / 3A = 2 · (G / A) olur.\n• I. S kesilip çıkartılırsa: Kalan küp sayısı 5 (ağırlık 5G), zemine değen küp sayısı 2 (N ve T, alan 2A) olur. Yeni basınç 5G / 2A = 2,5 · (G / A) olur ve artar. (I doğru)\n• II. L kesilip çıkartılırsa: Kalan küp sayısı 5 (ağırlık 5G), zemine değen küp sayısı hâlâ 3 (alan 3A) olur. Yeni basınç 5G / 3A ≈ 1,67 · (G / A) olur ve azalır. (II doğru)\n• III. K ve N çıkartılırsa: Kalan küp sayısı 4 (ağırlık 4G), zemine değen küp sayısı 2 (S ve T, alan 2A) olur. Yeni basınç 4G / 2A = 2 · (G / A) = P olur, yani değişmez. (III doğru)\nSonuç olarak I, II ve III ifadelerinin tamamı doğrudur. Doğru cevap E) I, II ve III'tür."
+  },
+  {
+    "id": "fiz_07_bs_021",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Bir fizik dersinde katı basıncı konusu işlenmektedir. Öğretmen öğrencilerine günlük hayattan basıncın arttırılması ile ilgili örnekler vermesini ister.\nBuna göre,\nYakup: Toprağı işlerken pulluk kullanılması\nSümeyye: Sırtlan gibi yırtıcı hayvanların dişlerinin keskin ve sivri olması\nTalha: Kayakçıların kar üzerinde kolay ve hızlı hareket edebilmeleri için kayak takımları kullanması\nEmre: Ekmeği kesebilmek için bıçakların bileylenmesi\nKezban: Çivinin duvara giren kısmının sivri olması\n\nörneklerinden hangi öğrenci yanlış yorum yapmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yakup",
+      "B) Sümeyye",
+      "C) Talha",
+      "D) Emre",
+      "E) Kezban"
+    ],
+    "cevap": "C) Talha",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Katı basıncı P = F / S bağıntısıyla bulunur; temas yüzey alanı (S) küçüldüğünde basınç artar, yüzey alanı büyüdüğünde basınç azalır. Öğretmen basıncın ARTIRILMASI ile ilgili örnek istemiştir:\n• Yakup (pulluk), Sümeyye (keskin ve sivri dişler), Emre (bıçakların bilenmesi) ve Kezban (çivinin sivri ucu) örneklerinin tamamında temas yüzeyi küçültülerek basınç artırılmıştır.\n• Talha'nın verdiği kayak takımları örneğinde ise geniş kayaklar sayesinde karla temas eden yüzey alanı büyütülür; böylece basınç AZALTILARAK kara batma önlenir.\nDolayısıyla yanlış yorum yapan öğrenci Talha'dır. Doğru cevap C) Talha'dır."
+  },
+  {
+    "id": "fiz_07_bs_vis_012",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Dikdörtgen prizma şeklindeki X cismi Şekil I'deki gibi geniş yüzeyi üzerine kuma bırakılınca h, üzerine bir ağırlık bırakılınca Şekil II'deki gibi 3h kadar kuma giriyor.\n\nBuna göre, üzerine konulan ağırlık cismin ağırlığının kaç katıdır?",
+    "gorsel": "img/fiz_bs_p36_q8.jpg",
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Cisimlerin kuma batma miktarı, kuma uyguladıkları katı basıncı ile doğru orantılıdır. X cisminin ağırlığına G_X, üzerine konulan ağırlığa G_a, X'in kuma değen geniş yüzey alanına S diyelim.\n1. Şekil-I'de kuma sadece X etki eder ve batma miktarı h'dir:\nP₁ = G_X / S (h kadar batma)\n2. Şekil-II'de X'in taban alanı S değişmeden üzerine G_a ağırlığı konulmuştur ve batma miktarı 3h olmuştur. Batma miktarı 3 katına çıktığına göre basınç da 3 katına çıkmıştır (P₂ = 3 · P₁):\n(G_X + G_a) / S = 3 · (G_X / S)\n3. Paydadaki S'ler sadeleşirse:\nG_X + G_a = 3 · G_X\nG_a = 2 · G_X\nYani üzerine konulan ağırlık, cismin ağırlığının 2 katıdır. Doğru cevap B) 2'dir."
+  },
+  {
+    "id": "fiz_07_bs_vis_013",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Ağırlığı G ve boyutları a, b, c olan türdeş bir kutu yatay düzleme Şekil-I ve Şekil-II'deki gibi konulduğunda yere uygulanan basınçlar P₁ ve P₂, basınç kuvvetleri F₁ ve F₂, zeminin tepki kuvvetleri ise N₁ ve N₂ oluyor.\n\nKutunun boyutları a > b > c olduğuna göre,\nI. P₁ < P₂\nII. F₁ = N₁ = G\nIII. F₂ = N₂ = G\nifadelerinden hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p39_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Yatay düzlemde duran bir katı cismin zemine uyguladığı basınç kuvveti (F) ve zeminin cisme uyguladığı tepki kuvveti (N), her zaman cismin ağırlığına (G) eşittir. Bu nedenle her iki durumda da F₁ = N₁ = G (II doğru) ve F₂ = N₂ = G (III doğru) olur.\n2. Katı basıncı P = G / S formülüyle bulunur. Şekil-I'de taban alanı S₁ = b · c, Şekil-II'de taban alanı S₂ = a · b'dir.\n3. a > b > c olduğu için a > c olur; dolayısıyla S₂ = a · b > b · c = S₁'dir.\n4. Ağırlık (G) sabitken taban alanı büyüdükçe basınç küçülür. S₁ < S₂ olduğundan P₁ > P₂ olur. I. yargıda P₁ < P₂ denildiği için I yanlıştır.\nDoğru cevap D) II ve III'tür."
+  },
+  {
+    "id": "fiz_07_bs_vis_014",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Özdeş ve türdeş 15 çubuğun kullanıldığı denge oyununda çubuklar şekildeki gibi dengededir.\nYapışık olmayan çubuklardan K ya da L sistemden çekilip çıkartılıyor.\nParçalar çıkarılınca sistemin zemine uyguladığı basınç nasıl değişir? (K çıkartılırsa / L çıkartılırsa)",
+    "gorsel": "img/fiz_bs_p39_q2.jpg",
+    "siklar": [
+      "A) K çıkartılırsa: Artar, L çıkartılırsa: Azalır",
+      "B) K çıkartılırsa: Artar, L çıkartılırsa: Değişmez",
+      "C) K çıkartılırsa: Artar, L çıkartılırsa: Artar",
+      "D) K çıkartılırsa: Azalır, L çıkartılırsa: Artar",
+      "E) K çıkartılırsa: Azalır, L çıkartılırsa: Azalır"
+    ],
+    "cevap": "A) K çıkartılırsa: Artar, L çıkartılırsa: Azalır",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Her bir özdeş çubuğun ağırlığına G, zeminle temas eden bir çubuğun taban alanına S diyelim.\n2. Başlangıçta sistemde 15 çubuk vardır ve en alt katta 3 çubuk zemine temas etmektedir. İlk basınç: P_ilk = 15G / (3S) = 5G / S olur.\n3. K çubuğu en alt katta zemine temas eden 3 çubuktan biridir. K çıkartıldığında toplam ağırlık 14G'ye, zemine temas eden alan ise 2S'ye düşer. Yeni basınç: P_K = 14G / (2S) = 7G / S olur. 7G / S > 5G / S olduğundan basınç Artar.\n4. L çubuğu üst katlarda olduğu için zemine temas alanını değiştirmez (alan 3S kalır), ancak toplam ağırlık 14G'ye düşer. Yeni basınç: P_L = 14G / (3S) ≈ 4,67G / S olur. 4,67G / S < 5G / S olduğundan basınç Azalır.\nDoğru cevap A) K çıkartılırsa: Artar, L çıkartılırsa: Azalır'dır."
+  },
+  {
+    "id": "fiz_07_bs_vis_015",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Özkütleleri farklı içleri dolu K, L ve M katı silindirleri yatay zemin üzerine şekildeki gibi yerleştirilmiştir.\n\nBuna göre,\nI. K cismi M'nin üzerine konulduğunda, M'nin yatay zemine yaptığı basınç iki katına çıkar.\nII. K ve M'nin yatay zemine uyguladığı basınç kuvvetleri eşittir.\nIII. L'nin yatay zemine uyguladığı basınç K'den küçük M'den büyüktür.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p39_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Silindirlerin taban alanlarını hesaplayalım: S_K = π · r² = S dersek, S_L = π · (2r)² = 4S ve S_M = π · (2r)² = 4S olur.\n2. Yükseklikleri eşit (h) düzgün katıların ağırlıkları G = d · V · g = d · S · h · g ile bulunur:\n   - G_K = 2d · S · h · g\n   - G_L = d · 4S · h · g = 4 · d · S · h · g\n   - G_M = (d/2) · 4S · h · g = 2 · d · S · h · g\n   Buradan G_K = G_M olduğu görülür. Yatay zeminde basınç kuvveti ağırlığa eşit olduğundan K ve M'nin basınç kuvvetleri eşittir (II doğru).\n3. Düzgün katıların basıncı P = h · d · g ile bulunur:\n   - P_K = h · (2d) · g = 2hdg\n   - P_L = h · d · g = hdg\n   - P_M = h · (d/2) · g = 0,5hdg\n   Görüldüğü gibi P_M < P_L < P_K'dir; yani L'nin basıncı K'den küçük, M'den büyüktür (III doğru).\n4. K cismi M'nin üzerine konulduğunda M'nin taban alanı (4S) değişmez, ancak toplam ağırlık G_M + G_K = 2G_M olur. Ağırlık iki katına çıktığı için M'nin zemine yaptığı basınç da iki katına çıkar (I doğru).\nDoğru cevap E) I, II ve III'tür."
+  },
+  {
+    "id": "fiz_07_bs_vis_016",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Prizma biçimindeki K cismi ile kesik koni biçimindeki L cismi şekildeki gibi üç farklı durumda yatay zemin üzerinde durmaktadır.\n\nBuna göre,\nI. X, Y durumlarında L cisminin tabanına etki eden basınçlar eşittir.\nII. X, Y, Z durumlarında yatay zemine uygulanan basınçlar eşittir.\nIII. X, Y, Z durumlarında yatay zemine uygulanan basınç kuvvetleri eşittir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p39_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Şekiller incelendiğinde K prizmasının taban alanı ile L kesik konisinin dar taban alanının eşit (S) olduğu görülür.\n2. Yatay zemine uygulanan basınç kuvveti her üç durumda da toplam ağırlığa (G_K + G_L) eşit olduğundan X, Y ve Z durumlarında zemine uygulanan basınç kuvvetleri eşittir (III doğru).\n3. Üç durumda da zemine temas eden yüzey alanı aynıdır (X ve Y'de K'nin tabanı, Z'de L'nin dar tabanı; hepsi S alanına sahip). Toplam ağırlık ve taban alanı aynı olduğu için yatay zemine uygulanan basınçlar eşittir (II doğru).\n4. X durumunda L cismi geniş tabanı üzerine K'nin üstüne konulduğunda K'nin kenarlarından taşar; dolayısıyla K ile L arasındaki temas alanı yine K'nin üst yüzeyi (S) kadar olur. Y durumunda da L'nin dar tabanı (S) K'nin üst yüzeyine oturur. Her iki durumda da K üzerine etki eden ağırlık G_L ve temas alanı S olduğundan L'nin temas yüzeyine yaptığı basınçlar eşittir (I doğru).\nDoğru cevap E) I, II ve III'tür."
+  },
+  {
+    "id": "fiz_07_bs_vis_017",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Özdeş ve türdeş küplerden yapılmış K (2 küp), L (6 küp) şekildeki gibi yatay zemine bırakılıyor. K'nin zemine yaptığı basınç P'dir.\n\nCisimleri üst üste ya da yan yana yerleştirerek yatay zeminde en fazla kaç P'lik basınç elde edilebilir?",
+    "gorsel": "img/fiz_bs_p40_q5.jpg",
+    "siklar": [
+      "A) 4",
+      "B) 6",
+      "C) 8",
+      "D) 9",
+      "E) 12"
+    ],
+    "cevap": "C) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Özdeş küplerin her birinin ağırlığına G, bir yüzey alanına S diyelim.\n2. K cismi 2 küpten oluştuğu için ağırlığı 2G, zemine temas alanı 2S'dir. K'nin zemine yaptığı basınç P = 2G / (2S) = G / S olur.\n3. K (2 küp) ve L (6 küp) birlikte kullanıldığında toplam ağırlık 2G + 6G = 8G olur.\n4. En büyük basıncı elde etmek için toplam ağırlığı (8G) mümkün olan en küçük taban alanına oturtmalıyız. En küçük taban alanı 1 küp yüzeyidir (S).\n5. K cismi dikey olarak (1 küp yüzeyi zemine gelecek şekilde, taban alanı S) yerleştirilip L cismi K'nin üzerine konulursa, zemine uygulanan basınç P_maks = 8G / S = 8P bulunur.\nDoğru cevap C) 8'dir."
+  },
+  {
+    "id": "fiz_07_bs_vis_018",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Çiftçilikle uğraşan Veli; şekilde görüldüğü gibi yüklerini, traktörün arkasına bağladığı iki römork ile çamurlu yatay bir zemindeki bir bölgenin karşısına geçirmek istemektedir.\n\nFakat yüklü römorkların çamura saplanmasından endişe duyduğu için römorkların tekerlekleri ile yatay zemin arasındaki basıncı azaltmak istemektedir.\n\nBuna göre Veli, yükleri;\nI. römorkların yedek tekerleklerini de kullanarak şekildeki gibi karşıya geçirme,\nII. her bir römorkun yükünü yarıya indirip şekildeki gibi iki seferde karşıya geçirme,\nIII. römorkları traktöre ayrı ayrı bağlayıp sırayla şekildeki gibi karşıya geçirme\neylemlerinden hangilerini yaparsa römorkların tekerlekleri ile zemin arasındaki basınç, ilk duruma göre azalır?",
+    "gorsel": "img/fiz_bs_p40_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Römorkların tekerlekleri ile zemin arasındaki katı basıncı P = G / S bağıntısıyla bulunur; burada G römorkun tekerleklere binen toplam ağırlığı, S ise tekerleklerin zeminle temas alanıdır.\n2. I. eylemde her römorkun yükü değişmezken yedek tekerlekler de yere indirildiği için temas alanı (S) artar. Ağırlık sabitken alan arttığından basınç azalır (I doğru).\n3. II. eylemde tekerlek sayısı (S) aynı kalırken her bir römorktaki yük yarıya indirildiği için ağırlık (G) azalır. Alan sabitken ağırlık azaldığından basınç azalır (II doğru).\n4. III. eylemde traktör tek bir römork çekmektedir; ancak çekilen römorkun üzerindeki yük (6 parça) ve yere değen tekerlek sayısı (2) ilk durumdakiyle aynıdır. Bu nedenle tekerlekler ile zemin arasındaki basınç değişmez (III yanlış).\nDoğru cevap D) I ve II'dir."
+  },
+  {
+    "id": "fiz_07_bs_vis_019",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Yükseklikleri eşit olan düzgün altıgen prizma, dikdörtgen prizma ve silindir şeklindeki K, L, M cisimlerinin yatay zemin üzerindeki denge durumları şekildeki gibidir.\n\nBuna göre,\nI. Cisimler aynı maddeden yapılmış ise K'nin zemine yaptığı basınç en büyüktür.\nII. Cisimlerin tabana yaptığı basınçlar eşit ise K cisminin özkütlesi L ve M'den küçüktür.\nIII. Cisimlerin tabana yaptığı basınçlar eşit ise taban alanları bilinmeden basınç kuvveti hakkında yorum yapılamaz.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p40_q7.jpg",
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) II ve III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. L (dikdörtgen prizma) ve M (silindir) tabandan yukarı doğru düzgün yükselen katılardır. Bu nedenle zemine yaptıkları basınçlar P_L = h · d_L · g ve P_M = h · d_M · g olur.\n2. K (yan yatmış düzgün altıgen prizma) ise tabanından yukarı doğru önce genişleyip sonra daralsa da altıgenin tüm yan bölgeleri alt taban kenarının dikey izdüşümünün dışına taşar (düzenli altıgen prizmanın hacmi, aynı taban ve yükseklikteki dik prizmanın 1,5 katıdır). Bu nedenle K'nin basıncı P_K > h · d_K · g (hatta P_K = 1,5 · h · d_K · g) olur.\n3. I. yargı: Cisimler aynı maddeden yapılmışsa (d_K = d_L = d_M = d) ve yükseklikleri (h) eşitse, P_L = P_M = hdg ve P_K > hdg olacağından K'nin basıncı en büyüktür (I doğru).\n4. II. yargı: Basınçlar eşitse (P_K = P_L = P_M = P), L ve M için d_L = d_M = P / (hg) olurken K için 1,5 · h · d_K · g = P olduğundan d_K < d_L = d_M bulunur (II doğru).\n5. III. yargı: Basınç kuvveti F = P · S ile bulunur. Basınçlar eşit olsa bile taban alanları (S_K, S_L, S_M) verilmediği için basınç kuvvetleri hakkında yorum yapılamaz (III doğru).\nDoğru cevap E) I, II ve III'tür."
+  },
+  {
+    "id": "fiz_07_bs_vis_020",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Aynı maddeden yapılmış içleri dolu K, L ve M cisimlerinin yükseklikleri h_K = h_L < h_M'dir.\n\nCisimlerin yere yaptığı basınçlar P_K, P_L ve P_M için,\nI. P_K = P_L\nII. P_K < P_L\nIII. P_L < P_M\nIV. P_K < P_M\nyukarıdakilerden hangileri kesinlikle doğrudur?",
+    "gorsel": "img/fiz_bs_p40_q8.jpg",
+    "siklar": [
+      "A) I ve III",
+      "B) I ve IV",
+      "C) II ve IV",
+      "D) II ve III",
+      "E) II, III ve IV"
+    ],
+    "cevap": "C) II ve IV",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Cisimler aynı maddeden yapıldığı için özkütleleri (d) eşittir.\n2. K tabandan yukarı doğru düzgün yükselen bir cisim olduğundan yere yaptığı basınç P_K = h_K · d · g'dir.\n3. L ve M cisimleri ise tabandan yukarı doğru genişleyen cisimlerdir; yani taban alanlarına göre daha fazla ağırlık taşırlar. Bu nedenle P_L > h_L · d · g ve P_M > h_M · d · g olur.\n4. h_K = h_L olduğundan P_L > h_K · d · g = P_K, yani P_K < P_L kesinlikle doğrudur (II doğru, I yanlış).\n5. h_M > h_K olduğundan P_M > h_M · d · g > h_K · d · g = P_K, yani P_K < P_M kesinlikle doğrudur (IV doğru).\n6. L ve M'nin ikisi de yukarı doğru genişleyen cisimlerdir ancak genişleme açıları (üst taban / alt taban oranları) bilinmediğinden yükseklikleri farklı olsa bile P_L ile P_M kesin olarak karşılaştırılamaz (III kesin değildir).\nDoğru cevap C) II ve IV'tür."
+  },
+  {
+    "id": "fiz_07_bs_vis_021",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Engebeli bir yerleşim bölgesinde A, B ve C evleri ile su deposu şekildeki konumdadır.\nBuna göre,\nI. A evinde su kullanılabilmesi için ek bir pompaya ihtiyaç vardır.\nII. B evinde su kullanılabilmesi için ek bir pompaya ihtiyaç yoktur.\nIII. Herhangi bir pompa kullanılmadığında B evindeki musluklardan suyun akış hızı C evindekinden daha büyüktür.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p43_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Bileşik kaplar ilkesine göre su, açık yüzey seviyesinden daha aşağıdaki noktalara kendi basıncıyla (pompasız) ulaşabilir; ancak daha yukarıdaki noktalara çıkamaz.\n2. Şekilde A evi su deposundaki su seviyesinden daha yüksekte olduğu için suya ek bir pompa ile basınç uygulanmalıdır (I doğru).\n3. B evi su deposundaki su seviyesinin altında kaldığından ek bir pompaya ihtiyaç olmadan su B evine ulaşır (II doğru).\n4. Sıvı basıncı P = h · d · g formülüyle bulunur (h: su yüzeyine olan dik derinlik). B evi su yüzeyine göre C evinden daha derinde olduğu için B'deki su basıncı ve musluktan suyun akış hızı C'dekinden büyüktür (III doğru).\nDoğru cevap: E) I, II ve III"
+  },
+  {
+    "id": "fiz_07_bs_vis_022",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Taban alanları farklı olan üç kaba eşit ağırlıkta sıvı dolduruluyor.\nBuna göre,\nI. X kabının tabanındaki sıvı basıncı G/A₁ kadardır.\nII. Y kabının tabanındaki sıvı basıncı G/A₂'den büyüktür.\nIII. Z kabının tabanındaki sıvı basıncı G/A₃'ten küçüktür.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": "img/fiz_bs_p43_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Sıvı basınç kuvveti F = P · A olduğundan tabandaki sıvı basıncı P = F / A şeklinde yazılabilir.\n2. Düzgün (dik silindirik/prizmatik) kaplarda tabana etki eden sıvı basınç kuvveti sıvının ağırlığına eşittir (F = G). X kabı düzgün olduğu için P₁ = G/A₁ olur (I kesinlikle doğrudur).\n3. Yukarı doğru genişleyen Y kabında yan duvarlar sıvıyı yukarı doğru desteklediği için tabandaki basınç kuvveti ağırlıktan küçüktür (F₂ < G). Bu nedenle P₂ = F₂/A₂ < G/A₂ olur (II yanlıştır).\n4. Yukarı doğru daralan Z kabında yan duvarlar sıvıya aşağı yönde tepki kuvveti uyguladığı için tabandaki basınç kuvveti ağırlıktan büyüktür (F₃ > G). Bu nedenle P₃ = F₃/A₃ > G/A₃ olur (III yanlıştır).\nDoğru cevap: A) Yalnız I"
+  },
+  {
+    "id": "fiz_07_bs_vis_023",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Düşey kesitleri şekildeki gibi olan bölmeli kaplarda musluklar kapalıdır.\nÖzdeş musluklar açılarak su seviyeleri eşitlendiğinde,\nI. X, Y bölmelerinin tabanlarındaki su basınçları eşittir.\nII. Z bölmesinin tabanındaki su basıncı K'ninkinden büyüktür.\nIII. Y, Z bölmelerinin kap tabanındaki su basınç kuvvetleri eşittir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p43_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Musluklar açıldığında bileşik kaplardaki su seviyeleri eşitlenir. Son yükseklik = Toplam su hacmi / Toplam taban alanı formülüyle bulunur:\n   - Z kabı: Başlangıç hacmi S·h, toplam taban 2S → h_Z = (S·h) / (2S) = ½h\n   - K kabı: Başlangıç hacmi S·h, toplam taban 3S → h_K = (S·h) / (3S) = (1/3)h\n   - X kabı (alt sol): Sol ve sağ bölmelerde S·h + S·h = 2S·h su var, toplam taban 3S → h_X = (2S·h) / (3S) = (2/3)h\n   - Y kabı (alt sağ): Solda 2S·h su var, toplam taban 3S → h_Y = (2S·h) / (3S) = (2/3)h\n2. Sıvı basıncı P = h · d · g olduğundan h_X = h_Y = (2/3)h olduğu için X ve Y bölmelerinin tabanlarındaki su basınçları eşittir (I doğru).\n3. h_Z = ½h > (1/3)h = h_K olduğu için Z bölmesinin tabanındaki su basıncı K'ninkinden büyüktür (II doğru).\n4. Basınç kuvveti F = P · S = h · d · g · S'dir. Y ve Z bölmelerinin taban alanları S ile aynı olmasına rağmen yükseklikleri farklıdır (h_Y ≠ h_Z), bu nedenle basınç kuvvetleri eşit değildir (III yanlış).\nDoğru cevap: C) I ve II"
+  },
+  {
+    "id": "fiz_07_bs_vis_024",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Taban alanları farklı olan silindirik kaplara eşit ağırlıkta sıvı konuluyor.\nBu durumda,\nI. Kapların tabanlarındaki sıvı basınçları farklıdır.\nII. Kapların tabanlarındaki sıvı basınç kuvvetleri eşittir.\nIII. Kaplara eşit hacimde aynı cins sıvı eklenirse basınçlar aynı miktar artar.\nyargılarından hangileri doğru olur?",
+    "gorsel": "img/fiz_bs_p44_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Silindirik (düzgün) kaplarda tabana etki eden sıvı basınç kuvveti içindeki sıvının ağırlığına eşittir (F = G). Kaplara eşit ağırlıkta sıvı konulduğu için tüm kapların tabanlarındaki sıvı basınç kuvvetleri eşittir (II doğru).\n2. Sıvı basıncı P = F / A = G / A'dır. Kapların taban alanları (A₁, A₂, A₃) farklı olduğundan tabanlardaki sıvı basınçları farklıdır (I doğru).\n3. Kaplara eşit hacimde (V) aynı cins sıvı (özkütlesi d) eklenirse, her kapta sıvı yüksekliği Δh = V / A kadar artar. Taban alanları farklı olduğu için yükseklik artışları (Δh) ve dolayısıyla basınç artışları (ΔP = Δh · d · g) aynı olmaz (III yanlış).\nDoğru cevap: D) I ve II"
+  },
+  {
+    "id": "fiz_07_bs_vis_025",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Özdeş silindirik üç kaba eşit kütleli farklı özkütleli K, L, M sıvıları konulunca şekildeki gibi dengede kalıyor.\nBuna göre,\nI. Y, T ve V noktalarındaki sıvı basınçları eşittir.\nII. Kapların tabanlarındaki sıvı basınç kuvvetleri eşittir.\nIII. X, Z ve U noktalarındaki sıvı basınçları birbirinden farklıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p44_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Silindirik kaplarda bir yatay kesit üzerindeki sıvı basıncı, o kesitin üstünde kalan sıvının ağırlığının kesit alanına bölümüyle bulunabilir: P = G_üst / A.\n2. Özdeş kapların taban alanları A aynıdır ve K, L, M sıvılarından eşit kütlede (m, ağırlık G = m·g) konulmuştur.\n3. Y noktasının üzerinde sadece L sıvısı, T noktasının üzerinde sadece M sıvısı, V noktasının üzerinde sadece M sıvısı vardır. Üstlerindeki sıvı ağırlıkları ve kesit alanları eşit olduğundan P_Y = P_T = P_V = m·g / A'dır (I doğru).\n4. Her kabın içinde toplam 2m kütleli (2m·g ağırlıklı) sıvı vardır. Düzgün kaplarda tabandaki sıvı basınç kuvveti toplam sıvı ağırlığına eşit olduğundan F_X = F_Z = F_U = 2m·g'dir (II doğru).\n5. Taban alanları özdeş olduğu için X, Z ve U noktalarındaki sıvı basınçları da birbirine eşittir: P = 2m·g / A. Bu nedenle \"birbirinden farklıdır\" ifadesi yanlıştır (III yanlış).\nDoğru cevap: D) I ve II"
+  },
+  {
+    "id": "fiz_07_bs_vis_026",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Şekildeki kabın I, II ve III nolu yüzeylerinin büyüklükleri sırası ile 3A, 2A ve A'dır.\nBu yüzeylere yapılan sıvı basınç kuvvetleri sırası ile F₁, F₂ ve F₃ arasındaki ilişki aşağıdakilerden hangisidir?",
+    "gorsel": "img/fiz_bs_p44_q6.jpg",
+    "siklar": [
+      "A) F₁ > F₂ > F₃",
+      "B) F₁ = F₂ = F₃",
+      "C) F₂ > F₃ > F₁",
+      "D) F₂ > F₁ > F₃",
+      "E) F₁ > F₃ > F₂"
+    ],
+    "cevap": "C) F₂ > F₃ > F₁",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Düşey bir yüzeye etki eden sıvı basınç kuvveti, yüzeyin orta noktasının sıvı yüzeyine olan derinliği (h_ort) kullanılarak F = h_ort · d · g · A formülüyle hesaplanır.\n2. Yüzeylerin derinlik aralıklarını ve orta derinliklerini bulalım:\n   - I. yüzey (alan 3A, yükseklik 3h): Sıvı yüzeyinden 0 ile 3h arasındadır → h_ort1 = (0 + 3h) / 2 = 1,5h\n     F₁ = 1,5h · d · g · 3A = 4,5 · h·d·g·A\n   - II. yüzey (alan 2A, yükseklik 2h): 3h ile 5h derinlikleri arasındadır → h_ort2 = (3h + 5h) / 2 = 4h\n     F₂ = 4h · d · g · 2A = 8 · h·d·g·A\n   - III. yüzey (alan A, yükseklik h): 5h ile 6h derinlikleri arasındadır → h_ort3 = (5h + 6h) / 2 = 5,5h\n     F₃ = 5,5h · d · g · A = 5,5 · h·d·g·A\n3. Değerleri karşılaştırdığımızda 8 > 5,5 > 4,5 olduğundan F₂ > F₃ > F₁ bulunur.\nDoğru cevap: C) F₂ > F₃ > F₁"
+  },
+  {
+    "id": "fiz_07_bs_vis_027",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Eşit hacim bölmeli kap d özkütleli sıvı ile A hizasına kadar doludur. Kap içinde K noktasındaki sıvı basıncı P, L'deki 3P'dir.\nKap, geniş yüzeyi üzerine oturacak şekilde 90° döndürülürse K ve L'deki sıvı basınçları kaç P olur?",
+    "gorsel": "img/fiz_bs_p44_q7.jpg",
+    "siklar": [
+      "A) P_K = 1, P_L = 1",
+      "B) P_K = 1, P_L = 2",
+      "C) P_K = 2, P_L = 1",
+      "D) P_K = 3, P_L = 1",
+      "E) P_K = 1, P_L = 3"
+    ],
+    "cevap": "A) P_K = 1, P_L = 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Şekli incelediğimizde kap toplam 5 eşit hacimli bölmeden oluşmaktadır (solda dikey 4 bölme, sağ altta 1 bölme).\n2. Başlangıçta A hizasına kadar 4 bölme sıvı doludur. K noktasının sıvı yüzeyine derinliği h olduğundan P_K = h · d · g = P, L noktasının derinliği 3h olduğundan P_L = 3h · d · g = 3P'dir.\n3. Kap, 4 bölmeli geniş (sol) yüzeyi üzerine oturacak şekilde 90° döndürüldüğünde, tabanda yan yana 4 bölme bulunur ve sağ uçta yukarı doğru 1 bölme kalır.\n4. Elimizdeki 4 bölmelik sıvı, tabandaki 4 bölmeyi tamamen ve tam h yüksekliğinde doldurur.\n5. K ve L noktaları döndürülen bu taban yüzeyinin üzerinde yer aldığı için her ikisinin de sıvı yüzeyine olan derinliği h olur. Dolayısıyla P_K = 1P ve P_L = 1P bulunur.\nDoğru cevap: A) P_K = 1, P_L = 1"
+  },
+  {
+    "id": "fiz_07_bs_vis_028",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Şekildeki akvaryuma bakan Ayşe tabanda oluşan hava kabarcıklarının su yüzeyine doğru büyüyerek çıktığını ve yüzeyde patladığını görüyor.\nAyşenin yaptığı bu gözlemden,\nI. Havanın yoğunluğu sudan küçüktür.\nII. Balon içindeki havanın yukarı çıktıkça basıncı azalacağından hacmi büyür.\nIII. Sıvıların basıncı derinliğe bağlıdır.\nifadelerinden hangileri çıkartılabilir?",
+    "gorsel": "img/fiz_bs_p45_q2.jpg",
+    "siklar": [
+      "A) I, II ve III",
+      "B) II ve III",
+      "C) I ve II",
+      "D) Yalnız II",
+      "E) Yalnız I"
+    ],
+    "cevap": "A) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Tabanda oluşan hava kabarcıklarının su içinde yukarı doğru yükselmesi, havanın özkütlesinin (yoğunluğunun) suyun özkütlesinden küçük olduğunu gösterir (I doğru). Sıvı basıncı P = h·d·g formülüyle bulunur; kabarcık yukarı çıktıkça üzerindeki su derinliği (h) azaldığı için etki eden sıvı basıncı azalır (III doğru). Kabarcık içindeki gazın basıncı dışındaki sıvı basıncıyla dengede olduğundan, yukarı çıkarken gazın basıncı azalır ve sabit sıcaklıkta P·V = sabit ilişkisi gereği hacmi büyür (II doğru). Üç ifade de bu gözlemden çıkartılabilir. Doğru cevap A'dır."
+  },
+  {
+    "id": "fiz_07_bs_vis_029",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Şekildeki bir ucu açık kaba özkütleleri d ve 3d olan birbiri ile karışmayan sıvılar konulmuştur.\nBuna göre kabın K ve L noktalarına yapılan sıvı basınçları P_K ve P_L ise bunlar arasındaki oran P_K / P_L kaçtır?",
+    "gorsel": "img/fiz_bs_p45_q3.jpg",
+    "siklar": [
+      "A) 7/9",
+      "B) 5/7",
+      "C) 7/5",
+      "D) 9/7",
+      "E) 3"
+    ],
+    "cevap": "D) 9/7",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Şekilde 3d özkütleli sıvı sol kolu tamamen (4h yüksekliğinde) ve alt yatay bölümü doldurmakta, sağ kolda ise tabandan h yüksekliğine kadar çıkmaktadır; sağ kolun üst 2h'lık bölümünde d özkütleli sıvı vardır. Sol kol açık olduğu için K noktasının üst yüzeyden derinliği 3h'tır ve üzerinde 3d özkütleli sıvı bulunur: P_K = 3h · 3d · g = 9hdg. Aynı yatay seviyedeki sıvı basınçları eşit olduğundan, sağ koldaki 3d sıvısının üst sınırındaki basınç da 9hdg'dir. L noktası bu sınırın 2h yukarısında ve d özkütleli sıvı içinde olduğu için P_L = 9hdg - 2h · d · g = 7hdg olur. Buradan oran P_K / P_L = 9/7 bulunur. Doğru cevap D'dir."
+  },
+  {
+    "id": "fiz_07_bs_vis_030",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Şekildeki kaba bir bardak sıvı konulduğunda sıvının basıncı P_S kabın yere yaptığı basınç P_K oluyor. Kaba aynı sıvıdan bir bardak daha konuluyor.\nBuna göre P_S ve P_K'nin değişimi için ne söylenebilir?\n(Kabın kütlesi önemsizdir.)",
+    "gorsel": "img/fiz_bs_p46_q5.jpg",
+    "siklar": [
+      "A) Sıvı Basıncı: 2P_S, Kabın Basıncı: 2P_K",
+      "B) Sıvı Basıncı: 2P_S, Kabın Basıncı: P_K - 2P_K aralığında",
+      "C) Sıvı Basıncı: P_S - 2P_S aralığında, Kabın Basıncı: P_K - 2P_K aralığında",
+      "D) Sıvı Basıncı: P_S - 2P_S aralığında, Kabın Basıncı: 2P_K",
+      "E) Sıvı Basıncı: 2P_S den fazla, Kabın Basıncı: 2P_K"
+    ],
+    "cevap": "D) Sıvı Basıncı: P_S - 2P_S aralığında, Kabın Basıncı: 2P_K",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Kabın kütlesi önemsizdir. İlk durumda 1 bardak sıvının ağırlığı G, kabın yere temas eden taban alanı S ise kabın yere yaptığı katı basıncı P_K = G / S olur. Aynı sıvıdan bir bardak daha eklendiğinde toplam ağırlık 2G olurken taban alanı S değişmediği için kabın yere yaptığı basınç 2G / S = 2P_K'ye çıkar. Sıvı basıncı ise P_S = h·d·g şeklindedir. Kap yukarı doğru genişleyen yapıda olduğundan ikinci bardak eklendiğinde sıvı yüksekliği h kadar artamaz, h'den daha az artar (h_yeni, h ile 2h arasında olur). Bu nedenle yeni sıvı basıncı P_S - 2P_S aralığında olur. Doğru cevap D'dir."
+  },
+  {
+    "id": "fiz_07_bs_vis_031",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Birbirine karışmayan X, Y ve Z sıvıları U borusu içerisinde şekildeki gibi dengededir.\nBuna göre,\nI. X'in özkütlesi en büyüktür.\nII. Y'nin özkütlesi X'in özkütlesinden büyüktür.\nIII. Y'nin özkütlesi Z'nin özkütlesinden büyüktür.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p46_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Birbiriyle karışmayan sıvılarda özkütlesi en büyük olan sıvı en altta yer alır; bu nedenle X'in özkütlesi en büyüktür (d_X > d_Y ve d_X > d_Z, yani I doğru, II yanlış). Sağ koldaki X-Y ayrım yüzeyi (en alt kesikli çizgi) hizasında iki koldaki basınçları eşitlersek, sol kolda 1 birim X ve 1 birim Z, sağ kolda ise 2 birim Y vardır: d_X·1 + d_Z·1 = d_Y·2. d_X > d_Y olduğu bilindiğinden bu eşitliğin sağlanabilmesi için d_Z < d_Y olmalıdır (III doğru). Sonuç olarak d_X > d_Y > d_Z bulunur. Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_07_bs_vis_032",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Eşit bölmelere ayrılmış özdeş K, L ve M kapları aynı cins sıvılarla tamamen doldurulmuştur. Musluklar açıldığında K, L ve M kaplarından akan sıvıların kütleleri M_K, M_L ve M_M olmaktadır.\nBuna göre, M_K, M_L ve M_M arasındaki ilişki nasıldır?\n(Boru hacimleri önemsizdir.)",
+    "gorsel": "img/fiz_bs_p46_q7.jpg",
+    "siklar": [
+      "A) M_K = M_L = M_M",
+      "B) M_L > M_M > M_K",
+      "C) M_L > M_K > M_M",
+      "D) M_M > M_L > M_K",
+      "E) M_M > M_K > M_L"
+    ],
+    "cevap": "A) M_K = M_L = M_M",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Kaplardan sıvı akışının durması için kaptaki sıvı seviyesinin, boru sistemindeki en yüksek nokta (sıvının aşması gereken eşik ya da musluk ağzı seviyesi) ile aynı hizaya inmesi gerekir. K ve M kaplarında musluk ağızları üstten 1. bölme hizasındadır; bu yüzden sıvı düzeyi bu hizaya indiğinde akış durur ve sadece en üst 1 bölme boşalır. L kabında ise boru üstten 1. bölme hizasından çıktığı için sıvı düzeyi bu çizginin altına indiğinde boruya sıvı giremez ve yine sadece en üst 1 bölme boşalır. Kaplar özdeş ve sıvılar aynı cins olduğu için üç kaptan da eşit kütlede sıvı akar: M_K = M_L = M_M. Doğru cevap A'dır."
+  },
+  {
+    "id": "fiz_07_bs_vis_033",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Kütle-hacim grafiği Şekil I'deki gibi olan K, L ve M sıvılarından eşit hacimde alınarak Şekil II'deki kaplara konuluyor.\nBuna göre,\nI. K sıvısının kap tabanına uyguladığı basınç en küçüktür.\nII. L sıvısının kap tabanına uyguladığı sıvı basınç kuvveti M'den büyüktür.\nIII. Kaplardaki sıvılardan K sıvısının kütlesi en büyüktür.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": "img/fiz_bs_p46_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Şekil I'deki kütle-hacim grafiğinin eğimi (m/V) özkütleyi verir; eğimleri karşılaştırdığımızda d_K > d_L > d_M olur. Kaplara eşit hacimde (V) sıvı konulduğu için m = d·V bağıntısından kütleler m_K > m_L > m_M sıralamasını alır; yani K sıvısının kütlesi en büyüktür (III kesinlikle doğru). Taban alanları S olan kaplarda sıvı basınç kuvveti F, kabın şekline göre ağırlık G ile kıyaslanır: Yukarı daralan L kabında F_L > G_L, düzgün M kabında F_M = G_M olur. m_L > m_M olduğundan G_L > G_M'dir; dolayısıyla F_L > G_L > G_M = F_M ve kesinlikle F_L > F_M bulunur (II kesinlikle doğru). Yukarı genişleyen K kabında sıvı yüksekliği (h_K) diğerlerinden küçük olsa da özkütlesi (d_K) en büyük olduğu için P_K = h_K·d_K·g değerinin en küçük olup olmadığı kesin değildir (I belirsiz). Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_07_bs_vis_034",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "İçi hava dolu kapalı bir kabın tabanına Helyum gazı ile doldurulmuş bir balon şekildeki gibi asılıyor.\n\nSistem dengedeyken Helyum balonunun basınç ve hacmi sırasıyla P_He ve V_He oluyor. Daha sonra K kapağı yardımıyla kabın içindeki havanın bir kısmı alınıyor.\n\nBuna göre, son durumda P_He ve V_He değerlerinin değişimi için ne söylenebilir?",
+    "gorsel": "img/fiz_bs_p55_q1.jpg",
+    "siklar": [
+      "A) P_He: Artar, V_He: Artar",
+      "B) P_He: Artar, V_He: Azalır",
+      "C) P_He: Azalır, V_He: Artar",
+      "D) P_He: Azalır, V_He: Değişmez",
+      "E) P_He: Azalır, V_He: Azalır"
+    ],
+    "cevap": "C) P_He: Azalır, V_He: Artar",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Kapalı kap içindeki esnek balonun iç basıncı, balonu dışarıdan saran gazın (havanın) basıncına eşittir: P_He = P_hava.\n2. K kapağından kabın içindeki havanın bir kısmı dışarı alınırsa kaptaki hava miktarı azaldığı için kabın içindeki gaz basıncı (P_hava) azalır.\n3. Dış basınç azaldığı için balonun iç basıncı P_He de azalır.\n4. Balonun içindeki helyum gazının miktarı ve sıcaklığı sabit olduğundan (P_He · V_He = sabit), basıncı azalan balon şişer ve hacmi V_He artar.\nDoğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_vis_035",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Fizik öğretmeni laboratuvar ortamında sürtünmesiz hareketli piston ve G ağırlıklı cisim kullanarak Pascal ilkesini ve gaz basıncının nasıl değiştiğini inceliyor.\n\nPiston üzerine G ağırlıklı cismi bıraktığında,\nI. Gazın hacmi azalır, basıncı artar.\nII. Kap tabanındaki sıvı basıncı artar.\nIII. Kap tabanındaki basınç artışı, gaz basıncındaki değişim kadardır.\n\nyargılarından hangisine ulaşmıştır?\n(Gaz sıvıda çözünmüyor.)",
+    "gorsel": "img/fiz_bs_p55_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Piston üzerine G ağırlıklı cisim bırakıldığında piston aşağı doğru hareket ederek gazı sıkıştırır. Sıkışan gazın hacmi azalır ve basıncı artar. (I. yargı doğrudur.)\n2. Sıvılar sıkıştırılamaz ve gaz sıvıda çözünmediği için sıvının yüksekliği (h) ve özkütlesi (d) değişmez. Bu nedenle sıvının kendi basıncı (h · d · g) değişmez. (II. yargı yanlıştır.)\n3. Pascal ilkesine göre sıvılar, üzerlerine etki eden basınç değişimini kabın her noktasına aynen iletir. Gaz basıncındaki artış ΔP kadarsa, kap tabanındaki toplam basınç artışı da ΔP kadar olur. (III. yargı doğrudur.)\nDoğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_vis_036",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Erhan'ın annesi, bir cam şişenin içini kaynamış su ile çalkaladıktan hemen sonra, ağız kısmına şişirilmemiş balonu Şekil 1'deki gibi bağlayarak Erhan'ın oynaması için masanın üzerine bırakmıştır. Erhan, birkaç dakika sonra balonun cam şişenin içine geçerek Şekil 2'deki gibi içeri doğru şiştiğini görür.\n\nErhan daha sonra cam şişeyi içinde buzlu su bulunan bir kovaya, içine su girmeyecek şekilde yerleştirirse balonun son hâliyle ilgili aşağıdakilerden hangisi doğru olur?",
+    "gorsel": "img/fiz_bs_p55_q3.jpg",
+    "siklar": [
+      "A) Şişenin içinde daha fazla şişer.",
+      "B) Şişenin içinde biraz söner.",
+      "C) Durumu değişmez.",
+      "D) İlk hâline geri döner.",
+      "E) Şişeden çıkıp dışarıda şişer."
+    ],
+    "cevap": "A) Şişenin içinde daha fazla şişer.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Kaynamış suyla çalkalanan şişenin içindeki hava başlangıçta sıcaktı. Oda sıcaklığında soğudukça şişedeki havanın basıncı düştü ve dışarıdaki açık hava basıncı (P₀) balonu şişenin içine doğru iterek şişirdi.\n2. Şişe buzlu su bulunan kovaya konulduğunda şişenin içindeki hava daha da soğur ve basıncı daha fazla azalır.\n3. Dışarıdaki açık hava basıncı sabit kalırken şişe içindeki gaz basıncı azaldığı için açık hava balonu şişenin içinde daha fazla şişirir.\nDoğru cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_vis_037",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Yarım litrelik su ile dolu bir pet şişenin büyük çoğunluğu su ile doluyken, üst kısmında az miktarda şekildeki gibi hava vardır.\n\nŞişe bu durumdayken havanın basıncı P_hava ve suyun şişenin tabanına yaptığı basınç P_su'dur.\nŞişe ters çevrilip, su ve hava dengelendiğinde, P_hava ve P_su'nun değişimi için ne söylenebilir?",
+    "gorsel": "img/fiz_bs_p55_q4.jpg",
+    "siklar": [
+      "A) P_hava: Azalır, P_su: Artar",
+      "B) P_hava: Değişmez, P_su: Değişmez",
+      "C) P_hava: Değişmez, P_su: Artar",
+      "D) P_hava: Artar, P_su: Değişmez",
+      "E) P_hava: Artar, P_su: Azalır"
+    ],
+    "cevap": "C) P_hava: Değişmez, P_su: Artar",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Şişe kapalıdır; ters çevrildiğinde suyun hacmi ve kabın toplam iç hacmi değişmediği için içerideki havanın hacmi (V_hava) de değişmez. Sıcaklık ve gaz miktarı sabit olduğundan havanın basıncı P_hava değişmez.\n2. Pet şişenin üst (kapak) kısmı alt tabanına göre daha dardır. Şişe ters çevrildiğinde aynı miktardaki su daha dar bir kesit alanına dolacağı için suyun yüksekliği (h) artar.\n3. Sıvı basıncı P_su = h · d · g olduğundan, su yüksekliği arttığı için suyun şişenin tabanına yaptığı basınç P_su artar.\nDoğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_vis_038",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Şekildeki u borusunda d ve 2d yoğunluklu sıvılarla sıvılarda çözünmeyen gaz dengededir.\n\nBuna göre musluk açılarak bir miktar gaz çıkışı sağlanıp musluk tekrar kapatılırsa,\nI. Gaz basıncı azalır.\nII. Gazın yüksekliği azalır.\nIII. Son durumda II. koldaki sıvı seviyesi I. koldakinden daha yukarıda olur.\n\nyargılarından hangileri doğru olur?",
+    "gorsel": "img/fiz_bs_p56_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. I. koldaki gazın üzerinde h yüksekliğinde d yoğunluklu sıvı ve onun üzerinde açık hava (P₀) vardır. Düzgün kesitli kolda d sıvısının yüksekliği h değişmeyeceği için gaz basıncı her zaman P_gaz = P₀ + h · d · g değerine eşit kalır. Yani musluktan bir miktar gaz çıksa bile denge sağlandığında gaz basıncı değişmez. (I. yargı yanlıştır.)\n2. Musluktan bir miktar gaz çıktığı için gazın molekül sayısı (miktarı) azalır. Basıncı ve sıcaklığı sabit kalan gazın hacmi, dolayısıyla yüksekliği azalır. (II. yargı doğrudur.)\n3. Gaz basıncı değişmediği için alttaki 2d yoğunluklu sıvının kolları arasındaki seviye farkı (ΔH = ½ · h) değişmez. Sol kolda gaz tamamen bitmediği sürece (h_gaz > 0), sol koldaki üst sıvı seviyesi (h_gaz + h) sağ koldaki seviyeden (½ · h) büyük kalmaya devam eder; yani II. koldaki sıvı seviyesi I. koldakinden yukarıda olamaz. (III. yargı yanlıştır.)\nDoğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_vis_039",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Düşey kesitleri şekildeki gibi olan özdeş X ve Y kaplarında aynı cins sıvı ve gaz bulunmaktadır.\n\nSürtünmesiz, ağırlıksız piston yardımıyla denge oluştuğuna göre,\nI. X, Y kaplarının tabanındaki basınçlar eşittir.\nII. Pistonlar üzerine bırakılan özdeş cisimler X, Y kaplarındaki gazlarda eşit basınç artışı sağlar.\nIII. Y kabının tabanındaki gaz basıncı 2h yüksekliğindeki sıvı basıncına eşittir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p56_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Pistonlar ağırlıksız ve sürtünmesiz olduğu için her iki kaptaki üst sıvı yüzeyine açık hava basıncı (P₀) etki eder.\n   - X kabı: Gaz basıncı P_gazX = P₀ + h · d · g, kap tabanındaki toplam basınç P_X = P₀ + h · d · g + h · d · g = P₀ + 2h · d · g olur.\n   - Y kabı: Gaz basıncı ve kap tabanındaki toplam basınç P_Y = P₀ + 2h · d · g olur.\n   Dolayısıyla taban basınçları eşittir. (I. yargı doğrudur.)\n2. Özdeş kapların (aynı kesit alanlı S) pistonları üzerine özdeş (G ağırlıklı) cisimler konduğunda pistonların altına G/S kadar ek basınç uygulanır. Sıvılar Pascal ilkesiyle bu basıncı aynen ilettiği için X ve Y kaplarındaki gazlarda eşit basınç artışı (G/S) oluşur. (II. yargı doğrudur.)\n3. Y kabının tabanındaki gaz basıncı sadece 2h yüksekliğindeki sıvı basıncına (2h · d · g) değil, açık hava basıncıyla birlikte P₀ + 2h · d · g'ye eşittir. (III. yargı yanlıştır.)\nDoğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_vis_040",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Özdeş balonlar içine deniz seviyesinde eşit miktarda gaz molekülleri gönderilerek ağızları bağlanıyor.\nDeniz seviyesinden farklı yüksekliklere çıkan Mustafa, Kemal ve Ata'nın balonlarının hacimleri şekillerdeki gibi oluyor.\n\nBuna göre, çocukların deniz seviyesine olan yükseklikleri arasındaki ilişki nedir?",
+    "gorsel": "img/fiz_bs_p56_q7.jpg",
+    "siklar": [
+      "A) Mustafa > Kemal > Ata",
+      "B) Mustafa > Ata > Kemal",
+      "C) Kemal > Ata > Mustafa",
+      "D) Kemal > Mustafa > Ata",
+      "E) Ata > Kemal > Mustafa"
+    ],
+    "cevap": "C) Kemal > Ata > Mustafa",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Esnek bir balonun içindeki gaz basıncı, bulunduğu ortamdaki açık hava basıncına eşittir.\n2. Eşit miktarda gaz molekülü içeren balonlarda (sıcaklık sabitken P · V = sabit) dış basınç azaldıkça balonun hacmi artar.\n3. Deniz seviyesinden yukarılara çıkıldıkça açık hava basıncı azaldığı için, balonunun hacmi en büyük olan çocuk en yüksektedir.\n4. Hacimler Kemal (3V) > Ata (2V) > Mustafa (V) olduğundan, yükseklikleri de Kemal > Ata > Mustafa şeklindedir.\nDoğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_vis_041",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Şekildeki kapta h yüksekliğinde cıva ve diğer kısımlarda aynı cins gaz vardır. Musluk kapalı sistem dengededir.\n\nMusluk açılırsa ne olur?",
+    "gorsel": "img/fiz_bs_p56_q8.jpg",
+    "siklar": [
+      "A) Sağ koldaki cıva yükselerek sol koldaki ile aynı seviyeye gelir.",
+      "B) Sol koldaki cıva alçalarak sağ koldaki ile aynı seviyeye gelir.",
+      "C) Sol koldaki biraz alçalarak sağ koldaki biraz yükselerek aynı hizaya gelir.",
+      "D) Her iki koldaki cıva biraz yükselir.",
+      "E) Herhangi bir değişiklik olmaz."
+    ],
+    "cevap": "E) Herhangi bir değişiklik olmaz.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Üst kısımdaki gaz tek bir bölmede bulunduğu için her iki cıva sütununun üst yüzeyine etki eden gaz basıncı (P_üst) aynıdır.\n2. Sol koldaki ve sağ koldaki cıva sütunlarının yükseklikleri birbirine eşit ve h kadardır (cıva ağırlığının oluşturduğu basınç her iki kolda da h · d_cıva · g'dir).\n3. Bu nedenle musluğun sol tarafındaki alt gaz basıncı (P_üst + h · d_cıva · g) ile sağ tarafındaki alt gaz basıncı (P_üst + h · d_cıva · g) birbirine eşittir.\n4. Musluk açıldığında iki taraf arasında basınç farkı olmadığı için gaz akışı gerçekleşmez ve cıva seviyelerinde herhangi bir değişiklik olmaz.\nDoğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_07_bs_vis_042",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "K cismi X, Y ve Z sıvılarına yavaşça bırakılıyor ve aşağıdaki gibi dengede kalıyor.\n\nK cismine etkiyen kaldırma kuvvetlerinin büyüklüğü sırasıyla F_X, F_Y ve F_Z olduğuna göre, aşağıdaki seçeneklerden hangisi F_X, F_Y ve F_Z'nin büyüklük sıralamasını doğru göstermektedir?",
+    "gorsel": "img/fiz_bs_p59_q1.jpg",
+    "siklar": [
+      "A) F_X > F_Y > F_Z",
+      "B) F_X = F_Y = F_Z",
+      "C) F_Z > F_Y > F_X",
+      "D) F_Y > F_X > F_Z",
+      "E) F_Y > F_X = F_Z"
+    ],
+    "cevap": "B) F_X = F_Y = F_Z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Kaldırma kuvveti temel kuralını hatırlayalım: Bir sıvı içinde yüzen veya askıda kalan (dibe batmamış) cisimlere etki eden kaldırma kuvvetinin büyüklüğü, cismin kendi ağırlığına eşittir (F_k = G).\n2. Şekilleri inceleyelim:\n   - X sıvısında: K cismi yüzüyor → F_X = G_K\n   - Y sıvısında: K cismi yüzüyor → F_Y = G_K\n   - Z sıvısında: K cismi askıda kalıyor → F_Z = G_K\n3. Her üç kapta da aynı K cismi bulunduğu ve dibe batmadığı için etki eden kaldırma kuvvetleri birbirine eşit olur: F_X = F_Y = F_Z.\nBu nedenle doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_vis_043",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Türdeş bir P cismi K, L ve M sıvı karışımlarına ayrı ayrı bırakıldığında, şekildeki gibi dengede kalmaktadır.\n\nSıvılar eşit hacimde karıştırıldığına göre, özkütleleri arasındaki ilişki nedir?",
+    "gorsel": "img/fiz_bs_p59_q2.jpg",
+    "siklar": [
+      "A) d_L > d_M > d_K",
+      "B) d_K > d_M > d_L",
+      "C) d_M > d_K > d_L",
+      "D) d_L > d_K > d_M",
+      "E) d_K > d_L > d_M"
+    ],
+    "cevap": "A) d_L > d_M > d_K",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Yüzen bir cisimde batan hacim oranı, sıvının özkütlesiyle ters orantılıdır: Sıvı ne kadar yoğunsa cisim o kadar az batar (dışarıda kalan kısmı artar).\n2. Şekillere baktığımızda P cisminin en az battığı kap (L+M), ortanca battığı kap (K+L), en çok battığı kap ise (K+M) karışımıdır.\n3. Buna göre karışımların özkütle sıralaması: d_(L+M) > d_(K+L) > d_(K+M) şeklindedir.\n4. Sıvılar eşit hacimde karıştırıldığında karışımın özkütlesi sıvıların özkütlelerinin aritmetik ortalamasıdır:\n   - d_(L+M) > d_(K+L) → (d_L + d_M) / 2 > (d_K + d_L) / 2 → d_M > d_K\n   - d_(K+L) > d_(K+M) → (d_K + d_L) / 2 > (d_K + d_M) / 2 → d_L > d_M\n5. İki eşitsizliği birleştirdiğimizde d_L > d_M > d_K sonucuna ulaşırız.\nBu nedenle doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_vis_044",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Türdeş K, L, M cisimlerinin ağırlıkları ve cisimlere etkiyen kaldırma kuvvetlerinin büyüklükleri tabloda verilmiştir.\n\nBuna göre, cisimlerin türdeş sıvı içindeki denge konumları;\n\ndurumlarından hangileri olabilir?",
+    "gorsel": "img/fiz_bs_p59_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Tablodaki değerleri karşılaştırarak her cismin sıvı içindeki durumunu belirleyelim:\n   - K cismi: Ağırlık = 15 N, Kaldırma Kuvveti = 15 N → F_k = G olduğundan K yüzebilir veya askıda kalabilir (d_K ≤ d_sıvı).\n   - L cismi: Ağırlık = 30 N, Kaldırma Kuvveti = 18 N → F_k < G olduğundan L kesinlikle kabın tabanına batmıştır (d_L > d_sıvı). Yüzemez ve askıda kalamaz.\n   - M cismi: Ağırlık = 24 N, Kaldırma Kuvveti = 24 N → F_k = G olduğundan M yüzebilir veya askıda kalabilir (d_M ≤ d_sıvı). Ayrıca özkütlesi sıvınınkine eşitse tabana tepki kuvveti oluşturmadan (N = 0) temas edebilir.\n2. Şekilleri inceleyelim:\n   - I. durum: K yüzüyor, M askıda, L tabanda → Tüm koşullara uygundur, olabilir.\n   - II. durum: K askıda, L tabanda, M tabana değiyor (askıda kalabilecek özkütledeki cisim N = 0 olacak şekilde tabanda durabilir) → Olabilir.\n   - III. durum: L yüzüyor gösterilmiş. Ancak L için F_k < G olduğundan L yüzemez → Olamaz.\nBu nedenle I ve II olabilir, doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_vis_045",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Hacimleri eşit K, L ve M cisimleri sıvı içerisinde şekildeki gibi dengededir.\n\nİpler gergin olduğuna göre, cisimlere etki eden kaldırma kuvvetleri F_K, F_L ve F_M arasındaki ilişki nedir?",
+    "gorsel": "img/fiz_bs_p59_q4.jpg",
+    "siklar": [
+      "A) F_K > F_L > F_M",
+      "B) F_K = F_L > F_M",
+      "C) F_M > F_L > F_K",
+      "D) F_K > F_M > F_L",
+      "E) F_K = F_L = F_M"
+    ],
+    "cevap": "B) F_K = F_L > F_M",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Kaldırma kuvveti formülü: F_k = V_batan · d_sıvı · g.\n2. Soruda K, L ve M cisimlerinin hacimlerinin eşit (V_K = V_L = V_M = V) ve aynı sıvı içinde oldukları verilmiştir. O hâlde kaldırma kuvvetlerini karşılaştırmak için sadece sıvı içindeki batan hacimlerine bakmamız yeterlidir.\n3. Şekle göre:\n   - K ve L cisimleri tamamen sıvının içindedir → V_batan(K) = V_batan(L) = V.\n   - M cismi ise yüzeyde yüzmektedir ve bir kısmı sıvı dışındadır → V_batan(M) < V.\n4. Batan hacimler arasındaki ilişki V_batan(K) = V_batan(L) > V_batan(M) olduğundan kaldırma kuvvetleri F_K = F_L > F_M olur.\nBu nedenle doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_vis_046",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Zeynep sıvının yoğunluğunun, sıvının cisme uyguladığı kaldırma kuvvetini nasıl değiştirdiğini deney yaparak öğrenmek istiyor.\n\nBuna göre, deney sonucunda,\nI. X sıvısına özkütlesi X'inkinden küçük, karışabilen Y sıvısı eklendiğinde K cismine etki eden kaldırma kuvveti azalır.\nII. X sıvısına, özkütlesi X'inkinden küçük, karışmayan Z sıvısı eklendiğinde K cismine etki eden kaldırma kuvveti değişmez.\nIII. X sıvısına özkütlesi X'inkinden büyük karışabilen M sıvısı eklendiğinde K cismine etki eden kaldırma kuvveti artar.\nyargılarından hangisi çıkarılamaz?",
+    "gorsel": "img/fiz_bs_p60_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Şekilde K cismi X sıvısı içinde askıda kalmıştır. Yani başlangıçta d_K = d_X ve K'ye etki eden kaldırma kuvveti ağırlığına eşittir (F_k = G_K).\n2. Öncülleri tek tek inceleyelim:\n   - I. Özkütlesi X'ten küçük, karışabilen Y sıvısı eklenirse karışımın özkütlesi azalır (d_karışım < d_X = d_K). K dibe batar, batan hacmi değişmez (V_K) ama sıvı özkütlesi azaldığı için F_k = V_K · d_karışım · g azalır. (Doğru, çıkarılabilir.)\n   - II. Özkütlesi X'ten küçük, karışmayan Z sıvısı eklenirse Z sıvısı üstte kalır. K cismi hâlâ tamamen X sıvısının içinde askıda kalmaya devam edeceğinden kaldırma kuvveti değişmez. (Doğru, çıkarılabilir.)\n   - III. Özkütlesi X'ten büyük, karışabilen M sıvısı eklenirse karışımın özkütlesi artar (d_karışım > d_K). Bu durumda K cismi yüzmeye başlar. Yüzen cisimlere etki eden kaldırma kuvveti yine ağırlığına eşittir (F_k = G_K). Başlangıçta da G_K olduğu için kaldırma kuvveti artmaz, değişmez! (Yanlış, çıkarılamaz.)\nBu nedenle doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_vis_047",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Türdeş sıvı içindeki K, L, M cisimlerine etkiyen kaldırma kuvvetlerinin büyüklükleri eşittir.\nBuna göre;\n\ncisimler için verilen grafiklerden hangileri doğru çizilmiştir?",
+    "gorsel": "img/fiz_bs_p60_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Şekilde K yüzüyor (d_K < d_sıvı), L askıda (d_L = d_sıvı), M ise tabana batmış (d_M > d_sıvı) durumdadır.\n2. Soruda üç cisme etki eden kaldırma kuvvetlerinin eşit olduğu verilmiştir (F_K = F_L = F_M = F).\n3. Grafikleri tek tek kontrol edelim:\n   - I (Hacim): F_k = V_batan · d_sıvı · g eşit olduğundan her üçünün batan hacmi eşittir. L ve M tamamen battığı için V_L = V_M = V_batan olur. K ise yüzdüğü (bir kısmı dışarıda kaldığı) için toplam hacmi batan hacminden büyüktür: V_K > V_L = V_M. Grafik I doğrudur.\n   - II (Ağırlık): Yüzen ve askıda kalan cisimlerde kaldırma kuvveti ağırlığa eşittir (G_K = F, G_L = F). Dibe batan M cisminde ise ağırlık kaldırma kuvvetinden büyüktür (G_M > F). Dolayısıyla G_M > G_K = G_L olur. Grafik II doğrudur.\n   - III (Özkütle): Denge konumlarına göre d_M > d_sıvı = d_L > d_K şeklindedir. Grafik III doğrudur.\nÜç grafik de doğru çizildiği için cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_vis_048",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Özdeş sandallarda aynı ağırlıktaki üç arkadaş Ayşe ve Fatma d yoğunluklu sıvıda, Ayşe ve Hatice 2d yoğunluklu sıvıda şekildeki gibi dengededir.\n\nBuna göre,\nI. Sandala 2d yoğunluklu sıvının uyguladığı kaldırma kuvveti, d yoğunluklu sıvının uyguladığı kaldırma kuvvetinden büyüktür.\nII. Sandal 2d yoğunluklu sıvıda yüzerken batan hacmi, d yoğunluklu sıvıdaki batan hacminden daha küçüktür.\nIII. Sandala iki durumda uygulanan kaldırma kuvvetleri eşittir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p60_q7.jpg",
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) Yalnız I"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Sandallar özdeş ve üç arkadaş (Ayşe, Fatma, Hatice) aynı ağırlıktadır. Bu nedenle iki durumda da sandal + iki kişinin toplam ağırlıkları birbirine eşittir (G_toplam1 = G_toplam2).\n2. Sandal her iki sıvıda da yüzdüğüne göre, etki eden kaldırma kuvveti toplam ağırlığa eşittir: F_1 = F_2 = G_toplam.\n   - Bu yüzden I. yargı yanlıştır, III. yargı doğrudur.\n3. Kaldırma kuvveti formülü F_k = V_batan · d_sıvı · g şeklindedir. F_k sabitken sıvının özkütlesi d'den 2d'ye çıktığında batan hacim yarıya düşer (daha küçük olur).\n   - Bu yüzden II. yargı doğrudur.\nDoğru yargılar II ve III olduğundan cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_vis_049",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Alperen aşağıda kurduğu K, L ve M kaplarındaki basküllerin gösterdiği değerleri takip ediyor. Kaplara şekildeki işlemleri uyguluyor.\n\nÜç kapta da sıvı taşmadığına göre, hangi kaplarda baskülün gösterdiği değer artar?",
+    "gorsel": "img/fiz_bs_p60_q8.jpg",
+    "siklar": [
+      "A) Yalnız K",
+      "B) Yalnız L",
+      "C) Yalnız M",
+      "D) K ve M",
+      "E) K, L ve M"
+    ],
+    "cevap": "E) K, L ve M",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Üç kapta da sıvı taşmadığına göre baskülün gösterdiği değerin değişip değişmediğini inceleyelim:\n   - K kabı: Alperen elini suya soktuğunda su ele yukarı yönde bir kaldırma kuvveti (F_k) uygular. Etki-tepki yasası gereği el de suya aşağı yönde aynı F_k kuvvetini uygular. Bu kuvvet kap tabanına iletildiğinden baskülün gösterdiği değer F_k kadar artar.\n   - L kabı: Kaba bırakılan tahta parçası yüzmektedir ve sıvı taşmamıştır. Kaptaki toplam kütle/ağırlık tahtanın ağırlığı kadar arttığı için baskülün gösterdiği değer G_tahta kadar artar.\n   - M kabı: Kaba bırakılan demir parçası dibe batar ve sıvı taşmaz. Kaptaki toplam ağırlık demirin ağırlığı kadar arttığı için baskülün gösterdiği değer G_demir kadar artar.\n2. Sonuç olarak K, L ve M kaplarının üçünde de baskülün gösterdiği değer artar.\nBu nedenle doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_vis_050",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Bilgi: Sıvı içinde bir cisme etki eden kaldırma kuvveti cismin batan hacmi ve sıvı yoğunluğuyla doğru orantılıdır.\n\nÖzdeş X ve Y küreleri su içinde dengede iken cisimlere etki eden kaldırma kuvveti F_X ve F_Y dir. Musluk açılıyor ve sıvı seviyesinin A'dan B'ye inmesi sağlanıyor.\n\nBuna göre F_X ve F_Y nasıl değişir?",
+    "gorsel": "img/fiz_bs_p61_q1.jpg",
+    "siklar": [
+      "A) F_X: Azalır, F_Y: Artar",
+      "B) F_X: Artar, F_Y: Azalır",
+      "C) F_X: Azalır, F_Y: Azalır",
+      "D) F_X: Azalır, F_Y: Değişmez",
+      "E) F_X: Artar, F_Y: Değişmez"
+    ],
+    "cevap": "D) F_X: Azalır, F_Y: Değişmez",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Kaldırma kuvveti F_k = V_batan · d_sıvı · g formülüyle bulunur. Sıvı cinsi (su) değişmediği için d_sıvı sabittir.\n2. Başlangıçta sıvı seviyesi A iken özdeş X ve Y küreleri suda yüzmektedir. Musluk açılıp su seviyesi B'ye indiğinde:\n   - Y küresi derin bölgede bulunduğu için su seviyesiyle birlikte aşağı iner ve aynı batan hacimle yüzmeye devam eder. Ağırlığı değişmediğinden F_Y = G_Y değişmez.\n   - X küresi ise sığ olan sol tarafta yer alır. Su seviyesi B'ye inerken kabın sol tabanı suyun altından X'in batmasını sınırlar (X tabana oturur) ve X'in suya batan hacmi azalır.\n3. V_batan azaldığı için X'e etki eden kaldırma kuvveti F_X azalır.\nDoğru cevap: D) F_X: Azalır, F_Y: Değişmez"
+  },
+  {
+    "id": "fiz_07_bs_vis_051",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "K cismi X ve Y sıvılarında şekildeki gibi dengede kalmaktadır. K cismi bu iki sıvının karışımında yukarıdakilerden hangileri gibi dengede kalabilir?",
+    "gorsel": "img/fiz_bs_p61_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. K cismi X sıvısında yüzdüğüne göre d_X > d_K'dir. Y sıvısında battığına göre d_K > d_Y'dir.\n2. İki sıvı karıştırıldığında karışımın özkütlesi (d_kar) her zaman iki sıvının özkütleleri arasında bir değer alır: d_Y < d_kar < d_X.\n3. Karışımın özkütlesi X sıvısından küçük olduğu için, K cismi karışımda yüzse bile batan hacmi X sıvısındakinden daha büyük olmalıdır. Oysa I. şekilde batan hacim X sıvısındakinden daha küçüktür; bu durum d_kar > d_X gerektirir ki imkânsızdır.\n4. Karışımın özkütlesi K'ye eşit olabilir (d_kar = d_K → II gibi askıda kalabilir) veya K'den küçük olabilir (d_kar < d_K → III gibi batabilir).\nDoğru cevap: E) II ve III"
+  },
+  {
+    "id": "fiz_07_bs_vis_052",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Özkütlesi d_S olan türdeş sıvı içindeki K cismi üzerine yerleştirilen X, Y, Z cisimleri dengede olup özkütleleri arasındaki ilişki d_X > d_Y = d_S > d_Z dir.\n\nCisimleri ayrı ayrı sıvı içine bırakıldıklarında kaptaki sıvı yüksekliği h_X, h_Y ve h_Z olduğuna göre, h_X, h_Y ve h_Z arasındaki ilişki nedir?",
+    "gorsel": "img/fiz_bs_p61_q4.jpg",
+    "siklar": [
+      "A) h_X > h_Y > h_Z",
+      "B) h_X = h_Y > h_Z",
+      "C) h_Z = h_Y > h_X",
+      "D) h_Z > h_Y > h_X",
+      "E) h_Y > h_X = h_Z"
+    ],
+    "cevap": "C) h_Z = h_Y > h_X",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Cisimler K'nin üzerindeyken sistem yüzdüğü için her cisim kendi ağırlığı (m · g) kadar kaldırma kuvveti oluşturacak biçimde sıvı yerini değiştirir: V_batan,ilk = m / d_S.\n2. Z cismi sıvıya bırakıldığında d_Z < d_S olduğu için yüzer; Y cismi bırakıldığında d_Y = d_S olduğu için askıda kalır. Yüzen ve askıda kalan cisimlere etki eden kaldırma kuvveti kendi ağırlıklarına eşit olduğundan, sıvıda yerini değiştirdikleri sıvı hacmi değişmez (m / d_S). Bu nedenle h_Z ve h_Y değişmez ve eşittir.\n3. X cismi sıvıya bırakıldığında d_X > d_S olduğu için batar ve yalnızca kendi hacmi V_X = m_X / d_X kadar sıvının yerini değiştirir. d_X > d_S olduğundan m_X / d_X < m_X / d_S olur; yani toplam batan hacim azalır ve sıvı yüksekliği düşer (h_X < h_Y = h_Z).\nDoğru cevap: C) h_Z = h_Y > h_X"
+  },
+  {
+    "id": "fiz_07_bs_vis_053",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Eşit ağırlıktaki X ve Y cisimleri birbirine karışmayan K ve L sıvılarının bulunduğu kaba ayrı ayrı yavaşça bırakılıyor.\n\nCisimler sıvı içinde şekildeki gibi dengede olduğuna göre, aşağıdakilerden hangisi kesinlikle doğrudur?",
+    "gorsel": "img/fiz_bs_p62_q5.jpg",
+    "siklar": [
+      "A) Cisimlerin taşırdığı sıvıların ağırlıkları eşittir.",
+      "B) X cisminin taşırdığı sıvının ağırlığı daha fazladır.",
+      "C) Y cisminin taşırdığı sıvının ağırlığı daha fazladır.",
+      "D) X cisminin taşırdığı sıvının hacmi daha küçüktür.",
+      "E) X cismine etki eden kaldırma kuvveti daha büyüktür."
+    ],
+    "cevap": "B) X cisminin taşırdığı sıvının ağırlığı daha fazladır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. İki cisim de dengede (yüzüyor/askıda) olduğu için ikisine etki eden kaldırma kuvvetleri ağırlıklarına eşittir: F_X = G_X, F_Y = G_Y ve G_X = G_Y olduğu için F_X = F_Y'dir (E yanlış).\n2. Taşma düzeyindeki kaptan taşan sıvı her iki durumda da en üstteki L sıvısıdır.\n3. X cismi yalnızca L sıvısı içinde yüzdüğü için taşırdığı L sıvısının ağırlığı, X'e etki eden kaldırma kuvvetine yani G_X'e eşittir: G_taşan,X = G_X.\n4. Y cismi ise L ve K sıvılarının ara yüzeyindedir. K sıvısı altta olduğu için d_K > d_L'dir. Y'nin yerini değiştirdiği toplam hacim V_L + V_K olmak üzere denge şartı G_Y = V_L · d_L · g + V_K · d_K · g şeklindedir. Taşan sıvı yalnızca L sıvısı olduğundan taşan sıvının ağırlığı G_taşan,Y = (V_L + V_K) · d_L · g olur. d_L < d_K olduğundan G_taşan,Y < G_Y = G_X = G_taşan,X bulunur.\nDoğru cevap: B) X cisminin taşırdığı sıvının ağırlığı daha fazladır."
+  },
+  {
+    "id": "fiz_07_bs_vis_054",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "M kütleli, homojen ve suda çözünmeyen katı bir cisim şekildeki gibi yüzüyor. Suyun içerisine bir miktar tuz atılıp tuzun çözünmesi bekleniyor.\n\nSıcaklığın sabit olduğu bilindiğine göre, tuz çözündüğünde cismin batan kısmının hacmi ile cisme etkiyen kaldırma kuvveti ilk duruma göre nasıl değişir?",
+    "gorsel": "img/fiz_bs_p62_q6.jpg",
+    "siklar": [
+      "A) Cismin Batan Kısmının Hacmi: Azalır, Cisme Etkiyen Kaldırma Kuvveti: Değişmez",
+      "B) Cismin Batan Kısmının Hacmi: Artar, Cisme Etkiyen Kaldırma Kuvveti: Azalır",
+      "C) Cismin Batan Kısmının Hacmi: Değişmez, Cisme Etkiyen Kaldırma Kuvveti: Değişmez",
+      "D) Cismin Batan Kısmının Hacmi: Azalır, Cisme Etkiyen Kaldırma Kuvveti: Artar",
+      "E) Cismin Batan Kısmının Hacmi: Değişmez, Cisme Etkiyen Kaldırma Kuvveti: Azalır"
+    ],
+    "cevap": "A) Cismin Batan Kısmının Hacmi: Azalır, Cisme Etkiyen Kaldırma Kuvveti: Değişmez",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Suyun içine tuz atılıp çözündüğünde tuzlu suyun özkütlesi (d_sıvı) saf sudan daha büyük hale gelir.\n2. Cisim başlangıçta suda yüzdüğüne göre (d_cisim < d_su), özkütlesi artan tuzlu suda da yüzmeye devam eder.\n3. Yüzen bir cisme etki eden kaldırma kuvveti daima cismin ağırlığına eşittir (F_k = M · g). Cisim her iki durumda da yüzdüğü için kaldırma kuvveti değişmez.\n4. F_k = V_batan · d_sıvı · g çarpımı sabit kalırken d_sıvı arttığı için cismin batan kısmının hacmi (V_batan) azalır.\nDoğru cevap: A) Cismin Batan Kısmının Hacmi: Azalır, Cisme Etkiyen Kaldırma Kuvveti: Değişmez"
+  },
+  {
+    "id": "fiz_07_bs_vis_055",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Türdeş sıvı içinde K, L cisimleri dengede olup ipteki gerilme kuvveti sıfırdan farklıdır.\n\nBuna göre, cisimler arasındaki ip kesilirse;\nI. L cismine etkiyen kaldırma kuvveti\nII. Kap tabanındaki sıvı basıncı\nIII. K cismine etkiyen kaldırma kuvveti\nniceliklerinden hangileri azalır?",
+    "gorsel": "img/fiz_bs_p62_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. İpteki gerilme kuvveti T ≠ 0 olduğuna göre ip gergindir; yani K yukarı çıkmak isterken (d_K < d_sıvı) L dibe batmak istemektedir (d_L > d_sıvı).\n2. İp kesildiğinde:\n   - L cismi dibe batar. İlk durumda da tamamen sıvı içinde olduğu için batan hacmi (V_L) değişmez; dolayısıyla L'ye etki eden kaldırma kuvveti F_L = V_L · d_sıvı · g değişmez (I yanlış).\n   - K cismi yukarı çıkıp yüzmeye başlar. Batan hacmi azaldığı için K'ye etki eden kaldırma kuvveti azalır (III doğru).\n3. K'nin bir kısmı sıvı dışına çıktığı için sıvı içindeki toplam batan hacim azalır ve kaptaki sıvı yüksekliği h düşer. Kap tabanındaki sıvı basıncı P = h · d_sıvı · g olduğundan sıvı basıncı da azalır (II doğru).\nDoğru cevap: E) II ve III"
+  },
+  {
+    "id": "fiz_07_bs_vis_056",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Eşit bölmeli özdeş üç cismin üzerine K, L ve M cisimleri konduğunda cisimler şekildeki gibi dengede kalıyor.\n\nK, L ve M cisimlerinin kütleleri sırasıyla m_K, m_L ve m_M ise bu kütlelerin büyüklükleri arasındaki ilişki aşağıdakilerden hangisidir?",
+    "gorsel": "img/fiz_bs_p62_q8.jpg",
+    "siklar": [
+      "A) m_K > m_L > m_M",
+      "B) m_L > m_K > m_M",
+      "C) m_M > m_K > m_L",
+      "D) m_K = m_L = m_M",
+      "E) m_K > m_L = m_M"
+    ],
+    "cevap": "B) m_L > m_K > m_M",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Yüzen cisimlerin batan hacmi toplam ağırlıkla (dolayısıyla toplam kütleyle) doğru orantılıdır. Altlarındaki 3 bölmeli cisimler özdeş olduğundan batan bölme sayıları doğrudan üzerlerindeki kütlelerin toplamıyla karşılaştırılabilir:\n   - Soldaki düzenekte (K + L): 2 bölme batmıştır.\n   - Sağdaki düzenekte (L + M): 1,5 bölme batmıştır.\n   - Ortadaki düzenekte (K + M): 1 bölme batmıştır.\n2. Buna göre toplam kütleler arasındaki ilişki:\n   m_K + m_L > m_L + m_M > m_K + m_M\n3. İlk eşitsizlikten (m_K + m_L > m_L + m_M) m_L'ler sadeleşirse m_K > m_M bulunur.\n4. İkinci eşitsizlikten (m_L + m_M > m_K + m_M) m_M'ler sadeleşirse m_L > m_K bulunur.\n5. Birleştirildiğinde kütle sıralaması m_L > m_K > m_M olur.\nDoğru cevap: B) m_L > m_K > m_M"
+  },
+  {
+    "id": "fiz_07_bs_vis_057",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "İçleri dolu demir ve tahta cisimler Şekil I'de dinamometreyle havada tartıldıktan sonra, Şekil II'deki gibi suya daldırılarak tekrar tartılıyorlar.\nDinamometrelerin gösterdiği değerler D₁, D₂, D₃ ve D₄ olduğuna göre,\nI. D₁ > D₃ tür.\nII. D₂ > D₄ tür.\nIII. (D₁ - D₃) değeri suyun demire uyguladığı kaldırma kuvvetine eşittir.\nyargılarından hangileri doğrudur?\n(Havanın kaldırma kuvveti önemsenmiyor.)",
+    "gorsel": "img/fiz_bs_p63_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Şekil I'de cisimler havada tartıldığından ve havanın kaldırma kuvveti önemsenmediğinden dinamometreler doğrudan cisimlerin ağırlıklarını gösterir:\n   • D₁ = G_demir\n   • D₂ = G_tahta\n2. Şekil II'de her iki cisim de suya daldırıldığında (demir tamamen, tahta ise kısmen suyun içinde olduğundan) su tarafından her iki cisme de yukarı yönlü bir kaldırma kuvveti (F_k > 0) etki eder.\n3. Kaldırma kuvveti cismin ağırlığını dengelemeye yardımcı olduğu için dinamometrelerin gösterdiği değerler ağırlıklardan daha küçük olur:\n   • Demir için: D₃ = G_demir - F_k(demir) = D₁ - F_k(demir) → Dolayısıyla D₁ > D₃ tür (I. yargı doğrudur) ve D₁ - D₃ = F_k(demir) olur (III. yargı doğrudur).\n   • Tahta için: D₄ = G_tahta - F_k(tahta) = D₂ - F_k(tahta) → Suya kısmen battığı ve su tarafından yukarı itildiği için D₂ > D₄ tür (II. yargı doğrudur).\n4. Üç yargı da doğru olduğu için cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_vis_058",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "K, L ve M sıvılarına ait kütle - hacim grafiği aşağıda gösterilmektedir.\nÖzdeş ve küp şeklindeki üç adet buz parçası, her bir sıvıya yavaşça bırakılıyor. Buzlar denge konuma geldikten sonra aşağıdaki gözlemler not ediliyor.\nI. K ve L sıvılarında buz parçalarına etki eden kaldırma kuvvetleri eşittir.\nII. M sıvısındaki buza etkiyen kaldırma kuvveti en küçüktür.\nIII. Buzlara etkiyen kaldırma kuvvetleri F_K, F_L ve F_M ise, F_K > F_L > F_M'dir.\nBuzun özkütlesi 0,9 g/cm³ olduğuna göre, yukarıdaki gözlemlerden hangileri doğrudur?\n(Buzlarda erime olmamaktadır.)",
+    "gorsel": "img/fiz_bs_p63_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Kütle - hacim grafiğinin eğimi (d = m / V) sıvıların özkütlesini verir. Grafikten değerleri okuyalım:\n   • K sıvısı: Hacim 10 cm³ iken kütle 50 g → d_K = 50 / 10 = 5 g/cm³\n   • L sıvısı: Hacim 50 cm³ iken kütle 50 g → d_L = 50 / 50 = 1 g/cm³\n   • M sıvısı: Hacim 50 cm³ iken kütle 30 g → d_M = 30 / 50 = 0,6 g/cm³\n2. Özdeş buz parçalarının her birinin ağırlığı aynıdır (G_buz) ve özkütleleri d_buz = 0,9 g/cm³ tür.\n3. Sıvıların özkütlelerini buzun özkütlesi ile karşılaştıralım:\n   • K sıvısında: d_K (5) > d_buz (0,9) → Buz yüzer. Yüzen cisimlere etkiyen kaldırma kuvveti ağırlığına eşittir: F_K = G_buz.\n   • L sıvısında: d_L (1) > d_buz (0,9) → Buz yüzer. Kaldırma kuvveti ağırlığına eşittir: F_L = G_buz.\n   • M sıvısında: d_M (0,6) < d_buz (0,9) → Buz dibe batar. Batan cisimlere etkiyen kaldırma kuvveti ağırlığından küçüktür: F_M < G_buz.\n4. Sonuç olarak F_K = F_L > F_M ilişkisi elde edilir. Bu durumda I ve II. gözlemler doğru, III. gözlem yanlıştır. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_vis_059",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Sıvı içindeki düzgün X, Y, Z katıları dengede olup cisimlerin alt ve üst yüzeylerine etkiyen sıvı basınç kuvvetleri şekildeki gibidir.\nBuna göre, cisimlere etkiyen kaldırma kuvvetleri arasındaki ilişki nedir?",
+    "gorsel": "img/fiz_bs_p64_q5.jpg",
+    "siklar": [
+      "A) F_X = F_Y = F_Z",
+      "B) F_X > F_Y > F_Z",
+      "C) F_X > F_Z > F_Y",
+      "D) F_X > F_Y = F_Z",
+      "E) F_Y > F_Z > F_X"
+    ],
+    "cevap": "D) F_X > F_Y = F_Z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Bir sıvı içindeki düzgün bir cisme etki eden kaldırma kuvvetinin sebebi, cismin alt ve üst yüzeylerine etki eden sıvı basınç kuvvetlerinin farklı olmasıdır. Yan yüzeylere etki eden kuvvetler birbirini dengeler.\n2. Kaldırma kuvveti, alttan yukarı iten basınç kuvveti ile üstten aşağı bastıran basınç kuvvetinin farkına eşittir: F_kaldırma = F_alt - F_üst.\n3. Her bir cisim için hesaplayalım:\n   • X cismi için: F_X = 5F - 3F = 2F\n   • Y cismi için: F_Y = 2F - F = F\n   • Z cismi için: F_Z = 3F - 2F = F\n4. Buna göre kaldırma kuvvetleri arasındaki ilişki F_X > F_Y = F_Z olur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_vis_060",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "İçi dolu ve homojen K küresi bir dinamometreye bağlanıyor ve özkütlesi d olan bir sıvı içine daldırıldığında şekildeki gibi dengede kalıyor.\nDinamometrenin gösterdiği değer sıfırdan farklı ve D, K cisminin ağırlığı G ve K cismine etkiyen kaldırma kuvveti F olduğuna göre,\nI. G > F\nII. F > D\nIII. D > G\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": "img/fiz_bs_p64_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Sıvı içindeki K küresine aşağı doğru ağırlığı (G), yukarı doğru ise sıvının kaldırma kuvveti (F) ve dinamometrenin çekme kuvveti (D) etki etmektedir.\n2. Sistem dengede olduğundan yukarı yönlü kuvvetlerin toplamı aşağı yönlü kuvvete eşittir:\n   G = F + D\n3. Cisim sıvı içinde olduğu için F > 0'dır ve soruda dinamometrenin değerinin sıfırdan farklı (D > 0) olduğu verilmiştir.\n4. İki pozitif sayının toplamı (F + D) kendilerinden büyük olacağından:\n   • G > F kesindir (I. yargı kesinlikle doğru).\n   • G > D kesindir (III. yargı \"D > G\" olduğu için kesinlikle yanlıştır).\n5. F ile D arasındaki büyüklük ilişkisi cismin özkütlesine bağlıdır; F > D, F = D veya D > F durumlarından herhangi biri gerçekleşebilir, bu yüzden II. yargı kesin değildir.\n6. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_vis_061",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Özkütlesi 2d olan maddeden yapılmış bir X cismi, özkütlesi d olan bir sıvıda şekildeki gibi dengede kalıyor.\nBuna göre,\nI. X cismine etkiyen kaldırma kuvveti cismin ağırlığından fazladır.\nII. Cismin içinde hava boşlukları vardır.\nIII. Sıvının hacmi azaltılırsa, X cismi daha çok batar.\nyargılarından hangileri doğru olabilir?",
+    "gorsel": "img/fiz_bs_p64_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Şekilde X cismi, özkütlesi d olan sıvıda yüzmektedir (bir kısmı sıvının dışındadır).\n2. Yüzen cisimlerde denge şartı gereği kaldırma kuvveti cismin ağırlığına daima eşittir (F_k = G). Bu nedenle \"kaldırma kuvveti cismin ağırlığından fazladır\" diyen I. yargı yanlıştır.\n3. Yapıldığı maddenin özkütlesi 2d olmasına rağmen cisim d özkütleli sıvıda yüzebiliyorsa, cismin ortalama özkütlesi sıvının özkütlesinden küçük olmalıdır (d_ort < d). Bunun nedeni cismin içinde hava boşluklarının bulunmasıdır (II. yargı doğru olabilir).\n4. Yüzen bir cismin sıvıya batan hacmi V_batan = G / (d_sıvı · g) bağıntısına göre sıvının toplam hacmine bağlı değildir. Sıvının hacmi azaltıldığında cisim dibe değmedikçe batan kısmı değişmez; dibe değecek kadar çok azaltılırsa da batan hacmi artmaz, aksine azalır. Dolayısıyla \"daha çok batar\" diyen III. yargı yanlıştır.\n5. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_vis_062",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Silindir şeklindeki kapalı bir kutu K sıvısı içerisinde şekildeki gibi dengededir.\n\nBuna göre,\nI. Kutunun ağırlığının büyüklüğü, sıvı tarafından uygulanan kaldırma kuvvetinin büyüklüğüne eşittir.\nII. Kutunun A yüzeyine etki eden sıvı basınç kuvvetinin büyüklüğü, kutunun ağırlığına eşittir.\nIII. Kutuya etki eden kaldırma kuvvetinin büyüklüğü, kutunun B yüzeyine etki eden sıvı basınç kuvvetinin büyüklüğüne eşittir.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": "img/fiz_bs_p65_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Kutu sıvı içerisinde askıda dengede kaldığı için cisme etki eden net kuvvet sıfırdır. Bu durumda sıvının uyguladığı kaldırma kuvvetinin büyüklüğü kutunun ağırlığının büyüklüğüne eşittir (F_k = G). Bu yüzden I. yargı kesinlikle doğrudur.\n2. Sıvıların uyguladığı kaldırma kuvveti, cismin alt ve üst yüzeylerine etki eden sıvı basınç kuvvetlerinin farkına eşittir: F_k = F_A - F_B. (Alt yüzey A daha derinde olduğu için F_A > F_B olur ve yan yüzeylere etki eden kuvvetler birbirini dengeler.)\n3. F_k = G olduğuna göre F_A - F_B = G yazılır; buradan F_A = G + F_B bulunur. Yani A yüzeyine etki eden basınç kuvveti (F_A), kutunun ağırlığından (G) daha büyüktür. II. yargı yanlıştır.\n4. F_k = F_A - F_B eşitliğinde F_k'nın F_B'ye eşit olması için özel bir derinlik şartı gerekir; her durumda kesinlikle doğru değildir. III. yargı kesin değildir.\n\nDoğru yanıt: A) Yalnız I"
+  },
+  {
+    "id": "fiz_07_bs_vis_063",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "K cismi sıvı içerisinde Şekil I'deki gibi, L cismi K'nın üzerine Şekil II'deki gibi, M cismi L'nin üzerine Şekil III'teki gibi yerleştirildiğinde cisimler dengede kalmaktadır.\n\nBuna göre,\nI. K'nın kütlesi L'nin kütlesinden büyüktür.\nII. L'nin kütlesi M'nin kütlesinden büyüktür.\nIII. M'nin kütlesi K'nın kütlesinden büyüktür.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p65_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Yüzen cisimlerde ağırlık, batan hacmin oluşturduğu kaldırma kuvvetine eşittir (G = V_batan · d_sıvı · g). Aynı sıvıda kütle, batan hacimle doğru orantılıdır.\n2. K cismi yukarı doğru genişleyen kesik koni şeklindedir. Eşit h yükseklikli üç parçanın hacimleri aşağıdan yukarı doğru artar: V₁ < V₂ < V₃.\n3. Şekil I'de yalnızca K varken en alttaki V₁ hacmi batmıştır: m_K ∝ V₁.\n4. Şekil II'de K'nın üzerine L konulduğunda V₂ hacmi daha batmıştır: m_L ∝ V₂.\n5. Şekil III'te L'nin üzerine M konulduğunda V₃ hacmi daha batmıştır: m_M ∝ V₃.\n6. V₁ < V₂ < V₃ olduğu için kütleler arasındaki ilişki m_K < m_L < m_M olur.\n7. Buna göre I ve II yanlış, yalnızca III (M'nin kütlesi K'nın kütlesinden büyüktür) doğrudur.\n\nDoğru yanıt: C) Yalnız III"
+  },
+  {
+    "id": "fiz_07_bs_vis_064",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "K cismi, X, Y ve Z sıvıları içerisinde özdeş kaplarda Şekil I, II ve III'teki gibi dengededir.\n\nX, Y ve Z sıvılarının hacimleri eşit, basküllerin gösterdiği değerler sırasıyla G₁, G₂ ve G₃'tür.\n\nBuna göre, G₁, G₂ ve G₃ arasındaki ilişki nasıldır?\n(K cisminin yoğunluğu X sıvısınınkinden büyüktür.)",
+    "gorsel": "img/fiz_bs_p65_q3.jpg",
+    "siklar": [
+      "A) G₁ > G₂ > G₃",
+      "B) G₁ = G₂ = G₃",
+      "C) G₁ > G₃ > G₂",
+      "D) G₃ > G₂ > G₁",
+      "E) G₃ > G₂ = G₁"
+    ],
+    "cevap": "D) G₃ > G₂ > G₁",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. K cismi; X sıvısında battığı için d_K > d_X, Y sıvısında askıda kaldığı için d_K = d_Y, Z sıvısında yüzdüğü için d_K < d_Z olur.\n2. Bu durum sıvıların yoğunluklarının d_Z > d_Y > d_X şeklinde sıralandığını gösterir.\n3. Basküllerin gösterdiği değer; özdeş kapların ağırlığı, K cisminin ağırlığı ve sıvının ağırlığının toplamıdır (G_baskül = G_kap + G_K + G_sıvı).\n4. X, Y ve Z sıvılarının hacimleri eşit (V) verildiğinden, yoğunluğu büyük olan sıvının ağırlığı (G_sıvı = V · d_sıvı · g) da daha büyüktür.\n5. d_Z > d_Y > d_X olduğundan baskül değerleri G₃ > G₂ > G₁ olarak sıralanır.\n\nDoğru yanıt: D) G₃ > G₂ > G₁"
+  },
+  {
+    "id": "fiz_07_bs_vis_065",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Boş bir kabın altına K cismi bağlanıp sıvı içerisine bıraktığında şekildeki gibi dengede kalıyor.\n\nKap içerisine bir miktar su doldurulduğunda kabın yüzerek dengede kaldığı görülmüştür.\n\nK cismi, kaba su doldurulduktan sonra zemine değmediğine göre,\nI. T ip gerilmesi artar.\nII. K cismine etki eden kaldırma kuvveti azalır.\nIII. Kaba etki eden kaldırma kuvveti artar.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p65_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. K cismi başlangıçta da son durumda da tamamen sıvı içerisindedir ve zemine değmemektedir. Bu nedenle K'nın sıvı içindeki batan hacmi değişmez.\n2. F_k = V_batan · d_sıvı · g formülüne göre batan hacim ve sıvı yoğunluğu değişmediğinden K cismine etki eden kaldırma kuvveti değişmez. II. yargı yanlıştır.\n3. K cismi üzerine etki eden düşey kuvvetler yalnızca kendi ağırlığı (G_K), kaldırma kuvveti (F_K) ve T ip gerilmesidir. G_K ve F_K değişmediği için T ip gerilmesi de değişmez. I. yargı yanlıştır.\n4. Kap + su + K cismi birlikte yüzerek dengede kaldığından toplam kaldırma kuvveti sistemin toplam ağırlığına eşittir. Kaba su eklendiğinde toplam ağırlık artar, dolayısıyla toplam kaldırma kuvveti artar. K'ya etki eden kaldırma kuvveti sabit olduğuna göre kaba etki eden kaldırma kuvveti artar. III. yargı doğrudur.\n\nDoğru yanıt: C) Yalnız III"
+  },
+  {
+    "id": "fiz_07_bs_022",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Samsun limanından yola çıkan bir gemi Karadeniz'den ve boğazlardan daha sonra da Ege denizinden geçerek Akdeniz'e ulaşıyor.\n\nAkdeniz'in Karadeniz'den daha tuzlu olduğu bilindiğine göre,\nI. Gemi Karadeniz'de ilerlerken etki eden kaldırma kuvveti ağırlığına eşittir.\nII. Gemi Karadeniz'den, Akdeniz'e geçtiğinde etki eden kaldırma kuvveti azalır.\nIII. Geminin Karadeniz'deki batan hacmi Akdeniz'deki batan hacminden büyüktür.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Yüzen cisimlere etki eden kaldırma kuvveti, cismin ağırlığına eşittir (F_k = G). Gemi hem Karadeniz'de hem Akdeniz'de yüzdüğünden I. yargı doğrudur.\n2. Geminin ağırlığı değişmediği için Karadeniz'den Akdeniz'e geçtiğinde etki eden kaldırma kuvveti değişmez (yine G kadardır). II. yargı yanlıştır.\n3. Akdeniz daha tuzlu olduğu için özkütlesi Karadeniz'den büyüktür (d_Akdeniz > d_Karadeniz). F_k = V_batan · d_sıvı · g eşitliğinde F_k sabit kaldığından, sıvı özkütlesi arttıkça geminin batan hacmi azalır. Dolayısıyla Karadeniz'deki batan hacim Akdeniz'dekinden büyüktür. III. yargı doğrudur.\n\nDoğru yanıt: D) I ve III"
+  },
+  {
+    "id": "fiz_07_bs_vis_066",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Ağırlığı önemsiz ve içerisinde L sıvısı bulunan kaplar şekillerdeki gibi K ve M sıvıları içinde dengede kalmaktadır.\n\nBuna göre, sıvıların özkütleleri d_K, d_L ve d_M arasındaki ilişki nedir?",
+    "gorsel": "img/fiz_bs_p66_q6.jpg",
+    "siklar": [
+      "A) d_K > d_L > d_M",
+      "B) d_L > d_M > d_K",
+      "C) d_L > d_K > d_M",
+      "D) d_M > d_K > d_L",
+      "E) d_M > d_L > d_K"
+    ],
+    "cevap": "E) d_M > d_L > d_K",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Kapların ağırlığı önemsiz olduğu için yüzen sistemde L sıvısının ağırlığı, kabın dışarıdaki sıvıdan aldığı kaldırma kuvvetine eşittir: G_L = F_k.\n2. İçerideki L sıvısının yüksekliği h_L, dışarıdaki sıvının kaptaki batma derinliği h_batan olmak üzere kesit alanı S ise: S · h_L · d_L · g = S · h_batan · d_sıvı · g, yani h_L · d_L = h_batan · d_sıvı yazılır.\n3. Sol kapta (K sıvısı) K sıvısının seviyesi L sıvısının seviyesinden daha yukarıdadır (h_K > h_L). Çarpım eşitliği gereği d_L > d_K olur.\n4. Sağ kapta (M sıvısı) M sıvısının seviyesi L sıvısının seviyesinden daha aşağıdadır (h_M < h_L). Çarpım eşitliği gereği d_M > d_L olur.\n5. İki sonuç birleştirildiğinde d_M > d_L > d_K bulunur.\n\nDoğru yanıt: E) d_M > d_L > d_K"
+  },
+  {
+    "id": "fiz_07_bs_vis_067",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Zor",
+    "soru": "Taşma seviyesine kadar dolu olan bir taşırma kabına içleri dolu X ve Y cisimleri yavaşça bırakıldığında şekildeki gibi dengede kalıyorlar.\n\nBuna göre\nI. Taşırma kabı X cisminin ağırlığı kadar ağırlaşmıştır.\nII. Taşırma kabı Y cisminin ağırlığı kadar ağırlaşmıştır.\nIII. Taşırma kabının ağırlığı değişmemiştir.\nyargılarından hangileri doğru olabilir?",
+    "gorsel": "img/fiz_bs_p66_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. X ve Y cisimleri birlikte sıvıda yüzerek dengede kaldıklarına göre sisteme etki eden toplam kaldırma kuvveti, cisimlerin toplam ağırlığına eşittir: F_k = G_X + G_Y.\n2. Taşma seviyesine kadar dolu bir kaba cisim bırakıldığında taşan sıvının hacmi batan hacme, taşan sıvının ağırlığı ise cisme etki eden kaldırma kuvvetine eşittir: G_taşan = F_k.\n3. Bu durumda kaba giren ağırlık (G_X + G_Y) ile kaptan taşan sıvının ağırlığı (G_taşan = G_X + G_Y) birbirine eşittir.\n4. Kaptaki net ağırlık değişimi sıfır olur; yani taşırma kabı ağırlaşmaz. I ve II olamaz, yalnızca III doğru olabilir.\n\nDoğru yanıt: B) Yalnız III"
+  },
+  {
+    "id": "fiz_07_bs_023",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıda verilen fiziksel büyüklük, nicelik türü eşleştirmelerden hangisi yanlıştır?\n(Fiziksel Büyüklük – Nicelik Türü)",
+    "gorsel": null,
+    "siklar": [
+      "A) Hız - Vektörel",
+      "B) Sürat - Vektörel",
+      "C) Kütle - Skaler",
+      "D) Hacim - Skaler",
+      "E) Yer değiştirme - Vektörel"
+    ],
+    "cevap": "B) Sürat - Vektörel",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Fiziksel büyüklükler yön bilgisi gerekip gerekmemesine göre skaler ve vektörel olarak ikiye ayrılır:\n   • Skaler büyüklük: Yalnızca sayı ve birimle ifade edilir (yönü yoktur).\n   • Vektörel büyüklük: Sayı ve birimin yanında yön ve doğrultu da gerektirir.\n2. Seçenekleri inceleyelim:\n   • A) Hız: Birim zamandaki yer değiştirmedir, yönlüdür → Vektörel (Doğru).\n   • B) Sürat: Birim zamanda alınan yoldur, yönü yoktur → Skalerdir. Tabloda \"Vektörel\" yazıldığı için YANLIŞTIR.\n   • C) Kütle: Değişmeyen madde miktarıdır, yönü yoktur → Skaler (Doğru).\n   • D) Hacim: Maddenin uzayda kapladığı yerdir, yönü yoktur → Skaler (Doğru).\n   • E) Yer değiştirme: İlk konumdan son konuma çizilen yönlü doğru parçasıdır → Vektörel (Doğru).\nBu nedenle yanlış eşleştirme B seçeneğindedir."
+  },
+  {
+    "id": "fiz_07_bs_024",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "60 ülkenin temsilcileri, bir dönüm noktası kararı olan, dünyaca kullanılan kilogram, amper, kelvin ve mol tanımlarının değiştirilerek, Uluslararası Birimler Sisteminin (SI) yeniden tanımlanmasına oy verdiler. Karar, tüm SI birimlerinin artık doğal dünyayı tanımlayan sabitler tarafından tanımlanacağı anlamına geliyordu.\n\nBu, SI'nın gelecekteki istikrarını sağlayacak ve tanımları uygulamak için kuantum teknolojileri de dâhil olmak üzere yeni kullanım fırsatı tanıyordu.\nYeni tanımlar,\nKilogram – Planck sabiti (h)\nAmper – Temel elektrik yükü (e⁻)\nKelvin – Boltzman sabiti (k)\nMol – Avogadro sabiti (Nₐ)\nile belirlenecektir.\n\nBuna göre, böyle bir kararın alınmasında;\nI. Daha doğru ölçümler yapılması,\nII. Bilimsel ilerlemenin hızlanmasını sağlayacak birimler kullanılması,\nIII. Yeni teknolojilerin temelinin oluşturması\ndurumlarından hangileri etkili olmuş olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Eskiden kilogram gibi bazı SI birimleri fiziksel prototiplere (örneğin platin-iridyum silindire) bağlıydı ve zamanla kütle değişimi riski taşıyordu.\n2. Birimlerin Planck sabiti, temel elektrik yükü, Boltzman sabiti ve Avogadro sabiti gibi değişmez evrensel sabitlere bağlanmasıyla:\n   • I. Sabitler değişmediği için ölçümlerde doğruluk ve kararlılık artar (Doğru).\n   • II. Dünyanın her yerinde aynı kesinlikte tanımlanabilen birimler bilimsel araştırmaları ve ilerlemeyi hızlandırır (Doğru).\n   • III. Metinde de belirtildiği gibi kuantum teknolojileri dâhil yeni teknolojiler için sağlam bir temel oluşturur (Doğru).\nDolayısıyla I, II ve III numaralı durumların tamamı etkili olmuş olabilir. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_vis_068",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Yukarıda verilen resimlerden hangilerinde adezyon kuvvetinin kohezyon kuvvetine göre etkisi daha büyüktür?",
+    "gorsel": "img/fiz_bs_p67_q3.jpg",
+    "siklar": [
+      "A) Yalnız K",
+      "B) Yalnız L",
+      "C) Yalnız M",
+      "D) L ve M",
+      "E) K ve M"
+    ],
+    "cevap": "E) K ve M",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Adezyon (yapışma): Farklı cins moleküller arasındaki çekim kuvvetidir.\n   Kohezyon (birbirini tutma): Aynı cins moleküller arasındaki çekim kuvvetidir.\n2. Verilen görselleri inceleyelim:\n   • K: Çay bardağının (cam) su aracılığıyla tabağa (porselen/cam) yapışması farklı cins maddeler arasındaki çekimden kaynaklanır → Adezyon kohezyondan büyüktür.\n   • L: Dökülen sütün dağılmayıp bir arada durması süt moleküllerinin birbirini tutmasıdır → Kohezyon adezyondan büyüktür.\n   • M: Su damlasının musluğa (metal) yapışıp düşmeden uzaması su ile musluk arasındaki çekimden kaynaklanır → Adezyon kohezyondan büyüktür.\nBu yüzden adezyonun etkisinin daha büyük olduğu durumlar K ve M'dir. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_025",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir sınıfta maddenin kütle ve hacmi ile ilgili sorulan “Bir maddenin kütle ve hacmini ölçerek, bulunduğu madde halini (katı, sıvı, gaz, plazma) söyleyebilir miyiz?” sorusuna “Evet” cevabını veren Kerem ve “Hayır” cevabını veren Erdem’e öğretmenleri peki neden bu cevabı verdiniz diye sorunca,\n\nKerem: “Çünkü kütle ve hacim maddenin ayırt edici özellikleridir.”\nErdem: “Çünkü kütle ve hacim maddenin ortak özellikleridir.”\ncevaplarını veriyorlar.\n\nBuna göre verilen cevaplarla ilgili aşağıdakilerden hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kerem'in birinci cevabı doğru ikinci cevabı yanlıştır.",
+      "B) Kerem'in iki cevabı da doğrudur.",
+      "C) Erdem'in birinci cevabı doğru ikinci cevabı yanlıştır.",
+      "D) Erdem'in iki cevabı da doğrudur.",
+      "E) Erdem'in iki cevabı da yanlıştır."
+    ],
+    "cevap": "D) Erdem'in iki cevabı da doğrudur.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Kütle ve hacim tüm maddelerde bulunan ortak özelliklerdir; maddeyi tanımlayan ayırt edici özellikler değildir (ayırt edici özellik olan özkütle = kütle / hacimdir).\n2. Ayrıca bir maddenin yalnızca kütle ve hacmini bilerek o maddenin katı, sıvı, gaz veya plazma hâllerinden hangisinde olduğunu kesin olarak söyleyemeyiz (aynı kütle ve hacme sahip farklı hâlde maddeler olabilir).\n3. Öğrencilerin cevaplarını inceleyelim:\n   • Kerem ilk soruya \"Evet\" diyerek yanlış cevap vermiş, nedeninde de kütle ve hacmi ayırt edici özellik sayarak yine yanlış söylemiştir.\n   • Erdem ilk soruya \"Hayır\" diyerek doğru cevap vermiş, nedeninde de \"kütle ve hacim maddenin ortak özellikleridir\" diyerek doğru açıklama yapmıştır.\nSonuç olarak Erdem'in iki cevabı da doğrudur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_vis_069",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Gₖ ağırlıklı K bloğu ile Gₗ ağırlıklı L bloğu I, II ve III no'lu konumdayken yatay düzleme uyguladıkları basınç kuvvetinin büyüklüğü sırasıyla F₁, F₂ ve F₃ oluyor.\n\nGₖ > Gₗ olduğuna göre F₁, F₂ ve F₃ arasındaki ilişki nedir?",
+    "gorsel": "img/fiz_bs_p68_q5.jpg",
+    "siklar": [
+      "A) F₁ = F₃ > F₂",
+      "B) F₁ > F₂ = F₃",
+      "C) F₁ = F₂ = F₃",
+      "D) F₂ = F₃ > F₁",
+      "E) F₂ > F₃ > F₁"
+    ],
+    "cevap": "C) F₁ = F₂ = F₃",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Katı cisimlerde basınç (P = G / S) temas yüzey alanına bağlıdır; ancak yatay düzleme uygulanan toplam basınç kuvveti (F), cisimlerin toplam ağırlığına eşittir (F = G_toplam) ve yüzey alanından bağımsızdır.\n2. Her üç konumda da (I, II ve III) yatay düzlem üzerinde yalnızca K ve L blokları bulunmaktadır.\n3. Blokların yerlerinin veya temas yüzey alanlarının değişmesi toplam ağırlığı değiştirmez:\n   • F₁ = Gₖ + Gₗ\n   • F₂ = Gₖ + Gₗ\n   • F₃ = Gₖ + Gₗ\nDolayısıyla F₁ = F₂ = F₃ olur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_vis_070",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Şekildeki gaz kaynağının basıncını ölçmek için su doldurulmuş manometre gösterilmiştir. Manometre h yüksekliğini su cinsinden okumaktadır.\n\nManometrede cıva yerine su kullanılmasının sebebi aşağıdakilerden hangisidir?",
+    "gorsel": "img/fiz_bs_p68_q7.jpg",
+    "siklar": [
+      "A) Cıva kullanılsaydı daha dar bir tüp kullanılması gerekirdi.",
+      "B) Cıva kullanılsaydı daha geniş bir tüp kullanılması gerekirdi.",
+      "C) Cıva kullanılsaydı “h” çok büyük olurdu.",
+      "D) Cıva kullanılsaydı “h” çok küçük olurdu.",
+      "E) Cıva kullanılsaydı “h” her zaman sıfır olurdu."
+    ],
+    "cevap": "D) Cıva kullanılsaydı “h” çok küçük olurdu.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Manometrede ölçülen basınç farkı, sıvı sütununun yaptığı basınca eşittir: ΔP = h · d · g.\n2. Aynı gaz basıncını ölçerken kullanılan sıvının özkütlesi (d) ne kadar büyük olursa, sıvı sütunu yüksekliği (h) o kadar küçük olur (h ile d ters orantılıdır).\n3. Cıvanın özkütlesi (13,6 g/cm³), suyun özkütlesinden (1 g/cm³) çok daha büyüktür. Eğer düşük basınçlı bu gaz kaynağı için cıva kullanılsaydı, h yüksekliği suya göre 13,6 kat daha küçük çıkacağından okunması çok zor olurdu.\nBu nedenle daha rahat ölçüm yapabilmek için su tercih edilmiştir; cıva kullanılsaydı \"h\" çok küçük olurdu. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_07_bs_vis_071",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Oda sıcaklığındaki ıhlamura aynı sıcaklıktaki limon sıkıldığında homojen limonlu ıhlamurun özkütlesi d oluyor. Ihlamurun içine düşen ve sıvı geçirmediği kabul edilen K, L ve M limon çekirdekleri düştükten sonra sıvı iyice karıştırılıp durgun duruma geldiğinde, çekirdeklerin şekildeki gibi dengede olduğu; K’nin yüzdüğü, L’nin askıda kaldığı ve M’nin battığı gözleniyor.\n\nDaha sonra limonlu ıhlamura, bu karışımla aynı sıcaklıktaki 2d özkütleli bal eklenerek bir süre karıştırılıp bekleniyor. Oluşan homojen ballı karışım durgun hâle geldikten sonra ise çekirdeklerin denge konumu tekrar gözleniyor.\n\nBuna göre ballı karışım içindeki K, L ve M çekirdeklerinin durumlarıyla ilgili aşağıdakilerden hangisi doğru olabilir?",
+    "gorsel": "img/fiz_bs_p68_q8.jpg",
+    "siklar": [
+      "A) K: Yüzer, L: Yüzer, M: Askıda kalır",
+      "B) K: Askıda kalır, L: Askıda kalır, M: Yüzer",
+      "C) K: Batar, L: Yüzer, M: Yüzer",
+      "D) K: Askıda kalır, L: Batar, M: Batar",
+      "E) K: Yüzer, L: Askıda kalır, M: Askıda kalır"
+    ],
+    "cevap": "A) K: Yüzer, L: Yüzer, M: Askıda kalır",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. İlk durumda limonlu ıhlamurun özkütlesi d iken çekirdeklerin denge durumuna göre özkütlelerini kıyaslayalım:\n   • K yüzüyor → dₖ < d\n   • L askıda kalıyor → dₗ = d\n   • M batıyor → dₘ > d\n2. Bu karışıma özkütlesi 2d olan bal eklenip homojen hâle getirildiğinde yeni karışımın özkütlesi (d_yeni), karıştırılan sıvıların özkütleleri arasında bir değer alır: d < d_yeni < 2d.\n3. Yeni karışımda çekirdeklerin durumunu inceleyelim:\n   • dₖ < d < d_yeni olduğundan K kesinlikle yüzer.\n   • dₗ = d < d_yeni olduğundan L'nin özkütlesi artık sıvıdan küçüktür; L de kesinlikle yüzer.\n   • dₘ > d olduğu için dₘ değeri yeni karışımın özkütlesinden (d_yeni) küçük, ona eşit veya ondan büyük olabilir; yani M yüzebilir, askıda kalabilir ya da batabilir.\nK ve L'nin yüzdüğü, M'nin askıda kaldığı tek seçenek A'dır. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "fiz_07_345_001",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Yatay bir düzlemde duran bir katının temas ettiği yatay yüzeye uyguladığı basınç ile ilgili,\n\nI. Uluslararası SI birim sistemindeki birimi N/m² dir.\nII. Yüzeye etki eden net dik kuvvetle doğru orantılıdır.\nIII. Yer çekimi ivmesine bağlıdır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Katı basıncı, birim yüzeye dik olarak etki eden kuvvettir ve P = F / S formülüyle hesaplanır (F: yüzeye etki eden net dik kuvvet, S: temas alanı).\nI. Kuvvet birimi Newton (N), alan birimi metrekare (m²) olduğu için SI birim sisteminde basınç birimi N/m² (Pascal) olur. (Doğru)\nII. Formülde kuvvet (F) pay kısmında yer aldığından, basınç yüzeye etki eden net dik kuvvetle doğru orantılıdır. (Doğru)\nIII. Yatay düzlemde duran katının yüzeye uyguladığı dik kuvvet kendi ağırlığına (G = m × g) eşittir. Ağırlık yer çekimi ivmesine (g) bağlı olduğu için basınç da yer çekimi ivmesine bağlıdır. (Doğru)\nBu nedenle I, II ve III yargılarının tamamı doğrudur."
+  },
+  {
+    "id": "fiz_07_345_002",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "I. Bir çivinin bir ucunun sivri yapılması\nII. Traktörlerin toprağa batmaması için arka tekerleklerinin geniş yapılması\nIII. Buz patenlerinin alt kısmındaki bıçakların ince yapılması\n\nYukarıdaki örneklerde anlatılan nesnelerin hangilerinde basıncın artışından yararlanılma amaçlanmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Katı basıncı P = F / S formülüyle bulunur. Kuvvet sabitken temas yüzeyi alanı (S) küçüldükçe basınç artar, temas yüzeyi alanı büyüdükçe basınç azalır.\nI. Çivinin ucunun sivri yapılması temas alanını küçültür ve basıncı artırır; böylece çivi yüzeye daha kolay saplanır. (Basıncın artması amaçlanmıştır.)\nII. Traktörün arka tekerleklerinin geniş yapılması temas alanını büyütür ve basıncı azaltır; böylece toprağa batması önlenir. (Basıncın azaltılması amaçlanmıştır.)\nIII. Buz pateni bıçaklarının ince yapılması temas alanını küçültür ve basıncı artırır; artan basınç buzun erimesini kolaylaştırarak kaymayı sağlar. (Basıncın artması amaçlanmıştır.)\nBu nedenle basıncın artışından yararlanılan örnekler I ve III'tür."
+  },
+  {
+    "id": "fiz_07_345_003",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Durgun sıvı basıncı,\nI. Sıvının yoğunluğu\nII. Yerçekimi ivmesi\nIII. Kabın şekli\ndeğişkenlerinden hangilerine bağlıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Durgun bir sıvının bir noktada oluşturduğu basınç P = h × d × g bağıntısıyla hesaplanır. Bu bağıntıda h sıvının açık yüzeyine olan derinliği, d sıvının yoğunluğunu (özkütlesini), g ise yerçekimi ivmesini gösterir. Dolayısıyla durgun sıvı basıncı sıvının yoğunluğuna (I) ve yerçekimi ivmesine (II) bağlıdır; kabın şekline (III) veya genişliğine bağlı değildir. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "fiz_07_345_004",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Toriçelli deneyi ile kılcallık olayı arasındaki farklılıklara,\n\nI. Toriçelli deneyinde sıvının boru içinde yükselmesinin nedeni açık hava basıncı iken, kılcallıkta ise adezyon ve kohezyon kuvvetleridir.\nII. Toriçelli deneyinde borunun üst ucu kapalı olması gerekirken, kılcallık olayında açık veya kapalı olabilir.\nIII. Toriçelli deneyinde kullanılan borunun kesit alanı sıvının boru içinde yükselme miktarını etkilemezken, kılcallık olayında etkiler.\n\ncümleleri ile verilenlerden hangileri örnek olarak gösterilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Toriçelli deneyinde cıvanın boru içinde yükselmesini sağlayan etken dışarıdaki açık hava basıncıdır; kılcallık olayında ise sıvının boru içinde yükselmesi veya alçalması sıvı ile boru arasındaki adezyon ve sıvı molekülleri arasındaki kohezyon kuvvetlerinin sonucudur (I doğru). Toriçelli deneyinde dış basıncı dengeleyebilmek için borunun üst ucu kapalı ve boşluk olmalıdır, kılcallıkta ise borunun üst ucu açık ya da kapalı olabilir (II doğru). Toriçelli deneyinde sıvı yüksekliği h = P₀ / (d·g) bağıntısına göre borunun kesit alanına bağlı değildir; ancak kılcallıkta boru daraldıkça (kesit alanı küçüldükçe) yükselme veya alçalma miktarı artar (III doğru)."
+  },
+  {
+    "id": "fiz_07_345_005",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen,\n\nI. İstanbul'da suyun 96 °C de, Erzurum'da 95 °C de kaynaması\nII. Tamamen kapalı bir kaptaki suyun, 100 °C tan daha yüksek sıcaklıklarda kaynaması\nIII. Üstüne basılan bir buzun kolay erimesi\n\nolaylarının hangilerinde basıncın artış ya da azalışının hal değişimine etkisi gözlenir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Basınç değişimi maddelerin erime ve kaynama noktalarını etkiler. Deniz seviyesinden yükseklere çıkıldıkça (Erzurum, İstanbul'dan daha yüksektedir) açık hava basıncı azalır; basınç azaldığı için su daha düşük sıcaklıkta kaynar (I doğru). Tamamen kapalı bir kapta su ısındıkça oluşan buhar kabın iç basıncını artırır; artan basınç kaynama noktasını yükselttiği için su 100 °C'tan yüksek sıcaklıklarda kaynar (II doğru). Buz erirken hacmi küçülen bir maddedir; bu nedenle üzerine basınç uygulandığında erime noktası düşer ve daha kolay erir (III doğru)."
+  },
+  {
+    "id": "fiz_07_345_006",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Açık hava basıncı ve kapalı kaptaki gaz basıncı ile ilgili,\n\nI. Tamamen kapalı cam bir kaptaki gaz basıncı açık hava basıncına bağlı değildir.\nII. Açık hava basıncı barometre ile ölçülür.\nIII. Kapalı kap içinde bulunan gaz molekülleri kabın her noktasına aynı basıncı uygular.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Cam gibi esnemeyen ve tamamen kapalı bir kap içerisindeki gaz dış ortamdan yalıtılmış olduğundan, dışarıdaki açık hava basıncının değişmesi içerideki gazın basıncını etkilemez (I doğru). Açık hava basıncını ölçmek için kullanılan alete barometre denir (II doğru). Kapalı kaptaki gaz molekülleri kabın iç hacmine homojen dağılır ve sürekli çarpmalar yaparak kabın iç yüzeyinin her noktasına aynı büyüklükte basınç uygular (III doğru)."
+  },
+  {
+    "id": "fiz_07_345_007",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Aşağıda bazı ölçüm araçları verilmiştir.\n\nI. Kalorimetre kabı\nII. Altimetre\nIII. Batimetre\nIV. Manometre\n\nBuna göre, bu aletlerden hangileri basınç ölçümü ile çalışan aletlerdendir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız IV",
+      "B) II ve III",
+      "C) I, II ve III",
+      "D) II, III ve IV",
+      "E) III ve IV"
+    ],
+    "cevap": "D) II, III ve IV",
+    "aciklama": "Kalorimetre kabı, maddeler arasındaki ısı alışverişini ve sıcaklık değişimini ölçen bir araçtır; basınç ölçümüyle çalışmaz (I yanlış). Altimetre, yükseklik arttıkça azalan açık hava basıncını ölçerek deniz seviyesinden yüksekliği (rakımı) belirler (II doğru). Batimetre, su altına inildikçe artan sıvı basıncını ölçerek derinliği belirler (III doğru). Manometre ise kapalı kaplardaki gazların basıncını ölçen alettir (IV doğru)."
+  },
+  {
+    "id": "fiz_07_345_008",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen,\nI. Havada uçan bir uçağın kanadının, uçağı yukarı kaldırması\nII. İki bölmeli bir cenderenin bir kolundaki pistona bir kuvvet uyguladığımızda, diğer koldaki pistonun yukarıya doğru hareket etmesi\nIII. Otomobillerin fren pedalına basılınca, oluşan basınç etkisinin fren disklerine iletilmesi\nIV. Bir sandalın nehirde yüzmesi\nörneklerinden hangileri, Pascal Prensibi ile ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve IV",
+      "B) II ve III",
+      "C) II ve IV",
+      "D) I, II ve III",
+      "E) Yalnız III"
+    ],
+    "cevap": "B) II ve III",
+    "aciklama": "Pascal Prensibi, kapalı bir kaptaki sıvının üzerine uygulanan basıncı sıvının her noktasına ve kabın iç yüzeylerine aynı büyüklükte iletmesi ilkesidir.\n- I. öncül: Uçak kanadının uçağı yukarı kaldırması, akışkanın hızının arttığı yerde basıncın azalmasıyla (Bernoulli İlkesi) ilgilidir.\n- II. öncül: İki bölmeli su cenderesinde bir pistona uygulanan basınç sıvı tarafından diğer pistona aynen iletilerek onu yukarı iter (Pascal Prensibi).\n- III. öncül: Otomobillerin hidrolik fren sisteminde pedala basıldığında oluşan basınç, fren sıvısı yardımıyla fren disklerine aynen iletilir (Pascal Prensibi).\n- IV. öncül: Sandalın nehirde yüzmesi sıvının kaldırma kuvvetiyle (Arşimet İlkesi) ilgilidir.\nDoğru cevap B) II ve III seçeneğidir."
+  },
+  {
+    "id": "fiz_07_345_009",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Kolay",
+    "soru": "I. İtfaiye merdivenlerinin tasarımı\nII. Formula - 1 araçlarının tasarımı\nIII. Serbest bırakılan helyum gazı dolu bir balonun yükseldikten bir süre sonra patlaması\nIV. Sıvı ilaçların şişelerinden şırınga yardımıyla çekilmesi\nYukarıda verilen çalışmalardan hangilerinde Bernolli ilkelerinden yararlanılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve IV",
+      "B) II ve III",
+      "C) Yalnız II",
+      "D) I, II ve IV",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) Yalnız II",
+    "aciklama": "Bernoulli İlkesi, hareket hâlindeki akışkanların hızının arttığı yerde basıncının azaldığını açıklar.\n- I. öncül: İtfaiye merdivenlerinin tasarımında ağır merdiveni kaldırmak için hidrolik sistemler (Pascal Prensibi) kullanılır.\n- II. öncül: Formula - 1 araçlarının tasarımında, aracın altından ve üstünden geçen havanın hızları farklılaştırılarak basınç farkı oluşturulur ve aracın yere daha iyi tutunması sağlanır (Bernoulli İlkesi).\n- III. öncül: Serbest bırakılan helyum balonunun yükseldikçe patlaması, yükseklere çıkıldıkça açık hava basıncının azalması ve balonun genleşmesiyle ilgilidir.\n- IV. öncül: Şırınga ile ilaç çekilmesi, piston çekildiğinde iç basıncın düşmesi ve açık hava basıncının sıvıyı şırıngaya itmesiyle gerçekleşir.\nDoğru cevap C) Yalnız II seçeneğidir."
+  },
+  {
+    "id": "fiz_07_345_010",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Bir kapta bulunan suya atılan bir cisme etki eden kaldırma kuvveti;\nI. Cismin sıvı içindeki batan hacmi\nII. Sıvının özkütlesi\nIII. Yerçekimi ivmesi\nniceliklerinden hangilerine bağlıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Sıvı içindeki bir cisme etki eden kaldırma kuvveti Fk = Vbatan × dsıvı × g formülüyle hesaplanır. Bu ifadeye göre kaldırma kuvveti; cismin sıvı içindeki batan hacmine (Vbatan), sıvının özkütlesine (dsıvı) ve ortamın yerçekimi ivmesine (g) bağlıdır. Dolayısıyla verilen üç niceliğin tamamı kaldırma kuvvetini etkiler."
+  },
+  {
+    "id": "fiz_07_345_011",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "İçinde sıvı bulunan bir kaba atıldığında yüzen bir cismin sıvıya batan hacminin ölçüsü,\nI. Ölçümün yapıldığı yerin Dünya üzerindeki konumu\nII. Cismin özkütlesi\nIII. Sıvının özkütlesi\nniceliklerinden hangilerine bağlı olarak değişebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Sıvıda yüzen bir cisim dengede olduğu için cisme etki eden kaldırma kuvveti cismin ağırlığına eşittir (Fk = G). Bunu formülle yazarsak Vbatan × dsıvı × g = Vcisim × dcisim × g olur. Eşitliğin her iki tarafındaki yerçekimi ivmesi (g) birbirini sadeleştirdiğinden Vbatan = Vcisim × (dcisim / dsıvı) elde edilir. Bu nedenle yerçekimi ivmesinin değiştiği Dünya üzerindeki konum (I) batan hacmi değiştirmez; batan hacim cismin özkütlesine (II) ve sıvının özkütlesine (III) bağlıdır."
+  },
+  {
+    "id": "fiz_07_345_012",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Altay; içinde su bulunan yatay zemindeki bir kaba hacimleri birbirine eşit, her biri içi dolu küre şeklindeki alüminyum, demir ve tahtadan yapılmış üç topu bıraktığında ilk ikisinin batarken tahtanın yüzdüğünü gözlemliyor.\nDemirin özkütlesi alüminyumun özkütlesinden büyük olduğuna göre\nI. Demir ve alüminyum topa, suyun uyguladığı kaldırma kuvveti eşit büyüklüktedir.\nII. Tahta topa, ağırlığına eşit büyüklükte kaldırma kuvveti etki eder.\nIII. Tahta top diğerlerinden daha fazla hacimde suyun yerini değiştirir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Kaldırma kuvveti Fk = Vbatan × dsu × g formülüyle bulunur. Demir ve alüminyum toplar tamamen battığı için suya batan hacimleri kendi hacimlerine eşit ve birbirinin aynısıdır; özkütleleri farklı olsa da batan hacimleri eşit olduğundan ikisine de aynı büyüklükte kaldırma kuvveti etki eder (I doğru). Yüzmekte olan cisimlere etki eden kaldırma kuvveti her zaman ağırlıklarına eşittir, bu nedenle tahta topa ağırlığı kadar kaldırma kuvveti uygulanır (II doğru). Bir cismin yerini değiştirdiği su hacmi, suya batan hacmi kadardır. Tamamen batan demir ve alüminyum toplar kendi hacimleri kadar su taşırırken yüzen tahta topun batan hacmi kendi hacminden küçük olduğundan daha az suyun yerini değiştirir (III yanlış)."
+  },
+  {
+    "id": "fiz_07_345_013",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Kaldırma kuvveti ile ilgili,\n\nI. Bir kapta bulunan sıvının içine atılan katı bir cisme etki eden kaldırma kuvveti, sıvının derinliğine bağlıdır.\nII. Kaldırma kuvveti temas gerektiren bir kuvvettir.\nIII. Açık hava, içinde bulunan cisimlere yukarı yönlü bir kaldırma kuvveti uygular.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Kaldırma kuvveti, akışkanların (sıvı ve gazların) içindeki cisimlere basınç farkından dolayı yukarı yönde uyguladığı kuvvettir ve F_k = V_batan × d_sıvı × g bağıntısıyla ifade edilir.\n• I. yargı yanlıştır: Kaldırma kuvveti cismin batan hacmine, akışkanın özkütlesine ve yer çekimi ivmesine bağlıdır; sıvının derinliğine bağlı değildir.\n• II. yargı doğrudur: Kaldırma kuvveti, akışkanın cismin yüzeyine temas ederek oluşturduğu basınç kuvvetlerinin bileşkesidir; bu yüzden temas gerektiren bir kuvvettir.\n• III. yargı doğrudur: Açık hava da bir akışkandır ve içinde bulunan tüm cisimlere yukarı yönlü bir kaldırma kuvveti uygular.\nDoğru yargılar II ve III olduğundan cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_07_345_014",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Günlük hayatta kullanılan taşıt türlerinden,\n\nI. Uçak\nII. Denizaltı\nIII. Gezi balonu\n\nile verilenlerden hangilerinin çalışması, Archimedes ve Bernoulli yasalarının birlikte uygulanmasıyla gerçekleşir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Akışkan mekaniğinde Archimedes ilkesi akışkan içindeki cisimlere etki eden kaldırma kuvvetini, Bernoulli ilkesi ise akışkanın hızının arttığı yerde basıncının azaldığını açıklar.\n• I. Uçak: Hava içinde bulunduğu için havanın kaldırma kuvvetine (Archimedes ilkesi) maruz kalır; aynı zamanda kanatların özel kavisli yapısı sayesinde kanadın üstünden geçen hava hızlanıp basıncı düşürerek (Bernoulli ilkesi) kaldırma/taşıma kuvveti oluşturur. Yani iki yasa birlikte etkilidir.\n• II. Denizaltı: Suyun kaldırma kuvveti ve dalma-yüzme için ortalama özkütlenin değiştirilmesi (Archimedes ilkesi) prensibiyle çalışır; Bernoulli ilkesiyle çalışmaz.\n• III. Gezi balonu: İçindeki havanın ısıtılmasıyla özkütlesinin düşürülmesi ve açık havanın kaldırma kuvveti (Archimedes ilkesi) sayesinde yükselir; Bernoulli ilkesiyle çalışmaz.\nBu nedenle cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_07_345_015",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Ağzına kadar özkütlesi d olan sıvıyla doldurulmuş bir kaba kütlesi m olan türdeş bir cisim atılıyor.\n\nTaşan sıvının kütlesi m ye eşit olduğuna göre;\nI. Taşan sıvının hacmi, cismin hacmine eşittir.\nII. Cismin özkütlesi, sıvının özkütlesinden büyüktür.\nIII. Cisme etki eden kaldırma kuvvetinin büyüklüğü, cismin ağırlığına eşittir.\n\nyargılarından hangileri doğru olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Ağzına kadar sıvı dolu bir taşırma kabına bir cisim bırakıldığında, cisme etki eden kaldırma kuvveti taşan sıvının ağırlığına eşittir (F_kaldırma = G_taşan). Taşan sıvının kütlesi m olduğuna göre taşan sıvının ağırlığı m·g, yani cismin ağırlığına eşittir. Bu durum cisme etki eden kaldırma kuvvetinin cismin ağırlığına eşit olduğunu gösterir (III. yargı kesinlikle doğrudur). Sıvıda batan cisimlerde kaldırma kuvveti cismin ağırlığından küçük olur ve cismin kütlesinden daha az sıvı taşar; bu nedenle cismin özkütlesi sıvının özkütlesinden büyük olamaz (II. yargı yanlıştır). Cisim sıvıda askıda kalıyorsa (özkütlesi sıvınınkine eşitse) tamamı sıvının içine girer ve kendi hacmi kadar sıvı taşırır; yüzen bir cisim ise hacminin bir kısmı dışarıda kaldığı için kendi hacminden daha az sıvı taşırır. Soru \"doğru olabilir?\" diye sorduğu için askıda kalma durumu göz önüne alınarak I. yargı da doğru olabilir. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "fiz_07_345_016",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Taşma seviyesine kadar su dolu bir kaba, kendi içinde türdeş K ve L cisimleri ayrı ayrı bırakıldığında kaptan taşırdıkları su hacimlerinin eşit olduğu gözlemleniyor.\n\nBuna göre, K ve L cisimlerine ait,\nI. Suya batan hacim\nII. Özkütle\nIII. Kaldırma kuvveti\n\nniceliklerinden hangileri kesinlikle eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Taşma seviyesine kadar su dolu bir kaba bırakılan her cisim, suya batan hacmi kadar su taşırır. K ve L cisimlerinin taşırdıkları su hacimleri eşit olduğuna göre suya batan hacimleri (V_batan) kesinlikle eşittir (I. yargı doğrudur). Sıvının cisimlere uyguladığı kaldırma kuvveti F_kaldırma = V_batan × d_sıvı × g formülüyle hesaplanır. İki cisim de aynı suda (d_sıvı aynı), aynı yerde (g aynı) ve eşit batan hacme (V_batan aynı) sahip olduğundan etki eden kaldırma kuvvetleri kesinlikle eşittir (III. yargı doğrudur). Ancak özkütleleri farklı olabilir; örneğin hacmi V olup tamamı batarak askıda kalan bir cisim ile hacmi 2V olup yarısı batarak yüzen bir cismin taşırdıkları su hacimleri V olarak eşit olsa da özkütleleri farklıdır (II. yargı kesin değildir). Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_07_345_017",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "Orta",
+    "soru": "Bir cisim, su içerisinde iken bir dinamometre ile tartılırsa, kaldırma kuvvetinin etkisiyle, cismin ağırlığı gerçek ağırlığından daha küçük çıkar.\n\nAğırlığı 20 N olan bir cisim suda tartıldığında 16 N, K sıvısında tartıldığında 12 N gelmektedir.\n\nSuyun özkütlesi d_S, K sıvısının özkütlesi d_K olduğuna göre, d_S / d_K oranı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/4",
+      "B) 1/3",
+      "C) 1/2",
+      "D) 2/3",
+      "E) 2"
+    ],
+    "cevap": "C) 1/2",
+    "aciklama": "Bir cisme etki eden kaldırma kuvveti, cismin gerçek ağırlığı ile sıvı içinde dinamometrede okunan değer arasındaki farka eşittir ve F_kaldırma = V_batan × d_sıvı × g formülüyle hesaplanır. Cismin gerçek ağırlığı 20 N'dur. Suda tartıldığında 16 N geldiğine göre suyun uyguladığı kaldırma kuvveti F_S = 20 - 16 = 4 N olur. K sıvısında tartıldığında 12 N geldiğine göre K sıvısının uyguladığı kaldırma kuvveti F_K = 20 - 12 = 8 N olur. Her iki durumda da dinamometre sıfırdan farklı bir değer gösterdiği için cisim her iki sıvıda da tamamen batmış (V_batan = V_cisim) durumdadır. Batan hacimler ve yer çekimi ivmesi (g) aynı olduğundan kaldırma kuvvetlerinin oranı sıvıların özkütleleri oranına eşittir: d_S / d_K = F_S / F_K = 4 / 8 = 1/2 bulunur. Doğru cevap C'dir."
+  },
+  {
+    "id": "fiz_07_345_018",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Sıvı dolu kaba atılan bir cismin sıvıya batan hacminin, ağırlığına bağlı olduğunu ispatlamak amacı ile,\n\nI. Kütleleri eşit iki cismi Ekvatorda ve Kutuplarda aynı cins sıvı bulunan kaba bırakmak\nII. Ağırlıkları eşit iki cismi, içinde farklı cins sıvılar bulunan kaplara bırakmak\nIII. Cismi önce sıvıya bırakmak sonra cismi iki eşit parçaya bölüp parçalardan bir tanesini sıvıya bırakmak\n\ndeneylerinden hangileri yapılabilir?\n(Cisimler bırakıldığı sıvılarda yüzmektedir.)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "Yüzen bir cisme etki eden kaldırma kuvveti, cismin ağırlığına eşittir:\nV_batan × d_sıvı × g = m × g\n\nEşitliğin her iki tarafındaki yerçekimi ivmesi (g) sadeleştiğinde batan hacim ifadesi:\nV_batan = m / d_sıvı olur.\n\nBatan hacmin ağırlığa bağlı olduğunu ispatlamak için diğer değişkenler (sıvının özkütlesi ve cismin özkütlesi gibi) sabit tutulup yalnızca ağırlık değiştirilmelidir:\n- I. deney: Kütleleri eşit cisimlerin Ekvatorda ve Kutuplarda ağırlıkları (m × g) farklıdır; ancak formülde g sadeleştiği için batan hacimleri (m / d_sıvı) aynı kalır. Ağırlık değişmesine rağmen batan hacim değişmediğinden batan hacmin ağırlığa bağlı olduğu bu deneyle ispatlanamaz.\n- II. deney: Ağırlıklar aynı tutulup sıvıların cinsi değiştirilmiştir. Bu deney batan hacmin sıvı özkütlesine bağlılığını inceler.\n- III. deney: Cisim iki eşit parçaya bölündüğünde özkütlesi ve bırakıldığı sıvı aynı kalır, yalnızca ağırlığı yarıya iner. Ağırlık yarıya indiğinde batan hacmin de yarıya indiği gözlemlenir ve böylece batan hacmin ağırlığa bağlı olduğu ispatlanır.\n\nDoğru cevap B) Yalnız III'tür."
+  },
+  {
+    "id": "fiz_07_345_019",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Günlük hayatta gözlemlediğimiz bazı olaylar aşağıdaki gibi ifade edilmiştir:\n\nI. Gemilerin suda yüzmesi\nII. Balonların havada uçması\nIII. Böceklerin su yüzeyinde batmadan yürüyebilmesi\n\nBuna göre, bu olaylardan hangileri kaldırma kuvveti ile ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Akışkanlar (sıvılar ve gazlar), içlerinde bulunan cisimlere ağırlığa zıt yönde bir kaldırma kuvveti uygular. Gemilerin suda yüzmesi suyun (sıvının) uyguladığı kaldırma kuvvetinin geminin ağırlığını dengelemesi sayesinde gerçekleşir (I doğru). Balonların havada uçması ise havanın (gazın) balona uyguladığı kaldırma kuvvetinin balonun toplam ağırlığını dengelemesi veya aşmasıyla olur (II doğru). Böceklerin su yüzeyinde batmadan yürüyebilmesi ise kaldırma kuvvetiyle değil, su moleküllerinin birbirini çekmesinden kaynaklanan yüzey gerilimi ile ilgilidir (III yanlış). Bu nedenle doğru cevap B) I ve II'dir."
+  },
+  {
+    "id": "fiz_07_345_020",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "İçinde durgun su bulunan bir havuzda içinde bir çocuğun bulunduğu bir bot durmaktadır. Bu durumda havuzdaki su yüksekliği h, suyun bota uyguladığı kaldırma kuvvetinin büyüklüğü F_K dir.\n\nÇocuk botun üzerinden suya inip yüzerek bottan uzaklaşırsa, h ve F_K niceliklerinin değişimi için ne söylenebilir?\n(Çocuğun suya inmesi sırasında havuzdan su taşmıyor ve çocuğun ortalama özkütlesi sudan küçük kabul edilecek.)",
+    "gorsel": null,
+    "siklar": [
+      "A) h: Artar, F_K: Artar",
+      "B) h: Artar, F_K: Azalır",
+      "C) h: Değişmez, F_K: Azalır",
+      "D) h: Değişmez, F_K: Değişmez",
+      "E) h: Azalır, F_K: Azalır"
+    ],
+    "cevap": "C) h: Değişmez, F_K: Azalır",
+    "aciklama": "Yüzen cisimlere etki eden kaldırma kuvveti, cismin ağırlığına eşittir. İlk durumda bot ve çocuk birlikte yüzdüğü için suyun bota uyguladığı kaldırma kuvveti F_K = G_bot + G_çocuk kadardır. Çocuk suya indiğinde ortalama özkütlesi sudan küçük olduğu için suda yüzer; bu durumda çocuğun ağırlığını suyun çocuğa uyguladığı kaldırma kuvveti dengeler, bota etki eden kaldırma kuvveti ise yalnızca G_bot olur. Dolayısıyla F_K azalır. Her iki durumda da suya uygulanan toplam kaldırma kuvveti (G_bot + G_çocuk) değişmediğinden, F_toplam = V_batan × d_su × g bağıntısına göre toplam yer değiştiren su hacmi aynı kalır. Bu nedenle havuzdaki su yüksekliği h değişmez."
+  },
+  {
+    "id": "fiz_07_345_021",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "7. Basınç ve Kaldırma Kuvveti",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Tüm özellikleri aynı olan özdeş iki yük gemisinden biri tuz oranı çok düşük olan Kuzey Buz Denizi'nde diğeri ise tuz oranı çok yüksek olan Kızıldeniz'de yüzerek yoluna devam etmektedir.\n\nBuna göre,\n\nI. Kızıldeniz'de yüzen geminin suya batan hacmi diğerine göre daha küçüktür.\nII. Kızıldeniz'de yüzen gemiye etki eden kaldırma kuvveti diğerine göre daha büyüktür.\nIII. Kuzey Buz Denizinin ortalama özkütlesi diğerine göre daha küçüktür.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Suyun tuzluluk oranı arttıkça özkütlesi artar. Bu yüzden tuz oranı çok düşük olan Kuzey Buz Denizi'nin ortalama özkütlesi, Kızıldeniz'inkinden daha küçüktür (III doğru). İki gemi özdeş olduğu için ağırlıkları (G) eşittir ve her ikisi de yüzmektedir. Yüzen cisimlerde kaldırma kuvveti ağırlığa eşit (F_K = G) olduğundan, iki gemiye etki eden kaldırma kuvvetleri birbirine eşittir (II yanlış). Kaldırma kuvveti F_K = V_batan × d_sıvı × g formülüyle hesaplanır. Kaldırma kuvveti aynı kaldığı için, özkütlesi (d_sıvı) daha büyük olan Kızıldeniz'deki geminin suya batan hacmi (V_batan) daha küçük olur (I doğru)."
   }
 ]

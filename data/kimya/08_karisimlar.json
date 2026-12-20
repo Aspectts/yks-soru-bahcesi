@@ -2276,5 +2276,328 @@
     ],
     "cevap": "E) 190",
     "aciklama": "Başlangıçtaki 200 g çözeltinin %15'i tuzdur: m(tuz) = 200 × 15 / 100 = 30 g. Çözeltiye 50 g su ve x g tuz eklendiğinde yeni tuz kütlesi (30 + x) g, toplam çözelti kütlesi ise (200 + 50 + x) = (250 + x) g olur. Son çözelti kütlece %50'lik olduğu için: (30 + x) / (250 + x) = 50 / 100 = 0,50. Buradan 30 + x = 125 + 0,50x elde edilir; 0,50x = 95 ve x = 190 gram bulunur."
+  },
+  {
+    "id": "kim_08_ayd_vis_001",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Şekildeki U borusunun A kolunda %10 derişimli, B kolunda ise %20 derişimli şeker çözeltileri bulunmaktadır.\n\nBuna göre;\nI. Zamanla B kolunda sıvı yüksekliği artar.\nII. A kolundaki çözeltinin özkütlesi değişmez.\nIII. Şeker molekülleri A kolundan B koluna doğru yarı geçirgen zardan geçerler.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_ayd_p253_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Yarı geçirgen zar, yalnızca çözücü (su) moleküllerinin geçişine izin verir; çözünmüş şeker molekülleri zardan geçemez (III. yargı yanlıştır). Osmoz olayında su molekülleri, derişimi düşük olan (seyreltik) A kolundan (%10) derişimi yüksek olan (derişik) B koluna (%20) doğru geçer. Bu nedenle zamanla B kolundaki sıvı seviyesi yükselir (I. yargı doğrudur). A kolundan su çıkışı gerçekleştiği için A kolundaki şeker çözeltisi daha derişik hale gelir ve özkütlesi artar (II. yargı yanlıştır). Doğru cevap A) Yalnız I'dir."
+  },
+  {
+    "id": "kim_08_ayd_vis_002",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Şekildeki sistemde yarı geçirgen zarla ayrılmış X tuzu çözeltileri bulunmaktadır.\n\nZamanla A bölmesindeki çözeltinin yüksekliği arttığına göre;\nI. A çözeltisi daha seyreltiktir.\nII. B bölmesinden A bölmesine çözücü geçişi olur.\nIII. B bölmesinin özkütlesi zamanla azalır.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_ayd_p253_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Zamanla A bölmesindeki çözelti seviyesinin yükselmesi, B bölmesinden A bölmesine doğru çözücü (su) geçişi olduğunu gösterir (II. yargı doğrudur). Osmozda çözücü geçişi daima seyreltik çözeltiden derişik çözeltiye doğrudur; bu nedenle A bölmesindeki çözelti daha derişik, B bölmesindeki çözelti ise daha seyreltiktir (I. yargı yanlıştır). B bölmesi su kaybettikçe içindeki tuzun derişimi ve çözeltinin özkütlesi zamanla artar (III. yargı yanlıştır). Doğru cevap B) Yalnız II'dir."
+  },
+  {
+    "id": "kim_08_ayd_vis_003",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki kaplarda bulunan çözeltiler arasında seçici geçirgen zar bulunmaktadır.\n\nA kabındaki osmotik basınç B kabındakinden yüksek olduğuna göre, A ve B kaplarında bulunan çözeltilerin derişimleri;\nI. A: %5 - %15 | B: %3 - %19\nII. A: %2 - %14 | B: %7 - %11\nIII. A: %1 - %3 | B: %5 - %10\nYukarıdakilerden hangileri gibi olabilir?",
+    "gorsel": "img/kim_ayd_p253_q8.jpg",
+    "siklar": [
+      "A) I, II ve III",
+      "B) II ve III",
+      "C) I ve II",
+      "D) Yalnız II",
+      "E) Yalnız I"
+    ],
+    "cevap": "D) Yalnız II",
+    "aciklama": "Seçici geçirgen zarla ayrılmış iki bölme arasındaki osmotik basınç farkı, bölmeler arasındaki derişim farkı ile doğru orantılıdır. Derişim farkı ne kadar büyükse osmotik basınç da o kadar yüksektir. Her öncül için A ve B kaplarındaki derişim farklarını karşılaştıralım:\n- I. durumda A'daki fark |15 - 5| = %10, B'deki fark |19 - 3| = %16'dır (A < B, olamaz).\n- II. durumda A'daki fark |14 - 2| = %12, B'deki fark |11 - 7| = %4'tür (A > B, olabilir).\n- III. durumda A'daki fark |3 - 1| = %2, B'deki fark |10 - 5| = %5'tir (A < B, olamaz).\nBuna göre yalnızca II. durumdaki derişimler verildiği gibi olabilir. Doğru cevap D) Yalnız II'dir."
+  },
+  {
+    "id": "kim_08_ayd_vis_004",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki kapta bölmelerden birisinde saf su diğerinde ise tuzlu su olduğu bilinmektedir.\n\nTuzlu suyun olduğu bölmenin anlaşılabilmesi için;\nI. Beklendiğinde sıvı seviyesinin yükselmesi\nII. Elektrik iletkenliği\nIII. Osmotik basıncın yönü\nözelliklerinden hangilerinden yararlanılabilir?",
+    "gorsel": "img/kim_ayd_p253_q9.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Tuzlu su ve saf su bölmelerini ayırt etmek için verilen üç özellikten de yararlanılabilir:\nI. Osmoz nedeniyle saf sudan tuzlu suya doğru su geçişi olur ve zamanla tuzlu su bulunan bölmenin sıvı seviyesi yükselir.\nII. Tuzlu su iyon içerdiğinden elektrik akımını iletirken, saf su elektrik akımını iletmez.\nIII. Osmotik basınç derişimi fazla olan (tuzlu su) tarafta daha yüksektir; dolayısıyla osmotik basıncın ve su geçişinin yönüne bakılarak tuzlu su bölmesi belirlenebilir.\nDoğru cevap E) I, II ve III'tür."
+  },
+  {
+    "id": "kim_08_ayd_vis_005",
+    "kaynak": "Aydın Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Yukarıda X sıvısının bileşenlerine ayrılması için kurulmuş düzenek verilmiştir.\n\nBuna göre;\n\nI. X sıvısı, kaynama noktaları birbirine çok yakın en az iki farklı sıvıdan oluşmaktadır.\nII. Kaynama noktası en yüksek olan sıvı toplama kabında en fazla miktarda bulunur.\nIII. Bu yöntemle maddeler saf olarak elde edilemez.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_ayd_p258_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Görselde termometre, fraksiyon (ayrımsal damıtma) kolonu, soğutucu ve toplama kabından oluşan ayrımsal damıtma düzeneği verilmiştir.\n\nI. Ayrımsal damıtma yöntemi, birbiri içinde çözünen (homojen) ve kaynama noktaları birbirine yakın olan en az iki farklı sıvıdan oluşan karışımları ayırmak için kullanılır. Bu nedenle I. ifade doğrudur.\n\nII. Karışım ısıtıldığında kaynama noktası en düşük (uçuculuğu en fazla) olan sıvı daha önce buharlaşır, soğutucuda yoğuşarak toplama kabında en fazla miktarda toplanır. Kaynama noktası en yüksek olan sıvı ise büyük oranda damıtma balonunda kalır. Bu nedenle II. ifade yanlıştır.\n\nIII. Sıvılar her sıcaklıkta buharlaştığı için ayrımsal damıtma sırasında kaynama noktası yüksek olan sıvıdan da bir miktar buharlaşarak toplama kabına geçer. Bu yüzden bu yöntemle maddeler %100 saf olarak elde edilemez. Bu nedenle III. ifade doğrudur.\n\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_vis_001",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Balın bazı bileşenleri ve bu bileşenlerin baldaki kütlece % derişimleri yukarıda verilmiştir.\nBuna göre bal ile ilgili;\nI. Sakkaroz bakımından seyreltiktir.\nII. Glukoz bakımından fruktoza göre daha derişiktir.\nIII. Fruktoz miktarı diğer bileşenlerden fazladır.\nyargılarından hangileri yanlıştır?",
+    "gorsel": "img/kim_orb_p242_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Çözelti veya karışımlarda bir bileşenin kütlece yüzdesi arttıkça o bileşen bakımından derişim artar, azaldıkça seyrelir.\n• I. ifade doğrudur: Sakkaroz oranı %2 ile verilenler arasında en düşük değerdedir, dolayısıyla sakkaroz bakımından seyreltiktir.\n• II. ifade yanlıştır: Glukoz oranı (%31), fruktoz oranından (%38) daha küçüktür. Bu nedenle bal, glukoz bakımından fruktoza göre daha derişik değil, daha seyreltiktir.\n• III. ifade doğrudur: Fruktoz (%38), glukoz (%31) ve sakkarozun (%2) toplamı %71 eder. Balın geri kalan tüm bileşenlerinin toplam oranı en fazla 100 - 71 = %29 olabileceğinden, %38 oranındaki fruktoz miktarı baldaki diğer tüm bileşenlerden tek tek fazladır.\nYanlış olan yalnız II olduğu için cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_08_orb_vis_002",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Yukarıda NaOH katısının saf suda çözünmesiyle ilgili çözünen kütlesinin çözelti kütlesiyle değişimini gösteren grafik verilmiştir.\nBu çözeltiyle ilgili,\nI. Çözücü kütlesi 200 gramdır.\nII. Oluşan çözelti kütlece %40' lıktır.\nIII. 120 g NaOH eklendiğinde çözelti doygunluğa ulaşmıştır.\nyukarıda verilen ifadelerden hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p243_q9.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "Grafikte düşey eksen çözünen NaOH kütlesini (120 g), yatay eksen ise oluşan toplam çözelti kütlesini (200 g) göstermektedir.\n• I. ifade yanlıştır: 200 g olan değer çözücü (su) kütlesi değil, çözelti (çözünen + çözücü) kütlesidir. Çözücü kütlesi = 200 - 120 = 80 gramdır.\n• II. ifade yanlıştır: Kütlece % derişim = (Çözünen kütlesi / Çözelti kütlesi) × 100 = (120 / 200) × 100 = %60 bulunur.\n• III. ifade doğrudur: Grafikte çözünen kütlesi 120 grama ulaştıktan sonra eğri yataylaşarak sabit kalmıştır. Bu durum daha fazla NaOH çözünmediğini, yani 120 g NaOH eklendiğinde çözeltinin doygunluğa ulaştığını gösterir.\nDoğru olan yalnız III olduğu için cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_08_orb_vis_003",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Yukarıda lavanta kolonyasının içerisindeki sıvıların hacimce % bileşimleri verilmiştir.\n\n4,5 mL lavanta esansı içeren bir kolonyadaki su ve alkol hacimleri aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": "img/kim_orb_p244_q4.jpg",
+    "siklar": [
+      "A) Alkol: 7,5, Su: 16,5",
+      "B) Alkol: 16,5, Su: 13,5",
+      "C) Alkol: 9, Su: 16,5",
+      "D) Alkol: 16,5, Su: 9",
+      "E) Alkol: 9, Su: 13,5"
+    ],
+    "cevap": "C) Alkol: 9, Su: 16,5",
+    "aciklama": "Daire grafiğinde lavanta esansı %15, alkol %30 ve su %55 oranında verilmiştir. %15'lik lavanta esansı 4,5 mL olduğuna göre oran-orantı kurularak diğer bileşenlerin hacimleri bulunur: %30, %15'in 2 katı olduğu için alkol hacmi 4,5 × 2 = 9 mL olur. Toplam kolonya hacmi 4,5 × 100 / 15 = 30 mL olduğundan su hacmi de 30 × (55 / 100) = 16,5 mL (veya 30 - 4,5 - 9 = 16,5 mL) bulunur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "kim_08_orb_vis_004",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki görselde ppm ve kütlece yüzde derişim şematize edilmiştir.\n\nBuna göre;\nI. ppm çok küçük derişimleri ifade etmek için kullanılır.\nII. Kütlece %1 derişim, 1 ppm den daha fazla çözünen vardır.\nIII. Kütlece % derişim yüzdelik kısmı, ppm ise milyonda kısmı ifade eder.\n\nyargılarından hangilerine ulaşılabilir?",
+    "gorsel": "img/kim_orb_p245_q9.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "I. ppm (parts per million / milyonda bir kısım), çok düşük (eser miktardaki) derişimleri ifade etmek için kullanılan bir derişim birimidir (doğru). II. Kütlece %1'lik bir çözelti 100 g çözeltide 1 g, yani 1 000 000 g çözeltide 10 000 g çözünen içerir (10 000 ppm). Bu nedenle kütlece %1 derişimde 1 ppm'den çok daha fazla çözünen madde vardır (doğru). III. Kütlece % derişim 100 birim çözeltideki çözünen miktarını (yüzdelik kısmı), ppm ise 1 000 000 birim çözeltideki çözünen miktarını (milyonda kısmı) ifade eder (doğru). Üç yargıya da ulaşılabilir. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_08_orb_vis_005",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki tabloda farklı denizlerdeki tuz oranları verilmiştir.\n\nBu tabloya göre;\nI. Baltık Denizi'ndeki 1kg deniz suyu 10 gram tuz içerir.\nII. Akdeniz'deki tuz derişimi Karadeniz'deki tuz derişiminin 2 katıdır.\nIII. Tuz üretimi için en uygun olanı Kızıldeniz'dir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p245_q10.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "I. Baltık Denizi'nin tuzluluğu kütlece %1,0'dır. 1 kg = 1000 g deniz suyu olduğundan, içerdiği tuz miktarı 1000 × (1,0 / 100) = 10 g olur (doğru). II. Akdeniz'in tuzluluğu %3,6, Karadeniz'in tuzluluğu %1,8'dir; 3,6 / 1,8 = 2 olduğu için Akdeniz'deki tuz derişimi Karadeniz'dekinin 2 katıdır (doğru). III. Tablodaki en yüksek tuzluluk oranı %6,5 ile Kızıldeniz'e aittir; bu yüzden aynı miktarda sudan en fazla tuz Kızıldeniz'den elde edileceğinden tuz üretimi için en uygun olanıdır (doğru). Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "kim_08_orb_vis_006",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki kaplarda aynı sıcaklıkta doymamış ve doymuş NaCl çözeltileri vardır.\nBu çözeltilere ait,\nI. Kaynama noktası\nII. Donma noktası\nIII. Elektrik iletkenliği\nyukarıdaki özelliklerden hangilerinde a>b ilişkisi bulunur?",
+    "gorsel": "img/kim_orb_p246_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Aynı sıcaklıkta doymuş NaCl çözeltisi (b), doymamış NaCl çözeltisinden (a) daha derişiktir (birim hacimde çözünen iyon sayısı daha fazladır). Çözeltilerde çözünen madde derişimi arttıkça:\n• Kaynama noktası yükselir (b > a).\n• Donma noktası alçalır, yani daha düşük sıcaklığa iner (a > b).\n• Ortamdaki iyon derişimi arttığı için elektrik iletkenliği artar (b > a).\nBu nedenle yalnızca II. özellikte (donma noktası) a > b ilişkisi bulunur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "kim_08_orb_vis_007",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Şekildeki kaplarda bulunan saf su örneklerine aynı şartlarda üzerlerinde bulunan miktarlarda şeker atılarak çözülüyor.\nElde edilen bu çözeltilerin kaynamaya başlama sıcaklıkları eşit olduğuna göre,\nI. Çözelti derişimleri eşittir.\nII. b kabında 3 g şeker çözünmüştür.\nIII. Donmaya başlama sıcaklıkları farklıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p247_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Aynı şartlarda bulunan ve aynı tür çözücü (saf su) ile aynı tür çözünen (şeker) içeren çözeltilerin kaynamaya başlama sıcaklıklarının eşit olması, çözelti derişimlerinin eşit olduğunu gösterir (I doğru). b kabındaki su miktarı (200 mL), a kabındakinin (100 mL) 2 katı olduğundan derişimlerin eşit olabilmesi için b kabında 3 g değil, 6 g şeker çözünmüş olmalıdır (II yanlış). Derişimleri ve çözünen türleri eşit olan bu iki çözeltinin donmaya başlama sıcaklıkları da aynıdır (III yanlış). Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "kim_08_orb_vis_008",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Yukarıda verilen a ve b kaplarında bulunan 100'er mL suya üzerlerinde yazan miktarlarda NaCl katısı atılarak tamamen çözülüyor.\n\nBuna göre,\nI. a çözeltisi daha derişiktir.\nII. a'nın aynı şartlar altında kaynama noktası daha yüksektir.\nIII. b'nin aynı şartlar altında donma noktası daha düşüktür.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p248_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yanlız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yanlız III",
+    "aciklama": "İki kapta da eşit miktarda çözücü (100 mL su) vardır. Çözünen NaCl miktarı b kabında (10 g) a kabından (2 g) daha fazla olduğu için b çözeltisi daha derişiktir (I. yargı yanlış). Uçucu olmayan bir katının derişimi arttıkça çözeltinin kaynama noktası yükselir, donma noktası ise düşer. Bu nedenle daha derişik olan b çözeltisinin kaynama noktası daha yüksek (II. yargı yanlış) ve donma noktası daha düşüktür (III. yargı doğru). Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_vis_009",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Isıtılan bir sıvıya ait zaman–sıcaklık grafiği verilmiştir.\n\nBuna göre bu grafik aşağıdaki sıvılardan hangisine ait olabilir?",
+    "gorsel": "img/kim_orb_p248_q2.jpg",
+    "siklar": [
+      "A) Deniz seviyesinde saf su",
+      "B) Deniz seviyesinden alçakta saf su",
+      "C) Deniz seviyesinden yüksekte saf su",
+      "D) Deniz seviyesinde doymamış tuzlu su",
+      "E) Deniz seviyesinde alkol–su karışımı"
+    ],
+    "cevap": "D) Deniz seviyesinde doymamış tuzlu su",
+    "aciklama": "Saf sıvılar kaynama süresince sabit sıcaklıkta hal değiştirir (grafikte yatay bir çizgi oluşur). Verilen grafikte ise sıvı 100+a °C'de eğim değiştirmesine rağmen sıcaklığı artmaya devam etmektedir; bu durum sıvının saf değil, bir karışım olduğunu gösterir. Deniz seviyesinde saf su 100 °C'de kaynar; içine uçucu olmayan tuz eklendiğinde kaynama sıcaklığı 100 °C'nin üzerine (100+a °C) çıkar. Doymamış tuzlu su kaynamaya başladığında su buharlaştıkça çözelti derişimi artar ve çözelti doygunluğa ulaşana kadar kaynama sıcaklığı yükselmeye devam eder. Alkol–su karışımında ise kaynama alkolün kaynama noktası nedeniyle 100 °C'nin altında başlar. Bu yüzden grafik deniz seviyesinde doymamış tuzlu suya aittir. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_vis_010",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Seçici geçirgen zarla ayrılmış U borusuna eşit hacimde iki ayrı çözelti konuyor.\n\nBir süre beklendiğinde,\nI. Su b bölmesinden a bölmesine geçer.\nII. Şeker a bölmesinden b bölmesine geçer.\nIII. b bölmesinde sıvı seviyesi yükselir.\nyukarıda verilen olaylardan hangileri gerçekleşir?",
+    "gorsel": "img/kim_orb_p248_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Şekildeki seçici geçirgen zar sadece suyu geçirdiği için şeker molekülleri zardan geçemez (II. yargı yanlış). Ozmoz olayında su molekülleri derişimi düşük olan (seyreltik) bölmeden derişimi yüksek olan (derişik) bölmeye doğru geçer. b bölmesinde %2'lik (seyreltik), a bölmesinde %10'luk (derişik) şekerli su bulunduğundan su b bölmesinden a bölmesine geçer (I. yargı doğru). Su b'den a'ya geçtiği için sıvı seviyesi a bölmesinde yükselir, b bölmesinde ise alçalır (III. yargı yanlış). Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_vis_011",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Antifriz, temel olarak motorun ve motor bağlantılarının soğutulmasında kullanılan suyun donmasını engelleyen sıvıdır. Antifriz eklenmiş soğutma suyunun çalışabildiği en düşük sıcaklığa koruma sıcaklığı adı verilir.\n\nBuna göre;\nI. Donma sıcaklığı derişime bağlı değişen bir özelliktir.\nII. Antifriz derişimi arttıkça karışımın koruma sıcaklığı düşer.\nIII. 1 L motor soğutma suyuna 1,5 L antifriz eklendiğinde koruma sıcaklığı –18 °C olur.\nyargılarından hangilerine ulaşılabilir?",
+    "gorsel": "img/kim_orb_p249_q6.jpg",
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Tablo incelendiğinde antifrizin hacimce yüzdesi arttıkça (%20'den %100'e) koruma sıcaklığının –4 °C'den –40 °C'ye düştüğü görülür. Bu durum donma sıcaklığının derişime bağlı değişen bir özellik olduğunu (I. yargı doğru) ve antifriz derişimi arttıkça koruma sıcaklığının düştüğünü (II. yargı doğru) gösterir. III. yargı için 1 L su ile 1,5 L antifriz karıştırıldığında toplam hacim 2,5 L olur. Karışımdaki antifrizin hacimce yüzdesi (1,5 / 2,5) × 100 = %60 bulunur. Tabloya göre %60 antifriz ve %40 su içeren karışımın koruma sıcaklığı –18 °C'dir (III. yargı doğru). Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_vis_012",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Aşağıda bir çözücü ve çözeltinin buhar basıncı – sıcaklık grafiği verilmiştir.\n\nBu grafikteki X aralığı;\nI. Çözeltinin derişimine\nII. Çözeltinin miktarına\nIII. Isıtıcı gücüne\nyukarıdaki özelliklerden hangilerine bağlıdır?",
+    "gorsel": "img/kim_orb_p249_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yanız III",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Grafikte 1 atm dış basınçta saf çözücü ile çözeltinin kaynama noktaları arasındaki fark X aralığıyla gösterilmiştir. Kaynama noktası yükselmesi koligatif bir özelliktir ve yalnızca çözeltinin derişimine (birim çözücüdeki çözünen tanecik sayısına) bağlıdır (I. yargı doğru). Aynı derişimdeki çözeltinin miktarının artması veya ısıtıcının gücü kaynamaya ulaşma süresini etkiler, kaynama sıcaklığını ve dolayısıyla X aralığını değiştirmez (II. ve III. yargılar yanlış). Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_vis_013",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Seçici geçirgen zar ile bölünmüş kapta bulunan sıvılar ile ilgili,\n\nI. Su molekülleri 1 yönünde hareket eder.\nII. Şeker çözeltisinin derişimi zamanla azalır.\nIII. Sıvı seviyesi kabın A kısmında yükselir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p249_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Seçici geçirgen zarla ayrılmış kapta A bölmesinde şeker çözeltisi, B bölmesinde saf su bulunmaktadır. Ozmoz olayında su molekülleri seyreltik ortamdan (B: saf su) derişik ortama (A: şeker çözeltisi) doğru, yani 2 yönünde hareket eder (I. yargı yanlış). A bölmesine su geçtikçe şeker çözeltisi seyrelir ve derişimi zamanla azalır (II. yargı doğru). Ayrıca A kısmına net su girişi olduğu için A kısmındaki sıvı seviyesi yükselir (III. yargı doğru). Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "kim_08_orb_vis_014",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "8. Karışımlar",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki grafikte yarı geçirgen bir zarın iki tarafındaki çözeltilerin derişiminin zamanla değişimi verilmiştir.\n\nBuna göre;\nI. Osmoz olayı gerçekleşmiştir\nII. Sıvı 2. çözeltinin olduğu bölümde yükselmiştir.\nIII. Derişimler t₃ - t₄ zaman aralığında eşitlenmiştir.\nyargılarından hangilerine ulaşılabilir?",
+    "gorsel": "img/kim_orb_p249_q9.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Yarı geçirgen zarın iki tarafında başlangıçta derişimleri farklı (7 ve 1) iki tuz çözeltisi vardır. Zamanla derişimler eşitlendiğine göre seyreltik olan 2. çözeltiden derişik olan 1. çözeltiye su geçişi (osmoz olayı) gerçekleşmiştir (I. yargı doğru). Su 1. çözeltinin bulunduğu bölmeye geçtiği için sıvı seviyesi 1. çözeltinin olduğu bölümde yükselir, 2. çözeltinin olduğu bölümde alçalır (II. yargı yanlış). Grafiğe göre iki eğri t₃ – t₄ zaman aralığında 4 değerinde birleşip sabitlenmektedir, yani derişimler bu aralıkta eşitlenmiştir (III. yargı doğru). Doğru cevap C seçeneğidir."
   }
 ]

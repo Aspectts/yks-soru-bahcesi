@@ -678,5 +678,2147 @@
     ],
     "cevap": "C) Pozitif – Negatif – Negatif",
     "aciklama": "Elektriksel olarak yüklü oldukları bilinen kürelerden aynı cins yüklü olanlar birbirini iter, zıt cins yüklü olanlar birbirini çeker. X küresi Y'yi çektiğine göre X ve Y zıt işaretlidir. Y küresi Z'yi ittiğine göre Y ve Z aynı işaretlidir. Seçeneklerde X pozitif, Y negatif ve Z negatif olan C şıkkı bu şartları sağlar."
+  },
+  {
+    "id": "fiz_06_bs_vis_001",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Şekildeki gibi yerleştirilmiş yüklü cisimlerden +q yüklü cisim –q yüklü cisme F⃗ kuvvetini uyguluyor.\nBuna göre, –q yüklü cisim +2q yüklü cisme aşağıdakilerden hangi kuvveti uygular?",
+    "gorsel": "img/fiz_bs_p161_q1.jpg",
+    "siklar": [
+      "A) F⃗",
+      "B) –F⃗",
+      "C) –4F⃗",
+      "D) –8F⃗",
+      "E) +8F⃗"
+    ],
+    "cevap": "E) +8F⃗",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Elektriksel (Coulomb) kuvvetinin büyüklüğü F = k · |q₁ · q₂| / d² formülüyle bulunur.\n2. +q yüklü M cismi ile –q yüklü L cismi zıt işaretli olduğu için birbirini çeker. M (+q), L'nin (–q) sağında bulunduğundan L'ye sağa doğru (+ yönde) F⃗ kuvvetini uygular:\n   F = k · q · q / (2d)² = k · q² / (4d²).\n3. Şimdi –q yüklü L cisminin, +2q yüklü K cismine uyguladığı kuvveti bulalım. K (+2q) ve L (–q) yine zıt işaretli olduğu için L, K'yi kendine doğru yani sağa doğru (+ yönde) çeker. Kuvvetin yönü F⃗ ile aynı (+) yöndedir.\n4. Kuvvetin büyüklüğü:\n   F_LK = k · (2q) · q / d² = 2 · k · q² / d² = 8 · (k · q² / (4d²)) = 8F.\n5. Yönü de F⃗ ile aynı olduğundan kuvvet +8F⃗ olur. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_041",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Yükleri q₁ ve q₂ olan iki cisim birbirinden d kadar uzaklıkta tutulurken aralarındaki elektriksel kuvvetin büyüklüğü F'dir. Yüklü cisimlerin her ikisine de kendilerine özdeş yüksüz birer cisim dokundurulup ayrılıyor ve yükler arasındaki uzaklık iki katına çıkarılıyor.\nSon durumda yükler arasındaki kuvvetin büyüklüğü kaç F olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/16",
+      "B) 1/8",
+      "C) 1/4",
+      "D) 1/2",
+      "E) 1"
+    ],
+    "cevap": "A) 1/16",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Başlangıçta aralarındaki elektriksel kuvvetin büyüklüğü:\n   F = k · |q₁ · q₂| / d².\n2. Yüklü cisimlerin her birine kendilerine özdeş yüksüz birer cisim dokundurulup ayrıldığında, özdeş cisimler toplam yükü yarı yarıya paylaşır. Böylece yeni yükler q₁/2 ve q₂/2 olur.\n3. Yükler arasındaki uzaklık iki katına çıkarılarak 2d yapılır.\n4. Son durumda kuvvetin büyüklüğü:\n   F' = k · |(q₁/2) · (q₂/2)| / (2d)² = (1/4) · k · |q₁ · q₂| / (4d²) = (1/16) · (k · |q₁ · q₂| / d²) = F/16.\n5. Sonuç olarak kuvvet 1/16 F olur. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_002",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Sürtünmesiz yatay düzlemde aynı cins yükle yüklü iletken küreler şekildeki konumlarda tutulmaktadır.\nKüreler serbest bırakıldıklarında, kürelerin hareketi ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "gorsel": "img/fiz_bs_p161_q4.jpg",
+    "siklar": [
+      "A) Sabit hız ile hareket ederler.",
+      "B) Önce hızlanırlar, sonra sabit hız ile hareket ederler.",
+      "C) Önce hızlanır, sonra yavaşlar ve dururlar.",
+      "D) Sürekli hızlanırlar.",
+      "E) Hareket etmezler."
+    ],
+    "cevap": "D) Sürekli hızlanırlar.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Aynı cins yükle yüklü iki iletken küre birbirini elektriksel kuvvetle iter.\n2. Sürtünmesiz yatay düzlemde serbest bırakılan kürelere etki eden net kuvvet, hareket yönleriyle aynı yönde olan itme kuvvetidir.\n3. Küreler birbirinden uzaklaştıkça aralarındaki uzaklık (d) artar ve Coulomb kuvveti (F = k · |q₁ · q₂| / d²) azalır; ancak sonlu hiçbir uzaklıkta sıfır olmaz.\n4. Hareket yönünde daima sıfırdan farklı bir net kuvvet (ve dolayısıyla pozitif bir ivme) etki ettiği için kürelerin hızı azalan ivmeyle de olsa sürekli artar, yani sürekli hızlanırlar. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_003",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Sürtünmesiz yatay düzlem üzerinde, yüklü X, Y, Z noktasal cisimlerinden X ve Z yatay düzleme sabitlenmiştir.\nY cismi serbest bırakıldığında hareket etmediğine göre,\nI. X ve Z zıt cins yük ile yüklüdür.\nII. Z'nin yük büyüklüğü X'in yük büyüklüğünden fazladır.\nIII. Y cismi alan kuvvetlerinin etkisindedir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p162_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I ve II"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Y cismi serbest bırakıldığında hareket etmiyorsa, X ve Z cisimlerinin Y'ye uyguladığı elektriksel kuvvetler zıt yönlü ve eşit büyüklükte olmalıdır.\n2. Y cismi X ile Z'nin arasında bulunduğuna göre, X ve Z'nin Y'ye zıt yönlü kuvvet uygulayabilmesi için her ikisinin de Y'yi ya çekmesi ya da itmesi gerekir. Bu durumda X ve Z aynı cins yükle yüklü olmalıdır. I. yargı yanlıştır.\n3. Kuvvet büyüklükleri eşitlenirse:\n   k · |q_X · q_Y| / d² = k · |q_Z · q_Y| / (2d)²\n   Buradan |q_Z| = 4 · |q_X| bulunur. Yani Z'nin yük büyüklüğü X'inkinden fazladır. II. yargı doğrudur.\n4. Elektriksel kuvvet ve kütle çekim kuvveti temas gerektirmeyen alan kuvvetleridir; dolayısıyla Y cismi alan kuvvetlerinin etkisindedir. III. yargı doğrudur.\nDoğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_004",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Pozitif olarak yüklendiği bilinen bir tarak, başlangıçta nötr olduğu bilinen bir kâğıt parçasına dokundurulduğunda düzgün dikdörtgen kâğıt parçasının şekildeki gibi düşey olacak biçimde tarağa temas ederek havada asılı kaldığı görülmektedir. Kâğıt parçasının üst yarısı A ve alt yarısı da B şeklinde adlandırılmaktadır.\nTarağın, asılı kâğıt parçasının A kısmına uyguladığı elektriksel kuvvet F⃗_A ve B kısmına uyguladığı elektriksel kuvvet F⃗_B'dir. Kâğıt parçasının tamamına Yerküre'nin uyguladığı kütle çekim kuvveti ise G⃗'dir.\nBuna göre,\nI. F⃗_A düşey ve aşağı yönlüdür.\nII. F⃗_B düşey ve aşağı yönlüdür.\nIII. F⃗_A'nın büyüklüğü G⃗'nin büyüklüğünden fazladır.\nyargılarından hangileri doğru olabilir?",
+    "gorsel": "img/fiz_bs_p162_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Pozitif (+) yüklü tarak nötr kâğıt parçasına yaklaştırılıp dokunduğunda, kâğıt etkiyle kutuplanır: tarağa yakın olan üst A kısmında negatif (–) yükler, alt B kısmında ise pozitif (+) yükler baskın hale gelebilir.\n2. Kâğıdın yer çekimine (G⃗, aşağı yönlü) rağmen düşmeden havada asılı kalabilmesi için tarağın kâğıda yukarı yönlü bir çekme kuvveti uygulaması şarttır. A kısmı tarağa daha yakın olduğundan F⃗_A kuvveti düşey ve yukarı yönlü olmalıdır; bu yüzden I. yargı yanlıştır.\n3. Alt B kısmı (+) yüklü tarağın itme etkisiyle (eğer kutuplanma sonucu B'de (+) yük birikmişse) düşey ve aşağı yönlü bir F⃗_B elektriksel kuvvetine maruz kalabilir; yani II. yargı doğru olabilir.\n4. Kâğıdın düşey dengede kalması için yukarı yönlü F⃗_A kuvvetinin, aşağı yönlü G⃗ ve F⃗_B kuvvetlerinin toplamını dengelemesi gerekir: F_A = G + F_B. Buradan F_A > G olduğu görülür; III. yargı da doğru olabilir.\nDoğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_005",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Negatif yüklü iletken ve eşit kütleli K, L kürelerinden d kadar uzaklığa sırasıyla (+) yüklü yalıtkan X küresi, (+) yüklü iletken Y küresi Şekil I'deki gibi yaklaştırılmıştır.\nK, L, X ve Y kürelerinin yük miktarları ve yarıçapları eşit olduğuna göre,\nI. β açısı, α açısından büyüktür.\nII. β açısı, α açısına eşittir.\nIII. X, K ve Y, L küreleri arasında oluşan elektriksel kuvvetlerin büyüklükleri eşittir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p162_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. K ve L küreleri iletken, X küresi yalıtkan, Y küresi ise iletkendir.\n2. Yalıtkan X küresinin üzerindeki (+) yükler küre üzerinde hareket edemez ve kürenin merkezindeymiş gibi davranır. İletken K'deki (–) yükler ise X'e bakan tarafa yaklaşır.\n3. İletken Y küresindeki (+) yükler ise iletken L'deki (–) yüklerin çekimiyle L'ye bakan yüze doğru kayar. Aynı şekilde L'deki (–) yükler de Y'ye bakan yüze kayar.\n4. Bu nedenle L ve Y üzerindeki yüklerin etkin uzaklığı, K ve X üzerindeki yüklerin etkin uzaklığından daha küçük olur. Uzaklık küçüldükçe çekim kuvveti artacağından F_YL > F_XK olur (III. yargı yanlıştır).\n5. K ve L kürelerinin kütleleri eşit olduğundan, daha büyük elektriksel çekim kuvvetine maruz kalan L küresinin düşeyle yaptığı β açısı, α açısından büyük olur (β > α). Böylece I. yargı doğru, II. yargı yanlıştır.\nDoğru cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_006",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Sürtünmesiz yalıtkan zeminde şekildeki konumlarda sabit tutulan iletken Y ve Z küreleri ile iletken X küresi şekildeki gibidir.\nX küresi serbest bırakıldığında ok yönünde hareket ettiğine göre,\nI. X yüksüzdür.\nII. Y ve Z aynı işaretlidir.\nIII. X yüklüdür.\nyargılarından hangileri doğru olabilir?",
+    "gorsel": "img/fiz_bs_p162_q8.jpg",
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. X küresi Y ve Z'ye eşit uzaklıkta (d) olup serbest bırakıldığında tam ortadaki simetri ekseni boyunca aşağı (ok yönünde) hareket etmektedir. Bu durum, Y ve Z'nin X'e eşit büyüklükte ve her ikisinin de çekici yönde (kendilerine doğru) kuvvet uyguladığını gösterir.\n2. Eğer X yüklü ise (III. yargı), hem Y hem Z'nin X'i eşit kuvvetle çekebilmesi için Y ve Z'nin X'e zıt ve kendi aralarında aynı işaretli (II. yargı) ve eşit büyüklükte yüklere sahip olması durumu bu hareketi sağlar.\n3. Eğer X yüksüz ve iletken ise (I. yargı), Y ve Z küreleri X üzerinde etkiyle elektriklenme (kutuplanma) oluşturur. Yüklerin X'in alt kısmında toplanan zıt yükleri çekmesi, üst kısmındaki aynı cins yükleri itmesinden daha yakın mesafede gerçekleştiği için Y ve Z'nin her ikisi de yüksüz iletken X'i kendine doğru çeker. Simetri gereği bileşke kuvvet yine ok yönünde aşağı olur.\n4. Dolayısıyla I, II ve III yargılarının hepsi doğru olabilir. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_007",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Bir öğretmen öğrencilerine elektrik alanı anlattıktan sonra öğrencilerinden elektrik alan çizgilerine örnekler vermelerini istiyor. Buna göre hangi öğrenciler elektrik alan çizgilerini yanlış çizmiştir?",
+    "gorsel": "img/fiz_bs_p163_q1.jpg",
+    "siklar": [
+      "A) Yalnız Tuba",
+      "B) Yalnız Eslem",
+      "C) Tuba ve Eslem",
+      "D) Rüveyda ve Eslem",
+      "E) Tuba, Rüveyda ve Eslem"
+    ],
+    "cevap": "C) Tuba ve Eslem",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Elektrik alan çizgileri (+) yükten dışarı doğru çıkar, (-) yüke içeri doğru girer ve hiçbir zaman birbirini kesmez.\n2. Ayrıca bir yükten çıkan veya yüke giren çizgi sayısı, yükün büyüklüğüyle doğru orantılıdır.\n3. Tuba'nın çiziminde q₁ > q₂ denmesine rağmen her iki yükteki çizgi sayısı eşit (4'er adet) ve çizgi dağılımı simetriktir; büyük yükten daha fazla çizgi çıkmalıydı. Tuba yanlıştır.\n4. Eslem'in çiziminde her iki yük +q olduğu halde aradaki alan çizgilerinin yönleri/okları yüklerden dışarı çıkacak şekilde doğru çizilmemiştir. Eslem de yanlıştır.\n5. Rüveyda'nın çiziminde +q₁'den çıkan 8 çizgi eşit büyüklükteki -q₂ yüküne düzgün ve kesişmeden girmektedir; bu çizim doğrudur.\n6. Yanlış çizenler Tuba ve Eslem olduğundan doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_008",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "+q yükünün K noktasında oluşturduğu elektriksel alan E⃗ dir. Buna göre aynı yükün L noktasında oluşturduğu elektriksel alan aşağıdakilerden hangisidir?",
+    "gorsel": "img/fiz_bs_p163_q2.jpg",
+    "siklar": [
+      "A) +4E⃗",
+      "B) -4E⃗",
+      "C) -E⃗/4",
+      "D) +E⃗/4",
+      "E) -E⃗"
+    ],
+    "cevap": "C) -E⃗/4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Noktasal bir q yükünün d uzaklıktaki bir noktada oluşturduğu elektrik alan şiddeti E = k·q / d² formülüyle bulunur.\n2. +q yükü K noktasında kendisinden dışarı (sağa) doğru E⃗ alanını oluşturmuştur; burada uzaklık d olduğundan E = k·q / d² olur.\n3. L noktası +q yüküne 2d uzaklıktadır ve yükün sol tarafındadır (+q'dan dışarı yön sola doğrudur).\n4. Yön K'dakinin tam tersi olduğu için işaret (-), uzaklık 2 katına çıktığı için şiddet 2² = 4 kat azalır: E_L = -k·q / (2d)² = -E⃗/4.\n5. Dolayısıyla doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_042",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Elektrik alan çizgileri ile ilgili olarak,\nI. Elektrik alan çizgileri birbirlerini asla kesmezler.\nII. Elektrik alan çizgileri iki boyuttadır.\nIII. Elektrik alan çizgilerinin sık olduğu yerlerde elektrik alan şiddetli, seyrek olduğu yerlerde ise elektrik alan daha zayıftır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. I. yargı: Bir noktadaki bileşke elektrik alanın tek bir yönü vardır; çizgiler kesişseydi kesişim noktasında iki farklı yön oluşurdu. Bu yüzden elektrik alan çizgileri asla kesişmez (Doğru).\n2. II. yargı: Elektrik alan çizgileri kağıt üzerinde iki boyutlu çizilse de gerçekte yükün etrafındaki uzayda üç boyutlu olarak yayılır (Yanlış).\n3. III. yargı: Elektrik alan çizgilerinin sıklaştığı bölgelerde alan şiddeti büyük, seyrekleştiği bölgelerde ise küçüktür (Doğru).\n4. Doğru yargılar I ve III olduğundan cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_009",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "P ve R iletkenlerinin oluşturdukları alan çizgileri şekildeki gibi modellenmiştir. Buna göre,\nI. R cismi negatif yüklüdür.\nII. PO arası uzaklık RO arası uzaklığa eşittir.\nIII. O'daki elektrik alan sıfırdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p163_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. P küresindeki oklar küreye içeri doğru yönelmiştir; elektrik alan çizgileri (-) yüke girdiğinden P negatif yüklüdür.\n2. P ve R arasındaki alan çizgileri birbirine bağlanmayıp O hizasındaki kesikli çizgide dışa doğru büküldüğünden aynı cins yüklüdürler; dolayısıyla R cismi de negatif (-) yüklüdür (I. yargı doğru).\n3. İki aynı cins yük arasında elektrik alanın sıfır olduğu O noktası, yük miktarı küçük olan cisme daha yakındır. R'nin çizgi sayısı P'den fazla olduğu için |q_R| > |q_P|'dir ve PO uzaklığı RO'dan küçüktür (II. yargı yanlış).\n4. Çizgilerin kesikli çizgi boyunca birbirini itip sıfırlandığı O noktasında bileşke elektrik alan sıfırdır (III. yargı doğru).\n5. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_010",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Elektrik yüklü P noktasal cisminin O noktasında oluşturduğu elektrik alan vektörü şekildeki gibidir. Buna göre K, L ve M noktalarında P yükünün oluşturduğu elektrik alan vektörleri aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": "img/fiz_bs_p164_q6.jpg",
+    "siklar": [
+      "A) K: →, L: →, M: →",
+      "B) K: ↑, L: →, M: ↓",
+      "C) K: ↓, L: ←, M: ↑",
+      "D) K: ↑, L: ←, M: ↓",
+      "E) K: →, L: ←, M: ←"
+    ],
+    "cevap": "D) K: ↑, L: ←, M: ↓",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. P yükünün O noktasında oluşturduğu E₀⃗ elektrik alanı sağa doğrudur, yani P yükünden dışarı yönelmiştir.\n2. Elektrik alan (+) yükten dışarı doğru olduğu için P cismi (+) yüklüdür.\n3. Buna göre (+) yüklü P'nin diğer noktalardaki elektrik alan vektörleri de P'den dışarı doğru olmalıdır:\n   - K noktası P'nin üstünde → yukarı doğru (↑)\n   - L noktası P'nin solunda → sola doğru (←)\n   - M noktası P'nin altında → aşağı doğru (↓)\n4. Bu sıralama D şıkkında verilmiştir."
+  },
+  {
+    "id": "fiz_06_bs_vis_011",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "İletken özdeş K, L ve M kürelerinin elektrik alan çizgilerini gösteren modelleme şekildekidir. Buna göre,\nI. K küresi L'ye dokundurulursa küreler nötr olur.\nII. L küresi M'ye dokundurulup çekilirse L ve M (+) yükle yüklenir.\nIII. K, L ve M aynı anda birbirine dokundurulursa kürelerin hepsi (+) yükle yüklenir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p164_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Elektrik alan çizgi sayısı yük büyüklüğüyle orantılıdır; çizgiler (+) yükten dışarı, (-) yüke içeri doğrudur:\n   - K'dan dışarı doğru 4 çizgi → q_K = +q\n   - L'ye içeri doğru 4 çizgi → q_L = -q\n   - M'den dışarı doğru 8 çizgi → q_M = +2q\n2. I. yargı: K (+q) ve L (-q) dokundurulursa toplam yük +q - q = 0 olur, küreler nötrlenir (Doğru).\n3. II. yargı: L (-q) ve M (+2q) dokundurulursa toplam yük +q olur ve ikisi de (+) yükle yüklenir (Doğru).\n4. III. yargı: Üçü aynı anda dokundurulursa toplam yük +q - q + 2q = +2q olur; özdeş küreler pozitif yükü paylaşır ve hepsi (+) yüklenir (Doğru).\n5. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_012",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Düzgün bir beşgen üzerinde sabit tutulan yüklü a, b, c, d ve e parçacıklarının O noktası üzerinde oluşturdukları elektriksel alan çizgileri E_a, E_b, E_c, E_d ve E_e şekilde görülmektedir. Parçacıkların oluşturduğu elektriksel alan çizgilerinden hangisinin yönü yanlış gösterilmiştir?",
+    "gorsel": "img/fiz_bs_p164_q8.jpg",
+    "siklar": [
+      "A) E_a",
+      "B) E_b",
+      "C) E_c",
+      "D) E_d",
+      "E) E_e"
+    ],
+    "cevap": "B) E_b",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Bir noktasal yükün O noktasında oluşturduğu elektrik alan, yük ile O'yu birleştiren doğru üzerindedir; (+) yük için yükten dışarı, (-) yük için yüke doğru yönelir.\n2. Parçacıkları tek tek kontrol edelim:\n   - a(+) üst köşede → O'daki alan aşağı doğru (E_a doğru).\n   - d(+) sol altta → O'daki alan sağ-yukarı doğru (E_d doğru).\n   - c(-) sağ altta → O'daki alan c'ye doğru sağ-aşağı (E_c doğru).\n   - (-)e sol üstte → O'daki alan e'ye doğru sol-yukarı (E_e doğru).\n   - b(+) sağ üstte → O'daki alan b'den dışarı, yani sol-aşağı doğru olmalıydı; ancak şekilde sağa doğru çizilmiştir (E_b yanlış).\n3. Yanlış gösterilen vektör E_b olduğundan doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_013",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Yük büyüklükleri q olan artı ve eksi yüklü iyonlar ok yönlerinde iletken ortamın içinde hareket etmektedir.\n\nBuna göre, iletken ortamda t sürede oluşan akımın yönü ve büyüklüğü aşağıdakilerden hangisidir?",
+    "gorsel": "img/fiz_bs_p171_q1.jpg",
+    "siklar": [
+      "A) Yön: 1, Büyüklük: q/t",
+      "B) Yön: 1, Büyüklük: 2q/t",
+      "C) Yön: 1, Büyüklük: 3q/t",
+      "D) Yön: 2, Büyüklük: q/t",
+      "E) Yön: 2, Büyüklük: 3q/t"
+    ],
+    "cevap": "C) Yön: 1, Büyüklük: 3q/t",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. İletken içinde akımın yönü, her zaman (+) yüklerin hareket yönüyle aynı, (-) yüklerin hareket yönüne ise zıttır.\n2. Şekle baktığımızda (+) yüklü iyonların sağa (1 yönünde), (-) yüklü iyonun ise sola (2 yönünde) hareket ettiğini görüyoruz. (-) yükün 2 yönünde gitmesi, 1 yönünde elektrik akımı oluşturur. Dolayısıyla tüm yükler 1 yönünde akım oluşturur.\n3. Bir kesitten t sürede geçen toplam yük miktarı, hareket yönü ne olursa olsun tüm yüklerin büyüklükleri toplamıdır:\n   q_toplam = q + q + q = 3q\n4. Akım şiddeti formülü: i = q_toplam / t = 3q / t olur.\n5. Sonuç olarak akımın yönü 1, büyüklüğü 3q/t'dir. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_014",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "İçlerinde iyon içeren çözelti bulunan X, Y tüplerinden geçen yük miktarları şekillerdeki gibidir.\n\nYükler eşit sürelerde geçtiklerine göre oluşan akım şiddetleri oranı i_X / i_Y kaçtır?",
+    "gorsel": "img/fiz_bs_p171_q2.jpg",
+    "siklar": [
+      "A) 2",
+      "B) 8/3",
+      "C) 3",
+      "D) 4",
+      "E) 6"
+    ],
+    "cevap": "B) 8/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. İyon içeren çözeltilerde zıt yönlerde hareket eden (+) ve (-) iyonların oluşturduğu akımlar aynı yönlü olduğu için geçen toplam yük büyüklüğü, iyonların yük büyüklüklerinin toplamına eşittir.\n2. X tüpünde sola +6q, sağa -2q yük geçmektedir. Toplam yük büyüklüğü:\n   Q_X = 6q + 2q = 8q\n3. Y tüpünde sola -2q, sağa +q yük geçmektedir. Toplam yük büyüklüğü:\n   Q_Y = 2q + q = 3q\n4. Yükler eşit sürede (t) geçtiği için akım şiddetleri:\n   i_X = 8q / t   ve   i_Y = 3q / t\n5. Oranladığımızda i_X / i_Y = (8q / t) / (3q / t) = 8/3 bulunur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_043",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Katı, sıvı, gaz ve plazmaların elektrik akımını iletip iletmemeleri ile ilgili olarak,\n\nI. Bütün katılar elektrik akımını çok iyi iletir.\nII. Gazlar yüksek sıcaklık ve düşük basınçta elektrik akımını iletir.\nIII. Sıvılarda sadece (-) iyonlar elektrik akımını oluşturur.\nIV. Katılarda serbest elektron sayısı az ise akımı iyi iletir.\nV. Plazmalar elektrik akımını iletmez.\n\nyorumlarından hangisi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I",
+      "B) II",
+      "C) III",
+      "D) IV",
+      "E) V"
+    ],
+    "cevap": "B) II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nTüm ifadeleri tek tek inceleyelim:\n• I. Yanlıştır: Tahta, plastik, cam gibi katılar yalıtkandır; bütün katılar akımı iyi iletmez.\n• II. Doğrudur: Normal şartlarda yalıtkan olan gazlar, yüksek sıcaklık ve düşük basınç (veya yüksek gerilim) altında iyonlaşarak elektrik akımını iletirler.\n• III. Yanlıştır: Sıvı çözeltilerde elektrik akımını hem (+) hem de (-) iyonlar birlikte oluşturur.\n• IV. Yanlıştır: Katılarda serbest elektron sayısı fazla ise iletkenlik iyi, az ise iletkenlik kötüdür.\n• V. Yanlıştır: Plazmalar bol miktarda serbest elektron ve iyon içerdiği için elektrik akımını çok iyi iletir.\n\nBuna göre yalnızca II doğrudur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_015",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Bir iletkenin direnci R = ρ · l/A denklemi ile bulunur. Bu denklemde\n\nρ = özdirenç\nl = Uzunluk\nA = Kesit alanıdır.\n\nBuna göre, boyları, kesit alanları dirençleri verilen X, Y, Z, T iletkenlerinden hangileri aynı maddeden yapılmış olabilir?",
+    "gorsel": "img/fiz_bs_p172_q6.jpg",
+    "siklar": [
+      "A) X ve Y",
+      "B) Y ve Z",
+      "C) Z ve T",
+      "D) X ve T",
+      "E) Y ve T"
+    ],
+    "cevap": "B) Y ve Z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Aynı maddeden yapılmış iletkenlerin özdirençleri (ρ) birbirine eşittir.\n2. Direnç formülü R = ρ · (l / A) içinden özdirenci çekersek: ρ = (R · A) / l elde edilir.\n3. Tablodaki her maddenin özdirencini hesaplayalım:\n   • ρ_X = (R · 2A) / l = 2 · (R · A / l)\n   • ρ_Y = (R · A) / l = 1 · (R · A / l)\n   • ρ_Z = (2R · A) / (2l) = 1 · (R · A / l)\n   • ρ_T = (2R · 2A) / l = 4 · (R · A / l)\n4. ρ_Y = ρ_Z olduğundan Y ve Z aynı maddeden yapılmış olabilir. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_016",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Bir öğretmen yukarıdaki tabloyu çizdikten sonra öğrencilerinden dirençleri uzunluğuna, kesit alanına ve özdirencine göre karşılaştırmalarını istediğinde öğrencilerin yaptığı,\n\nTuğba: K ve N'ye bakılarak direncin uzunluğa bağlılığı anlaşılabilir.\nRüveyda: L ve N'ye bakılarak direncin kesit alanına bağlılığı anlaşılabilir.\nYağmur: K ve M'ye bakılarak direncin uzunluğa bağlılığı anlaşılabilir.\nElif: K ve M'ye bakılarak direncin özdirence bağlılığı anlaşılabilir.\nEslem: K'nin direnci L'nin direncinden büyüktür.\n\nyorumlarından hangisi yanlıştır?",
+    "gorsel": "img/fiz_bs_p172_q7.jpg",
+    "siklar": [
+      "A) Tuğba",
+      "B) Rüveyda",
+      "C) Yağmur",
+      "D) Elif",
+      "E) Eslem"
+    ],
+    "cevap": "C) Yağmur",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nKontrollü deney mantığında, bir değişkenin etkisini anlamak için diğer tüm değişkenler sabit tutulmalıdır:\n• Tuğba: K (2L, A, ρ) ve N (L, A, ρ) tellerinde kesit alanı ve özdirenç aynı, sadece boy farklıdır. Uzunluğa bağlılık anlaşılabilir. (Doğru)\n• Rüveyda: L (L, 2A, ρ) ve N (L, A, ρ) tellerinde boy ve özdirenç aynı, sadece kesit alanı farklıdır. Kesit alanına bağlılık anlaşılabilir. (Doğru)\n• Yağmur: K (2L, A, ρ) ve M (2L, A, 2ρ) tellerinin boyları da (2L) kesit alanları da (A) aynıdır; farklı olan tek şey özdirençtir. Bu yüzden K ve M'ye bakılarak direncin uzunluğa bağlılığı anlaşılamaz! (Yanlış)\n• Elif: K ve M'de boy ve kesit alanı aynı, sadece özdirenç farklı olduğu için özdirence bağlılık anlaşılabilir. (Doğru)\n• Eslem: R_K = ρ · (2L / A) ve R_L = ρ · (L / 2A) olduğundan R_K > R_L'dir. (Doğru)\n\nYanlış yorum yapan Yağmur'dur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_017",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Fizik dersinde Asaf Öğretmen öğrencilerine bir iletkenin direncinin R = V / I denklemi ile bulunduğunu ve potansiyel farkı ile akım şiddeti arasındaki grafiğin aşağıdaki gibi olduğunu belirtiyor.\n\nBuna göre,\nI. Potansiyel farkı artarsa iletkenin direnci de artar.\nII. İletkenden geçen akım şiddeti arttıkça direnci azalır.\nIII. İletkenin direnci arttıkça akım şiddeti azalır.\nyorumlarından hangileri kesinlikle yanlıştır?",
+    "gorsel": "img/fiz_bs_p173_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. V–I (potansiyel fark – akım) grafiği orijinden geçen doğrusal bir çizgi olduğuna göre grafiğin eğimi (V / I = R) sabittir. Yani iletkenin direnci (R) değişmemektedir.\n2. Ohm Yasası'na (V = I · R) göre bir iletkenin direnci, uçlarına uygulanan potansiyel farkına veya üzerinden geçen akım şiddetine bağlı değildir; V artarsa I de aynı oranda artar ve R sabit kalır. Bu yüzden I ve II kesinlikle yanlıştır.\n3. İletkenin direnci (örneğin boyu uzatılarak veya sıcaklığı değiştirilerek) artırılırsa, aynı potansiyel fark altında I = V / R gereği akım şiddeti azalır. Dolayısıyla III doğru bir yorum olabilir.\nSonuç olarak kesinlikle yanlış olanlar I ve II'dir. Doğru cevap D'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_018",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Bir öğretmen basit bir elektrik devresi kurarak akım şiddeti, direnç ve potansiyel fark kavramlarını anlatıyor.\n\nÖğrencilerden bazıları daha sonra bu kavramlarla ilgili olarak,\nDemet: Elektrik akımının yönü K'den N'ye doğrudur.\nSena: L'den K'ye doğru direnç üzerinden geçerken zamanla geçen elektron sayısı azalır.\nKübra: K'den L'ye doğru gelirken potansiyel azalır.\nİrem: Elektronlar direnç üzerinden geçerken enerjileri ısı ve ışık enerjisine dönüşür.\nSerra: Elektronlar N'den K'ye doğru hareket eder.\nyorumlarını yapıyorlar.\nBuna göre hangi öğrenci yanlış yorum yapmıştır?",
+    "gorsel": "img/fiz_bs_p173_q2.jpg",
+    "siklar": [
+      "A) Demet",
+      "B) Sena",
+      "C) Kübra",
+      "D) İrem",
+      "E) Serra"
+    ],
+    "cevap": "B) Sena",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Devredeki üretecin uzun çubuğu (+) kutbu (K tarafı), kısa ve kalın çubuğu (–) kutbu (N tarafı) gösterir.\n2. Elektrik akımının yönü (+) kutuptan (–) kutba doğru kabul edildiğinden akım K'den N'ye doğrudur (Demet doğru).\n3. İletken tellerde serbest elektronlar (–) kutuptan (+) kutba doğru, yani N'den K'ye doğru hareket eder (Serra doğru).\n4. Akım yönünde (K'den L'ye) direnç üzerinden geçerken elektriksel potansiyel azalır (Kübra doğru).\n5. Elektronlar direnç atomlarıyla çarpışarak enerjilerinin bir kısmını ısı ve ışık enerjisine dönüştürürler (İrem doğru).\n6. Ancak seri bağlı tek bir koldan birim zamanda geçen elektron sayısı (akım şiddeti) devrenin her noktasında aynıdır, elektronlar dirençte tükenip azalmaz. Bu nedenle Sena yanlış yorum yapmıştır. Doğru cevap B'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_019",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Şekildeki R direncinden K'den L'ye doğru akım geçiyor.\n\nL'nin potansiyeli 10 volt ise K'ninki,\nI. 10 V\nII. 12 V\nIII. 8 V\ndeğerlerinden hangileri olabilir?",
+    "gorsel": "img/fiz_bs_p173_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Bir iletkenden elektrik akımının geçebilmesi için uçları arasında potansiyel farkı bulunmalıdır ve akım her zaman yüksek potansiyelden düşük potansiyele doğru akar.\n2. Akım K'den L'ye doğru geçtiğine göre, K noktasının potansiyeli L noktasının potansiyelinden büyük olmalıdır (V_K > V_L).\n3. L'nin potansiyeli 10 V verildiğine göre V_K > 10 V olmalıdır.\n4. Verilen değerlerden 10 V eşit olduğu için akım geçirmez, 8 V küçük olduğu için akımı ters yönde geçirir. Yalnızca 12 V değeri 10 V'tan büyüktür. Doğru cevap B'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_020",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Mehmet, dönem ödevi çalışması olarak iletken tellerin direncinin nelere bağlı olduğunu araştırmaktadır. Bu nedenle laboratuvarda edindiği K ve L bakır tellerini kesip, özdeş bir pile bağlamış ve tellerin üzerinden geçen akımı ideal ampermetreleri kullanarak ölçmüştür.\n\nAmpermetrelerin farklı değer göstermesinin nedeni;\nI. Tellerin uzunluklarının farklı olması\nII. Tellerin kalınlıklarının farklı olması\nIII. Tellerin özdirençlerinin farklı olması\nyargılarından hangileri olabilir?",
+    "gorsel": "img/fiz_bs_p173_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Özdeş pillere bağlanan K ve L tellerindeki ideal ampermetrelerin farklı akım değerleri göstermesi, V = I · R gereği tellerin dirençlerinin (R) farklı olduğunu gösterir.\n2. Bir telin direnci R = ρ · L / A formülüyle hesaplanır (ρ: özdirenç, L: uzunluk, A: kesit alanı/kalınlık).\n3. Soruda her iki telin de \"bakır\" tel olduğu belirtilmiştir. Aynı maddeden yapıldıkları için özdirençleri (ρ) aynıdır (III olamaz).\n4. Dolayısıyla dirençlerinin ve akım değerlerinin farklı olmasının nedeni yalnızca tellerinin uzunluklarının (I) veya kalınlıklarının/kesit alanlarının (II) farklı olması olabilir. Doğru cevap B'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_021",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Aynı metalden kesilmiş boyları sırasıyla L_X ve L_Y, kesit alanları sırasıyla A_X ve A_Y olan X ve Y tellerinin dirençleri eşittir.\nBuna göre, metallerin boyları ve kesit alanları arasındaki ilişki aşağıdakilerden hangisi olabilir?",
+    "gorsel": "img/fiz_bs_p174_q7.jpg",
+    "siklar": [
+      "A) L_X = 2 m, A_X = 1 m², L_Y = 4 m, A_Y = 3 m²",
+      "B) L_X = 1 m, A_X = 2 m², L_Y = 3 m, A_Y = 6 m²",
+      "C) L_X = 3 m, A_X = 4 m², L_Y = 3 m, A_Y = 5 m²",
+      "D) L_X = 4 m, A_X = 3 m², L_Y = 2 m, A_Y = 3 m²",
+      "E) L_X = 2 m, A_X = 5 m², L_Y = 5 m, A_Y = 2 m²"
+    ],
+    "cevap": "B) L_X = 1 m, A_X = 2 m², L_Y = 3 m, A_Y = 6 m²",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Direnç formülü R = ρ · L / A'dır. X ve Y telleri aynı metalden kesildiği için özdirençleri (ρ) eşittir.\n2. İki telin dirençlerinin eşit olması (R_X = R_Y) için L_X / A_X = L_Y / A_Y eşitliği sağlanmalıdır.\n3. Tablodaki değerleri tek tek oranlayalım:\n   - A) 2 / 1 ≠ 4 / 3\n   - B) 1 / 2 = 3 / 6 = ½ (Eşit!)\n   - C) 3 / 4 ≠ 3 / 5\n   - D) 4 / 3 ≠ 2 / 3\n   - E) 2 / 5 ≠ 5 / 2\n4. Yalnızca B seçeneğinde oranlar eşit olduğundan doğru cevap B'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_022",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Bakırdan yapılmış eşit kalınlıktaki K ve L iletken tellerinin uçlarına uygulanan potansiyel fark (V) – akım (i) grafiği şekildeki gibidir.\n\nK ve L tellerinin uzunlukları sırasıyla d_K ve d_L olduğuna göre, d_K / d_L oranı kaçtır?",
+    "gorsel": "img/fiz_bs_p174_q8.jpg",
+    "siklar": [
+      "A) 1/6",
+      "B) 6/25",
+      "C) 5/3",
+      "D) 25/6",
+      "E) 6"
+    ],
+    "cevap": "D) 25/6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. V–i (potansiyel fark – akım) grafiğinin eğimi iletkenin direncini (R = V / i) verir. Grafikten değerleri okuyalım:\n   - K teli için: i = 2 A iken V = 10 V → R_K = 10 / 2 = 5 Ω\n   - L teli için: i = 5 A iken V = 6 V → R_L = 6 / 5 Ω\n2. Teller aynı maddeden (bakır) yapıldığı için özdirençleri (ρ) aynıdır; eşit kalınlıkta oldukları için kesit alanları (A) da aynıdır.\n3. R = ρ · d / A formülüne göre özdirenç ve kesit alanı aynıyken direnç, telin uzunluğu (d) ile doğru orantılıdır:\n   d_K / d_L = R_K / R_L = 5 / (6 / 5) = 5 × (5 / 6) = 25 / 6.\nDoğru cevap D'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_023",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Şekildeki K - L devre parçasının eşdeğer direnci kaç ohm olur?",
+    "gorsel": "img/fiz_bs_p175_q1.jpg",
+    "siklar": [
+      "A) 3",
+      "B) 4",
+      "C) 5",
+      "D) 6",
+      "E) 7"
+    ],
+    "cevap": "B) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. K - L arasındaki devrede önce birbirine paralel bağlı 12 Ω, 4 Ω ve 6 Ω'luk dirençlerin eşdeğerini (R_p) bulalım.\n2. Paralel bağlı dirençlerde: 1/R_p = 1/12 + 1/4 + 1/6 = (1 + 3 + 2) / 12 = 6/12 = 1/2 olur. Buradan R_p = 2 Ω bulunur.\n3. Bu paralel grup, baştaki 2 Ω'luk dirence seri bağlıdır.\n4. Seri bağlı dirençler doğrudan toplanır: R_eş = 2 Ω + 2 Ω = 4 Ω. Doğru yanıt B şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_024",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Şekildeki elektrik devresinde K - L arasındaki eşdeğer direnç kaç ohm'dir?",
+    "gorsel": "img/fiz_bs_p175_q2.jpg",
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 5/2",
+      "D) 4",
+      "E) 6"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Devreye harflendirme yapalım: K noktasından çıkan düz tel sol taraftaki düğüme ve sağ üstte 6 Ω direncinin öncesindeki düğüme kadar K harfini taşır.\n2. L noktasından çıkan düz tel de alt düğüme kadar L harfini taşır.\n3. Ortadaki 12 Ω, 4 Ω ve 3 Ω dirençlerinin birleştiği orta noktaya M diyelim.\n4. K - M arasında 12 Ω ve 4 Ω paraleldir: (12 × 4) / (12 + 4) = 48 / 16 = 3 Ω.\n5. Bu 3 Ω, M - L arasındaki 3 Ω ile seridir: 3 Ω + 3 Ω = 6 Ω (K - L arasında).\n6. Ayrıca K - L arasında doğrudan bağlı iki tane daha 6 Ω'luk direnç (sağ üstte ve sol altta) vardır. Yani K - L arasında üç adet 6 Ω paralel bağlanmıştır.\n7. Eşdeğer direnç: R_eş = 6 / 3 = 2 Ω bulunur. Doğru yanıt B şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_025",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Dirençlerle kurulan X - Y devre parçasının eşdeğer direnci kaç ohm olur?",
+    "gorsel": "img/fiz_bs_p175_q3.jpg",
+    "siklar": [
+      "A) 3",
+      "B) 4",
+      "C) 5",
+      "D) 6",
+      "E) 12"
+    ],
+    "cevap": "A) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. X'ten Y'ye akım yolunu takip edelim: X'ten çıkan akım 1 Ω'luk dirençten geçtikten sonra dikey bir düz tele ulaşır.\n2. Soldaki üç adet 9 Ω'luk direncin sağ uçları bu düz telle birbirine bağlıdır, sol uçları ise dışarıya (X veya Y'ye) bağlı değildir.\n3. Akım her zaman dirençsiz yolu tercih edeceğinden (ve sol uçlar açık devre/kısa devre olduğundan) 9 Ω'luk dirençlerin üzerinden akım geçmez; bu kısım kısa devre olmuştur.\n4. Bu durumda akım yalnızca 1 Ω ve 2 Ω'luk seri dirençlerden geçer.\n5. Eşdeğer direnç: R_eş = 1 Ω + 2 Ω = 3 Ω olur. Doğru yanıt A şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_026",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "K, L ve M dirençlerinin potansiyel – akım grafiği şekildeki gibidir. Buna göre dirençlerin tamamı sadece birbirlerine seri ve paralel bağlanarak aşağıdaki direnç değerlerinden hangisi elde edilemez?",
+    "gorsel": "img/fiz_bs_p175_q4.jpg",
+    "siklar": [
+      "A) 21",
+      "B) 14",
+      "C) 7",
+      "D) 12/7",
+      "E) 6/5"
+    ],
+    "cevap": "E) 6/5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Ohm Yasası'na göre direnç R = V / I bağıntısı ile bulunur. Grafikteki kesişim noktalarını okuyalım:\n   - R_K = 12 V / 1 A = 12 Ω\n   - R_L = 12 V / 2 A = 6 Ω\n   - R_M = 6 V / 2 A = 3 Ω\n2. Dirençlerin tamamını (12 Ω, 6 Ω, 3 Ω) kullanarak elde edebileceğimiz değerleri deneyelim:\n   - Üçü seri bağlanırsa: 12 + 6 + 3 = 21 Ω (A elde edilir).\n   - 6 Ω ile 3 Ω paralel (2 Ω), buna 12 Ω seri bağlanırsa: 2 + 12 = 14 Ω (B elde edilir).\n   - 12 Ω ile 6 Ω paralel (4 Ω), buna 3 Ω seri bağlanırsa: 4 + 3 = 7 Ω (C elde edilir).\n   - Üçü paralel bağlanırsa: 1/R_eş = 1/12 + 1/6 + 1/3 = 7/12 → R_eş = 12/7 Ω (D elde edilir).\n3. Üç direncin tamamının paralel bağlanmasıyla elde edilebilecek en küçük direnç değeri 12/7 Ω (yaklaşık 1,71 Ω) olduğu için 6/5 Ω (1,2 Ω) elde edilemez. Doğru yanıt E şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_027",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "X, Y ve Z dirençleri ile kurulan devrede dirençler üzerinden geçen akımlar verilmiştir. Buna göre, AB noktaları arasındaki eşdeğer direnç kaç R olur?",
+    "gorsel": "img/fiz_bs_p176_q5.jpg",
+    "siklar": [
+      "A) 4/3",
+      "B) 14/9",
+      "C) 5/3",
+      "D) 13/3",
+      "E) 2"
+    ],
+    "cevap": "D) 13/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Z(3R) direncinden toplam 3i akımı geçtiğine göre, A noktasından gelen 3i akımının 2i'si üst kola, kalan i'si alt kola (Y'nin üzerinden) geçer.\n2. Üst kol (X + X = 2X) ile alt kol (Y = 4R) birbirine paralel bağlıdır, dolayısıyla uçları arasındaki potansiyel farklar eşittir:\n   2i · (2X) = i · (4R) → 4X = 4R → X = R bulunur.\n3. Üst kolun toplam direnci R + R = 2R olur.\n4. Üst kol (2R) ile alt kol (4R) paralel bağlıdır: R_p = (2R · 4R) / (2R + 4R) = 8R² / 6R = 4R/3.\n5. Bu paralel grup Z(3R) ile seri bağlıdır: R_AB = 4R/3 + 3R = 13R/3 olur. Doğru yanıt D şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_028",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "X ve Y iletkenleri Şekil I'deki gibi birbirine paralel bağlanmıştır. Dirençlere uygulanan gerilimin – dirençlerden geçen akıma göre grafiği Şekil II'deki gibidir. İletkenlerin boyları ve cinsleri aynı ise kesit alanları oranı S_X / S_Y kaçtır?",
+    "gorsel": "img/fiz_bs_p176_q6.jpg",
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 1/3",
+      "E) 1/2"
+    ],
+    "cevap": "D) 1/3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Şekil II'deki gerilim - akım grafiğinden R = V / I bağıntısı ile dirençleri bulalım:\n   - X için (i, 3V) noktasından: R_X = 3V / i = 3R\n   - Y için (3i, 3V) noktasından: R_Y = 3V / (3i) = V / i = R\n2. Bir iletkenin direnci R = ρ · L / S formülü ile hesaplanır.\n3. İletkenlerin cinsleri (ρ) ve boyları (L) aynı olduğuna göre dirençleri kesit alanları ile ters orantılıdır:\n   R_X / R_Y = S_Y / S_X\n4. 3R / R = S_Y / S_X → S_Y / S_X = 3 bulunur. Buradan S_X / S_Y = 1/3 olur. Doğru yanıt D şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_029",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Şekildeki elektrik devresinde K - L arasındaki eşdeğer direnç kaç R'dir?",
+    "gorsel": "img/fiz_bs_p176_q7.jpg",
+    "siklar": [
+      "A) 1",
+      "B) 3/2",
+      "C) 2",
+      "D) 5/2",
+      "E) 3"
+    ],
+    "cevap": "E) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. K ucundan başlayan ilk grupta birbirine paralel bağlı iki adet 2R direnci vardır:\n   R_1 = (2R · 2R) / (2R + 2R) = R.\n2. (Not: Çizimde alttaki 2R'nin sol ucu K hizasına taşmış görünse de soru kurgusunda 6R, 3R ve alttaki 2R dirençleri birbirine paralel orta grup olarak tasarlanmıştır.) Orta gruptaki 6R, 3R ve 2R paralel bağlandığında:\n   1/R_2 = 1/(6R) + 1/(3R) + 1/(2R) = (1 + 2 + 3) / (6R) = 6 / (6R) = 1/R → R_2 = R.\n3. Son kısımda L ucuna bağlı seri bir R direnci daha vardır.\n4. Tüm seri gruplar toplandığında: R_KL = R_1 + R_2 + R = R + R + R = 3R bulunur. Doğru yanıt E şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_030",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Özdeş K, L, M dirençleri ve iç dirençleri önemsiz özdeş üreteçler ile kurulan devreler şekillerdeki gibidir.\n\nBuna göre, hangi direnç üzerinden akım geçer?",
+    "gorsel": "img/fiz_bs_p183_q1.jpg",
+    "siklar": [
+      "A) Yalnız K",
+      "B) Yalnız L",
+      "C) Yalnız M",
+      "D) K ve L",
+      "E) L ve M"
+    ],
+    "cevap": "A) Yalnız K",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• Şekil-I: Özdeş iki üreteç birbirine paralel ve aynı yönlü (+ uçları sola, - uçları sağa) bağlanmıştır. Bu durumda K direncinin uçları arasındaki potansiyel fark ε olur ve K direnci üzerinden akım geçer.\n• Şekil-II: Özdeş iki üreteç aynı devre halkasında birbirine zıt yönlü (+ uçları birbirine, - uçları birbirine bakacak şekilde) bağlanmıştır. Toplam EMK = ε - ε = 0 olduğundan L direnci üzerinden akım geçmez.\n• Şekil-III: Üreteçlerin bağlantı şekli nedeniyle M direncinin uçları arasında potansiyel fark oluşmaz (üreteçlerin etkileri M üzerinde sıfırlanır), dolayısıyla M direnci üzerinden de akım geçmez.\nSonuç olarak yalnızca K direnci üzerinden akım geçer. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "fiz_06_bs_vis_031",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Üreteçlerin tükenme sürelerini inceleyen bir öğrenci özdeş lamba ve özdeş üreteçlerle şekildeki devreleri kuruyor.\n\nBuna göre, X, Y, Z üreteçlerinin tükenme süreleri t_X, t_Y, t_Z arasındaki ilişki aşağıdakilerin hangisinde doğru verilmiştir?\n(Üreteçlerin iç direnci önemsizdir.)",
+    "gorsel": "img/fiz_bs_p183_q2.jpg",
+    "siklar": [
+      "A) t_X = t_Z > t_Y",
+      "B) t_Y > t_X = t_Z",
+      "C) t_Y > t_X > t_Z",
+      "D) t_Z > t_X > t_Y",
+      "E) t_X = t_Y = t_Z"
+    ],
+    "cevap": "C) t_Y > t_X > t_Z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nÜreteçlerin tükenme süresi (t), üreteçten çekilen akımla (I) ters orantılıdır. Her bir lambanın direncine R, özdeş üreteçlerin EMK'sine ε diyelim ve I = ε/R değerine i diyelim:\n• X devresi: 1 lamba ve 1 üreteç vardır. Üreteçten çekilen akım I_X = ε/R = i olur.\n• Y devresi: 2 özdeş lamba seri bağlıdır (R_eş = 2R). Üreteçten çekilen akım I_Y = ε/(2R) = i/2 olur.\n• Z devresi: 2 özdeş lamba paralel bağlıdır (R_eş = R/2). Üreteçten çekilen akım I_Z = ε/(R/2) = 2ε/R = 2i olur.\nAkımlar arasındaki ilişki I_Z > I_X > I_Y olduğundan, tükenme süreleri bunun tam tersidir: t_Y > t_X > t_Z. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "fiz_06_bs_vis_032",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "İç dirençleri önemsenmeyen 12 V ve 9 V'luk piller R = 21Ω'luk lambaya şekildeki gibi bağlanıyor.\n\nBuna göre, R direncinden birim zamanda geçen yük kaç Coulomb olur?",
+    "gorsel": "img/fiz_bs_p183_q3.jpg",
+    "siklar": [
+      "A) 3",
+      "B) 2",
+      "C) 1",
+      "D) 0,5",
+      "E) 0,25"
+    ],
+    "cevap": "C) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nDevredeki iki pilin kutuplarını saat yönünde takip edelim:\n• Sol koldaki 12 V'luk pilin + ucu yukarıda, - ucu aşağıdadır; saat yönünde (-'den +'ya) +12 V potansiyel artışı sağlar.\n• Alt koldaki 9 V'luk pilin + ucu solda, - ucu sağdadır; saat yönünde (sağdan sola giderken -'den +'ya) +9 V potansiyel artışı sağlar.\nYani iki pil aynı yönde (birbirini destekleyecek şekilde) bağlıdır.\nToplam EMK: ε_toplam = 12 V + 9 V = 21 V.\nOhm Yasası ile devredeki akım:\nI = ε_toplam / R = 21 V / 21 Ω = 1 A.\nBirim zamanda (1 saniyede) geçen yük miktarı akım şiddetine eşittir (q/t = I):\nq = I · t = 1 A · 1 s = 1 Coulomb olur. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "fiz_06_bs_vis_033",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Özdeş dirençler ve potansiyel farkları V_X, V_Y olan iç direnci önemsiz üreteçlerle şekildeki elektrik devreleri kurulmuştur.\n\nX ve Y üreteçlerinden geçen akımlar eşit olduğuna göre V_X / V_Y oranı kaçtır?",
+    "gorsel": "img/fiz_bs_p183_q4.jpg",
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 6",
+      "E) 8"
+    ],
+    "cevap": "E) 8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nÖzdeş dirençlerin her birine R diyelim:\n1. Sol devre:\n• Üst kolda iki direnç seri bağlıdır, eşdeğer direnç R_eş1 = 2R.\n• İki V_X üreteci birbirine paralel ve aynı yönlü bağlıdır, toplam gerilim V_X'tir.\n• Devredeki toplam akım I_top1 = V_X / (2R).\n• Bu akım iki paralel V_X üreteci arasında eşit paylaşılacağından her bir X üretecinden geçen akım:\n  I_X = (V_X / 2R) / 2 = V_X / (4R).\n\n2. Sağ devre:\n• Üst kolda tek direnç vardır, R_eş2 = R.\n• Alt kolda iki V_Y üreteci birbirine seri ve aynı yönlü bağlıdır, toplam gerilim 2V_Y'dir.\n• Seri devrede her bir Y üretecinden geçen akım devrenin ana kol akımına eşittir:\n  I_Y = 2V_Y / R.\n\nSoruda I_X = I_Y verildiği için:\nV_X / (4R) = 2V_Y / R  ⇒  V_X / V_Y = 8 bulunur. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_06_bs_vis_034",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Üreteçlerin tükenme süreleri birim zamanda ürettikleri enerji ile ters orantılıdır.\n\nTahtaya yukarıdaki şekli çizen öğretmen devredeki pilin tükenme süresinin t olduğunu belirttikten sonra, bu t süresinin artması için ne yapılması gerektiğini öğrencilerine sorar:\nZeynep: Üreteçle aynı yönde akım veren özdeş seri bir üreteç daha bağlanmalı.\nUmay: Üreteçle aynı yönde akım veren özdeş başka bir üreteç paralel bağlanmalı.\nEfsun: Lambaya paralel bir lamba daha bağlanmalı.\nSudenaz: Lambaya seri bir lamba daha bağlanmalı.\nöğrenciler yukarıdaki yorumları yapıyorlar.\nBuna göre, hangi öğrencilerin yorumu doğrudur?",
+    "gorsel": "img/fiz_bs_p184_q5.jpg",
+    "siklar": [
+      "A) Zeynep ve Umay",
+      "B) Zeynep ve Efsun",
+      "C) Umay ve Efsun",
+      "D) Umay ve Sudenaz",
+      "E) Efsun ve Sudenaz"
+    ],
+    "cevap": "D) Umay ve Sudenaz",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nPilin tükenme süresini artırmak için pilden birim zamanda çekilen akımı (veya harcanan enerjiyi) azaltmalıyız. Başlangıçta pilden çekilen akım I = ε/R'dir.\n• Zeynep: Seri ve aynı yönlü özdeş üreteç bağlanırsa toplam EMK 2ε olur, akım 2 katına çıkar (2ε/R), pilin ömrü yarıya iner. (Yanlış)\n• Umay: Aynı yönlü özdeş bir üreteç paralel bağlanırsa toplam gerilim ε kalır, ana kol akımı değişmez ama akım iki üreteç arasında yarı yarıya paylaşılır (I/2). Böylece pilin tükenme süresi 2 katına çıkar. (Doğru)\n• Efsun: Lambaya paralel bir lamba daha bağlanırsa eşdeğer direnç R/2'ye düşer, pilden çekilen akım 2 katına çıkar, pilin ömrü yarıya iner. (Yanlış)\n• Sudenaz: Lambaya seri bir lamba daha bağlanırsa eşdeğer direnç 2R olur, pilden çekilen akım yarıya düşer (ε/(2R)), pilin ömrü 2 katına çıkar. (Doğru)\nBuna göre Umay ve Sudenaz'ın yorumu doğrudur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_06_bs_vis_035",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "İç direnci önemsiz üreteçler ve dirençler ile kurulan devre şekildeki gibidir.\n\nBuna göre, ampermetrenin gösterdiği değer kaç A dir?",
+    "gorsel": "img/fiz_bs_p184_q6.jpg",
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "A) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Alt koldaki iki adet 10 V'luk üreteç birbirine paralel ve aynı yönlü (- uçları solda, + uçları sağda) bağlıdır. Bu paralel grubun eşdeğer EMK'si 10 V'tur.\n2. Sol koldaki 30 V'luk üreteç (+ ucu yukarıda, - ucu aşağıda) devrede saat yönünde akım üretmek isterken, paralel 10 V'luk üreteç grubu saat yönünün tersine akım üretmek ister (zıt bağlıdırlar).\n3. Devrenin net EMK'si: ε_net = 30 V - 10 V = 20 V.\n4. Devredeki 4 Ω ve 6 Ω dirençleri seri bağlıdır: R_eş = 4 Ω + 6 Ω = 10 Ω.\n5. Ana kol akımı: I = ε_net / R_eş = 20 V / 10 Ω = 2 A.\n6. Bu 2 A'lik ana kol akımı, özdeş paralel iki 10 V'luk üreteç koluna eşit bölünür: 2 A / 2 = 1 A.\nDolayısıyla ampermetreden geçen akım 1 A olur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "fiz_06_bs_vis_036",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Özdeş üreteçler ve özdeş lambalarla kurulan şekildeki elektrik devresinde X ve Y anahtarları açıktır.\n\nBuna göre,\nI. Yalnız X anahtarı kapatılırsa L lambasının ışık şiddeti azalır.\nII. Yalnız Y anahtarı kapatılırsa L lambasının ışık verme süresi artar.\nIII. X ve Y anahtarları birlikte kapatılırsa L lambasının ışık verme süresi artar.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p184_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nBaşlangıçta X ve Y anahtarları açıkken devrede yalnızca üstteki üreteç (ε) ve L lambası kapalı devre oluşturur. L'nin gerilimi ε, üreteçten ve L'den geçen akım I = ε/R'dir.\n• I. Yalnız X kapatılırsa: K ve L lambaları üretece paralel bağlanır. Üretecin iç direnci önemsiz olduğundan L lambasının uçları arasındaki gerilim yine ε olarak kalır; bu yüzden L'nin ışık şiddeti değişmez. (Yanlış)\n• II. Yalnız Y kapatılırsa: İki özdeş üreteç L lambasına paralel bağlanır. L'den geçen akım yine I olur, ancak her bir üreteçten çekilen akım I/2'ye düşer. Böylece üreteçlerin ömrü (ve L'nin ışık verme süresi) 2 katına çıkar. (Doğru)\n• III. X ve Y birlikte kapatılırsa: K ve L paralel olduğundan toplam akım 2I olur. Bu akım iki paralel üreteç arasında eşit paylaşılır ve her bir üreteçten yine 2I/2 = I akımı çekilir. Başlangıçtaki akımla aynı olduğu için ışık verme süresi değişmez. (Yanlış)\nDoğru cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_06_bs_vis_037",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Şekillerde verilen devrelerde üreteçlerin akım verme süreleri sırasıyla t₁, t₂ ve t₃ tür.\n\nBuna göre t₁, t₂, t₃ arasındaki büyüklük ilişkisi nasıldır?\n(Üreteçler ve lambalar özdeş, üreteçlerin iç direnci önemsizdir.)",
+    "gorsel": "img/fiz_bs_p184_q8.jpg",
+    "siklar": [
+      "A) t₁ > t₂ > t₃",
+      "B) t₃ > t₂ > t₁",
+      "C) t₂ > t₁ > t₃",
+      "D) t₂ > t₁ = t₃",
+      "E) t₁ = t₂ = t₃"
+    ],
+    "cevap": "D) t₂ > t₁ = t₃",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nÜreteçlerin akım verme süresi, her bir üreteçten çekilen akımla ters orantılıdır. Lambaların direncine R, üreteçlerin EMK'sine ε diyelim (I = ε/R):\n• I. Devre: 1 lamba ve seri-aynı yönlü 2 üreteç vardır. Toplam gerilim 2ε olduğundan her bir üreteçten çekilen akım I₁ = 2ε/R = 2I'dir.\n• II. Devre: 2 seri lamba (R_eş = 2R) ve paralel-aynı yönlü 2 üreteç vardır. Toplam gerilim ε, ana kol akımı ε/(2R) = I/2'dir. Bu akım 2 paralel üretece bölündüğü için her bir üreteçten çekilen akım I₂ = (I/2)/2 = I/4 olur.\n• III. Devre: 2 paralel lamba (R_eş = R/2) ve 1 üreteç vardır. Üreteçten çekilen akım I₃ = ε/(R/2) = 2ε/R = 2I'dir.\nAkımlar I₁ = I₃ = 2I > I₂ = I/4 olduğundan, akım verme süreleri arasındaki ilişki t₂ > t₁ = t₃ olur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_06_bs_vis_038",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "İç dirençleri ihmal edilen dört özdeş üreteç değişik şekillerde bağlanmıştır.\nBuna göre, durumlarının hangisinde K-L noktaları arasındaki potansiyel fark en büyük olur?",
+    "gorsel": "img/fiz_bs_p185_q1.jpg",
+    "siklar": [
+      "A) I",
+      "B) II",
+      "C) III",
+      "D) IV",
+      "E) V"
+    ],
+    "cevap": "E) V",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nİç direnci önemsiz özdeş üreteçlerin her birinin emk'sına ε diyelim.\n1. Seri bağlı aynı yönlü üreteçlerin gerilimleri toplanır, zıt yönlü olanlar birbirinden çıkarılır.\n2. Paralel bağlı özdeş üreteçlerin toplam gerilimi, kollardan yalnızca birinin gerilimine eşittir.\n\nŞekilleri tek tek inceleyelim:\n- I: 4 üreteç seri bağlıdır, ancak zıt yönlü bağlananlar birbirini götürdüğü için K-L arası potansiyel fark 0 olur (en fazla 2ε olabilir, burada tüm zıt çiftler sıfırlar).\n- II: İki paralel kolda 2'şer üreteç vardır; K-L arası potansiyel fark en fazla 2ε olur.\n- III: İkişerli paralel bağlanmış iki grup seri bağlıdır: ε + ε = 2ε.\n- IV: Üçlü paralel grup (toplam ε) ile 1 üreteç (ε) seri ve aynı yönlüdür: ε + ε = 2ε.\n- V: Soldaki üreteç (ε), ortadaki ikili paralel grup (ε) ve sağdaki üreteç (ε) aynı yönlü seri bağlıdır: ε + ε + ε = 3ε.\n\nEn büyük potansiyel fark 3ε ile V numaralı devrede elde edilir. Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_039",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "İç direnci önemsiz özdeş üreteçlerden iki tanesi 2 Ω'luk dirence paralel bağlandığında ampermetre 3 A değerini göstermektedir.\nBuna göre özdeş üreteçlerden toplam kaç tane paralel bağlanırsa ampermetre 5 A değerini gösterir?",
+    "gorsel": "img/fiz_bs_p185_q2.jpg",
+    "siklar": [
+      "A) 3",
+      "B) 4",
+      "C) 5",
+      "D) 6",
+      "E) 7"
+    ],
+    "cevap": "D) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nİç direnci önemsiz özdeş üreteçler paralel bağlandığında, üreteç sayısı n kaç olursa olsun 2 Ω'luk direncin uçları arasındaki potansiyel fark her zaman bir üretecin gerilimine (ε) eşit kalır.\nBu nedenle 2 Ω'luk dirençten geçen ana kol akımı (I_ana = ε / 2) üreteç sayısına bağlı değildir ve sabittir.\n\nÖzdeş n tane paralel üreteç ana kol akımını eşit paylaşır; her bir üreteçten geçen akım I_ana / n olur.\nDevreye dikkat edilirse 1 üreteç ampermetrenin üstünde, geri kalan (n - 1) üreteç ise ampermetrenin bulunduğu alt koldadır:\n1) Başlangıçta n = 2 iken ampermetrenin altında 2 - 1 = 1 üreteç vardır. Ampermetre 3 A gösterdiğine göre bir üretecin akımı 3 A, ana kol akımı ise I_ana = 2 × 3 = 6 A'dır.\n2) Toplam n tane üreteç paralel bağlandığında ana kol akımı yine 6 A olur. Her bir üreteçten 6 / n akım geçer. Ampermetreden (n - 1) tane üretecin akımı geçtiği için:\n(n - 1) · (6 / n) = 5\n6n - 6 = 5n  ⇒  n = 6 bulunur. Doğru cevap D'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_040",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "İç direnci önemsiz özdeş üreteçlerle aşağıdaki devreler kuruluyor.\nBuna göre devrelerdeki üreteçlerin tükenme süreleri t₁, t₂, t₃ arasındaki ilişki nasıldır?",
+    "gorsel": "img/fiz_bs_p185_q3.jpg",
+    "siklar": [
+      "A) t₁ > t₂ > t₃",
+      "B) t₁ > t₃ > t₂",
+      "C) t₁ = t₂ > t₃",
+      "D) t₃ > t₂ > t₁",
+      "E) t₁ = t₂ = t₃"
+    ],
+    "cevap": "D) t₃ > t₂ > t₁",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nÖzdeş bir üretecin tükenme süresi (t), üzerinden çekilen akım (i) ile ters orantılıdır (t ∝ 1/i). Her devrede tek bir özdeş üreteç (gerilimi V) olduğu için eşdeğer dirençleri bulalım:\n- I. devre: R ve R paralel bağlıdır ⇒ R_eş1 = R / 2. Akım: i₁ = V / (R/2) = 2V / R.\n- II. devre: Tek 2R direnci vardır ⇒ R_eş2 = 2R. Akım: i₂ = V / (2R).\n- III. devre: R ve 2R seri bağlıdır ⇒ R_eş3 = R + 2R = 3R. Akım: i₃ = V / (3R).\n\nAkımların sıralaması: i₁ > i₂ > i₃ şeklindedir.\nÜreteçlerin tükenme süreleri akımla ters orantılı olduğundan:\nt₃ > t₂ > t₁ bulunur. Doğru cevap D'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_041",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Şekildeki devrede iç dirençleri ihmal edilen üreteçlerin elektromotor kuvvetleri birbirinden farklıdır.\nDevredeki akım ok yönünde 5 amper olduğuna göre X üretecinin elektromotor kuvveti kaç volt'tur? (i₁ = i₂ dir.)",
+    "gorsel": "img/fiz_bs_p185_q4.jpg",
+    "siklar": [
+      "A) 20",
+      "B) 40",
+      "C) 60",
+      "D) 70",
+      "E) 80"
+    ],
+    "cevap": "E) 80",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. i₁ = i₂ olması, paralel koldaki V₁-V₂ koluna giren ve çıkan akımların eşit olduğunu gösterir; dolayısıyla 10 Ω'luk dirençten de ana kol akımı olan 5 A geçer.\n2. 10 Ω'luk direncin uçları arasındaki potansiyel fark: V_R = I · R = 5 · 10 = 50 V'tur.\n3. Üreteçlerin iç dirençleri ihmal edildiği için dış çevre (20 V, 10 Ω, 10 V ve X) üzerinde Kirchhoff çevre kuralı uygulanır.\nNot: Kitabın cevap anahtarında doğru seçenek E) 80 olarak verilmiştir (20 V ve 10 V'luk üreteçlerin X'e zıt bağlı olduğu varsayımıyla: X - 20 - 10 = 50 ⇒ X = 80 V). Şekilde çizilen kutuplara göre (20 V saat yönünde, 10 V zıt, X saat yönünde) hesaplandığında ise 20 + X - 10 = 50 ⇒ X = 40 V çıkmaktadır; soru cevap anahtarı gereği E) 80 olarak işaretlenmiştir."
+  },
+  {
+    "id": "fiz_06_bs_vis_042",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "İç dirençleri önemsiz, uçları arasındaki potansiyel farklar ε₁ ve ε₂ olan üreteçler ile şekildeki elektrik devreleri kurulmuştur.\nŞekil I ve II'de R ve 2R dirençlerinden geçen akım i olduğuna göre ε₁ / ε₂ oranı kaçtır?",
+    "gorsel": "img/fiz_bs_p186_q5.jpg",
+    "siklar": [
+      "A) 2/3",
+      "B) 2/5",
+      "C) 1",
+      "D) 3/2",
+      "E) 5/2"
+    ],
+    "cevap": "B) 2/5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n- Şekil I'de: Paralel bağlı iki ε₁ üretecinin eşdeğeri ε₁'dir. Soldaki ε₁ üreteci ile aynı yönlü seri bağlı olduğu için toplam emk = ε₁ + ε₁ = 2ε₁ olur.\n  Ohm Yasası'na göre: i = 2ε₁ / R  ⇒  i · R = 2ε₁.\n\n- Şekil II'de: Aynı yönlü iki ε₂ üreteci (2ε₂) ile bunlara zıt yönlü bağlı bir ε₁ üreteci vardır. Toplam emk = 2ε₂ - ε₁ olur.\n  Ohm Yasası'na göre: i = (2ε₂ - ε₁) / (2R)  ⇒  2ε₂ - ε₁ = 2 · i · R.\n\n- Şekil I'den bulduğumuz i · R = 2ε₁ ifadesini Şekil II'de yerine koyalım:\n  2ε₂ - ε₁ = 2 · (2ε₁) = 4ε₁\n  2ε₂ = 5ε₁\n  ε₁ / ε₂ = 2 / 5 bulunur. Doğru cevap B'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_043",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Özdeş lamba ve özdeş üreteçlerden kurulu şekildeki devrede üreteçlerin iç dirençleri önemsenmiyor.\nBuna göre X, Y ve Z lambalarının devredeki durumları için aşağıdakilerden hangisi doğrudur?",
+    "gorsel": "img/fiz_bs_p186_q6.jpg",
+    "siklar": [
+      "A) X ve Y ışık verir, Z vermez.",
+      "B) X ve Z ışık verir, Y vermez.",
+      "C) X ışık vermez, Y ve Z verir.",
+      "D) X ve Z ışık vermez, Y verir.",
+      "E) Üçü de ışık verir."
+    ],
+    "cevap": "D) X ve Z ışık vermez, Y verir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nÖzdeş üreteçlerin gerilimine V diyelim ve düğüm potansiyellerini inceleyelim:\n1. Sağdaki dikey tel ve ortadaki üretecin (-) kutbunun bağlandığı tel kesintisiz aynı iletkendir. Bu hattın potansiyelini 0 V kabul edelim (Y'nin ve Z'nin sağ uçları 0 V'tur).\n2. Ortadaki üretecin (+) kutbu X ile Y arasındaki düğüme bağlıdır. Bu nedenle X-Y arası düğümün potansiyeli +V olur.\n3. Y lambasının sol ucu +V, sağ ucu 0 V olduğundan Y üzerindeki potansiyel fark V'dir ve Y ışık verir.\n4. Dış çevreye (Z, soldaki üreteç, X ve ortadaki üreteç) Kirchhoff çevre yasası uygularsak: Soldaki ve ortadaki üreteçler bu kapalı gözde birbirine zıt yönlü ve eşit gerilimli (V - V = 0) olduğundan X ve Z üzerinden akım geçmez.\n\nSonuç olarak X ve Z ışık vermez, yalnızca Y ışık verir. Doğru cevap D'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_044",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "İç direnci önemsiz K, L, M üreteçleri ve özdeş dirençler ile kurulu şekillerdeki devrelerde ampermetrelerden geçen akımlar eşittir.\nÜreteçlerin gerilimleri εK, εL ve εM olduğuna göre,\nI. εK > εL\nII. εM > εL\nIII. εM > εK + εL\nyargılarından hangileri kesin doğrudur?",
+    "gorsel": "img/fiz_bs_p186_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nHer iki devredeki dirençler özdeş (R) ve ampermetrelerden geçen akımlar eşit olduğundan iki devrenin toplam emk büyüklükleri eşittir:\n- Şekil I'de K ve L aynı yönlü (düz) seri bağlıdır: ε_top1 = εK + εL.\n- Şekil II'de K ve M zıt yönlü (ters) seri bağlıdır: ε_top2 = |εM - εK|.\n\nAkımlar eşit olduğu için:\n|εM - εK| = εK + εL\n\nİki durumu inceleyelim:\n1) εK > εM olsaydı: εK - εM = εK + εL ⇒ -εM = εL olurdu; gerilimler pozitif olduğundan bu imkansızdır.\n2) Dolayısıyla kesinlikle εM > εK olmalıdır:\n   εM - εK = εK + εL  ⇒  εM = 2εK + εL bulunur.\n\nBu eşitliğe göre:\n- I. εK > εL: Kesin değildir (örneğin εK = 1 V, εL = 5 V olabilir).\n- II. εM > εL: 2εK > 0 olduğundan kesinlikle doğrudur.\n- III. εM > εK + εL: εM = (εK + εL) + εK olduğundan kesinlikle doğrudur.\n\nKesin doğru olanlar II ve III'tür. Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_045",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Özdeş X ve Y dirençleri iç dirençleri önemsiz üretece Şekil I'deki gibi bağlanıyor.\nX ve Y dirençlerinin bağlantısı Şekil II'deki duruma getirilirse,\nI. X direncinden geçen akım değişmez.\nII. Y direncinden geçen akım ¼ üne düşmüştür.\nIII. X direncinin uçları arasındaki potansiyel fark V/2 olmuştur.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p186_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nÖzdeş X ve Y dirençlerinin değerine R diyelim.\n- Şekil I'de X ve Y dirençleri üretece paralel bağlıdır:\n  Her birinin uçları arasındaki potansiyel fark V, üzerlerinden geçen akımlar i_X1 = i_Y1 = V / R'dir.\n- Şekil II'de X ve Y dirençleri üretece seri bağlıdır (toplam direnç 2R):\n  Devreden geçen akım i_X2 = i_Y2 = V / (2R) olur.\n  Özdeş oldukları için V gerilimini eşit paylaşırlar: V_X2 = V_Y2 = V / 2.\n\nYargıları kontrol edelim:\n- I. X direncinden geçen akım V/R'den V/(2R)'ye düşmüştür (değişmiştir). Yanlış.\n- II. Y direncinden geçen akım V/R'den V/(2R)'ye, yani ½'sine (yarısına) düşmüştür, ¼'üne değil. Yanlış.\n- III. X direncinin uçları arasındaki potansiyel fark V/2 olmuştur. Doğru.\n\nDoğru cevap C'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_046",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "İç direnci önemsiz özdeş üreteçler ve özdeş lambalar ile kurulan K, L, M devreleri şekillerdeki gibidir.\n\nBuna göre, devrelerle ilgili olarak, verilen grafiklerden hangileri doğru çizilmiştir?",
+    "gorsel": "img/fiz_bs_p193_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Özdeş lambaların her birinin direnci R, özdeş üreteçlerin gerilimi V olsun. K devresinde 1 lamba olduğu için eşdeğer direnç R_K = R, L devresinde paralel 2 lamba olduğu için R_L = R/2, M devresinde paralel 3 lamba olduğu için R_M = R/3 olur. Buna göre eşdeğer direnç ilişkisi K > L > M olduğundan I. grafik doğrudur. Tüm lambalar (A, B, C) üretece doğrudan paralel bağlı olduğu için her birinin uçları arasındaki gerilim V'dir ve üzerlerinden geçen akımlar eşittir (I_A = I_B = I_C = V/R); bu nedenle II. grafik yanlıştır. Anakol akımı I = V / R_eş olduğundan I_K = V/R, I_L = 2V/R ve I_M = 3V/R olur; yani M > L > K ilişkisi vardır ve III. grafik doğrudur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_047",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "İç direnci önemsiz özdeş üreteçler ve özdeş lambalar ile kurulan devreler şekillerdeki gibidir.\n\nBuna göre, K, L, M lambalarından hangileri ışık verir?",
+    "gorsel": "img/fiz_bs_p193_q2.jpg",
+    "siklar": [
+      "A) Yalnız K",
+      "B) Yalnız L",
+      "C) Yalnız M",
+      "D) K ve M",
+      "E) L ve M"
+    ],
+    "cevap": "C) Yalnız M",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Bir lambanın ışık verebilmesi için uçları arasında sıfırdan farklı bir potansiyel farkı oluşmalıdır. Şekil-I'de üst koldaki iki üreteç ters bağlandığı için (+ - ve - +) toplam potansiyel farkları V - V = 0 olur; iç direnci önemsiz bu kol K lambasını kısa devre yapar ve K ışık vermez. Şekil-II'de üstteki paralel iki özdeş üretecin toplam emk'sı V (+ solda, - sağda), alttaki üretecin emk'sı da V (+ solda, - sağda) olduğundan aynı yönde bağlanan bu kaynaklar çevrede birbirini dengeler (V - V = 0); L lambasının iki ucu aynı potansiyelde kaldığı için akım geçmez ve L ışık vermez. Şekil-III'te ise çapraz bağlantılarla M lambasının uçları arasında net bir potansiyel farkı oluştuğu için M lambasından akım geçer ve yalnız M ışık verir. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_048",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "Şekilde verilen özdeş lambaların parlaklıkları PK, PL ve PM dir.\n\nÜreteçler özdeş ve iç dirençleri önemsiz olduğuna göre, PK, PL ve PM arasındaki ilişki nasıldır?",
+    "gorsel": "img/fiz_bs_p193_q3.jpg",
+    "siklar": [
+      "A) PK > PL > PM",
+      "B) PL > PK > PM",
+      "C) PL > PM > PK",
+      "D) PK = PL > PM",
+      "E) PM > PK > PL"
+    ],
+    "cevap": "C) PL > PM > PK",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Özdeş lambalarda parlaklık, lambanın uçları arasındaki gerilimin karesiyle (P = V²/R) doğru orantılıdır. Özdeş üreteçlerin her birinin gerilimi V olsun. Birinci devrede seri bağlı 2 lamba 1 üretece bağlandığı için K lambasına düşen gerilim V/2 olur. İkinci devrede aynı yönlü seri bağlı 2 üreteç (toplam gerilim 2V) tek L lambasına bağlı olduğu için L lambasının gerilimi 2V olur. Üçüncü devrede paralel bağlı 2 lamba 1 üretece bağlı olduğu için M lambasının gerilimi V olur. Gerilimler 2V > V > V/2 şeklinde sıralandığından parlaklık ilişkisi PL > PM > PK olur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_049",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "İç direnci önemsiz özdeş üreteçler ve özdeş lambalar ile şekildeki elektrik devreleri kurulmuştur.\n\nBuna göre,\nI. X, Y'den daha uzun süre ışık verir.\nII. Y ve Z'nin ışık şiddetleri eşittir.\nIII. Y, Z'den daha kısa süre ışık verir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p193_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Özdeş lambaların direnci R, özdeş üreteçlerin gerilimi V olsun. X devresinde 2 seri lamba (2R) tek üretece bağlıdır; devreden ve üreteçten geçen akım I_X = V/(2R) olur. Y devresinde 1 lamba (R) tek üretece bağlıdır; lambadan ve üreteçten geçen akım I_Y = V/R olur. Z devresinde 1 lamba (R) paralel bağlı 2 özdeş üretece (toplam gerilim V) bağlıdır; lambadan geçen akım I_Z = V/R olup paralel her bir üreteçten I_Z/2 = V/(2R) akımı çekilir. Üreteçlerin tükenme süresi üzerlerinden çekilen akımla ters orantılıdır: t_X = t_Z > t_Y. Buna göre I (X, Y'den uzun süre yanar) ve III (Y, Z'den kısa süre yanar) doğrudur. Y ve Z lambalarından geçen akımlar (V/R) eşit olduğu için ışık şiddetleri eşittir, yani II de doğrudur. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_050",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "Şekildeki devrede S anahtarı açıkken özdeş K, L ve M lambaları ışık vermektedir.\n\nS anahtarı kapatıldığında K, L ve M lambalarının parlaklığı için aşağıdakilerden hangisi doğru olur?\n(Üretecin iç direnci ihmal ediliyor.)",
+    "gorsel": "img/fiz_bs_p194_q5.jpg",
+    "siklar": [
+      "A) K lambasının parlaklığı artar.",
+      "B) K lambasının parlaklığı değişmez.",
+      "C) M lambasının parlaklığı azalır.",
+      "D) L lambasının parlaklığı artar.",
+      "E) K lambasının parlaklığı azalır."
+    ],
+    "cevap": "B) K lambasının parlaklığı değişmez.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Üretecin iç direnci ihmal edildiğinden paralel bağlı kollara düşen toplam potansiyel farkı daima V olarak sabit kalır. Devrede K lambası doğrudan üretecin uçlarına paralel bağlı bir koldadır. S anahtarı kapatıldığında diğer koldaki direnç değişse bile K lambasının uçları arasındaki potansiyel farkı yine V olur ve üzerinden geçen akım değişmez. Bu nedenle K lambasının parlaklığı değişmez. (Diğer kolda S kapatılınca L'ye paralel bir lamba daha bağlandığı için eşdeğer direnç azalır; bu kola seri bağlı M'den geçen akım artacağından M'nin parlaklığı artar, L'nin parlaklığı ise azalır.) Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_051",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "Özdeş lambalarla kurulu şekildeki devre verilmiştir.\n\nBuna göre kaç lamba aynı parlaklıkta yanar?",
+    "gorsel": "img/fiz_bs_p194_q6.jpg",
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5",
+      "E) 6"
+    ],
+    "cevap": "C) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Özdeş lambaların her birinin direnci R ve üreteç gerilimi ε olsun. Üretecin uçlarına A ve B dersek: alt ortadaki lamba doğrudan A-B uçları arasına bağlıdır, yani gerilimi ε ve akımı I₁ = ε/R olur. Üst koldan A'dan B'ye giderken önce sol taraftaki 2 paralel lamba (eşdeğer direnç R/2), sonra tepe noktasındaki tek lamba (direnç R), ardından sağ taraftaki 2 paralel lamba (eşdeğer direnç R/2) bulunur. Bu üst kolun toplam direnci R/2 + R + R/2 = 2R olup koldan geçen akım ε/(2R) olur. Tepedeki lambadan ε/(2R) akımı geçerken, sol ve sağdaki paralel çiftlerin her bir lambasından bu akımın yarısı yani ε/(4R) akımı geçer. Böylece sol ve sağdaki toplam 4 lamba aynı parlaklıkta yanar. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_052",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "Özdeş üreteç ve lambaların kullanıldığı şekildeki elektrik devrelerinde K lambası n tane seri, L ise n tane paralel üretece bağlanmıştır.\nK'nın ışık şiddeti IK, L'ninki ise IL dir.\n\nBuna göre, IK / IL oranı kaçtır?\n(Üreteç iç direnci önemsizdir.)",
+    "gorsel": "img/fiz_bs_p194_q7.jpg",
+    "siklar": [
+      "A) 1",
+      "B) n",
+      "C) n²",
+      "D) 2n²",
+      "E) n²/2"
+    ],
+    "cevap": "C) n²",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Özdeş üreteçlerin her birinin emk'sı ε, özdeş K ve L lambalarının direnci R olsun. K lambası aynı yönde seri bağlı n tane üretece bağlandığı için K'nın uçları arasındaki gerilim V_K = n·ε olur. L lambası paralel bağlı n tane üretece bağlandığı için paralel üreteçlerin toplam gerilimi V_L = ε olarak kalır. Lambanın ışık şiddeti (gücü) P = V²/R ile orantılıdır. Buna göre IK = (n·ε)²/R = n²·ε²/R ve IL = ε²/R bulunur. Oranlandığında IK / IL = n² elde edilir. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_053",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "Özdeş lambalarla kurulu elektrik devresinde X, Y ve Z anahtarları şekildeki gibi açıktır.\n\nBuna göre, lambaların tümünün ışık vermesi için hangi anahtarlar kapatılmalıdır?",
+    "gorsel": "img/fiz_bs_p194_q8.jpg",
+    "siklar": [
+      "A) Yalnız X",
+      "B) X ve Y",
+      "C) X ve Z",
+      "D) Y ve Z",
+      "E) X, Y ve Z"
+    ],
+    "cevap": "C) X ve Z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Üretecin sol (+) ucuna bağlı alt-orta düğüme A, sağ (-) ucuna bağlı sağ kola B diyelim. Alttaki sağ lamba doğrudan A-B arasında olduğu için zaten ışık verir. Üstteki orta lambanın ışık vermesi için üst telin B'ye bağlanması gerekir; bu yüzden Z anahtarı kesinlikle kapatılmalıdır (böylece üst tel B potansiyeline gelir ve ortadaki lamba A-B arasında kalarak yanar). En soldaki lambanın bir ucu üst telden B'ye bağlıdır; yanabilmesi için alt ucunun A'ya bağlanması gerekir, bu nedenle X anahtarı da kapatılmalıdır. Y anahtarı kapatılırsa üst tel (B) ile alt tel (A) doğrudan birbirine bağlanarak üreteç ve tüm lambalar kısa devre olur. Dolayısıyla Y açık kalmalı, yalnızca X ve Z kapatılmalıdır. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_054",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "Şekildeki elektrik devresinde tüm lambaların ışık vermesi için X bölmesine,\n\nI. İdeal ampermetre\nII. İdeal voltmetre\nIII. Kapalı anahtar\n\naraçlarından hangileri bağlanabilir?",
+    "gorsel": "img/fiz_bs_p195_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Devrede üretece bağlı üst kolda bir lamba, alt kolda bir lamba ve sağ kolda bir lamba bulunmaktadır. X bölmesi ise sağdaki lambaya paralel bir ara koldur.\n2. Tüm lambaların ışık vermesi için her bir lambanın üzerinden akım geçmelidir.\n3. I. İdeal ampermetre: İç direnci sıfır kabul edildiği için akım dirençsiz X yolundan geçer ve sağdaki lamba kısa devre olur (ışık vermez).\n4. III. Kapalı anahtar: Dirençsiz bir tel gibi davranarak sağdaki lambayı kısa devre yapar (ışık vermez).\n5. II. İdeal voltmetre: İç direnci sonsuz kabul edildiği için üzerinden akım geçmez. Bu durumda akım üst ve alt lambalardan sonra sağdaki lambadan da geçerek devreyi tamamlar ve tüm lambalar ışık verir.\nDoğru cevap B) Yalnız II'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_055",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "K, L ve M özdeş lambaları ile A₁, A₂ ve A₃ anahtarlarından oluşan şekildeki elektrik devresinde başlangıçta tüm anahtarlar açıktır.\n\nBuna göre,\nI. Tüm anahtarlar açıkken hiç bir lamba ışık vermez.\nII. Tüm anahtarlar açıkken voltmetrenin okuduğu değer sıfırdır.\nIII. Tüm anahtarlar kapatıldığında lambalar eşit şiddette ışık verir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p195_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Devrede K, L, M özdeş lambaları kendi anahtarlarıyla (A₁, A₂, A₃) birlikte üretece paralel bağlı kollardadır. Voltmetre (V) de üretece paralel bağlıdır ve üretecin iç direnci r = 0'dır.\n2. I. yargı: Tüm anahtarlar açıkken K, L, M kolları açık devre olur ve ideal voltmetreden akım geçmediği için hiçbir lamba ışık vermez. (Doğru)\n3. II. yargı: Tüm anahtarlar açıkken voltmetre doğrudan üretecin iki ucu arasındaki potansiyel farkı (emk değerini) ölçer; bu değer sıfır değildir. (Yanlış)\n4. III. yargı: Tüm anahtarlar kapatıldığında K, L ve M lambalarının her biri doğrudan üretece paralel bağlanmış olur. Her birinin uçları arasındaki gerilim üretecin gerilimine (V) eşit ve lambalar özdeş olduğundan P = V² / R gücüyle eşit şiddette ışık verirler. (Doğru)\nDoğru cevap C) I ve III'tür."
+  },
+  {
+    "id": "fiz_06_bs_vis_056",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "X ve Y lambalarının özdeş olduğu şekildeki elektrik devresinde S anahtarı başlangıçta açıktır.\n\nÜretecin iç direnci önemsenmediğine göre, S anahtarı kapatıldıktan sonra Y lambasının parlaklığı ve ideal ampermetrenin gösterdiği değer için ne söylenebilir?",
+    "gorsel": "img/fiz_bs_p195_q3.jpg",
+    "siklar": [
+      "A) Y: Artar, A: Artar",
+      "B) Y: Artar, A: Değişmez",
+      "C) Y: Artar, A: Azalır",
+      "D) Y: Değişmez, A: Değişmez",
+      "E) Y: Değişmez, A: Artar"
+    ],
+    "cevap": "A) Y: Artar, A: Artar",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. S anahtarı başlangıçta açıkken X ve Y lambaları birbirine seri bağlıdır. Özdeş lambaların her birinin direncine R, üretecin gerilimine V dersek eşdeğer direnç R_eş1 = 2R olur.\n2. Başlangıçta ampermetreden (ana koldan) ve Y lambasından geçen akım I₁ = V / (2R) kadardır. Y lambasının gerilimi V / 2 olur.\n3. S anahtarı kapatıldığında X lambasına paralel dirençsiz bir tel bağlandığı için X lambası kısa devre olur ve devrede sadece Y lambası kalır (R_eş2 = R).\n4. Yeni ana kol akımı I₂ = V / R olur. I₂ > I₁ olduğu için ideal ampermetrenin gösterdiği değer artar.\n5. Y lambasının üzerinden geçen akım (ve uçları arasındaki gerilim V / 2'den V'ye çıktığı için) arttığından Y lambasının parlaklığı da artar.\nDoğru cevap A) Y: Artar, A: Artar'dır."
+  },
+  {
+    "id": "fiz_06_bs_vis_057",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "Özdeş üreteç ve lambalarla şekildeki devre kurulmuştur.\n\nK, L ve M lambalarının parlaklıkları arasındaki ilişki aşağıdaki seçeneklerden hangisinde doğru verilmiştir? (Üreteçlerin iç direnci önemsizdir.)",
+    "gorsel": "img/fiz_bs_p195_q4.jpg",
+    "siklar": [
+      "A) K > L > M",
+      "B) K > M > L",
+      "C) K = L > M",
+      "D) M > K = L",
+      "E) L = M > K"
+    ],
+    "cevap": "D) M > K = L",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Harflendirme (potansiyel) yöntemiyle düğüm noktalarının potansiyellerini bulalım. Üst orta ve merkez düğüm noktaları düz bir telle bağlı olduğundan aynı noktadır; bu noktanın potansiyeline 0 diyelim.\n2. Üst sağdaki üretecin eksi (-) kutbu 0 noktasında, artı (+) kutbu sağ dikey teldedir. Üreteç gerilimine V dersek, sağ dikey telin tamamı +V potansiyelindedir.\n3. Orta dikey koldaki üretecin artı (+) kutbu merkezdeki 0 noktasında, eksi (-) kutbu alt orta noktadadır. Dolayısıyla alt orta nokta -V potansiyelindedir. Sol dikey tel de alt yatay telle buraya bağlı olduğundan sol dikey telin tamamı -V potansiyelindedir.\n4. Lambaların uçları arasındaki potansiyel farklar:\n   - K lambası: -V ile 0 arasında → |0 - (-V)| = V\n   - L lambası: 0 ile +V arasında → |V - 0| = V\n   - M lambası: -V ile +V arasında → |V - (-V)| = 2V\n5. Özdeş lambalarda parlaklık P = V_lamba² / R ile doğru orantılı olduğundan parlaklık sıralaması M > K = L olur.\nDoğru cevap D) M > K = L'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_058",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "Uzunluğu ℓ, kesit alanı A olan X direnci ve Y lambası iç direnci önemsiz bir üretece bağlanıp lambanın parlaklığı ölçülüyor.\n\nLambanın parlaklığının azalması için;\nI. üretecin potansiyel farkı artırılmalı,\nII. lambanın direnci artırılmalı,\nIII. X iletkeninin uzunluğu azaltılmalı,\nIV. X iletkeninin kalınlığı artırılmalı,\nV. lambanın direnci azaltılmalı\n\nişlemlerinden hangisi yapılmalıdır?",
+    "gorsel": "img/fiz_bs_p196_q5.jpg",
+    "siklar": [
+      "A) I",
+      "B) II",
+      "C) III",
+      "D) IV",
+      "E) V"
+    ],
+    "cevap": "B) II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Devrede X direnci ile Y lambası üretece seri bağlıdır. İletkenin direnci R_X = ρ · ℓ / A formülüyle bulunur.\n2. I. Üretecin potansiyel farkı artırılırsa devreden geçen akım artar ve lambanın parlaklığı artar.\n3. III. X iletkeninin uzunluğu (ℓ) azaltılırsa R_X azalır, devrenin eşdeğer direnci küçülür, akım artar ve lambanın parlaklığı artar.\n4. IV. X iletkeninin kalınlığı (kesit alanı A) artırılırsa R_X azalır, akım artar ve lambanın parlaklığı artar.\n5. I, III ve IV işlemleri parlaklığı kesinlikle artırır. II işleminde ise lambanın direnci artırıldığında devrenin toplam direnci artarak ana kol akımı azalır (R_Y > R_X koşulunda veya gerilim paylaşımına göre P_Y = I² · R_Y azalır); soru seçenekleri ve cevap anahtarına göre istenen işlem II'dir.\nDoğru cevap B) II'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_059",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "İç dirençleri ihmal edilen özdeş üreteçler ve özdeş lambalarla şekil-I ve şekil-II'deki devreler kuruluyor.\n\nLambaların gücü P_K ve P_L olduğuna göre, P_K / P_L oranı kaçtır?",
+    "gorsel": "img/fiz_bs_p196_q6.jpg",
+    "siklar": [
+      "A) 36",
+      "B) 27",
+      "C) 9",
+      "D) 3",
+      "E) 1"
+    ],
+    "cevap": "E) 1",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Özdeş üreteçlerin her birinin emk değerine V, özdeş lambaların direncine R diyelim.\n2. Şekil-I'de devrede 3 adet üreteç seri bağlıdır. Sol koldaki üreteç ile alt koldaki soldaki üreteç aynı yönde (saat yönünde) akım verirken, alt koldaki sağdaki üreteç bunlara ters bağlıdır. Dolayısıyla net potansiyel fark V_top = V + V - V = V olur. K lambasının gücü P_K = V² / R'dir.\n3. Şekil-II'de aynı yönde bağlı 3 özdeş üreteç birbirine ve L lambasına paralel bağlıdır. Paralel bağlı özdeş üreteçlerin toplam gerilimi tek bir üretecin gerilimine (V) eşittir. L lambasının gücü P_L = V² / R'dir.\n4. Buna göre güçlerin oranı P_K / P_L = (V² / R) / (V² / R) = 1 bulunur.\nDoğru cevap E) 1'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_060",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "Özdeş X ve Y lambalarıyla şekildeki elektrik devresi kurulmuştur.\n\nBuna göre, X lambasının parlaklığı,\nI. K - L arasına özdeş bir üreteç bağlamak\nII. L - M arasına X lambasına paralel özdeş bir lamba bağlamak\nIII. M - N arasına Y lambasına paralel özdeş bir lamba bağlamak\n\nişlemlerinden hangileri tek başına yapıldığında kesinlikle artar?",
+    "gorsel": "img/fiz_bs_p196_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Başlangıçta X ve Y lambaları üretece seri bağlıdır; her ikisinin de uçları arasındaki gerilim V / 2'dir.\n2. I. K - L arasına özdeş bir üreteç bağlanırsa: Yeni üretecin kutup yönü belirtilmemiştir. Eğer mevcut üretece ters yönde bağlanırsa toplam gerilim sıfırlanıp lamba sönebilir (veya paralel bağlanırsa kısa devre oluşabilir). Bu yüzden kesinlikle artar denemez.\n3. II. L - M arasına X'e paralel özdeş lamba bağlanırsa: L - M arası eşdeğer direnç R'den R / 2'ye düşer. Seri devrede büyük direnç büyük gerilim alacağından X'in gerilimi V / 2'den V / 3'e düşer, parlaklığı azalır.\n4. III. M - N arasına Y'ye paralel özdeş lamba bağlanırsa: M - N arası eşdeğer direnç R / 2'ye düşer. Devrenin toplam direnci azaldığı için ana kol akımı artar ve tüm ana kol akımı X lambasından geçtiği için (gerilimi 2V / 3 olur) X'in parlaklığı kesinlikle artar.\nDoğru cevap C) Yalnız III'tür."
+  },
+  {
+    "id": "fiz_06_bs_vis_061",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "Özdeş lambalarla kurulan şekildeki elektrik devresinde K, L ve M lambalarının parlaklıkları sırasıyla P_K, P_L ve P_M'dir.\n\nBuna göre, P_K, P_L ve P_M arasındaki ilişki nasıldır?",
+    "gorsel": "img/fiz_bs_p196_q8.jpg",
+    "siklar": [
+      "A) P_L > P_M > P_K",
+      "B) P_K > P_L > P_M",
+      "C) P_M > P_L > P_K",
+      "D) P_M > P_K > P_L",
+      "E) P_L > P_K > P_M"
+    ],
+    "cevap": "A) P_L > P_M > P_K",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Çemberin yatay çapının sol ucuna A, sağ ucuna B, çapraz düz telin üstte çemberle birleştiği noktaya C diyelim.\n2. A ile C noktaları arasında dirençsiz düz bir çapraz tel bulunduğundan C noktası da A potansiyelindedir (C = A).\n3. K lambasının her iki ucu da A (ve C = A) noktasına bağlı olduğu için K lambası kısa devre olur ve ışık vermez (P_K = 0).\n4. L lambası C (= A) ile B noktaları arasındadır; yani devre kolları arasındaki tam gerilimi (V_AB) alır.\n5. M lambası ise alt yay üzerinde başka bir özdeş lambayla seri bağlı olarak A ile B arasındadır; bu yüzden M lambası V_AB / 2 gerilimi alır.\n6. Parlaklık gerilimin karesiyle orantılı olduğundan P_L > P_M > P_K olur.\nDoğru cevap A) P_L > P_M > P_K'dır."
+  },
+  {
+    "id": "fiz_06_bs_vis_062",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "Özdeş lambalarla kurulu şekildeki devrede açık olan S anahtarı kapatılıyor.\nBuna göre, kaç lambanın ışık şiddeti değişmez?\n(Üretecin iç direnci ihmal ediliyor.)",
+    "gorsel": "img/fiz_bs_p197_q1.jpg",
+    "siklar": [
+      "A) 2",
+      "B) 3",
+      "C) 4",
+      "D) 5",
+      "E) 6"
+    ],
+    "cevap": "E) 6",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Üretecin uçları arasındaki potansiyel fark ε olsun. Üretecin bağlı olduğu alt koldaki ortadaki iki lamba doğrudan üretece bağlı paralel bir kol oluşturur; bu kolda 2 özdeş lamba seri olduğu için tam orta noktalarının potansiyeli ε/2 olur. Diğer kolda ise soldaki lamba, üstteki 2 lamba ve sağdaki lamba olmak üzere toplam 4 özdeş lamba seri bağlıdır; bu 4 lambanın da tam orta noktası olan üst kolun ortası ε/2 potansiyelindedir. S anahtarının bağlandığı iki nokta aynı potansiyelde (ε/2) olduğundan S anahtarı kapatıldığında anahtardan akım geçmez (dengeli köprü). Dolayısıyla devredeki 6 lambanın da üzerinden geçen akım ve parlaklıkları (ışık şiddetleri) değişmez. Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_063",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "İç direnci önemsiz üreteç ve özdeş lambalarla hazırlanan şekildeki devrede açık olan anahtar kapatılıyor.\nBuna göre,\nI. K lambasının parlaklığı artar.\nII. L lambasının parlaklığı artar.\nIII. Üretecin akım verme süresi azalır.\nyargılarından hangileri doğru olur?",
+    "gorsel": "img/fiz_bs_p197_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Anahtar açıkken L lambası ile K lambası üretece seri bağlıdır; her birinin direnci R ise toplam direnç 2R olur ve K ile L aynı akımı alarak V/2 potansiyel farkıyla yanar. Anahtar kapatıldığında alttaki lamba K'ya paralel bağlanır; paralel kolun eşdeğer direnci R/2'ye düşer. Böylece devrenin toplam direnci R + R/2 = 3R/2 olur ve azalır. Toplam direnç azaldığı için üreteçten çekilen anakol akımı artar; anakolda bulunan L lambasının akımı ve parlaklığı artar (II doğru). Üreteçten daha fazla akım çekildiği için üretecin tükenme (akım verme) süresi azalır (III doğru). L lambasının uçları arasındaki gerilim V/2'den 2V/3'e çıktığı için K lambasına kalan gerilim V/2'den V/3'e düşer; yani K'nın parlaklığı azalır (I yanlış). Doğru cevap D'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_064",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "Özdeş lambalardan oluşan şekildeki elektrik devresinde, S anahtarı kapatılırsa kaç lamba ışık verir?",
+    "gorsel": "img/fiz_bs_p197_q4.jpg",
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: S anahtarı kapatıldığında en üstteki boş tel, devrenin sol ve sağ dikey ana kollarını doğrudan birbirine bağlar. Bu durumda üst koldaki tek lamba ile en alttaki birbirine paralel iki lamba, aynı iki nokta (sol ve sağ dikey teller) arasında kaldıkları ve boş telle paralel oldukları için kısa devre olur ve ışık vermezler. Ancak ortadaki üretecin bulunduğu kolda üretece seri bağlı 2 lamba vardır; üreteçten çıkan akım soldaki lambadan geçip S anahtarlı boş tel üzerinden dolaşarak sağdaki lambadan geçip üretece geri döner. Bu nedenle sadece üreteç kolundaki 2 lamba ışık verir. Doğru cevap B'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_065",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "Şekildeki devrede lambalar özdeştir. Üretecin iç direnci ihmal ediliyor.\nBuna göre X anahtarı kapatılırsa kaç lambanın parlaklığı değişmez?",
+    "gorsel": "img/fiz_bs_p198_q5.jpg",
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "E) 5",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Devrede üretecin uçlarına paralel bağlı üç kol vardır: En üst kolda seri bağlı 2 özdeş lamba, orta kolda seri bağlı 2 özdeş lamba ve en alt kolda tek başına 1 lamba bulunur. Üretecin gerilimi V olsun. En üst koldaki iki lamba V gerilimini eşit paylaşacağından ortalarındaki noktanın potansiyeli V/2'dir. Orta koldaki iki lamba da V gerilimini eşit paylaşacağından ortalarındaki noktanın potansiyeli yine V/2'dir. X anahtarı bu iki eş potansiyelli nokta arasında olduğu için kapatıldığında üzerinden akım geçmez. Dolayısıyla hiçbir lambanın akımı veya gerilimi değişmez; 5 lambanın tamamının parlaklığı değişmez. Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_066",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "(2023 / MSÜ) Yeterince uzun iletken bir tel, ampul ve iç direnci önemsiz pil, iletken kablolarla aşağıdaki gibi bağlanarak ideal bir elektrik devresi kuruluyor.\nİletken teli ortadan ikiye bölerek elde ettikleri tellerle; Ahsen tellerden birini, Merve ve Sevgi ise ikisini de kullanarak şekildeki devreleri kuruyor.\nAhsen, Merve ve Sevgi'nin kurduğu devrelerdeki ampulün parlaklığı ilk devredekiyle karşılaştırıldığında aşağıdakilerden hangisi doğrudur?",
+    "gorsel": "img/fiz_bs_p198_q6.jpg",
+    "siklar": [
+      "A) Ahsen: Azalır, Merve: Değişmez, Sevgi: Azalır",
+      "B) Ahsen: Azalır, Merve: Değişmez, Sevgi: Artar",
+      "C) Ahsen: Azalır, Merve: Artar, Sevgi: Değişmez",
+      "D) Ahsen: Artar, Merve: Artar, Sevgi: Değişmez",
+      "E) Ahsen: Artar, Merve: Değişmez, Sevgi: Artar"
+    ],
+    "cevap": "E) Ahsen: Artar, Merve: Değişmez, Sevgi: Artar",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: İlk devrede pil, ampul (direnci R_a) ve iletken tel (direnci R) birbirine seri bağlıdır; toplam direnç R_a + R'dir. Tel ortadan ikiye bölündüğünde her bir parçanın direnci R/2 olur.\n• Ahsen: Parçalardan birini ampule seri bağlamıştır. Toplam direnç R_a + R/2'ye düştüğü için akım artar ve ampulün parlaklığı artar.\n• Merve: İki parçayı birbirine ve ampule seri bağlamıştır. Toplam direnç R_a + R/2 + R/2 = R_a + R olarak ilk durumla aynı kalır; dolayısıyla parlaklık değişmez.\n• Sevgi: İki parçayı birbirine paralel bağlayıp ampule seri bağlamıştır. Paralel parçaların eşdeğer direnci (R/2)/2 = R/4 olur. Toplam direnç R_a + R/4'e düştüğü için akım artar ve ampulün parlaklığı artar.\nDoğru cevap E'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_067",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "İç direnci ihmal edilen pil ve lambalarla kurulan devrede K, L, M ve N lambalarının dirençleri birbirinden farklıdır.\nBuna göre,\nI. K, L\nII. M, N\nIII. K, M\nhangi lamba ikililerinin parlaklığı kesinlikle eşit olamaz?",
+    "gorsel": "img/fiz_bs_p198_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Bir lambanın parlaklığı elektriksel gücüyle (P = V²/R = I²·R) doğru orantılıdır.\n• I. K ve L lambaları birbirine paralel bağlıdır; yani uçları arasındaki gerilimler (V) eşittir. Dirençleri farklı (R_K ≠ R_L) olduğundan P = V²/R bağıntısına göre güçleri kesinlikle eşit olamaz.\n• II. M ve N lambaları birbirine seri bağlıdır; yani üzerlerinden geçen akımlar (I) eşittir. Dirençleri farklı (R_M ≠ R_N) olduğundan P = I²·R bağıntısına göre güçleri kesinlikle eşit olamaz.\n• III. K ve M lambaları farklı kollardadır (M anakolda, K paralel koldadır; I_M > I_K). Eğer K'nın direnci M'nin direncinden uygun oranda büyük seçilirse I_K²·R_K = I_M²·R_M eşitliği sağlanabilir; yani K ve M'nin parlaklığı eşit olabilir.\nDoğru cevap D'dir."
+  },
+  {
+    "id": "fiz_06_bs_vis_068",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Zor",
+    "soru": "Metallerin elektriksel özellikleri birbirinden farklıdır. İletkenlik ve özdirenç metaller için ayırt edici özelliklerdendir. Dört farklı metalin bu özelliklerini inceleyen bir öğrenci aşağıdaki deney düzeneğini kuruyor.\nDeney düzeneğinde iç dirençleri ihmal edilen özdeş piller ampermetre, lamba ve her bir düzenekte kalınlık ve uzunlukları eşit bakır, alüminyum, nikel ve demir bağlantı telleri kullanılmıştır.\nDeneyde lamba parlaklıkları incelendiğinde aşağıdaki şekilde gösterilen parlaklıklar gözlemlenmiştir.\nBuna göre,\nI. Direnci en büyük olan tel demir, direnci en küçük olan tel bakırdır.\nII. Tüm pillerin tükenme süreleri eşittir.\nIII. Alüminyumun öz direnci nikelinkinden küçük, iletkenliği nikelinkinden büyüktür.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p198_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Tüm düzeneklerde piller ve lambalar özdeş olduğu için lambanın daha parlak yanması devreden daha büyük akım geçtiğini, dolayısıyla bağlanan telin direncinin daha küçük olduğunu gösterir. Parlaklık sıralaması Bakır > Alüminyum > Nikel > Demir olduğuna göre tellerden geçen akım da aynı sıradadır. Bu durumda direnç sıralaması R_Demir > R_Nikel > R_Alüminyum > R_Bakır olur.\n• I. Direnci en büyük olan tel demir, en küçük olan tel bakırdır (Doğru).\n• II. Devrelerden geçen akımlar farklı olduğu için özdeş pillerin tükenme süreleri eşit değildir; en çok akım veren bakırlı düzenekte pil en çabuk tükenir (Yanlış).\n• III. Tellerin boyları (L) ve kesit alanları (A) eşit olduğundan R = ρ·L/A bağıntısına göre direnci küçük olan alüminyumun özdirenci (ρ) nikelinkinden küçüktür; özdirenci küçük olan maddenin iletkenliği ise daha büyüktür (Doğru).\nDoğru cevap D'dir."
+  },
+  {
+    "id": "fiz_06_bs_044",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Fizik öğretmeni tahtaya yazdığı metinde bazı boşluklar bırakmıştır.\n\n\"Demir, nikel, kobalt gibi maddeleri çeken cisimlere ---- denir. Kuzey ve güney olmak üzere iki ---- vardır. Doğal mıknatıs bir ---- bileşiğidir. Mıknatısla etkileşen maddelere ---- maddeler denir.\"\n\nBuna göre, aşağıdaki seçeneklerin hangisinde yer alan kelime, metindeki boşlukları doldurmak için kullanılamaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) manyetik",
+      "B) demir oksit",
+      "C) kutbu",
+      "D) manyetik alan",
+      "E) mıknatıs"
+    ],
+    "cevap": "D) manyetik alan",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. İlk boşluk: Demir, nikel, kobalt gibi maddeleri çeken cisimlere \"mıknatıs\" denir (E şıkkı kullanılır).\n2. İkinci boşluk: Mıknatısın kuzey (N) ve güney (S) olmak üzere iki \"kutbu\" vardır (C şıkkı kullanılır).\n3. Üçüncü boşluk: Doğal mıknatıs (manyetit), Fe₃O₄ formüllü bir \"demir oksit\" bileşiğidir (B şıkkı kullanılır).\n4. Dördüncü boşluk: Mıknatısla etkileşen (çekilen veya itilen) maddelere \"manyetik\" maddeler denir (A şıkkı kullanılır).\n5. Bu durumda \"manyetik alan\" ifadesi hiçbir boşluğa yerleşmez. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_069",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "X, Y ve Z çubuk mıknatısları arasındaki manyetik alan çizgileri şekildeki gibi gösterilmiştir.\n\nBuna göre, mıknatısların K, L, M kutuplarının işaretleri,\nI. K: N, L: S, M: S\nII. K: S, L: N, M: N\nIII. K: N, L: S, M: N\ndurumlarından hangileri gibi olabilir?",
+    "gorsel": "img/fiz_bs_p201_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Manyetik alan çizgilerinin şekline bakalım:\n   - X ve Y mıknatısları arasındaki çizgiler birbirine bağlanmıştır; bu, karşılıklı kutupların birbirini çektiğini (zıt kutup olduklarını) gösterir.\n   - Y ve Z mıknatısları arasındaki çizgiler ise dışa doğru bükülmüştür; bu, karşılıklı kutupların birbirini ittiğini (aynı cins kutup olduklarını) gösterir.\n2. K, L, M kutuplarını X'in sağ kutbu (K), Y'nin sol kutbu (L) ve Z'nin sağ kutbu (M) (veya sırasıyla sol-sağ-sol kutupları) olarak incelediğimizde:\n   - X ve Y çektiği için K ile L zıt kutuplar olmalıdır (örneğin K = N ise L = S veya K = S ise L = N).\n   - L, Y'nin sol kutbuysa Y'nin sağ kutbu L'nin zıttı olur. Y ile Z ittiği için Z'nin sol kutbu da Y'nin sağ kutbuyla aynı (yani L'nin zıttı) olur. Bu durumda Z'nin sağ kutbu olan M, tekrar L ile aynı cins olur (K = N, L = S, M = S veya K = S, L = N, M = N).\n3. Bu nedenle I ve II durumları gerçekleşebilir; III durumunda ise L ile M zıt olduğu için Y ve Z itişemezdi. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_070",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "K ve L çubuk mıknatısları sürtünmesiz yatay zemine birbirlerine paralel olarak şekildeki gibi yerleştiriliyor.\n\nBuna göre O noktasındaki bileşke manyetik alanın yönü için,\nI. +x yönündedir.\nII. +y yönündedir.\nIII. –x yönündedir.\nyargılarından hangileri doğru olabilir?",
+    "gorsel": "img/fiz_bs_p201_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Çubuk mıknatısın tam orta dikmesi üzerindeki O noktasında oluşan manyetik alanın yönü, mıknatısın eksenine paraleldir (N kutbundan S kutbuna doğru, yani +x veya -x yönünde).\n2. K ve L mıknatısları O noktasına eşit d uzaklıkta ve yatay olarak yerleştirildiği için her iki mıknatısın O noktasında oluşturduğu manyetik alan vektörleri yalnızca x ekseni boyunca (+x veya -x yönünde) olur; +y ya da -y yönünde bir bileşen oluşmaz.\n3. Mıknatısların renkli kısımlarından hangisinin N, hangisinin S kutbu olduğu belirtilmediği için:\n   - Sağ taraf N, sol taraf S ise her iki mıknatısın alanı -x yönünde olur ve bileşke -x yönündedir (III olabilir).\n   - Sol taraf N, sağ taraf S ise her iki mıknatısın alanı +x yönünde olur ve bileşke +x yönündedir (I olabilir).\n4. Bileşke manyetik alan +y yönünde olamaz (II yanlıştır). Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_071",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "İki çubuk mıknatıs arasında oluşan manyetik kuvvetin büyüklüğünü ölçmek isteyen bir öğrenci aşağıdaki deney düzeneğini kuruyor.\n\nBuna göre,\nI. İki mıknatıs arasındaki mesafe azaldıkça sensörün gösterdiği değer artar.\nII. Y mıknatısı ters çevrilirse kuvvet sensörünün gösterdiği değer değişmez.\nIII. Kuvvet sensörü yalnızca manyetik kuvveti gösterir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p202_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Düzenekte X mıknatısının alt ucu N kutbu, Y mıknatısının üst ucu S kutbudur. Zıt kutuplar birbirini çektiği için X mıknatısına aşağı yönde bir manyetik çekme kuvveti (F) etki eder.\n2. İpteki gerilmeyi ölçen kuvvet sensörünün gösterdiği değer: T = G_X + F olur (G_X: X mıknatısının ağırlığı).\n3. I. yargı: Mıknatıslar arasındaki mesafe azaldıkça manyetik çekme kuvveti F artar, dolayısıyla sensörün gösterdiği T değeri artar (Doğru).\n4. II. yargı: Y mıknatısı ters çevrilirse üst ucu N olur. Bu kez X ve Y birbirini iter ve manyetik kuvvet yukarı yönlü olur. Sensör T = G_X - F değerini ölçeceğinden gösterilen değer azalır, yani değişir (Yanlış).\n5. III. yargı: Kuvvet sensörü yalnızca manyetik kuvveti değil, X mıknatısının ağırlığı ile manyetik kuvvetin toplamını gösterir (Yanlış).\nDoğru cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_072",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Bir maden firması çıkardığı metali topraktan ayırmak için kamyonun yükünü boşalttığı alana bir mıknatıs yerleştirmiştir.\n\nBuna göre,\nI. Topraktan ayrılan metal demir olabilir.\nII. Topraktan ayrılan metal bakır olabilir.\nIII. Tüm metaller mıknatıs yardımıyla topraktan ayrılabilir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p202_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Mıknatıslar yalnızca ferromanyetik maddeleri (demir, nikel, kobalt ve bunları içeren bazı alaşımları) çeker.\n2. I. yargı: Demir ferromanyetik bir metal olduğu için mıknatıs tarafından çekilerek topraktan ayrılabilir (Doğru).\n3. II. yargı: Bakır mıknatıs tarafından çekilmez, bu nedenle mıknatıs yardımıyla topraktan ayrılamaz (Yanlış).\n4. III. yargı: Alüminyum, bakır, altın gibi birçok metal mıknatıstan etkilenmediği için tüm metaller mıknatısla ayrılamaz (Yanlış).\nDoğru cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_073",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Şekil-I'deki çubuk mıknatıs önce tam ortadan iki parçaya daha sonra bir tarafı yine tam ortadan iki parçaya bölünmüş ve Şekil-II'deki gibi sürtünmesiz zemine eşit mesafelerde yerleştirilmiştir.\n\nBuna göre ortadaki parça serbest bırakılırsa,\nI. +x yönünde hareket eder.\nII. Dengede kalır.\nIII. –x yönünde hareket eder.\nifadelerinden hangileri doğru olabilir?",
+    "gorsel": "img/fiz_bs_p202_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Şekil-I'deki çubuk mıknatıs döndürülmeden kesilip Şekil-II'deki sırayla yerleştirildiğinde her parçanın kutup dizilimi aynı sırada kalır (örneğin soldan sağa N-S, N-S, N-S).\n2. Bu durumda ortadaki ℓ uzunluklu parçayı hem soldaki ℓ parçası (-x yönünde) hem de sağdaki 2ℓ parçası (+x yönünde) eşit d mesafesinden çeker.\n3. Sağdaki 2ℓ uzunluklu mıknatıs daha büyük olduğu (ve uzak ucunun zayıflatıcı itme etkisi daha büyük mesafeden dolayı daha küçük kaldığı) için ortadaki parçaya +x yönünde daha büyük bir net çekme kuvveti uygular.\n4. Bu nedenle ortadaki parça serbest bırakıldığında kesinlikle +x yönünde hareket eder. II ve III gerçekleşemez. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_074",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Dünya'nın manyetik alanı, Dünya'nın içinden geçen büyük bir mıknatıs varmış gibi düşünülerek şekildeki gibi çizilmiştir.\n\nBuna göre,\nI. Mıknatısın kuzey kutbu, Dünya'nın kuzey kutbuna yakındır.\nII. Mıknatısın kuzey kutbu, Dünya'nın güney kutbuna yakındır.\nIII. Dünya'nın sadece çevresinde manyetik alan vardır, içinde yoktur.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p202_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Şekildeki manyetik alan çizgilerinin oklarına baktığımızda, çizgilerin Dünya'nın dışında güney kutbu tarafından çıkıp kuzey kutbu tarafına doğru girdiği görülür.\n2. Mıknatısın dışında manyetik alan çizgilerinin yönü N (kuzey) kutbundan S (güney) kutbuna doğrudur.\n3. Dolayısıyla Dünya'nın içindeki hayali mıknatısın kuzey (N) kutbu Dünya'nın coğrafi güney kutbuna, güney (S) kutbu ise Dünya'nın coğrafi kuzey kutbuna yakındır. Bu nedenle I yanlış, II doğrudur.\n4. Manyetik alan çizgileri kapalı eğriler oluşturduğu için Dünya'nın hem çevresinde hem de içinde (S'den N'ye doğru) manyetik alan vardır; III yanlıştır.\nDoğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_06_bs_vis_075",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Şekildeki K ve L deney arabalarının üzerlerine özdeş mıknatıslar konularak sürtünmesiz ortamda serbest bırakılıyor.\n\nBuna göre,\nI. K arabasına etkiyen manyetik kuvvet sürekli azalır.\nII. L arabası düzgün hızlanan hareket yapar.\nIII. K arabası önce hızlanır sonra yavaşlar.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p203_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. K ve L arabalarındaki mıknatısların birbirine bakan kutupları N ve N kutuplarıdır. Aynı kutuplar birbirini iter, bu yüzden arabalar serbest bırakıldığında zıt yönlerde birbirlerinden uzaklaşır.\n2. Mıknatıslar arasındaki manyetik kuvvet, aralarındaki uzaklık arttıkça azalır. Arabalar birbirinden sürekli uzaklaştığı için K arabasına etkiyen manyetik itme kuvveti sürekli azalır. (I. yargı doğrudur.)\n3. Kuvvet sürekli azaldığı için K ve L arabalarının ivmesi de sürekli azalır; yani sabit ivmeli (düzgün hızlanan) hareket yapmazlar, azalan ivmeyle hızlanırlar. (II. yargı yanlıştır.)\n4. K arabasına etkiyen kuvvet her an hareket yönünde (sola doğru) olduğu için araba yavaşlamaz, sürekli hızlanır. (III. yargı yanlıştır.)\nDoğru cevap A seçeneğidir."
+  },
+  {
+    "id": "fiz_06_bs_045",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Dünya'nın manyetik alanı, Dünya'nın merkezinde bulunan büyük bir kısmı yüksek sıcaklıktaki eriyik demirden oluşan sıvı akımından dolayı oluşur.\n\nDünya'nın manyetik alanı,\nI. Kutup ışıklarının (aurora) oluşması\nII. Uzaydan gelen yüksek enerjili parçacıklar ve radyasyondan Dünya'nın korunması\nIII. Arılar, göçmen kuşlar ve bazı büyükbaş hayvanları gibi canlıların yönlerini bulmaları\nverilenlerden hangisi ile ilişkilendirilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Kutup ışıkları (aurora), Güneş'ten gelen yüklü parçacıkların Dünya'nın manyetik alanı tarafından kutup bölgelerine yönlendirilip atmosfer gazlarıyla etkileşmesi sonucu oluşur. (I doğrudur.)\n2. Dünya'nın manyetik alanı (manyetosfer), uzaydan gelen yüksek enerjili yüklü parçacıkları ve zararlı kozmik radyasyonu saptırarak yeryüzünü korur. (II doğrudur.)\n3. Arılar, göçmen kuşlar ve bazı büyükbaş hayvanlar Dünya'nın manyetik alanını algılayarak yön bulurlar. (III doğrudur.)\nBu nedenle üç olay da Dünya'nın manyetik alanı ile ilişkilendirilebilir. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_06_bs_vis_076",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "İki özdeş çubuk mıknatıs sürtünmesiz yatay bir düzlem üzerine aşağıdaki gibi konulduğunda birbirlerinden uzaklaşıyorlar.\nMıknatısların her ikisi de ters çevrilerek aynı yere konulursa,\nI. Birbirlerinden uzaklaşırlar.\nII. Birbirlerine yaklaşırlar.\nIII. Hareket etmezler.\nyargılarından hangileri doğru olur?",
+    "gorsel": "img/fiz_bs_p203_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. İlk durumda mıknatıslar birbirinden uzaklaştığına göre birbirini itmektedir. Demek ki birbirine bakan y ve z uçları aynı cins kutuptur (örneğin ikisi de N veya ikisi de S).\n2. Bir çubuk mıknatısın iki ucu zıt kutupludur. Bu durumda x ucu y'nin zıttı, t ucu da z'nin zıttıdır. y ve z aynı cins kutup olduğundan, x ve t uçları da birbirinin aynı cins kutbu olur.\n3. Mıknatısların her ikisi de ters çevrildiğinde bu kez x ve t uçları karşı karşıya gelir. Aynı cins kutuplar birbirini iteceği için mıknatıslar yine birbirlerinden uzaklaşır.\nBu nedenle yalnızca I. yargı doğrudur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "fiz_06_bs_vis_077",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Şekildeki yatay zeminde durmakta olan X mıknatısının üzerine Y cismi yaklaştırılıp serbest bırakıldığında dengede kalmaktadır.\n\nBuna göre,\nI. Y cismi mıknatıstır.\nII. Y cismi demirdir.\nIII. X cisminin yere uyguladığı kuvvet ağırlığından büyüktür.\nyargılarından hangileri doğru olabilir?",
+    "gorsel": "img/fiz_bs_p203_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Y cismi, X mıknatısının üzerinde temas etmeden havada dengede kalabiliyorsa X mıknatısı Y'ye yukarı yönlü bir manyetik itme kuvveti uygulamaktadır.\n2. Demir gibi ferromanyetik maddeler mıknatıslar tarafından her zaman çekilir, asla itilmez. Bu nedenle Y cismi demir olamaz (II yanlıştır), aynı kutupları karşılıklı gelecek şekilde duran bir mıknatıstır (I doğrudur).\n3. Etki-tepki prensibine göre X cismi Y'yi yukarı doğru ağırlığı (G_Y) kadar itiyorsa, Y de X'i aşağı doğru aynı büyüklükte (G_Y) bir kuvvetle iter. Dolayısıyla X'in yere uyguladığı toplam kuvvet G_X + G_Y olur ve kendi ağırlığından (G_X) büyüktür (III doğrudur).\nDoğru cevap C seçeneğidir."
+  },
+  {
+    "id": "fiz_06_bs_vis_078",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Şekil-I'de anahtar açıkken yatay düzlem üzerine çembersel yörüngeye yerleştirilen mıknatıslar gösterilmiştir. Anahtar kapatılıp devreden akım geçmesi sağlandığında mıknatısların görünümü Şekil-II'deki gibi olmaktadır.\n\nBuna göre, bu deneyden,\nI. Dünya'nın bir manyetik alanı vardır.\nII. Üzerinden akım geçen tel etrafında manyetik alan oluşur.\nIII. İletken telden uzaklaştıkça manyetik alan şiddeti azalır.\nsonuçlarından hangilerine ulaşılabilir?",
+    "gorsel": "img/fiz_bs_p204_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Şekil-I'de anahtar açıkken devreden akım geçmemesine rağmen çembersel yörüngedeki tüm küçük mıknatıslar (pusula iğneleri) aynı yöne yönelmiştir. Bu durum ortamda Dünya'nın bir manyetik alanı bulunduğunu gösterir. (I doğrudur.)\n2. Şekil-II'de anahtar kapatılıp telden akım geçirildiğinde mıknatıslar telin etrafında çembere teğet olacak şekilde yön değiştirmiştir. Bu durum üzerinden akım geçen telin etrafında manyetik alan oluşturduğunu kanıtlar. (II doğrudur.)\n3. Tüm mıknatıslar tele eşit uzaklıkta çembersel bir yörünge üzerine konulduğundan, bu deneyden telden uzaklaştıkça manyetik alan şiddetinin nasıl değiştiği gözlemlenemez. (III'e ulaşılamaz.)\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_06_bs_vis_079",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Mıknatısların manyetik alan şiddetleri etraflarında oluşan çizgiler ile modellenir.\n\nYukarıda modellenmiş çizgilere bakılarak,\nI. A mıknatısının kutup şiddeti B'ninkinden büyüktür.\nII. A mıknatısının L ucu, S kutbudur.\nIII. B mıknatısının X ucu, N kutbudur.\nifadelerinden hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p204_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Manyetik alan çizgilerinin sıklığı ve sayısı manyetik alan şiddeti (kutup şiddeti) ile doğru orantılıdır. A mıknatısının etrafında B'ye göre daha fazla ve daha sık çizgi çizildiği için A'nın kutup şiddeti B'ninkinden büyüktür. (I doğrudur.)\n2. Manyetik alan çizgileri mıknatısın dışında N kutbundan çıkıp S kutbuna girer (mıknatısın içinde ise S'den N'ye gider). A mıknatısında dış çizgiler K'den çıkıp L'ye girdiği için K ucu N, L ucu S kutbudur. (II doğrudur.)\n3. B mıknatısında ise dış çizgiler Y'den çıkıp X'e girmektedir; bu nedenle Y ucu N, X ucu S kutbudur. (III yanlıştır.)\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_06_bs_vis_080",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Dünya'nın manyetik alanı etkisindeki bir pusula şekil-I'deki gibi dengede iken yakınına bir mıknatısı y doğrultusunda yaklaştırılınca 45° dönerek şekil-II'deki gibi dengede kalıyor.\n\nBuna göre,\nI. Pusulanın K ucu N kutbudur.\nII. Mıknatısın O noktasında oluşturduğu manyetik alan ile dünyanın manyetik alanının büyüklüğü eşittir.\nIII. Mıknatıs biraz daha yaklaştırılırsa pusula 45° daha döner.\nyargılarından hangileri kesinlikle doğru olur?",
+    "gorsel": "img/fiz_bs_p204_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Şekil-I'de yalnızca Dünya'nın manyetik alanı varken pusula x doğrultusunda dengededir; ancak Dünya'nın manyetik alanının +x mi yoksa -x yönünde mi olduğu ve mıknatısın kutupları verilmediği için K ucunun N mi yoksa S mi olduğu kesin bilinemez. (I kesin değildir.)\n2. Mıknatıs y doğrultusunda yaklaştırıldığında O noktasında x doğrultusundaki Dünya manyetik alanına dik yönde yeni bir manyetik alan oluşur. Pusulanın 45° dönerek dengede kalması, bileşke manyetik alanın iki dik bileşenle 45° açı yaptığını gösterir; bu da mıknatısın O noktasındaki manyetik alan büyüklüğünün Dünya'nın manyetik alan büyüklüğüne eşit olması demektir. (II kesinlikle doğrudur.)\n3. Mıknatıs biraz daha yaklaştırılırsa pusulanın açısı 45° ile 90° arasında bir değer alır; pusulanın 45° daha dönüp tam 90° olması için mıknatısın alanının Dünya'nın alanına göre sonsuz büyüklükte olması gerekir ki bu mümkün değildir. (III yanlıştır.)\nDoğru cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_06_bs_vis_081",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Üzerine demir tozları serpilmiş yatay tutulan camın altına mıknatıs yaklaştırıldığında demir tozlarının bazı bölgelerde toplandığı ve mıknatıs etrafında çizgiler oluştuğu gözleniyor.\nDemir tozları yatay tutulan kalın bir mukavva üzerine serpilip altına mıknatıs yaklaştırıldığında ise demir tozlarının neredeyse hiç hareketlenmedikleri gözleniyor.\n\nBuna göre, bu deneyden,\nI. Mıknatısın manyetik alanının büyüklüğü ortama bağlıdır.\nII. Mıknatısın etrafında manyetik alan oluşur.\nIII. Manyetik alan çizgileri kapalı eğrilerdir.\nverilenlerden hangilerine ulaşılabilir?",
+    "gorsel": "img/fiz_bs_p204_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Camın üzerindeki demir tozlarının mıknatıs yaklaştırıldığında belirli bölgelerde toplanıp çizgiler oluşturması, mıknatısın etrafında bir manyetik alan bulunduğunu gösterir. (II'ye ulaşılabilir.)\n2. Aynı deney cam yerine kalın bir mukavva ile yapıldığında demir tozlarının neredeyse hiç hareketlenmemesi, araya giren ortamın (ve kalınlığın) manyetik alanın büyüklüğünü/etkisini değiştirdiğini gösterir. (I'e ulaşılabilir.)\n3. Demir tozları yalnızca mıknatısın dışındaki alan çizgilerinin desenini gösterir; çizgilerin mıknatısın içinden geçerek kapalı eğriler oluşturduğu bu gözlemden doğrudan anlaşılamaz. (III'e ulaşılamaz.)\nDoğru cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_06_bs_vis_082",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Şekil-I'deki X çubuğu Y çubuğunun ortasına yaklaşınca aralarında bir kuvvet oluşmuyor. X çubuğu şekil-II'deki gibi Z çubuğunun ortasına yaklaşınca onu kendisine doğru çekiyor.\n\nX çubuğu mıknatıs olduğuna göre,\nI. Y çubuğu demirdir.\nII. Y çubuğu mıknatıstır.\nIII. Z çubuğu demirdir.\nyargılarından hangileri doğru olabilir?",
+    "gorsel": "img/fiz_bs_p205_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• X bir mıknatıstır. Demir gibi ferromanyetik maddeler, mıknatısın hangi kutbu yaklaştırılırsa yaklaştırılsın etkiyle mıknatıslanır ve her zaman mıknatıs tarafından çekilir (ortasına yaklaştırılsa bile çekme kuvveti oluşur).\n• Şekil-I'de X mıknatısı Y çubuğunun ortasına yaklaşınca aralarında kuvvet oluşmadığına göre Y demir olamaz (I yanlış). Eğer Y bir mıknatıs olsaydı, Y'nin uçlarındaki N ve S kutupları ile X'in kutbu arasında itme/çekme kuvvetleri doğar ve net kuvvet sıfır olmazdı; bu nedenle Y mıknatıs da olamaz (II yanlış). Y tahta veya plastik gibi manyetik olmayan bir maddedir.\n• Şekil-II'de X mıknatısı Z çubuğunun ortasına yaklaşınca onu kendine çektiğine göre Z çubuğu demir olabilir (III doğru).\nDoğru cevap: C) Yalnız III."
+  },
+  {
+    "id": "fiz_06_bs_vis_083",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Sürtünmeli yatay düzlem üzerine bırakılan iki özdeş çubuk mıknatıs birbirlerine manyetik kuvvet uygulamalarına rağmen hareket etmiyorlar.\n\nBuna göre, şekildeki I, II ve III numaralı yargılarda gösterilen çubuk mıknatıslara etkiyen sürtünme kuvvetlerinden hangileri doğru yönde çizilmiştir?",
+    "gorsel": "img/fiz_bs_p205_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• Mıknatıslar hareket etmediğine göre, her bir mıknatısa etki eden statik sürtünme kuvveti, manyetik kuvvete zıt yönde olmalıdır.\n• I. şekil: Karşılıklı gelen kutuplar N ve S (zıt kutuplar) olduğu için mıknatıslar birbirini çeker. Soldaki mıknatıs sağa, sağdaki mıknatıs sola gitmek ister; dolayısıyla sürtünme kuvvetleri dışa doğru (soldakinde sola, sağdakinde sağa) olmalıydı. Şekilde içe doğru çizildiği için I yanlıştır.\n• II. şekil: Karşılıklı gelen kutuplar N ve N (aynı kutuplar) olduğu için mıknatıslar birbirini iter. Soldaki mıknatıs sola itildiğinden sürtünme sağa, sağdaki mıknatıs sağa itildiğinden sürtünme sola doğrudur. Çizim doğru olduğu için II doğrudur.\n• III. şekil: Karşılıklı gelen kutuplar S ve N (zıt kutuplar) olduğu için mıknatıslar birbirini çeker. Soldaki mıknatıs sağa çekildiğinden sürtünme sola, sağdaki mıknatıs sola çekildiğinden sürtünme sağa doğrudur. Çizim doğru olduğu için III doğrudur.\nDoğru cevap: E) II ve III."
+  },
+  {
+    "id": "fiz_06_bs_vis_084",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Özdeş iki mıknatıs demir bir çubuğa eşit miktar yaklaştırılınca demir çubuk dengede kalıyor.\n\nBu durumda demir çubuğun 1, 2, 3 noktalarında oluşacak kutuplar aşağıdakilerden hangisidir?",
+    "gorsel": "img/fiz_bs_p205_q3.jpg",
+    "siklar": [
+      "A) 1: S, 2: N, 3: S",
+      "B) 1: S, 2: S, 3: S",
+      "C) 1: N, 2: S, 3: N",
+      "D) 1: N, 2: N, 3: N",
+      "E) 1: S, 2: S, 3: N"
+    ],
+    "cevap": "A) 1: S, 2: N, 3: S",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• Demir çubuk mıknatıslara yaklaştırıldığında etkiyle mıknatıslanır ve mıknatısın yaklaştığı uçta daima zıt kutup oluşur.\n• Sol taraftan X mıknatısının N kutbu demir çubuğun 1 numaralı ucuna yaklaştığı için 1 noktasında S kutbu oluşur.\n• Sağ taraftan Y mıknatısının N kutbu demir çubuğun 3 numaralı ucuna yaklaştığı için 3 noktasında da S kutbu oluşur.\n• Mıknatıslanmada N ve S kutupları birlikte oluştuğundan, iki uçta biriken S kutbuna karşılık orta bölge olan 2 noktasında N kutbu oluşur.\nDoğru cevap: A) 1: S, 2: N, 3: S."
+  },
+  {
+    "id": "fiz_06_bs_vis_085",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Bir X mıknatısı sürtünmesiz yatay düzlemde dengede iken etki alanına şekil II'deki gibi Y mıknatısı konulduğunda yay bir miktar sıkışarak tekrar denge sağlanıyor.\n\nŞekil II'de yayın sıkışma kuvveti büyüklüğü F_Y, mıknatısların birbirine uyguladığı kuvvet büyüklüğü F_M ve duvarın tepki kuvveti büyüklüğü N olduğuna göre,\nI. K ve L aynı kutuplardır.\nII. F_Y = F_M'dir.\nIII. F_M = N'dir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p205_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• Şekil-II'de Y mıknatısı konulunca yay sıkışmaktadır; yani X mıknatısı sola doğru itilmiştir. Bu durum X ve Y mıknatıslarının birbirini ittiğini gösterir. İtme kuvveti oluşması için karşılıklı K ve L kutupları aynı cins olmalıdır (I doğru).\n• Sürtünmesiz yatay düzlemde X mıknatısı dengede olduğuna göre, sola etkiyen manyetik itme kuvveti büyüklüğü F_M, yayın sağa doğru uyguladığı sıkışma kuvveti büyüklüğü F_Y'ye eşit olmalıdır: F_Y = F_M (II doğru).\n• Y mıknatısı da dengede olduğuna göre, X'in Y'ye sağa doğru uyguladığı F_M itme kuvveti, sağdaki duvarın Y'ye sola doğru uyguladığı tepki kuvveti N'ye eşit olmalıdır: F_M = N (III doğru).\nDoğru cevap: E) I, II ve III."
+  },
+  {
+    "id": "fiz_06_bs_vis_086",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Dünya'nın manyetik alanının önemsenmediği ve sürtünmelerin ihmal edildiği yatay bir düzlem üzerine iki mıknatıs şekildeki gibi yerleştiriliyor.\n\nBuna göre,\nI. O noktasındaki manyetik alan ok yönündedir.\nII. O noktasına bırakılan küçük bir demir bilye ok yönünde harekete geçer.\nIII. Mıknatıslardan biri ters çevrilerek aynı yere konsa demir bilyenin harekete başlayacağı yön değişmez.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": "img/fiz_bs_p206_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• Manyetik alan çizgileri N kutbundan dışarı, S kutbuna doğru yönelir. O noktasında x mıknatısının S kutbu sola doğru, y mıknatısının N kutbu ise yukarı doğru manyetik alan oluşturur. Bileşke manyetik alan sol-yukarı yöndedir; oysa şekildeki ok sağ-yukarı yönü göstermektedir. Bu yüzden I yanlıştır.\n• O noktasına bırakılan demir bilye her iki mıknatıs tarafından da çekilir: x mıknatısı sola, y mıknatısı aşağı doğru çeker. Bileşke kuvvet sol-aşağı yönde olacağından bilye ok yönünde harekete geçmez (II yanlış).\n• Mıknatıslardan biri ters çevrilip aynı yere konursa, mıknatıs yine aynı büyüklükte ve kendine doğru bir çekme kuvveti uygular (demir her iki kutup tarafından da daima çekilir). Dolayısıyla bilyeye etkiyen bileşke kuvvetin yönü değişmez (III doğru).\nDoğru cevap: C) Yalnız III."
+  },
+  {
+    "id": "fiz_06_bs_vis_087",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "K, L ve M cisimleri yatay düzlemde özdeş mıknatıslarla aralarında d uzaklığı olacak şekilde tutulmaktadır.\n\nK ve M cisimleri ile B mıknatısı serbest bırakılıyor. X ve Z düşey duvarlarında tepki oluşurken Y duvarında tepki sıfırdır.\nBuna göre,\nI. L mıknatıs değildir.\nII. K ve M mıknatıstır.\nIII. L ve K mıknatıstır.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": "img/fiz_bs_p206_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• Bir mıknatıs yalnızca başka bir mıknatısı itebilir (demiri daima çeker, manyetik olmayan maddelere ise kuvvet uygulamaz).\n• K serbest bırakıldığında X duvarında tepki oluştuğuna göre, A mıknatısı K'yi sola (duvara) doğru itmiştir. Öyleyse K kesinlikle mıknatıstır.\n• M serbest bırakıldığında Z duvarında tepki oluştuğuna göre, C mıknatısı M'yi sağa (duvara) doğru itmiştir. Öyleyse M de kesinlikle mıknatıstır (II kesinlikle doğru).\n• B mıknatısı serbest bırakıldığında Y duvarında tepki sıfır olduğuna göre, L cismi B'yi itmemektedir; yani L ile B arasında çekme kuvveti olabilir (L demir veya zıt kutuplu bir mıknatıs olabilir) ya da kuvvet yoktur (L tahta/plastik olabilir). Dolayısıyla L'nin mıknatıs olup olmadığı kesin değildir (I ve III kesin değil).\nDoğru cevap: B) Yalnız II."
+  },
+  {
+    "id": "fiz_06_bs_vis_088",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "X, Y, Z mıknatısları şekildeki gibi aralarındaki mesafe d ve 2d iken X ve Z sabit olup Y serbest bırakıldığında ok yönünde harekete geçiyor.\n\nBuna göre,\nI. X'in kutup şiddeti Z'den büyüktür.\nII. X'in Y'ye uyguladığı kuvvet Z'nin Y'ye uyguladığı kuvvetten büyüktür.\nIII. K ve L aynı cins kutuplardır.\nçıkarımlarından hangilerine ulaşılamaz?",
+    "gorsel": "img/fiz_bs_p206_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• Y serbest bırakıldığında sağa (ok yönünde) hareket ettiğine göre, Y üzerindeki net kuvvet sağa doğrudur. Ancak bu durum birden fazla şekilde gerçekleşebilir:\n  1) X, Y'yi itip (sağa) Z de Y'yi çekebilir (sağa). Bu durumda Z'nin kuvveti ve kutup şiddeti X'ten büyük bile olabilir (I ve II kesin değil).\n  2) Hem X hem Z, Y'yi çekiyor olabilir (K ve L zıt kutup) ve Z'nin uyguladığı çekme kuvveti X'ten büyük olduğu için Y sağa gider. Bu durumda X'in Y'ye uyguladığı kuvvet Z'ninkinden küçüktür, K ve L de aynı cins kutup değildir (III de kesin değil).\n• Dolayısıyla I, II ve III numaralı çıkarımların hiçbirine kesin olarak ulaşılamaz.\nDoğru cevap: E) I, II ve III."
+  },
+  {
+    "id": "fiz_06_345_001",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Doğada kendiliğinden bulunabilen en küçük yük miktarı 1,6×10⁻¹⁹ C kadardır. Bu yük miktarına elemanter yük (e.y) denir.\n\nBuna göre;\nI. Nötron\nII. Elektron\nIII. Proton\n\nparçacıklarından hangileri elemanter yüke sahiptir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Doğada serbest hâlde bulunabilen en küçük elektrik yükü büyüklüğüne elemanter yük (temel yük) denir ve değeri 1,6×10⁻¹⁹ C'dur.\n• Nötron elektriksel olarak yüksüzdür (net yükü 0'dır), bu nedenle elemanter yüke sahip değildir.\n• Elektron -1,6×10⁻¹⁹ C, proton ise +1,6×10⁻¹⁹ C elektrik yüküne sahiptir. İşaretleri zıt olsa da her ikisinin de yük büyüklüğü 1 elemanter yüke eşittir.\n\nDolayısıyla elektron ve proton (II ve III) elemanter yüke sahiptir. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_06_345_002",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Elektron ve proton parçacıkları ile ilgili,\n\nI. Yük miktarları farklıdır.\nII. Elektrik yüklerinin cinsi zıttır.\nIII. Yük miktarları eşittir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I ve II"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Atomu oluşturan yüklü parçacıklardan elektron negatif (-), proton ise pozitif (+) elektrik yüküne sahiptir.\n• I. yargı yanlıştır, III. yargı doğrudur: Elektronun yükü -1,6×10⁻¹⁹ C, protonun yükü +1,6×10⁻¹⁹ C olduğundan ikisinin yük miktarları (büyüklükleri) birbirine eşittir.\n• II. yargı doğrudur: Biri eksi (-), diğeri artı (+) yüklü olduğu için elektrik yüklerinin cinsi zıttır.\n\nBu nedenle II ve III doğrudur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_06_345_003",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "K, L ve M iletken cisimlerinde bulunan proton, elektron ve nötron sayıları aşağıda verilmiştir:\n• K: Proton sayısı = 16×10⁷, Elektron sayısı = 18×10⁷, Nötron sayısı = 12×10⁷\n• L: Proton sayısı = 15×10⁷, Elektron sayısı = 14×10⁷, Nötron sayısı = 13×10⁷\n• M: Proton sayısı = 24×10⁷, Elektron sayısı = 24×10⁷, Nötron sayısı = 20×10⁷\n\nBuna göre, tablodaki verilere bakarak;\nI. K, L yi çeker.\nII. L, M yi çeker.\nIII. K, M yi iter.\n\nsonuçlarından hangilerine ulaşılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Bir cismin elektrik yükünü proton (+) ve elektron (-) sayıları arasındaki fark belirler; nötronlar yüksüz olduğu için net yükü etkilemez.\n• K cismi: Elektron sayısı (18×10⁷) proton sayısından (16×10⁷) fazla olduğu için negatif (-) yüklüdür.\n• L cismi: Proton sayısı (15×10⁷) elektron sayısından (14×10⁷) fazla olduğu için pozitif (+) yüklüdür.\n• M cismi: Proton ve elektron sayıları eşit (24×10⁷) olduğu için nötrdür.\n\nElektrostatik etkileşim kurallarına göre:\n• I. K (-) ve L (+) zıt yüklü olduklarından birbirini çeker (Doğru).\n• II. Pozitif yüklü L iletkeni, nötr M iletkenini etki ile elektriklenme (kutuplanma) sonucu kendine çeker (Doğru).\n• III. Negatif yüklü K iletkeni de nötr M iletkenini iter değil, etki ile kutuplayarak çeker (Yanlış).\n\nBuna göre I ve II sonuçlarına ulaşılabilir. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_06_345_004",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Üst üste yerleştirilen düzgün, türdeş nötr ve yalıtkan K ve L çubukları, birbirine yeteri kadar sürtünerek yükleniyor ve birbirlerinden ayrılıyor.\n\nBuna göre son durumda,\nI. K nin yük miktarı L ninkine eşittir.\nII. K ve L nin yüklerinin cinsi zıttır.\nIII. Sürtünme sonucu K ve L nin kazandığı yükler, yüzeylerine homojen bir şekilde dağılır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "İki nötr yalıtkan cisim birbirine sürtüldüğünde bir cisimden diğerine elektron geçişi gerçekleşir.\n• I. yargı doğrudur: Toplam yük korunur. Bir cisim kaç elektron kaybettiyse diğer cisim de o kadar elektron kazanır; bu nedenle K ve L'nin son yük miktarları birbirine eşit olur.\n• II. yargı doğrudur: Elektron kaybeden cisim pozitif (+), elektron kazanan cisim negatif (-) yükleneceğinden yüklerinin cinsi zıttır.\n• III. yargı yanlıştır: K ve L çubukları yalıtkan olduğu için yükler cisim üzerinde serbestçe hareket edemez. Bu yüzden kazanılan yükler yüzeylere homojen dağılmaz, yalnızca sürtünen bölgelerde kalır.\n\nDolayısıyla I ve II doğrudur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_06_345_005",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "+q yüklü iletken bir cismi nötr hale getirmek için,\nI. İçi boş, nötr, iletken bir kürenin iç yüzeyine dokundurmak\nII. Bir ucundan toprağa bağlamak\nIII. -q yüklü bir cisme değmeyecek şekilde yaklaştırmak\nişlemlerinden hangileri tek başına yapılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Bir iletken cisim, içi boş ve nötr iletken bir kürenin iç yüzeyine dokundurulduğunda üzerindeki tüm fazla yük kürenin dış yüzeyine dağılır ve içteki cisim nötr hale gelir (I doğru). Yüklü bir iletken cisim toprağa bağlandığında, topraktan cisme negatif yükler (elektronlar) geçerek +q yükünü dengeler ve cisim nötr olur (II doğru). -q yüklü bir cismi değmeden yaklaştırmak yalnızca cisim üzerindeki yüklerin yer değiştirmesine (etkiyle elektriklenmeye) yol açar; cismin toplam net yükü değişmediği için +q yüklü kalır ve nötr olmaz (III yanlış). Doğru cevap I ve II'dir."
+  },
+  {
+    "id": "fiz_06_345_006",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Topraklama ile ilgili aşağıdaki verilen,\nI. Topraklı prizlerde, prizden çıkan bir tel, toprağa kadar ulaşır.\nII. Pozitif yüklü bir cisim toprağa bağlandığında üzerindeki pozitif yükler toprağa aktarılır.\nIII. Evlerde bulunan topraklama hattı, elektrikli ev aletlerini fazla yüklerinin vereceği zararlardan korur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "Topraklı prizlerde faz ve nötr hatlarının yanında bulunan topraklama ucu, binadaki topraklama teli aracılığıyla doğrudan toprağa ulaşır (I doğru). Katı iletkenlerde pozitif yükler (protonlar) hareket etmez, yalnızca negatif yükler (elektronlar) hareket eder; bu nedenle pozitif yüklü bir cisim toprağa bağlandığında cisimden toprağa pozitif yük gitmez, topraktan cisme elektron gelerek cisim nötrlenir (II yanlış). Evlerdeki topraklama hattı, elektrikli aletlerin gövdesinde birikebilecek fazla elektrik yükünü güvenli biçimde toprağa aktararak cihazları ve kullanıcıları korur (III doğru). Doğru cevap I ve III'tür."
+  },
+  {
+    "id": "fiz_06_345_007",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Elektrikle yüklü, özdeş iki elektroskobun topuzları iletken bir telle birbirine bağlanıp yük dengesi sağlandığında,\nI. Birinin yaprakları arasındaki açı artarken diğerininki azalır.\nII. Her ikisinin de yaprakları arasındaki açı azalır.\nIII. Birinin yaprakları arasındaki açı artarken diğerininki değişmez.\ndurumlarından hangisi gerçekleşebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Özdeş iki elektroskop iletken telle bağlandığında toplam yükü eşit paylaşırlar; son durumda her ikisinin yükü (q₁ + q₂) / 2 olur ve yaprak açıklığı yükün büyüklüğüyle doğru orantılıdır. Başlangıçta zıt yüklü (örneğin +5q ve -q) olurlarsa son yük +2q olur; ilk elektroskobun yük büyüklüğü azalırken ikincisinin yük büyüklüğü artar, yani birinin açısı azalırken diğerininki artar (I gerçekleşebilir; aynı cins farklı büyüklükteki yüklerde de geçerlidir). Başlangıçta zıt yüklü ve yük büyüklükleri birbirine yakın (örneğin +3q ve -2q) olurlarsa son yük +0,5q olur; her ikisinin yük büyüklüğü başlangıca göre küçüldüğü için ikisinin de yaprakları arasındaki açı azalır (II gerçekleşebilir). Ancak özdeş elektroskoplarda birinin son yük büyüklüğü artıyorsa, toplam yük korunduğu için diğerinin başlangıçtaki yük büyüklüğünün mutlaka son değerden büyük olması gerekir; bu yüzden birinin açısı artarken diğerinin açısının değişmemesi mümkün değildir (III gerçekleşemez). Doğru cevap I ve II'dir."
+  },
+  {
+    "id": "fiz_06_345_008",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Coulomb kuvveti ile ilgili aşağıda verilen,\n\nI. Bu kuvvetin büyüklüğü, cisimlerin yük miktarları ile doğru orantılıdır.\nII. Temas gerektirmeyen bir kuvvettir.\nIII. Bu kuvvetin büyüklüğü, noktasal yüklerin arasındaki uzaklığın karesiyle ters orantılıdır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "İki noktasal elektrik yükünün birbirine uyguladığı elektriksel kuvvete Coulomb kuvveti denir ve büyüklüğü F = k · |q₁ · q₂| / d² formülü ile hesaplanır (k: Coulomb sabiti, q₁ ve q₂: yük miktarları, d: yükler arasındaki uzaklık).\n- I. Öncül: Formülde q₁ ve q₂ pay kısmında yer aldığı için kuvvetin büyüklüğü yük miktarları ile doğru orantılıdır. Doğrudur.\n- II. Öncül: Elektriksel kuvvet, yüklü cisimler birbirine dokunmadan etki ettiği için temas gerektirmeyen bir alan kuvvetidir. Doğrudur.\n- III. Öncül: Formülde d² payda kısmında yer aldığı için kuvvetin büyüklüğü uzaklığın karesiyle ters orantılıdır. Doğrudur.\nBu nedenle I, II ve III yargılarının tamamı doğrudur."
+  },
+  {
+    "id": "fiz_06_345_009",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Aralarında d uzaklığı bulunan iletken K ve L kürelerinin yük miktarları sırasıyla +q ve -4q dur. Bu durumda kürelerin birbirine uyguladığı elektriksel kuvvetin büyüklüğü F kadardır.\n\nBuna göre, cisimler arasındaki uzaklık 2d yapılırsa uygulanan kuvvetin büyüklüğü kaç F olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) ¼",
+      "B) ½",
+      "C) 1",
+      "D) 2",
+      "E) 4"
+    ],
+    "cevap": "A) ¼",
+    "aciklama": "Yüklü iki cismin birbirine uyguladığı elektriksel kuvvetin (Coulomb kuvveti) büyüklüğü F = k · |q₁ · q₂| / d² formülüyle bulunur.\nİlk durumda yükler +q ve -4q, aralarındaki uzaklık d iken kuvvet büyüklüğü:\nF = k · (q · 4q) / d² = 4k · q² / d² olur.\nİkinci durumda yükler değişmeden uzaklık 2d yapılırsa:\nF' = k · (q · 4q) / (2d)² = 4k · q² / (4d²) = ¼ · (4k · q² / d²) = ¼ F bulunur.\nUzaklık 2 katına çıktığında kuvvet, uzaklığın karesiyle ters orantılı olduğu için ¼'üne (dörtte birine) düşer."
+  },
+  {
+    "id": "fiz_06_345_010",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Negatif yüklü bir K iletken küresi ve yük işaretleri bilinmeyen yüklü L ve M iletken küreleri kullanılarak yatay, yalıtkan zemin üzerinde aşağıda verilen çalışmalar yapılıyor.\n\nÇalışma 1: K ve L kürelerini birbirine yalıtkan bir iple bağlayıp serbest bırakıldığında, ipin cisimler serbest bırakıldığı anda koptuğu gözlemleniyor.\n\nÇalışma 2: L ve M kürelerini yanyana yerleştirip serbest bırakıldığında, kürelerin birbirine yaklaştığı gözlemleniyor.\n\nBuna göre, yapılan çalışmaların sonunda,\nI. L küresinin negatif yüklü olduğu\nII. M küresinin pozitif yüklü olduğu\nIII. L ve M kürelerinin yük miktarlarının eşit olduğu\nsonuçlarından hangilerine ulaşılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Elektrostatikte aynı işaretli yükler birbirini iter, zıt işaretli yükler birbirini çeker.\n\n1. Çalışma: Negatif (-) yüklü K küresi ile L küresi birbirine iple bağlıyken serbest bırakıldığında ipin kopması, K ve L kürelerinin birbirini ittiğini gösterir. İtme kuvveti oluştuğuna göre L küresi de K ile aynı işaretli, yani negatif (-) yüklüdür. (I doğru)\n\n2. Çalışma: L ve M yüklü küreleri yan yana bırakıldığında birbirine yaklaşıyorsa aralarında çekme kuvveti vardır. L negatif (-) yüklü olduğundan, yüklü olduğu bilinen M küresi zıt işaretli yani pozitif (+) yüklü olmalıdır. (II doğru)\n\nCisimlerin birbirine uyguladığı elektriksel kuvvetlerin büyüklüğü her iki cisim için de eşittir; ancak birbirini çekmeleri yük miktarlarının eşit olduğu anlamına gelmez. Farklı yük miktarlarına sahip zıt yüklü cisimler de birbirini çeker. (III kesin değildir)\n\nDoğru cevap C) I ve II seçeneğidir."
+  },
+  {
+    "id": "fiz_06_345_011",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Bilgi: Bazı cisimlerde yüklenme, tüm yüzeylerde gerçekleşirken, bazı cisimlerde yüklenme bölgesel olarak gerçekleşir.\n\nBuna göre,\nI. Ebonit bir çubuk yün kumaşa sürtünüp ayrılırsa, sadece sürtünen kısım yüklenir.\nII. Esnek çocuk balonuna yün kumaş sürtülürse, balonda bölgesel yüklenme gerçekleşir.\nIII. İletken nötr bir küreye yüklü bir cisim yaklaştırılırsa kürenin yalnızca cisme yakın kısmı yüklenir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Maddeler elektrik yüklerini iletme durumuna göre iletken ve yalıtkan olarak ikiye ayrılır. Yalıtkan maddelerde elektronlar serbestçe hareket edemediği için yüklenme sadece temas edilen (sürtünen) bölgede kalır (bölgesel yüklenme). İletken maddelerde ise yükler tüm yüzeye yayılabilir veya etkiyle iki uçta toplanabilir.\n\n- I. yargı: Ebonit yalıtkan bir maddedir. Yün kumaşa sürtüldüğünde yükler çubuğun tamamına yayılmaz, yalnızca sürtünen kısmı yüklenir. (Doğru)\n- II. yargı: Plastik/kauçuk çocuk balonu da yalıtkandır. Yün kumaş sürüldüğünde balonda bölgesel yüklenme gerçekleşir. (Doğru)\n- III. yargı: İletken nötr bir küreye yüklü bir cisim yaklaştırıldığında etki ile elektriklenme olur. Kürenin cisme yakın ucu zıt işaretli yükle, uzak ucu ise aynı işaretli yükle yüklenir. Yani yalnızca yakın kısım değil, her iki uç da yüklenir. (Yanlış)\n\nDoğru cevap C) I ve II seçeneğidir."
+  },
+  {
+    "id": "fiz_06_345_012",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Elektriksel olarak nötr olmadığı bilinen K, L ve M iletken kürelerinden K küresi; önce L küresine dokundurulup ayrılıyor, sonra da M küresine dokundurulup ayrılıyor.\n\nK küresinin yük işareti her iki işlem sonunda da değiştiğine göre, küreler birbirine dokundurulmadan önce,\nI. K ve L'nin yük işaretleri aynıdır.\nII. L ve M'nin yük işaretleri zıttır.\nIII. K ve M'nin yük işaretleri aynıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "İki iletken küre birbirine dokundurulduğunda toplam yükü paylaşırlar ve son durumda ikisi de sistemin toplam yükünün işaretini alır (veya nötr olur). Bir kürenin dokunma sonunda yük işaretinin değişebilmesi için dokunduğu küreyle başlangıçta zıt işaretli olması ve dokunduğu kürenin yük miktarının kendisinden büyük olması gerekir.\n\nBaşlangıçta K'nin yük işaretini (+) kabul edelim:\n1. K küresi L'ye dokundurulup ayrıldığında K'nin yük işareti değiştiğine göre, başlangıçta L küresi K ile zıt işaretli yani (-) yüklü olmalıdır. Dokunma sonrası K ve L'nin ikisi de (-) işaretli olur. (Bu durumda başlangıçta K ve L zıt işaretlidir; I. yargı yanlıştır.)\n2. Ardından (-) yüklü hâle gelen K küresi M'ye dokundurulup ayrıldığında K'nin yük işareti tekrar değişerek (+) oluyor. Bunun için M küresi, o an (-) olan K ile zıt işaretli yani başlangıçta (+) yüklü olmalıdır.\n\nSonuç olarak başlangıçtaki yük işaretleri K (+), L (-) ve M (+) şeklindedir (veya tam tersi K (-), L (+) ve M (-)). Her iki durumda da L ve M zıt işaretli (II doğru), K ve M ise aynı işaretlidir (III doğru).\n\nDoğru cevap E) II ve III seçeneğidir."
+  },
+  {
+    "id": "fiz_06_345_013",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Kolay",
+    "soru": "Elektrik alan ile ilgili aşağıda verilen,\nI. Vektörel bir büyüklüktür.\nII. Yüklü bir cismin elektrik alan çizgilerinin yoğunluğu, yük miktarı ile doğru orantılıdır.\nIII. Elektrik alan çizgileri, pozitif yüklü cisimlerden negatif yüklü cisimlere doğrudur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Elektrik alan, yüklü bir cismin çevresindeki +1 birimlik pozitif deneme yüküne etki eden elektriksel kuvvettir.\n\n- I. yargı: Elektrik alanın hem büyüklüğü hem de yönü vardır; bu nedenle vektörel bir büyüklüktür. (Doğru)\n- II. yargı: Bir bölgedeki elektrik alan çizgilerinin sıklığı (yoğunluğu) elektrik alanın şiddetini gösterir. Yük miktarı arttıkça elektrik alan şiddeti ve çizgi yoğunluğu da artar; yani yük miktarı ile doğru orantılıdır. (Doğru)\n- III. yargı: Elektrik alan çizgileri pozitif (+) yüklü cisimlerden dışarı doğru çıkar ve negatif (-) yüklü cisimlere doğru girer. (Doğru)\n\nDoğru cevap E) I, II ve III seçeneğidir."
+  },
+  {
+    "id": "fiz_06_345_014",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Elektrik iletkenliği, yalıtkanlığı ve elektrik akımı ile ilgili,\n\nI. Tüm katı maddeler elektriği iletir.\nII. İyon içeren sıvı çözeltiler iletkendir.\nIII. Elektrik akımının yönü yüksek potansiyelden düşük potansiyele doğrudur.\nIV. Gazlar, normal şartlar altında yalıtkan oldukları için elektriği iletmezler.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve III",
+      "B) II, III ve IV",
+      "C) III ve IV",
+      "D) I, II ve III",
+      "E) I, II, III ve IV"
+    ],
+    "cevap": "B) II, III ve IV",
+    "aciklama": "Katı maddelerin tamamı iletken değildir; metaller serbest elektronları sayesinde elektriği iletirken cam, plastik ve tahta gibi katılar yalıtkandır (I yanlış). Tuzlu su veya asitli su gibi iyon içeren sıvı çözeltiler serbest iyonların hareketiyle elektriği iletir (II doğru). Elektrik akımının yönü, fizikte kabul gereği pozitif yüklerin hareket yönü olan yüksek potansiyelden (+) düşük potansiyele (-) doğrudur (III doğru). Gazlar ise normal şartlar altında serbest yük taşımadıkları için yalıtkandır ve elektriği iletmezler (IV doğru). Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_06_345_015",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilen,\n\nI. Kuru pil\nII. Akü\nIII. Dinamo\n\nkaynaklarından hangileri elektrik akımı üretebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Bir devrede elektrik akımı oluşabilmesi için devrenin iki ucu arasında potansiyel farkı (gerilim) oluşturan bir üretece ihtiyaç vardır. Kuru pil ve akü, içlerindeki kimyasal enerjiyi elektrik enerjisine dönüştürerek elektrik akımı üretir (I ve II doğru). Dinamo ise hareket (mekanik) enerjisini elektrik enerjisine çevirerek akım üretir (III doğru). Dolayısıyla üçü de elektrik akımı üretebilir. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_06_345_016",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Bir telin direncinin artması için,\n\nI. Telin uzunluğu\nII. Telin kesit alanı\nIII. Telin özdirenci\n\nniceliklerinden hangilerinin tek başına arttırılması gerekir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Bir iletken telin direnci R = ρ × (L / A) bağıntısı ile bulunur. Burada ρ telin yapıldığı maddenin özdirencini, L telin uzunluğunu, A ise telin kesit alanını gösterir. Formülden görüldüğü gibi direnç, telin uzunluğu (L) ve özdirenci (ρ) ile doğru orantılı, kesit alanı (A) ile ters orantılıdır. Bu nedenle direncin artması için telin uzunluğu ve özdirenci artırılmalı, kesit alanı artırılmamalıdır (artırılırsa direnç azalır). Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_06_345_017",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Bakırdan yapılmış K, L, N, P ve R tellerinin kesit alanları ve boyları aşağıdaki gibidir:\n• K teli: Kesit alanı A, Boy L\n• L teli: Kesit alanı 2A, Boy 2L\n• N teli: Kesit alanı 3A, Boy 2L\n• P teli: Kesit alanı A, Boy 3L\n• R teli: Kesit alanı 2A, Boy L\n\nBuna göre, iletken telin direncinin, iletkenin kesit alanına ve boyuna bağlı olarak nasıl değiştiğini incelemek isteyen bir kişi yukarıda verilen tellerden hangilerini kullanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kesit alanına bağlılığı: K ve P | Boya bağlılığı: K ve N",
+      "B) Kesit alanına bağlılığı: K ve R | Boya bağlılığı: L ve P",
+      "C) Kesit alanına bağlılığı: K ve P | Boya bağlılığı: L ve R",
+      "D) Kesit alanına bağlılığı: K ve R | Boya bağlılığı: L ve N",
+      "E) Kesit alanına bağlılığı: L ve N | Boya bağlılığı: K ve P"
+    ],
+    "cevap": "E) Kesit alanına bağlılığı: L ve N | Boya bağlılığı: K ve P",
+    "aciklama": "Bilimsel bir deneyde tek bir değişkenin etkisini incelemek için diğer tüm değişkenler sabit tutulur. Tüm teller bakırdan yapıldığı için özdirençleri aynıdır. Direncin kesit alanına bağlılığını incelemek için boyları aynı, kesit alanları farklı iki tel seçilmelidir: L (2A, 2L) ve N (3A, 2L) tellerinin boyları 2L ile aynı, kesit alanları farklıdır. Direncin boya bağlılığını incelemek için ise kesit alanları aynı, boyları farklı iki tel seçilmelidir: K (A, L) ve P (A, 3L) tellerinin kesit alanları A ile aynı, boyları farklıdır. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_06_345_018",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Bazı maddelerin özdirenç değerleri aşağıdaki gibidir:\n• Bakır: 1,7×10⁻⁸ Ω·m\n• Gümüş: 1,6×10⁻⁸ Ω·m\n• Altın: 2,4×10⁻⁸ Ω·m\n\nBuna göre, bu sayısal verilere bakarak,\n\nI. İletkenliği en az olan madde gümüştür.\nII. Özdirenç bu üç madde için ayırt edici bir özelliktir.\nIII. Bu maddeler kullanılarak yapılmış iletken tellerden direnci en büyük olan altındır.\n\nsonuçlarından hangilerine kesinlikle ulaşılır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Özdirenç, maddenin elektrik akımına karşı gösterdiği zorluğu ifade eder; özdirenci küçük olan maddenin iletkenliği büyüktür. Verilen değerlere göre özdirenci en küçük olan gümüş (1,6×10⁻⁸ Ω·m), iletkenliği en fazla olan maddedir (I yanlış). Üç maddenin de özdirenç değerleri birbirinden farklı olduğu için özdirenç bu üç madde için ayırt edici bir özelliktir (II doğru). Bir telin direnci R = ρ × (L / A) bağıntısına bağlıdır; tellerin boyu (L) ve kesit alanı (A) verilmediği için sadece özdirence bakarak hangi telin direncinin en büyük olduğu kesin olarak söylenemez (III yanlış). Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_06_345_019",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "İç direnci önemsiz bir ampermetre ve iç direnci sonsuz bir voltmetre ile ilgili,\n\nI. Ampermetre ibresinin sapma miktarı, üzerinden geçen akım şiddeti ile doğru orantılıdır.\nII. Voltmetre bir dirence seri bağlanırsa o direnç üzerinden akım geçmez.\nIII. Bir ampermetre, bir direncin iki ucuna paralel olarak bağlanırsa, o dirençten geçen akımı ölçer.\nIV. Voltmetre bir direncin uçları arasındaki potansiyel farkı ölçer.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) I, II ve III",
+      "C) III ve IV",
+      "D) I, II ve IV",
+      "E) I ve IV"
+    ],
+    "cevap": "D) I, II ve IV",
+    "aciklama": "Elektrik devrelerinde akım şiddetini ölçen ampermetrenin iç direnci sıfır kabul edilir ve devreye seri bağlanır; potansiyel farkı (gerilimi) ölçen voltmetrenin ise iç direnci sonsuz kabul edilir ve devreye paralel bağlanır.\n\n• I. yargı doğrudur: Ampermetreden geçen akım şiddeti arttıkça ibresinin sapma miktarı da doğru orantılı olarak artar.\n• II. yargı doğrudur: Voltmetrenin iç direnci sonsuz olduğu için üzerinden akım geçmesine izin vermez; bu yüzden bir dirence seri bağlanırsa o koldan ve dirençten akım geçmez.\n• III. yargı yanlıştır: İç direnci önemsiz olan ampermetre bir dirence paralel bağlanırsa o direnç kısa devre olur. Akım dirençten değil ampermetreden geçer, bu nedenle dirençten geçen akımı ölçemez.\n• IV. yargı doğrudur: Voltmetre, bir direncin uçları arasındaki potansiyel farkı ölçer.\n\nBu nedenle doğru cevap I, II ve IV'tür."
+  },
+  {
+    "id": "fiz_06_345_020",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Ohm yasasına göre, bir iletken telin uçları arasındaki potansiyel fark dört katına çıkarsa telin direnci ve üzerinden geçen akımın büyüklüğü ilk duruma göre nasıl değişir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Direnç: Dört katına çıkar - Akım: Dört katına çıkar",
+      "B) Direnç: Değişmez - Akım: Dört katına çıkar",
+      "C) Direnç: Değişmez - Akım: Dörtte birine iner",
+      "D) Direnç: Dört katına çıkar - Akım: Değişmez",
+      "E) Direnç: Değişmez - Akım: Yarıya iner"
+    ],
+    "cevap": "B) Direnç: Değişmez - Akım: Dört katına çıkar",
+    "aciklama": "Sabit sıcaklıkta bir iletken telin direnci (R), telin yapıldığı maddenin cinsine, boyuna ve kesit alanına bağlıdır; uçları arasındaki potansiyel farka (V) veya üzerinden geçen akım şiddetine (I) bağlı değildir. Bu nedenle potansiyel fark dört katına çıktığında telin direnci değişmez.\n\nOhm Yasası'na göre V = I × R bağıntısı vardır. Direnç (R) sabit kaldığı için potansiyel fark (V) dört katına çıkarsa üzerinden geçen akımın büyüklüğü (I) de dört katına çıkar."
+  },
+  {
+    "id": "fiz_06_345_021",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Enerji dönüşümleri ile ilgili,\n\nI. Bir lambada elektrik enerjisi, ısı ve ışık enerjisine dönüşür.\nII. Bir çamaşır makinesinde elektrik enerjisi ısı, hareket ve ses enerjisine dönüşür.\nIII. Bir jeneratörde mekanik enerji, elektrik enerjisine dönüşür.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "I. öncül doğrudur; lambalar aydınlatma yaparken elektrik enerjisini ışık enerjisine dönüştürür ve aynı zamanda ısındıkları için bir miktar ısı enerjisi de açığa çıkar. II. öncül doğrudur; çamaşır makinesi çalışırken elektrik motoruyla hareket (kinetik) enerjisi üretir, suyu ısıtırken ve sürtünme nedeniyle ısı enerjisi oluşturur, çalışırken de ses enerjisi yayar. III. öncül doğrudur; jeneratörler hareket (mekanik) enerjisini elektrik enerjisine dönüştüren araçlardır. Dolayısıyla üç yargı da doğrudur."
+  },
+  {
+    "id": "fiz_06_345_022",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Elektriksel güç birimi olan watt;\n\nI. Volt · Amper\nII. (amper)² · ohm\nIII. joule · saniye\n\nbirimlerinden hangilerine eşittir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Elektriksel güç (P), birim zamanda harcanan elektrik enerjisidir ve birimi watt'tır. Temel güç formülü P = V · I olduğundan birim olarak Volt · Amper ifadesi watt'a eşittir (I doğru). Ohm Yasası'na göre V = I · R yerine yazılırsa P = I² · R elde edilir; bu da birim olarak (amper)² · ohm ifadesinin watt'a eşit olduğunu gösterir (II doğru). Güç ayrıca P = E / t (enerji / zaman) şeklinde ifade edildiğinden birimi joule / saniye olur; joule · saniye değildir (III yanlış). Bu nedenle cevap I ve II'dir."
+  },
+  {
+    "id": "fiz_06_345_023",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Bir elektrik devresinde K ve L dirençlerinin aynı süre sonunda etrafa yaydıkları ısı enerjileri birbirine eşittir.\n\nBuna göre K ve L dirençlerine ait;\n\nI. Direnç değerleri\nII. Elektriksel güçleri\nIII. Üzerinden geçen akım şiddeti\n\nniceliklerinden hangileri her ikisi için de kesinlikle eşittir? (Dirençler yalnızca ısı enerjisi yaymaktadır.)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Bir direncin yalnızca ısı enerjisi yayması durumunda, t sürede açığa çıkan ısı enerjisi E = P · t formülüyle hesaplanır (P: elektriksel güç). K ve L dirençlerinin eşit sürede yaydıkları ısı enerjileri eşit olduğuna göre E / t oranları, yani elektriksel güçleri (P) kesinlikle birbirine eşittir (II kesinlikle doğru). Öte yandan güç P = I² · R şeklinde yazıldığında, farklı akım (I) ve direnç (R) değerlerinin çarpımı aynı gücü verebilir (örneğin I = 1 A, R = 4 Ω ile I = 2 A, R = 1 Ω değerleri aynı 4 W gücü üretir). Bu yüzden direnç değerleri ve akım şiddetleri kesinlikle eşit olmak zorunda değildir."
+  },
+  {
+    "id": "fiz_06_345_024",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Güçleri sırasıyla 2200 W ve 880 W olan ütü ve ekmek kızartma makinesi evde 220 volt gerilim sağlayan bir prize takılıyor.\n\nBuna göre, yalnızca bu aletler çalışırken evin elektrik sayacından geçen akım şiddeti kaç amperdir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 6",
+      "B) 7",
+      "C) 8",
+      "D) 12",
+      "E) 14"
+    ],
+    "cevap": "E) 14",
+    "aciklama": "Ev tesisatlarında elektrikli aletler şebekeye paralel bağlanır, bu nedenle her iki cihaz da 220 V gerilim altında çalışır. Elektriksel güç P = V · I formülüyle bulunur; buradan her cihazın çektiği akım I = P / V ile hesaplanır. Ütünün çektiği akım 2200 / 220 = 10 A, ekmek kızartma makinesinin çektiği akım 880 / 220 = 4 A'dir. Paralel kollardaki akımlar ana kolda toplandığından elektrik sayacından geçen toplam akım 10 + 4 = 14 A olur (alternatif olarak toplam güç P_toplam = 2200 + 880 = 3080 W alınıp I = 3080 / 220 = 14 A da bulunabilir)."
+  },
+  {
+    "id": "fiz_06_345_025",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Elektriğin oluşturabileceği tehlikelere karşı alınacak güvenlik önlemleri ile ilgili aşağıda verilen,\n\nI. Islak elle elektrik prizlerine fiş takılmamalıdır.\nII. Elektrik tesisatlarındaki arızaları gidermek için kullanılan tornavida ve pense gibi aletlerin elle tutulan yerleri yalıtkan madde olan plastikten yapılmalıdır.\nIII. Binalarda, toprak hattı olmayan prizler kullanılmalıdır.\n\ntavsiyelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "I. öncül doğrudur; içindeki iyonlar nedeniyle su elektriği ilettiği için ıslak elle prize dokunmak elektrik çarpması riskini artırır. II. öncül doğrudur; tornavida ve pense gibi el aletlerinin saplarının yalıtkan plastikten yapılması, akımın insan vücuduna geçmesini engeller. III. öncül yanlıştır; elektrik kaçağı durumunda akımı güvenli şekilde toprağa aktarmak için binalarda mutlaka toprak hattı bulunan (topraklı) prizler kullanılmalıdır."
+  },
+  {
+    "id": "fiz_06_345_026",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Enerji günümüzde en önemli ihtiyaçlardan biridir. Bazı enerji kaynaklarının tükenmesi, yeni enerji kaynaklarının enerji ihtiyacını karşılamakta yetersiz kalması, insanoğlunun enerji tasarrufu yapmasını zorunlu kılmıştır.\n\nBuna göre, insanoğlu, enerji tasarrufu yapmak için,\n\nI. Beyaz eşya satın alırken, B sınıfı elektrikli eşyalar yerine, A sınıfı elektrikli eşyalar tercih etmek\nII. Çamaşır ve bulaşık makinelerini, tam dolduğunda çalıştırmak\nIII. Evdeki elektrikli aletleri, kullanılmadığında tamamen kapatmak\n\nseçeneklerinden hangilerini tercih edebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Enerji tasarrufu, aynı işi daha az enerji harcayarak yapmak ve gereksiz enerji tüketimini önlemektir. I. öncül doğrudur; A sınıfı beyaz eşyalar B sınıfına göre daha yüksek enerji verimliliğine sahip olduğu için daha az elektrik tüketir. II. öncül doğrudur; makineleri tam dolduğunda çalıştırmak çalışma sayısını azaltarak hem elektrik hem su tasarrufu sağlar. III. öncül doğrudur; kullanılmayan cihazları bekleme (stand-by) modunda bırakmak yerine tamamen kapatmak gereksiz elektrik harcanmasını önler."
+  },
+  {
+    "id": "fiz_06_345_027",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Cisimlerin manyetik özellikleri ve manyetik alan şiddeti ile ilgili,\n\nI. Bakır, manyetik etkiyi arttırıcı özellikte değildir.\nII. Bir mıknatısın çevresinde oluşan manyetik alan şiddeti, ortamın manyetik geçirgenlik özelliğine bağlı olarak değişebilir.\nIII. Bir mıknatıs ortadan ikiye bölünürse parçalardan birinin etrafında oluşturduğu manyetik alan şiddeti ilk durumuna göre azalır.\nIV. Güçlü mıknatıslık özelliği gösteren maddelere paramanyetik madde denir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) II ve III",
+      "C) I, II ve III",
+      "D) I ve IV",
+      "E) III ve IV"
+    ],
+    "cevap": "C) I, II ve III",
+    "aciklama": "Maddeler manyetik özelliklerine göre üçe ayrılır: ferromanyetik (demir, nikel, kobalt gibi mıknatıs tarafından kuvvetle çekilenler), paramanyetik (alüminyum, platin gibi çok zayıf çekilenler) ve diyamanyetik (bakır, altın, su gibi manyetik alandan çok zayıf itilenler). I. yargı doğrudur; çünkü bakır diyamanyetik bir maddedir ve ferromanyetik maddeler gibi manyetik etkiyi arttırıcı özellik göstermez. II. yargı doğrudur; bir mıknatısın çevresinde oluşturduğu manyetik alan şiddeti, içinde bulunduğu ortamın manyetik geçirgenliğine bağlıdır. III. yargı doğrudur; bir mıknatıs ortadan ikiye bölündüğünde her parça yeni bir N-S kutuplu mıknatıs olur ancak mıknatısın boyutu ve manyetik şiddeti küçüldüğü için her bir parçanın çevresinde oluşturduğu manyetik alan şiddeti ilk duruma göre azalır. IV. yargı yanlıştır; güçlü mıknatıslık özelliği gösteren maddelere paramanyetik değil, ferromanyetik madde denir. Bu nedenle I, II ve III doğrudur."
+  },
+  {
+    "id": "fiz_06_345_028",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Üzerinden sabit büyüklükte akım geçen iletken bir telin etrafında oluşturduğu manyetik alanla ilgili,\n\nI. Telden geçen akım artarsa manyetik alan şiddeti artar.\nII. Telden uzaklaşıldıkça manyetik alan şiddeti azalır.\nIII. Telden geçen akımın yönü değişirse manyetik alan şiddeti değişmez.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Üzerinden akım geçen düz bir telin etrafında oluşan manyetik alan şiddeti, telden geçen akım şiddeti (i) ile doğru orantılı, tele olan dik uzaklık (d) ile ters orantılıdır (B ∝ i / d). Bu nedenle akım artarsa manyetik alan şiddeti artar (I doğru), telden uzaklaşıldıkça manyetik alan şiddeti azalır (II doğru). Akımın yönü değiştirildiğinde sağ el kuralına göre manyetik alanın yönü tersine döner ancak akım büyüklüğü ve uzaklık aynı kaldığı için manyetik alanın şiddeti değişmez (III doğru). Doğru cevap E) I, II ve III'tür."
+  },
+  {
+    "id": "fiz_06_345_029",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Pusula iğnesi ile ilgili,\n\nI. Bir pusula iğnesinin coğrafi kuzey – güney doğrultusu ile yaptığı açıya eğilme açısı denir.\nII. Pusula iğnesinin S kutbu, yerin manyetik kuzey kutbunu gösterir.\nIII. Bir pusula iğnesi, yerin manyetik alanının yönünü gösterecek şekilde dengelenir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Yatay düzlemde serbestçe dönebilen pusula iğnesinin coğrafi kuzey–güney doğrultusu ile yaptığı açıya eğilme açısı değil, sapma açısı denir (eğilme açısı düşey düzlemde yatayla yapılan açıdır); bu yüzden I yanlıştır. Dünya'nın coğrafi kuzey kutbu yakınında yerin manyetik güney (S) kutbu, coğrafi güney kutbu yakınında ise yerin manyetik kuzey (N) kutbu bulunur. Zıt kutuplar birbirini çektiği için pusula iğnesinin S kutbu yerin manyetik kuzey kutbunu gösterir (II doğru). Pusula iğnesi de bir mıknatıs olduğundan, Dünya'nın manyetik alanı içinde alan yönünü gösterecek şekilde hizalanarak dengede kalır (III doğru). Doğru cevap D) II ve III'tür."
+  },
+  {
+    "id": "fiz_06_345_030",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Dünya'nın manyetik alanı ile ilgili,\n\nI. Dünya'nın coğrafi kutupları ile manyetik kutupları çakışık değildir.\nII. Göçmen kuşlar göç yönlerini Dünya'nın manyetik alanından yararlanarak bulur.\nIII. Dünya'nın manyetik kutupları her sene çok yavaş hareket ederek değişir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Dünya'nın dönme eksenini belirleyen coğrafi kutupları ile manyetik kutupları aynı noktada değildir; aralarında yaklaşık 11°'lik bir sapma vardır (I doğru). Göçmen kuşlar gibi birçok canlı, Dünya'nın manyetik alanını algılayarak göç rotalarını belirler (II doğru). Dünya'nın dış çekirdeğindeki erimiş metal hareketlerine bağlı olarak oluşan manyetik alan sabit değildir; bu nedenle manyetik kutuplar her yıl çok yavaş bir şekilde yer değiştirir (III doğru). Doğru cevap E) I, II ve III'tür."
+  },
+  {
+    "id": "fiz_06_345_031",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Mıknatıslar ile ilgili,\n\nI. Demir, nikel, kobalt gibi maddeleri çeken cisimlere mıknatıs denir.\nII. Bir mıknatısın içindeki manyetik alan çizgilerinin yönü, N kutbundan S kutbuna doğrudur.\nIII. Bir mıknatıs ortadan ikiye bölünürse iki kutuplu yeni mıknatıslar elde edilir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "I. ifade doğrudur: Demir, nikel ve kobalt gibi ferromanyetik maddeleri çeken cisimlere mıknatıs denir. II. ifade yanlıştır: Manyetik alan çizgileri kapalı eğriler oluşturur; mıknatısın dışında N kutbundan S kutbuna doğru giderken, mıknatısın içinde S kutbundan N kutbuna doğru uzanır. III. ifade doğrudur: Doğada tek kutuplu mıknatıs bulunmaz; bir mıknatıs ortadan ikiye bölündüğünde her parça yeniden N ve S kutuplarına sahip iki kutuplu birer mıknatıs olur. Bu nedenle doğru cevap I ve III'tür."
+  },
+  {
+    "id": "fiz_06_345_032",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Bir demir çubuğun geçici mıknatıslık özelliği kazanması için,\n\nI. Sürtünme ile mıknatıslanma\nII. Etki ile mıknatıslanma\nIII. Dokunma ile mıknatıslanma\n\nyöntemlerinden hangileri kullanılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Demir gibi ferromanyetik bir madde geçici mıknatıslık özelliği kazanabilir ve bunun için üç farklı mıknatıslanma yöntemi de kullanılabilir: Sürtünme ile mıknatıslanmada bir mıknatıs çubuğa hep aynı yönde sürtülür; etki (tesir) ile mıknatıslanmada mıknatıs çubuğa yaklaştırıldığında çubuğun uçları kutuplanır; dokunma ile mıknatıslanmada ise mıknatıs çubuğa temas ettirilir. Dolayısıyla üç yöntem de kullanılabilir."
+  },
+  {
+    "id": "fiz_06_345_033",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "6. Elektrostatik ve Elektrik",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilen,\n\nI. Pil\nII. Dünya\nIII. Üzerinden akım geçen bobin\n\nörneklerinden hangileri doğrudan manyetik alan kaynağıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Manyetik alan, hareketli elektrik yükleri (elektrik akımı) veya doğal/kalıcı mıknatıslar tarafından oluşturulur. Pil, tek başına uçları arasında potansiyel fark (gerilim) sağlayan bir enerji kaynağıdır; devreye bağlanıp akım oluşturmadıkça doğrudan manyetik alan kaynağı değildir (I yanlış). Dünya, çekirdeğindeki akışkan metal hareketleri nedeniyle dev bir mıknatıs gibi davranarak doğrudan manyetik alan oluşturur (II doğru). Üzerinden akım geçen bobin ise elektrik akımı sayesinde bir elektromıknatıs gibi davranır ve çevresinde doğrudan manyetik alan meydana getirir (III doğru). Doğru cevap II ve III'tür."
   }
 ]

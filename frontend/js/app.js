@@ -345,7 +345,7 @@ async function startReinforcementQuiz(subjectId = null) {
 
 function isExamModeActive() {
   if (!appState.activeQuiz) return false;
-  return Boolean(appState.activeQuiz.exam_mode) || ['tyt_mini_deneme', 'tyt_fen_deneme', 'tyt_mat_deneme'].includes(appState.activeQuiz.mode);
+  return Boolean(appState.activeQuiz.exam_mode) || ['tyt_mini_deneme', 'tyt_fen_deneme', 'tyt_mat_deneme', 'tyt_paragraf_deneme'].includes(appState.activeQuiz.mode);
 }
 
 function formatClock(totalSec) {
@@ -365,7 +365,7 @@ function setupQuizSession(quizData) {
 
   if (isExam) {
     appState.lastExamMode = quizData.mode || 'tyt_fen_deneme';
-    const limitSec = quizData.time_limit_seconds || (quizData.mode === 'tyt_mat_deneme' ? 1500 : (quizData.mode === 'tyt_fen_deneme' ? 1200 : 420));
+    const limitSec = quizData.time_limit_seconds || (quizData.mode === 'tyt_mat_deneme' ? 1500 : (quizData.mode === 'tyt_fen_deneme' ? 1200 : (quizData.mode === 'tyt_paragraf_deneme' ? 900 : 420)));
     appState.quizTimer = limitSec;
     const timerEl = document.getElementById('quizTimerDisplay');
     if (timerEl) {
@@ -420,7 +420,7 @@ function renderCurrentQuestion() {
   appState.questionStartTime = Date.now();
 
   const isExam = isExamModeActive();
-  const subjectNames = { 1: 'Matematik', 2: 'Biyoloji', 3: 'Kimya', 4: 'Fizik' };
+  const subjectNames = { 1: 'Matematik', 2: 'Biyoloji', 3: 'Kimya', 4: 'Fizik', 5: 'Paragraf' };
 
   // Question header tags
   const topicTag = document.getElementById('quizTopicTag');
@@ -698,7 +698,7 @@ async function finishQuizSession() {
 function renderQuizSummary(summaryData) {
   const quiz = summaryData.quiz;
 
-  if (quiz && ['tyt_mini_deneme', 'tyt_fen_deneme', 'tyt_mat_deneme'].includes(quiz.mode)) {
+  if (quiz && ['tyt_mini_deneme', 'tyt_fen_deneme', 'tyt_mat_deneme', 'tyt_paragraf_deneme'].includes(quiz.mode)) {
     renderDenemeResultModal(summaryData);
     return;
   }
@@ -803,6 +803,7 @@ function renderDenemeResultModal(data) {
   if (subTitle) {
     if (quiz.mode === 'tyt_fen_deneme') subTitle.innerText = '🧪 TYT FEN DENEMESİ (20 SORU) TAMAMLANDI';
     else if (quiz.mode === 'tyt_mat_deneme') subTitle.innerText = '📐 TYT MATEMATİK DENEMESİ (20 SORU) TAMAMLANDI';
+    else if (quiz.mode === 'tyt_paragraf_deneme') subTitle.innerText = '📖 TYT PARAGRAF RUTİNİ (15 SORU) TAMAMLANDI';
     else subTitle.innerText = '🧬 TYT BİYOLOJİ PROVASI (6 SORU) TAMAMLANDI';
   }
 
@@ -1273,9 +1274,10 @@ function updateTopicModalTabs() {
   const bioTab = document.getElementById('topicTabBio');
   const chemTab = document.getElementById('topicTabChem');
   const physTab = document.getElementById('topicTabPhys');
+  const paraTab = document.getElementById('topicTabPara');
   const title = document.getElementById('topicModalTitle');
 
-  [mathTab, bioTab, chemTab, physTab].forEach(tab => {
+  [mathTab, bioTab, chemTab, physTab, paraTab].forEach(tab => {
     if (!tab) return;
     tab.style.backgroundColor = 'transparent';
     tab.style.color = 'inherit';
@@ -1303,6 +1305,13 @@ function updateTopicModalTabs() {
       physTab.classList.remove('opacity-70');
     }
     if (title) title.innerText = "🎯 TYT Fizik Konu & Seviye Seçimi";
+  } else if (currentModalSubjectId === 5) {
+    if (paraTab) {
+      paraTab.style.backgroundColor = '#9333EA';
+      paraTab.style.color = '#FFFFFF';
+      paraTab.classList.remove('opacity-70');
+    }
+    if (title) title.innerText = "🎯 TYT Paragraf Konu & Seviye Seçimi";
   } else {
     if (bioTab) {
       bioTab.style.backgroundColor = 'var(--primary, #065F46)';

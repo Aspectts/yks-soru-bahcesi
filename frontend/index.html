@@ -109,7 +109,12 @@
         <p class="text-xs opacity-85 leading-relaxed mb-3.5">
           Anında cevap gösterilmez, <b>Boş Bırakma</b> aktiftir. Süre bitince veya bitirdiğinde <b>Doğru / Yanlış / Boş / Net</b> karnesi ve çözümler açılır!
         </p>
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-2 border-t border-black/10 dark:border-white/10">
+        <div class="grid grid-cols-2 gap-2 pt-2 border-t border-black/10 dark:border-white/10">
+          <button onclick="startTytExam('tyt_paragraf_deneme')" class="p-3 rounded-2xl font-bold text-xs text-white shadow-lg transition transform active:scale-95 bg-purple-600 hover:bg-purple-500 flex flex-col items-center gap-0.5 text-center">
+            <span class="text-base">📖</span>
+            <span>Paragraf Rutini</span>
+            <span class="text-[10px] opacity-85 font-normal">15 Soru • 15 dk</span>
+          </button>
           <button onclick="startTytExam('tyt_fen_deneme')" class="p-3 rounded-2xl font-bold text-xs text-white shadow-lg transition transform active:scale-95 bg-sky-600 hover:bg-sky-500 flex flex-col items-center gap-0.5 text-center">
             <span class="text-base">🧪</span>
             <span>TYT Fen Denemesi</span>
@@ -431,6 +436,7 @@
               <option value="2">🧬 Biyoloji</option>
               <option value="3">⚗️ Kimya</option>
               <option value="4">⚡ Fizik</option>
+              <option value="5">📖 Paragraf (TYT Türkçe)</option>
             </select>
           </div>
           <div>
@@ -481,18 +487,21 @@
       </div>
 
       <!-- Ders Değiştirici Sekmeler -->
-      <div class="grid grid-cols-2 sm:flex gap-1.5 p-1 rounded-2xl bg-black/10 dark:bg-white/5 border border-black/10 dark:border-white/10">
-        <button id="topicTabMath" onclick="switchTopicModalSubject(1)" class="flex-1 py-2 px-2 rounded-xl font-bold text-[11px] transition text-center shadow-sm">
+      <div class="flex flex-wrap gap-1.5 p-1 rounded-2xl bg-black/10 dark:bg-white/5 border border-black/10 dark:border-white/10">
+        <button id="topicTabMath" onclick="switchTopicModalSubject(1)" class="flex-1 min-w-[90px] py-2 px-2 rounded-xl font-bold text-[11px] transition text-center shadow-sm">
           📐 Matematik
         </button>
-        <button id="topicTabBio" onclick="switchTopicModalSubject(2)" class="flex-1 py-2 px-2 rounded-xl font-bold text-[11px] transition text-center opacity-70 hover:opacity-100">
+        <button id="topicTabBio" onclick="switchTopicModalSubject(2)" class="flex-1 min-w-[80px] py-2 px-2 rounded-xl font-bold text-[11px] transition text-center opacity-70 hover:opacity-100">
           🧬 Biyoloji
         </button>
-        <button id="topicTabChem" onclick="switchTopicModalSubject(3)" class="flex-1 py-2 px-2 rounded-xl font-bold text-[11px] transition text-center opacity-70 hover:opacity-100">
+        <button id="topicTabChem" onclick="switchTopicModalSubject(3)" class="flex-1 min-w-[76px] py-2 px-2 rounded-xl font-bold text-[11px] transition text-center opacity-70 hover:opacity-100">
           ⚗️ Kimya
         </button>
-        <button id="topicTabPhys" onclick="switchTopicModalSubject(4)" class="flex-1 py-2 px-2 rounded-xl font-bold text-[11px] transition text-center opacity-70 hover:opacity-100">
+        <button id="topicTabPhys" onclick="switchTopicModalSubject(4)" class="flex-1 min-w-[72px] py-2 px-2 rounded-xl font-bold text-[11px] transition text-center opacity-70 hover:opacity-100">
           ⚡ Fizik
+        </button>
+        <button id="topicTabPara" onclick="switchTopicModalSubject(5)" class="flex-1 min-w-[90px] py-2 px-2 rounded-xl font-bold text-[11px] transition text-center opacity-70 hover:opacity-100">
+          📖 Paragraf
         </button>
       </div>
 

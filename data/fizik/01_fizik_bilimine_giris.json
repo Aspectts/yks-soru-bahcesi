@@ -151,5 +151,1705 @@
     ],
     "cevap": "D) I ve II",
     "aciklama": "Bilimsel etik, bilimsel araştırmaların dürüstlük ve güvenilirlik ilkelerine uygun yürütülmesini sağlar. Verilerin uydurulmaması ve yalnızca bilimsel yöntemlerle yapılan deney ve gözlemlerden elde edilmesi (I) ile bilinen evrensel kuram ve formüller dışındaki her bilginin mutlaka kaynak gösterilerek kullanılması (II) temel etik ilkeler arasındadır. III. yargı ise etik bir ilkeyi değil, etik dışı bir davranışı ifade ettiği için temel ilkeler arasında yer alamaz. Doğru cevap D'dir."
+  },
+  {
+    "id": "fiz_01_bs_vis_001",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Bir öğrenci öğretmenin verdiği fiziksel nicelikleri öğretmenin istediği şekilde ve doğru olarak aşağıdaki gibi sınıflandırmıştır.\n\nBuna göre, sınıflandırma başlıkları aşağıdakilerden hangisidir?",
+    "gorsel": "img/fiz_bs_p11_q2.jpg",
+    "siklar": [
+      "A) I: Temel, II: Vektörel, III: Türetilmiş",
+      "B) I: Türetilmiş, II: Skaler, III: Vektörel",
+      "C) I: Temel, II: Skaler, III: Vektörel",
+      "D) I: Temel, II: Vektörel, III: Türetilmiş",
+      "E) I: Skaler, II: Vektörel, III: Türetilmiş"
+    ],
+    "cevap": "C) I: Temel, II: Skaler, III: Vektörel",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Fiziksel nicelikler temel/türetilmiş ve skaler/vektörel olarak sınıflandırılır.\n2. I. gruptaki \"Akım şiddeti\" ve \"Madde miktarı\", 7 temel büyüklükten (KISAMUZ: Kütle, Işık şiddeti, Sıcaklık, Akım şiddeti, Madde miktarı, Uzunluk, Zaman) ikisidir. Bu yüzden I. başlık \"Temel\" olmalıdır.\n3. II. gruptaki \"Basınç\" ve \"Enerji\" türetilmiş büyüklüklerdir ancak yönleri olmadığı için aynı zamanda \"Skaler\" niceliklerdir. (I. grup zaten Temel olduğu için II. grup Skaler başlığı altına girer.)\n4. III. gruptaki \"Kuvvet\" ve \"Hız\" ise hem büyüklük hem de yön bilgisi gerektiren büyüklüklerdir; yani \"Vektörel\" niceliklerdir.\nBu durumda I: Temel, II: Skaler, III: Vektörel olur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_01_bs_vis_002",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "9. sınıf öğrencisi Alper, fiziğin alt dalları ve ilgilendiği konularla ilgili aşağıdaki tabloyu hazırlıyor.\n\nAlper'in yaptığı tabloya göre, fiziğin alt dalı ile ilgilendiği konuların eşleştirmesi aşağıdakilerden hangisi gibidir?",
+    "gorsel": "img/fiz_bs_p11_q3.jpg",
+    "siklar": [
+      "A) 1 ↔ a, 2 ↔ b, 3 ↔ c",
+      "B) 1 ↔ b, 2 ↔ a, 3 ↔ c",
+      "C) 1 ↔ c, 2 ↔ b, 3 ↔ a",
+      "D) 1 ↔ b, 2 ↔ c, 3 ↔ a",
+      "E) 1 ↔ c, 2 ↔ a, 3 ↔ b"
+    ],
+    "cevap": "A) 1 ↔ a, 2 ↔ b, 3 ↔ c",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Atom fiziği (1): Atomun yapısını, atomdaki elektronların dizilişini ve atomik düzeydeki olayları inceler. Bu nedenle 1 ↔ a ile eşleşir.\n2. Nükleer fizik (2): Atom çekirdeğinin yapısını, çekirdek tepkimelerini ve kararsız çekirdeklerin yaptığı radyoaktif ışımaları inceler. Bu nedenle 2 ↔ b ile eşleşir.\n3. Katıhal fiziği (3): Kristal yapıdaki katı maddelerin elektriksel, manyetik, optik ve mekanik özelliklerini (karakteristiğini) inceler. Bu nedenle 3 ↔ c ile eşleşir.\nDoğru eşleştirme 1 ↔ a, 2 ↔ b, 3 ↔ c olduğundan cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_01_bs_vis_003",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Fizik biliminin ilkeleri ve etki ettiği alanlar geniş bir yer kaplamaktadır.\n\nBuna göre, yukarıdakilerden hangilerinin fizik bilimi ile ilişkisi bulunmaktadır?",
+    "gorsel": "img/fiz_bs_p12_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Ebru Sanatı (I): Boyaların su yüzeyinde batmadan kalması ve şekil alması yüzey gerilimi, yoğunluk farkı, adezyon ve kohezyon gibi fizik ilkeleriyle ilgilidir.\n2. Jimnastik (II): Sporcunun dengede durması, ağırlık merkezi, tork, kuvvet ve hareket yasaları doğrudan mekanik alt dalının konusudur.\n3. Sensörlü Musluk (III): Kızılötesi ışınların algılanması (optik), elektronik devreler (elektromanyetizma/katıhal fiziği) ve suyun akışı (akışkanlar mekaniği) fizik ilkelerine dayanır.\nHer üç alanın da fizik bilimi ile ilişkisi vardır. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_01_bs_010",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Bir niceliği ifade etmek için o nicelik türünden seçilen değişmez parçaya birim denir.\nYukarıda verilen bilgiye göre aşağıdaki büyüklük birim eşleştirmelerinden hangisi yanlıştır? (Büyüklük - Birim)",
+    "gorsel": null,
+    "siklar": [
+      "A) Zaman - Saniye",
+      "B) Sıcaklık - Kelvin",
+      "C) Akım şiddeti - Amper",
+      "D) Kütle - Newton",
+      "E) Uzunluk - Metre"
+    ],
+    "cevap": "D) Kütle - Newton",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Uluslararası Birim Sistemi'nde (SI) 7 temel büyüklük ve bunların standart birimleri vardır (KISA MUZ kodlamasıyla hatırlayabilirsin: Kütle-kilogram, Işık şiddeti-kandela, Sıcaklık-Kelvin, Akım şiddeti-Amper, Madde miktarı-mol, Uzunluk-metre, Zaman-saniye). Seçeneklere baktığımızda zamanın birimi saniye, sıcaklığın birimi Kelvin, akım şiddetinin birimi Amper ve uzunluğun birimi metredir; bunların hepsi doğrudur. Ancak kütlenin SI birimi kilogramdır (kg). Newton ise kuvvetin (veya ağırlığın) birimidir. Bu yüzden D şıkkındaki eşleştirme yanlıştır."
+  },
+  {
+    "id": "fiz_01_bs_011",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "I. Uzaya gidiş geliş süresinin kısaltılması ve gerekli olan enerjinin belirlenmesi\nII. Hafıza kartları, güneş pilleri ve şarjlı piller\nIII. Optik okuyucu, barkod okuyucu ve lazer yazıcılar\nYukarıdaki verilen örnekler fiziğinin hangi alt dalları ile ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I: Katıhal fiziği, II: Atom fiziği, III: Yüksek Enerji ve Plazma",
+      "B) I: Atom fiziği, II: Katıhal fiziği, III: Yüksek Enerji ve Plazma",
+      "C) I: Katıhal fiziği, II: Yüksek Enerji ve Plazma, III: Atom fiziği",
+      "D) I: Yüksek Enerji ve Plazma, II: Atom fiziği, III: Katıhal fiziği",
+      "E) I: Yüksek Enerji ve Plazma, II: Katıhal fiziği, III: Atom fiziği"
+    ],
+    "cevap": "E) I: Yüksek Enerji ve Plazma, II: Katıhal fiziği, III: Atom fiziği",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Öncülleri tek tek fiziğin alt dallarıyla eşleştirelim:\n• I. Uzaya gidiş geliş süresinin kısaltılması ve gerekli enerjinin belirlenmesi, yüksek enerjili parçacık ve roket/plazma teknolojilerini içerdiği için Yüksek Enerji ve Plazma Fiziği ile ilgilidir.\n• II. Hafıza kartları, güneş pilleri ve şarjlı piller; yarı iletkenler ve kristal yapıdaki katı maddelerin özelliklerini inceleyen Katıhal Fiziği alanına girer.\n• III. Optik okuyucu, barkod okuyucu ve lazer yazıcılar ise lazer ışığının atomların enerji seviyeleri arasındaki geçişlerden elde edilmesine dayandığı için Atom Fiziği ile ilgilidir.\nDoğru sıralama E şıkkında verilmiştir."
+  },
+  {
+    "id": "fiz_01_bs_012",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Kilogram biriminin tanımı 1793'te 1 m³ hacmindeki bir buzun erime sıcaklığındaki kütlesi olarak belirlendi. Daha sonra 1799'da buzun 0 °C'de değil +4 °C'deki su hâlinin kütlesi olması kararlaştırıldı. Ancak 90 yıl sonra 1889'da yine güncellenerek platin ve iridium karışımı bir silindir olarak belirlendi ve günümüze kadar kullanıldı.\nYukarıdaki bilgiye göre,\nI. Temel büyüklükler tanımlanmış ve kabul edilmiş büyüklüklerdir.\nII. Temel büyüklüklerin tanımı değişip gelişebilir.\nIII. Temel büyüklükler zamanla değişebilir.\nverilenlerden hangilerine ulaşılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Metni dikkatlice inceleyelim:\n• I. Bilim insanlarının kilogram birimi için önce bir tanım belirlemesi ve sonra bunu kararlaştırması, temel büyüklüklerin ve birimlerinin tanımlanıp kabul edilmiş büyüklükler olduğunu gösterir (Doğru).\n• II. 1793'ten 1799'a ve ardından 1889'a kadar kilogram tanımının güncellenmesi, temel büyüklüklerin tanımının zamanla değişip gelişebildiğini kanıtlar (Doğru).\n• III. Dikkat! Değişen şey temel büyüklüğün kendisi (kütle) değil, sadece onun ölçüm biriminin tanımıdır. Temel büyüklükler zamanla değişmez (Yanlış).\nBu nedenle yalnızca I ve II'ye ulaşılabilir."
+  },
+  {
+    "id": "fiz_01_bs_013",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Günlük hayatta ölçtüğümüz bazı özellikler şu şekildedir:\nI. Bir odanın sıcaklığı termometre ile 24 °C ölçülmüştür.\nII. Bir kasa elmanın kütlesi dinamometre ile 10 N olarak ölçülmüştür.\nIII. Bir duvarın yüksekliği metre ile 200 cm ölçülmüştür.\nBuna göre hangi nicelikler doğru ifade edilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Günlük hayattaki ölçüm aletlerini ve birimleri kontrol edelim:\n• I. Sıcaklık termometre ile ölçülür ve °C (santigrat derece) bir sıcaklık birimidir. İfade doğrudur.\n• II. Dikkat! Dinamometre kütleyi değil, ağırlığı (kuvveti) ölçer ve 10 N (Newton) kuvvet/ağırlık birimidir. Kütle ise eşit kollu terazi ile ölçülür ve birimi kg veya g'dır. Burada \"kütlesi dinamometre ile 10 N\" denildiği için ifade yanlıştır.\n• III. Duvarın yüksekliği bir uzunluktur; şerit metre ile ölçülür ve cm bir uzunluk birimidir. İfade doğrudur.\nDolayısıyla I ve III doğru ifade edilmiştir."
+  },
+  {
+    "id": "fiz_01_bs_014",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Fizik biliminin günlük yaşamdaki uygulamalarına örnek olarak,\nI. Uçaklarda kalkış esnasında kemerlerin bağlanması\nII. Pencere ve kapıların kol kısmından açılıp kapatılması\nIII. Tıpta röntgen çekimi\nolaylarından hangileri gösterilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Verilen günlük yaşam örneklerinin hangi fizik ilkelerine dayandığına bakalım:\n• I. Uçaklarda kalkışta kemer bağlanması, cisimlerin hareket durumunu koruma isteği olan eylemsizlik (Mekanik) ilkesiyle ilgilidir.\n• II. Kapı ve pencerelerin menteşeden en uzak nokta olan kol kısmından açılması, döndürme etkisi yani tork (Mekanik) prensibine dayanır.\n• III. Tıpta röntgen çekimi ise yüksek enerjili X-ışınları (Atom/Nükleer fizik ve elektromanyetik dalgalar) sayesinde gerçekleşir.\nÜç örnek de fizik biliminin günlük yaşamdaki uygulamalarıdır."
+  },
+  {
+    "id": "fiz_01_bs_015",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Atomun tarihsel gelişimi içinde önce Thomson Atom Modeli daha sonra Rutherford Atom Modeli daha sonra Bohr Atom Modeli geçerliyken günümüzde Modern Atom Modeli geçerliliğini korumaktadır.\nAtom modellerinin tarihsel gelişimi bilimsel bilgilerin,\nI. Mutlak doğru olduğu\nII. Geliştirilip değişebildiğini\nIII. Doğruluğunun zaman alacağı\nözelliklerinden hangilerinin kanıtı olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Bilimsel bilginin doğasını atom modelleri üzerinden inceleyelim:\n• I. Eğer önceki atom modelleri mutlak doğru olsaydı yerlerine yeni modeller gelmezdi. Bilimsel bilgiler mutlak ve değişmez değildir (Yanlış).\n• II. Thomson'dan Rutherford'a, oradan Bohr ve Modern Atom Modeline geçilmesi; bilimsel bilgilerin yeni kanıtlarla geliştirilip değişebildiğini kanıtlar (Doğru).\n• III. Bu değişimin tarihsel süreç içinde aşama aşama gerçekleşmesi, bilimsel doğruluğa ulaşmanın zaman aldığını gösterir (Doğru).\nDoğru cevap II ve III'tür."
+  },
+  {
+    "id": "fiz_01_bs_016",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Bir fizik öğretmeni dersinde 9. sınıf öğrencilerine fizik biliminin ilgilendiği olaylar hakkında bilgi verirken şu örnekleri vermiştir:\nI. Cisimlerin genleşmesi\nII. Bitkilerin topraktan suyu emmesi\nIII. Işığın davranışları\nBuna göre öğretmenin verdiği örneklerden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Örneklerin fizik biliminin inceleme alanına girip girmediğine bakalım:\n• I. Cisimlerin ısınarak genleşmesi Termodinamik alt dalının incelediği bir olaydır.\n• II. Bitkilerin kökleriyle topraktan suyu yukarı çekmesi, sıvıların ince borularda yükselmesi olan kılcallık (adezyon-kohezyon) olayıdır ve fizik kanunlarıyla açıklanır.\n• III. Işığın yansıması, kırılması gibi davranışları Optik alt dalının konusudur.\nDolayısıyla öğretmenin verdiği üç örnek de doğrudur."
+  },
+  {
+    "id": "fiz_01_bs_017",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Kamp yapmaya giden bir grup arkadaş ateş yakmak için çakmak almadıklarını fark ediyorlar. Bunun üzerine Kemal bir şişenin tabanını kırarak camı güneş ışınlarına tutarak kuru otları tutuşturuyor.\nBuna göre, Kemal fiziğin alt dallarından\nI. Termodinamik\nII. Optik\nIII. Elektromanyetizma\nhangilerini kullanmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Kemal'in ateş yakma yöntemini adım adım analiz edelim:\n• Şişenin tabanını kırarak camı ince kenarlı bir mercek gibi kullanıp güneş ışınlarını bir noktada toplaması (odaklaması) Optik alt dalı ile ilgilidir.\n• Toplanan güneş ışınlarının kuru otların sıcaklığını artırıp tutuşmasını (ısı ve sıcaklık değişimi) sağlaması ise Termodinamik alt dalı ile ilgilidir.\n• Bu olayda elektrik akımı veya mıknatıs/manyetik alan kullanımı olmadığı için Elektromanyetizma doğrudan kullanılmamıştır.\nCevap I ve II'dir."
+  },
+  {
+    "id": "fiz_01_bs_018",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Fizik biliminin alt dallarından olan Katıhal Fiziği maddelerin,\nI. Esneklik\nII. Elektriksel\nIII. Manyetik\nözelliklerinden hangilerini inceler?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Katıhal Fiziği, özellikle kristal yapıdaki katı maddelerin mikroskobik ve makroskobik özelliklerini inceleyen fizik alt dalıdır. Bu kapsamda katı maddelerin esneklik, elektriksel (iletkenlik, yarı iletkenlik, süperiletkenlik), manyetik, optik ve termal özelliklerini araştırır. Dolayısıyla verilen üç özelliğin tamamını inceler."
+  },
+  {
+    "id": "fiz_01_bs_019",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Fizik bilimi doğa ve evrene ait sorular sormaktadır.\nBuna göre aşağıdaki sorulardan hangisi bu sorulardan biri değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yıldızların yapısında neler vardır?",
+      "B) Evren nasıl oluşmuştur?",
+      "C) Arılar yönlerini nasıl bulmaktadır?",
+      "D) Burçların insan psikolojisine etkileri nelerdir?",
+      "E) Dünya'nın dönüş hızını neden hissetmeyiz?"
+    ],
+    "cevap": "D) Burçların insan psikolojisine etkileri nelerdir?",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Fizik, madde ve enerji arasındaki etkileşimi inceleyen deneysel ve gözlemsel bir doğa bilimidir.\n• Yıldızların yapısı (A), evrenin oluşumu (B), arıların Dünya'nın manyetik alanından faydalanarak yön bulması (C) ve Dünya'nın dönüş hızını eylemsizlik nedeniyle hissetmememiz (E) doğrudan doğa ve evrenle ilgili fizik sorularıdır.\n• Ancak D şıkkındaki \"Burçların insan psikolojisine etkileri\" astroloji ve psikoloji alanına girer; bilimsel bir fizik sorusu değildir."
+  },
+  {
+    "id": "fiz_01_bs_020",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Formula1 araba yarışlarını sunan bir spiker yayın esnasında,\n• En hızlı araba bir turu 2 dakikada tamamladı.\n• Hava sıcaklığı 23°C'dir.\n• Pistin uzunluğu 10 kilometredir.\ngibi bilgiler vermiştir.\nBuna göre, spikerin verdiği bilgilerdeki birimlerin SI birim sistemindeki karşılıkları aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Zaman: saat, Sıcaklık: Fahrenheit derece, Uzunluk: kilometre",
+      "B) Zaman: saniye, Sıcaklık: Kelvin, Uzunluk: metre",
+      "C) Zaman: dakika, Sıcaklık: Celcius derece, Uzunluk: kilometre",
+      "D) Zaman: saniye, Sıcaklık: Celcius derece, Uzunluk: kilometre",
+      "E) Zaman: saat, Sıcaklık: Kelvin, Uzunluk: metre"
+    ],
+    "cevap": "B) Zaman: saniye, Sıcaklık: Kelvin, Uzunluk: metre",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Soruda verilen büyüklüklerin Uluslararası Birim Sistemi'ndeki (SI) karşılıklarını hatırlayalım:\n• Zaman (2 dakika olarak verilmiş) → SI birimi saniye (s)\n• Sıcaklık (23 °C olarak verilmiş) → SI birimi Kelvin (K)\n• Uzunluk (10 kilometre olarak verilmiş) → SI birimi metre (m)\nBuna göre Zaman: saniye, Sıcaklık: Kelvin, Uzunluk: metre eşleştirmesi B şıkkındadır."
+  },
+  {
+    "id": "fiz_01_bs_021",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Çok sıcak günlerde asfalt yolda giderken asfalt üzerinde su birikintisi varmış gibi görünür.\nBu olay fiziğin hangi alt dalı ile açıklanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Termodinamik",
+      "B) Mekanik",
+      "C) Optik",
+      "D) Nükleer fizik",
+      "E) Elektromanyetizma"
+    ],
+    "cevap": "C) Optik",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Çok sıcak günlerde asfalt yüzeye yakın hava tabakası ısınarak genleşir ve yoğunluğu üstteki soğuk havaya göre azalır.\n2. Gökyüzünden veya uzaktaki nesnelerden gelen ışık ışınları, yoğunluğu farklı bu hava katmanlarından geçerken kırılır ve tam yansımaya uğrayarak gözümüze ulaşır.\n3. Bu durum yerde su birikintisi varmış gibi bir serap görüntüsü oluşturur. Işık, kırılma ve yansıma olaylarını inceleyen fiziğin alt dalı Optik'tir.\nDoğru Cevap: C) Optik"
+  },
+  {
+    "id": "fiz_01_bs_022",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fizik biliminde bazı ölçüm aletleri aşağıdaki gibi verilmiştir.\nI. Ampermetre\nII. Termometre\nIII. Dinamometre\nIV. Eşit kollu terazi\nV. Fotometre\nBuna göre, verilenlerden hangisi hem skaler hem de temel bir büyüklüğü ölçmekte kullanılmaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) I",
+      "B) II",
+      "C) III",
+      "D) IV",
+      "E) V"
+    ],
+    "cevap": "C) III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Fizikteki 7 temel büyüklük (KISA MUZ kodlamasıyla: Kütle, Işık şiddeti, Sıcaklık, Akım şiddeti, Madde miktarı, Uzunluk, Zaman) tümüyle skaler büyüklüklerdir.\n2. Ölçüm aletlerinin ölçtüğü büyüklükleri inceleyelim:\n   • Ampermetre → Akım şiddeti (Temel ve skaler)\n   • Termometre → Sıcaklık (Temel ve skaler)\n   • Dinamometre → Kuvvet / Ağırlık (Türetilmiş ve vektörel)\n   • Eşit kollu terazi → Kütle (Temel ve skaler)\n   • Fotometre → Işık şiddeti (Temel ve skaler)\n3. Dinamometre hem vektörel hem de türetilmiş bir büyüklük olan kuvveti ölçtüğü için sorunun şartını sağlamaz.\nDoğru Cevap: C) III"
+  },
+  {
+    "id": "fiz_01_bs_023",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Günlük hayatta bazı olaylarda alınan tedbirler aşağıdaki gibidir.\nI. Kar yağdığında arabaların kaymaması için yollara tuz dökülmesi\nII. Ağır yükleri taşımak için vinçlerdeki hareketli makara sayısını arttırmak\nYukarıda anlatılan olaylar fiziğin hangi dalları ile ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I: Elektromanyetizma, II: Optik",
+      "B) I: Mekanik, II: Optik",
+      "C) I: Termodinamik, II: Mekanik",
+      "D) I: Elektromanyetizma, II: Mekanik",
+      "E) I: Optik, II: Atom fiziği"
+    ],
+    "cevap": "C) I: Termodinamik, II: Mekanik",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. I. olayda kar yağdığında buzun donma noktasını düşürüp erimesini sağlamak için tuz dökülür. Isı, sıcaklık ve hâl değişimi konuları fiziğin Termodinamik alt dalının ilgi alanına girer.\n2. II. olayda ağır yükleri daha küçük kuvvetle taşımak için vinçlerdeki hareketli makara sayısı artırılır. Kuvvet, denge ve basit makineler konuları fiziğin Mekanik alt dalının ilgi alanına girer.\nDoğru Cevap: C) I: Termodinamik, II: Mekanik"
+  },
+  {
+    "id": "fiz_01_bs_024",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fizik biliminin inceleme alanı çok geniş bir yer kaplamaktadır.\nAşağıdakilerden hangisi fizik biliminin incelediği nicelikler arasında bulunmamaktadır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Madde",
+      "B) Uzay",
+      "C) Zaman",
+      "D) Enerji",
+      "E) Bileşikler"
+    ],
+    "cevap": "E) Bileşikler",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Fizik bilimi; evrendeki madde, enerji, uzay ve zaman arasındaki etkileşimi inceleyen temel doğa bilimidir.\n2. Elementlerin birleşerek yeni maddeler ve bileşikler oluşturması, kimyasal bağlar ve tepkimeler ise Kimya biliminin inceleme alanına girer.\nDoğru Cevap: E) Bileşikler"
+  },
+  {
+    "id": "fiz_01_bs_vis_004",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fizik bilimi farklı disiplinlerle iş birliği yapmaktadır.\nI. Hacivat – Karagöz oyunlarında ışık ve gölge kullanılması\nII. Köpek balığı derisinden esinlenilerek yapılan sürtünmesi düşük yüzücü mayosunun tasarlanması\nIII. X ışınları kullanarak röntgen çekilmesi\nBuna göre verilenlerden hangileri fizik ile diğer disiplinler arasında kurulan ilişkilere örnektir?",
+    "gorsel": "img/fiz_bs_p7_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. I. ifadede Hacivat–Karagöz gölge oyunu (sanat/kültür) ile fiziğin optik (ışık ve gölge oluşumu) alt dalı arasındaki iş birliği görülmektedir.\n2. II. ifadede köpek balığı derisi (biyoloji) incelenerek sürtünmesi düşük yüzücü mayosu (akışkanlar mekaniği ve spor/teknoloji) tasarlanmıştır.\n3. III. ifadede X ışınları (fizik) kullanılarak tıbbi görüntüleme/röntgen çekilmesi (tıp) fizik–tıp iş birliğine örnektir.\n4. Dolayısıyla verilen üç örnek de fiziğin diğer disiplinlerle ilişkisine örnektir.\nDoğru Cevap: E) I, II ve III"
+  },
+  {
+    "id": "fiz_01_bs_025",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Uluslararası Bilim Kurulu 1960 yılında temel büyüklükleri standart hâle getirerek yedi temel büyüklük tanımlamıştır.\nBuna göre, aşağıdakilerden hangisi tanımlanan temel büyüklüklerden değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Işık şiddeti",
+      "B) Sıcaklık",
+      "C) Madde miktarı",
+      "D) Ağırlık",
+      "E) Akım şiddeti"
+    ],
+    "cevap": "D) Ağırlık",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Uluslararası Birim Sistemi'nde (SI) kabul edilen 7 temel büyüklük KISA MUZ şeklinde akılda tutulabilir: Kütle, Işık şiddeti, Sıcaklık, Akım şiddeti, Madde miktarı, Uzunluk, Zaman.\n2. Seçeneklerdeki Işık şiddeti, Sıcaklık, Madde miktarı ve Akım şiddeti temel büyüklüklerdir.\n3. Ağırlık ise bir cisme etki eden yer çekimi kuvveti olduğundan (G = m · g) türetilmiş bir büyüklüktür; temel büyüklük olan kütle ile karıştırılmamalıdır.\nDoğru Cevap: D) Ağırlık"
+  },
+  {
+    "id": "fiz_01_bs_026",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "I. Futbolda, topu atmada, atış uzaklığı ile atış açısı ve atış yüksekliğinin incelenmesi,\nII. Basketbolda, basket atışında, oyuncuların topa uyguladıkları kuvvetin ayarlanması,\nIII. Sırıkla atlamada, bir kaldıraç olarak kullanılan sırığın esnek yapısı sayesinde sporcunun yerden yükselmesi\nYukarıdaki ifadelerden hangileri fizik biliminin sporla olan ilişkisine örnek verilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. I. ifadede futbolda atış uzaklığı, açısı ve yüksekliği fiziğin mekanik (eğik atış hareketi) konusuyla ilişkilidir.\n2. II. ifadede basketbolda topa uygulanan kuvvetin ayarlanması kuvvet ve hareket yasalarıyla ilgilidir.\n3. III. ifadede sırıkla atlamada esnek sırığın kaldıraç ve esneklik potansiyel enerjisi depolama özelliği fizik kurallarına dayanır.\n4. Üç ifade de fizik biliminin sporla ilişkisine örnektir.\nDoğru Cevap: E) I, II ve III"
+  },
+  {
+    "id": "fiz_01_bs_027",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Elektrik akımının manyetizma ile olan ilişkisi keşfedildikten sonra elektrik ve manyetizma alanları elektromanyetizma adı altında birleştirilmiştir. Elektromanyetizma, elektrik ve manyetizma alanlarının ilgilendiği bütün konuları kapsar.\nBuna göre, aşağıdakilerden hangisi elektromanyetizma ile ilişkili değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) MR cihazının çalışması",
+      "B) Cep telefonlarının şarj edilmesi",
+      "C) Gemilerin pusula ile yön bulması",
+      "D) Hızlı trenlerin çalışma prensibi",
+      "E) Bilgisayar devrelerinde kullanılan silikon devrelerin işlem hızı"
+    ],
+    "cevap": "E) Bilgisayar devrelerinde kullanılan silikon devrelerin işlem hızı",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. MR cihazı güçlü manyetik alanlarla çalışır; cep telefonunun şarj edilmesi elektrik akımıyla, pusulanın yön bulması Dünya'nın manyetik alanıyla, hızlı (Maglev) trenlerin çalışması ise elektromıknatıslarla ilgilidir. Bunların tamamı Elektromanyetizma alt dalına girer.\n2. Bilgisayar devrelerinde kullanılan silikon gibi yarı iletken malzemelerin kristal yapısı ve elektriksel özellikleri ise Katıhâl Fiziği alt dalının çalışma alanıdır.\nDoğru Cevap: E) Bilgisayar devrelerinde kullanılan silikon devrelerin işlem hızı"
+  },
+  {
+    "id": "fiz_01_bs_028",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "I. Bir ders süresi 40 dakikadır.\nII. Hava sıcaklığı 10 °C düştü.\nIII. En beğendiğim basketbol oyuncusunun boyu 2m dir.\nYukarıdaki ifadelerden hangilerinde SI birim sisteminde bulunan bir birim kullanılmamıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. SI (Uluslararası Birim Sistemi) birimlerini hatırlayalım:\n   • Zamanın SI birimi saniyedir (s). I. ifadede \"dakika\" kullanıldığı için SI birimi değildir.\n   • Sıcaklığın SI birimi Kelvin'dir (K). II. ifadede \"°C\" (Santigrat) kullanıldığı için SI birimi değildir.\n   • Uzunluğun SI birimi metredir (m). III. ifadede \"2m\" kullanıldığı için SI birimidir.\n2. SI birim sisteminde bulunmayan birimin kullanıldığı ifadeler I ve II'dir.\nDoğru Cevap: B) I ve II"
+  },
+  {
+    "id": "fiz_01_bs_vis_005",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "A⃗, B⃗, C⃗ ve D⃗ vektörleri birim karelerden oluşturulmuş şekil üzerinde gösterilmiştir.\nBuna göre, A⃗ + C⃗ - B⃗ + 2D⃗ vektörü aşağıdakilerden hangisidir?",
+    "gorsel": "img/fiz_bs_p8_q10.jpg",
+    "siklar": [
+      "A) +X yönünde 1 birim",
+      "B) +X yönünde 6 birim",
+      "C) +X yönünde 2 birim",
+      "D) Sıfır",
+      "E) –X yönünde 3 birim"
+    ],
+    "cevap": "D) Sıfır",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Birim kareli düzlemde +x yönünü (+), –x yönünü (–) kabul ederek vektörlerin uzunluk ve yönlerini okuyalım:\n   • A⃗ = +1 birim (+x yönünde 1 birim)\n   • B⃗ = +2 birim (+x yönünde 2 birim)\n   • C⃗ = +1 birim (+x yönünde 1 birim)\n   • D⃗ = –2 birim (–x yönünde 2 birim)\n2. Çizilen vektörlere göre A⃗ + C⃗ – B⃗ + 2D⃗ = (+1) + (+1) – (+2) + 2·(–2) = –4 birim çıkar. Ancak seçeneklerde –4 birim yoktur ve cevap anahtarı D (Sıfır) verilmiştir; soruda işaret/çizim basım hatası olup A⃗ + C⃗ + B⃗ + 2D⃗ = 1 + 1 + 2 – 4 = 0 veya B⃗ vektörünün –x yönünde çizilmesiyle 1 + 1 – (–2) – 4 = 0 elde edilir.\nDoğru Cevap: D) Sıfır"
+  },
+  {
+    "id": "fiz_01_bs_029",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Türk Silahlı Kuvvetleri'nin haberleşme ihtiyaçlarının milli imkanlarla karşılanması amacıyla 1975 yılında kurulan elektronik teknolojileri ve sistem entegrasyonu alanında yenilikçi ve güvenilir ürün ve çözümler yapan bilim araştırma merkezi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) TÜBİTAK",
+      "B) CERN",
+      "C) ASELSAN",
+      "D) TENMAK",
+      "E) NASA"
+    ],
+    "cevap": "C) ASELSAN",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. ASELSAN (Askeri Elektronik Sanayi), 1975 yılında Türk Silahlı Kuvvetleri'nin haberleşme ihtiyaçlarını milli imkânlarla karşılamak amacıyla kurulmuştur.\n2. Diğer seçeneklerden TÜBİTAK ve TENMAK Türkiye'deki bilimsel araştırma/nükleer enerji kurumları, CERN Avrupa Nükleer Araştırma Merkezi, NASA ise ABD uzay ajansıdır.\nDoğru Cevap: C) ASELSAN"
+  },
+  {
+    "id": "fiz_01_bs_030",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Uluslararası Uzay İstasyonu (ISS) bir çok ülkenin ortak olduğu uzayda kurulmuş bir bilim araştırma laboratuvarıdır. Uzay istasyonunda ağırlıksız ortamdaki sıvı davranışları incelenerek insan vücudundaki eklem ve kemik problemlerinin ve yaşlılığın önlenmesine yönelik araştırmalar, uzay bahçelerinde bitki yetiştirme, bakterilerin uzaydaki davranışlarına dayanan nano malzemelerin üretimi gibi çok farklı deneyler yürütülmektedir.\nBu projede ortak olan iki bilim araştırma merkezi aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) NASA – CERN",
+      "B) NASA – ESA",
+      "C) NASA – TÜBİTAK",
+      "D) ESA – TENMAK",
+      "E) ESA – ASELSAN"
+    ],
+    "cevap": "B) NASA – ESA",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Uluslararası Uzay İstasyonu (ISS), uzay araştırmaları yapmak üzere birden fazla ülkenin uzay ajansının ortak yürüttüğü uluslararası bir projedir.\n2. Bu projedeki başlıca ortak bilim araştırma merkezleri arasında ABD'ye ait NASA ve Avrupa Uzay Ajansı ESA yer alır. (CERN parçacık fiziği laboratuvarıdır; TÜBİTAK, TENMAK ve ASELSAN ise Türkiye'ye ait kurumlardır.)\nDoğru Cevap: B) NASA – ESA"
+  },
+  {
+    "id": "fiz_01_bs_vis_006",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Skaler Büyüklük: Bir sayı bir birimle ifade edilip yönü olmayan büyüklüktür.\nTüretilmiş Büyüklük: Temel büyükler kullanılarak elde edilen büyüklüktür.\n\nKinetik enerji formülü E_K = ½ m·v² ile modellenir. Bu formüldeki enerji (E_K), kütle (m) ve hız büyüklüğü (v) şekildeki tabloda gösterilmek isteniyor.\nBuna göre K, L ve M noktalarına hangileri yazılmalıdır?",
+    "gorsel": "img/fiz_bs_p9_q1.jpg",
+    "siklar": [
+      "A) K: Enerji, L: Kütle, M: Hız",
+      "B) K: Hız, L: Enerji, M: Kütle",
+      "C) K: Kütle, L: Enerji, M: Hız",
+      "D) K: Enerji, L: Hız, M: Kütle",
+      "E) K: Hız, L: Kütle, M: Enerji"
+    ],
+    "cevap": "B) K: Hız, L: Enerji, M: Kütle",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Fizikte büyüklükler yapılarına göre temel ve türetilmiş, yön bilgisine göre skaler ve vektörel olarak sınıflandırılır. Venn şemasına bakalım: K noktası yalnızca \"Türetilmiş Büyüklük\" kümesinde olup skaler değildir; yani hem türetilmiş hem de vektörel olmalıdır. Verilenlerden hız, türetilmiş ve vektörel bir büyüklüktür (K = Hız). L noktası iki kümenin kesişimindedir; yani hem türetilmiş hem de skaler olmalıdır. Enerji, birden fazla temel büyüklükten elde edildiği için türetilmiş ve yönü olmadığı için skalerdir (L = Enerji). M noktası yalnızca \"Skaler Büyüklük\" kümesinde olup türetilmiş değildir; yani temel ve skaler olmalıdır. Kütle temel ve skaler bir büyüklüktür (M = Kütle). Doğru yanıt B seçeneğidir."
+  },
+  {
+    "id": "fiz_01_bs_031",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Fizik, doğadaki olayları gözlem yaparak açıklar.",
+      "B) Fizik, doğa olaylarının sonuçlarını matematiksel modellerle ifade eder.",
+      "C) Fizik kanunları sınanabilir.",
+      "D) Fizik kanunları mutlaktır.",
+      "E) Fizik, makro alemden mikro aleme kadar her şeyi inceleme olanağı sağlar."
+    ],
+    "cevap": "D) Fizik kanunları mutlaktır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Bilimsel bilgi (fizik kanunları dahil) mutlak ve değişmez değildir; yeni gözlem ve deneysel veriler ışığında sınanabilir, geliştirilebilir veya yanlışlanabilir. Diğer seçeneklerdeki ifadeler (gözleme dayanma, matematiksel modelleme, sınanabilirlik ve atom altı parçacıklardan galaksilere kadar inceleme alanı) fizik biliminin doğru özellikleridir. Bu nedenle yanlış olan D seçeneğidir."
+  },
+  {
+    "id": "fiz_01_bs_032",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fiziksel bir büyüklük için aşağıdaki dört ifadeden birinin yanlış olduğu biliniyor.\n• Birimi kilogramdır.\n• Dinamometre ile ölçülür.\n• Türetilmiş büyüklüktür.\n• Vektöreldir.\nBurada ifade edilen büyüklük hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kütle",
+      "B) Enerji",
+      "C) Sıcaklık",
+      "D) Ağırlık",
+      "E) Zaman"
+    ],
+    "cevap": "D) Ağırlık",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Dört ifadeden üçü doğru, biri yanlış olmalıdır. Seçenekleri inceleyelim: Kütle (temel, skaler, kg, eşit kollu terazi ile ölçülür) için üç ifade yanlıştır. Enerji (türetilmiş, skaler, joule), sıcaklık ve zaman (temel, skaler) da şartı sağlamaz. Ağırlık ise bir kuvvettir; dinamometre ile ölçülür (doğru), türetilmiş büyüklüktür (doğru) ve yönlü olduğu için vektöreldir (doğru). Ağırlığın birimi Newton (N) olduğundan yalnızca \"Birimi kilogramdır.\" ifadesi yanlıştır. Dolayısıyla anlatılan büyüklük D seçeneğindeki Ağırlık'tır."
+  },
+  {
+    "id": "fiz_01_bs_033",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Ahmet Bey, sıcak bir günde işine gitmek için arabasına binmiştir. Motoru çalıştırıp klimayı açmıştır. Yan aynalardan arkayı kontrol edip sinyali vermiş ve yola çıkmıştır.\nAhmet Bey, fiziğin hangi alt dalına ait bir eylem yapmamıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Optik",
+      "B) Termodinamik",
+      "C) Mekanik",
+      "D) Elektromanyetizma",
+      "E) Yüksek enerji ve plazma fiziği"
+    ],
+    "cevap": "E) Yüksek enerji ve plazma fiziği",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Metindeki eylemleri fiziğin alt dallarıyla eşleştirelim: Yan aynalardan arkayı kontrol etmek ışığın yansımasıyla ilgilidir (Optik). Sıcak bir günde klimayı açmak ısı ve sıcaklık olaylarıyla ilgilidir (Termodinamik). Motoru çalıştırıp hareket ederek yola çıkmak kuvvet ve hareketle ilgilidir (Mekanik). Sinyali yakmak elektrik akımı ve devrelerle ilgilidir (Elektromanyetizma). Metinde atom altı parçacıklar veya plazma durumuyla ilgili bir eylem olmadığı için Yüksek enerji ve plazma fiziğine ait bir örnek yoktur. Doğru yanıt E seçeneğidir."
+  },
+  {
+    "id": "fiz_01_bs_034",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "I. Dünya ile Ay arasındaki çekim kuvvetinin değişmesi sonucu oluşan gel-git olayı\nII. Bazı canlıların yerin manyetik alanını kullanarak yön bulması\nIII. Işığın tam iç yansıma özelliğine dayalı geliştirilen fiber optik kablolar\nIV. Radyasyon ve canlıların radyasyondan korunma yolları\nYukarıda fiziğin alt dallarından hangisine örnek verilmemiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Termodinamik",
+      "B) Mekanik",
+      "C) Elektromanyetizma",
+      "D) Nükleer fizik",
+      "E) Optik"
+    ],
+    "cevap": "A) Termodinamik",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Verilen öncülleri fiziğin alt dallarıyla eşleştirelim: I. Gel-git olayı kütle çekim kuvveti ve hareketle ilgili olduğu için Mekanik alt dalına girer. II. Yerin manyetik alanı ile yön bulma Elektromanyetizma ile ilgilidir. III. Işığın tam iç yansıması ve fiber optik kablolar Optik alt dalının konusudur. IV. Radyasyon ve radyoaktif etkiler atom çekirdeğiyle ilgili olduğu için Nükleer fizik kapsamındadır. Isı ve sıcaklık olaylarını inceleyen Termodinamik alt dalına örnek verilmemiştir. Doğru yanıt A seçeneğidir."
+  },
+  {
+    "id": "fiz_01_bs_035",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Hava sıcaklığının 35 °C olduğu bir günde, bisikleti üzerinde ilerleyen Zeynep güneş gözlüğü ile bile güneşe bakamıyordu. Güneş Dünya'ya bu kadar uzak olmasına rağmen bu güçlü ışığı ve enerjiyi nasıl üretebiliyordu? Aklındaki bu soru ile ilerlemeye devam etti.\nYukarıdaki metinde fiziğin alt dallarından hangisi ile ilişkilendirilebilecek bir cümle bulunmamaktadır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Termodinamik",
+      "B) Optik",
+      "C) Mekanik",
+      "D) Nükleer Fizik",
+      "E) Elektromanyetizma"
+    ],
+    "cevap": "E) Elektromanyetizma",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Metindeki ifadeleri inceleyelim: \"Hava sıcaklığının 35 °C olması\" ısı ve sıcaklık kavramları üzerinden Termodinamik ile ilişkilidir. \"Bisikleti üzerinde ilerleyen Zeynep\" hareket ve kuvvet içerdiği için Mekanik ile ilişkilidir. \"Güneş gözlüğü ile bile güneşe bakamaması\" ve \"güçlü ışık\" ışık olaylarını inceleyen Optik ile ilişkilidir. Güneş'in enerji ve ışık üretmesi çekirdek kaynaşması (füzyon) tepkimeleriyle gerçekleştiğinden Nükleer Fizik ile ilişkilidir. Metinde elektrik veya manyetizmaya dair bir ifade bulunmadığından Elektromanyetizma dışarıda kalır. Doğru yanıt E seçeneğidir."
+  },
+  {
+    "id": "fiz_01_bs_vis_007",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fiziksel niceliklerin sınıflandırılması için Derin Öğretmen verilen tabloyu hazırlamıştır.\nBuna göre, öğrenci cevapları ile hazırlanan seçeneklerden hangisi kesinlikle yanlıştır?",
+    "gorsel": "img/fiz_bs_p10_q7.jpg",
+    "siklar": [
+      "A) I yerine ışık şiddeti yazılabilir.",
+      "B) II yerine hacim yazılabilir.",
+      "C) II yerine basınç yazılabilir.",
+      "D) III yerine kuvvet yazılabilir.",
+      "E) IV yerine hız yazılabilir."
+    ],
+    "cevap": "D) III yerine kuvvet yazılabilir.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Tablodaki numaralı bölgelerin hangi özellikleri taşıması gerektiğine bakalım: I numaralı kutu Temel ve Skaler olmalıdır; ışık şiddeti temel ve skaler bir büyüklüktür (A doğru). II numaralı kutu Türetilmiş ve Skaler olmalıdır; hacim ve basınç hem türetilmiş hem skalerdir (B ve C doğru). IV numaralı kutu Türetilmiş ve Vektörel olmalıdır; hız yönlü ve türetilmiş bir büyüklüktür (E doğru). III numaralı kutu ise Temel ve Vektörel olmalıdır; ancak fizikteki 7 temel büyüklüğün (KISAMUZ: Kütle, Işık şiddeti, Sıcaklık, Akım şiddeti, Madde miktarı, Uzunluk, Zaman) tamamı skalerdir, vektörel temel büyüklük yoktur. Ayrıca kuvvet temel değil, türetilmiş bir büyüklüktür. Bu nedenle D seçeneği kesinlikle yanlıştır."
+  },
+  {
+    "id": "fiz_01_bs_036",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Bir ütünün elektrik enerjisi kullanılarak ısıtılması süreciyle ilgili,\nI. Ütü 220 V'lik gerilim sağlayan prize bağlanıyor.\nII. Ütü içindeki bazı tellerden 12 A'lık akım geçiyor.\nIII. Ütünün gücü 1800 W'dir.\nyargılarında birimleri verilen niceliklerden hangileri fizikteki temel niceliklerdendir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Fizikteki 7 temel nicelik KISAMUZ kısaltmasıyla hatırlanır: Kütle, Işık şiddeti, Sıcaklık, Akım şiddeti, Madde miktarı, Uzunluk ve Zaman. Öncüllerde verilen nicelikleri inceleyelim: I. Gerilim (birimi Volt - V) birden fazla temel büyüklükten türetildiği için türetilmiş niceliktir. II. Elektrik akım şiddeti (birimi Amper - A) 7 temel nicelikten biridir. III. Güç (birimi Watt - W = J/s) türetilmiş bir niceliktir. Dolayısıyla yalnızca II temel niceliktir. Doğru yanıt B seçeneğidir."
+  },
+  {
+    "id": "fiz_01_bs_037",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fizik öğretmeni fizik biliminin tanımını yaptıktan sonra fizik bilimi ile ilgili şunları söylüyor.\nI. Bir çok bilim dalıyla ortak çalışır.\nII. Sınanabilir ve tartışmaya açıktır.\nIII. Teknolojinin gelişimine katkıda bulunur.\nBuna göre fizik öğretmeninin ifadelerinden hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Fizik biliminin temel özelliklerini hatırlayalım: I. Fizik; kimya, biyoloji, matematik, mühendislik ve tıp gibi birçok bilim dalıyla ortak çalışarak disiplinler arası alanlar (biyofizik, astrofizik vb.) oluşturur (Doğru). II. Bilimsel bilginin doğası gereği fizik yasaları ve teorileri deney ve gözlemlerle sınanabilir, yeni bulgularla tartışılıp geliştirilebilir (Doğru). III. Fizikteki keşifler (elektromanyetizma, yarı iletkenler, optik vb.) doğrudan teknolojinin gelişimine öncülük eder (Doğru). Üç ifade de doğru olduğundan yanıt E seçeneğidir."
+  },
+  {
+    "id": "fiz_01_bs_vis_008",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fizikte, kavram ve nicelikler temel ve türetilmiş olarak sınıflandırılır. Aşağıdaki tabloda bazı kavramlara ait nicelikler ve birimleri verilmiştir.\nBuna göre, tablodaki kavramlardan hangi ikisinin nicelik sınıflandırılması ve SI'deki (Uluslararası Birim Sistemi) birimi doğru verilmiştir?",
+    "gorsel": "img/fiz_bs_p10_q10.jpg",
+    "siklar": [
+      "A) Sürat, zaman",
+      "B) Sıcaklık, zaman",
+      "C) Zaman, alan",
+      "D) Alan, kütle",
+      "E) Kütle, sıcaklık"
+    ],
+    "cevap": "A) Sürat, zaman",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Tablodaki her satırı hem sınıflandırma hem de SI (Uluslararası Birim Sistemi) birimi açısından kontrol edelim: Sürat türetilmiş büyüklüktür ve SI birimi m/s'dir (Doğru). Sıcaklık temel büyüklüktür ancak SI birimi °C değil Kelvin (K) olmalıdır (Yanlış). Zaman temel büyüklüktür ve SI birimi saniye (s)'dir (Doğru). Alan türetilmiş büyüklüktür ancak SI birimi cm² değil m² olmalıdır (Yanlış). Kütle temel büyüklüktür ancak SI birimi g değil kilogram (kg) olmalıdır (Yanlış). Hem sınıflandırması hem de SI birimi doğru verilen ikili sürat ve zamandır. Doğru yanıt A seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_001",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Aşağıda bazı fiziksel niceliklerin birimleri verilmiştir.\n\n• Yol → metre\n• Isı → kalori\n• Zaman → saniye\n• Sıcaklık → celcius\n• Ağırlık → Newton\n\nBuna göre, verilen bu birimlerden kaç tanesi uluslararası SI birim sisteminde kullanıldığı gibidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "Uluslararası SI birim sisteminde uzunluk (yol) birimi metre, zaman birimi saniye ve kuvvet (ağırlık) birimi Newton olarak kullanılır. Ancak ısı bir enerji çeşididir ve SI birimi kalori değil joule'dür; sıcaklık birimi ise Celcius (°C) değil Kelvin'dir. Bu nedenle verilenlerden 3 tanesi SI birim sistemine uygundur."
+  },
+  {
+    "id": "fiz_01_345_002",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fizik biliminde kullanılan bazı nicelikler aşağıdaki gibidir.\n\nI. Sürtünme katsayısı\nII. Yerçekimi ivmesi\nIII. Kırıcılık indisi\nIV. Odak uzaklığı\n\nBuna göre, hangilerinin uluslararası SI birim sisteminde birimi yoktur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve III",
+      "D) I, II ve III",
+      "E) II ve IV"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Aynı cins iki büyüklüğün birbirine oranlanmasıyla elde edilen nicelikler birimsizdir. Sürtünme katsayısı, sürtünme kuvvetinin tepki kuvvetine oranıdır (kuvvet/kuvvet); kırıcılık indisi ise ışığın boşluktaki hızının ortamdaki hızına oranıdır (hız/hız). Bu nedenle I ve III numaralı niceliklerin SI birim sisteminde birimi yoktur. Yerçekimi ivmesinin birimi m/s², odak uzaklığının birimi ise metredir."
+  },
+  {
+    "id": "fiz_01_345_003",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki listede bazı büyüklüklerin uluslararası SI birim sisteminde kullanılan birimleri verilmiştir:\n\n1. Uzunluk: metre\n2. Kütle: gram\n3. Madde miktarı: mol\n4. Zaman: saat\n5. Sıcaklık: Kelvin\n\nBuna göre, verilen birimlerden hangileri yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1 ve 2",
+      "B) 2 ve 4",
+      "C) 4 ve 5",
+      "D) 2, 3 ve 5",
+      "E) 3 ve 4"
+    ],
+    "cevap": "B) 2 ve 4",
+    "aciklama": "Uluslararası SI birim sisteminde 7 temel büyüklüğün birimleri şunlardır: Uzunluk → metre, Kütle → kilogram, Madde miktarı → mol, Zaman → saniye, Sıcaklık → Kelvin, Akım şiddeti → amper, Işık şiddeti → kandela. Tabloda 2. satırda kütle birimi olarak kilogram yerine gram, 4. satırda zaman birimi olarak saniye yerine saat yazıldığı için 2 ve 4 numaralı birimler yanlıştır."
+  },
+  {
+    "id": "fiz_01_345_004",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "SI birim sisteminde yer alan,\n\n(Newton · saniye²) / metre\n\nifadesi, hangi fiziksel niceliğin birimi yerine kullanılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yol",
+      "B) Kütle",
+      "C) Enerji",
+      "D) Hız",
+      "E) Basınç"
+    ],
+    "cevap": "B) Kütle",
+    "aciklama": "Dinamiğin temel yasasına göre Kuvvet = Kütle × İvme (F = m × a) olduğundan kuvvet birimi olan Newton, kg × m / s²'ye eşittir. Verilen (Newton × saniye²) / metre ifadesinde Newton yerine kg × m / s² yazılırsa m ve s² birimleri sadeleşir ve geriye sadece kg kalır. Kilogram (kg) kütle birimidir."
+  },
+  {
+    "id": "fiz_01_345_005",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fiziksel nicelikler temel ve türetilmiş büyüklükler olmak üzere ikiye ayrılır.\n\nBuna göre\nI. elektrik akımı,\nII. kuvvet,\nIII. uzunluk\n\nniceliklerinden hangileri temel büyüklüktür?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Fizikte başka büyüklüklere bağlı olmadan tek başına ifade edilebilen 7 temel büyüklük vardır (KISAMUZ: Kütle, Işık şiddeti, Sıcaklık, Akım şiddeti, Madde miktarı, Uzunluk, Zaman). Elektrik akımı (akım şiddeti) ve uzunluk bu temel büyüklükler arasındadır. Kuvvet ise kütle ve ivmenin çarpımından elde edildiği için türetilmiş büyüklüktür."
+  },
+  {
+    "id": "fiz_01_345_006",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Aşağıda bazı fiziksel büyüklüklerin ölçümü için tasarlanan aletler verilmiştir.\n\nI. Voltmetre\nII. Fotometre\nIII. Dinamometre\nIV. Ampermetre\n\nBuna göre, hangi aletler temel bir büyüklüğü ölçmek için tasarlanmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız IV",
+      "C) II ve III",
+      "D) II ve IV",
+      "E) I, III ve IV"
+    ],
+    "cevap": "D) II ve IV",
+    "aciklama": "Ölçüm araçlarının ölçtüğü büyüklüklere bakalım: Voltmetre potansiyel farkı (gerilimi), dinamometre kuvveti ölçer ve bunlar türetilmiş büyüklüklerdir. Fotometre ışık şiddetini, ampermetre ise elektrik akım şiddetini ölçer; ışık şiddeti ve akım şiddeti temel büyüklükler olduğu için II ve IV temel bir büyüklüğü ölçmek için tasarlanmıştır."
+  },
+  {
+    "id": "fiz_01_345_007",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "• Termometre\n• Eşit kollu terazi\n• Kalorimetre kabı\n• Manometre\n\nYukarıda verilen araçlarla aşağıdakilerden hangisinin ölçümü yapılamaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sıcaklık",
+      "B) Isı",
+      "C) Kütle",
+      "D) Basınç",
+      "E) Aydınlanma"
+    ],
+    "cevap": "E) Aydınlanma",
+    "aciklama": "Termometre sıcaklığı, eşit kollu terazi kütleyi, kalorimetre kabı alınan veya verilen ısıyı, manometre ise kapalı kaplardaki gaz basıncını ölçer. Aydınlanma şiddeti ise bu araçlardan hiçbiriyle ölçülmez (lüksmetre ile ölçülür)."
+  },
+  {
+    "id": "fiz_01_345_008",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Aşağıda bazı fiziksel nicelikler verilmiştir.\n\n• Kuvvet\n• Kütle\n• Hız\n• İvme\n• Yer değiştirme\n• Enerji\n\nBuna göre, bu niceliklerden kaç tanesi ifade edilirken yön kavramı kullanılır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "Fiziksel nicelikler yön ve doğrultu belirtip belirtmediklerine göre skaler ve vektörel olarak ayrılır; yön kavramı kullanılanlar vektörel büyüklüklerdir. Listede kuvvet, hız, ivme ve yer değiştirme yön gerektiren vektörel büyüklüklerdir. Kütle ve enerji ise yalnızca sayı ve birimle ifade edilen skaler büyüklüklerdir. Dolayısıyla 4 tanesinde yön kavramı kullanılır."
+  },
+  {
+    "id": "fiz_01_345_009",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Aşağıda bazı fiziksel büyüklükler verilmiştir.\n\n• Hacim\n• Güç\n• Potansiyel enerji\n\nBuna göre,\nI. Türetilmiş bir büyüklük olmaları\nII. Vektörel bir büyüklük olmaları\nIII. Skaler bir büyüklük olmaları\n\nözelliklerinden hangileri her üçü için de ortaktır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Hacim (m³), güç (J/s) ve potansiyel enerji (kg·m²/s²) temel büyüklüklerin bir araya getirilmesiyle elde edildiği için üçü de türetilmiş büyüklüktür (I doğru). Ayrıca bu üç büyüklüğün hiçbiri yön ve doğrultuya sahip olmadığı için üçü de skaler büyüklüktür (III doğru, II yanlış)."
+  },
+  {
+    "id": "fiz_01_345_010",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Temel büyüklük grubunda yer alan uzunluk ve zaman nicelikleri kullanılarak,\n\nI. İvme\nII. Ağırlık\nIII. Hız\n\nbüyüklüklerinden hangilerinin birimleri türetilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Hız = Yer değiştirme / Zaman olduğundan birimi m/s'dir ve yalnızca uzunluk ile zaman kullanılarak türetilebilir. İvme = Hız değişimi / Zaman olduğundan birimi m/s²'dir ve yine yalnızca uzunluk ile zaman kullanılarak türetilebilir. Ağırlık = Kütle × Yer çekimi ivmesi olduğundan birimi kg·m/s²'dir ve türetilmesi için kütle birimine de ihtiyaç vardır. Bu nedenle yalnızca I ve III türetilebilir."
+  },
+  {
+    "id": "fiz_01_345_011",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fizik biliminde birçok yerde kullanılan yer çekimi ivmesi ile ilgili,\n\nI. Türetilmiş bir büyüklüktür.\nII. Skaler bir büyüklüktür.\nIII. Vektörel bir büyüklüktür.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Yer çekimi ivmesinin birimi m/s² olduğu için uzunluk ve zaman temel büyüklüklerinden elde edilen türetilmiş bir büyüklüktür (I doğru). İvme yönlü bir büyüklük olup yer çekimi ivmesi daima yerin merkezine doğru etki ettiği için vektörel bir büyüklüktür (III doğru, II yanlış)."
+  },
+  {
+    "id": "fiz_01_345_012",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Büyüklükleri 3 ve 5 birim olan K ve L vektörleri için aşağıdaki durumlar veriliyor:\n\n1. İki vektör yatay doğrultuda ve zıt yönlüdür.\n2. İki vektör düşey doğrultuda ve aynı yönlüdür.\n3. İki vektör yatay doğrultuda ve aynı yönlüdür.\n\n1, 2, 3 durumlarında vektörlerin bileşkelerinin büyüklükleri sırasıyla R₁, R₂ ve R₃ olduğuna göre, bunlar arasındaki ilişki aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) R₂ = R₃ > R₁",
+      "B) R₁ > R₂ = R₃",
+      "C) R₃ > R₂ > R₁",
+      "D) R₂ > R₃ > R₁",
+      "E) R₁ = R₂ = R₃"
+    ],
+    "cevap": "A) R₂ = R₃ > R₁",
+    "aciklama": "Aynı doğrultuda ve zıt yönlü iki vektörün bileşkesinin büyüklüğü farklarına eşittir: R₁ = 5 - 3 = 2 birim. Aynı doğrultuda (yatay veya düşey olması toplamı değiştirmez) ve aynı yönlü iki vektörün bileşkesinin büyüklüğü ise toplamlarına eşittir: R₂ = 5 + 3 = 8 birim ve R₃ = 5 + 3 = 8 birim. Buradan R₂ = R₃ > R₁ ilişkisi elde edilir."
+  },
+  {
+    "id": "fiz_01_345_013",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fizik bilgisinin özellikleri ve bilgiye ulaşma yolları ile ilgili,\nI. Bilimsel bilgiye ulaşmada gözlem önemli bir yer tutar.\nII. Fizik bilgisine ulaşmada deney yapmak zorunludur.\nIII. Bilimsel bilgilerin sınırları ve geçerlilik alanı değiştirilemez.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Fizik bilgisinin elde edilmesinde gözlem temel basamaklardan biridir; bu nedenle I. yargı doğrudur. Ancak her fizik alanında (örneğin astronomi ve astrofizikte) doğrudan deney yapmak mümkün olmadığından deney yapmak her zaman zorunlu değildir, gözlem ve akıl yürütmeden de yararlanılır (II yanlıştır). Bilimsel bilgiler mutlak değildir; yeni bulgular ve teknolojilerle sınırları ve geçerlilik alanı değişebilir veya güncellenebilir (III yanlıştır). Doğru cevap A) Yalnız I olur."
+  },
+  {
+    "id": "fiz_01_345_014",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki fizik alt dallarından hangisi, enerjinin madde içinde yayılmasını inceler?",
+    "gorsel": null,
+    "siklar": [
+      "A) Nükleer Fizik",
+      "B) Yüksek enerji ve plazma fiziği",
+      "C) Katıhal fiziği",
+      "D) Termodinamik",
+      "E) Atom fiziği"
+    ],
+    "cevap": "D) Termodinamik",
+    "aciklama": "Termodinamik; ısı enerjisini, ısının madde içindeki yayılma yollarını (iletim, konveksiyon, ışıma), sıcaklık değişimlerini ve ısı enerjisinin diğer enerji türleriyle ilişkisini inceleyen fizik alt dalıdır. Bu nedenle enerjinin madde içinde yayılmasını inceleyen alt dal D) Termodinamik'tir."
+  },
+  {
+    "id": "fiz_01_345_015",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Bilim Araştırma Merkezlerinde,\nI. Araştırmacı bilim adamlarının kendilerini geliştirmesi için onlara imkanlar verilmesi\nII. Farklı bilgi, birikim ve deneyimdeki insanları buluşturması\nIII. Var olan bilimsel bilgilerin güvenilirliği ve sınanabilirliği için deneysel faaliyetler düzenlemesi\nimkanlarından hangileri, hem TÜBİTAK hem de NASA için ortak özelliklerdendir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "TÜBİTAK ve NASA gibi bilim araştırma merkezlerinin ortak amaçları; bilim insanlarının kendilerini geliştirebilecekleri çalışma ortamları sağlamak (I), farklı uzmanlık ve deneyimlere sahip araştırmacıları ortak projelerde buluşturmak (II) ve bilimsel bilgilerin doğruluğunu test etmek için deneysel araştırmalar yürütmektir (III). Üç ifade de ortaktır, doğru cevap E) I, II ve III olur."
+  },
+  {
+    "id": "fiz_01_345_016",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fizik biliminde kullanılan bazı büyüklükler aşağıdaki gibi verilmiştir.\nI. Enerji\nII. Akım şiddeti\nIII. Yol\nIV. Ağırlık\nBuna göre, verilenlerden hangileri hem vektörel hem de türetilmiş bir büyüklüktür?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız IV",
+      "B) I ve II",
+      "C) III ve IV",
+      "D) II ve III",
+      "E) I ve IV"
+    ],
+    "cevap": "A) Yalnız IV",
+    "aciklama": "Fizikte temel büyüklükler KISA MUZ (Kütle, Işık şiddeti, Sıcaklık, Akım şiddeti, Madde miktarı, Uzunluk, Zaman) ile hatırlanır ve tamamı skalerdir. Buna göre:\n- I. Enerji: Yönü yoktur (skaler) ve türetilmiştir.\n- II. Akım şiddeti: Temel ve skaler bir büyüklüktür.\n- III. Yol: Uzunluk cinsinden skaler ve temel bir büyüklüktür.\n- IV. Ağırlık: Yer çekiminin cisme uyguladığı kuvvettir; hem yönlü olduğu için vektörel hem de kütle ve yer çekimi ivmesinden elde edildiği için türetilmiş bir büyüklüktür.\nDoğru cevap A) Yalnız IV'tür."
+  },
+  {
+    "id": "fiz_01_345_017",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fizik biliminde kullanılan bazı ölçüm aletleri aşağıdaki gibi verilmiştir.\nI. Fotometre\nII. Dinamometre\nIII. Kalorimetre kabı\nIV. Kronometre\nBuna göre, verilenlerden hangileri hem skaler hem de temel bir büyüklüğü ölçmek için kullanılır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) II ve III",
+      "D) I ve IV",
+      "E) I, III ve IV"
+    ],
+    "cevap": "D) I ve IV",
+    "aciklama": "Ölçüm aletlerinin ölçtüğü büyüklükleri inceleyelim:\n- I. Fotometre: Işık şiddetini ölçer. Işık şiddeti temel ve skaler bir büyüklüktür.\n- II. Dinamometre: Kuvveti ölçer. Kuvvet türetilmiş ve vektörel bir büyüklüktür.\n- III. Kalorimetre kabı: Isı enerjisini ölçer. Isı skalerdir ancak türetilmiş bir büyüklüktür.\n- IV. Kronometre: Zamanı ölçer. Zaman temel ve skaler bir büyüklüktür.\nHem skaler hem de temel büyüklük ölçenler I ve IV olduğundan doğru cevap D) I ve IV'tür."
+  },
+  {
+    "id": "fiz_01_345_018",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Bilimsel çalışmalar sonucu elde edilen bilgiler, teknoloji aracılığıyla insanoğlunun hizmetine sunulur.\nBuna göre,\n• LCD televizyonlar\n• İnternet\n• Led lambalar\n• Çamaşır makinesi\n• X - ray cihazları\nteknolojik araç ve imkanlarından kaç tanesi, fizik biliminin çalışmalarının teknolojiye yansımasıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "E) 5",
+    "aciklama": "Verilen 5 teknolojik ürünün tamamı fizik biliminin alt dallarındaki çalışmalar sonucunda geliştirilmiştir:\n- LCD televizyonlar ve LED lambalar: Katıhal fiziği, optik ve elektromanyetizma.\n- İnternet: Fiber optik kablolar (optik), yarı iletkenler (katıhal fiziği) ve elektromanyetik dalgalar.\n- Çamaşır makinesi: Mekanik ve elektromanyetizma (elektrik motoru).\n- X - ray cihazları: Elektromanyetik dalgalar (X ışınları) ve atom/nükleer fizik.\nBu nedenle 5'i de fizik biliminin teknolojiye yansımasıdır. Doğru cevap E) 5'tir."
+  },
+  {
+    "id": "fiz_01_345_019",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Su dolu bir bardağa atılan çay kaşığı dışarıdan bakan bir gözlemciye göre kırık görülür.\nBu olay fiziğin hangi alt dalı ile açıklanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Termodinamik",
+      "B) Mekanik",
+      "C) Optik",
+      "D) Atom fiziği",
+      "E) Katıhal fiziği"
+    ],
+    "cevap": "C) Optik",
+    "aciklama": "Su içindeki çay kaşığının kırık gibi görünmesi, kaşıktan gelen ışınların sudan havaya geçerken doğrultu değiştirmesi yani ışığın kırılması olayıdır. Işığın doğasını, yansıma ve kırılma gibi davranışlarını inceleyen fizik alt dalı Optik'tir. Doğru cevap C) Optik olur."
+  },
+  {
+    "id": "fiz_01_345_020",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Bilgi : Gözlem, bir kişinin olaylara müdahale etmeden, kendi kontrolü dışında gelişenler hakkında yapılan bilimsel çalışmalar iken, deney, zaman ve olayın kişi tarafından belirlendiği ve her aşamasında dışarıdan müdahale edilebilen kontrollü bir gözlemdir. Kişi, gözlem ve deneyden aldığı bilgileri kullanarak, akıl yürütme yoluyla yeni bilgilere ulaşabilir.\nBuna göre,\nI. Kütleleri farklı iki cismi balkondan serbest bırakıp yere düşme sürelerini gözlemleyen bir kişi\nII. Deniz suyunun sıcaklığını termometre kullanarak her saat başı ölçen bir kişi\nile verilen çalışmalarda kullanılan bilimsel yöntemler aşağıdakilerin hangisinde doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I: Gözlem, II: Deney",
+      "B) I: Akıl yürütme, II: Gözlem",
+      "C) I: Deney, II: Akıl yürütme",
+      "D) I: Deney, II: Gözlem",
+      "E) I: Gözlem, II: Akıl yürütme"
+    ],
+    "cevap": "D) I: Deney, II: Gözlem",
+    "aciklama": "Verilen bilgiye göre kişi olaya müdahale ediyor ve zamanı/koşulları kendisi belirliyorsa bu yöntem deneydir; olaya müdahale etmeden mevcut durumu ölçüp izliyorsa bu yöntem gözlemdir.\n- I. çalışmada kişi, iki cismi kendisi seçip balkondan serbest bırakarak olayın başlangıcına ve koşullarına doğrudan müdahale ettiği için deney yapmaktadır.\n- II. çalışmada kişi, deniz suyunun sıcaklığına müdahale etmeden sadece her saat başı ölçüm alarak durumu izlediği için gözlem (nicel gözlem) yapmaktadır.\nDoğru cevap D) I: Deney, II: Gözlem olur."
+  },
+  {
+    "id": "fiz_01_345_021",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Aşağıda evlerde kullanılan bazı elektrikli aletler verilmiştir.\n\nI. Saç kurutma makinesi\nII. Ledli lamba\nIII. Bulaşık makinesi\n\nBuna göre, bu aletlerden hangilerinin çalışmasında fiziğin alt dalları olan mekanik ve termodinamik birlikte kullanılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Fiziğin alt dallarından mekanik; kuvvet, hareket ve denge konularını incelerken, termodinamik ise ısı, sıcaklık ve ısı enerjisinin aktarımı ile ilgilenir.\n- I. Saç kurutma makinesinde motorun fanı döndürerek hava akımı oluşturması mekanik, içerideki ısıtıcı telin havayı ısıtması ise termodinamik kapsamındadır.\n- II. Ledli lamba temel olarak elektrik enerjisini ışığa dönüştürür (elektromanyetizma, katıhal fiziği ve optik); çalışma prensibinde mekanik hareket ve termodinamik birlikte kullanılmaz.\n- III. Bulaşık makinesinde su pompalarının ve fıskiyelerin dönerek su püskürtmesi mekanik, suyun ısıtılması ve kurutma aşaması ise termodinamik kapsamındadır.\nBu nedenle mekanik ve termodinamiğin birlikte kullanıldığı aletler I ve III'tür."
+  },
+  {
+    "id": "fiz_01_345_022",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Kaza yapan iki aracın birbirine kenetlenerek yerde belli bir süre sürüklenmesi sonucu \"asfaltın ısınması\" (I), daha sonra vincin gelip \"kenetlenen araçları birbirinden ayırması\" (II) olayında belirtilen ifadeler fiziğin hangi alt alanlarının kapsamı içinde değerlendirilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I: Katıhal fiziği, II: Mekanik",
+      "B) I: Termodinamik, II: Mekanik",
+      "C) I: Termodinamik, II: Katıhal fiziği",
+      "D) I: Optik, II: Mekanik",
+      "E) I: Katıhal fiziği, II: Katıhal fiziği"
+    ],
+    "cevap": "B) I: Termodinamik, II: Mekanik",
+    "aciklama": "Sürtünme sonucu asfaltın ısınması (I), ısı ve sıcaklık değişimi ile ilgili bir olay olduğundan ısı enerjisini inceleyen termodinamik alt dalının kapsamına girer.\nVincin kenetlenen araçları çekerek birbirinden ayırması (II) ise kuvvet uygulaması ve hareket içermesi nedeniyle kuvvet, hareket ve dengeyi inceleyen mekanik alt dalının kapsamına girer.\nDolayısıyla I termodinamik, II ise mekanik olmalıdır."
+  },
+  {
+    "id": "fiz_01_345_023",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Alper, sıvılı bir termometre kullanarak bir odanın sıcaklığını 23 °C ölçüyor.\n\nBuna göre; Alper'in yaptığı işlem için,\nI. skaler bir büyüklüğün ölçümü yapılmıştır.\nII. temel bir büyüklüğün ölçümü yapılmıştır.\nIII. türetilmiş bir büyüklüğün ölçümü yapılmıştır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) Yalnız I",
+      "E) Yalnız III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Termometre ile ölçülen fiziksel büyüklük sıcaklıktır.\n- Yalnızca sayı ve birimle ifade edilebilen, yönü olmayan büyüklüklere skaler büyüklük denir. Sıcaklığın yönü olmadığı için skaler bir büyüklüktür (I doğru).\n- Fizikteki 7 temel büyüklük (kütle, ışık şiddeti, sıcaklık, akım şiddeti, madde miktarı, uzunluk, zaman) arasında sıcaklık da yer alır. Bu nedenle sıcaklık temel bir büyüklüktür (II doğru, III yanlış).\nDolayısıyla doğru yargılar I ve II'dir."
+  },
+  {
+    "id": "fiz_01_345_024",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Aşağıda fizik ile ilgili bazı varsayımlar verilmiştir.\n\nI. Bir devrede kullanılan üreteç sayısı artarsa, devrenin eşdeğer direnci de artar.\nII. Bir maddenin kütlesi arttığında, özkütlesi azalır.\nIII. Bir arabaya etki eden net kuvvet arttığında, arabanın ivmesi de artar.\n\nBuna göre bu varsayımlardan hangileri, araştırmak için uygun bir varsayımdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Bilimsel bir araştırmada varsayım (hipotez), doğruluğu veya yanlışlığı deney ve gözlemlerle sınanabilen (test edilebilen) önermedir. Bir varsayımın araştırılmaya uygun olması için fiziksel olarak kesin doğru olması gerekmez; değişkenler arasında ilişki kurması ve deneysel olarak test edilebilmesi yeterlidir.\nVerilen üç önermenin tamamı da neden-sonuç ilişkisi içerir ve deney/gözlem yapılarak doğruluğu ya da yanlışlığı test edilebilir. Bu nedenle I, II ve III araştırmak için uygun varsayımlardır."
+  },
+  {
+    "id": "fiz_01_345_025",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Aşağıda uluslararası SI birim sisteminde kullanılan bazı birimler verilmiştir.\n\nI. metre\nII. metre/saniye\nIII. Newton\n\nBuna göre, hangileri hem skaler hem de vektörel bir niceliğin birimi yerine kullanılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Verilen birimlerin karşılık geldiği skaler ve vektörel nicelikleri inceleyelim:\n- I. metre: Yönsüz (skaler) bir nicelik olan alınan yolun ve yönlü (vektörel) bir nicelik olan yer değiştirmenin SI birimidir. Her ikisi için de kullanılabilir.\n- II. metre/saniye: Skaler bir nicelik olan süratin ve vektörel bir nicelik olan hızın SI birimidir. Her ikisi için de kullanılabilir.\n- III. Newton: Kuvvetin (ve ağırlığın) SI birimidir. Kuvvet yönlü yani vektörel bir nicelik olduğundan Newton skaler bir niceliğin birimi olarak kullanılmaz.\nBu yüzden cevap I ve II'dir."
+  },
+  {
+    "id": "fiz_01_345_026",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Aşağıda üniversitelerdeki bazı bölümlerin isimleri verilmiştir.\n\nI. Makine Mühendisliği\nII. Tıp Fakültesi\nIII. İç Mimarlık\n\nBuna göre, bu bölümlerden hangilerini bitirip iş hayatına atılan bir kişi, yaptığı işte fizik konularını kullanır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Fizik bilimi pek çok meslek dalıyla doğrudan ilişkilidir:\n- I. Makine Mühendisliği: Makinelerin tasarımı ve çalışmasında mekanik, termodinamik ve akışkanlar mekaniği gibi fizik konularını kullanır.\n- II. Tıp Fakültesi: Röntgen, MR, ultrason, lazer tedavileri ve tansiyon ölçümü gibi tıbbi görüntüleme ve tedavi yöntemlerinde fizik ilkelerinden yararlanır.\n- III. İç Mimarlık: Mekânların aydınlatılmasında optik, ses yalıtımında akustik (dalgalar), ısı yalıtımında termodinamik ve yapısal dengede mekanik konularını kullanır.\nDolayısıyla her üç meslek grubu da iş hayatında fizik konularını kullanır."
+  },
+  {
+    "id": "fiz_01_345_027",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Fizik biliminin birçok çalışma alanı vardır.\n\nBuna göre,\nI. Güneş sistemindeki gezegenlerin hareketleri\nII. Lazer ışınları kullanılarak yapılan ameliyatlar\nIII. Tomografi gibi görüntüleme cihazları\n\nile verilen ürün ve olaylardan hangileri, fizik biliminin çalışma alanı içerisindedir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Fizik; madde, enerji ve bunlar arasındaki etkileşimleri inceleyen temel bir doğa bilimidir. Gezegenlerin hareketleri fiziğin mekanik (ve kütle çekimi), lazer ışınları optik ve atom fiziği, tomografi gibi tıbbi görüntüleme cihazları ise elektromanyetizma ve nükleer fizik alt dallarının çalışma alanına girer. Dolayısıyla üçü de fizik biliminin çalışma alanı içerisindedir."
+  },
+  {
+    "id": "fiz_01_345_028",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Fizikte, farklı büyüklükler ifade edilirken uluslararası SI birim sistemi kullanılır.\n\nBuna göre,\nI. Odanın sıcaklığı 24 °C dir.\nII. Kivinin ağırlığı 1 Newtondur.\nIII. Fizik kitabının boyu 20 cm dir.\n\nifadelerinin hangilerinde SI birim sistemine ait birim kullanılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Uluslararası Birim Sistemi (SI)'ne göre sıcaklığın birimi Kelvin (K), ağırlığın (kuvvetin) birimi Newton (N), uzunluğun birimi ise metredir (m). I. öncülde °C (Celsius) ve III. öncülde santimetre (cm) kullanıldığı için bunlar SI birimi değildir. Yalnız II. öncüldeki Newton SI birim sistemine aittir."
+  },
+  {
+    "id": "fiz_01_345_029",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Fizikteki büyüklükler temel ve türetilmiş olarak ikiye ayrılır.\n\nBuna göre,\nI. Armudun enerji değeri 100 kaloridir.\nII. Bisikletin hızı 20 m/s dir.\nIII. Masanın ağırlığı 8 N dur.\nIV. Araba farının ışık şiddeti 20 candeladır.\n\nifadelerinin hangilerinde, türetilmiş bir büyüklüğün SI birim sistemindeki birimi kullanılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) II ve III",
+      "C) I, II ve III",
+      "D) III ve IV",
+      "E) I, II ve IV"
+    ],
+    "cevap": "B) II ve III",
+    "aciklama": "Fizikte temel büyüklükler KISA MUZ (Kütle, Işık şiddeti, Sıcaklık, Akım şiddeti, Madde miktarı, Uzunluk, Zaman) olarak kodlanır; bunların dışındaki büyüklükler türetilmiştir. I. öncülde enerji türetilmiş büyüklüktür ancak SI birimi Joule (J) olmalıdır (kalori değil). II. öncülde hız türetilmiştir ve SI birimi m/s'dir. III. öncülde ağırlık (kuvvet) türetilmiştir ve SI birimi Newton (N)'dır. IV. öncülde ışık şiddeti temel büyüklüktür. Doğru cevap II ve III'tür."
+  },
+  {
+    "id": "fiz_01_345_030",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Aşağıda bazı gözlem sonuçları verilmiştir.\n• Arkadaşımın bana ikram ettiği kahve çok sıcaktı.\n• Havada uçmakta olan yolcu uçağının hızı 700 km/sa dir.\n• Fatma'nın kullandığı otomobilin farı yolu çok aydınlattı\n• Zemin kattaki dükkanın yüzey alanı 40 m² dir.\n• Bir otobüs Fatih Sultan Mehmet Köprüsü'nü 5 dakikada geçti.\n\nBuna göre, bu gözlemlerden kaç tanesi ölçü aletleriyle yapılmış olmalıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "Ölçü aletleriyle yapılan ve sayısal değer ile birim içeren gözlemlere nicel gözlem, yalnızca duyu organlarıyla yapılanlara ise nitel gözlem denir. 'Çok sıcaktı' ve 'yolu çok aydınlattı' ifadeleri duyu organlarına dayalı nitel gözlemlerdir. '700 km/sa hız', '40 m² yüzey alanı' ve '5 dakika süre' ifadeleri ise ölçü aleti kullanılarak elde edilen 3 adet nicel gözlemdir."
+  },
+  {
+    "id": "fiz_01_345_031",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Bir televizyon kanalında yayınlanan haber programında Taarruzi İnsansız Hava Aracı'na (TİHA) ait teknik özelliklerden beş tanesi aşağıda verilmiştir:\n1. 24 saat uçuş süresi\n2. 6 ton kalkış kütlesi\n3. 20 m kanat uzunluğu\n4. 15000 Newton faydalı yük\n5. 370 km/h maksimum hız\n\nBuna göre, verilen teknik özelliklerin hangilerinde türetilmiş bir büyüklüğe ait ölçüm sonucu yer almaktadır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1, 2 ve 3",
+      "B) 4 ve 5",
+      "C) 1 ve 5",
+      "D) 2 ve 4",
+      "E) 3, 4 ve 5"
+    ],
+    "cevap": "B) 4 ve 5",
+    "aciklama": "1. uçuş süresi (zaman), 2. kalkış kütlesi (kütle) ve 3. kanat uzunluğu (uzunluk) temel büyüklüklerdir. 4. faydalı yükün Newton cinsinden değeri (kuvvet/ağırlık) ile 5. maksimum hız ise birden fazla temel büyüklük yardımıyla ifade edilen türetilmiş büyüklüklerdir."
+  },
+  {
+    "id": "fiz_01_345_032",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Günlük hayatta yaşanan bazı olumsuz durumlara karşı alınan tedbirler aşağıdaki gibidir.\nI. 1999 yılında Gölcük'te meydana gelen depremden sonra o bölgedeki binaların daha dayanıklı yapılması\nII. Tren yolları yapılırken raylar arasında boşluk bırakılması\n\nBuna göre, alınan bu tedbirler fiziğin hangi dalları ile ilgilidir? (I - II)",
+    "gorsel": null,
+    "siklar": [
+      "A) Atom fiziği - Elektromanyetizma",
+      "B) Mekanik - Mekanik",
+      "C) Katıhal fiziği - Elektromanyetizma",
+      "D) Mekanik - Termodinamik",
+      "E) Katıhal fiziği - Termodinamik"
+    ],
+    "cevap": "D) Mekanik - Termodinamik",
+    "aciklama": "I. durumda binaların kuvvete ve sarsıntıya karşı dengeli ve dayanıklı tasarlanması kuvvet, denge ve hareketi inceleyen Mekanik dalı ile ilgilidir. II. durumda ise sıcak havalarda rayların ısınarak genleşmesini (bükülmesini) önlemek için boşluk bırakılması ısı ve sıcaklık olaylarını inceleyen Termodinamik dalı ile ilgilidir."
+  },
+  {
+    "id": "fiz_01_345_033",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Günlük hayatta gözlemlediğimiz bazı olaylar aşağıdaki gibi ifade edilmiştir.\nI. Su dolu havuza taş attığımızda, su içinde dalgaların oluşması\nII. Üzerinden akım geçen bir telin, etrafına konulan pusulanın sapması\nIII. Yarı iletken teknolojisi ile üretilen led ışıkların kullanılması\n\nBuna göre, bu olaylar fiziğin hangi alt dallarıyla ilgilidir? (I - II - III)",
+    "gorsel": null,
+    "siklar": [
+      "A) Katıhal fiziği - Mekanik - Termodinamik",
+      "B) Mekanik - Mekanik - Elektromanyetizma",
+      "C) Optik - Elektromanyetizma - Atom fiziği",
+      "D) Mekanik - Elektromanyetizma - Katıhal fiziği",
+      "E) Atom fiziği - Nükleer fizik - Katıhal fiziği"
+    ],
+    "cevap": "D) Mekanik - Elektromanyetizma - Katıhal fiziği",
+    "aciklama": "I. Su dalgalarının oluşması hareket ve mekanik dalgaları inceleyen Mekanik alt dalı ile ilgilidir. II. Elektrik akımı geçen telin çevresinde manyetik alan oluşturarak pusulayı saptırması Elektromanyetizma alt dalının konusudur. III. Yarı iletken maddeler ve LED teknolojisi ise kristal yapıdaki katı maddelerin özelliklerini inceleyen Katıhal fiziği ile ilgilidir."
+  },
+  {
+    "id": "fiz_01_345_034",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Günlük hayatta kurduğumuz bazı cümleler aşağıdaki gibi verilmiştir.\nI. Oyuncak araba yatay düzlemde 2 m/s hızla hareket ediyor.\nII. Basketbol topunun potaya girerken yere göre potansiyel enerjisi 300 joule dür.\nIII. Önüne çıkan yayaya çarpmamak için fren yapan bir otobüsün yavaşlama ivmesi 10 m/s² dir.\n\nBuna göre, kurulan cümlelerin hangilerinde bahsedilen büyüklük, yönlü bir büyüklüktür?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Fizikte büyüklükler skaler (yönsüz) ve vektörel (yönlü) olarak ikiye ayrılır. Bir vektörel büyüklüğün tam olarak tanımlanabilmesi için sayı ve birimin yanında yön ve doğrultu da gerekir. I. öncüldeki hız ve III. öncüldeki ivme yönlü (vektörel) büyüklüklerdir; II. öncüldeki potansiyel enerji ise yönü olmayan skaler bir büyüklüktür."
+  },
+  {
+    "id": "fiz_01_345_035",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Fizikteki büyüklükler skaler ve vektörel olarak ikiye ayrılır.\n\nBuna göre,\nI. Ev ile durak arası 200 metredir.\nII. Ankara – Eskişehir arasında hareket eden otobüsün sürati 90 km/sa dir.\nIII. Market alışverişinde 4 kg portakal aldık.\n\nifadelerinin hangilerinde büyüklükler, skaler olarak ifade edilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Skaler büyüklükler yalnızca sayı ve birimle ifade edilen, yön bilgisi gerektirmeyen büyüklüklerdir; vektörel büyüklüklerde ise sayı ve birimin yanında yön de gerekir. I. öncüldeki uzunluk (200 m), II. öncüldeki sürat (90 km/sa) ve III. öncüldeki kütle (4 kg) yön gerektirmeyen skaler büyüklüklerdir. Doğru cevap E) I, II ve III seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_036",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Bir öğretmen, öğrencilerinden yaptıkları gözlemleri kısaca ifade etmelerini istemiştir. Öğrencilerden;\n\nHatice: Ahmet'in boyunu cetvel ile 170 cm ölçtüm\nTuğçe: Fizik kitabının ağırlığını dinamometre kullanarak 2 Newton ölçtüm.\nBurak: Bir odanın sıcaklığını termometre kullanarak 22 °C ölçtüm.\n\ngibi ifadeler kullanmıştır.\n\nBuna göre, hangi öğrenciler ifadelerinde temel bir büyüklüğe yer vermiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız Hatice",
+      "B) Tuğçe ve Hatice",
+      "C) Tuğçe ve Burak",
+      "D) Hatice ve Burak",
+      "E) Hatice, Tuğçe ve Burak"
+    ],
+    "cevap": "D) Hatice ve Burak",
+    "aciklama": "Fizikteki 7 temel büyüklük KISAMUZ kısaltmasıyla hatırlanır: Kütle, Işık şiddeti, Sıcaklık, Akım şiddeti, Madde miktarı, Uzunluk ve Zaman. Hatice'nin ölçtüğü boy (uzunluk) ve Burak'ın ölçtüğü sıcaklık temel büyüklüktür. Tuğçe'nin ölçtüğü ağırlık ise bir kuvvet türü olup türetilmiş büyüklüktür. Doğru cevap D) Hatice ve Burak seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_037",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Aşağıda günlük hayatta gerçekleştirilen eylemlerden bazılarına örnekler verilmiştir.\n\nI. Çayın bir kaşık ile karıştırılması\nII. Yoğurdun mayalanması\nIII. Cep telefonunun bir baz istasyonundan sinyal alması\nIV. Araba kullanırken gaza basılarak arabanın hızlandırılması\n\nBuna göre, bu olaylardan hangileri fiziğin alt dallarından biri ile ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve III",
+      "B) III ve IV",
+      "C) II, III ve IV",
+      "D) I, II ve III",
+      "E) I, III ve IV"
+    ],
+    "cevap": "E) I, III ve IV",
+    "aciklama": "I. Çayın kaşıkla karıştırılması kuvvet ve hareket içerdiğinden mekanik alt dalıyla ilgilidir. II. Yoğurdun mayalanması biyokimyasal (fermantasyon) bir süreçtir, fiziğin alt dallarıyla doğrudan ilgili değildir. III. Cep telefonunun baz istasyonundan sinyal alması elektromanyetik dalgalar sayesinde gerçekleşir ve elektromanyetizma alt dalına girer. IV. Arabanın gaza basılarak hızlandırılması kuvvet, ivme ve hareket içerdiğinden mekanik alt dalıyla ilgilidir. Doğru cevap E) I, III ve IV seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_038",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Aşağıda fizik biliminin de ilgilendiği bazı olaylar verilmiştir.\n\nI. Fotoğraf makinesi kullanarak, görüntünün sensör üzerine düşmesini sağlamak\nII. Bir futbolcunun ayağına gelen topa vurması\nIII. Çayın bir termosa konularak sıcaklığının korunması\nIV. Protonları yüksek bir hıza çıkarıp çarpıştırarak atom altı parçacıkları gözlemlemek\n\nBuna göre, bu olaylarda fiziğin hangi alt dalına örnek yoktur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Optik",
+      "B) Mekanik",
+      "C) Elektromanyetizma",
+      "D) Termodinamik",
+      "E) Yüksek enerji ve plazma fiziği"
+    ],
+    "cevap": "C) Elektromanyetizma",
+    "aciklama": "Verilen olayları fiziğin alt dallarıyla eşleştirelim: I. Fotoğraf makinesinde görüntünün sensöre düşürülmesi mercek ve ışık olaylarını inceleyen Optik alt dalına girer. II. Futbolcunun topa vurması kuvvet ve hareketi inceleyen Mekanik alt dalına girer. III. Termosta sıcaklığın korunması ısı ve sıcaklık olaylarını inceleyen Termodinamik alt dalına girer. IV. Protonların yüksek hızda çarpıştırılarak atom altı parçacıkların gözlemlenmesi Yüksek enerji ve plazma fiziği alt dalına girer. Bu olaylar arasında Elektromanyetizma alt dalına örnek yoktur. Doğru cevap C) Elektromanyetizma seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_039",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Bir fizik öğretmeni öğrencilere vermek istediği proje ödevlerini aşağıdaki gibi listelemiştir.\n\n• Gökkuşağının oluşumunu açıklama\n• Enerjinin madde içinde yayılmasını açıklama\n• Bilgisayarlarda yarı iletken malzeme olan silikonların tercih edilmesinin nedenlerini araştırma\n• Atom çekirdeklerinin parçalanma ve birleşme reaksiyonlarını araştırma\n\nBuna göre, bu ödevlerin içinde fiziğin hangi alt dalıyla ilgili bir çalışma yoktur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Optik",
+      "B) Nükleer Fizik",
+      "C) Katıhal fiziği",
+      "D) Termodinamik",
+      "E) Atom fiziği"
+    ],
+    "cevap": "E) Atom fiziği",
+    "aciklama": "Verilen proje ödevlerini fiziğin alt dallarıyla eşleştirelim: Gökkuşağının oluşumu ışığın kırılma ve yansımasıyla ilgili olduğu için Optik; enerjinin (ısının) madde içinde yayılması Termodinamik; yarı iletken silikon malzemelerin incelenmesi Katıhal fiziği; atom çekirdeklerinin parçalanma ve birleşme reaksiyonları ise Nükleer fizik alt dalına girer. Çekirdek tepkimeleri atom fiziğinin değil nükleer fiziğin konusudur; dolayısıyla Atom fiziği ile ilgili bir ödev verilmemiştir. Doğru cevap E) Atom fiziği seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_040",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "I. Dürbün ile uzaktaki kartalın daha yakın olarak gözlenmesi\nII. Buzulların erimesi\nIII. Güvenli uzay yolculuklarında, uzaya gidiş süresinin kısaltılabilmesi için gerekli olan enerji miktarının belirlenmesi\n\nYukarıda verilen olayların açıklanmasında, fiziğin hangi alt dalları kullanılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I: Optik, II: Katıhal fiziği, III: Yüksek enerji ve plazma fiziği",
+      "B) I: Mekanik, II: Termodinamik, III: Atom fiziği",
+      "C) I: Mekanik, II: Katıhal fiziği, III: Katıhal fiziği",
+      "D) I: Optik, II: Termodinamik, III: Yüksek enerji ve plazma fiziği",
+      "E) I: Optik, II: Termodinamik, III: Nükleer fizik"
+    ],
+    "cevap": "D) I: Optik, II: Termodinamik, III: Yüksek enerji ve plazma fiziği",
+    "aciklama": "I. Dürbün mercekler yardımıyla ışığı kırarak görüntüyü büyütür; bu olay Optik alt dalıyla açıklanır. II. Buzulların erimesi ısı alışverişi ve hal değişimi içerdiği için Termodinamik alt dalıyla açıklanır. III. Uzay yolculuklarında gidiş süresini kısaltmaya yönelik yüksek enerjili itki sistemleri ve gerekli enerji miktarının belirlenmesi Yüksek enerji ve plazma fiziği alt dalının çalışma alanına girer. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_041",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Orta",
+    "soru": "Bazı öğrencilerin yaptıkları eylemler aşağıdaki gibidir.\n\nNecmiye: Hiç ara vermeden televizyon karşısında 2 saat film seyrettim.\nSinan: Karpuzun ağırlığını, dinamometre kullanarak 60 Newton ölçtüm.\nEren: Uzaktan kumanda kullanarak oyuncak arabanın hızını 20 km/sa e ayarladım.\n\nBuna göre, hangi öğrenciler yaptıkları eylemleri ifade ederken vektörel bir büyüklükten bahsetmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız Necmiye",
+      "B) Yalnız Sinan",
+      "C) Yalnız Eren",
+      "D) Necmiye ve Sinan",
+      "E) Sinan ve Eren"
+    ],
+    "cevap": "E) Sinan ve Eren",
+    "aciklama": "Yön ve doğrultu bilgisi gerektiren büyüklükler vektörel, sadece sayı ve birimle ifade edilen büyüklükler skalerdir. Necmiye'nin bahsettiği zaman (2 saat) skaler bir büyüklüktür. Sinan'ın ölçtüğü ağırlık bir kuvvet türüdür ve yönü yerin merkezine doğru olduğu için vektörel bir büyüklüktür. Eren'in bahsettiği hız ise süratten farklı olarak yönlü bir büyüklük olduğu için vektörel büyüklüktür. Doğru cevap E) Sinan ve Eren seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_042",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fizik bilimi ile ilgili,\nI. Sorgulanabilir bir bilimdir.\nII. Eski bilgiler yeni bilgilerin temelini oluşturur.\nIII. İlişkisi olduğu bilim dallarının gelişimine destek olur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Fizik bilimi gözlem ve deneye dayalıdır; bu nedenle ortaya atılan görüşler sorgulanabilir ve yeni kanıtlarla sınanabilir (I doğru). Bilimsel bilgi birikimli ilerler; önceki keşifler ve bilgiler yeni çalışmaların temelini oluşturur (II doğru). Ayrıca fizik; kimya, biyoloji, tıp, astronomi ve mühendislik gibi ilişkili olduğu diğer bilim dallarının gelişmesine de destek olur (III doğru). Bu nedenle doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_043",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fizik bilimi,\nI. Coğrafya\nII. Tarih\nIII. Biyoloji\nIV. Astronomi\nbilim dallarından hangilerinin gelişimine yardımcı olmaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) II ve III",
+      "D) II ve IV",
+      "E) III ve IV"
+    ],
+    "cevap": "A) Yalnız II",
+    "aciklama": "Fizik bilimi doğa olaylarını ve madde-enerji ilişkisini incelediği için coğrafya (iklim, basınç, yer hareketleri), biyoloji (sinir iletimi, görme, işitme) ve astronomi (gök cisimlerinin hareketi, ışık) gibi doğa bilimlerinin gelişimine doğrudan yardımcı olur. Tarih ise geçmiş insan topluluklarını inceleyen sosyal bir bilim olduğundan fizik biliminin gelişimine doğrudan yardımcı olduğu bilim dallarından biri değildir. Bu nedenle doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_044",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fizik bilimi, özellikleri ve bilgiye ulaşma yolları ile ilgili,\nI. Bilim her soruya cevap verir.\nII. Bilimsel bilgi mutlak gerçekler içerir ve değiştirilemez.\nIII. Bir olayı açıklamak için farklı formüller kullanılabilir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "Bilim yalnızca gözlemlenebilir ve ölçülebilir doğa olaylarıyla ilgilenir; ahlak, sanat veya inanç gibi bilim dışı alanlardaki her soruya cevap vermez (I yanlış). Bilimsel bilgiler mutlak ve değişmez değildir; yeni deney ve gözlemlerle güncellenebilir veya çürütülebilir (II yanlış). Fizikte bir olayı veya nicelikler arasındaki ilişkiyi açıklamak için farklı modeller ve farklı formüller kullanılabilir (III doğru). Bu nedenle doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_045",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "• NASA\n• TENMAK\n• ASELSAN\n• CERN\n• ESA\nYukarıda verilen kuruluşlardan kaç tanesi bilim araştırma merkezi olarak kullanılmaktadır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "E) 5",
+    "aciklama": "Verilen kuruluşların tamamı bilimsel araştırma ve teknoloji geliştirme çalışmaları yürüten bilim araştırma merkezleridir:\n- NASA: ABD Ulusal Havacılık ve Uzay Dairesi\n- TENMAK: Türkiye Enerji, Nükleer ve Maden Araştırma Kurumu\n- ASELSAN: Türkiye'de savunma ve ileri teknoloji alanında Ar-Ge yapan kuruluş\n- CERN: Avrupa Nükleer Araştırma Merkezi\n- ESA: Avrupa Uzay Ajansı\nDolayısıyla verilen 5 kuruluşun tamamı bilim araştırma merkezi olarak kullanılmaktadır. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_046",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fiziğin günlük yaşamdaki uygulamalarına örnek olarak,\nI. Elimizi yıkamak için musluğu açıp - kapatmak\nII. Gözlerimizi dinlendirmek için özel gözlük kullanmak\nIII. Bilgisayar kullanmak\nile verilenlerden hangileri gösterilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Fiziğin günlük yaşamda pek çok uygulaması vardır:\nI. Musluğu açıp kapatırken kuvvet ve döndürme etkisi (tork) ile akışkanlar mekaniği ilkeleri işler.\nII. Gözleri dinlendiren özel gözlükler, ışığın kırılması ve soğurulması gibi optik ilkelerine göre üretilir.\nIII. Bilgisayarların çalışması elektrik, manyetizma ve katıhal fiziği (yarı iletkenler) uygulamalarına dayanır.\nÜçü de fiziğin günlük yaşamdaki uygulamalarına örnektir. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_047",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fizik biliminin birçok bilim dalı ile ortak çalışma alanları vardır.\nBuna göre,\nI. Biyofizikte, sinirlerde bilgi iletimi\nII. Tıpta, röntgen çekimi\nIII. Arkeolojide, yaş hesaplama\nverilenlerden hangileri, bu alanlara örnek olarak verilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Fizik başka bilim dallarıyla ortak çalışmalar yürütür:\nI. Sinir hücrelerinde bilginin elektriksel sinyallerle iletilmesi fizik ve biyolojinin ortak alanı olan biyofiziğin konusudur.\nII. Tıpta kullanılan röntgen cihazları, fizikteki X-ışınları (elektromanyetik dalgalar) bilgisine dayanır.\nIII. Arkeolojide tarihi kalıntıların yaşının belirlenmesinde nükleer fizik yöntemlerinden (örneğin Karbon-14 testi) yararlanılır.\nÜçü de ortak çalışma alanlarına örnektir. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_048",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fizik biliminin günlük yaşamımızdaki faydalarına,\nI. Fiber optik kabloların yüksek hızlı internet sağlaması\nII. Hastalık teşhislerinde MR görüntüleme cihazlarının kullanılması\nIII. Kanser hastalıklarının tedavileri için yeni ilaçlar üretilmesi\nörneklerinden hangileri gösterilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Fiber optik kablolar ışığın tam yansıma ilkesini (optik) kullanarak yüksek hızlı iletişim sağlar (I doğru). MR görüntüleme cihazları güçlü manyetik alanlar ve radyo dalgaları (elektromanyetizma) ile çalışır (II doğru). Kanser tedavisi için yeni ilaçların üretilmesi ise doğrudan kimya, biyokimya ve eczacılık alanlarının çalışmasıdır (III yanlış). Bu nedenle doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_049",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Bilim araştırma merkezlerinde yapılan çalışmalar ile,\nI. Fizik biliminin yanısıra diğer bilimlerin gelişimi için de gerekli bilgiler elde edilebilir.\nII. Fizik biliminde yeni bilgiler elde edilerek fizik biliminin gelişmesine katkıda bulunulur.\nIII. Farklı merkezler çalışmalarına devam ederken birbirlerinden yardım almaz.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Bilim araştırma merkezlerinde yapılan çalışmalar hem fizik biliminin gelişimine yeni bilgiler kazandırır (II doğru) hem de kimya, biyoloji, tıp ve mühendislik gibi diğer bilim dallarının gelişimi için gerekli bilgi ve teknolojiyi üretir (I doğru). Ancak farklı bilim araştırma merkezleri birbirinden kopuk değildir; aksine uluslararası düzeyde iş birliği ve bilgi paylaşımı yaparlar (III yanlış). Bu nedenle doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_050",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fiziğin termodinamik alt dalındaki bilgiler ısıtma sistemlerinde, mekanik bilgileri ise bina yapımlarında yeni teknolojik gelişmelere neden olmuştur.\nBuna göre üstteki bilgiye dayanarak,\nI. Birçok meslek grubu çalışmalarında fizik biliminden yararlanır.\nII. Fizik ve teknoloji iç içedir.\nIII. Fizik bilimi birçok bilimin gelişimine katkı sağlar.\nyargılarından hangilerine ulaşılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Verilen metinde fiziğin termodinamik ve mekanik alt dallarındaki bilgilerin ısıtma sistemleri ile bina yapımlarında teknolojik gelişmelere yol açtığı belirtilmiştir. Buradan; ısıtma ve inşaat alanlarında çalışan birçok meslek grubunun fizikten yararlandığına (I), fizik bilgilerinin teknolojiye dönüşmesiyle fizik ve teknolojinin iç içe olduğuna (II) ve fiziğin mühendislik gibi diğer bilim/uygulama alanlarının gelişimine katkı sağladığına (III) ulaşılabilir. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_051",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fizik bilimi ve bilgiye ulaşma yolları ile ilgili,\nI. F = m • a bağıntısı, matematiğin, fizik bilimindeki bilgilerin daha iyi anlaşılmasına yardımcı olmasına bir örnektir.\nII. Bilimsel bilgiye ulaşmada tesadüfe yer yoktur.\nIII. Fizik bilgisine ulaşmada değişik yöntem ve teknikler vardır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Fizik yasaları matematiksel bağıntılarla ifade edilir; F = m • a bağıntısı kuvvet, kütle ve ivme arasındaki ilişkiyi net biçimde göstererek konunun anlaşılmasını kolaylaştırır (I doğru). Bilimsel bilgiye ulaşmada deney, gözlem ve akıl yürütme temel olsa da bilim tarihinde tesadüfler sonucu yapılan önemli keşifler de vardır; bu yüzden tesadüfe hiç yer olmadığı söylenemez (II yanlış). Fizik bilgisine ulaşmak için deney, gözlem, akıl yürütme ve modelleme gibi farklı yöntem ve teknikler kullanılır (III doğru). Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_052",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Bilimsel bilgiye ulaşmak için;\nI. deney,\nII. gözlem,\nIII. akıl yürütme\neylemlerinden hangileri kullanılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Bilimsel bilgiye ulaşırken doğa olaylarını incelemek için gözlem yapılır, kontrollü koşullar oluşturarak sonuçları test etmek için deney yapılır ve elde edilen verilerden mantıksal sonuçlar çıkarmak için akıl yürütme kullanılır. Dolayısıyla bu üç eylemin tamamı bilimsel bilgiye ulaşmada kullanılabilir. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_053",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fiziğin alt alanları ile ilgili,\nI. Gelişen teknolojiye göre fiziğin alt alanlarının sayısında artış olabilir.\nII. Bir konu fiziğin birden fazla alt alanını ilgilendirebilir.\nIII. Bilgisayarlarda kullanılan silikon devrelerin işlem hızı katıhal fiziğinin uygulama alanına girer.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I, II ve III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I, II ve III",
+    "aciklama": "Bilim ve teknoloji geliştikçe yeni araştırma alanları ortaya çıktığı için fiziğin alt alanlarının sayısında artış olabilir (I doğru). Doğadaki bir olay birden fazla fizik prensibini içerebileceğinden aynı konu fiziğin birden fazla alt alanını ilgilendirebilir (II doğru). Bilgisayar işlemcilerindeki silikon gibi yarı iletken devreler, kristal yapıdaki katı maddelerin özelliklerini inceleyen katıhal fiziğinin uygulama alanına girer (III doğru). Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_054",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen,\nI. Kristal madde olan elmasın atom dizilişi\nII. Bardağa doldurulan çayın soğuması\nolayları, fiziğin hangi alt dalıyla ilgilidir? (I - II)",
+    "gorsel": null,
+    "siklar": [
+      "A) Katıhal fiziği - Termodinamik",
+      "B) Katıhal fiziği - Mekanik",
+      "C) Termodinamik - Termodinamik",
+      "D) Mekanik - Katıhal fiziği",
+      "E) Mekanik - Termodinamik"
+    ],
+    "cevap": "A) Katıhal fiziği - Termodinamik",
+    "aciklama": "Katıhal fiziği, kristal yapıdaki katı maddelerin atom dizilişlerini ve elektriksel, manyetik, optik özelliklerini inceler; bu nedenle elmasın atom dizilişi (I) katıhal fiziği ile ilgilidir. Termodinamik ise ısı enerjisi, sıcaklık değişimi ve ısı alışverişi olaylarını inceler; bu nedenle sıcak çayın soğuması (II) termodinamik ile ilgilidir. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_055",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen,\nI. Gezegenlerin hareketi\nII. Ses oluşumu\nIII. Trenin 250 km/sa hızla ilerlemesi\nolaylarından hangileri mekanik alt dalının inceleme alanı içerisindedir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) II ve III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Mekanik alt dalı; kuvvet, hareket, denge ve enerji konularını inceler. Gezegenlerin yörünge hareketi (I), ses dalgalarının titreşim ve mekanik dalga hareketi sonucu oluşması (II) ve trenin belirli bir hızla hareket etmesi (III) mekaniğin inceleme alanı içerisindedir. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_056",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen,\nI. Barajlarda kurulan santrallerden elektrik enerjisi elde edilmesi\nII. Elektronların çekirdek etrafında dönmesi\nIII. Ayranın ekşimesi\ndurumlarından hangileri fiziğin alt dallarından biri ile doğrudan ilgili değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "Barajlardaki hidroelektrik santrallerde suyun hareket enerjisinden elektrik üretilmesi mekanik ve elektromanyetizma alt dallarıyla, elektronların atom çekirdeği etrafında dönmesi ise atom fiziği ile doğrudan ilgilidir. Ayranın ekşimesi ise mikroorganizmaların gerçekleştirdiği biyokimyasal (fermantasyon) bir olay olduğundan doğrudan fiziğin alt dallarından biriyle ilgili değildir. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_057",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Aşağıda verilen,\nI. Kolonyanın buharlaşması\nII. Traktörün hareketi\nIII. Pusula ile yön tayini\nIV. Mıknatısın demiri çekmesi\nolaylarından hangi ikisi, fiziğin aynı alt dalı ile ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) III ve IV",
+      "C) I ve III",
+      "D) II ve III",
+      "E) II ve IV"
+    ],
+    "cevap": "B) III ve IV",
+    "aciklama": "Kolonyanın buharlaşması ısı alışverişiyle ilgili olduğundan termodinamik, traktörün hareketi mekanik alt dalıyla ilgilidir. Pusulanın iğnesinin Dünya'nın manyetik alanıyla yön göstermesi (III) ve mıknatısın demiri çekmesi (IV) ise manyetizma olayları olduğu için ikisi de elektromanyetizma alt dalı ile ilgilidir. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_058",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "• Mikroskop\n• Kapı zili\n• Röntgen cihazı\n• Büyüteç\n• MR cihazı\nYukarıda verilenlerden kaç tanesinin çalışma prensibi, optik alt dalı ile doğrudan ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "Optik alt dalı ışığın yapısını, kırılmasını, yansımasını ve mercek-ayna gibi sistemleri inceler. Verilen araçlardan mikroskop ve büyüteç doğrudan merceklerle ışığı kırarak görüntü büyüttüğü için optik alt dalı ile ilgilidir (2 adet). Kapı zili ve MR cihazı elektromanyetizma, röntgen cihazı ise X-ışınları (yüksek enerjili elektromanyetik dalga / atom-nükleer etkileşim) prensibiyle çalışır. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_059",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fizik bilimi ile ilgili,\nI. Gözlem ve deneylere dayanır.\nII. Yüksek enerji ve plazma fiziği, fiziğin alt alanlarındandır.\nIII. Elektronların atom çekirdeği etrafındaki hareketlerini inceler.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Fizik doğa olaylarını gözlem ve kontrollü deneylerle inceleyen bir bilim dalıdır (I doğru). Yüksek enerji ve plazma fiziği fiziğin sekiz temel alt alanından biridir (II doğru). Fizik, atom fiziği alt alanı kapsamında elektronların atom çekirdeği etrafındaki hareketlerini ve enerji düzeylerini inceler (III doğru). Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_060",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Yeryüzünde belirli yüksekliklere çıkıldıkça hava basıncının azalması olayı fiziğin hangi alt dalıyla ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Mekanik",
+      "B) Katıhal fiziği",
+      "C) Nükleer fizik",
+      "D) Yüksek enerji ve plazma fiziği",
+      "E) Optik"
+    ],
+    "cevap": "A) Mekanik",
+    "aciklama": "Yükseklere çıkıldıkça atmosferdeki hava yoğunluğunun ve üzerindeki hava sütunu ağırlığının azalmasına bağlı olarak açık hava basıncının düşmesi, akışkanların dengesi (basınç) ve yer çekimi kuvveti ile ilgilidir. Kuvvet, basınç ve denge konuları mekanik alt dalının inceleme alanına girer. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_061",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Aşağıda günlük yaşamda kullanılan bazı aletler verilmiştir.\nI. Kapı zili\nII. Fiber optik kablolar\nIII. Kol saatlerinin çalışmasını sağlayan dişli çarklar\nBuna göre, verilenlerden hangileri fiziğin alt dalları ile ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Kapı zilinin çalışması elektromıknatıs içerdiğinden elektromanyetizma, fiber optik kablolar ışığın tam yansıması ilkesiyle çalıştığından optik, kol saatlerindeki dişli çarklar kuvvet ve dönme hareketi ilettiğinden mekanik alt dalı ile ilgilidir. Üçü de fiziğin alt dalları kapsamındadır. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_062",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fiziğin alt dalları ve inceledikleri bazı konular aşağıdaki gibi karşılıklı eşleştirilmiştir.\n1. Atom fiziği - Laser ışığı\n2. Mekanik - Çıkrık\n3. Optik - Projeksiyon aleti\n4. Nükleer fizik - Elektronun hareketleri\n5. Katıhal fiziği - Güneş pilleri\nBuna göre, bu eşleşmelerden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "Nükleer fizik atomun çekirdeğini, çekirdek tepkimelerini (fisyon, füzyon) ve radyoaktiviteyi inceler; çekirdek etrafındaki elektronların hareketlerini inceleyen alt dal ise atom fiziğidir. Bu nedenle 4 numaralı eşleşme yanlıştır. Diğer eşleşmelerde lazer ışığı atom fiziği, çıkrık mekanik, projeksiyon aleti optik ve güneş pilleri (yarı iletkenler) katıhal fiziği ile doğru eşleştirilmiştir. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_063",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Bir sınıftaki bir öğrenci, ders esnasında söz alarak şu cümleleri söylemiştir:\nI. Dün akşam Ay'ın tutulduğunu gördüm.\nII. Ay tutulması gerçekleştiğine göre, Güneş ile Ay arasına Dünya girmiştir.\nIII. Bir süre sonra Ay tekrar dolunay şeklinde görünmeye başladı.\nIV. Demek ki, uzaydaki Dünya, Güneş ve Ay gibi cisimler hareket etmektedir.\nBuna göre, bu öğrenci hangi cümlelerinde çıkarım yapmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve IV",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve IV",
+      "E) III ve IV"
+    ],
+    "cevap": "D) II ve IV",
+    "aciklama": "Gözlem, duyu organlarıyla doğrudan algılanan olayların aktarılmasıdır; I ve III numaralı cümleler öğrencinin doğrudan gördüklerini aktardığı gözlem cümleleridir. Çıkarım ise gözlemlerden yola çıkarak mantıksal bir sonuca ulaşmaktır; öğrenci II ve IV numaralı cümlelerde gördüğü Ay tutulmasından yola çıkarak Dünya'nın konumu ve gök cisimlerinin hareketi hakkında sonuç çıkarmıştır. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_01_345_064",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "1. Fizik Bilimine Giriş",
+    "seviye": "Kolay",
+    "soru": "Fizik bilimi ve fizik bilgisine ulaşma yöntemleri ile ilgili,\nI. Bilgiye ulaşmak için tarih boyunca süre gelen bilimsel gelişmeler göz önüne alınmalıdır.\nII. Fizik bilimi uygulamalı bir bilim dalıdır.\nIII. Bilgiye ulaşmak için gerektiğinde diğer disiplinler ile bağlantı kurulur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Bilimsel bilgi birikimli olarak ilerlediği için tarih boyunca yapılan çalışmalar göz önüne alınır (I doğru). Fizik, doğadaki yasaları deney ve teknolojiye uygulayan uygulamalı bir bilim dalıdır (II doğru). Fizik, bilgiye ulaşırken matematik, kimya, biyoloji gibi diğer bilim dallarıyla da bağlantı kurar (III doğru). Doğru cevap E seçeneğidir."
   }
 ]

@@ -191,6 +191,7 @@ def init_db():
     cursor.execute("INSERT OR IGNORE INTO subjects (id, name, slug, icon, description) VALUES (2, 'Biyoloji', 'biyoloji', '🧬', 'YKS TYT & AYT Biyoloji Soru Bahçesi')")
     cursor.execute("INSERT OR IGNORE INTO subjects (id, name, slug, icon, description) VALUES (3, 'Kimya', 'kimya', '⚗️', 'YKS TYT Kimya Soru Bankası (Orbital & Aydın)')")
     cursor.execute("INSERT OR IGNORE INTO subjects (id, name, slug, icon, description) VALUES (4, 'Fizik', 'fizik', '⚡', 'YKS TYT Fizik Soru Bankası')")
+    cursor.execute("INSERT OR IGNORE INTO subjects (id, name, slug, icon, description) VALUES (5, 'Paragraf (TYT Türkçe)', 'paragraf', '📖', 'TYT Paragraf & Anlam Bilgisi (Kronometre & Paraf IQ)')")
 
     # Seed Default Love Notes
     initial_notes = [
@@ -214,7 +215,8 @@ def sync_json_questions():
         "matematik": 1,
         "biyoloji": 2,
         "kimya": 3,
-        "fizik": 4
+        "fizik": 4,
+        "paragraf": 5
     }
 
     # Önce yerel diskteki JSON dosyalarını belleğe yükle (çok hızlı)
@@ -576,6 +578,7 @@ class AppHandler(BaseHTTPRequestHandler):
             "matematik_ozetler.json",
             "kimya_ozetler.json",
             "fizik_ozetler.json",
+            "paragraf_ozetler.json",
         ]:
             fpath = os.path.join(DATA_DIR, "summaries", fname)
             if os.path.exists(fpath):
@@ -820,6 +823,55 @@ class AppHandler(BaseHTTPRequestHandler):
                     JOIN topics t ON q.topic_id = t.id
                     JOIN subjects s ON q.subject_id = s.id
                     WHERE q.subject_id = 1 AND q.difficulty != 'Temel' AND q.id NOT IN ({placeholders})
+                    ORDER BY
+                        CASE WHEN q.id NOT IN (SELECT DISTINCT question_id FROM attempts WHERE COALESCE(profile, 'gulse') = ?) THEN 0 ELSE 1 END,
+                        RANDOM()
+                    LIMIT ?
+                """
+                fill_args = (*picked_ids, profile, rem) if picked_ids else (profile, rem)
+                cursor.execute(sql_fill, fill_args)
+                for row in cursor.fetchall():
+                    q_pool.append(dict(row))
+                    picked_ids.add(row["id"])
+        elif mode == "tyt_paragraf_deneme":
+            exam_mode = True
+            time_limit_seconds = 900 # 15 dakika
+            # 15 Soruluk Günlük Paragraf Rutini: 6 konuya dengeli dağılım
+            cursor.execute("SELECT id FROM topics WHERE subject_id = 5 ORDER BY id ASC")
+            para_topic_ids = [r["id"] for r in cursor.fetchall()]
+            picked_ids = set()
+            # İlk turda her konudan 2'şer soru (12), kalan 3 soru rastgele konulardan
+            for round_idx in range(2):
+                for tid in para_topic_ids:
+                    if len(q_pool) >= 15:
+                        break
+                    placeholders = ",".join(["?"] * len(picked_ids)) if picked_ids else "''"
+                    sql_p = f"""
+                        SELECT q.*, t.name as topic_name, s.name as subject_name
+                        FROM questions q
+                        JOIN topics t ON q.topic_id = t.id
+                        JOIN subjects s ON q.subject_id = s.id
+                        WHERE q.topic_id = ? AND q.subject_id = 5 AND q.id NOT IN ({placeholders})
+                        ORDER BY
+                            CASE WHEN q.id NOT IN (SELECT DISTINCT question_id FROM attempts WHERE COALESCE(profile, 'gulse') = ?) THEN 0 ELSE 1 END,
+                            RANDOM()
+                        LIMIT 1
+                    """
+                    args_p = (tid, *picked_ids, profile) if picked_ids else (tid, profile)
+                    cursor.execute(sql_p, args_p)
+                    row = cursor.fetchone()
+                    if row and row["id"] not in picked_ids:
+                        q_pool.append(dict(row))
+                        picked_ids.add(row["id"])
+            if len(q_pool) < 15:
+                rem = 15 - len(q_pool)
+                placeholders = ",".join(["?"] * len(picked_ids)) if picked_ids else "''"
+                sql_fill = f"""
+                    SELECT q.*, t.name as topic_name, s.name as subject_name
+                    FROM questions q
+                    JOIN topics t ON q.topic_id = t.id
+                    JOIN subjects s ON q.subject_id = s.id
+                    WHERE q.subject_id = 5 AND q.id NOT IN ({placeholders})
                     ORDER BY
                         CASE WHEN q.id NOT IN (SELECT DISTINCT question_id FROM attempts WHERE COALESCE(profile, 'gulse') = ?) THEN 0 ELSE 1 END,
                         RANDOM()
@@ -1126,6 +1178,13 @@ class AppHandler(BaseHTTPRequestHandler):
                 custom_feedback = f"Çok güzel ilerleme aşkım! {net_score:.2f} net yaptın. Yanlışlarını ve boşlarını inceleyelim, her hafta +2 net koyacağız! 🚀❤️"
             else:
                 custom_feedback = f"Moral bozmak yok sevgilim ({net_score:.2f} net). Temel Matematik (♾️) moduyla pratik yapıp tekrar denersek farkı göreceksin! 🌱💪"
+        elif mode == "tyt_paragraf_deneme":
+            if net_score >= 12:
+                custom_feedback = f"EFSANE OKUMA HIZI AŞKIM! {net_score:.2f} Paragraf neti ile TYT Türkçeyi domine ediyorsun! 200k değil çok daha yukarısı geliyor! 📖🏆"
+            elif net_score >= 8:
+                custom_feedback = f"Çok güzel bir rutin bitanem! {net_score:.2f} net yaptın. Yanlış yaptığın soru tiplerinin taktiğine bak, her gün hızlanacaksın! 🌟🌸"
+            else:
+                custom_feedback = f"Harika başlangıç sevgilim ({net_score:.2f} net). Önce soru kökünü okuma ve eleme taktiğini uygula; her gün 15 paragrafla netin roket gibi artacak! 💪❤️"
         
         self.json_response({
             "success": True,
@@ -1443,7 +1502,7 @@ class AppHandler(BaseHTTPRequestHandler):
 
         cursor.execute('''
             SELECT COUNT(*) as cnt FROM quizzes
-            WHERE mode IN ('tyt_mini_deneme', 'tyt_fen_deneme', 'tyt_mat_deneme')
+            WHERE mode IN ('tyt_mini_deneme', 'tyt_fen_deneme', 'tyt_mat_deneme', 'tyt_paragraf_deneme')
               AND DATE(started_at) = ?
               AND COALESCE(profile, 'gulse') = ?
         ''', (today_str, profile))

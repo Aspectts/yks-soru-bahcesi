@@ -168,5 +168,1586 @@
     ],
     "cevap": "I ve II",
     "aciklama": "I. öncül: Bir kuvvetin yaptığı iş W = F × x formülüyle hesaplanır. Mehmet sandığa kuvvet yönünde 3 m yer değiştirme boyunca 200 N sabit kuvvet uyguladığı için Mehmet'in kuvvetinin yaptığı iş W = 200 N × 3 m = 600 J olur. Zeminde sürtünme olup olmaması Mehmet'in uyguladığı kuvvetin yaptığı işi değiştirmez; bu nedenle I kesinlikle doğrudur.\nII. öncül: Newton'un Etki-Tepki Yasası'na göre bir cisim başka bir cisme kuvvet uyguladığında, ikinci cisim de birinci cisme aynı büyüklükte ve zıt yönde bir tepki kuvveti uygular. Mehmet sandığa 200 N kuvvet uyguladığına göre sandık da Mehmet'e 200 N büyüklüğünde kuvvet uygular; II kesinlikle doğrudur.\nIII. öncül: Cismin kinetik enerjisindeki değişim, cisme etki eden net kuvvetin yaptığı işe eşittir. Ancak zeminin sürtünmeli olup olmadığı bilinmediğinden sürtünme kuvvetinin negatif iş yapıp yapmadığı belirsizdir. Sürtünme varsa kinetik enerji artışı 600 J'den az olur; III kesin değildir.\nBuna göre doğru cevap I ve II (C şıkkı) olur."
+  },
+  {
+    "id": "fiz_04_bs_vis_001",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "X, Y cisimleri şekildeki gibi dengede olup iplerdeki gerilmeler sırasıyla 3T, 2T ve yerden yükseklikleri 2h, h'dir.\nBuna göre, X, Y cisimlerinin potansiyel enerjileri oranı E_X / E_Y kaçtır?",
+    "gorsel": "img/fiz_bs_p129_q3.jpg",
+    "siklar": [
+      "A) 1/3",
+      "B) 2/3",
+      "C) 3/4",
+      "D) 2",
+      "E) 3"
+    ],
+    "cevap": "E) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Cisimler iplerle dengede olduğu için her bir cismin ağırlığı bağlı olduğu ipteki gerilme kuvvetine eşittir: G_X = 3T ve G_Y = 2T. Çekim potansiyel enerjisi E_p = G · h formülüyle bulunur. Şekilde X'in yerden yüksekliği h + h = 2h, Y'nin yerden yüksekliği h'dir. Buna göre E_X = 3T · 2h = 6Th ve E_Y = 2T · h = 2Th olur. Oran: E_X / E_Y = 6Th / 2Th = 3 bulunur. Doğru cevap E) 3."
+  },
+  {
+    "id": "fiz_04_bs_vis_002",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Sürtünmesiz ortamda yerden V hızıyla atılan cisim şekildeki yörüngeyi izliyor.\nBuna göre, cismin K, L, M noktalarındaki kinetik enerjileri E_K, E_L ve E_M arasındaki ilişki nedir?",
+    "gorsel": "img/fiz_bs_p129_q4.jpg",
+    "siklar": [
+      "A) E_K > E_L > E_M",
+      "B) E_L > E_K > E_M",
+      "C) E_L > E_M > E_K",
+      "D) E_M > E_K > E_L",
+      "E) E_M > E_L > E_K"
+    ],
+    "cevap": "D) E_M > E_K > E_L",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Ortam sürtünmesiz olduğu için cismin mekanik enerjisi (E_mek = E_kinetik + E_potansiyel) yörünge boyunca korunur (sabit kalır). Bu nedenle yerden yüksekliği daha az olan noktada potansiyel enerji küçük, kinetik enerji ise büyüktür. Şekle bakıldığında noktaların yerden yükseklikleri arasındaki ilişki h_L > h_K > h_M şeklindedir. Yükseklik arttıkça kinetik enerji azalacağından kinetik enerjiler arasındaki ilişki E_M > E_K > E_L olur. Doğru cevap D) E_M > E_K > E_L."
+  },
+  {
+    "id": "fiz_04_bs_vis_003",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Bir sporcu bungee jumping yapmak için yerden h yüksekliğinde bir platforma çıkıyor ve şekildeki gibi atlıyor.\nHava sürtünmesi ihmal edildiğine göre, yere doğru inerken sporcunun,\nI. Çekim potansiyel enerjisi artar.\nII. Çekim potansiyel enerjisi azalır.\nIII. Kinetik enerjisi artar.\nIV. Kinetik enerjisi azalır.\nyargılarından hangileri gerçekleşir?",
+    "gorsel": "img/fiz_bs_p130_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve III",
+      "C) I ve IV",
+      "D) II ve III",
+      "E) II ve IV"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Sporcu h yüksekliğinden aşağı doğru inerken yerden yüksekliği azalır; çekim potansiyel enerjisi E_p = m · g · h olduğundan yüksekliğin azalmasıyla çekim potansiyel enerjisi azalır (II doğru, I yanlış). Hava sürtünmesi ihmal edildiği için mekanik enerji korunur ve azalan potansiyel enerji kinetik enerjiye dönüşür; yani sporcu hızlanır ve kinetik enerjisi artar (III doğru, IV yanlış). Doğru cevap D) II ve III."
+  },
+  {
+    "id": "fiz_04_bs_vis_004",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Şekildeki sürtünmesiz eğik düzlemin K noktasında durmakta olan cisim üzerine F₁, F₂ ve F₃ kuvvetleri etki etmektedir. Cisim bir süre sonra L noktasından geçtiğine göre G, F₁, F₂ ve F₃ kuvvetlerinden hangileri fiziksel anlamda iş yapar?",
+    "gorsel": "img/fiz_bs_p131_q1.jpg",
+    "siklar": [
+      "A) Yalnız F₁",
+      "B) F₁ ve F₂",
+      "C) F₁ ve G",
+      "D) F₁, F₂ ve G",
+      "E) F₁, F₂ ve F₃"
+    ],
+    "cevap": "D) F₁, F₂ ve G",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nFiziksel anlamda bir kuvvetin iş yapabilmesi için cismin yer değiştirme doğrultusunda (veya bu doğrultuda bileşeni olacak şekilde) uygulanması gerekir. Hareket doğrultusuna dik olan kuvvetler iş yapmaz.\n1. Cisim K noktasından L noktasına eğik düzlem boyunca yukarı yönde yer değiştirmektedir.\n2. F₁ kuvveti hareket doğrultusuyla aynı yöndedir, dolayısıyla iş yapar.\n3. F₂ kuvveti yatay doğrultudadır; eğik düzlem doğrultusunda bir bileşeni vardır (harekete dik değildir), dolayısıyla iş yapar.\n4. G (ağırlık) düşey aşağı yöndedir; eğik düzlem doğrultusunda bir bileşeni vardır (harekete dik değildir), dolayısıyla negatif de olsa fiziksel anlamda iş yapar.\n5. F₃ kuvveti eğik düzleme, yani hareket doğrultusuna tam diktir. Bu nedenle fiziksel anlamda iş yapmaz.\nSonuç olarak F₁, F₂ ve G kuvvetleri iş yapar. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_005",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Sürtünmelerin ihmal edildiği şekildeki kaydırakta 30 kg kütleli Altuğ kendini kaydırağın en üst noktasından serbest bırakıyor.\nBuna göre, Altuğ ile ilgili,\nI. Y noktasındaki potansiyel enerjisi X noktasındaki potansiyel enerjisinden büyüktür.\nII. X noktasındaki kinetik enerjisi Y noktasındaki kinetik enerjisinden büyüktür.\nIII. Y noktasındaki mekanik enerjisi X noktasındaki mekanik enerjisine eşittir.\nifadelerinden hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p131_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nSürtünmelerin ihmal edildiği ortamlarda mekanik enerji (potansiyel enerji + kinetik enerji) daima korunur.\n1. Y noktası kaydırağın en üst noktası, X noktası ise en alt noktasıdır. Y daha yüksekte olduğu için Altuğ'un Y noktasındaki yer çekimi potansiyel enerjisi (E_p = m · g · h), X noktasındakinden büyüktür. (I. ifade doğrudur.)\n2. Altuğ serbest bırakıldığı Y noktasında hızı sıfırdır (kinetik enerjisi sıfırdır). Aşağı kaydıkça potansiyel enerji kinetik enerjiye dönüşür ve X noktasında hızı artar. Bu nedenle X noktasındaki kinetik enerjisi Y noktasındakinden büyüktür. (II. ifade doğrudur.)\n3. Sürtünmeler ihmal edildiğinden mekanik enerji kaybı olmaz; Y ve X noktalarındaki mekanik enerjiler birbirine eşittir. (III. ifade doğrudur.)\nDoğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_006",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Şekildeki bisikletin dinamosu lambayı yakmak için kullanılmaktadır.\nBuna göre bisikletin lambasının yanması sırasında gerçekleşen enerji dönüşümleri için aşağıdakilerden hangisi doğrudur?",
+    "gorsel": "img/fiz_bs_p131_q3.jpg",
+    "siklar": [
+      "A) Hareket - Elektrik - Işık",
+      "B) Hareket - Isı - Işık",
+      "C) Isı - Elektrik - Işık",
+      "D) Elektrik - Isı - Işık",
+      "E) Isı - Hareket - Işık"
+    ],
+    "cevap": "A) Hareket - Elektrik - Işık",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nBisiklet dinamosunun çalışma prensibini adım adım inceleyelim:\n1. Bisikletçi pedalları çevirdiğinde bisiklet tekerleği döner ve bir hareket (kinetik) enerjisi oluşur.\n2. Tekerleğe temas eden dinamo, tekerleğin dönme hareketini kullanarak bu hareket enerjisini elektrik enerjisine dönüştürür.\n3. Üretilen elektrik enerjisi kablolarla ön lambaya iletilir ve lamba ışık enerjisi yayar.\nDolayısıyla gerçekleşen enerji dönüşümü sırasıyla Hareket - Elektrik - Işık şeklindedir. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_007",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Birim zamanda eşit miktarda yakıt harcayan bir otomobile ait hız - zaman grafiği şekildeki gibidir.\nHava sürtünmesi ihmal edildiğine göre; A, B, C aralıklarından hangisinde otomobil ile zemin arasındaki sürtünme kuvvetinin yaptığı iş, motorun yaptığı işten büyüktür?",
+    "gorsel": "img/fiz_bs_p131_q4.jpg",
+    "siklar": [
+      "A) Yalnız A",
+      "B) Yalnız B",
+      "C) Yalnız C",
+      "D) A ve B",
+      "E) A ve C"
+    ],
+    "cevap": "C) Yalnız C",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nİş - Enerji Teoremi'ne göre bir cismin üzerine yapılan net iş, o cismin kinetik enerjisindeki değişime (ΔE_k) eşittir. Otomobile etki eden motor kuvveti pozitif iş, zemin sürtünme kuvveti ise harekete zıt yönde olduğu için negatif iş yapar.\n1. A aralığında otomobilin hızı artmaktadır. Kinetik enerji arttığı için motorun yaptığı iş, sürtünme kuvvetinin yaptığı işten büyüktür.\n2. B aralığında otomobilin hızı sabittir. Kinetik enerji değişmediği (net iş sıfır olduğu) için motorun yaptığı iş, sürtünme kuvvetinin yaptığı işe büyüklükçe eşittir.\n3. C aralığında otomobilin hızı azalmaktadır. Kinetik enerji azaldığı için net iş negatiftir; yani sürtünme kuvvetinin yaptığı iş, motorun yaptığı işten büyüktür.\nDoğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_008",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Sürtünmesi önemsiz yatay düzlemde t = 0 anında durgun olan cisme etkiyen net kuvvetin zamana bağlı değişim grafiği şekildeki gibidir.\nBuna göre, cismin kinetik enerjisi I, II ve III aralıklarında nasıl değişir?",
+    "gorsel": "img/fiz_bs_p132_q5.jpg",
+    "siklar": [
+      "A) I: Artar, II: Artar, III: Artar",
+      "B) I: Artar, II: Azalır, III: Azalır",
+      "C) I: Artar, II: Değişmez, III: Azalır",
+      "D) I: Artar, II: Artar, III: Azalır",
+      "E) I: Değişmez, II: Değişmez, III: Artar"
+    ],
+    "cevap": "C) I: Artar, II: Değişmez, III: Azalır",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nBaşlangıçta (t = 0) durgun olan bir cisme etkiyen net kuvvetin zamana bağlı grafiğini her aralık için inceleyelim:\n1. I. aralık (0 - t): Cisme +F büyüklüğünde sabit net kuvvet etki etmektedir. Durgun cisim kuvvet yönünde hızlanır, dolayısıyla kinetik enerjisi artar.\n2. II. aralık (t - 2t): Net kuvvet sıfırdır ve ortam sürtünmesizdir. Cisim kazandığı sabit hızla hareketine devam eder, yani kinetik enerjisi değişmez.\n3. III. aralık (2t - 3t): Cisme harekete zıt yönde -F kuvveti etki etmektedir. I. aralıktaki itme (+F · t) kadar III. aralıkta zıt yönde (-F · t) itme uygulanır. Bu nedenle cisim bu aralık boyunca yavaşlayarak 3t anında durur; yani kinetik enerjisi azalır.\nBuna göre I: Artar, II: Değişmez, III: Azalır olur. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_009",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Kütlesi 50g olan bir tenis topu (T), 400g olan bir futbol topu (F) ve 600g olan bir basket topu (B) aşağıdaki gibi sırasıyla yerden 2m, 1m ve 50 cm'lik yüksekliklerde tutuluyor.\nBuna göre, topların yere göre potansiyel enerjilerinin sıralaması hangi seçenekte doğru olarak verilmiştir?",
+    "gorsel": "img/fiz_bs_p132_q6.jpg",
+    "siklar": [
+      "A) B > F > T",
+      "B) B > T > F",
+      "C) F > B > T",
+      "D) F > T > B",
+      "E) T > B = F"
+    ],
+    "cevap": "C) F > B > T",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nYere göre yer çekimi potansiyel enerjisi E_p = m · g · h formülüyle bulunur. Karşılaştırma yaparken kütleleri kilograma (kg) veya gram olarak tutup yükseklikleri metreye (m) çevirerek aynı birimde işlem yapalım (1 kg = 1000 g, 1 m = 100 cm):\n1. Tenis topu (T): m = 50 g = 0,05 kg ve h = 2 m\n   E_pT = 0,05 · g · 2 = 0,10 g\n2. Futbol topu (F): m = 400 g = 0,4 kg ve h = 1 m\n   E_pF = 0,4 · g · 1 = 0,40 g\n3. Basket topu (B): m = 600 g = 0,6 kg ve h = 50 cm = 0,5 m\n   E_pB = 0,6 · g · 0,5 = 0,30 g\nDeğerleri sıraladığımızda 0,40 g > 0,30 g > 0,10 g yani F > B > T elde edilir. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_010",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Sürtünmesi önemsiz ortamda şekillerdeki konumlardan serbest bırakılan cisimler yere eşit kinetik enerjilerle çarpıyorlar.\nBuna göre, K, L, M cisimlerinin ağırlıkları G_K, G_L ve G_M arasındaki ilişki nedir?",
+    "gorsel": "img/fiz_bs_p132_q7.jpg",
+    "siklar": [
+      "A) G_K > G_L > G_M",
+      "B) G_K = G_L = G_M",
+      "C) G_K > G_M > G_L",
+      "D) G_M > G_K > G_L",
+      "E) G_M > G_L > G_K"
+    ],
+    "cevap": "E) G_M > G_L > G_K",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nSürtünmesiz ortamda mekanik enerji korunur. Serbest bırakılan cisimlerin başlangıçta hızları olmadığı için tüm başlangıç enerjileri yer çekimi potansiyel enerjisidir (E_p = m · g · h = G · h). Yere çarptıklarında ise bu potansiyel enerjinin tamamı kinetik enerjiye dönüşür:\nE_k = G · h\n1. Cisimler yere eşit kinetik enerjilerle çarptığına göre başlangıçtaki potansiyel enerjileri de eşit olmalıdır:\n   G_K · h_K = G_L · h_L = G_M · h_M\n2. Şekle baktığımızda cisimlerin yerden yükseklikleri h_K > h_L > h_M şeklindedir.\n3. Çarpımların eşit olabilmesi için yüksekliği küçük olanın ağırlığı büyük olmalıdır.\nBu nedenle ağırlıklar arasındaki ilişki G_M > G_L > G_K olur. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_011",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Tatile giden Efe denizde yüzerken aynı zamanda zıpkın ile balık avlamak istemektedir. Suya dalan Efe yakındaki bir balığı zıpkınla avlamıştır.\nBu olayda,\nI. Efe zıpkındaki esneklik potansiyel enerjisinden yararlanmıştır.\nII. Zıpkında esneklik potansiyel enerjisi kinetik enerjiye dönmüştür.\nIII. Mekanik enerji korunmuştur.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p132_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nZıpkınla balık avlama olayındaki enerji dönüşümlerini inceleyelim:\n1. Zıpkının lastiği gerildiğinde lastikte esneklik potansiyel enerjisi depolanır ve Efe oku fırlatmak için bu enerjiden yararlanır. (I. yargı doğrudur.)\n2. Tetik çekildiğinde gerilmiş lastikteki esneklik potansiyel enerjisi zıpkın okuna aktarılır ve okun hızlanmasını sağlayarak kinetik enerjiye dönüşür. (II. yargı doğrudur.)\n3. Bu olay suyun içinde gerçekleşmektedir. Suyun oka uyguladığı direnç (sürtünme) kuvveti nedeniyle mekanik enerjinin bir kısmı ısı enerjisine dönüşür. Sürtünmeli bir ortam olduğu için mekanik enerji korunmamıştır. (III. yargı yanlıştır.)\nDoğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_012",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Ağırlığı W olan bir çocuk, yerden h yüksekliğindeki kaydırağa çıkıyor ve L uzunluğu kadar şekildeki gibi kayarak zemine varıyor.\nBuna göre,\nI. L uzunluğu\nII. h uzunluğu\nIII. W ağırlığı\nniceliklerinden hangileri yer çekim kuvvetinin çocuk üzerinde yaptığı işi etkilemez?",
+    "gorsel": "img/fiz_bs_p133_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nYer çekimi kuvvetinin yaptığı iş, yalnızca cismin ağırlığına (W = m · g) ve düşey doğrultudaki yükseklik değişimine (h) bağlıdır: W_yerçekimi = W · h.\nÇocuğun izlediği kaydırak yolunun eğimi ya da uzunluğu (L), yer çekiminin yaptığı işi değiştirmez (yer çekimi kuvveti düşey doğrultudadır, bu yüzden sadece düşey yer değiştirme h önemlidir).\nDolayısıyla I (L uzunluğu) etkilemez; II (h uzunluğu) ve III (W ağırlığı) etkiler. Cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_013",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Bir markette çalışan Tuna markete gelen ürünleri depoya taşımak için şekildeki gibi eğik düzlem düzeneği kurarak zeminden yüksekte bulunan depo girişine ürünleri iterek sabit süratle taşımaya çalışıyor.\nBunu gören Sezer, Tuna'ya bir seferde ittiği kasa sayısını azaltırsa tüm kasaları daha uzun sürede ama zorlanmadan depoya taşıyabileceğini söylüyor.\nSezer'in önerisine uyarak bir seferde daha az sayıda kasayı iterek aynı sabit süratle depoya taşıyan Tuna için,\nI. Tüm kasaları depoya taşımak için daha fazla iş yapmıştır.\nII. Tüm kasaları depoya taşımak için harcadığı güç azalmıştır.\nIII. Kasaların her birine eşit potansiyel enerji kazandırmıştır.\nifadelerinden hangileri kesinlikle doğrudur?",
+    "gorsel": "img/fiz_bs_p133_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. I. ifade: Tüm kasalar aynı yüksekliğe çıkarıldığı için kasalara kazandırılan toplam enerji aynıdır (sürtünme olsa bile tüm kasaların toplam normal kuvveti ve rampa uzunluğu değişmediğinden kasalar üzerinde yapılan toplam iş artmaz). Bu nedenle daha fazla iş yapmıştır ifadesi kesin doğru değildir.\n2. II. ifade: Güç, birim zamanda yapılan iştir: P = W / t. Tüm kasalar daha uzun sürede (t artmış) taşındığı için ve yapılan iş artmadığı için harcadığı ortalama güç kesinlikle azalmıştır (ayrıca her seferde ittiği kuvvet azalıp sürat aynı kaldığından P = F · V de azalır). Doğrudur.\n3. III. ifade: Soruda kasaların özdeş (eşit kütleli) olduğu belirtilmemiştir. Farklı kütleli kasaların kazanacağı potansiyel enerjiler (m · g · h) birbirinden farklı olabilir. Kesin değildir.\nBuna göre yalnız II kesinlikle doğrudur. Cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_014",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Sürtünmesiz yatay yolda K noktasında durmakta olan cisim sabit F kuvvetiyle harekete geçiyor. Cisim t anında L'den 3t anında M'den geçtiğinde K - L arasında yapılan iş w₁, L - M arasında yapılan iş w₂ oluyor.\nBuna göre w₁ / w₂ oranı kaçtır?",
+    "gorsel": "img/fiz_bs_p133_q4.jpg",
+    "siklar": [
+      "A) 1/2",
+      "B) 1/8",
+      "C) 1/6",
+      "D) 1/4",
+      "E) 1/10"
+    ],
+    "cevap": "B) 1/8",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nSürtünmesiz yolda durmakta olan (V = 0) cisme sabit F kuvveti etki ettiğinde cisim sabit a ivmesiyle hızlanır.\nİlk hızı sıfır olan düzgün hızlanan harekette t sürede alınan yol x = ½ · a · t² ise:\n- 0 ile t anları arasında (K - L arası) alınan yol: |KL| = ½ · a · t² = x\n- 0 ile 3t anları arasında (K - M arası) alınan toplam yol: |KM| = ½ · a · (3t)² = 9 · (½ · a · t²) = 9x\nBuradan L - M arası yol: |LM| = 9x - x = 8x bulunur.\nKuvvet sabit F olduğu için yapılan işler:\nw₁ = F · |KL| = F · x\nw₂ = F · |LM| = F · 8x\nOran: w₁ / w₂ = (F · x) / (F · 8x) = 1/8 olur. Cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_015",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "x kadar sıkıştırılmış yayın önüne m kütleli bir cisim yerleştirilip serbest bırakılıyor.\nCisim sürtünmeli KLM yönünü izleyerek en son M'de duruyor.\nSürtünmeden dolayı kaybedilen enerji aşağıdakilerden hangisine eşittir?",
+    "gorsel": "img/fiz_bs_p134_q5.jpg",
+    "siklar": [
+      "A) Cismin L'deki kinetik enerjisi kadardır.",
+      "B) Yayın K'deki potansiyel enerjisi kadardır.",
+      "C) Cismin M'deki potansiyel enerjisi kadardır.",
+      "D) Yayın K'deki potansiyel enerjisi ile cismin M'deki potansiyel enerjisinin toplamı kadardır.",
+      "E) Yayın K'deki potansiyel enerjisi ile cismin M'deki potansiyel enerjisinin arasındaki fark kadardır."
+    ],
+    "cevap": "E) Yayın K'deki potansiyel enerjisi ile cismin M'deki potansiyel enerjisinin arasındaki fark kadardır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nEnerjinin korunumu ilkesine göre başlangıçtaki toplam enerji, son durumdaki toplam enerji ile sürtünmeye harcanan (kaybedilen) enerjinin toplamına eşittir.\n- Başlangıçta K noktasında cisim durmaktadır (kinetik enerjisi yok, yer çekimi potansiyel enerjisi sıfır) ve yalnızca sıkıştırılmış yayın esneklik potansiyel enerjisi (E_yay) vardır.\n- En son M noktasında cisim durduğu için kinetik enerjisi sıfırdır; sadece h yüksekliğinden dolayı yer çekimi potansiyel enerjisi (E_pM) vardır.\nE_yay(K) = E_p(M) + E_sürtünme\nBuradan sürtünmeden dolayı kaybedilen enerji:\nE_sürtünme = E_yay(K) - E_p(M) olur.\nYani yayın K'deki potansiyel enerjisi ile cismin M'deki potansiyel enerjisinin arasındaki fark kadardır. Cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_016",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Şekildeki oyuncak araba düzeneği üzerinde bazı noktalar gösterilmiştir. K'den V₁ hızı ile fırlatılan araba L'den V₂ hızı ile geçmekte olup M'de durmaktadır.\nArabanın K'deki kinetik enerjisi E_K, L'deki kinetik enerjisi E_L, M'deki potansiyel enerjisi E_M'dir.\nTüm sürtünmeler ihmal edildiğine göre, aşağıdakilerden hangisi kesinlikle doğrudur?",
+    "gorsel": "img/fiz_bs_p134_q6.jpg",
+    "siklar": [
+      "A) E_K = E_L + E_M",
+      "B) E_K = E_L",
+      "C) E_K - E_L = E_M",
+      "D) E_M - E_L = E_K",
+      "E) E_K = E_M"
+    ],
+    "cevap": "E) E_K = E_M",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nTüm sürtünmeler ihmal edildiği için arabanın toplam mekanik enerjisi (kinetik + potansiyel) hareket boyunca korunur.\n- K noktasında (yer seviyesinde): Potansiyel enerji sıfırdır, toplam enerji sadece kinetik enerjidir: E_toplam(K) = E_K.\n- L noktasında: Araba hem yüksektedir (bilinmeyen bir E_pL potansiyel enerjisi vardır) hem de V₂ hızına sahiptir (E_L kinetik enerjisi vardır). Yani E_K = E_L + E_pL olur.\n- M noktasında (durduğunda, V₃ = 0): Kinetik enerji sıfırdır, toplam enerji sadece potansiyel enerjidir: E_toplam(M) = E_M.\nMekanik enerji korunduğu için K'deki toplam enerji M'deki toplam enerjiye eşit olmalıdır: E_K = E_M. Cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_017",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Yatay sürtünmeli doğrusal yolda yatay V hızı ile giden cisme F kuvveti x yolu boyunca etki edip W işini yapıyor.\nKuvvetin aynı işi daha kısa zamanda yapması için öğrenciler aralarında yorum yapıyorlar.\nDoğukan: F kuvveti arttırılmalı.\nAyşe: Başlangıçtaki V hızı daha büyük olabilir.\nİrem: Kütlesi daha küçük bir cisim seçilebilir.\nYusuf: Sürtünme katsayısı azaltılabilir.\nGöktuğ: Yolun uzunluğu azaltılabilir.\nHangi öğrencinin yaptığı yorum yanlıştır?",
+    "gorsel": "img/fiz_bs_p134_q7.jpg",
+    "siklar": [
+      "A) Doğukan",
+      "B) Ayşe",
+      "C) İrem",
+      "D) Yusuf",
+      "E) Göktuğ"
+    ],
+    "cevap": "E) Göktuğ",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nF kuvvetinin yaptığı iş W = F · x formülüyle hesaplanır. Soruda \"aynı işi (W) daha kısa zamanda yapması\" istenmektedir.\n- Doğukan (F arttırılmalı): F kuvveti artarsa aynı W işine daha küçük bir yolda (x' = W / F') ve daha büyük bir ivmeyle daha kısa sürede ulaşılır. Doğru olabilir.\n- Ayşe (Başlangıçtaki V hızı arttırılmalı): W = F · x değişmez; daha büyük ilk hızla x yolu daha kısa sürede alınır. Doğru.\n- İrem (Kütle küçültülmeli): W = F · x değişmez; a = (F - μ·m·g) / m = (F / m) - μ·g olduğundan kütle küçüldükçe ivme artar ve x yolu daha kısa sürede alınır. Doğru.\n- Yusuf (Sürtünme katsayısı azaltılmalı): W = F · x değişmez; sürtünme kuvveti azalınca net kuvvet ve ivme artar, x yolu daha kısa sürede alınır. Doğru.\n- Göktuğ (Yolun uzunluğu azaltılmalı): x azalırsa F kuvvetinin yaptığı iş W = F · x küçülür; yani aynı iş yapılmış olmaz! Bu yüzden Göktuğ'un yorumu yanlıştır. Cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_018",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "m kütleli bir cisme, yola paralel olarak F kuvveti K - M noktaları arasında şekildeki gibi uygulanıyor.\nCisim, hareketi süresince sabit süratle hareket ettiğine göre,\nI. KL arası sürtünmelidir.\nII. LM arası sürtünmesizdir.\nIII. Kuvvetin KL ve LM arasında yapmış olduğu işler eşittir.\nyargılarından hangileri kesinlikle doğrudur?\n(|KL| = |LM|)",
+    "gorsel": "img/fiz_bs_p134_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nCisim hareketi boyunca sabit süratle gittiğine göre hareket doğrultusundaki net kuvvet her bölgede sıfır olmalıdır.\n1. I. yargı (KL arası sürtünmelidir): Yatay KL yolunda cisme hareket yönünde F kuvveti etki etmektedir. Net kuvvetin sıfır olması için harekete zıt yönde f_KL = F büyüklüğünde bir sürtünme kuvveti olmalıdır. Kesinlikle doğrudur.\n2. II. yargı (LM arası sürtünmesizdir): Eğik LM yolunda aşağı yönde ağırlığın eğik düzleme paralel bileşeni (m · g · sinα) vardır. Net kuvvet sıfır ise F = m · g · sinα + f_LM olur. Eğer F = m · g · sinα ise f_LM = 0 (sürtünmesiz) olur; ancak F > m · g · sinα ise f_LM > 0 (sürtünmeli) de olabilir. Yani kesin değildir.\n3. III. yargı (Kuvvetin KL ve LM'de yaptığı işler eşittir): F kuvveti her iki bölümde de yola paralel ve aynı büyüklüktedir. Ayrıca |KL| = |LM| verilmiştir. W = F · x olduğu için W_KL = F · |KL| ve W_LM = F · |LM| değerleri kesinlikle eşittir.\nSonuç olarak I ve III kesinlikle doğrudur. Cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_019",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Eğik düzlem üzerinden bir cisim şekildeki gibi K noktasından serbest bırakılıyor. Cisim KL arasında hızı artarken, LM arasında hızı değişmiyor.\n\nBuna göre cismin,\nI. KL arası kinetik enerjisi artar.\nII. LM arası mekanik enerjisi değişmez.\nIII. LM arası potansiyel enerjisi azalır.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p135_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• Kinetik enerji Ek = ½ · m · v² olduğundan cismin hızı artarsa kinetik enerjisi artar, hızı sabit kalırsa kinetik enerjisi değişmez.\n• Yerçekimi potansiyel enerjisi Ep = m · g · h olduğundan cisim aşağı indikçe yüksekliği (h) ve dolayısıyla potansiyel enerjisi azalır.\n• Mekanik enerji ise toplam enerjidir: Em = Ek + Ep.\n\nI. KL arasında hızı arttığı için kinetik enerjisi artar. (Doğru)\nII. LM arasında cisim aşağı indikçe potansiyel enerjisi azalırken hızı değişmediği için kinetik enerjisi sabit kalır. Bu durumda toplam mekanik enerji (Ek + Ep) azalır (sürtünme nedeniyle ısıya dönüşür). (Yanlış)\nIII. LM arasında cisim eğik düzlemde aşağı doğru hareket ettiği için yüksekliği ve potansiyel enerjisi azalır. (Doğru)\n\nDoğru cevap: C) I ve III"
+  },
+  {
+    "id": "fiz_04_bs_vis_020",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Serbest konumdaki bir yaya şekilde verilen kuvvetlerden yalnız F₁ kuvveti uygulandığında depolanan enerji E₁, F₁ ve F₂ birlikte uygulandığında E₂, F₁, F₂ ve F₃ birlikte uygulandığında ise E₃ oluyor.\n\nBuna göre E₁, E₂ ve E₃ arasındaki ilişki aşağıdakilerden hangisinde doğru verilmiştir?\n(Kareler özdeştir.)",
+    "gorsel": "img/fiz_bs_p135_q2.jpg",
+    "siklar": [
+      "A) E₂ < E₁ = E₃",
+      "B) E₂ < E₁ < E₃",
+      "C) E₃ < E₁ < E₂",
+      "D) E₁ = E₃ < E₂",
+      "E) E₃ < E₂ < E₁"
+    ],
+    "cevap": "C) E₃ < E₁ < E₂",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• Bir yayda depolanan esneklik potansiyel enerjisi E = ½ · k · x² formülüyle bulunur. Hooke Yasası'na göre F = k · x olduğundan enerji uygulanan net kuvvetin karesiyle doğru orantılıdır (E ∝ F²).\n• Kareli düzlemde vektörlerin yön ve büyüklüklerini okuyalım (aşağı yön –, yukarı yön + olsun):\n  - F₁ = 2 birim aşağı (–2) → Net kuvvet büyüklüğü: 2 birim\n  - F₂ = 1 birim aşağı (–1) → F₁ + F₂ = –2 + (–1) = –3 → Net kuvvet büyüklüğü: 3 birim\n  - F₃ = 2 birim yukarı (+2) → F₁ + F₂ + F₃ = –2 – 1 + 2 = –1 → Net kuvvet büyüklüğü: 1 birim\n• Net kuvvet büyüklükleri arasındaki ilişki 1 < 2 < 3 olduğundan yayda depolanan enerjiler arasındaki ilişki E₃ < E₁ < E₂ olur.\n\nDoğru cevap: C) E₃ < E₁ < E₂"
+  },
+  {
+    "id": "fiz_04_bs_vis_021",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Sürtünmesiz ortamda m, 2m, 3m kütleli X, Y, Z cisimleri denge noktalarından eşit miktarda sıkıştırılmış yayların önünde şekildeki gibi tutulmaktadır.\n\nBuna göre, cisimler serbest bırakılırsa,\nI. h yüksekliğinde, X cisminin sadece potansiyel enerjisi varsa, Y cisminin hızı sıfırdır.\nII. Cisimlerin h yüksekliklerinde mekanik enerjileri eşittir.\nIII. h yüksekliğinde en büyük potansiyel enerji Z cismidir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p135_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• Sürtünmesiz ortamda mekanik enerji korunur; başlangıçta yaylarda depolanan esneklik potansiyel enerjisi cisimlerin mekanik enerjisine eşittir.\n• Yaylar eşit miktarda (x) sıkıştırıldığı için yay enerjileri:\n  - Ex = ½ · k · x² = E\n  - Ey = ½ · (2k) · x² = 2E\n  - Ez = ½ · (3k) · x² = 3E\n• Cisimlerin h yüksekliğindeki yerçekimi potansiyel enerjileri:\n  - Epx = m · g · h\n  - Epy = 2m · g · h\n  - Epz = 3m · g · h\n\nI. h yüksekliğinde X'in sadece potansiyel enerjisi varsa (hızı sıfırsa), E = m · g · h demektir. Bu durumda Y'nin başlangıç enerjisi 2E = 2m · g · h tamamen potansiyel enerjiye dönüşür ve Y'nin hızı da sıfır olur. (Doğru)\nII. Başlangıç enerjileri E, 2E ve 3E olduğu için mekanik enerjileri eşit değildir. (Yanlış)\nIII. h yüksekliğinde potansiyel enerjiler mgh, 2mgh ve 3mgh olduğundan en büyük potansiyel enerji Z cismine aittir. (Doğru)\n\nDoğru cevap: E) I ve III"
+  },
+  {
+    "id": "fiz_04_bs_vis_022",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Ümit yerde duran katlı halıyı ipe bağlayarak makara yardımıyla sabit hızla çekerek evin balkonuna doğru yükseltmektedir.\n\nBuna göre, katlanmış halı açılarak yükselirken halının yere göre potansiyel enerjisi (Ep) ve Ümit'in harcadığı güç (P) nasıl değişir?",
+    "gorsel": "img/fiz_bs_p135_q4.jpg",
+    "siklar": [
+      "A) P ve Ep artar.",
+      "B) P ve Ep azalır.",
+      "C) Ep artar, P azalır.",
+      "D) Ep azalır, P artar.",
+      "E) Ep artar, P değişmez."
+    ],
+    "cevap": "A) P ve Ep artar.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• Halı yerde katlı dururken yükseltilip açıldıkça halının yerden yükselen kütlesi ve kütle merkezinin yerden yüksekliği artar. Ep = m · g · h olduğundan halının yere göre potansiyel enerjisi (Ep) artar.\n• Güç P = W / t = F · v formülüyle hesaplanır. Ümit halıyı sabit v hızıyla çekmektedir; ancak halı açıldıkça yerden kaldırılan halı kütlesi arttığı için ipte oluşan gerilme kuvveti (Ümit'in uyguladığı F kuvveti) artar.\n• Sabit hızda F kuvveti arttığı için P = F · v bağıntısına göre Ümit'in harcadığı güç (P) de artar.\n\nDoğru cevap: A) P ve Ep artar."
+  },
+  {
+    "id": "fiz_04_bs_vis_023",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Durgun hâlden harekete başlayan m kütleli X, Y ve Z cisimlerine sabit F büyüklüğündeki kuvvet L noktasına kadar uygulanıyor.\n\nEşit bölmelendirilmiş yolların sadece bir bölmesinde aynı cins sürtünmeli ortam olduğuna göre yolların sonunda cisimlerin kinetik enerjileri E_X, E_Y ve E_Z arasındaki ilişki nedir?\n(Cisimlerin taban yüzeyleri aynı özelliğe sahiptir.)",
+    "gorsel": "img/fiz_bs_p136_q5.jpg",
+    "siklar": [
+      "A) E_X = E_Y = E_Z",
+      "B) E_X > E_Y > E_Z",
+      "C) E_Z > E_Y > E_X",
+      "D) E_Z = E_Y > E_X",
+      "E) E_Z > E_Y = E_X"
+    ],
+    "cevap": "A) E_X = E_Y = E_Z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• İş-Enerji Teoremi'ne göre bir cisim üzerine yapılan net iş, cismin kinetik enerjisindeki değişime eşittir: ΔEk = W_net = W_F – W_sürtünme.\n• Üç cisim de durgun hâlden harekete başlar ve aynı F kuvveti L noktasına kadar (3 bölme boyunca) uygulanır. Dolayısıyla kuvvetin yaptığı iş (F · 3d) üç cisim için de aynıdır.\n• Cisimlerin kütleleri (m) ve taban yüzeyleri özdeş olduğu için aynı cins sürtünmeli tek bölmede oluşan sürtünme kuvveti (fs) ve sürtünmenin harcadığı enerji (fs · d) de üç cisim için eşittir.\n• Sürtünmeli bölmenin başta, ortada veya sonda olması yapılan toplam net işi değiştirmez. Bu nedenle yolların sonunda kinetik enerjiler eşit olur: E_X = E_Y = E_Z.\n\nDoğru cevap: A) E_X = E_Y = E_Z"
+  },
+  {
+    "id": "fiz_04_bs_vis_024",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Sürtünmeli yatay düzlemdeki X cismi su dolu kova yardımıyla şekildeki gibi V sabit hızıyla hareket etmektedir.\n\nKovanın tabanındaki tıpa çıkarılıyor ve delikten su akmaya başlıyor.\nSuyun tamamı boşalıncaya kadar geçen sürede,\nI. X cisminin kinetik enerjisi değişmez.\nII. X cisminin kinetik enerjisi azalır.\nIII. X cismi ve kovadan oluşan sistemin mekanik enerjisi azalır.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p136_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• Başlangıçta sistem V sabit hızıyla hareket ettiğine göre net kuvvet sıfırdır; yani kova ve suyun toplam ağırlığı, X cismine etki eden sürtünme kuvvetine eşittir (G_kova + G_su = fs).\n• Tıpa çıkarılıp su aktıkça kovanın toplam ağırlığı azalır ve sürtünme kuvvetinden küçük hâle gelir (G_kalan < fs).\n• Hareket yönüne zıt yönde net kuvvet oluştuğu için sistem yavaşlar. X cisminin hızı azaldığından kinetik enerjisi (Ek = ½ · m · v²) azalır. (I yanlış, II doğru)\n• Sürtünme kuvveti mekanik enerjiyi ısıya dönüştürürken, kovadan su boşalması da sistemin enerjisini azaltır. Dolayısıyla sistemin mekanik enerjisi azalır. (III doğru)\n\nDoğru cevap: E) II ve III"
+  },
+  {
+    "id": "fiz_04_bs_vis_025",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Birbirine karışmayan sıvılar içinde K, L cisimleri şekildeki gibi asılarak dengelenmiştir.\n\nİplerdeki gerilme kuvvetleri eşit olduğuna göre, ipler aynı anda kesildiğinde,\nI. L'nin potansiyel enerjisi azalır.\nII. K'nin potansiyel enerjisi değişmez.\nIII. K'nin potansiyel enerjisi artar.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p136_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• İplerdeki gerilme kuvvetleri eşit ve sıfırdan farklıdır (T₁ = T₂ = T).\n• K cismi için kuvvet dengesi: Yukarı çekenler = Aşağı çekenler → Fk,K + T₁ = G_K + T₂.\n  T₁ = T₂ olduğu için Fk,K = G_K olur; yani K cisminin özkütlesi içinde bulunduğu X sıvısının özkütlesine eşittir (d_K = d_X). İpler kesildiğinde K cismi askıda kalmaya devam eder, yüksekliği ve potansiyel enerjisi değişmez. (II doğru, III yanlış)\n• L cismi için kuvvet dengesi: Fk,L + T₂ = G_L. İp gerilmesi T₂ > 0 olduğundan G_L > Fk,L (d_L > d_Y) olur. İpler kesildiğinde L cismi kabın tabanına batar ve yüksekliği azaldığı için potansiyel enerjisi azalır. (I doğru)\n\nDoğru cevap: D) I ve II"
+  },
+  {
+    "id": "fiz_04_bs_vis_026",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Sürtünmesiz yatay bir zeminde, Ayhan, oyuncak arabayı şekildeki gibi yola paralel olarak uyguladığı kuvvetle, K noktasından L noktasına kadar hareket ettirmektedir.\n\nAyhan, başlangıçta arabanın üzerine başka bir cisim yerleştirdikten sonra, aynı kuvvetle arabayı hareket ettirirse,\nI. KL arasında yapılan iş artar.\nII. KL arasını alma süresi artar.\nIII. Cismin L noktasındaki hızı azalır.\nyargılarından hangileri doğru olur?",
+    "gorsel": "img/fiz_bs_p137_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Yapılan iş formülü W = F · Δx şeklindedir. Uygulanan kuvvet (F) ve KL yolu (Δx) değişmediği için yapılan iş değişmez. Bu nedenle I. yargı yanlıştır.\n2. Arabanın üzerine cisim konulunca toplam kütle (m) artar. Dinamiğin temel yasasına göre ivme a = F / m olduğundan, kütle arttıkça ivme azalır.\n3. Yatay yol Δx = ½ · a · t² bağıntısıyla alınır. Yol sabitken ivme (a) azaldığı için KL arasını alma süresi (t) artar. Bu nedenle II. yargı doğrudur.\n4. İş-enerji teoremine göre yapılan iş kinetik enerji değişimine eşittir: W = ½ · m · v². Yapılan iş (W) aynı kalırken kütle (m) arttığı için L noktasındaki hız (v) azalır. Bu nedenle III. yargı doğrudur.\nDoğru cevap: E) II ve III."
+  },
+  {
+    "id": "fiz_04_bs_vis_027",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Şekildeki dağa tırmanmakta olan bir dağcı için,\nI. Yerçekim kuvvetine karşı iş yapmıştır.\nII. Sürtünme kuvvetine karşı iş yapmıştır.\nIII. Dağcının mekanik enerjisi azalmıştır.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p137_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Dağcı yukarı doğru tırmanırken yerden yüksekliği (h) artar, yani yerçekimi potansiyel enerjisi (E_p = m · g · h) artar. Bu nedenle yerçekimi kuvvetine karşı iş yapmıştır (I. yargı doğrudur).\n2. Tırmanış sırasında zemin ve hava ile olan sürtünme kuvvetlerine karşı da hareket ettiği için sürtünme kuvvetine karşı iş yapmıştır (II. yargı doğrudur).\n3. Mekanik enerji, kinetik enerji ile potansiyel enerjinin toplamıdır (E_m = E_k + E_p). Dağcı tırmanırken yüksekliği arttığı için potansiyel enerjisi artar, dolayısıyla mekanik enerjisi azalmaz, artar (III. yargı yanlıştır).\nDoğru cevap: C) I ve II."
+  },
+  {
+    "id": "fiz_04_bs_vis_028",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Yerden aynı kata özdeş buzdolaplarını eşit ve sabit süratlerle çıkaran farklı uzunluktaki K ve L yük asansörleri şekildeki gibidir.\n\nBuzdolapları şekilde belirtilen yönlerde hareket ettiklerine göre,\nI. Yükler aynı kata ulaşınca yer çekimine karşı yapılan işler eşit olur.\nII. L asansörü yükü daha geç çıkarır.\nIII. K asansörü daha çok güç harcamıştır.\nyorumlarından hangileri doğrudur?\n(Tüm sürtünmeler ihmal ediliyor.)",
+    "gorsel": "img/fiz_bs_p138_q5.jpg",
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) II ve III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Buzdolapları özdeş (kütleleri m aynı) ve çıkarıldıkları kat aynı (yükseklik h aynı) olduğu için yer çekimine karşı yapılan işler W = m · g · h her iki asansörde de eşittir (I. yargı doğrudur).\n2. d₁ < d₂ olduğundan, aynı yüksekliğe çıkan L asansörünün yolu K'dan daha uzundur. İki asansör de eşit ve sabit süratlerle hareket ettiğine göre (t = yol / sürat), yolu daha uzun olan L asansörü yükü daha uzun sürede, yani daha geç çıkarır (II. yargı doğrudur).\n3. Güç P = W / t ile bulunur. Yapılan işler (W) eşitken K asansörü işi daha kısa sürede (t_K < t_L) tamamladığı için K asansörü daha çok güç harcamıştır (III. yargı doğrudur).\nDoğru cevap: E) I, II ve III."
+  },
+  {
+    "id": "fiz_04_bs_vis_029",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Sürtünmenin sadece yatay düzlemde ve sürtünme katsayısının sabit olduğu düzenekte X cismi h yüksekliğinden serbest bırakıldığında L noktasında durmaktadır.\n\nBuna göre, aynı maddeden yapılmış Y cismi 2h yüksekliğinden serbest bırakıldığında,\nI. P noktasında durur.\nII. Y cismine etki eden sürtünme kuvveti X'e etki edenin iki katıdır.\nIII. Y cisminin hızının büyüklüğü K noktasından geçerken X'in K noktasındaki hızının büyüklüğünden fazladır.\nyargılarından hangileri doğrudur?\n(Noktalar arası uzaklıklar eşittir.)",
+    "gorsel": "img/fiz_bs_p138_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "E) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Eğik düzlem sürtünmesiz, yatay düzlem ise sürtünmelidir. Başlangıçtaki potansiyel enerji yatay yolda sürtünme kuvvetinin yaptığı işe dönüşür: m · g · h = k · m · g · x. Burada kütleler (m) sadeleşir ve durma mesafesi x = h / k olur.\n2. X cismi h yüksekliğinden bırakıldığında 1 bölme (|KL|) gidip L'de duruyorsa, Y cismi 2h yüksekliğinden bırakıldığında 2 bölme gidip M noktasında durur (P'de değil). Bu nedenle I. yargı yanlıştır.\n3. Yatay düzlemde sürtünme kuvveti f_s = k · m · g formülüyle hesaplanır. Aynı maddeden yapıldıkları için sürtünme katsayısı (k) aynıdır; Y'nin kütlesi (2m) X'inkinin (m) iki katı olduğundan Y'ye etki eden sürtünme kuvveti X'inkinin iki katıdır (II. yargı doğrudur).\n4. Eğik düzlem sürtünmesiz olduğu için enerji korunumundan m · g · h = ½ · m · v_K² yazılır ve K noktasındaki hız büyüklüğü v_K = √(2 · g · h) olur (kütleye bağlı değildir). Y daha yüksekten (2h > h) bırakıldığı için K noktasından geçerken hızının büyüklüğü X'inkinden fazladır (III. yargı doğrudur).\nDoğru cevap: E) II ve III."
+  },
+  {
+    "id": "fiz_04_bs_vis_030",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Sürtünmesiz düzlemde K ve L cisimleri şekildeki gibi tutulmaktadır.\n\nCisimler serbest bırakıldıklarında,\nI. L'nin mekanik enerjisi artar.\nII. K'nin kaybettiği potansiyel enerji, kazandığı kinetik enerjiye eşittir.\nIII. K ve L cisimlerinin hızları eşittir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p138_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Cisimler serbest bırakıldığında K eğik düzlemde aşağı doğru kayar ve L'yi yatay düzlemde sağa doğru çeker. L'nin yüksekliği değişmediği için potansiyel enerjisi sabit kalır, ancak hızlandığı için kinetik enerjisi artar. Dolayısıyla L'nin mekanik enerjisi (E_k + E_p) artar (I. yargı doğrudur).\n2. Sistem sürtünmesiz olduğundan toplam mekanik enerji korunur. K'nin kaybettiği potansiyel enerji hem K'nin hem de L'nin kazandığı kinetik enerjilerin toplamına eşit olur; yalnızca K'nin kazandığı kinetik enerjiye eşit değildir (II. yargı yanlıştır).\n3. Aynı ipe bağlı oldukları için K ve L'nin süratleri (hız büyüklükleri) eşittir, fakat hız vektörel bir büyüklüktür. K eğik düzlem boyunca eğik yönde, L ise yatay yönde hareket ettiğinden yönleri farklıdır; bu yüzden hızları eşit değildir (III. yargı yanlıştır).\nDoğru cevap: A) Yalnız I."
+  },
+  {
+    "id": "fiz_04_bs_vis_031",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Şekildeki özdeş kaplardaki sıvıların yere göre potansiyel enerjileri E_X ve E_Y'dir.\n\nE_X > E_Y ve sıvılar birbirine karışmıyor.\n\nX'teki sıvı Y üzerine dökülürse yere göre toplam potansiyel enerji aşağıdakilerden hangisi gibi olur?",
+    "gorsel": "img/fiz_bs_p138_q8.jpg",
+    "siklar": [
+      "A) E_X + E_Y",
+      "B) E_X + 2E_Y",
+      "C) 3E_X + E_Y",
+      "D) E_X + 3E_Y",
+      "E) 3E_X + 3E_Y"
+    ],
+    "cevap": "D) E_X + 3E_Y",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Kaplar özdeş (taban alanları S aynı) ve sıvıların yükseklikleri h eşittir; bu nedenle hacimleri de eşittir. Başlangıçta her iki sıvının kütle merkezi yerden h/2 yüksekliğindedir:\n   E_X = m_X · g · (h/2) ve E_Y = m_Y · g · (h/2).\n2. E_X > E_Y olduğuna göre m_X > m_Y'dir. Hacimleri eşit olduğu için X sıvısının özkütlesi Y'den büyüktür (d_X > d_Y).\n3. Sıvılar birbirine karışmadığı için X sıvısı Y'nin üzerine dökülse bile özkütlesi büyük olan X dibe çöker, Y sıvısı üstte kalır.\n4. Son durumda altta h yüksekliğinde X sıvısı (kütle merkezi yine h/2 yüksekliğinde → potansiyel enerjisi E_X), üstte ise h ile 2h arasında Y sıvısı bulunur. Y'nin yeni kütle merkezi yerden (3h/2) yüksekliğindedir; yüksekliği 3 katına çıktığı için Y'nin potansiyel enerjisi 3 · E_Y olur.\n5. Toplam potansiyel enerji = E_X + 3E_Y bulunur.\nDoğru cevap: D) E_X + 3E_Y."
+  },
+  {
+    "id": "fiz_04_bs_vis_032",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Yukarıdaki tabloda farklı sıvıların aynı sıcaklıklardaki yüzey gerilimi değerleri verilmiştir.\nBu tabloya göre,\nI. Etil alkol molekülleri arasındaki kohezyon kuvveti en büyüktür.\nII. Cıva, cam bir tüpe konulduğunda adezyon kuvveti, kohezyon kuvvetinden büyük olur.\nIII. Verilen maddelerin temizleyici özelliği olsaydı, en kullanışlı olanı etil alkol olurdu.\nyorumlarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p139_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• Yüzey gerilimi, aynı cins sıvı molekülleri arasındaki çekim kuvveti olan kohezyon kuvveti ile doğru orantılıdır.\n• I. İfade: Tabloda aynı sıcaklıkta (20 °C) yüzey gerilimi en küçük olan sıvı etil alkoldür (22,8 × 10⁻³ N/m), en büyük olan ise cıvadır (435 × 10⁻³ N/m). Bu nedenle etil alkolün kohezyon kuvveti en büyük değil, en küçüktür (Yanlış).\n• II. İfade: Cıva cam bir tüpe konulduğunda ıslatmaz ve dışbükey menisküs oluşturur; yani kohezyon kuvveti adezyon kuvvetinden büyüktür. Ayrıca tabloda adezyonla ilgili bir veri yoktur (Yanlış).\n• III. İfade: Temizleyicilerin yüzeyi iyi ıslatabilmesi için yüzey geriliminin küçük olması gerekir. Yüzey gerilimi en küçük olan etil alkol temizlik için en kullanışlı olurdu (Doğru).\n• Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_033",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Şekildeki düzenekte kesit alanları verilen pistonlar, sürtünmesiz ve ağırlıksız olup sistem dengededir.\nBuna göre, K pistonunun üzerine iki X, L pistonunun üzerine bir Y cismi daha konulursa K pistonu ile L pistonu arasındaki düşey uzaklık kaç h olur?",
+    "gorsel": "img/fiz_bs_p139_q2.jpg",
+    "siklar": [
+      "A) 2/3",
+      "B) 1/3",
+      "C) 1/2",
+      "D) 1",
+      "E) 2"
+    ],
+    "cevap": "E) 2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• Sıvılar basıncı her yöne aynen iletir (Pascal Prensibi). Aynı yatay seviyedeki sıvı basınçları birbirine eşittir.\n• Başlangıçta K pistonu seviyesindeki basınç dengesi:\n  P_K = P_L + h·d·g  ⇒  (2G_X / S) - (G_Y / 2S) = h·d·g\n• K pistonunun üzerine iki X cismi daha (toplam 4X), L pistonunun üzerine bir Y cismi daha (toplam 2Y) konulduğunda yeni basınç farkı:\n  (4G_X / S) - (2G_Y / 2S) = 2 · [(2G_X / S) - (G_Y / 2S)] = 2 · h·d·g olur.\n• Pistonlar arasındaki basınç farkı 2 katına çıktığı için sıvı seviye farkı (düşey uzaklık) da 2h olur.\n• Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_034",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "K cismi, X sıvısında, Şekil I, X ve Y sıvılarından oluşturulan homojen karışımda ise Şekil II'deki gibi dengededir.\nK cismi ve X, Y sıvılarının özkütleleri sırasıyla d_K, d_X ve d_Y olduğuna göre, bunlar arasındaki ilişki nedir?",
+    "gorsel": "img/fiz_bs_p139_q3.jpg",
+    "siklar": [
+      "A) d_X > d_K = d_Y",
+      "B) d_X > d_Y > d_K",
+      "C) d_X > d_K > d_Y",
+      "D) d_Y > d_K > d_X",
+      "E) d_Y > d_X > d_K"
+    ],
+    "cevap": "C) d_X > d_K > d_Y",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• Şekil I'de K cismi X sıvısında yüzmektedir. Yüzen cisimlerin özkütlesi sıvının özkütlesinden küçüktür: d_X > d_K.\n• Şekil II'de K cismi X + Y homojen karışımında askıda kalmıştır. Askıda kalan cismin özkütlesi karışımın özkütlesine eşittir: d_karışım = d_K.\n• İki sıvıdan oluşan homojen karışımın özkütlesi her zaman karıştırılan sıvıların özkütleleri arasında bir değer alır.\n• d_X > d_karışım = d_K olduğuna göre, Y sıvısının özkütlesi karışımdan küçük olmalıdır: d_X > d_K > d_Y.\n• Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_011",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Isıca izole edilmiş bir ortamda bir araya getirilen aynı sıcaklıktaki iki cisim için,\nI. Cisimlerin iç enerjileri sıfırdır.\nII. Cisimlerin iç enerjileri eşittir.\nIII. Cisimlerin iç enerji değişimleri sıfırdır.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• İç enerji, bir maddeyi oluşturan tüm taneciklerin kinetik ve potansiyel enerjilerinin toplamıdır.\n• I. İfade: Maddelerin tanecikleri hareketli ve etkileşim hâlinde olduğu için iç enerjileri sıfır değildir (Yanlış).\n• II. İfade: Sıcaklıkları aynı olsa bile cisimlerin kütleleri ve cinsleri farklı olabileceğinden iç enerjilerinin eşit olması kesin değildir (Yanlış).\n• III. İfade: Ortam ısıca izole edilmiş ve iki cisim aynı sıcaklıkta olduğu için aralarında ısı alışverişi gerçekleşmez. Isı alışverişi veya dış etki olmadığı için cisimlerin iç enerji değişimleri kesinlikle sıfırdır (Doğru).\n• Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_035",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Hareket hâlindeki bir cisme etki eden kuvvet ile ilgili aşağıda yapılan yorumlardan hangisi doğrudur?",
+    "gorsel": "img/fiz_bs_p140_q5.jpg",
+    "siklar": [
+      "A) Hareket hâlindeki bir cisme etkiyen net kuvvet kaldırıldığında cisim zamanla durur.",
+      "B) Sabit hızlı hareket eden bir cisme etkiyen net bir kuvvet vardır.",
+      "C) Hareket varsa her zaman net kuvvet vardır.",
+      "D) Kuvvet varsa her zaman hareket de vardır.",
+      "E) Hareket hâlindeki bir cisme etkiyen net kuvvet varsa ivme vardır."
+    ],
+    "cevap": "E) Hareket hâlindeki bir cisme etkiyen net kuvvet varsa ivme vardır.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• Newton'un 1. Hareket Yasası (Eylemsizlik): Bir cisme etki eden net kuvvet sıfırsa (F_net = 0), cisim duruyorsa durmaya, hareket hâlindeyse sabit hızla hareket etmeye devam eder. Bu nedenle A, B ve C seçenekleri yanlıştır.\n• D seçeneği: Cisme tek başına ya da dengelenmiş kuvvetler etki ettiğinde cisim hareketsiz kalabilir (örneğin duvara yaslı bir cismi itmek). Yanlıştır.\n• E seçeneği: Newton'un 2. Hareket Yasası'na (F_net = m · a) göre bir cisme etki eden sıfırdan farklı bir net kuvvet varsa cisim mutlaka ivmeli hareket yapar. Doğrudur.\n• Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_036",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Şekilde, bir yayın ucuna bağlanan değişik kütlelerin, yayı ne kadar uzattığı gösterilmiştir.\nYayda meydana gelen uzama, yaya bağlanan kütle ile doğru orantılı olduğuna göre, X cisminin kütlesi kaç g'dır?",
+    "gorsel": "img/fiz_bs_p140_q6.jpg",
+    "siklar": [
+      "A) 75",
+      "B) 100",
+      "C) 125",
+      "D) 150",
+      "E) 175"
+    ],
+    "cevap": "B) 100",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• Şekildeki ilk yay yüksüz (boş) hâldedir ve doğal uzunluğu 6 cm'dir.\n• Ucunda 50 g kütle varken toplam uzunluk 12 cm olmuştur; yani yaydaki uzama miktarı 12 - 6 = 6 cm'dir.\n• Ucunda X cismi varken toplam uzunluk 18 cm olmuştur; yani yaydaki uzama miktarı 18 - 6 = 12 cm'dir.\n• Uzama miktarı kütle ile doğru orantılı olduğuna göre:\n  6 cm uzama için 50 g gerekiyorsa,\n  12 cm uzama (2 katı) için X = 2 × 50 = 100 g olmalıdır.\n• Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_037",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Doğrusal bir yolda hareket eden bir araç hareket süresince yolun farklı bölümlerinde farklı hız büyüklükleri ile hareket etmiş ve hedeflediği yere ulaşmıştır.\nAracın yol boyunca ortalama hız-zaman grafiği Şekil - I'deki gibi olduğuna göre, aracın anlık hız zaman grafiği grafiklerinden hangileri olabilir?",
+    "gorsel": "img/fiz_bs_p140_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• Şekil - I'e göre araç 30 saniyelik yol boyunca 20 m/s ortalama hızla hareket etmiştir.\n• Toplam yer değiştirme = Ortalama hız × Zaman = 20 × 30 = 600 m olmalıdır.\n• Anlık hız-zaman grafiğinin altındaki alan yer değiştirmeyi verir. Her bir grafiğin 0-30 s aralığındaki alanını hesaplayalım:\n  - I. Grafik (Üçgen): Alan = (30 × 40) / 2 = 600 m → Ortalama hız = 600 / 30 = 20 m/s (Olabilir).\n  - II. Grafik (Yamuk): Alan = [(30 + 10) / 2] × 30 = 20 × 30 = 600 m → Ortalama hız = 600 / 30 = 20 m/s (Olabilir).\n  - III. Grafik (Üçgen): Alan = (30 × 40) / 2 = 600 m → Ortalama hız = 600 / 30 = 20 m/s (Olabilir).\n• Üç grafik de 30 saniyede 600 m yer değiştirme sağladığı için I, II ve III olabilir.\n• Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_012",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aşağıda verilen enerji santrallerinin hangisinde türbin döndürülerek elektrik üretmek için su buharı kullanılmaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Nükleer",
+      "B) Termik",
+      "C) Hidroelektrik",
+      "D) Jeotermal",
+      "E) Doğal gaz"
+    ],
+    "cevap": "C) Hidroelektrik",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• Nükleer, termik (kömür/fuel-oil), jeotermal ve doğal gaz (kombine çevrim) santrallerinde su ısıtılarak veya yer altından çıkan sıcak su buharı kullanılarak buhar türbinleri döndürülür ve elektrik üretilir.\n• Hidroelektrik santrallerde ise yüksekte biriktirilen suyun potansiyel enerjisi kinetik enerjiye dönüşür ve sıvı hâldeki akan su doğrudan su türbinlerini döndürür; su buharı kullanılmaz.\n• Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_04_bs_vis_038",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Yatay ve sürtünmesiz düzlemde durmakta olan 10 kg'lık bir kutuya 2 N, 5 N ve 10 N büyüklüğündeki üç kuvvet şekildeki gibi aynı anda uygulanıyor.\n\nCisim bu kuvvetlerin etkisinde 5 m hareket ettiğine göre, bu üç kuvvetin yaptığı net iş kaç joule'dür?",
+    "gorsel": "img/fiz_bs_p141_q2.jpg",
+    "siklar": [
+      "A) 90",
+      "B) 80",
+      "C) 60",
+      "D) 50",
+      "E) 40"
+    ],
+    "cevap": "E) 40",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Net iş, cisme etki eden net kuvvet ile cismin kuvvet doğrultusundaki yer değiştirmesinin çarpımına eşittir: W_net = F_net × x.\n2. Kutunun ağırlığı G = m · g = 10 kg × 10 m/s² = 100 N olduğu için düşey doğrultudaki 5 N'luk kuvvet kutuyu yerden kaldıramaz. Kutu yatayda hareket ettiği için hareket doğrultusuna dik olan bu 5 N'luk kuvvet iş yapmaz.\n3. Yatay doğrultuda sağa 10 N, sola 2 N kuvvet etki etmektedir. Yataydaki net kuvvet: F_net = 10 N - 2 N = 8 N (sağa doğru).\n4. Cisim bu kuvvetlerin etkisinde 5 m yer değiştirdiğine göre yapılan net iş: W_net = 8 N × 5 m = 40 joule bulunur. Doğru cevap E) 40."
+  },
+  {
+    "id": "fiz_04_bs_vis_039",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Yatay ve düz bir yolda hareket eden m kütleli cisme hareketiyle zıt yönde ve doğrultuda uygulanan F kuvveti cismi bir süre sonra durdurmuş ve aynı noktadan aynı hızla geçmesini sağlamıştır.\n\nCisim K den L ye kadar gitmiş ve tekrar K den V hızıyla geçtiğine göre, F kuvvetinin yaptığı iş aşağıdakilerden hangisine eşittir?",
+    "gorsel": "img/fiz_bs_p141_q4.jpg",
+    "siklar": [
+      "A) ½ mV²",
+      "B) mV²",
+      "C) 2mV²",
+      "D) ¼ mV²",
+      "E) 0"
+    ],
+    "cevap": "E) 0",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. İş-Enerji Teoremi'ne göre bir kuvvetin (veya net kuvvetin) yaptığı iş, cismin kinetik enerjisindeki değişime eşittir: W = ΔE_k = E_k,son - E_k,ilk.\n2. Cisim K noktasından V hızıyla geçmiş, yani başlangıçtaki kinetik enerjisi E_k,ilk = ½ mV² olmuştur.\n3. Cisim L'de durup geri dönerek tekrar K noktasından aynı V hızıyla geçtiğine göre son kinetik enerjisi de E_k,son = ½ mV² olur.\n4. Enerji değişimi ΔE_k = ½ mV² - ½ mV² = 0 olduğundan (ayrıca toplam yer değiştirme Δx = 0 olduğundan), F kuvvetinin yaptığı toplam iş W = 0 olur. Doğru cevap E) 0."
+  },
+  {
+    "id": "fiz_04_bs_vis_040",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "K noktasından harekete ilk hızsız başlayan bir hız treni düşey kesiti şekildeki gibi olan sürtünmesiz KLMNP yolunu alarak P noktasından geçiyor.\n\nBu hareket ile ilgili olarak,\nI. L deki kinetik enerji K deki potansiyel enerjiye eşittir.\nII. M noktasından geçerken sadece potansiyel enerjisi vardır.\nIII. M deki kinetik enerji N dekinden küçüktür.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p142_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Yol sürtünmesiz olduğu için hareket boyunca mekanik enerji (E_mekanik = E_p + E_k) korunur.\n2. Yargı I: Hız treni K noktasından ilk hızsız başladığı için K'de sadece potansiyel enerjisi vardır. L noktası yatay yer seviyesinde olduğu için L'de potansiyel enerji sıfırdır. Dolayısıyla K'deki potansiyel enerjinin tamamı L'de kinetik enerjiye dönüşür (I. yargı doğru).\n3. Yargı II: Şekle bakıldığında M noktasının yüksekliği K noktasının yüksekliğinden küçüktür. Mekanik enerji korunduğuna göre M'de kalan potansiyel enerjinin dışında mutlaka kinetik enerji de vardır. Sadece potansiyel enerjisi vardır demek yanlıştır (II. yargı yanlış).\n4. Yargı III: Şekildeki kesikli çizgi M'nin seviyesini gösterir ve N noktası M'den daha alçaktadır (h_N < h_M). Yükseklik azaldıkça potansiyel enerji azalır, kinetik enerji artar. Bu yüzden M'deki kinetik enerji N'dekinden küçüktür (III. yargı doğru).\nDoğru cevap E) I ve III."
+  },
+  {
+    "id": "fiz_04_bs_vis_041",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "K noktasındaki potansiyel enerjisi E₁ olan cisim, E₂ büyüklüğünde kinetik enerji ile K den fırlatılıyor. Cisim sürtünmeli LM yolunda E₂ kadar enerji kaybediyor.\n\nCismin N noktasındaki potansiyel enerjisi E₃ olduğuna göre, N noktasındaki kinetik enerjisi aşağıdakilerden hangisine eşittir?",
+    "gorsel": "img/fiz_bs_p142_q6.jpg",
+    "siklar": [
+      "A) E₁ + E₂",
+      "B) E₁ - E₂",
+      "C) E₁ - E₃",
+      "D) E₁ + E₃",
+      "E) E₂ + E₃"
+    ],
+    "cevap": "C) E₁ - E₃",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Cisim K noktasından fırlatıldığında sahip olduğu toplam mekanik enerji: E_K = E_potansiyel + E_kinetik = E₁ + E₂.\n2. Cisim sürtünmeli LM yolundan geçerken E₂ kadar enerji kaybettiğine göre, LM yolunu geçtikten sonraki toplam mekanik enerjisi: E_son = (E₁ + E₂) - E₂ = E₁ olur.\n3. Kalan yolda başka sürtünme olmadığı için N noktasındaki toplam mekanik enerji de E₁'e eşittir: E_N = E_p,N + E_k,N = E₁.\n4. N noktasındaki potansiyel enerji E₃ olarak verildiğine göre, kinetik enerji: E_k,N = E₁ - E₃ bulunur. Doğru cevap C) E₁ - E₃."
+  },
+  {
+    "id": "fiz_04_bs_vis_042",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Kütlesi m olan bir cisim h yüksekliğindeki rayın K noktasından V hızıyla atılıyor. Cisim L den de V hızı ile geçiyor.\n\nYol boyunca sürtünme kuvveti sabit olduğuna göre, sürtünme kuvvetinin yol boyunca yaptığı iş aşağıdakilerden hangisine eşittir?\n(g: Yer çekimi ivmesi)",
+    "gorsel": "img/fiz_bs_p142_q7.jpg",
+    "siklar": [
+      "A) mgh + ½ mV²",
+      "B) mgh - ½ mV²",
+      "C) ½ mV² - mgh",
+      "D) ½ mV²",
+      "E) mgh"
+    ],
+    "cevap": "E) mgh",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Cismin başlangıçta K noktasındaki toplam mekanik enerjisi: E_K = E_potansiyel + E_kinetik = mgh + ½ mV².\n2. Cismin L noktasındaki toplam mekanik enerjisi (yatay seviyede potansiyel enerji sıfır): E_L = 0 + ½ mV² = ½ mV².\n3. Enerjinin korunumu ilkesine göre sürtünme kuvvetinin yol boyunca ısıya dönüştürdüğü enerji (sürtünme kuvvetinin yaptığı işin büyüklüğü), toplam mekanik enerjideki kayba eşittir:\n   |W_s| = E_K - E_L = (mgh + ½ mV²) - ½ mV² = mgh.\nDoğru cevap E) mgh."
+  },
+  {
+    "id": "fiz_04_bs_vis_043",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Sürtünmesiz yatay bir düzlemde ilk hızı V olan m kütleli K cismine F₁ ve F₂ kuvvetleri etki ettiğinde cisim hızlanıyor ve F₁, F₂ kuvvetleri t sürede W işini yapıyor.\n\nBuna göre, hareket yönü aynı kalmak koşulu ile,\nI. F₁'in büyüklüğünü artırma\nII. F₂'nin büyüklüğünü artırma\nIII. Cismin ilk hızını artırma\n\nişlemlerinden hangileri yapılırsa aynı t sürede yapılan iş artar?",
+    "gorsel": "img/fiz_bs_p142_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Cisim V hızıyla sağa doğru hareket ederken hızlandığına göre sağa doğru olan F₁ kuvveti, sola doğru olan F₂ kuvvetinden büyüktür (F_net = F₁ - F₂ > 0).\n2. Sabit ivmeli harekette t sürede yapılan toplam iş: W = F_net × x = (F₁ - F₂) × (V·t + ½·a·t²). Burada ivme a = (F₁ - F₂) / m'dir.\n3. Yargı I: F₁ artırılırsa hem F_net hem de ivme (dolayısıyla t sürede alınan x yolu) artar. Bu nedenle yapılan W işi kesinlikle artar (Doğru).\n4. Yargı II: F₂ artırılırsa F_net = F₁ - F₂ azalır ve ivme de azalır; hem net kuvvet hem alınan yol azaldığı için yapılan iş azalır (Yanlış).\n5. Yargı III: Cismin ilk hızı V artırılırsa aynı t sürede aldığı yol x = V·t + ½·a·t² artar. F_net değişmediği ve yer değiştirme arttığı için yapılan W = F_net × x işi artar (Doğru).\nDoğru cevap E) I ve III."
+  },
+  {
+    "id": "fiz_04_bs_vis_044",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir alışveriş merkezine öğle yemeği için giden Alper, zemin kattan asansöre biniyor. Asansöre daha önce binen bir kişinin otopark düğmesine bastığını görüyor.\n\nAsansör otopark kısmına indikten sonra, Alper'in yemek yiyeceği restoran katında duruyor.\n\nAlper'in asansörde olduğu hareket süresince aldığı yolun, yer değiştirme büyüklüğüne oranı 3 olduğuna göre, Alper'in yemek yediği restoran kaçıncı kattadır?",
+    "gorsel": "img/fiz_bs_p143_q1.jpg",
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "C) 3",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nAlper zemin kattan (0. kat) asansöre binip önce şekle göre -3. kattaki otoparka iniyor, ardından restoranın bulunduğu n. kata çıkıyor (n > 0).\n• Alınan yol (toplam kat sayısı): 0'dan -3'e inerken 3 birim, -3'ten n. kata çıkarken (n + 3) birim yol alır. Toplam alınan yol = 3 + n + 3 = n + 6 olur.\n• Yer değiştirme büyüklüğü: Başlangıç (0) ile bitiş (n) arasındaki en kısa uzaklık = n birimdir.\n• Verilen oran: (n + 6) / n = 3 → n + 6 = 3n → 2n = 6 → n = 3. kat bulunur. Doğru cevap C'dir."
+  },
+  {
+    "id": "fiz_04_bs_vis_045",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Sürtünmeli yatay bir düzlemde aynı yönde hareket eden K ve L cisimlerinin hız – zaman grafikleri şekildeki gibidir.\n\nBuna göre,\nI. K nin ivmesi L ninkine eşittir.\nII. K nin kütlesi L ninkine eşittir.\nIII. K ye etki eden net kuvvet, L ye etki eden net kuvvete eşittir.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": "img/fiz_bs_p143_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n• I. yargı: Hız–zaman grafiğinin eğimi ivmeyi verir (a = ΔV / Δt).\n  - K için: a_K = (15 - 0) / (3 - 0) = 5 m/s²\n  - L için: a_L = (20 - 10) / (2 - 0) = 5 m/s²\n  Dolayısıyla K'nin ivmesi L'ninkine kesinlikle eşittir (I doğru).\n• II. ve III. yargılar: F_net = m · a bağıntısına göre cisimlerin ivmeleri eşit olsa da kütleleri hakkında grafikten veya sorudan bilgi elde edilemez. Kütleler bilinmediği için net kuvvetler de karşılaştırılamaz (II ve III kesin değildir).\nDoğru cevap A'dır."
+  },
+  {
+    "id": "fiz_04_bs_vis_046",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir masa, şekildeki gibi yatay düzlemde itilirken, bu olaydaki kuvvetler aşağıda verilmiştir.\n\nF₁ = Elin masaya uyguladığı itme kuvveti\nF₂ = Yere etki eden sürtünme kuvveti\nF₃ = Masaya etki eden sürtünme kuvveti\nN = Masaya etki eden normal kuvvet\nG = Masanın ağırlığı\nKuvvetlerden hangileri etki tepki çifti oluşturur?",
+    "gorsel": "img/fiz_bs_p143_q3.jpg",
+    "siklar": [
+      "A) N ile G",
+      "B) F₂ ve F₃",
+      "C) F₁ ve F₂",
+      "D) G ve F₁",
+      "E) F₁ ve F₃"
+    ],
+    "cevap": "B) F₂ ve F₃",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nEtki–tepki kuvvet çifti olabilmesi için iki kuvvetin farklı cisimlere etki etmesi, aynı tür etkileşimden doğması, eşit büyüklükte ve zıt yönlü olması gerekir.\n• N ve G kuvvetlerinin ikisi de masaya etki ettiği için (aynı cisim üzerinde olduklarından) etki–tepki çifti değildir.\n• F₂ yere etki eden sürtünme kuvveti, F₃ ise masaya etki eden sürtünme kuvvetidir. Masa ve yer arasındaki aynı sürtünme etkileşimi sonucu iki farklı cisme zıt yönlerde etki ettikleri için etki–tepki çifti oluştururlar.\nDoğru cevap B'dir."
+  },
+  {
+    "id": "fiz_04_bs_vis_047",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Yerküre; şekilde gösterildiği gibi yaklaşık olarak özkütlesi sabit, R yarıçaplı ve O merkezli bir küre olarak kabul edilebilir.\n\nŞekildeki K, L ve M noktalarında yer çekimi ivmesinin değeri sırasıyla g_K, g_L ve g_M olduğuna göre bunlar arasındaki ilişki aşağıdakilerden hangisidir?",
+    "gorsel": "img/fiz_bs_p143_q4.jpg",
+    "siklar": [
+      "A) g_K > g_L > g_M",
+      "B) g_K > g_L = g_M",
+      "C) g_L = g_M > g_K",
+      "D) g_L > g_K > g_M",
+      "E) g_K = g_L = g_M"
+    ],
+    "cevap": "B) g_K > g_L = g_M",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nKüresel ve homojen bir gezegende çekim ivmesi yüzeyde en büyük değerini alır; yüzeyden dışarı çıkıldıkça merkezden uzaklığın karesiyle ters orantılı olarak azalır (g = G · M / r²).\n• K noktası yüzeyde olduğu için merkeze uzaklığı R'dir ve en büyük ivmeye sahiptir.\n• L ve M noktalarının her ikisi de yüzeyden R/2 kadar dışarıda, yani merkezden R + R/2 = 3R/2 uzaklıktadır.\n• Merkeze uzaklıkları eşit olduğu için L ve M noktalarındaki çekim ivmeleri birbirine eşit ve K'den küçüktür: g_K > g_L = g_M.\nDoğru cevap B'dir."
+  },
+  {
+    "id": "fiz_04_bs_vis_048",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Yatay ve sürtünmeli bir yolda, bu yola paralel F büyüklüğünde bir kuvvetin etkisinde, ilk hızsız harekete başlayan m kütleli bir cisim, d yolunu aldıktan sonra kuvvet kaldırılıyor. Cisim bundan sonra x yolunu alarak duruyor.\n\nYol boyunca cisim ile yol arasındaki sürtünme katsayısı değişmediğine göre,\nI. m azaltılırsa, x artar.\nII. F azaltılırsa, x artar.\nIII. d artırılırsa, x artar.\nyargılarından hangileri doğru olur?",
+    "gorsel": "img/fiz_bs_p144_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nİş–enerji teoremine göre cisim durgun hâlden başlayıp yine durduğuna göre net iş sıfırdır (W_F = W_sürtünme).\n• F · d = k · m · g · (d + x)\n• Buradan x çekilirse: x = d · [F / (k · m · g) - 1] elde edilir. (Cisim d boyunca hızlandığı için F > k · m · g'dir.)\n• I. yargı: m azaltılırsa F / (k · m · g) oranı büyür ve x artar (doğru).\n• II. yargı: F azaltılırsa F / (k · m · g) oranı küçülür ve x azalır (yanlış).\n• III. yargı: d artırılırsa x doğru orantılı olarak artar (doğru).\nDoğru cevap E'dir."
+  },
+  {
+    "id": "fiz_04_bs_vis_049",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "X, Y ve Z cisimlerine ait ivme–net kuvvet grafiği şekildeki gibidir.\n\nX, Y, Z'nin kütleleri sırasıyla m_X, m_Y, m_Z olduğuna göre bunlar arasındaki ilişki aşağıdakilerden hangisidir?",
+    "gorsel": "img/fiz_bs_p144_q6.jpg",
+    "siklar": [
+      "A) m_X > m_Y > m_Z",
+      "B) m_X = m_Y = m_Z",
+      "C) m_Z > m_Y > m_X",
+      "D) m_Z > m_X > m_Y",
+      "E) m_Y > m_Z > m_X"
+    ],
+    "cevap": "C) m_Z > m_Y > m_X",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nDinamiğin temel yasasına göre F_net = m · a, yani m = F_net / a'dır. Grafikte aynı ivme değerini (örneğin a = 4) alırsak cisimlere etki eden net kuvvetleri okuyabiliriz:\n• m_X = 4 / 4 = 1 kg\n• m_Y = 8 / 4 = 2 kg\n• m_Z = 20 / 4 = 5 kg\nDolayısıyla kütleler arasındaki ilişki m_Z > m_Y > m_X olur. Doğru cevap C'dir."
+  },
+  {
+    "id": "fiz_04_bs_vis_050",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Aynı dairesel pistte, Şekil I'de gösterilen yönlerde sabit süratlerle hareket eden X ve Y araçları, O noktasında karşılaşıyor.\n\nAraçlar, Şekil II'de gösterilen konum ve yönlerde Şekil I'deki süratleriyle hareket ederlerse, ilk kez hangi noktada karşılaşırlar?",
+    "gorsel": "img/fiz_bs_p144_q7.jpg",
+    "siklar": [
+      "A) K",
+      "B) L",
+      "C) M",
+      "D) N",
+      "E) P"
+    ],
+    "cevap": "A) K",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nDairesel pist 8 eşit bölmeye ayrılmıştır.\n• Şekil I'de X aracı saat yönünde 1 bölme gidip O noktasına ulaştığı sürede, Y aracı saat yönünün tersine 3 bölme gidip O noktasına ulaşıyor. Yani Y'nin sürati X'in süratinin 3 katıdır (V_Y = 3V, V_X = V).\n• Şekil II'de ise hem X hem de Y saat yönünde hareket etmektedir. Saat yönünde aralarındaki mesafe (Y önde, X geride olacak şekilde sayarsak Y'nin X'i yakalaması için) Y, X'in 4 bölme gerisindedir (1:30 konumundan saat yönünde 7:30 konumuna 4 bölme vardır).\n• Bağıl hız V_bağıl = 3V - V = 2V olduğundan t = 4 / 2 = 2 birim sürede Y, X'i yakalar.\n• 2 birim sürede X saat yönünde 2 × 1 = 2 bölme ilerler ve K noktasına gelir. (Y de saat yönünde 2 × 3 = 6 bölme ilerleyip K noktasına gelir.) İlk kez K noktasında karşılaşırlar. Doğru cevap A'dır."
+  },
+  {
+    "id": "fiz_04_bs_vis_051",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Sürtünmeli ve yatay düzlemlerde m kütleli bir cisim V₀ hızı ile fırlatıldığında Şekil I ve Şekil II'deki x ve x/2 yollarını alarak duruyor.\n\nBuna göre;\nI. Yavaşlama ivmeleri,\nII. Durma süreleri,\nIII. Isıya dönüşen enerji\ndeğişkenlerinden hangileri bu cismin her iki düzlemde yaptığı hareket için de kesinlikle aynıdır?",
+    "gorsel": "img/fiz_bs_p144_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nHer iki düzlemde de aynı m kütleli cisim aynı V₀ hızıyla atılıp durmaktadır.\n• III. yargı: Başlangıçtaki kinetik enerjileri her iki durumda da E_k = ½ · m · V₀² olduğundan, cisim durduğunda bu enerjinin tamamı ısıya dönüşür. Dolayısıyla ısıya dönüşen enerji kesinlikle aynıdır.\n• I. yargı: V₀² = 2 · a · Δx bağıntısına göre alınan yol Şekil II'de yarıya (x/2) düştüğü için yavaşlama ivmesi 2 katına çıkmıştır; yani ivmeler farklıdır.\n• II. yargı: Δx = (V₀ / 2) · t bağıntısına göre yol yarıya düştüğü için durma süresi de yarıya iner; yani süreler farklıdır.\nDoğru cevap C'dir."
+  },
+  {
+    "id": "fiz_04_345_001",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Günlük hayatta karşılaşılan bazı olaylar aşağıdaki gibi ifade edilmiştir.\nI. Bir öğrencinin, elindeki topu düşey yukarı fırlatması\nII. Ahmet'in, odasının ortasında bulunan çalışma masasını iterek duvar dibine götürmesi\nIII. Selin'in yere düşen kardeşini tutup kucağına alması\nBuna göre, bu olaylardan hangilerinde fiziksel anlamda bir iş yapılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Fiziksel anlamda iş yapılabilmesi için cisme bir kuvvet uygulanmalı ve cisim uygulanan kuvvet doğrultusunda yer değiştirmelidir (W = F × x).\nI. Top yukarı fırlatılırken elin uyguladığı kuvvet yukarı yönlüdür ve top yukarı doğru yer değiştirir; iş yapılır.\nII. Masayı iterek duvar dibine götürürken yatay kuvvet uygulanır ve masa aynı doğrultuda yer değiştirir; iş yapılır.\nIII. Kardeşini kucağına alırken yukarı yönlü kaldırma kuvveti uygulanır ve kardeş yukarı doğru yer değiştirir; iş yapılır.\nDolayısıyla üç olayda da fiziksel anlamda iş yapılmıştır. Doğru cevap E) I, II ve III."
+  },
+  {
+    "id": "fiz_04_345_002",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Sürtünmesi önemsiz yatay düzlemde X ve Y cisimlerine, yola paralel F ve 2F kuvvetleri t ve 2t süre boyunca etki etmektedir. Cisimler bu süreler sonunda x ve 2x yollarını aldıklarında, sistemlere uygulanan güçler Px ve Py olmaktadır. Buna göre, Px / Py oranı kaçtır?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1/8",
+      "B) 1/4",
+      "C) 1/2",
+      "D) 1",
+      "E) 2"
+    ],
+    "cevap": "C) 1/2",
+    "aciklama": "Güç (P), birim zamanda yapılan iştir: P = W / t. Yatay sürtünmesiz düzlemde yola paralel kuvvetin yaptığı iş ise W = F × x formülüyle bulunur.\nX cismi için yapılan iş: Wx = F × x\nX sistemine uygulanan güç: Px = (F × x) / t\nY cismi için yapılan iş: Wy = 2F × 2x = 4 × F × x\nY sistemine uygulanan güç: Py = (4 × F × x) / (2t) = 2 × (F × x) / t\nBu iki gücü oranlarsak: Px / Py = [(F × x) / t] / [2 × (F × x) / t] = 1/2 bulunur. Doğru cevap C) 1/2."
+  },
+  {
+    "id": "fiz_04_345_003",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Ayşe Hanım'ın mutfak tezgahında duran çay bardaklarını, tezgahın üstündeki dolaba sabit hızla kaldırması sırasında yapılan iş,\nI. Tezgah ile dolap arasındaki düşey uzaklık\nII. Çay bardaklarının kütlesi\nIII. Ayşe Hanım'ın ağırlığı\nIV. Yerçekimi ivmesi\nniceliklerinden hangilerine bağlı değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) II ve III",
+      "B) III ve IV",
+      "C) Yalnız III",
+      "D) I ve IV",
+      "E) I ve II"
+    ],
+    "cevap": "C) Yalnız III",
+    "aciklama": "Bir cismi sabit hızla düşey yukarı kaldırmak için yerçekimi kuvvetine (ağırlığına) eşit büyüklükte kuvvet uygulanır. Sabit hızla kaldırma sırasında kinetik enerji değişmediği için yapılan iş, cismin kazandığı yerçekimi potansiyel enerjisi değişimine eşittir: W = m × g × h.\nBurada:\n- m: Çay bardaklarının kütlesi (II) -> bağlıdır.\n- g: Yerçekimi ivmesi (IV) -> bağlıdır.\n- h: Tezgah ile dolap arasındaki düşey uzaklık (I) -> bağlıdır.\nAyşe Hanım'ın kendi ağırlığı (III) ise bardaklar üzerinde yapılan iş formülünde yer almaz, dolayısıyla yapılan iş bu niceliğe bağlı değildir. Doğru cevap C) Yalnız III."
+  },
+  {
+    "id": "fiz_04_345_004",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Sürtünmesiz yatay bir yolda K noktasında duran m kütleli bir cisme, yatay F kuvveti L noktasına kadar uygulanıyor. Cismin L noktasından geçerken hızının büyüklüğü v, kinetik enerjisi E olmaktadır.\n\nBuna göre,\nI. F kuvvetinin büyüklüğü\nII. m kütlesi\nIII. KL yolunun uzunluğu\n\nniceliklerinden hangileri tek başına arttırılırsa, v ve E değerlerinin her ikisi de artar?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "İş-enerji teoremine göre bir cismin üzerine yapılan net iş, cismin kinetik enerjisindeki değişime eşittir (W = ΔE). Cisim K noktasında durgun hâlde olduğu için başlangıçtaki kinetik enerjisi sıfırdır. Sürtünmesiz yatay yolda F kuvvetinin KL yolu boyunca yaptığı iş W = F × |KL| olur ve bu iş cismin L noktasındaki kinetik enerjisine (E) dönüşür: E = F × |KL| = ½ × m × v².\n\nBu bağıntılara göre:\n- I. F kuvvetinin büyüklüğü arttırılırsa yapılan iş artar; dolayısıyla E kinetik enerjisi artar. Kütle (m) sabit kaldığı için v hızı da artar.\n- II. m kütlesi arttırılırsa F × |KL| çarpımı değişmeyeceği için E kinetik enerjisi değişmez; E = ½ × m × v² eşitliğinde m arttığı için v hızı azalır.\n- III. KL yolunun uzunluğu arttırılırsa yapılan iş artar; dolayısıyla E kinetik enerjisi ve kütle sabit olduğundan v hızı artar.\n\nBu nedenle hem v hem de E değerinin artması için I ve III tek başına arttırılmalıdır. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_04_345_005",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Günlük hayatta bazı olayların gerçekleşmesinde cisimlerin yerçekimi potansiyel enerjisinin artışı etkilidir.\n\nBuna göre,\nI. h yüksekliğinden mermer zemin üzerine bıraktığı bir vazonun zemine çarptığında kırılmadığını gözlemleyen bir kişinin, vazoyu 2h yüksekliğinden mermer zemin üzerine bıraktığında, kırıldığını gözlemlemesi\nII. Sürtünmesiz eğik düzlemin en alt noktasından üst noktasına doğru belli bir hızla atılan cismin, bir miktar yükseldikten sonra hızını tamamen kaybetmesi\nIII. Ekvatordan kutuplara doğru hareket eden bir kişinin ağırlığının artması\n\nolaylarından hangileri, yukarıda verilen duruma örnek olarak gösterilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Yerçekimi potansiyel enerjisi Ep = m × g × h formülüyle bulunur (m: kütle, g: yerçekimi ivmesi, h: yerden yükseklik).\n\nÖncülleri tek tek inceleyelim:\n- I. Vazo h yerine 2h yüksekliğine çıkarıldığında yerden yüksekliği arttığı için yerçekimi potansiyel enerjisi iki katına çıkar. Bırakıldığında bu fazla potansiyel enerji daha büyük bir kinetik enerjiye dönüşür ve vazo zemine daha büyük hızla çarparak kırılır. Bu durum potansiyel enerji artışıyla ilgilidir.\n- II. Yukarı doğru atılan cisim yükseldikçe sahip olduğu kinetik enerji, yerçekimi potansiyel enerjisine dönüşür. Yükselme boyunca potansiyel enerjisi arttığı için kinetik enerjisi azalır ve sonunda hızı sıfır olur. Bu olay da potansiyel enerji artışının bir sonucudur.\n- III. Ekvatordan kutuplara gidildikçe Dünya'nın kutuplardan basık şekli nedeniyle yerçekimi ivmesi (g) büyür ve kişinin ağırlığı (G = m × g) artar. Bu durum yükseklik değişimi veya yerçekimi potansiyel enerjisinin artışıyla ilgili bir olay değildir.\n\nDolayısıyla I ve II örnek olarak gösterilebilir. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_04_345_006",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Barfiks çeken 80 kg kütleli bir sporcu, vücudunu 3 s de 30 cm yükseltebiliyor.\n\nBuna göre, sporcunun bu olayda uyguladığı ortalama güç kaç watttır?\n(g = 10 m/s² alınız.)",
+    "gorsel": null,
+    "siklar": [
+      "A) 30",
+      "B) 40",
+      "C) 60",
+      "D) 72",
+      "E) 80"
+    ],
+    "cevap": "E) 80",
+    "aciklama": "Güç (P), birim zamanda yapılan iş (W) olarak tanımlanır ve P = W / t formülüyle hesaplanır.\n\nSporcu vücudunu yukarı kaldırdığında yerçekimine karşı iş yapar ve bu iş sporcunun kazandığı yerçekimi potansiyel enerjisine eşit olur:\nW = m × g × h\n\nVerilen değerleri SI (uluslararası) birim sistemine çevirelim:\n- Kütle: m = 80 kg\n- Yerçekimi ivmesi: g = 10 m/s²\n- Yükseklik: h = 30 cm = 0,3 m (1 m = 100 cm olduğundan 30 / 100 = 0,3 m)\n- Süre: t = 3 s\n\nYapılan işi bulalım:\nW = 80 × 10 × 0,3 = 240 J (joule)\n\nOrtalama gücü hesaplayalım:\nP = W / t = 240 / 3 = 80 watt\n\nDoğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_04_345_007",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Bir cismin yere göre mekanik enerjisi, cismin;\n\nI. Öteleme kinetik enerjisi\nII. Yere göre potansiyel enerjisi\nIII. Öteleme kinetik enerjisi ile yere göre potansiyel enerjisinin toplamı\n\nniceliklerinin hangilerine eşit olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Bir cismin mekanik enerjisi, sahip olduğu kinetik enerji ile potansiyel enerjinin toplamına eşittir (E_mekanik = E_kinetik + E_potansiyel). Cisim sadece hareket halinde ve yerdeyse potansiyel enerjisi sıfır olduğundan mekanik enerjisi öteleme kinetik enerjisine eşit olur (I doğru). Cisim belirli bir yükseklikte duruyorsa kinetik enerjisi sıfır olduğundan mekanik enerjisi yere göre potansiyel enerjisine eşit olur (II doğru). Cisim hem yerden yüksekte hem de hareket halindeyse mekanik enerjisi bu iki enerjinin toplamına eşit olur (III doğru). Dolayısıyla üç durum da mümkündür."
+  },
+  {
+    "id": "fiz_04_345_008",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Aşağıda bazı canlı ve cansız cisimlerin eylem durumları verilmiştir.\n\nI. Seyahat balonu ile sabit hızla yükselmekte olan bir kişi\nII. Hava direncinin önemsiz olduğu bir ortamda dalından kopup yere düşen bir elma\nIII. Bitiş çizgisine yaklaştıkça hızlanan bir atlet\n\nBuna göre, bu eylemlerin hangilerinde cisimlerin mekanik enerjisi artmaktadır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Mekanik enerji, kinetik enerji ile potansiyel enerjinin toplamıdır.\nI. Sabit hızla yükselen kişinin hızı değişmediği için kinetik enerjisi sabittir, ancak yüksekliği arttığı için yere göre potansiyel enerjisi artar. Toplam mekanik enerji artar.\nII. Hava direncinin önemsiz olduğu ortamda düşen elmaya etki eden tek kuvvet yerçekimidir ve sürtünme yoktur. Bu nedenle elmanın azalan potansiyel enerjisi doğrudan kinetik enerjiye dönüşür; mekanik enerjisi korunur (değişmez).\nIII. Yatay düzlemde bitiş çizgisine yaklaştıkça hızlanan atletin yüksekliği değişmezken hızı arttığı için kinetik enerjisi artar. Dolayısıyla mekanik enerjisi artar.\nBu yüzden I ve III numaralı durumlarda mekanik enerji artmaktadır."
+  },
+  {
+    "id": "fiz_04_345_009",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Sürtünmelerin ihmal edildiği ortamdaki bir cisim üzerinde yapılan net iş sıfırdan farklı ise, cisme ait;\n\nI. Mekanik enerji\nII. Kinetik enerji\nIII. Yerçekimi potansiyel enerjisi\n\nniceliklerinden hangileri kesinlikle değişir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "İş - Enerji teoremine göre bir cisim üzerinde yapılan net iş, cismin kinetik enerjisindeki değişime eşittir (W_net = ΔE_kinetik). Yapılan net iş sıfırdan farklı ise cismin kinetik enerjisi kesinlikle değişir (II kesinlikle doğrudur).\nAncak mekanik enerji (I) ve yerçekimi potansiyel enerjisi (III) kesinlikle değişir diyemeyiz: Örneğin cisim sürtünmesiz ortamda serbest düşüyorsa üzerinde yerçekimi kuvveti net iş yapar ve kinetik enerjisi artar, fakat sürtünme olmadığı için mekanik enerjisi korunur (değişmez). Benzer şekilde cisim yatay bir düzlemde net kuvvet etkisinde hızlanıyorsa kinetik enerjisi değişir ama yüksekliği değişmediği için yerçekimi potansiyel enerjisi değişmez."
+  },
+  {
+    "id": "fiz_04_345_010",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Leyla, akşam yemeğinden sonra 50 gramı 300 kcal olan tatlıdan 200 gram yemiştir.\n\nBuna göre, Leyla tatlıdan aldığı kaloriyi harcamak isterse,\n\nI. Saatte 600 kcal enerji harcatan yürüme aktivasyonunu, 2 saat boyunca yapmalıdır.\nII. Saatte 400 kcal enerji harcatan yüzme aktivasyonunu, 3 saat boyunca yapmalıdır.\nIII. Saatte 200 kcal enerji harcatan basketbol oynama aktivasyonunu, 5 saat boyunca yapmalıdır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Tatlıdan alınan toplam enerjiyi bulmak için orantı kuralım: 50 gram tatlı 300 kcal ise, 200 gram tatlı (200 / 50 = 4 katı) 4 × 300 = 1200 kcal enerji verir. Leyla'nın bu 1200 kcal enerjiyi harcaması gerekir:\nI. Saatte 600 kcal × 2 saat = 1200 kcal (Doğru)\nII. Saatte 400 kcal × 3 saat = 1200 kcal (Doğru)\nIII. Saatte 200 kcal × 5 saat = 1000 kcal (Yanlış, 1200 kcal harcanmaz)\nDolayısıyla I ve II numaralı yargılar doğrudur."
+  },
+  {
+    "id": "fiz_04_345_011",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Nükleer santrallerde, enerji birkaç kez dönüşerek kullanıma uygun hale getirilir. Aşağıda, nükleer enerji santrallerinde enerjinin bulunduğu durumların isimleri verilmiştir.\n\nI. Elektrik enerjisi\nII. Nükleer enerji\nIII. Hareket enerjisi\nIV. Isı enerjisi\n\nBuna göre, dönüşüm sırasında enerjinin bulunduğu durumun önceden sonraya doğru sıralaması aşağıdakilerden hangisinde verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) II – III – I – IV",
+      "B) II – IV – III – I",
+      "C) II – III – IV – I",
+      "D) III – II – I – IV",
+      "E) I – II – III – IV"
+    ],
+    "cevap": "B) II – IV – III – I",
+    "aciklama": "Nükleer santrallerde önce atom çekirdeklerindeki nükleer enerji (II) açığa çıkarak ısı enerjisine (IV) dönüşür. Bu ısı enerjisi suyu buharlaştırır; oluşan yüksek basınçlı buhar türbinleri döndürerek hareket enerjisi (III) oluşturur. Türbinlere bağlı jeneratörler ise bu hareket enerjisini elektrik enerjisine (I) dönüştürür. Dolayısıyla doğru sıralama II – IV – III – I olur."
+  },
+  {
+    "id": "fiz_04_345_012",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Fosil yakıtlardan elde edilen enerji ve güneş enerjisi ile ilgili,\n\nI. İkisi de yenilenebilir enerji kaynağıdır.\nII. Elektrik enerjisi, hem fosil yakıtlarla hem de güneş enerjisi ile elde edilebilir.\nIII. Güneş enerjisinin çevreye verdiği zarar, fosil yakıt enerjisinin çevreye verdiği zarardan daha azdır.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Yenilenebilir enerji kaynakları doğada sürekli yenilenen ve tükenmeyen kaynaklardır. Güneş enerjisi yenilenebilirken kömür, petrol ve doğal gaz gibi fosil yakıtlar yenilenemez enerji kaynağıdır; bu nedenle I. yargı yanlıştır. Termik santrallerde fosil yakıtlardan, güneş panellerinde ise güneş enerjisinden elektrik enerjisi üretilebilir; II. yargı doğrudur. Fosil yakıtların yanması atmosfere zararlı gazlar saldığı için güneş enerjisi çevreye çok daha az zarar verir; III. yargı doğrudur."
+  },
+  {
+    "id": "fiz_04_345_013",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Enerji kaynakları, yenilenebilir ve yenilenemez olarak ikiye ayrılır.\n\nBuna göre,\nI. Biyokütle enerjisi\nII. Hidrojen enerjisi\nIII. Petrol\nIV. Fosil yakıtlar\n\nöncülleri ile verilen enerji kaynaklarının gruplandırılması aşağıdakilerden hangisinde doğru olarak yapılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yenilenebilir Enerji Kaynağı: II ve III | Yenilenemez Enerji Kaynağı: I ve IV",
+      "B) Yenilenebilir Enerji Kaynağı: I ve III | Yenilenemez Enerji Kaynağı: II ve IV",
+      "C) Yenilenebilir Enerji Kaynağı: III ve IV | Yenilenemez Enerji Kaynağı: I ve II",
+      "D) Yenilenebilir Enerji Kaynağı: I ve II | Yenilenemez Enerji Kaynağı: III ve IV",
+      "E) Yenilenebilir Enerji Kaynağı: II ve IV | Yenilenemez Enerji Kaynağı: I ve III"
+    ],
+    "cevap": "D) Yenilenebilir Enerji Kaynağı: I ve II | Yenilenemez Enerji Kaynağı: III ve IV",
+    "aciklama": "Tükendiğinde kısa sürede doğada yeniden oluşabilen veya tükenmeyen kaynaklara yenilenebilir, oluşumu milyonlarca yıl süren ve kullandıkça biten kaynaklara yenilenemez enerji kaynağı denir. Biyokütle enerjisi (I) ve hidrojen enerjisi (II) yenilenebilir enerji kaynaklarıdır. Petrol (III) ve genel olarak fosil yakıtlar (IV) ise yenilenemez enerji kaynaklarıdır."
+  },
+  {
+    "id": "fiz_04_345_014",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Yenilenebilir ve yenilenemez enerji kaynaklarının avantaj ve dezavantajları ile ilgili,\n\nI. Yenilenebilir enerji kaynakları çevre dostudur.\nII. Fosil yakıtlarının çevreye yaydıkları gazlar, atmosferin ısınmasına ve iklim değişikliklerine neden olabilir.\nIII. Yenilenemez enerji kaynaklarının kullanımının ve bu kaynaklara erişimin kolay olmasından dolayı çokça kullanıldığından, rezervleri bir süre sonra bitebilir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Güneş ve rüzgâr gibi yenilenebilir enerji kaynakları atmosfere zararlı gaz salmadıkları için çevre dostudur (I doğru). Fosil yakıtların yanmasıyla açığa çıkan karbondioksit ve diğer sera gazları atmosferin ısınmasına ve iklim değişikliklerine yol açar (II doğru). Fosil yakıtlar gibi yenilenemez kaynaklara erişim ve kullanım kolaylığı nedeniyle çokça tüketildiklerinden sınırlı rezervleri zamanla tükenebilir (III doğru)."
+  },
+  {
+    "id": "fiz_04_345_015",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Verim ile ilgili,\n\nI. Verim, bir sistemden alınan enerjinin, o sisteme verilen enerjiye oranıdır.\nII. Bir vantilatörün verimi, 1 den daima küçüktür.\nIII. Dişli çarklardan oluşan bir makinenin çarklarının birbirine dokunduğu yerlerinin yağlanması, makinenin verimini artırabilir.\nIV. Bir basit makinede bir iş için harcanan enerji artarsa basit makinenin verimi de artar.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve IV",
+      "B) I, II ve III",
+      "C) I ve II",
+      "D) I, III ve IV",
+      "E) II ve IV"
+    ],
+    "cevap": "B) I, II ve III",
+    "aciklama": "Verim, bir sistemden elde edilen yararlı (alınan) enerjinin o sisteme verilen toplam enerjiye oranıdır (I doğru). Gerçek makinelerde sürtünme nedeniyle enerjinin bir kısmı ısıya dönüştüğünden alınan enerji her zaman verilen enerjiden küçüktür; bu yüzden bir vantilatörün verimi 1'den daima küçüktür (II doğru). Dişli çarkların temas yerlerinin yağlanması sürtünmeyi ve enerji kaybını azaltarak makinenin verimini artırabilir (III doğru). Aynı iş için harcanan enerji artarsa payda büyüyeceğinden verim artmaz, azalır (IV yanlış)."
+  },
+  {
+    "id": "fiz_04_345_016",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "Günlük hayatta yapılan bazı uygulamalar aşağıdaki gibidir.\n\nI. Apartmanın merdivenlerinin aydınlatılmasında, fotosel ile çalışan lambalar kullanmak\nII. Yemek yapılırken düdüklü tencerelerin tercih edilmesi\nIII. Evlerin çatılarına güneş panellerinin takılması\n\nBuna göre, bu uygulamalardan hangilerinde enerji tasarrufu yapmak amaçlanmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Fotoselli lambalar yalnızca hareket veya ihtiyaç olduğunda yanarak gereksiz elektrik harcanmasını önler (I doğru). Düdüklü tencere basıncı artırarak yemeğin daha kısa sürede ve daha az enerjiyle pişmesini sağlar (II doğru). Çatılara takılan güneş panelleri güneşten enerji üreterek dışarıdan kullanılan enerji miktarını azaltır ve tasarruf sağlar (III doğru). Üç uygulamada da enerji tasarrufu amaçlanmıştır."
+  },
+  {
+    "id": "fiz_04_345_017",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "X, Y, Z, T, P araçlarının kullandıkları enerji ve araçlarda üretilen (alınan) enerji değerleri şöyledir:\n\n- X: Kullanılan enerji = 600 kJ, Alınan enerji = 300 kJ\n- Y: Kullanılan enerji = 750 kJ, Alınan enerji = 450 kJ\n- Z: Kullanılan enerji = 800 kJ, Alınan enerji = 500 kJ\n- T: Kullanılan enerji = 1000 kJ, Alınan enerji = 800 kJ\n- P: Kullanılan enerji = 1200 kJ, Alınan enerji = 1000 kJ\n\nBuna göre, verimi en düşük ve en yüksek olan araçlar hangileridir?",
+    "gorsel": null,
+    "siklar": [
+      "A) En düşük: Y | En yüksek: P",
+      "B) En düşük: Z | En yüksek: T",
+      "C) En düşük: Y | En yüksek: Z",
+      "D) En düşük: X | En yüksek: T",
+      "E) En düşük: X | En yüksek: P"
+    ],
+    "cevap": "E) En düşük: X | En yüksek: P",
+    "aciklama": "Verim = Alınan enerji / Kullanılan enerji formülüyle hesaplanır:\n- X: 300 / 600 = 0,50 (%50)\n- Y: 450 / 750 = 0,60 (%60)\n- Z: 500 / 800 = 0,625 (%62,5)\n- T: 800 / 1000 = 0,80 (%80)\n- P: 1000 / 1200 ≈ 0,833 (%83,3)\nBuna göre verimi en düşük olan araç X, en yüksek olan araç P'dir."
+  },
+  {
+    "id": "fiz_04_345_018",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Kolay",
+    "soru": "I. Rüzgarın sürekli olduğu yerlerde, rüzgar güllerinin yapılması\nII. Çok güneş alan bölgelerde, evlerin çatılarına, güneş panellerinin takılması\nIII. Petrol çıkarılması mümkün olan yerlerde, ısınmanın petrol ürünleri ile sağlanması\n\nYukarıda verilen örneklerin hangilerinde, yenilenebilir enerji kaynaklarının avantajlı durumlarından bahsedilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "Rüzgâr (I) ve güneş (II) yenilenebilir enerji kaynaklarıdır; bu kaynakların verimli olduğu yerlerde rüzgâr gülü ve güneş paneli kurulması yenilenebilir enerji kaynaklarının avantajlı kullanımına örnektir. Petrol ise fosil yakıt olup yenilenemez bir enerji kaynağıdır (III yanlış)."
+  },
+  {
+    "id": "fiz_04_345_019",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Berkay, bir K cismini, 2t sürede, F kuvvetiyle 3x kadar çekiyor.\nMehmet ise, 3F kuvvetiyle başka bir cismi t süre çekiyor.\n\nMehmet'in cisme uyguladığı güç Berkay'ınki ile aynı olduğuna göre, Mehmet cismi kaç x kadar çekmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 1/2",
+      "C) 2",
+      "D) 3/2",
+      "E) 3"
+    ],
+    "cevap": "B) 1/2",
+    "aciklama": "Fizikte güç (P), birim zamanda yapılan iştir ve P = W / t formülüyle bulunur. Kuvvetin yaptığı iş ise W = F × Δx (kuvvet × yer değiştirme) ile hesaplanır.\n\n1. Berkay'ın yaptığı iş: W_Berkay = F × 3x = 3Fx\n   Berkay'ın uyguladığı güç: P_Berkay = 3Fx / (2t)\n\n2. Mehmet'in cismi çektiği mesafeye d diyelim.\n   Mehmet'in yaptığı iş: W_Mehmet = 3F × d\n   Mehmet'in uyguladığı güç: P_Mehmet = 3Fd / t\n\nİki güç birbirine eşit olduğuna göre:\n3Fx / (2t) = 3Fd / t\n\nHer iki taraftaki 3F ve t ifadeleri sadeleştiğinde:\nd = x / 2 = (1/2) x bulunur. Yani Mehmet cismi 1/2 x kadar çekmiştir."
+  },
+  {
+    "id": "fiz_04_345_020",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Bilgi: İş yapabilme yeteneğine enerji denir.\n\nBuna göre,\nI. Atın, arkasına bağlı arabayı çekebilmesi için, beslenmesi gerekir.\nII. Asansörün çalışması için elektrik enerjisi gerekir.\nIII. Otomobilin hareket edebilmesi için yakıt alması gerekir.\n\ncümlelerinden hangileri, iş ve enerji arasındaki ilişkiye örnek olarak verilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Fizikte enerji \"iş yapabilme yeteneği\" olarak tanımlanır; bir sistemin iş yapabilmesi için enerji harcaması gerekir.\n\nI. Atın arabayı çekebilmesi (kuvvet uygulayıp yol aldırarak iş yapabilmesi) için besinlerden enerji alması gerekir. Doğrudur.\nII. Asansörün yük taşıyarak iş yapabilmesi için elektrik enerjisine ihtiyacı vardır. Doğrudur.\nIII. Otomobilin motorunun iş yapıp aracı hareket ettirebilmesi için yakıttaki kimyasal enerjiye ihtiyacı vardır. Doğrudur.\n\nHer üç ifade de iş yapabilmek için enerji gerektiğini gösterdiğinden örnek olarak verilebilir."
+  },
+  {
+    "id": "fiz_04_345_021",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "İş ve enerji ile ilgili,\nI. Havaya sıçrayıp kollarını yükselterek voleybol topuna vuran bir sporcu, kollarındaki kinetik enerjiyi topa aktararak, top üzerinde iş yapmış olur.\nII. Yerdeki sopayı alarak dizinde kıran bir kişi, diziyle sopayı kırma esnasında iş yapmış olur.\nIII. Yerde durmakta olan bir koliyi havaya kaldıran bir kişi, kolinin, hem kinetik, hem de potansiyel enerjisini arttırmış olur.\n\nile verilen örneklerden hangileri doğru olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Fizikte bir cismin enerjisindeki değişim, o cisim üzerinde iş yapıldığını gösterir.\n\nI. Sporcu kollarını hareket ettirip voleybol topuna vurduğunda, kollarındaki kinetik enerjinin bir kısmını topa aktarır ve topa kuvvet uygulayıp yer değiştirmesini sağlar; yani top üzerinde iş yapmış olur. Doğru olabilir.\nII. Kişi sopayı diziyle kırarken sopaya kuvvet uygular ve sopanın şeklini değiştirip parçalarının yer değiştirmesine neden olur; bu esnada fiziksel anlamda iş yapmış olur. Doğru olabilir.\nIII. Yerde durmakta olan (hızı ve yüksekliği sıfır olan) bir koliyi yukarı doğru hızlandırarak kaldıran kişi, kolinin hem yerden yüksekliğini (potansiyel enerjisini) hem de hızını (kinetik enerjisini) artırmış olabilir. Doğru olabilir.\n\nSoruda \"doğru olabilir\" sorulduğu için üç örnek de doğrudur."
+  },
+  {
+    "id": "fiz_04_345_022",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "I. Hidroelektrik\nII. Rüzgar enerjisi\nIII. Güneş enerjisi\nIV. Doğalgaz\nV. Nükleer enerji santralleri\n\nYukarıda verilen enerji kaynaklarından hangileri, çevre kirliliğine neden olmayan enerji kaynaklarındandır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve III",
+      "B) II ve III",
+      "C) I, II ve III",
+      "D) I, II, III ve IV",
+      "E) III, IV ve V"
+    ],
+    "cevap": "C) I, II ve III",
+    "aciklama": "Enerji kaynakları çevreye olan etkilerine göre temiz (yenilenebilir) ve kirlilik oluşturabilen kaynaklar olarak ayrılır:\n\n- Hidroelektrik (I), rüzgar enerjisi (II) ve güneş enerjisi (III) yenilenebilir enerji kaynaklarıdır; elektrik üretimi sırasında zararlı gaz veya atık çıkarmadıkları için çevre kirliliğine neden olmayan temiz kaynaklar arasında yer alırlar.\n- Doğalgaz (IV) bir fosil yakıttır; yakıldığında atmosfere karbondioksit gibi sera gazları salarak çevre kirliliğine yol açar.\n- Nükleer enerji santralleri (V) ise radyoaktif atık ürettikleri için çevre kirliliği riski oluşturan kaynaklar arasında değerlendirilir.\n\nBu nedenle çevre kirliliğine neden olmayan kaynaklar I, II ve III'tür."
+  },
+  {
+    "id": "fiz_04_345_023",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Kullanıldıkça tükenmeyen, sürekli ve tekrar kullanılabilen temiz enerji kaynaklarına yenilenebilir enerji kaynakları denir.\n\nBuna göre,\nI. Dalga\nII. Rüzgar\nIII. Kömür\nIV. Nükleer enerji\nile verilen enerji kaynaklarından hangileri, yenilenebilir enerji kaynağıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) I ve III",
+      "C) II ve III",
+      "D) III ve IV",
+      "E) I, II ve IV"
+    ],
+    "cevap": "A) I ve II",
+    "aciklama": "Doğada sürekli var olan ve kullanıldıkça tükenmeyen enerji kaynaklarına yenilenebilir enerji kaynakları denir. Dalga ve rüzgar enerjisi doğadaki sürekli hareketlerden elde edildiği için tükenmez ve yenilenebilir enerji kaynağıdır. Kömür fosil bir yakıttır ve rezervleri sınırlı olduğu için yenilenemez. Nükleer enerji ise uranyum gibi sınırlı radyoaktif elementlere dayandığı için yenilenemez enerji kaynakları arasında yer alır. Bu nedenle doğru cevap A) I ve II'dir."
+  },
+  {
+    "id": "fiz_04_345_024",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Günlük hayatta karşılaşılan bazı olaylar aşağıdaki gibi ifade edilmiştir.\n\nI. Bir futbolcunun ayağına gelen topa vurması\nII. Bir öğrencinin, telefonun dokunmatik ekranına dokunarak, bir uygulamayı açması\nIII. Yokuş yukarı doğru, bir aracın sabit hızla ilerlemesi\n\nBuna göre, bu olayların hangilerinde fiziksel anlamda iş yapılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve III",
+    "aciklama": "Fiziksel anlamda iş yapılabilmesi için cisme bir kuvvet uygulanmalı ve cisim bu kuvvet doğrultusunda yer değiştirmelidir (W = F × Δx). Ayrıca bir sistemin mekanik enerjisi değişiyorsa iş yapılmış demektir.\n\nI. Futbolcu topa kuvvet uygular ve top bu kuvvet doğrultusunda hareket ederek yer değiştirir; dolayısıyla fiziksel anlamda iş yapılmıştır.\nII. Telefonun dokunmatik ekranına dokunulduğunda ekran kuvvet doğrultusunda yer değiştirmez, yalnızca dokunma algılanır; bu nedenle fiziksel anlamda iş yapılmamıştır.\nIII. Yokuş yukarı sabit hızla çıkan aracın motoru hareket yönünde kuvvet uygular ve araç bu yönde yer değiştirir (yer çekimi potansiyel enerjisi artar); bu yüzden fiziksel anlamda iş yapılmıştır.\n\nDoğru cevap C) I ve III'tür."
+  },
+  {
+    "id": "fiz_04_345_025",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Uluslararası SI birim sisteminde verilen,\n\nI. Joule / saniye\nII. Watt\nIII. Newton . metre\n\nbirimlerinden hangileri, güç birimi yerine kullanılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Güç (P), birim zamanda yapılan iş veya harcanan enerjidir ve P = W / t formülü ile hesaplanır. İşin SI birimi Joule (J), zamanın SI birimi saniye (s) olduğundan güç birimi Joule / saniye olur. SI birim sisteminde 1 Joule / saniye değeri özel olarak 1 Watt (W) olarak adlandırılır. III. öncüldeki Newton · metre ise kuvvet × yol (F × Δx) çarpımından elde edilen iş veya enerji birimidir (1 N·m = 1 Joule), güç birimi değildir. Bu nedenle I ve II güç birimi yerine kullanılabilir. Doğru cevap C) I ve II'dir."
+  },
+  {
+    "id": "fiz_04_345_026",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Sürtünmelerin ihmal edildiği bir ortamda, yukarı doğru sabit 20 m/s lik hızla yükselen 4 kg kütleli bir balonun kütle merkezi yerden h yüksekliğinde iken, yere göre mekanik enerjisi 1000 joule dür.\n\nBuna göre, h yüksekliği kaç metredir? (g = 10 m/s² alınız.)",
+    "gorsel": null,
+    "siklar": [
+      "A) 2",
+      "B) 4",
+      "C) 5",
+      "D) 10",
+      "E) 20"
+    ],
+    "cevap": "C) 5",
+    "aciklama": "Bir cismin mekanik enerjisi, kinetik enerjisi ile potansiyel enerjisinin toplamına eşittir: E_mekanik = E_k + E_p.\n\n1. Önce kinetik enerjiyi bulalım:\nE_k = ½ × m × v²\nE_k = ½ × 4 × 20² = 2 × 400 = 800 joule\n\n2. Toplam mekanik enerji 1000 joule olduğuna göre potansiyel enerji:\nE_p = E_mekanik - E_k = 1000 - 800 = 200 joule\n\n3. Yer çekimi potansiyel enerjisi formülünden (E_p = m × g × h) yüksekliği bulalım:\n200 = 4 × 10 × h\n200 = 40 × h\nh = 5 metre bulunur.\n\nDoğru cevap C) 5'tir."
+  },
+  {
+    "id": "fiz_04_345_027",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Sürtünmelerin ihmal edildiği bir ortamda, yerden h yüksekliğindeki bir noktadan serbest bırakılan m kütleli bir top, yere ilk çarptığında, yere göre mekanik enerjisinin %20 sini kaybediyor.\n\nTop yerden ikinci kez zıpladığında yere göre mekanik enerjisinin %25 ini kaybettiğine göre, topun bu anda sahip olduğu kinetik enerjisi, ilk bırakıldığı andaki mekanik enerjisinin kaç katıdır?\n(Topun yarıçapı önemsenmeyecek kadar küçüktür.)",
+    "gorsel": null,
+    "siklar": [
+      "A) 16/25",
+      "B) 3/5",
+      "C) 1/2",
+      "D) 2/5",
+      "E) 1/5"
+    ],
+    "cevap": "B) 3/5",
+    "aciklama": "Topun başlangıçtaki mekanik enerjisine 100E diyelim. Yere ilk çarptığında mekanik enerjisinin %20'sini (20E) kaybederek 80E mekanik enerjiyle zıplar. Yere ikinci kez çarpıp zıpladığında ise kalan 80E enerjisinin %25'ini (80E × 25/100 = 20E) kaybeder ve geriye 60E mekanik enerjisi kalır. Tam yerden zıpladığı anda yüksekliği sıfır olduğu için potansiyel enerjisi yoktur; yani 60E enerjisinin tamamı kinetik enerjidir. Bu kinetik enerjinin ilk bırakıldığı andaki mekanik enerjiye oranı 60E / 100E = 3/5 bulunur."
+  },
+  {
+    "id": "fiz_04_345_028",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Atmosfere girip yere doğru ilerleyen bir meteorun sıcaklığı, taşa etki eden sürtünme kuvvetinin etkisiyle artmaktadır.\n\nBuna göre, hareket sırasında,\nI. Meteorun mekanik enerjisi azalır.\nII. Sürtünme kuvvetinin yaptığı iş ısı enerjisine dönüşür.\nIII. Meteorun kinetik enerjisi azalır.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Sürtünme kuvveti harekete zıt yönde negatif iş yaptığı için meteorun mekanik enerjisi korunmaz ve azalır (I kesinlikle doğrudur). Kaybedilen bu mekanik enerji, yani sürtünme kuvvetinin yaptığı iş ısı enerjisine dönüşür; meteorun sıcaklığının artması da bunu gösterir (II kesinlikle doğrudur). Meteor düşerken yerçekimi pozitif, sürtünme negatif iş yapar; net kuvvetin yönüne bağlı olarak meteor hızlanabilir, sabit hızla ilerleyebilir veya yavaşlayabilir. Bu nedenle kinetik enerjisinin azaldığı kesin değildir (III kesin değildir)."
+  },
+  {
+    "id": "fiz_04_345_029",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Kütlesi 50 kg olan bir öğrencinin öğle arasında yediği yemeğin enerji değeri 50 kJ olup, öğrenci bu enerjinin %25 ini işe dönüştürebilmektedir.\n\nBuna göre bu öğrenci, işe dönüştürdüğü enerji ile, bir merdiven üzerinde en fazla kaç m yükselebilir?\n(g = 10 m/s² alınız. Sürtünmeler önemsizdir.)",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 10",
+      "C) 20",
+      "D) 25",
+      "E) 40"
+    ],
+    "cevap": "D) 25",
+    "aciklama": "Öğrencinin yediği yemeğin enerjisi 50 kJ = 50 000 J'dür. Öğrenci bu enerjinin %25'ini işe dönüştürebildiğine göre kullanabileceği enerji 50 000 × 25/100 = 12 500 J olur. Merdivenden en fazla yükselebilmesi için bu enerjinin tamamının yerçekimi potansiyel enerjisine (m × g × h) dönüşmesi gerekir: 12 500 = 50 × 10 × h eşitliğinden 500 × h = 12 500 ve h = 25 m bulunur."
+  },
+  {
+    "id": "fiz_04_345_030",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Bir evde çalışan bazı elektrikli aletlerin günlük çalışma sürelerini ve güçlerini gösteren tablo aşağıdaki gibidir.\n\n• Elektrikli ısıtıcı — Günlük çalışma süresi: 2 saat, Gücü: 2000 Watt\n• Ütü — Günlük çalışma süresi: 5 saat, Gücü: 1600 Watt\n• Tost makinesi — Günlük çalışma süresi: 1 saat, Gücü: 1000 Watt\n\nBuna göre, bu aletlerin 1 günde harcadıkları toplam elektrik enerjisi kaç kWh tir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 8",
+      "B) 10",
+      "C) 12",
+      "D) 13",
+      "E) 16"
+    ],
+    "cevap": "D) 13",
+    "aciklama": "Harcanan elektrik enerjisi E = Güç × Zaman formülüyle hesaplanır ve kWh birimi için güç kW (1 kW = 1000 Watt) cinsinden alınır.\n• Elektrikli ısıtıcı: 2000 W = 2 kW → 2 kW × 2 saat = 4 kWh\n• Ütü: 1600 W = 1,6 kW → 1,6 kW × 5 saat = 8 kWh\n• Tost makinesi: 1000 W = 1 kW → 1 kW × 1 saat = 1 kWh\nToplam harcanan enerji = 4 + 8 + 1 = 13 kWh bulunur."
+  },
+  {
+    "id": "fiz_04_345_031",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Elektronik bir cihaz aldığı enerjiyi birden fazla enerji şekline dönüştürerek kullanmaktadır.\n\nPille çalışan bir radyonun çalışması sırasında kullandığı enerji ve bu enerjiyi dönüştürdüğü diğer enerji çeşitlerine,\n\nI. Kimyasal enerji\nII. Ses enerjisi\nIII. Elektrik enerjisi\nIV. Esneklik potansiyel enerjisi\nV. Isı enerjisi\n\nöncüllerinden hangileri örnek olarak verilemez?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve IV",
+      "B) IV ve V",
+      "C) Yalnız IV",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) Yalnız IV",
+    "aciklama": "Enerji yoktan var edilemez, ancak bir türden başka bir türe dönüşebilir. Pille çalışan bir radyoda süreç şu şekilde işler: Pilin içinde depolanmış olan kimyasal enerji (I), devre çalıştığında elektrik enerjisine (III) dönüşür. Bu elektrik enerjisi de radyonun hoparlörü aracılığıyla ses enerjisine (II) ve devre elemanlarının ısınması nedeniyle bir miktar ısı enerjisine (V) dönüşür. Buna karşılık esneklik potansiyel enerjisi (IV), gerilmiş yay veya lastik gibi esnek cisimlerin şekil değişikliği sonucunda depoladığı enerjidir; pille çalışan bir radyonun çalışmasında kullanılan ya da dönüştürülen bir enerji çeşidi değildir. Bu yüzden örnek olarak verilemeyen yalnız IV'tür. Doğru cevap C şıkkıdır."
+  },
+  {
+    "id": "fiz_04_345_032",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "Orta",
+    "soru": "Yenilenebilir ve yenilenemez enerji kaynakları ile ilgili,\n\nI. Bir depodaki doğalgaz yakıldığında, enerjisini kimyasal enerjiye dönüştürür.\nII. Yenilenebilir enerji kaynaklarından jeotermal enerji, ancak yeraltı sularının sıcak olduğu bölgelerde üretilebilir.\nIII. Dalga enerjisi, denizin yüzeyinde veya yüzey altındaki dalga basınçlarından elde edilir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Öncülleri tek tek inceleyelim:\nI. Doğalgaz gibi fosil yakıtlar zaten içlerinde kimyasal enerji depolar. Yakıldıklarında bu kimyasal enerji ısı (ve ışık) enerjisine dönüşür; yani enerji kimyasal enerjiye dönüşmez, kimyasal enerjiden ısı enerjisine dönüşüm olur. Bu nedenle I. yargı yanlıştır.\nII. Jeotermal enerji, yer altındaki sıcak su ve buhar kaynaklarından elde edilen yenilenebilir bir enerji türüdür; dolayısıyla yalnızca yeraltı sularının sıcak olduğu bölgelerde üretilebilir. II. yargı doğrudur.\nIII. Dalga enerjisi, deniz ve okyanusların yüzeyindeki dalga hareketlerinden ya da yüzey altındaki dalga basınç farklarından yararlanılarak elektrik üretilen yenilenebilir bir enerji kaynağıdır. III. yargı doğrudur.\nBu durumda doğru olanlar II ve III'tür. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_04_345_033",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Bir fizik öğretmeni enerji konusunu öğrencilerine anlattıktan sonra, onlardan enerji verimliliğinin nasıl artırılabileceğine yönelik günlük hayatta yapılması gereken uygulamalara örnekler vermesini istemiş, öğrencilerden de\n\nBeyza: Çamaşır makinelerini tam dolu iken çalıştırmak ya da az miktarda çamaşır varsa, makinenin az su almasını sağlamak\nHakan: Binalara dış cephe yalıtımı yapmak\nEsra: Binanın merdiven aydınlatmalarında, harekete duyarlı sensörler kullanmak\n\ngibi örnekler vermiştir.\n\nBuna göre, hangi öğrencinin verdiği örnek doğru olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız Hakan",
+      "B) Beyza ve Hakan",
+      "C) Beyza ve Esra",
+      "D) Hakan ve Esra",
+      "E) Beyza, Hakan ve Esra"
+    ],
+    "cevap": "E) Beyza, Hakan ve Esra",
+    "aciklama": "Enerji verimliliği, aynı işi veya hizmeti daha az enerji tüketerek gerçekleştirmektir. Öğrencilerin verdiği örnekleri tek tek inceleyelim:\n- Beyza: Çamaşır makinesini tam dolu çalıştırmak ya da az çamaşır varken makinenin daha az su almasını sağlamak, özellikle suyun ısıtılması için harcanan elektrik enerjisini ve su tüketimini azaltır. Doğrudur.\n- Hakan: Binalara dış cephe ısı yalıtımı yapmak, kışın ısının dışarı kaçmasını, yazın ise dışarıdaki sıcaklığın içeri girmesini azaltarak ısıtma ve soğutma için harcanan enerjiyi düşürür. Doğrudur.\n- Esra: Merdiven aydınlatmalarında harekete duyarlı sensör kullanmak, lambaların yalnızca ortamda hareket varken yanmasını sağlayarak gereksiz elektrik enerjisi tüketimini önler. Doğrudur.\nHer üç öğrencinin örneği de günlük hayatta enerji verimliliğini artırmaya yönelik doğru uygulamalardır. Doğru cevap E) Beyza, Hakan ve Esra olur."
+  },
+  {
+    "id": "fiz_04_345_034",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "I. Vantilatör\nII. Elektrikli su ısıtıcısı\nIII. Cep telefonu\nIV. Ütü\nV. Tost makinesi\n\nYukarıda verilen cihazlardan kaç tanesi çalıştığında, elektrik enerjisinin bir kısmını ya da tamamını ısı enerjisine dönüştürür?",
+    "gorsel": null,
+    "siklar": [
+      "A) 5",
+      "B) 4",
+      "C) 3",
+      "D) 2",
+      "E) 1"
+    ],
+    "cevap": "A) 5",
+    "aciklama": "Elektrikli cihazlar çalışırken içlerindeki devre elemanlarının elektrik akımına gösterdiği direnç ve hareketli parçalar arasındaki sürtünme nedeniyle elektrik enerjisinin bir kısmı ya da tamamı mutlaka ısı enerjisine dönüşür. Elektrikli su ısıtıcısı, ütü ve tost makinesi doğrudan ısı üretmek için tasarlanmışken; vantilatör ve cep telefonu da çalışırken ısınır. Dolayısıyla verilen 5 cihazın tamamı elektrik enerjisinin bir kısmını veya tamamını ısı enerjisine dönüştürür. Doğru cevap A şıkkıdır."
+  },
+  {
+    "id": "fiz_04_345_035",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Günlük hayatta karşılaştığımız bazı olaylar aşağıdaki gibi ifade edilmiştir.\n\nI. Klimanın kullanıldığı durumlarda, odanın kapı ve pencerelerini kapatmak\nII. Kullanılmayan cam, kağıt ve plastik malzemelerinin geri dönüşümü yapmak\nIII. Buzdolabının kapağını, işimiz bittikten sonra kapatmak\n\nBuna göre, bu olayların hangileri, enerji tasarrufu yapmak amacıyla gerçekleştirilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Enerji tasarrufu, aynı işi daha az enerji harcayarak yapmak veya gereksiz enerji kaybını önlemektir:\nI. Klima çalışırken kapı ve pencerelerin kapatılması dış ortamla ısı alışverişini engelleyerek klimanın daha az enerji tüketmesini sağlar.\nII. Cam, kağıt ve plastik gibi malzemelerin geri dönüşümü, bu malzemelerin sıfırdan üretilmesine kıyasla çok daha az enerji gerektirir ve ciddi enerji tasarrufu sağlar.\nIII. Buzdolabı kapağının kapatılması içeriye sıcak hava girmesini önleyerek soğutma motorunun gereksiz yere çalışmasını ve fazla elektrik tüketmesini engeller.\nÜç olay da enerji tasarrufu amacıyla yapılır. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_04_345_036",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "İnsan nüfusunun giderek artması ve bazı enerji kaynaklarının tükenmeye başlaması, insanların, yeni ve sürdürülebilir enerji kaynaklarına yönelmesine sebep olmaktadır.\n\nBuna göre,\nI. Rüzgar enerjisi\nII. Dalga enerjisi\nIII. Jeotermal enerji\n\nile verilen enerji kaynaklarından hangileri, bu yeni kaynaklara örnek olarak verilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Fosil yakıtlar (kömür, petrol, doğalgaz) gibi kaynaklar zamanla tükenen yenilenemez enerji kaynaklarıdır. Buna karşılık doğada sürekli var olan, çevreye zararı çok az olan ve tükenmeyen kaynaklara yenilenebilir (sürdürülebilir) enerji kaynakları denir. Rüzgar enerjisi, deniz ve okyanuslardaki hareketten elde edilen dalga enerjisi ve yer altındaki sıcak su/buhardan elde edilen jeotermal enerji yenilenebilir ve sürdürülebilir enerji kaynaklarıdır. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_04_345_037",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Okuldan eve geldikten sonra annesinin hazırladığı yemeği yiyip, arkadaşlarıyla basketbol oynamaya giden Serhan, oyun sırasında,\n\nI. Hareket enerjisini ısı enerjisine dönüştürmüştür.\nII. Kimyasal enerjiyi, potansiyel enerjiye dönüştürmüştür.\nIII. Kimyasal enerjiyi, kinetik enerjiye dönüştürmüştür.\n\nyargılarından hangileri doğru olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Yediğimiz besinler vücudumuzda kimyasal enerji olarak depolanır. Serhan basketbol oynarken:\nI. Koşma ve hareket etme sırasında sürtünme ve vücut ısısının artmasıyla hareket enerjisinin bir kısmı ısı enerjisine dönüşebilir.\nII. Potaya veya ribaunda zıpladığında yerden yüksekliği artar; böylece besinlerden aldığı kimyasal enerjiyi yer çekimi potansiyel enerjisine dönüştürmüş olur.\nIII. Sahada koşup hızlandığında besinlerden aldığı kimyasal enerjiyi hareket (kinetik) enerjisine dönüştürmüş olur.\nÜç yargı da doğru olabilir. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_04_345_038",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "İş sözcüğünün, fizik biliminde kullanılan anlamı ile günlük hayattaki anlamı farklıdır.\n\nBuna göre,\nI. Bir dozerin, yerde duran bir yığın kumu, bir binanın yanına götürmesi için, sürtünme kuvvetine karşı iş yapması gerekir.\nII. Bir şantiyede, dozer kullanan bir işçinin, sabahtan akşama kadar çok iş yapması gerekir.\nIII. Akşam mesai bitiminde, işçinin, kullandığı dozerin temizliğini yapması da bir iştir.\n\ncümlelerin hangisinde \"iş\" kelimesi, günlük hayattaki anlamı ile kullanılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) Yalnız III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Fizikte iş yapılabilmesi için cisme bir kuvvet uygulanması ve cismin bu kuvvet doğrultusunda yer değiştirmesi gerekir.\nI. cümlede dozer, kumu sürtünme kuvvetine karşı hareket ettirip yerini değiştirdiği için \"iş\" fizik bilimi anlamında kullanılmıştır.\nII. cümlede işçinin sabahtan akşama kadar çok çalışması, III. cümlede ise dozerin temizliğini yapması günlük hayattaki \"çalışma, görev, uğraş\" anlamındadır.\nBu nedenle II ve III. cümlelerde günlük hayattaki anlamı kullanılmıştır. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_04_345_039",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Sürtünmeli bir ortamda, yerden h kadar yükseklikten serbest bırakılan bir top, su dolu kabın içine düşerek suyun çevreye sıçramasına neden oluyor.\n\nBuna göre,\nI. Yerçekimi kuvveti, top üzerinde iş yapmıştır.\nII. Top, kaptaki su üzerinde iş yapmıştır.\nIII. Aynı olay sürtünmesiz bir ortamda tekrarlansaydı, kaptan daha fazla su sıçrardı.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "I. Top aşağı doğru düşerken yerçekimi kuvveti topun hareketiyle aynı yönde etki edip yer değiştirmesini sağladığı için top üzerinde iş yapmıştır (Doğru).\nII. Top suya çarptığında suya kuvvet uygulayarak suyun hareket edip sıçramasını sağladığı için su üzerinde iş yapmıştır (Doğru).\nIII. Sürtünmeli ortamda topun mekanik enerjisinin bir kısmı hava direnci nedeniyle ısıya dönüşür. Ortam sürtünmesiz olsaydı enerji kaybı yaşanmayacak, top suya daha büyük kinetik enerjiyle çarpacak ve daha fazla su sıçramasına neden olacaktı (Doğru).\nBu yüzden üç yargı da doğrudur. Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_04_345_040",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "4. İş, Güç ve Enerji",
+    "seviye": "ÖSYM Tarzı",
+    "soru": "Oğuz, yerden h kadar yükseklikte bulunan m kütleli bir bilyeyi, t = 0 anında belli bir kinetik enerji ile fırlatıyor. Daha sonra bilyenin t ve 2t anlarındaki kinetik ve yere göre potansiyel enerjilerini ölçüp aşağıdaki tabloyu hazırlıyor.\n\nZaman | Kinetik enerji | Potansiyel enerji\nt anı | 4E | 3E\n2t anı | 5E | E\n\nBuna göre, Oğuz'un hazırladığı tablodaki verilere bakarak,\nI. 0 - t zaman aralığında bilyenin kinetik enerjisi artmıştır.\nII. t - 2t zaman aralığında bilyenin hız büyüklüğü artmıştır.\nIII. Bilyenin mekanik enerjisi korunmuştur.\n\nsonuçlarından hangilerine ulaşılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "I. Tabloda bilyenin fırlatıldığı t = 0 anındaki kinetik enerji değeri verilmemiştir. Bu yüzden 0 - t aralığında kinetik enerjinin artıp artmadığı bilinemez (Ulaşılamaz).\nII. Kinetik enerji formülü E_k = ½ × m × v² şeklindedir. Bilyenin kütlesi (m) sabit olduğuna göre, t anında 4E olan kinetik enerjinin 2t anında 5E'ye çıkması hız büyüklüğünün (v) arttığını kesin olarak gösterir (Ulaşılabilir).\nIII. Mekanik enerji, kinetik ve potansiyel enerjilerin toplamıdır. t anında mekanik enerji 4E + 3E = 7E iken, 2t anında 5E + E = 6E olmuştur. Mekanik enerji azaldığı için korunmamıştır (Ulaşılamaz).\nBu nedenle yalnızca II. sonuca ulaşılabilir. Doğru cevap B şıkkıdır."
   }
 ]

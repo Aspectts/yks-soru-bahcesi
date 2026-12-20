@@ -542,5 +542,1161 @@
     ],
     "cevap": "E) II ve III",
     "aciklama": "Deniz seviyesinde su ve buzun hal değişim (erime-donma) sıcaklığı 0 °C'dir. Isıl denge sağlandığında buzun kütlesinin azalması, buzun bir kısmının veya tamamının eridiğini gösterir. Buzun eriyebilmesi için sudan buza ısı aktarılması şarttır; bu da suyun sıcaklığının başlangıçta kesinlikle 0 °C'nin üstünde olmasını gerektirir (III doğru). Eğer su başlangıçta 0 °C olsaydı, buza ısı verip onu eritemezdi (I yanlış). Başlangıçta buzun sıcaklığı 0 °C olabileceği gibi 0 °C'nin altında da olabilir (II olabilir): Örneğin +40 °C suya -10 °C buz atıldığında, su buza ısı vererek önce buzun sıcaklığını 0 °C'ye getirir, kalan ısıyla da buzun bir kısmını veya tamamını eritip kütlesini azaltabilir."
+  },
+  {
+    "id": "fiz_05_bs_vis_001",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "X, Y ve Z sıvılarının donma ve kaynama noktası değerleri aşağıdaki tabloda gösterilmektedir. Ayrıca K, L ve M şehirlerinde ölçülen en yüksek ve en düşük sıcaklıklar da tabloda yer almaktadır.\nBuna göre, aşağıdaki seçeneklerin hangisi K, L ve M şehirlerinde; X, Y ve Z sıvıları kullanılarak yapılan termometrelerin sıcaklık değerlerinin her zaman okunabileceğini gösterir?",
+    "gorsel": "img/fiz_bs_p71_q3.jpg",
+    "siklar": [
+      "A) K: X ve Y, L: Z, M: Z",
+      "B) K: Z, L: X, M: Z",
+      "C) K: Z, L: Z, M: X",
+      "D) K: Z, L: X ve Y, M: X ve Y",
+      "E) K: X, L: Y, M: Z"
+    ],
+    "cevap": "D) K: Z, L: X ve Y, M: X ve Y",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nBir sıvılı termometrenin sıcaklığı ölçebilmesi için, ortam sıcaklığının sıvının donma noktasından yüksek (veya donmamış), kaynama noktasından düşük (sıvı hâlde) olması gerekir:\n1. K şehri (-40 °C ile +22 °C arası):\n   - X (10 °C ile 80 °C): -40 °C'de donmuş olur, ölçemez.\n   - Y (-20 °C ile 110 °C): -40 °C'de donmuş olur, ölçemez.\n   - Z (-50 °C ile 40 °C): -50 ≤ -40 ve +22 ≤ 40 olduğu için tüm aralığı ölçer. → K: Z\n2. L şehri (+15 °C ile +48 °C arası):\n   - X (10 °C ile 80 °C): 10 ≤ 15 ve 48 ≤ 80 olduğu için ölçer.\n   - Y (-20 °C ile 110 °C): -20 ≤ 15 ve 48 ≤ 110 olduğu için ölçer.\n   - Z (-50 °C ile 40 °C): +48 °C'de kaynamış olur, ölçemez. → L: X ve Y\n3. M şehri (+46 °C ile +65 °C arası):\n   - X (10 °C ile 80 °C): 10 ≤ 46 ve 65 ≤ 80 olduğu için ölçer.\n   - Y (-20 °C ile 110 °C): -20 ≤ 46 ve 65 ≤ 110 olduğu için ölçer.\n   - Z (-50 °C ile 40 °C): +46 °C ve üstünde gaz hâlindedir, ölçemez. → M: X ve Y\nBu nedenle doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_05_bs_vis_002",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Tuğba, termometre çeşitleri ile yapmış olduğu araştırma sonucunda tabloyu dolduracaktır.\nBuna göre, tabloyu aşağıdakilerden hangisi gibi doldurursa doğru sonuca ulaşmış olur?",
+    "gorsel": "img/fiz_bs_p72_q6.jpg",
+    "siklar": [
+      "A) 1: Sıvılı Termometre, 2: Gazlı Termometre, 3: Metal Termometre",
+      "B) 1: Metal Termometre, 2: Gazlı Termometre, 3: Sıvılı Termometre",
+      "C) 1: Metal Termometre, 2: Sıvılı Termometre, 3: Gazlı Termometre",
+      "D) 1: Gazlı Termometre, 2: Sıvılı Termometre, 3: Metal Termometre",
+      "E) 1: Gazlı Termometre, 2: Metal Termometre, 3: Sıvılı Termometre"
+    ],
+    "cevap": "B) 1: Metal Termometre, 2: Gazlı Termometre, 3: Sıvılı Termometre",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nTermometre çeşitlerinin temel kullanım özelliklerini hatırlayalım:\n1. En yüksek sıcaklık ölçümü (1): Fırınlar, eritme ocakları gibi çok yüksek sıcaklıkların ölçümünde genleşme dayanımı yüksek olan Metal (katılı) Termometreler kullanılır.\n2. En hassas ölçüm (2): Gazlar sıcaklık değişiminden katı ve sıvılara göre çok daha fazla genleştiği için laboratuvarlarda en hassas ölçümler Gazlı Termometreler ile yapılır.\n3. Genel kullanım alanları (3): Günlük hayatta oda, hava veya vücut sıcaklığı gibi orta düzey sıcaklıklarda yaygın olarak Sıvılı Termometreler (cıvalı veya alkollü) kullanılır.\nBuna göre 1: Metal Termometre, 2: Gazlı Termometre, 3: Sıvılı Termometre olmalıdır. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_05_bs_vis_003",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Şekildeki termometrenin sıcaklığı 20°C, suyun sıcaklığı ise 40°C'dir.\nBu termometre ile suyun sıcaklığı ölçüldüğünde,\nI. Termometrenin iç enerjisi artar.\nII. Sudan termometreye enerji geçişi olur.\nIII. Termometre son durumda 40°C'yi ölçer.\nyargılarından hangileri kesinlikle doğru olur?",
+    "gorsel": "img/fiz_bs_p72_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nSuyun sıcaklığı 40 °C, termometrenin sıcaklığı ise 20 °C'dir.\n1. II. yargı: Isı, sıcaklığı yüksek olan maddeden düşük olan maddeye doğru aktarılır. Su (40 °C) termometreden (20 °C) daha sıcak olduğu için sudan termometreye ısı (enerji) geçişi olur. Kesinlikle doğrudur.\n2. I. yargı: Termometre sudan enerji aldığı için taneciklerinin ortalama kinetik enerjisi ve toplam iç enerjisi artar. Kesinlikle doğrudur.\n3. III. yargı: Termometre ısınırken su da termometreye enerji verdiği için bir miktar soğur. Isıl denge 20 °C ile 40 °C arasında bir sıcaklıkta kurulur (örneğin 39,9 °C). Dolayısıyla termometrenin son durumda tam 40 °C'yi ölçmesi kesin değildir (hatta ısı alışverişi nedeniyle 40 °C'den küçük ölçer).\nBu nedenle kesinlikle doğru olanlar I ve II'dir. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_05_bs_vis_004",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Şekildeki ısıca izole edilmiş kalorimetre kabının içinde sıvı ve elektrik ısıtıcısı bulunmaktadır. Elektrikli ısıtıcı çalıştırılarak sıvının sıcaklık artışı ve süresi hesaplanmaktadır.\nBuna göre,\nI. Kaptaki sıvı kütlesi artırılırsa sıvının birim zamandaki sıcaklık değişimi artar.\nII. Aynı kütlede öz ısısı daha büyük sıvı kullanılırsa sıvının birim zamandaki sıcaklık değişimi azalır.\nIII. Isı sığası daha büyük sıvı kullanılırsa sıvının birim zamandaki sıcaklık değişimi artar.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p73_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Isıca yalıtılmış kapta elektrikli ısıtıcı birim zamanda sabit miktarda ısı enerjisi verir (Q = P · t). Sıvının sıcaklığındaki artış Q = m · c · ΔT = C · ΔT bağıntısıyla bulunur (burada m kütle, c öz ısı, C = m · c ısı sığasıdır). Buradan birim zamandaki sıcaklık değişimi ΔT / t = P / (m · c) = P / C olur.\n• I. Yargı: Sıvı kütlesi (m) artırılırsa paydadaki m · c büyür, dolayısıyla birim zamandaki sıcaklık değişimi azalır (artmaz). Yanlıştır.\n• II. Yargı: Aynı kütlede öz ısısı (c) daha büyük sıvı kullanılırsa m · c büyür ve birim zamandaki sıcaklık değişimi azalır. Doğrudur.\n• III. Yargı: Isı sığası (C = m · c) büyürse birim zamandaki sıcaklık değişimi azalır (artmaz). Yanlıştır.\nBu nedenle yalnız II doğrudur."
+  },
+  {
+    "id": "fiz_05_bs_033",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Öz ısı kavramı ile ilgili olarak,\nI. Madde miktarına bağlıdır.\nII. Öz ısısı düşük olan maddelerin sıcaklığını değiştirmek daha az enerji gerektirir.\nIII. Öz ısısı büyük olan maddelerin sıcaklık değişimleri daha hızlı gerçekleşir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Öz ısı (c), bir maddenin 1 gramının sıcaklığını 1 °C değiştirmek için gereken ısı miktarıdır ve maddeler için ayırt edici bir özelliktir.\n• I. Yargı: Öz ısı ayırt edici bir özellik olduğundan madde miktarına (kütleye) bağlı değildir. (Madde miktarına bağlı olan ısı sığasıdır.) Yanlıştır.\n• II. Yargı: Q = m · c · ΔT formülüne göre öz ısısı (c) küçük olan maddelerin aynı kütle ve aynı sıcaklık değişimi için ihtiyaç duyduğu ısı enerjisi (Q) daha azdır. Doğrudur.\n• III. Yargı: Öz ısısı büyük olan maddelerin sıcaklığını 1 °C değiştirmek için daha fazla enerji gerekir; bu yüzden sıcaklık değişimleri daha yavaş gerçekleşir. Yanlıştır.\nBu nedenle yalnız II doğrudur."
+  },
+  {
+    "id": "fiz_05_bs_034",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Eşit kütleli X ve Y maddelerine eşit miktarda enerji veriliyor.\nX maddesinin sıcaklık değişimi, Y maddesinin sıcaklık değişiminden daha fazla olduğuna göre,\nI. X ve Y farklı cins maddelerdir.\nII. X maddesi Y maddesinin katı halidir.\nIII. X ve Y'nin iç enerji değişimleri aynı olur.\nyargılarından hangileri doğru olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Eşit kütleli (m) X ve Y maddelerine eşit miktarda enerji (Q) verildiğinde sıcaklık değişimleri Q = m · c · ΔT ile ilişkilidir. X'in sıcaklık değişimi daha fazla olduğuna göre (ΔT_X > ΔT_Y), öz ısısı daha küçük olmalıdır (c_X < c_Y).\n• I. Yargı: Öz ısıları farklı olduğu için X ve Y farklı cins maddeler olabilir. Doğru olabilir.\n• II. Yargı: Aynı maddenin farklı fiziksel hâllerinin öz ısıları farklıdır (örneğin buzun öz ısısı 0,5 cal/g·°C iken suyun öz ısısı 1 cal/g·°C'dir). Dolayısıyla X maddesi Y maddesinin katı hâli olabilir. Doğru olabilir.\n• III. Yargı: Maddelere eşit miktarda enerji verildiği için (başka bir iş yapılmadığında) her ikisinin de iç enerji değişimi aldıkları enerjiye eşit ve aynı olur. Doğru olabilir.\nBu nedenle I, II ve III doğru olabilir."
+  },
+  {
+    "id": "fiz_05_bs_035",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Yusuf termometresiyle K ve L maddelerinin sıcaklıklarını 10°C ve 20°C olarak ölçmüştür.\nBu sıcaklık ölçüm sonucuna göre,\nI. L maddesinin sahip olduğu ısı K'ninkinden büyüktür.\nII. L maddesinin iç enerjisi K'ninkinden büyüktür.\nIII. L maddesinin sıcaklığı K'ninkinin iki katıdır.\nifadelerinden hangileri kesinlikle yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Sıcaklık ve ısı kavramları fizikte sıkça karıştırılır:\n• I. İfade: Isı, sıcaklık farkından dolayı bir maddeden diğerine aktarılan enerjidir; bir maddenin \"sahip olduğu ısı\" diye bir kavram yoktur. Bu nedenle \"L maddesinin sahip olduğu ısı...\" ifadesi kesinlikle yanlıştır.\n• II. İfade: İç enerji; maddenin kütlesine, cinsine, fiziksel hâline ve sıcaklığına bağlıdır. Kütle ve cinsler bilinmediği için L'nin iç enerjisi K'ninkinden büyük olabilir de olmayabilir de; kesinlikle yanlış değildir.\n• III. İfade: Sıcaklıkların katları yalnızca mutlak sıcaklık ölçeği olan Kelvin (K) cinsinden alınabilir. 10 °C = 283 K ve 20 °C = 293 K olduğundan L'nin sıcaklığı K'ninkinin iki katı değildir. Kesinlikle yanlıştır.\nBu nedenle I ve III kesinlikle yanlıştır."
+  },
+  {
+    "id": "fiz_05_bs_vis_005",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Elif, eşit miktarda aldığı aynı cins sıvıların sıcaklığını T Kelvin ve 2T Kelvin olacak şekilde K ve L kaplarına koyuyor.\nElif daha sonra bu kaplardaki sıvılarla ilgili,\nI. L kabındaki sıvının sıcaklığı K kabındaki sıvının sıcaklığının iki katıdır.\nII. L kabındaki sıvının iç enerjisi K kabındaki sıvının iç enerjisinden büyüktür.\nIII. L kabındaki sıvının ısısı, K kabındaki sıvının ısısından büyüktür.\nyorumlarını yaptığına göre hangi yorumlar doğrudur?",
+    "gorsel": "img/fiz_bs_p74_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: K ve L kaplarında aynı cins ve eşit kütleli (m) sıvılar vardır; sıcaklıkları mutlak sıcaklık birimi olan Kelvin cinsinden T K ve 2T K olarak verilmiştir.\n• I. Yorum: Kelvin termometresi mutlak sıcaklık ölçeğidir ve 0 K mutlak sıfır noktasıdır. Bu nedenle 2T K sıcaklığı, T K sıcaklığının tam iki katıdır. Doğrudur.\n• II. Yorum: Aynı cins ve eşit kütleli iki sıvıdan sıcaklığı daha büyük olan L kabındaki sıvının moleküler ortalama kinetik enerjisi daha büyük olduğu için iç enerjisi de K kabındakinden büyüktür. Doğrudur.\n• III. Yorum: Isı aktarılan bir enerjidir, maddelerin sahip olduğu bir büyüklük değildir. \"Sıvının ısısı\" ifadesi fiziksel olarak yanlıştır.\nBu nedenle I ve II yorumları doğrudur."
+  },
+  {
+    "id": "fiz_05_bs_vis_006",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "İç enerji: Bir maddenin moleküllerinin kinetik ve potansiyel enerjilerinin toplamıdır.\nSıcaklık: Bir maddeyi oluşturan taneciklerin ortalama kinetik enerjisini ifade eden bir ölçüdür.\nBardaktaki suyun bir kısmı boşaltılırsa bardakta kalan suyun iç enerjisi ve sıcaklığı nasıl değişir?\n(Ortam ısıca yalıtılmıştır.)",
+    "gorsel": "img/fiz_bs_p74_q6.jpg",
+    "siklar": [
+      "A) İç enerji: Değişmez, Sıcaklık: Değişmez",
+      "B) İç enerji: Azalır, Sıcaklık: Azalır",
+      "C) İç enerji: Artar, Sıcaklık: Değişmez",
+      "D) İç enerji: Azalır, Sıcaklık: Değişmez",
+      "E) İç enerji: Değişmez, Sıcaklık: Azalır"
+    ],
+    "cevap": "D) İç enerji: Azalır, Sıcaklık: Değişmez",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Bardaktaki suyun bir kısmı boşaltıldığında kalan suyun miktarı (kütlesi ve molekül sayısı) azalır.\n• İç enerji: Bir maddenin tüm moleküllerinin kinetik ve potansiyel enerjilerinin toplamıdır. Molekül sayısı azaldığı için bardakta kalan suyun toplam iç enerjisi azalır.\n• Sıcaklık: Bir maddeyi oluşturan taneciklerin ortalama kinetik enerjisinin bir ölçüsüdür ve madde miktarına bağlı değildir. Ortam ısıca yalıtılmış olduğundan kalan suyun molekül başına düşen ortalama kinetik enerjisi, yani sıcaklığı değişmez.\nBu nedenle iç enerji azalır, sıcaklık değişmez."
+  },
+  {
+    "id": "fiz_05_bs_036",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "K ve L kaplarında eşit kütlede saf su vardır. Bu sular özdeş ısıtıcılar ile farklı süreler ısıtıldığında 100 °C'ye ulaşıyorlar.\nKapların aldığı enerji önemsiz olduğuna göre, bu sularla ilgili olarak,\nI. İlk sıcaklıkları farklıdır.\nII. Isı sığaları farklıdır.\nIII. Öz ısıları farklıdır.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Her iki kapta da eşit kütlede (m) saf su bulunmaktadır.\n• III. Yargı: İki kapta da aynı cins madde (saf su) olduğu için öz ısıları (c) eşittir. Yanlıştır.\n• II. Yargı: Isı sığası C = m · c ile bulunur. Kütleler (m) ve öz ısılar (c) eşit olduğundan ısı sığaları da eşittir. Yanlıştır.\n• I. Yargı: Özdeş ısıtıcılarla farklı süreler ısıtıldıklarında aldıkları ısılar (Q = P · t) farklı olur. Q = m · c · (100 - T_ilk) bağıntısında m ve c eşit iken Q farklı olduğuna göre sıcaklık değişimleri ve dolayısıyla ilk sıcaklıkları (T_ilk) farklıdır. Doğrudur.\nBu nedenle yalnız I doğrudur."
+  },
+  {
+    "id": "fiz_05_bs_vis_007",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Öz ısı ve kütle değerleri Şekil I'deki tabloda verilen maddeler özdeş ısıtıcılarla ısıtıldığında sıcaklığın-zamana bağlı değişim grafikleri Şekil II'deki gibi oluyor.\nBuna göre X, Y grafikleri tabloda verilen hangi maddelere ait olabilir?",
+    "gorsel": "img/fiz_bs_p74_q8.jpg",
+    "siklar": [
+      "A) X: K, Y: N",
+      "B) X: N, Y: K",
+      "C) X: L, Y: K",
+      "D) X: N, Y: M",
+      "E) X: K, Y: M"
+    ],
+    "cevap": "A) X: K, Y: N",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm: Özdeş ısıtıcılar birim zamanda eşit ısı enerjisi verir: Q = P · t = m · c · ΔT = C · ΔT. Buradan sıcaklık–zaman grafiğinin eğimi ΔT / t = P / C olur; yani ısı sığası (C = m · c) küçük olan maddenin sıcaklığı daha hızlı artar (eğimi daha büyüktür).\nTablodan maddelerin ısı sığalarını hesaplayalım:\n• C_K = c · 2m = 2mc\n• C_L = c · 3m = 3mc\n• C_M = 2c · m = 2mc\n• C_N = 3c · m = 3mc\nŞekil II'deki grafikte X'in eğimi Y'nin eğiminden büyük olduğu için C_X < C_Y olmalıdır. Şıklara baktığımızda A şıkkında X = K (2mc) ve Y = N (3mc) için 2mc < 3mc koşulu sağlanır. Diğer şıklarda C_X ≥ C_Y olduğu için uygun değildir.\nBu nedenle doğru cevap X: K, Y: N'dir."
+  },
+  {
+    "id": "fiz_05_bs_037",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Erime sıcaklığındaki X, Y ve Z katı maddeleri ısıca izole bir ortamda K ve L ısıtıcıları ile ısıtılıyor.\n\nBu maddelerden,\nX katısının 20 gramı 5 dakikada K ile\nY katısının 10 gramı 5 dakikada L ile\nZ katısının 50 gramı 25 dakikada L ile\nısıtılarak tamamı sıvı hâle geçiyor.\n\nK ısıtıcısının birim zamanda verdiği enerji L'nin 2 katı olduğuna göre X, Y ve Z maddelerinin erime ısıları L_X, L_Y ve L_Z arasındaki ilişki nedir?",
+    "gorsel": null,
+    "siklar": [
+      "A) L_X = L_Y = L_Z",
+      "B) L_X < L_Y < L_Z",
+      "C) L_X = L_Y > L_Z",
+      "D) L_X = L_Y < L_Z",
+      "E) L_X > L_Y > L_Z"
+    ],
+    "cevap": "A) L_X = L_Y = L_Z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nErime sıcaklığındaki bir katıyı tamamen eritmek için gereken ısı Q = m · L formülüyle bulunur (m: kütle, L: erime ısısı).\n1. L ısıtıcısının birim zamanda verdiği enerjiye P dersek, K ısıtıcısınınki 2P olur.\n2. Her maddeye verilen ısıyı hesaplayalım:\n   • X için: Q_X = (2P) · 5 = 10P → L_X = Q_X / m_X = 10P / 20 = 0,5 P/g\n   • Y için: Q_Y = P · 5 = 5P → L_Y = Q_Y / m_Y = 5P / 10 = 0,5 P/g\n   • Z için: Q_Z = P · 25 = 25P → L_Z = Q_Z / m_Z = 25P / 50 = 0,5 P/g\n3. Üçünün de erime ısısı birbirine eşittir: L_X = L_Y = L_Z. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "fiz_05_bs_vis_008",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "X, Y, Z saf katıları eşit kütleli olup sıcaklık aldıkları enerji grafikleri şekillerdeki gibidir.\n\nBuna göre katıların erime ısıları L_X, L_Y ve L_Z arasındaki büyüklük ilişkisi nedir?",
+    "gorsel": "img/fiz_bs_p77_q2.jpg",
+    "siklar": [
+      "A) L_X = L_Y = L_Z",
+      "B) L_X > L_Y > L_Z",
+      "C) L_X = L_Y > L_Z",
+      "D) L_Z > L_X > L_Y",
+      "E) L_Z > L_Y > L_X"
+    ],
+    "cevap": "D) L_Z > L_X > L_Y",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nSaf katılar hal değiştirirken (erirken) sıcaklıkları sabit kalır, yani grafikteki yatay çizgiler erime sürecini gösterir.\n1. Her maddenin kütlesi eşit (m) olduğu için Q = m · L formülüne göre erime ısısı L, erime sırasında alınan ısı (ΔQ) ile doğru orantılıdır.\n2. Grafiklerden yatay aralıktaki enerji değişimlerini okuyalım:\n   • X (Şekil - I): 3Q - Q = 2Q → L_X = 2Q / m\n   • Y (Şekil - II): 2Q - Q = Q → L_Y = Q / m\n   • Z (Şekil - III): 5Q - 2Q = 3Q → L_Z = 3Q / m\n3. Sıralama L_Z > L_X > L_Y olur. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_05_bs_vis_009",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Kütleleri m, 2m olan aynı maddeden yapılmış K ve L çaydanlıklarının sıcaklıkları 20 °C ve 283 K'dir.\n\nÇaydanlıklar ısıca yalıtılmış ortamda olduğuna göre,\nI. L'nin sıcaklığı K'den büyüktür.\nII. K'nin sıcaklığı L'nin iki katıdır.\nIII. K'den L'ye ısı akışı olur.\nIV. K ve L'nin ısıları eşittir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p77_q3.jpg",
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) III ve IV"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nSıcaklık karşılaştırması ve katı/oran hesabı için Kelvin birimine geçmeliyiz (T(K) = t(°C) + 273):\n• K'nin sıcaklığı: 20 °C = 20 + 273 = 293 K\n• L'nin sıcaklığı: 283 K (= 10 °C)\n\nÖncülleri inceleyelim:\n• I. Yanlış: K'nin sıcaklığı (293 K), L'nin sıcaklığından (283 K) büyüktür.\n• II. Yanlış: Sıcaklık oranı mutlak sıcaklık (Kelvin) üzerinden hesaplanır; 293 K, 283 K'nin iki katı değildir (20 °C / 10 °C = 2 yanıltmacasına dikkat!).\n• III. Doğru: Isı, her zaman sıcaklığı yüksek olan maddeden düşük olan maddeye (K'den L'ye) akar.\n• IV. Yanlış: Bir maddenin sahip olduğu \"ısı\" diye bir kavram yoktur; ısı sadece aktarılan enerjidir.\n\nDoğru cevap yalnız III olan B seçeneğidir."
+  },
+  {
+    "id": "fiz_05_bs_vis_010",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Isıca yalıtılmış ortamda K ve L kaplarında erime sıcaklığında 10 g ve 20 g buz vardır.\n\nKaplar özdeş ısıtıcılarla eşit süre ısıtıldığında L kabındaki buzun tamamı ancak eridiğine göre,\nI. K kabındaki suyun sıcaklığı 0 °C'nin üstündedir.\nII. K ve L kaplarındaki suların ısıları eşittir.\nIII. Isıtma işleminden sonra yeterince beklenirse K kabından L kabına enerji aktarımı olur.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p77_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nBuzun erime sıcaklığı 0 °C'dir. Özdeş ısıtıcılar eşit sürede iki kaba da eşit Q ısısı verir.\n1. L kabındaki 20 g buzun tamamı ancak eridiğine göre, verilen Q ısısı tam olarak 20 g buzu eritmeye yetmiştir. Son durumda L kabında 0 °C'de 20 g su vardır.\n2. K kabında ise 10 g buz vardır; bunu eritmek için Q/2 kadar ısı yeterlidir. Kalan Q/2 ısı, eriyen 10 g suyun sıcaklığını 0 °C'nin üzerine çıkarır.\n\nÖncülleri değerlendirelim:\n• I. Doğru: K kabındaki suyun sıcaklığı 0 °C'nin üstündedir.\n• II. Yanlış: Maddelerin \"ısısı\" olmaz (ısı aktarılan enerjidir).\n• III. Doğru: K kabı (>0 °C) L kabından (0 °C) daha sıcak olduğu için ısıl denge sağlanana kadar K'den L'ye enerji (ısı) aktarımı olur.\n\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_05_bs_038",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Sıvılar donarken dışarıya enerji verir, buharlaşmak için dışarıdan enerji alırlar.\n\nBu ilkeden faydalanarak;\nI. Terleyen insan üşür.\nII. Güneş altına kesilerek konulan karpuz soğur.\nIII. Göller ve denizler yüzeylerinden donmaya başlar.\n\nyargılarından hangileri açıklanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nVerilen ilke \"donarken ısı verme\" ve \"buharlaşırken çevreden ısı alma\" üzerinedir:\n• I. Doğru: Terleyen insanın vücudundaki ter buharlaşırken deriden ısı alır, bu nedenle kişi üşür.\n• II. Doğru: Kesilen karpuzun yüzeyindeki su buharlaşırken karpuzdan ısı alır ve karpuz soğur.\n• III. Yanlış: Göllerin ve denizlerin yüzeyden donmaya başlaması hal değişimi sırasındaki ısı alışverişiyle değil, suyun +4 °C'de en yüksek özkütleye sahip olmasıyla (özkütle farkıyla) ilgilidir.\n\nDoğru cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_05_bs_vis_011",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Madde ile ilgili olarak;\nDeniz: \"Bir maddenin sıcaklığı artarsa ısısı da artar.\"\nBüşra: \"Saf katılar için erime noktası aynı koşullarda ayırt edici özelliktir.\"\nAyşe: \"Ulaşılabilecek en düşük sıcaklık 0 Kelvin'dir.\"\n\nhangi öğrencilerin ifadeleri doğru bilgi içerir?",
+    "gorsel": "img/fiz_bs_p78_q6.jpg",
+    "siklar": [
+      "A) Yalnız Deniz",
+      "B) Büşra ve Ayşe",
+      "C) Yalnız Ayşe",
+      "D) Deniz ve Ayşe",
+      "E) Deniz, Büşra ve Ayşe"
+    ],
+    "cevap": "B) Büşra ve Ayşe",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nÖğrencilerin ifadelerini tek tek kontrol edelim:\n• Deniz: \"Bir maddenin sıcaklığı artarsa ısısı da artar.\" → Yanlış! Maddeler ısıya sahip değildir (ısı yalnızca sıcaklık farkından dolayı aktarılan enerjidir). Sıcaklık artınca maddenin iç enerjisi artar.\n• Büşra: \"Saf katılar için erime noktası aynı koşullarda ayırt edici özelliktir.\" → Doğru! Aynı dış basınç altında her saf katının kendine özgü bir erime sıcaklığı vardır.\n• Ayşe: \"Ulaşılabilecek en düşük sıcaklık 0 Kelvin'dir.\" → Doğru! Mutlak sıfır noktası 0 K (-273,15 °C) olup doğada ulaşılabilecek en düşük sıcaklık sınırıdır.\n\nDoğru bilgileri söyleyenler Büşra ve Ayşe'dir. Cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_05_bs_vis_012",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Boyutları özdeş metal X, Y, Z içi dolu kürelerin özkütleleri Şekil – I'de verilmiştir.\n\nMetallerin öz ısı değerleri Şekil – II'de verilmiştir.\n\nBuna göre, metallerin sıcaklık değişimlerinin eşit olması için verilmesi gereken ısı enerjileri Q_X, Q_Y ve Q_Z arasındaki ilişki nedir?",
+    "gorsel": "img/fiz_bs_p78_q7.jpg",
+    "siklar": [
+      "A) Q_X > Q_Y > Q_Z",
+      "B) Q_X > Q_Z > Q_Y",
+      "C) Q_Y > Q_Z > Q_X",
+      "D) Q_Z > Q_X > Q_Y",
+      "E) Q_Z > Q_Y > Q_X"
+    ],
+    "cevap": "A) Q_X > Q_Y > Q_Z",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Kürelerin boyutları özdeş olduğu için hacimleri (V) eşittir. Kütle m = d · V olduğundan kütleler özkütlelerle (d) doğru orantılıdır.\n2. Eşit sıcaklık değişimi (ΔT) sağlamak için gereken ısı:\n   Q = m · c · ΔT = d · V · c · ΔT\n   V ve ΔT üç metal için de aynı olduğundan Q değeri (d · c) çarpımıyla orantılıdır.\n3. Tablodaki değerleri çarpalım:\n   • X için: 9,4 × 480 = 4512\n   • Y için: 8,9 × 420 = 3738\n   • Z için: 8,25 × 300 = 2475\n4. Buna göre Q_X > Q_Y > Q_Z bulunur. Doğru cevap A seçeneğidir."
+  },
+  {
+    "id": "fiz_05_bs_vis_013",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Bir kaptaki karışım ısı hızı sabit ısıtıcı ile sürekli ısıtılıyor.\n\nKarışımın kütlesinin zamana göre değişim grafiği şekildeki gibidir.\n\nKarışımda kaynama noktası farklı en çok kaç sıvı vardır?",
+    "gorsel": "img/fiz_bs_p78_q8.jpg",
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nSürekli ısıtılan bir sıvı karışımında, kaynama noktasına ulaşan sıvı buharlaşıp kaptan ayrılırken kaptaki sıvı kütlesi azalır. Kaynamalar arasında ise kalan sıvılar bir sonraki kaynama noktasına kadar ısınır ve bu sırada kütle sabit kalır.\nGrafiği inceleyelim:\n1. 0 – t₁ aralığı: Kütle azalıyor (1. sıvı kaynıyor).\n2. t₁ – t₂ aralığı: Kütle sabit (kalan karışım ısınıyor).\n3. t₂ – t₃ aralığı: Kütle azalıyor (2. sıvı kaynıyor).\n4. t₃ – t₄ aralığı: Kütle sabit.\n5. t₄ – t₅ aralığı: Kütle azalıyor (3. sıvı kaynıyor).\n6. t₅ – t₆ aralığı: Kütle sabit.\n7. t₆ – t₇ aralığı: Kütle azalıp sıfırlanıyor (4. sıvı kaynıyor).\n\nGrafikte sıvı kütlesinin azaldığı 4 ayrı zaman aralığı olduğu için karışımda kaynama noktası farklı en çok 4 sıvı bulunabilir. Doğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_05_bs_vis_014",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Enerjinin iletim yolları ile ilgili olarak günlük hayattan şekildeki örnekler verilmiştir.\n\nBuna göre,\nI. Şekil I'de ısı ışıma yolu ile yayılır.\nII. Şekil II'de ısı iletim, ışıma ve konveksiyon yolu ile yayılır.\nIII. Şekil III'te cezve sapında ısı, iletim yolu ile yayılır.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p79_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nIsı enerjisi üç farklı yolla yayılır: İletim (katılarda taneciklerin titreşimiyle), konveksiyon (akışkanlarda ısınan maddenin yükselmesiyle) ve ışıma (madde ortamına ihtiyaç duymadan elektromanyetik dalgalarla).\n• Şekil I (Güneş): Güneş ile Dünya arasında büyük ölçüde boşluk vardır. Güneş ışınları ısıyı uzay boşluğundan ışıma (radyasyon) yoluyla taşır. (I doğru)\n• Şekil II (Soba): Soba yandığında gövdesindeki metalden dış yüzeye ısı iletim yoluyla geçer, sobanın etrafındaki hava ısınarak yukarı doğru yükselir ve odayı konveksiyonla ısıtır, ayrıca sıcak yüzeyden etrafa kızılötesi ışınlarla ışıma yapar. (II doğru)\n• Şekil III (Cezve): Cezve sapı katı bir maddedir. Katı maddeler içinde ısının tanecikten taneciğe aktarılması iletim yoluyla gerçekleşir. (III doğru)\nBu nedenle I, II ve III yargılarının tamamı doğrudur. Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_05_bs_vis_015",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Mehmet'in annesi yemek yaparken iki ayrı tava kullanıyor. Şekil I'deki tavanın sapı sadece K maddesinden, Şekil II'deki tavanın sapı ise L ve M maddelerinden oluşuyor.\n\nTavalar aynı anda ve özdeş ısıtıcılarla ısıtılmaya başlandığında, önce X noktasına daha sonra ise Y noktasına ısının ulaştığı gözleniyor.\nK, L ve M saplarının ilk sıcaklıkları ve kalınlıkları eşit olduğuna göre,\nI. K'nin ısı iletim hızı L'den büyüktür.\nII. L'nin ısı iletim hızı M'den büyüktür.\nIII. M'nin ısı iletim hızı K'den büyüktür.\nyargılarından hangileri doğru olabilir?",
+    "gorsel": "img/fiz_bs_p79_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nIsının önce X noktasına, sonra Y noktasına ulaşması; K sapının tek başına ısıyı, M ve L maddelerinin oluşturduğu saptan daha kısa sürede ilettiğini gösterir.\n• Sapların uzunlukları belirtilmediği ve Y'ye ulaşan ısı hem M'den hem L'den geçmek zorunda olduğu için maddelerin tekil ısı iletim hızları arasında farklı olasılıklar mümkündür:\n• K sapının ısı iletim hızı L'den büyük olabilir; bu durumda X'e ısı daha çabuk ulaşır. (I doğru olabilir)\n• İkinci sapta L maddesinin ısı iletim hızı M'den büyük ya da küçük olabilir, bunu engelleyen bir veri yoktur. (II doğru olabilir)\n• M maddesinin ısı iletim hızı K'den büyük olsa bile, L maddesinin ısı iletim hızı çok küçük (iyi bir yalıtkan) ise ısının M + L yolunu tamamlayıp Y'ye ulaşması X'ten daha uzun sürebilir. (III doğru olabilir)\nDolayısıyla üç yargının da doğru olma ihtimali vardır. Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_05_bs_vis_016",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Hissedilen sıcaklık termometrelerin gösterdiği değerden farklılık gösterebilir. Aşağıdaki görselde bir yaz günü Adana için hava durumu görülmektedir.\n\nBuna göre hissedilen sıcaklıkla termometrenin gösterdiği değerlerin farklı olmasında,\nI. bağıl nem,\nII. rüzgâr,\nIII. ortam sıcaklığı\ndeğişkenlerinden hangileri etkilidir?",
+    "gorsel": "img/fiz_bs_p80_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nTermometre ortamın gerçek hava sıcaklığını ölçer; hissedilen sıcaklık ise insan vücudunun çevresiyle yaptığı ısı alışverişine göre algıladığı sıcaklıktır.\n• I. Bağıl nem: Havadaki nem oranı arttığında vücudumuzdaki terin buharlaşması zorlaşır ve serinleyemeyiz; bu da sıcaklığı olduğundan daha yüksek hissetmemize yol açar.\n• II. Rüzgâr: Rüzgâr vücut yüzeyinden ısı kaybını (ve buharlaşmayı) hızlandırdığı için sıcaklığın gerçek değerden daha düşük algılanmasına neden olur.\n• III. Ortam sıcaklığı: Hissedilen sıcaklığın hesaplanmasında temel değişken zaten ortamın gerçek sıcaklığıdır.\nBu nedenle üç değişken de etkilidir. Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_05_bs_vis_017",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Şekilde bir kombinin suyu ısıtma şekli verilmiştir. Bakır borular ısıtıcının üzerinde kıvrılarak yerleştirilir. Bu sayede bakır boruya giren soğuk su diğer taraftan sıcak su olarak çıkar.\nKombinin çalışma düzeneğinde,\nI. Bakır borunun uzunluğu\nII. Isıtıcının gücü\nIII. Suyun akış hızı\nniceliklerinden hangileri çıkıştaki suyun sıcaklığını etkiler?",
+    "gorsel": "img/fiz_bs_p80_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\nÇıkıştaki suyun sıcaklığı, suyun boru içinden geçerken ısıtıcıdan ne kadar ısı enerjisi aldığına bağlıdır:\n• I. Bakır borunun uzunluğu: Boru ne kadar uzun ve kıvrımlı olursa su ısıtıcının üzerinde o kadar uzun yol alır ve daha fazla ısı enerjisi kazanır (sıcaklık artar).\n• II. Isıtıcının gücü: Güç arttıkça birim zamanda suya aktarılan ısı artar, çıkıştaki su daha sıcak olur.\n• III. Suyun akış hızı: Su çok hızlı akarsa ısıtıcı üzerinde kalma süresi kısalır ve daha az ısınır; yavaş akarsa daha çok ısınır.\nDolayısıyla üç nicelik de çıkıştaki suyun sıcaklığını etkiler. Doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_05_bs_vis_018",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Zor",
+    "soru": "Düzgün türdeş levhanın içinden üçgen şeklinde bir parça kesilerek boşluk oluşturuluyor. Daha sonra boşluğun boyutu ile aynı büyüklükte genleşme katsayısı daha küçük olan levha boşluğa konuluyor.\n\nOrtamın sıcaklığı artırılırsa,\ndurumlarından hangileri oluşabilir? (α ≠ β)",
+    "gorsel": "img/fiz_bs_p85_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Sıcaklık artırıldığında hem dıştaki levha hem de boşluğa konulan üçgen levha genleşir.\n2. Boşluk, dıştaki levhanın bir parçası gibi genleşir (fotografik büyüme): kenar uzunlukları artar ancak iç açıları değişmez (benzerlik korunur).\n3. İçteki üçgen levhanın genleşme katsayısı dıştaki levhanınkinden küçük olduğu için, boşluk içteki üçgenden daha fazla büyür.\n4. Bu yüzden içteki üçgen boşluğun içinde küçülmüş gibi kalır (tam oturmaz, II oluşamaz) ve açıları yine boşluğun açısına eşit olur (α ≠ β olamaz, I oluşamaz).\n5. Sonuç olarak yalnızca kenarları paralel ve açıları eşit olup aralarında boşluk kalan III durumu oluşabilir. Doğru cevap B seçeneğidir."
+  },
+  {
+    "id": "fiz_05_bs_vis_019",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Zor",
+    "soru": "Genleşmesi önemsenmeyen kapta 2°C sıcaklığında su vardır.\n\nSuyun sıcaklığı 10°C'ye kadar artırılırsa,\nI. 4°C'deki su yüksekliği 2°C'den daha azdır.\nII. 4°C'deki su yüksekliği 6°C'den daha azdır.\nIII. 10°C'deki su yüksekliği 2°C'den daha fazladır.\nyargılarından hangileri doğrudur?\n(Kaptan su taşmıyor ve buharlaşma ihmal ediliyor.)",
+    "gorsel": "img/fiz_bs_p85_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Suyun özel genleşme durumu vardır: 0°C ile +4°C arasında ısıtıldığında hacmi azalır (özkütlesi artar), +4°C'de en küçük hacme ve en büyük özkütleye ulaşır. +4°C'den sonra ısıtıldıkça normal sıvılar gibi hacmi artar.\n2. Suyun sıcaklığı 2°C'den 4°C'ye çıkarıldığında hacmi küçüldüğü için kaptaki su yüksekliği azalır. Yani 4°C'deki su yüksekliği 2°C'den daha azdır (I doğru).\n3. 4°C'den 6°C'ye çıkarıldığında hacmi arttığı için 4°C'deki su yüksekliği 6°C'den daha azdır (II doğru).\n4. Suyun 10°C'deki özkütlesi 0°C'dekinden bile küçüktür; dolayısıyla 10°C'deki hacmi ve yüksekliği 2°C'dekinden kesinlikle daha fazladır (III doğru).\nDoğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_05_bs_vis_020",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Zor",
+    "soru": "K, L metal çubukları ile Y tahta silindiri şekildeki konumdadır. Sistem ısıtıldığında Y silindiri dönmeden öteleme hareketi yapıyor.\n\nBuna göre,\nI. K'nin genleşme katsayısı L'den küçüktür.\nII. Sistem soğutulursa Y yine dönmeden ötelenir.\nIII. K ve L'nin genleşme katsayıları eşittir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p85_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Bir çubuktaki boyca uzama miktarı ΔL = L₀ · α · ΔT formülü ile bulunur.\n2. Sistem ısıtıldığında Y silindiri dönmeden öteleme hareketi yapıyorsa, K ve L çubuklarının Y silindirine temas eden kısımları eşit miktarda uzamış demektir: ΔL_K = ΔL_L.\n3. Şekilde K çubuğunun sabitlendiği duvardan Y'ye kadar olan ilk boyu L_K, L çubuğunun ilk boyu L_L'den büyüktür (L_K > L_L).\n4. Aynı ΔT sıcaklık artışında L_K · α_K · ΔT = L_L · α_L · ΔT eşitliğinin sağlanması için α_K < α_L olmalıdır (I doğru, III yanlış).\n5. Sistem soğutulursa ΔT yine her iki çubuk için aynı olduğundan kısalma miktarları da birbirine eşit olur ve Y silindiri yine dönmeden ötelenir (II doğru).\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_05_bs_vis_021",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Zor",
+    "soru": "Düşey kesiti şekildeki gibi olan genleşmeleri önemsiz kaplardaki X, Y ve Z sıvılarının T₁ sıcaklığındaki yükseklikleri h, 2h ve 2h'dir.\n\nSıvılar T₂ sıcaklığına kadar ısıtıldıklarında kaplardaki sıvı yükseklikleri eşitlendiğine göre,\nI. X sıvısının genleşme katsayısı Y'ninkinden büyüktür.\nII. Z sıvısının genleşme katsayısı Y'ninkinden büyüktür.\nIII. X sıvısının genleşme katsayısı Z'ninkine eşittir.\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": "img/fiz_bs_p85_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Düzgün kaplardaki sıvıların yükselme miktarı Δh = h₀ · α · ΔT bağıntısıyla bulunur ve kabın kesit alanına bağlı değildir.\n2. Sıvı yükseklikleri eşitlendiğinde son yükseklik H (> 2h) olsun. X sıvısının yükselmesi (H - h), Y'nin yükselmesinden (H - 2h) büyüktür. X'in ilk yüksekliği (h) ise Y'ninkinden (2h) küçüktür. Daha kısa boydan daha fazla yükseldiği için α_X > α_Y kesinlikle doğrudur (I doğru).\n3. Z ve Y sıvılarının ilk yükseklikleri (2h) ve son yükseklikleri (H) aynıdır; yani yükselme miktarları (Δh = H - 2h) eşittir.\n4. Ancak Z kabı yukarı doğru genişleyen bir kap olduğu için aynı Δh yükselmesini sağlamak için Z sıvısının hacminin oransal olarak daha fazla artması gerekir. Bu nedenle α_Z > α_Y kesinlikle doğrudur (II doğru).\n5. X ve Z'nin genleşme katsayılarının eşit olup olmadığı Z kabının genişleme açısına bağlı olduğundan kesin değildir (III kesin değil).\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_05_bs_vis_022",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Zor",
+    "soru": "Su sıcaklıkları farklı olan havuzlara bırakılan özdeş X, Y ve Z tahta parçaları şekillerdeki gibi dengededir.\nSuyun özkütlesinin sıcaklığa bağlı değişim grafiği de aşağıda verilmiştir.\n\nBuna göre,\nI. Sıvıya batan hacmi en küçük olan X cismidir.\nII. Cisimlerin yerini değiştirdiği suların kütleleri eşittir.\nIII. X cismine etkiyen kaldırma kuvveti Y ve Z'ye etkiyenden büyüktür.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p86_q5.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Özdeş X, Y, Z tahta parçalarının ağırlıkları (G) eşittir ve üçü de sıvıda yüzmektedir. Yüzen cisimlere etki eden kaldırma kuvveti cismin ağırlığına eşit olduğundan F_X = F_Y = F_Z = G olur. Yani III. yargı yanlıştır.\n2. Arşimet ilkesine göre kaldırma kuvveti, cismin yerini değiştirdiği sıvının ağırlığına eşittir (F_k = m_sıvı · g). Kaldırma kuvvetleri eşit olduğu için yerini değiştirdikleri suların kütleleri de eşittir (II doğru).\n3. F_k = V_batan · d_su · g = G olduğundan, batan hacim suyun özkütlesi ile ters orantılıdır. Grafikte suyun özkütlesinin en büyük olduğu sıcaklık 4°C'dir. 4°C'deki suda bulunan X cisminin batan hacmi en küçüktür (I doğru).\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_05_bs_vis_023",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Zor",
+    "soru": "İç içe geçirilen K, L, M bakır tabaklarının sıkıştığı ve ayrılmadığı gözleniyor.\n\nBuna göre, tabakları birbirinden ayırabilmek için;\nI. Önce K kabının içine soğuk su konulmalı, K ayrıldıktan sonra L'nin içine soğuk su konulmalı\nII. K kabı içine soğuk su ve M kabı sıcak su içine konulmalı\nIII. M kabı soğuk su içine konulmalı ve K kabının içine sıcak su konulmalı\nişlemlerinden hangileri tek başına yapılabilir?",
+    "gorsel": "img/fiz_bs_p86_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. İç içe sıkışan kapları ayırmak için içteki kabın büzülmesi (soğutulması) veya dıştaki kabın genleşmesi (ısıtılması) gerekir.\n2. I. işlem: Önce K'nin içine soğuk su konulursa K büzülür ve L'den ayrılır. Ardından L'nin içine soğuk su konulursa L büzülür ve M'den ayrılır. Üçü de ayrılabilir (I doğru).\n3. II. işlem: K içine soğuk su konulursa K büzülür ve L'den ayrılır; aynı anda M sıcak su içine konulursa M genleşir ve L'den ayrılır. Üçü de ayrılabilir (II doğru).\n4. III. işlem: M soğuk su ile büzülürken K sıcak su ile genleşirse içteki büyüyüp dıştaki küçüleceği için kaplar birbirine daha çok sıkışır (III yanlış).\nDoğru cevap D seçeneğidir."
+  },
+  {
+    "id": "fiz_05_bs_039",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Zor",
+    "soru": "Sıcaklığı 5°C olan bir odada uzun bir süre kalmış ve boyutları birbirinin aynı olan K ve L metal plakalarını eline alan Ayşe, K'nin L'den daha soğuk olduğunu hissetmiştir.\n\nBuna göre aynı ortamda bulunan bu plakaların üzerine özdeş ve el derisi ile benzer ısıl özelliklere sahip birer küçük buz parçası koyulduğunda;\n• üzerindeki buzun, diğerine göre daha çabuk eriyeceği plaka,\n• buzun bu plaka üzerinde diğerine göre daha çabuk erimesinin nedeni\naşağıdakilerin hangisinde bir arada doğru olarak verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Plaka: K - Nedeni: K'nin ısı iletim katsayısı L'ninkinden daha büyüktür.",
+      "B) Plaka: K - Nedeni: L'nin sıcaklığı K'ninkinden daha büyüktür.",
+      "C) Plaka: L - Nedeni: L'nin ısı iletim katsayısı K'ninkinden daha büyüktür.",
+      "D) Plaka: L - Nedeni: K'nin ısı iletim katsayısı L'ninkinden daha büyüktür.",
+      "E) Plaka: L - Nedeni: L'nin sıcaklığı K'ninkinden daha büyüktür."
+    ],
+    "cevap": "A) Plaka: K - Nedeni: K'nin ısı iletim katsayısı L'ninkinden daha büyüktür.",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Sıcaklığı 5°C olan odada uzun süre bekleyen K ve L plakaları ısıl dengeye ulaşmıştır; yani ikisinin de sıcaklığı 5°C ve birbirine eşittir (B ve E elenir).\n2. Ayşe aynı sıcaklıktaki plakalara dokunduğunda K'yi daha soğuk hissediyorsa, K elinden birim zamanda daha fazla ısı çekiyor demektir. Bu durum K'nin ısı iletim katsayısının L'ninkinden büyük olduğunu gösterir.\n3. Üzerlerine buz konulduğunda da el derisi gibi ısı iletim katsayısı büyük olan K plakası buza birim zamanda daha hızlı ısı aktarır ve üzerindeki buz daha çabuk erir.\nDoğru cevap A seçeneğidir."
+  },
+  {
+    "id": "fiz_05_bs_vis_024",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Zor",
+    "soru": "Zeynep noktasal iki ışık kaynağı ve fotometre kullanarak şekildeki düzeneği hazırlıyor.\n\nYağ lekesinin görünmemesi için yağ lekesi her iki taraftan eşit miktarda aydınlatılmalıdır. Bu düzenek sayesinde ışık kaynaklarının şiddetleri ölçülebilir.\n\nZeynep bu düzenekte,\nI. Türetilmiş bir büyüklüğü ölçer.\nII. Skaler bir büyüklüğü ölçer.\nIII. Uluslararası birim sisteminde birimi candela olan bir büyüklüğü ölçer.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p87_q1.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Düzenekte fotometre yardımıyla ışık kaynaklarının ışık şiddeti (I₁ ve I₂) ölçülür.\n2. Işık şiddeti fizikteki 7 temel büyüklükten biridir (türetilmiş değildir). Bu nedenle I. yargı yanlıştır.\n3. Işık şiddetinin yönü yoktur, yalnızca sayı ve birimle ifade edilir; dolayısıyla skaler bir büyüklüktür. II. yargı doğrudur.\n4. Uluslararası Birim Sisteminde (SI) ışık şiddetinin birimi candela (cd)'dır. III. yargı doğrudur.\nCevap: D) II ve III."
+  },
+  {
+    "id": "fiz_05_bs_vis_025",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Zor",
+    "soru": "Örümcek ağları üzerinde su damlası şeklinde görülen yapılar içinde kıvrılmış ağ iplikçikler bulunmaktadır. Dışardan uygulanan bir etki sırasında su damlası şeklindeki yapıların içindeki iplikçikler çıkarak esneklik sınırları içinde ağın esneyerek yapısının korunmasını sağlar.\n\nBuna göre;\nI. Sıvı içindeki iplikçikler yapının dayanıklılığını artırır.\nII. Sıvının damla görünümünde olmasında sıvı molekülleri arasındaki kohezyon kuvveti etkilidir.\nIII. Her bir damlacıktaki yüzey gerilimi iplikçikleri bir araya getirerek dağılmadan durmasını sağlar.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p87_q2.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I, II ve III",
+      "D) I ve III",
+      "E) I ve II"
+    ],
+    "cevap": "C) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Metinde dış etki sırasında damla içindeki kıvrılmış iplikçiklerin çıkarak ağın esneyip yapısının korunmasını sağladığı belirtilmiştir; bu durum yapının dayanıklılığını artırır (I. yargı doğrudur).\n2. Sıvıların bir arada toplanıp küresel damla görünümü almasını sağlayan etki, aynı cins sıvı molekülleri arasındaki çekim kuvveti yani kohezyon kuvvetidir (II. yargı doğrudur).\n3. Damlacığın dış yüzeyindeki yüzey gerilimi, içindeki kıvrılmış iplikçikleri bir arada tutarak yapının dağılmasını önler (III. yargı doğrudur).\nCevap: C) I, II ve III."
+  },
+  {
+    "id": "fiz_05_bs_vis_026",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Zor",
+    "soru": "Eşit hacim bölmeli X cisminin yatay zemine yaptığı basınç P'dir.\n\nX cismi K, L ve M parçalarına ayrıldığında, zemine yapılan basınçlar için,\nI. K'nin basıncı P'dir.\nII. L'nin basıncı, M'nin basıncından küçüktür.\nIII. M'nin basıncı P'den küçüktür.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p87_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Katı basıncı P = G / S formülüyle bulunur. Eşit hacim bölmeli X cisminde toplam 10 bölme (10G ağırlık) ve 5 birim taban alanı vardır: P = 10G / 5S = 2G/S.\n2. K parçası tabana dik yükselen düzgün bir parçadır; 4 bölme ve 2 birim tabana sahiptir: P_K = 4G / 2S = 2G/S = P (I. yargı doğrudur).\n3. L parçası yukarı doğru genişlemektedir; alanı (hacmi) ((2+1)/2) × 2 = 3 bölme, tabanı 1 birimdir: P_L = 3G / 1S = 3G/S > P.\n4. M parçası yukarı doğru daralmaktadır; alanı ((1+2)/2) × 2 = 3 bölme, tabanı 2 birimdir: P_M = 3G / 2S = 1,5G/S < P.\n5. Buna göre P_L > P_M olduğundan II. yargı yanlıştır, P_M < P olduğundan III. yargı doğrudur.\nCevap: E) I ve III."
+  },
+  {
+    "id": "fiz_05_bs_vis_027",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Zor",
+    "soru": "Düşey kesiti verilen şekildeki kapta, birbirine karışmayan d₁ ve d₂ özkütleli sıvılar vardır. Bu durumda, X ve Y noktalarındaki sıvı basınçları P_X ve P_Y'dir.\n\nP_X / P_Y = 1/5 olduğuna göre, d₁ / d₂ oranı kaçtır?",
+    "gorsel": "img/fiz_bs_p87_q4.jpg",
+    "siklar": [
+      "A) 1/6",
+      "B) 1/5",
+      "C) 1/4",
+      "D) 1/3",
+      "E) 1/2"
+    ],
+    "cevap": "E) 1/2",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Sıvı basıncı P = h · d · g formülü ile hesaplanır.\n2. X noktası d₁ özkütleli sıvının h derinliğindedir: P_X = h · d₁ · g.\n3. Y noktası kabın tabanında olup hem d₁ hem d₂ sıvılarının basıncını taşır: P_Y = h · d₁ · g + 2h · d₂ · g.\n4. Verilen oran: P_X / P_Y = (h · d₁ · g) / (h · d₁ · g + 2h · d₂ · g) = d₁ / (d₁ + 2d₂) = 1/5.\n5. İçler dışlar çarpımı yapalım: 5 · d₁ = d₁ + 2 · d₂  ⇒  4 · d₁ = 2 · d₂  ⇒  d₁ / d₂ = 2/4 = 1/2.\nCevap: E) 1/2."
+  },
+  {
+    "id": "fiz_05_bs_vis_028",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Zor",
+    "soru": "Düşey kesitleri verilen K, L ve M kaplarında yarı yüksekliklerine kadar aynı sıcaklıkta sular vardır. Kaplara doluncaya kadar T₁, T₂ ve T₃ °C sıcaklıkta sular eklendiğinde kaplardaki sıvı sıcaklıkları eşit oluyor.\n\nBuna göre,\nI. T₃ > T₁ > T₂\nII. T₂ > T₁ > T₃\nIII. T₁ = T₂ > T₃\nbağıntılarından hangileri doğru olabilir?",
+    "gorsel": "img/fiz_bs_p88_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Başlangıçta kaplarda h yüksekliğinde aynı sıcaklıkta (T₀) su vardır ve üzerlerine doluncaya kadar (h yüksekliğinde) aynı cins su eklenmektedir. Isıl dengede kütlece fazla olan suyun sıcaklığına daha yakın bir denge sıcaklığı (T_son) oluşur.\n2. K kabı düzgün kesitli olduğu için eklenen ve başlangıçtaki su kütleleri eşittir: T_son = (T₀ + T₁)/2. L kabı yukarı genişlediği için eklenen su kütlesi daha fazladır (T_son, T₂'ye daha yakın). M kabı yukarı daraldığı için eklenen su kütlesi daha azdır (T_son, T₀'a daha yakın).\n3. Durum 1 (Eklenen sular daha sıcaksa, T > T₀): Aynı T_son sıcaklığına ulaşmak için kütlesi az eklenen M kabına en sıcak su (T₃), kütlesi çok eklenen L kabına ise en az sıcak su (T₂) eklenmelidir. Yani T₃ > T₁ > T₂ olabilir (I doğrudur).\n4. Durum 2 (Eklenen sular daha soğuksa, T < T₀): Aynı T_son sıcaklığına düşürmek için kütlesi az eklenen M kabına en soğuk su (en düşük T₃), L kabına ise görece daha yüksek sıcaklıklı su (T₂) eklenmelidir. Yani T₂ > T₁ > T₃ olabilir (II doğrudur).\n5. T₁ = T₂ olabilmesi için ancak T₁ = T₂ = T₀ = T_son olmalıdır; bu durumda T₃ de T₀'a eşit olur. Dolayısıyla T₁ = T₂ > T₃ olamaz (III yanlıştır).\nCevap: D) I ve II."
+  },
+  {
+    "id": "fiz_05_bs_vis_029",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Zor",
+    "soru": "Şekildeki kap içerisindeki su, alttan ısıtılınca, bir süre sonra metal üzerindeki mum erimeye başlıyor.\n\nIsının yayılma şekli ile ilgili,\nI. Isı, su içinde konveksiyon yolu ile aktarılmıştır.\nII. Isı, sudan metal cisme iletim yolu ile geçmiştir.\nIII. Isı, metal cisimden muma iletim yoluyla geçmiştir.\nyargılarından hangileri doğrudur?",
+    "gorsel": "img/fiz_bs_p88_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Isıtıcıdan suyun alt tabakasına geçen ısı, ısınan suyun özkütlesinin azalıp yukarı çıkması ve soğuk suyun aşağı inmesiyle yani konveksiyon (taşıma) yoluyla su içinde yayılır (I. yargı doğrudur).\n2. Suyun üst kısmına ulaşan sıcak su molekülleri, su ile temas hâlindeki metal cisme ısıyı doğrudan temas yani iletim yoluyla aktarır (II. yargı doğrudur).\n3. Katı hâldeki metal cisimden kendisine temas eden katı muma ısı geçişi de yine iletim yoluyla gerçekleşir (III. yargı doğrudur).\nCevap: E) I, II ve III."
+  },
+  {
+    "id": "fiz_05_bs_vis_030",
+    "kaynak": "Bilgi Sarmal TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Zor",
+    "soru": "Kalınlıkları farklı ancak boyları eşit, aynı maddeden yapılmış K ve L çubuklarının ilk sıcaklıkları 10°C iken, sıcaklığı 60°C olan su içine aynı anda bırakılıyor.\n\nIsıl denge sağlandığında, cisimlerin,\nI. Özkütleleri\nII. Son boyları\nIII. Son hacimleri\nniceliklerinden hangileri eşit olur?",
+    "gorsel": "img/fiz_bs_p88_q8.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "💡 Sıfırdan Adım Adım Çözüm:\n1. Isıl denge sağlandığında K ve L çubuklarının son sıcaklıkları birbirine eşit olur. Aynı maddeden yapılmış cisimlerin aynı sıcaklıkta özkütleleri eşit olacağından I. yargı doğrudur.\n2. Boyca uzama miktarı ΔL = L₀ · λ · ΔT ile bulunur (kalınlığa bağlı değildir). İlk boyları (h), genleşme katsayıları (λ) ve sıcaklık değişimleri (ΔT) eşit olduğundan son boyları eşit olur; II. yargı doğrudur.\n3. Hacimce genleşme ΔV = V₀ · 3λ · ΔT ile bulunur. Kalınlıkları farklı olduğu için başlangıç hacimleri (V₀) farklıdır; bu yüzden son hacimleri eşit olmaz (III. yargı yanlıştır).\nCevap: C) I ve II."
+  },
+  {
+    "id": "fiz_05_345_001",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "İç enerji ve sıcaklık kavramları ile ilgili;\n\nI. İç enerji, bir maddenin; öteleme, dönme, titreşim gibi hareketlerinden kaynaklanan kinetik enerjileri ile potansiyel enerjilerinin toplamını ifade eden bir kavramdır.\nII. Sıcaklığı artan bir maddenin iç enerjisi de artar.\nIII. Uluslararası SI birim sisteminde sıcaklığın birimi derecedir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "İç enerji, bir maddeyi oluşturan taneciklerin öteleme, dönme ve titreşim gibi hareketlerinden kaynaklanan kinetik enerjileri ile moleküller arası bağlardan kaynaklanan potansiyel enerjilerinin toplamıdır (I. yargı doğru). Bir maddenin sıcaklığı arttığında taneciklerin ortalama kinetik enerjisi arttığı için toplam iç enerjisi de artar (II. yargı doğru). Uluslararası SI birim sisteminde sıcaklığın birimi Celsius (°C) değil, Kelvin'dir (K) (III. yargı yanlış). Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_05_345_002",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Termometrelerle ilgili,\n\nI. Sıvılı termometrelerle yeryüzündeki hava sıcaklığı ölçülebilir.\nII. Metal termometreler çok düşük sıcakları ölçmek için kullanılır.\nIII. Gazlı termometreler düşük sıcaklıklarda daha hassas ölçümler yapar.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Sıvılı (civalı veya alkollü) termometreler günlük hayatta yeryüzündeki hava sıcaklıklarını ölçmek için uygundur (I. yargı doğru). Metal termometreler ise çok düşük sıcaklıkları değil, fırın veya erimiş maden gibi çok yüksek sıcaklıkları ölçmek için kullanılır (II. yargı yanlış). Gazlı termometreler ise düşük sıcaklıklarda ve laboratuvar ortamında çok hassas ölçümler yapar (III. yargı doğru). Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_05_345_003",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Bir odanın sıcaklığı Fahrenheit termometresi ile 77 °F ölçülüyor.\n\nBuna göre, aynı odanın sıcaklığı Celsius termometresi ile kaç °C ölçülür?",
+    "gorsel": null,
+    "siklar": [
+      "A) 10",
+      "B) 15",
+      "C) 20",
+      "D) 25",
+      "E) 30"
+    ],
+    "cevap": "D) 25",
+    "aciklama": "Celsius (°C) ve Fahrenheit (°F) termometreleri arasındaki dönüşüm formülü C / 100 = (F - 32) / 180 şeklindedir. İki tarafı 20 ile sadeleştirirsek C / 5 = (F - 32) / 9 olur. Soruda F = 77 °F verildiğine göre C / 5 = (77 - 32) / 9 = 45 / 9 = 5 bulunur. Buradan C = 5 × 5 = 25 °C elde edilir. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_05_345_004",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Bir L termometresi suyun donma noktasını 20 °L, kaynama noktasını 170 °L göstermektedir.\n\nBuna göre, 50 °L sıcaklığının Celsius termometresindeki karşılığı kaç °C dir?",
+    "gorsel": null,
+    "siklar": [
+      "A) -10",
+      "B) 10",
+      "C) 15",
+      "D) 20",
+      "E) 40"
+    ],
+    "cevap": "D) 20",
+    "aciklama": "Herhangi bir termometre ile Celsius (°C) termometresi arasında dönüşüm yapılırken (Ölçülen değer - Donma noktası) / (Kaynama noktası - Donma noktası) oranı eşitlenir. Celsius termometresinde suyun donma noktası 0 °C, kaynama noktası 100 °C'dir. Buna göre (50 - 20) / (170 - 20) = (C - 0) / (100 - 0) yazılır. 30 / 150 = C / 100 denkleminde 1 / 5 = C / 100 olduğundan C = 20 °C bulunur. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_05_345_005",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Bir X termometresi suyun donma noktasını 25 °X, kaynama noktasını 85 °X olarak gösteriyor.\n\nY termometresi ise suyun donma noktasını -10 °Y, kaynama noktasını 110 °Y gösteriyor.\n\nBuna göre, hangi sıcaklıkta her iki termometre de aynı değeri gösterir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 80",
+      "B) 60",
+      "C) 50",
+      "D) 40",
+      "E) 30"
+    ],
+    "cevap": "B) 60",
+    "aciklama": "İki termometre aynı sıcaklıkta aynı sayısal değeri (T) gösterdiğinde dönüşüm oranları eşit olur: (T - Donma_X) / (Kaynama_X - Donma_X) = (T - Donma_Y) / (Kaynama_Y - Donma_Y). Değerleri yerine yazarsak (T - 25) / (85 - 25) = (T - (-10)) / (110 - (-10)) olur. Buradan (T - 25) / 60 = (T + 10) / 120 elde edilir. Paydaları 60 ile sadeleştirirsek (T - 25) / 1 = (T + 10) / 2 olur. İçler dışlar çarpımı yapıldığında 2T - 50 = T + 10 ve buradan T = 60 bulunur. Doğru cevap B şıkkıdır."
+  },
+  {
+    "id": "fiz_05_345_006",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Bir maddeye dışarıdan ısı verildiğinde, maddeye ait\nI. İç enerjisi artışı\nII. Sıcaklığının değişmemesi\nIII. Sahip olduğu ısının artması\nIV. Hacminin artması\ndurumlarından hangileri kesinlikle gerçekleşmez?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) II ve III",
+      "C) II ve IV",
+      "D) III ve IV",
+      "E) I ve IV"
+    ],
+    "cevap": "A) Yalnız III",
+    "aciklama": "Fizikte ısı, sıcaklık farkı nedeniyle bir maddeden diğerine aktarılan enerjidir; maddeler ısıya değil, iç enerjiye sahiptir. Bu nedenle bir maddenin \"sahip olduğu ısının artması\" kavramı fiziksel olarak yanlıştır ve kesinlikle gerçekleşmez (III yanlış). Dışarıdan ısı alan maddenin iç enerjisi artar (I gerçekleşebilir), hal değişimi sırasında sıcaklığı sabit kalabilir (II gerçekleşebilir) ve genleşme sonucu hacmi artabilir (IV gerçekleşebilir)."
+  },
+  {
+    "id": "fiz_05_345_007",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Isı, iç enerji ve sıcaklık ile ilgili,\nI. Isı bir enerji türüdür.\nII. Yapıldıkları maddeler aynı olan iki cisimden kütlesi ve sıcaklığı büyük olanın iç enerjisi diğerine göre daha fazladır.\nIII. Bir maddenin sıcaklığı, kütlesine bağlı değildir.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Isı, sıcaklık farkından dolayı aktarılan bir enerji türüdür (I doğru). İç enerji, maddeyi oluşturan tüm taneciklerin kinetik ve potansiyel enerjilerinin toplamı olduğundan aynı maddeden yapılmış iki cisimden hem kütlesi hem de sıcaklığı büyük olanın iç enerjisi daha fazladır (II doğru). Sıcaklık ise taneciklerin ortalama kinetik enerjisinin bir ölçüsüdür ve madde miktarına (kütleye) bağlı değildir (III doğru)."
+  },
+  {
+    "id": "fiz_05_345_008",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Isıca yalıtılmış bir ortamda bulunan Mehmet, vücut sıcaklığını 37 °C ölçtükten sonra içinde bulunan suyun sıcaklığı 38 °C olan bir havuza giriyor.\nBuna göre, Mehmet ve havuzdaki sudan oluşan sistem ısıl dengeye gelene kadar geçen sürede,\nI. Havuzdaki suyun öz ısısı değişmez.\nII. Havuzdaki suyun sıcaklığı azalır.\nIII. Mehmet'in vücut ısısı artar.\nyargılarından hangileri doğrudur?\n(Isı alışverişi yalnız Mehmet ve su arasında olmaktadır.)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) I ve II",
+    "aciklama": "Öz ısı, maddeler için ayırt edici bir özelliktir ve sıcaklık değişiminden etkilenmez; bu nedenle havuzdaki suyun öz ısısı değişmez (I doğru). Suyun sıcaklığı (38 °C), Mehmet'in vücut sıcaklığından (37 °C) yüksek olduğu için sudan Mehmet'e ısı aktarılır ve havuzdaki suyun sıcaklığı azalır (II doğru). Fizikte \"vücut ısısı\" kavramı yoktur; ısı alınıp verilen bir enerji olduğundan bir cismin ısısının artmasından değil, iç enerjisinin veya sıcaklığının artmasından söz edilebilir (III yanlış)."
+  },
+  {
+    "id": "fiz_05_345_009",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Bir cismin sıcaklığı, değişik koşullarda Celcius (°C), Kelvin(K) ve Fahrenheit (°F) ölçekli termometrelerle ölçülüyor.\nBuna göre aşağıda verilenlerden hangisi bu ölçüm sonuçlarından biri olamaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) 2000 K",
+      "B) –200 °C",
+      "C) –30 K",
+      "D) 150 °C",
+      "E) 1300 °F"
+    ],
+    "cevap": "C) –30 K",
+    "aciklama": "Doğada ulaşılabilecek en düşük sıcaklık mutlak sıfır noktasıdır ve Kelvin ölçeğinde 0 K (yaklaşık –273 °C) değerine karşılık gelir. Kelvin ölçeğinde 0 K'nin altında (negatif) bir sıcaklık değeri bulunmadığı için –30 K bir ölçüm sonucu olamaz. Diğer seçeneklerdeki değerler mutlak sıfırın üzerindeki gerçek sıcaklıklardır."
+  },
+  {
+    "id": "fiz_05_345_010",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Öz ısı ve ısı sığası ile ilgili,\nI. Isı sığası maddeler için ayırt edici bir özelliktir.\nII. Öz ısı madde miktarına bağlı değildir.\nIII. İki farklı maddeye eşit miktarda ısı verildiğinde hal değişimi olmuyorsa, ısı sığası büyük olan maddenin sıcaklık değişimi diğerine göre daha az olur.\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Isı sığası (C = m·c), kütleye bağlı bir büyüklük olduğu için maddeler için ayırt edici bir özellik değildir (I yanlış). Öz ısı (c) ise maddenin 1 gramının sıcaklığını 1 °C değiştirmek için gereken ısıdır; madde miktarına bağlı değildir ve ayırt edicidir (II doğru). Hal değişimi yokken verilen ısı Q = C·ΔT formülüyle hesaplanır; aynı Q değeri için ısı sığası (C) büyük olan maddenin sıcaklık değişimi (ΔT) daha küçük olur (III doğru)."
+  },
+  {
+    "id": "fiz_05_345_011",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Isıca yalıtılmış bir ortamda bulunan P ve R cisimlerinin ilk sıcaklıkları sırasıyla 33 °C ve 15 °C dir. Cisimler birbirine dokundurulup ısıl dengeye geldiklerinde son sıcaklıkları 30 °C olarak ölçülüyor.\nBuna göre,\nI. P cisminin kütlesi R cismininkinden büyüktür.\nII. P cisminin öz ısısı R cismininkinden büyüktür.\nIII. R cisminin ısı sığası P cismininkinden küçüktür.\nyargılarından hangileri kesinlikle doğrudur?\n(Hal değişimi yoktur)",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "Isıca yalıtılmış ortamda hal değişimi olmadığı için P'nin verdiği ısı R'nin aldığı ısıya eşittir: C_P · ΔT_P = C_R · ΔT_R. Son sıcaklık 30 °C olduğuna göre P'nin sıcaklık değişimi 33 – 30 = 3 °C, R'nin sıcaklık değişimi ise 30 – 15 = 15 °C'dir. Buradan C_P · 3 = C_R · 15 yani C_P = 5 · C_R bulunur; dolayısıyla R'nin ısı sığası P'ninkinden kesinlikle küçüktür (III kesin doğru). Isı sığası kütle ile öz ısının çarpımı (m·c) olduğundan kütleler veya öz ısılar tek başına kesin olarak karşılaştırılamaz (I ve II kesin değildir)."
+  },
+  {
+    "id": "fiz_05_345_012",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Isıca yalıtılmış bir ortamda bulunan K ve L maddeleri yalnız kendi aralarında ısı alışverişi yapmaktadır. K maddesinin sıcaklığı L'ninkinden küçük olup, ısı alışverişi sırasında K maddesinin sıcaklığının değişmediği gözlemleniyor.\n\nBuna göre K maddesiyle ilgili,\nI. Erime sıcaklığında bir katıdır.\nII. Yoğunlaşma sıcaklığında bir gazdır.\nIII. Isıl denge sağlanana kadar geçen sürede moleküllerinin kinetik ve potansiyel enerjilerinin toplamı artar.\n\nyargılarından hangileri doğru olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Isı alışverişi her zaman sıcaklığı büyük olan maddeden sıcaklığı küçük olan maddeye doğru gerçekleşir. K maddesinin sıcaklığı L'den küçük olduğu için ısı L'den K'ye akar, yani K maddesi ısı alır. Isı aldığı hâlde sıcaklığı değişmiyorsa K hal değiştiriyor (erime, kaynama veya süblimleşme) demektir.\n- I. öncül: Erime sıcaklığındaki bir katı ısı aldığında sıcaklığı sabit kalır ve erir; bu nedenle doğru olabilir.\n- II. öncül: Yoğunlaşma (gazdan sıvıya geçiş) ısı vererek gerçekleşir. K ısı aldığı için yoğunlaşamaz; yanlıştır.\n- III. öncül: Moleküllerin kinetik ve potansiyel enerjilerinin toplamı maddenin iç enerjisidir. K maddesi ısıl denge sağlanana kadar L'den ısı aldığı için iç enerjisi (kinetik + potansiyel enerji toplamı) artar; doğrudur.\nDoğru cevap D) I ve III olur."
+  },
+  {
+    "id": "fiz_05_345_013",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "K, L, M maddelerinin donma ve kaynama noktaları aşağıdaki gibidir:\n- K: Donma noktası -80 °C, Kaynama noktası 63 °C\n- L: Donma noktası -14 °C, Kaynama noktası 120 °C\n- M: Donma noktası 32 °C, Kaynama noktası 90 °C\n\nBuna göre, maddelerin sıcaklığı -20 °C'den 110 °C'ye yükseltildiğinde, başlangıçta katı iken sonra sıvı, daha sonra da gaz haline geçen maddeler hangileridir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız K",
+      "B) Yalnız L",
+      "C) Yalnız M",
+      "D) K ve L",
+      "E) L ve M"
+    ],
+    "cevap": "C) Yalnız M",
+    "aciklama": "Bir saf madde donma noktasının altındaki sıcaklıklarda katı, donma ve kaynama noktaları arasındaki sıcaklıklarda sıvı, kaynama noktasının üstündeki sıcaklıklarda ise gaz hâldedir. Sıcaklık -20 °C'den 110 °C'ye çıkarıldığında:\n- K maddesi: -20 °C değeri -80 °C ile 63 °C arasında olduğu için başlangıçta sıvıdır (katı değildir).\n- L maddesi: -20 °C değeri -14 °C'den küçük olduğu için başlangıçta katıdır; ancak 110 °C değeri kaynama noktası olan 120 °C'den küçük olduğu için 110 °C'de hâlâ sıvıdır, gaz hâline geçemez.\n- M maddesi: -20 °C değeri 32 °C'den küçük olduğu için başlangıçta katıdır. Sıcaklık 32 °C'yi geçince sıvı olur, 90 °C'yi geçip 110 °C'ye ulaştığında ise gaz hâline geçer.\nDolayısıyla şartı sağlayan yalnızca M maddesidir. Doğru cevap C) Yalnız M olur."
+  },
+  {
+    "id": "fiz_05_345_014",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Deniz seviyesinde bulunan ısıca yalıtılmış bir kaptaki limonataya bir buz parçası atıldığında kaptaki limonata kütlesinin buz atıldıktan bir süre sonra artmaya başladığı gözlemleniyor.\n\nBuna göre,\nI. Buz atılmadan önce limonatanın sıcaklığı 0 °C'nin üstündedir.\nII. Başlangıçta buzun sıcaklığı 0 °C'dir.\nIII. Sistem ısıl dengeye ulaştığında kaba atılan buzun tamamı erimiştir.\n\nyargılarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Deniz seviyesinde buzun erime sıcaklığı 0 °C'dir. Kaptaki limonata kütlesinin artması, kaba atılan buzun eriyerek sıvıya karıştığını gösterir.\n- I. öncül: Buzun eriyebilmesi için limonatadan buza ısı geçmesi ve limonatanın başlangıçta 0 °C'nin üzerinde bir sıcaklığa sahip olması gerekir (aksi hâlde buz eriyemez). Bu nedenle I kesinlikle doğrudur.\n- II. öncül: Limonata kütlesi buz atıldıktan hemen sonra değil, \"bir süre sonra\" artmaya başlamıştır. Bu durum buzun başlangıçta 0 °C'nin altında olduğunu ve önce 0 °C'ye kadar ısınıp ardından erimeye başladığını gösterir. Dolayısıyla başlangıçta buzun sıcaklığı 0 °C değildir; yanlıştır.\n- III. öncül: Sistem 0 °C'de ısıl dengeye ulaştığında buzun sadece bir kısmı erimiş ve kalanı kapta katı hâlde duruyor olabilir. Tamamının eridiği kesin değildir.\nBu yüzden yalnızca I kesinlikle doğrudur. Doğru cevap A) Yalnız I olur."
+  },
+  {
+    "id": "fiz_05_345_015",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Soğuk bir günde, parkta, tahta sırada oturmakta olan bir kişi, beton sıraya geçerse daha fazla üşümeye başlar.\n\nBuna göre bu olayın sebebi,\nI. Betonun ısı iletkenliğinin, tahtanın ısı iletkenliğinden fazla olması\nII. Beton ve tahta sıranın sıcaklıklarının eşit olması\nIII. Beton sıranın sıcaklığının, tahta sıranın sıcaklığından küçük olması\n\nifadelerinden hangileri ile açıklanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Aynı ortamda (parkta) yeterince uzun süre bekleyen tahta ve beton sıralar, çevreyle ısıl dengeye geldiği için sıcaklıkları birbirine eşittir; bu nedenle III yanlıştır. Beton ve tahta sıranın sıcaklıklarının eşit olması (II) ise tek başına betonun daha soğuk hissedilmesini açıklamaz. Kişinin beton sırada daha fazla üşümesinin sebebi, betonun ısı iletkenliğinin tahtadan daha büyük olması ve vücudumuzdan ısıyı daha hızlı çekmesidir (I doğrudur)."
+  },
+  {
+    "id": "fiz_05_345_016",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Isının yayılma yolları ile ilgili,\nI. Isının boşlukta yayılma biçimi konveksiyondur.\nII. İletim yolu ile ısının yayılması için cisimlerin birbirine temas etmesi gerekir.\nIII. Işıma yolu ile ısının yayılması madde tanecikleriyle gerçekleşir.\n\nyargılarından hangileri doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız II",
+    "aciklama": "Isı üç yolla yayılır: iletim, konveksiyon (taşıma) ve ışıma (radyasyon). Boşlukta madde taneciği bulunmadığı için ısı yalnızca elektromanyetik dalgalarla, yani ışıma yoluyla yayılır; konveksiyon için akışkan (sıvı veya gaz) gerekir (I ve III yanlıştır). İletim yoluyla ısı aktarımı ise taneciklerin titreşimlerini komşu taneciklere aktarmasıyla gerçekleştiği için cisimlerin birbirine temas etmesi gerekir (II doğrudur)."
+  },
+  {
+    "id": "fiz_05_345_017",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Aşağıda günlük hayatta yapılan bazı uygulamalar verilmiştir.\nI. Soğuk havalarda kuşların tüylerini kabartması\nII. Bina yapımı sırasında tuğlalar arasına elyaf adı verilen malzeme konulması\nIII. Binaların dış cephelerinin ayna ile kaplanması\n\nBuna göre, bu uygulamaların hangilerinde ısı yalıtımı amaçlanmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Isı yalıtımı, ısı alışverişini azaltmayı amaçlar. Kuşlar tüylerini kabarttığında tüyler arasına hava hapsolur; durgun hava kötü bir ısı iletkeni olduğu için vücut ısısının kaybı azalır (I). Tuğlalar arasına konulan elyaf, içinde hava boşlukları barındıran iyi bir yalıtım malzemesidir (II). Binaların dış cephelerinin ayna (yansıtıcı yüzey) ile kaplanması ise ışıma yoluyla gelen veya giden ısıyı yansıtarak ısı geçişini azaltır (III). Üçünde de ısı yalıtımı amaçlanmıştır."
+  },
+  {
+    "id": "fiz_05_345_018",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Aşağıda ısının yayılması ile ilgili örnekler verilmiştir.\nI. Turbo fırın içine konulmuş kekin ısıtılması sırasında ısının, fırının pervanesi ile yayılması\nII. Bir sahilde, gece yakılan bir ateşin alevinin ve dumanının, deniz tarafına yönlenmesi ile yayılması\nIII. İçinden sıcak su geçen bir boruyu elimizle tuttuğumuzda, elimize ısının ulaşması\n\nBuna göre, yukarıda verilen örneklerin hangilerinde, ısının transferi, konveksiyon (taşıma) yolu ile gerçekleşmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) Yalnız III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Konveksiyon (taşıma), ısının sıvı veya gaz gibi akışkanların yer değiştirmesiyle yayılmasıdır. Turbo fırında pervanenin sıcak havayı dolaştırması (I) ve sahilde gece oluşan rüzgârla sıcak hava, alev ve dumanın taşınması (II) akışkan hareketiyle gerçekleştiği için konveksiyondur. Sıcak su borusunu elimizle tuttuğumuzda elimizin ısınması ise katıların doğrudan temasıyla olduğu için iletim yoluna örnektir (III)."
+  },
+  {
+    "id": "fiz_05_345_019",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Aşağıda bazı maddelerin ısı iletim katsayıları (kW/m·°C) verilmiştir:\n- Katı köpük: 0,026\n- Tuğla: 0,70\n- Strofor: 0,0039\n- Beton: 0,80\n- Kaya yünü: 0,04\n\nBuna göre, bir inşaat mühendisinin ısı yalıtımı yapılacak bir binada hangi malzemeyi kullanması daha uygun olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Katı köpük",
+      "B) Tuğla",
+      "C) Strofor",
+      "D) Beton",
+      "E) Kaya yünü"
+    ],
+    "cevap": "C) Strofor",
+    "aciklama": "Isı iletim katsayısı, bir maddenin ısıyı ne kadar hızlı ilettiğini gösterir. İyi bir ısı yalıtımı yapmak için ısıyı en az ve en yavaş ileten, yani ısı iletim katsayısı en küçük olan malzeme seçilmelidir. Verilen değerler arasında en küçük ısı iletim katsayısı 0,0039 kW/m·°C ile strofora aittir."
+  },
+  {
+    "id": "fiz_05_345_020",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Kolay",
+    "soru": "Bir ocak üzerinde çorba ısıtılırken ısının çorbanın tamamına ulaşmasına ve çorba içine konulan metal bir kepçenin sap kısmının bir süre sonra ısınmasına neden olan ısının en etkili yayılma yolları, sırasıyla (Çorba içinde / Metal kepçede) aşağıdakilerden hangisinde bir arada doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Konveksiyon / Işıma",
+      "B) İletim / İletim",
+      "C) Konveksiyon / İletim",
+      "D) Işıma / Konveksiyon",
+      "E) İletim / Konveksiyon"
+    ],
+    "cevap": "C) Konveksiyon / İletim",
+    "aciklama": "Ocak üzerindeki sıvı çorba alttan ısındıkça ısınan kısım genleşip yoğunluğu azalarak yukarı çıkar, üstteki soğuk kısım aşağı iner; bu akışkan hareketi konveksiyon (taşıma) yoludur. Çorba içindeki katı metal kepçenin sıcak ucundan sapına doğru ısının yayılması ise metal atomlarının titreşimiyle gerçekleşen iletim yoludur."
+  },
+  {
+    "id": "fiz_05_345_021",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Deniz seviyesinde, 1 atm basınç altında termometre yapmak isteyen bir öğrenci, yaptığı termometrenin mümkün olduğu kadar yüksek ve düşük sıcaklık değerlerini hassas bir şekilde ölçmesini istiyor.\n\nBuna göre öğrenci, termometre yapımında kullandığı sıvıyı seçerken sıvıya ait,\nI. Donma ve kaynama sıcaklıkları\nII. Özkütle\nIII. Genleşme katsayısı\nniceliklerinden hangilerine dikkat etmelidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I ve III"
+    ],
+    "cevap": "E) I ve III",
+    "aciklama": "Bir sıvılı termometrenin hem çok düşük hem de çok yüksek sıcaklıkları ölçebilmesi için içindeki sıvının donmadan ve kaynamadan sıvı halde kalabileceği sıcaklık aralığının geniş olması gerekir; bu yüzden donma ve kaynama sıcaklıklarına (I) dikkat edilmelidir. Termometrenin hassas ölçüm yapabilmesi için ise küçük sıcaklık değişimlerinde bile sıvının hacminin belirgin şekilde değişmesi, yani genleşme katsayısının (III) büyük olması gerekir. Özkütle ise termometrenin ölçüm aralığını veya hassasiyetini doğrudan belirleyen bir ölçüt değildir. Doğru cevap E seçeneğidir."
+  },
+  {
+    "id": "fiz_05_345_022",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Pelin, ısıca yalıtılmış bir ortamda içinde su bulunan bir kabın içerisine bir buz parçası attığında, buz 20 dakikada eriyor. Aynı kütlede ve aynı sıcaklıktaki bir başka buzu parçalara ayırıp aynı özellikteki başka bir kaba attığında, buzun tamamen erimesi için geçen süreyi 12 dakika olarak ölçüyor.\n\nBuna göre, Pelin'in yaptığı deney ile ilgili,\nI. Buz ve suyun ilk sıcaklıkları farklıdır.\nII. Buzun yüzey alanı erime süresini etkiler.\nIII. Buzun kütlesi erime süresini etkiler.\nsonuçlarından hangileri çıkartılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Isıca yalıtılmış bir ortamda buzun eriyebilmesi için suyun buza ısı vermesi gerekir. İki madde arasında ısı alışverişi yalnızca aralarında sıcaklık farkı varsa gerçekleşir; bu nedenle buz ve suyun ilk sıcaklıklarının farklı olduğu (I) sonucuna ulaşılabilir. İkinci durumda aynı kütle ve sıcaklıktaki buz parçalara ayrıldığında toplam yüzey alanı artmış, bunun sonucunda erime süresi 20 dakikadan 12 dakikaya düşmüştür. Bu durum buzun yüzey alanının erime süresini etkilediğini (II) gösterir. Her iki deneyde de eşit kütleli buz kullanıldığı için kütlenin erime süresine etkisi (III) bu deneyden çıkarılamaz. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "fiz_05_345_023",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Sıcaklıkları eşit olan X, Y, Z halkalarının genleşme katsayıları sırasıyla λX, λY, λZ dir. X halkası Y nin, Y halkası da Z nin içinden ancak geçebilmektedir. Halkaların sıcaklıkları eşit miktarda azaltıldığında, X halkası Y den çok rahat geçerken Y halkası Z den geçemiyor.\n\nBuna göre, halkaların genleşme katsayıları ile ilgili,\nI. λX > λY\nII. λZ > λY\nIII. λZ > λX\nkarşılaştırmalarından hangileri kesinlikle doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Katı maddeler ısıtıldığında genleşir, soğutulduğunda ise büzülür. Genleşme katsayısı büyük olan madde, sıcaklık aynı miktarda azaltıldığında diğerine göre daha fazla büzülür. Başlangıçta X halkası Y'nin, Y halkası da Z'nin içinden ancak geçebiliyordu (yani boyutları sınırdaydı). Sıcaklıklar eşit miktarda azaltıldığında X halkası Y'nin içinden çok rahat geçebiliyorsa X halkası Y'den daha fazla büzülmüştür; dolayısıyla λX > λY (I kesinlikle doğrudur). Y halkası Z'nin içinden geçemiyorsa Z'nin iç boşluğu Y'ye göre daha fazla büzülerek daralmıştır; dolayısıyla λZ > λY (II kesinlikle doğrudur). Hem λX hem de λZ, λY'den büyük olduğu için λZ ile λX arasında kesin bir karşılaştırma yapılamaz. Doğru cevap C seçeneğidir."
+  },
+  {
+    "id": "fiz_05_345_024",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Bir öğrenci fizik dersinden aldığı proje çalışmasını yapmak için hassasiyeti yüksek beş termometre tasarlıyor. Öğrencinin tasarladığı termometrelerde kullanılan malzemelerin ve sıvıların cinsi aynı, kılcal boruların kesit alanları birbirine eşittir. Termometrelerin hazne hacimleri ile sıvının donma ve kaynama noktaları arasındaki bölme sayıları aşağıda verilmiştir:\n- X: Hazne hacmi 10V, Bölme sayısı 60\n- Y: Hazne hacmi 10V, Bölme sayısı 40\n- Z: Hazne hacmi 12V, Bölme sayısı 60\n- T: Hazne hacmi 12V, Bölme sayısı 80\n- P: Hazne hacmi 7V, Bölme sayısı 80\n\nBuna göre, öğrencinin tasarladığı termometrelerden hangisinin hassasiyeti diğerlerine göre daha yüksektir?",
+    "gorsel": null,
+    "siklar": [
+      "A) X",
+      "B) Y",
+      "C) Z",
+      "D) T",
+      "E) P"
+    ],
+    "cevap": "D) T",
+    "aciklama": "Bir sıvılı termometrenin hassasiyeti (duyarlılığı), küçük sıcaklık değişimlerinde sıvı düzeyinin kılcal boruda daha çok yer değiştirmesi ve ölçeğin daha sık bölünmesiyle artar. Malzeme cinsi, sıvı cinsi ve kılcal boru kesit alanları eşit olduğuna göre hassasiyeti artırmak için hazne hacminin büyük ve bölme sayısının fazla olması gerekir. Verilenler arasında hem hazne hacmi en büyük (12V) hem de bölme sayısı en fazla (80) olan T termometresidir. Bu nedenle T termometresinin hassasiyeti diğerlerine göre daha yüksektir. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_05_345_025",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Berk, deniz seviyesinde bulunan ısıca yalıtılmış bir kaptaki suyun içine, bir miktar buz parçası attıktan sonra kronometre kullanarak geçen süreyi ve bu süreler içinde kapta bulunan buz kütlesini ölçerek aşağıdaki verileri elde etmiştir:\n- 0. dakika: 20 gram buz\n- 4. dakika: 20 gram buz\n- 8. dakika: 14 gram buz\n- 12. dakika: 12 gram buz\n- 16. dakika: 12 gram buz\n\nBuna göre Berk'in hazırladığı verilerle ilgili,\nI. Başlangıçta suyun sıcaklığı 0 °C'nin üstündedir.\nII. 0 – 4 dakika aralığında buzun sıcaklığı 0 °C'nin altındadır.\nIII. 0 – 16 dakika aralığında kaptaki suyun kütlesi 8 gram artmıştır.\nsonuçlarından hangilerine ulaşılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Isıca yalıtılmış bir kapta yalnızca su ve buz bulunduğundan ısı alışverişi sadece su ile buz arasında gerçekleşir. 4 ile 12. dakikalar arasında buz kütlesinin 20 gramdan 12 grama düşmesi, buzun eridiğini gösterir. Buzun eriyebilmesi için başlangıçta suyun sıcaklığının 0 °C'nin üstünde olması gerekir (I doğru). 0 – 4 dakika aralığında suyun sıcaklığı 0 °C'nin üstünde olmasına rağmen buz kütlesi 20 gramda sabit kalmış, yani buz hemen erimemiştir. Bu durum, buzun başlangıçta 0 °C'nin altında olduğunu ve bu sürede ısınarak 0 °C'ye çıktığını gösterir (II doğru). 0 – 16 dakika aralığında buz kütlesi 20 gramdan 12 grama düştüğüne göre 20 - 12 = 8 gram buz eriyip suya dönüşmüştür; dolayısıyla kaptaki suyun kütlesi 8 gram artmıştır (III doğru). Doğru cevap E şıkkıdır."
+  },
+  {
+    "id": "fiz_05_345_026",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Hava sıcaklığının yüksek olduğu günlerde araçların yakıt depolarını ağzına kadar benzinle doldurmak yolculuk sırasında tehlikeli durumlara yol açabilir.\nBuna göre, bu durumun oluşmasında sıvılara ait hangi fiziksel nicelik diğerlerine göre daha çok etkilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Özısı",
+      "B) Özkütle",
+      "C) Isı sığası",
+      "D) Genleşme katsayısı",
+      "E) Isı iletim katsayısı"
+    ],
+    "cevap": "D) Genleşme katsayısı",
+    "aciklama": "Sıcak havalarda araç deposundaki benzin ısı alarak sıcaklığını artırır ve hacmi büyür (genleşir). Sıvıların genleşme katsayısı, deponun yapıldığı katı malzemelerin genleşme katsayısından çok daha büyüktür. Bu yüzden depo ağzına kadar doldurulursa benzin depodan daha fazla genleşerek taşar ve tehlikeli durumlara yol açar. Bu durumun oluşmasında en etkili fiziksel nicelik sıvının genleşme katsayısıdır. Doğru cevap D şıkkıdır."
+  },
+  {
+    "id": "fiz_05_345_027",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "İki öğrenci, ısı ve sıcaklık konusu ile ilgili yaptıkları gözlem ve ölçümleri aşağıdaki gibi ifade etmiştir.\n\n1. öğrenci: Sıcak bir odada yürürken elimle kapının tahta kısmına ve metal koluna dokunduğumda sıcaklıklarını farklı hissettim.\n2. öğrenci: Kütleleri ve ilk sıcaklıkları eşit olan bir bardak su ile bir bardak zeytinyağını özdeş ısıtıcılarla eşit süre ısıttığımda son sıcaklıklarını farklı ölçtüm.\n\nBuna göre, öğrencilerin yaptığı bu gözlem ve ölçümler, maddelerin hangi özelliklerinin farklı olması ile ilgilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1. öğrenci: Isı iletim katsayısı - 2. öğrenci: Öz ısı",
+      "B) 1. öğrenci: Öz ısı - 2. öğrenci: Öz ısı",
+      "C) 1. öğrenci: Isı iletim katsayısı - 2. öğrenci: Isı iletim katsayısı",
+      "D) 1. öğrenci: Isı sığası - 2. öğrenci: Isı iletim katsayısı",
+      "E) 1. öğrenci: Öz ısı - 2. öğrenci: Isı sığası"
+    ],
+    "cevap": "A) 1. öğrenci: Isı iletim katsayısı - 2. öğrenci: Öz ısı",
+    "aciklama": "1. öğrencinin gözlemi ısı iletimiyle ilgilidir. Sıcak bir odada tahta ve metal kapı kolu ısıl dengeye ulaşarak aynı sıcaklığa sahip olur. Ancak metalin ısı iletim katsayısı tahtadan çok daha büyük olduğu için elimize çok daha hızlı ısı aktarır (veya soğuk odada elimizden çok daha hızlı ısı çeker) ve bu yüzden sıcaklıklarını farklı hissederiz. 2. öğrencinin ölçümü ise öz ısı ile ilgilidir. Kütleleri (m) eşit iki maddeye özdeş ısıtıcılarla eşit sürede eşit miktarda ısı (Q) verildiğinde, sıcaklık değişimi Q = m × c × ΔT bağıntısına göre öz ısıya (c) bağlıdır. Su ile zeytinyağının öz ısıları farklı olduğu için son sıcaklıkları da farklı ölçülür. Bu nedenle doğru seçenek A'dır."
+  },
+  {
+    "id": "fiz_05_345_028",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Kuşlar soğuk havalarda ısı kaybetmemek için tüylerini kabartırlar.\n\nKuşların kullandığı bu yöntem ile,\nI. Parkta arkadaşlarıyla oturan bir kişinin üşüdüğünde üstüne polar örtmesi\nII. Kar yağmaya başladığını gören bir kişinin evden dışarı çıkarken boyun atkısını alması\nIII. Bir kişinin soğuk kış günlerinde yatarken uyku tulumu kullanması\n\nyöntemlerinden hangileri aynı prensiple açıklanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "E) I, II ve III",
+    "aciklama": "Kuşlar tüylerini kabarttığında tüylerinin arasında hareketsiz hava tabakası hapsolur. Havanın ısı iletim katsayısı çok küçük olduğu için bu hava katmanı iyi bir ısı yalıtımı sağlar ve kuşun vücudundan dışarıya ısı kaybını azaltır. Verilen üç yöntem de aynı ısı yalıtımı prensibine dayanır:\nI. Polar kumaş, gözenekli yapısı içinde hava hapsederek vücuttan dışarıya ısı iletimini yavaşlatır.\nII. Boyun atkısı, boyun çevresinde durağan hava tabakası oluşturarak ısı kaybını azaltır.\nIII. Uyku tulumunun içindeki dolgu malzemesi bol miktarda hava hapsederek soğuk havaya karşı ısı yalıtımı sağlar.\nÜç yöntem de aynı prensiple açıklanabildiği için doğru cevap E'dir."
+  },
+  {
+    "id": "fiz_05_345_029",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Çeşitli maddelerin ısı iletim katsayıları aşağıdaki gibidir:\n- Çelik: 40 W/m °C\n- Tahta: 0,1 W/m °C\n- Cam: 0,8 W/m °C\n- Hava: 0,023 W/m °C\n- Poliüretan: 0,024 W/m °C\n\nMaddelerin ısı iletim katsayıları dikkate alınarak yapılan;\nI. elimizin yanmaması için bir tencere sapının çelik yerine poliüretan malzemeden yapılması,\nII. pencerelerin ısı yalıtımı için tek parça kalın bir cam yerine aynı kalınlıkta olacak şekilde arasında hava olan iki ince camdan imal edilmesi,\nIII. oturduğumuz yeri soğuk hissetmememiz için soğuk coğrafyada açık havada yer alan bir bankın tahta yerine çelikten yapılması\n\nseçimlerinin hangileri amacına uygun olarak yapılmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Isı iletim katsayısı büyük olan maddeler ısıyı hızlı iletir, küçük olan maddeler ise ısıyı yavaş iletir (iyi yalıtkandır).\nI. Tencere sapının çelik (40 W/m °C) yerine ısı iletim katsayısı çok küçük olan poliüretandan (0,024 W/m °C) yapılması ısı iletimini yavaşlatarak elin yanmasını önler; amacına uygundur.\nII. Havanın ısı iletim katsayısı (0,023 W/m °C) camınkinden (0,8 W/m °C) çok daha küçüktür. İki ince cam arasına hava konulması ısı iletim hızını düşürerek yalıtımı artırır; amacına uygundur.\nIII. Soğuk ortamda oturduğumuz yeri soğuk hissetmemek için ısıyı yavaş ileten (yalıtkan) bir malzeme seçilmelidir. Tahta (0,1 W/m °C) yerine ısı iletim katsayısı çok yüksek olan çelik (40 W/m °C) seçilirse vücuttan ısı çok hızlı çekilir ve bank çok daha soğuk hissedilir; amacına uygun değildir.\nBu nedenle doğru cevap C'dir."
+  },
+  {
+    "id": "fiz_05_345_030",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Bir fizik öğretmeni ısı iletim hızının bağlı olduğu değişkenleri öğrencilerine anlatmadan önce onların konu ile ilgili ön bilgilerinin neler olduğunu merak etmektedir.\nBu amaçla öğrencilerine aşağıdaki üç soruyu sorar:\n\nSoru 1: Evde yürüyen bir bebeğin mermere mi yoksa halıya mı basması sağlık açısından daha risklidir?\nSoru 2: Soğuk bölgelerde evlerin pencereleri neden küçük yapılır?\nSoru 3: Ilık bir metal çay kaşığı mı yoksa sıcak olan bir çay kaşığı mı elimizi daha fazla yakar?\n\nBuna göre öğretmen, sorduğu sorularla ısı iletim hızının bağlı olduğu hangi değişken ile ilgili ön bilgileri ortaya çıkarmak istemiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1. Soru: Isı iletim katsayısı - 2. Soru: Kalınlık - 3. Soru: Sıcaklık farkı",
+      "B) 1. Soru: Isı iletim katsayısı - 2. Soru: Yüzey alanı - 3. Soru: Sıcaklık farkı",
+      "C) 1. Soru: Kalınlık - 2. Soru: Yüzey alanı - 3. Soru: Sıcaklık farkı",
+      "D) 1. Soru: Isı iletim katsayısı - 2. Soru: Yüzey alanı - 3. Soru: İç enerji değişimi",
+      "E) 1. Soru: Yüzey alanı - 2. Soru: Kalınlık - 3. Soru: İç enerji değişimi"
+    ],
+    "cevap": "B) 1. Soru: Isı iletim katsayısı - 2. Soru: Yüzey alanı - 3. Soru: Sıcaklık farkı",
+    "aciklama": "Katılarda ısı iletim hızı; maddenin ısı iletim katsayısı, ısı aktarımının gerçekleştiği yüzey alanı ve iki uç arasındaki sıcaklık farkı ile doğru, maddenin kalınlığı ile ters orantılıdır.\n- Soru 1'de mermer ve halı kıyaslanarak farklı maddelerin ısıyı ne kadar hızlı ilettiği, yani \"ısı iletim katsayısı\" sorgulanmaktadır.\n- Soru 2'de pencerelerin küçük yapılması camın \"yüzey alanı\"nı küçülterek dışarıya ısı kaybını azaltmayı amaçlar.\n- Soru 3'te ılık ve sıcak çay kaşıkları kıyaslanarak el ile kaşık arasındaki \"sıcaklık farkı\"nın ısı iletim hızına etkisi sorgulanmaktadır.\nBu nedenle doğru seçenek B'dir."
+  },
+  {
+    "id": "fiz_05_345_031",
+    "kaynak": "345 Yayınları TYT Fizik",
+    "konu": "5. Isı, Sıcaklık ve Genleşme",
+    "seviye": "Orta",
+    "soru": "Bir cam şişe, soğuk su ile ağzına kadar doldurulup kapağı kapatılarak güneşli bir ortama konuluyor. Bir süre sonra şişenin kırılıp içindeki suyun dışarı aktığı gözlemleniyor.\n\nBuna göre bu durumun oluşmasında,\nI. Suyun genleşme katsayısı\nII. Şişenin genleşme katsayısı\nIII. Suyun ısı iletim katsayısı\n\nniceliklerinden hangileri etkili olmuştur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Güneşli ortamda cam şişe ve içindeki soğuk su ısı alarak ısınır ve sıcaklıkları artar. Sıcaklığı artan hem cam şişe hem de su hacimce genleşir. Bir maddenin aynı sıcaklık değişiminde ne kadar genleşeceğini genleşme katsayısı belirler. Suyun genleşme katsayısı camın genleşme katsayısından büyük olduğu için ağzına kadar su dolu kapalı şişede su, şişenin iç hacminden daha fazla genleşir ve şişe çeperlerine basınç uygulayarak şişeyi kırar. Şişenin kırılıp kırılmaması suyun ve şişenin genleşme katsayıları arasındaki farka bağlıdır; suyun ısı iletim katsayısı bu genleşme farkı nedeniyle kırılmayı belirleyen temel etken değildir. Doğru cevap C'dir."
   }
 ]

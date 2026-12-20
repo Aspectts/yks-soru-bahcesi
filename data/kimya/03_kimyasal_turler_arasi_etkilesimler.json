@@ -2208,5 +2208,345 @@
     ],
     "cevap": "C) Mg(OH)₂ – H₂O",
     "aciklama": "İyon–dipol etkileşimi, iyonik bir bileşik (iyonlar) ile polar bir molekül (kalıcı dipol) arasında gerçekleşir. Verilen seçeneklerde Mg(OH)₂ metal (₁₂Mg) ve hidroksit iyonlarından oluşan iyonik bir bileşiktir, H₂O ise polar bir moleküldür; dolayısıyla aralarında iyon–dipol etkileşimi bulunur. Diğer seçeneklerde CO₂–H₂ (apolar–apolar, London), NaCl–He (iyonik–apolar, iyon–indüklenmiş dipol), HCl–CCl₄ ve H₂O–CH₄ (polar–apolar, dipol–indüklenmiş dipol) etkileşimleri görülür."
+  },
+  {
+    "id": "kim_03_orb_vis_001",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki bileşiklerden hangilerinin adlandırılması doğru olarak verilmiştir?",
+    "gorsel": "img/kim_orb_p82_q3.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve II",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "I. CuSO₄ bileşiğinde bakır değişken değerlikli bir geçiş metalidir ve SO₄²⁻ (sülfat) iyonuna karşı +2 değerlik almıştır. Değişken değerlikli metallerde metalin yükü Romen rakamıyla belirtilmelidir; bu nedenle doğru ad \"Bakır (II) sülfat\" olmalıdır (yanlış).\nII. K₂Cr₂O₇ bileşiğinde potasyum (K⁺) sabit değerlikli bir metal, Cr₂O₇²⁻ ise dikromat köküdür. İyonik bileşik adı doğrudan \"Potasyum dikromat\" şeklinde okunur (doğru).\nIII. AlCl₃ iyonik bir bileşiktir ve alüminyum (Al³⁺) sabit değerlikli metaldir. İyonik bileşik adlandırmasında \"tri-\" gibi sayı ön ekleri kullanılmaz; doğru ad \"Alüminyum klorür\" olmalıdır (yanlış).\nBuna göre doğru adlandırma yalnız II'dir."
+  },
+  {
+    "id": "kim_03_orb_vis_002",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki bileşiklerden hangilerinin formülünde içerdiği toplam atom sayısı doğru verilmiştir?",
+    "gorsel": "img/kim_orb_p83_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) Yalnız III",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "I. Demir (II) sülfat: Fe²⁺ ve SO₄²⁻ iyonlarından oluşur. Yükler eşit ve zıt olduğundan formülü FeSO₄ olur. Toplam atom sayısı: 1 Fe + 1 S + 4 O = 6 atomdur (doğru).\nII. Demir (III) sülfat: Fe³⁺ ve SO₄²⁻ iyonlarından oluşur. Yükler çaprazlandığında formülü Fe₂(SO₄)₃ olur. Toplam atom sayısı: 2 Fe + 3 S + 12 O = 17 atomdur; tabloda 7 verildiği için yanlıştır.\nIII. Bakır (II) sülfür: Cu²⁺ ve S²⁻ iyonlarından oluşur. Formülü CuS olur. Toplam atom sayısı: 1 Cu + 1 S = 2 atomdur (doğru).\nBuna göre formülündeki toplam atom sayısı doğru verilenler I ve III'tür."
+  },
+  {
+    "id": "kim_03_orb_vis_003",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki tabloda bazı iyonlar ve bunların oluşturduğu bileşiklerin numaraları verilmiştir. Numaralandırılmış bileşiklerden hangisi alüminyum fosfat olarak adlandırılır?",
+    "gorsel": "img/kim_orb_p83_q8.jpg",
+    "siklar": [
+      "A) I",
+      "B) II",
+      "C) III",
+      "D) IV",
+      "E) V"
+    ],
+    "cevap": "E) V",
+    "aciklama": "\"Alüminyum fosfat\" bileşiği alüminyum katyonu (Al³⁺) ile fosfat anyonunun (PO₄³⁻) birleşmesiyle (AlPO₄) oluşur. Tabloda Al³⁺ satırı ile PO₄³⁻ sütununun kesiştiği kutucukta V numarası yer almaktadır. (Diğerleri: I → Sodyum nitrat, II → Magnezyum sülfat, III → Sodyum fosfat, IV → Alüminyum nitrat). Doğru cevap V'tir."
+  },
+  {
+    "id": "kim_03_orb_vis_004",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "H ve F elementlerinden, HF molekülünün oluşumu yukarıdaki şemada gösterilmiştir.\nBuna göre aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_orb_p84_q1.jpg",
+    "siklar": [
+      "A) Hidrojenin değerlik elektron sayısı 1, florun 7'dir.",
+      "B) Hidrojen atomu dublete, flor atomu oktete ulaşmıştır.",
+      "C) Hidrojen ve flor arasında ikili bağ oluşmuştur.",
+      "D) HF molekülü polar yapılıdır.",
+      "E) Molekülün Lewis gösterimi H:F̤̈: şeklindedir."
+    ],
+    "cevap": "C) Hidrojen ve flor arasında ikili bağ oluşmuştur.",
+    "aciklama": "Şemayı adım adım inceleyelim:\n- H atomunun 1 protonu ve tek katmanında 1 elektronu vardır; yani değerlik elektron sayısı 1'dir. F atomunun 9 protonu ve katman elektron dağılımı 2-7 şeklindedir; son katmanında 7 elektron olduğundan değerlik elektron sayısı 7'dir (A doğru).\n- HF molekülünde H ve F atomları 1'er elektronunu ortaklaşa kullanır. Böylece H son katmanını 2'ye tamamlayarak dublete, F ise son katmanını 8'e tamamlayarak oktete ulaşır (B doğru).\n- İki atom arasında yalnızca 1 çift (2 adet) elektron ortaklaşa kullanıldığı için tekli kovalent bağ oluşmuştur, ikili bağ değildir (C yanlış).\n- Farklı ametal atomları (H ve F) arasında oluşan iki atomlu molekülde elektronlar eşit çekilmediğinden bağ da molekül de polar yapılıdır (D doğru).\n- Ortaklanan 1 çift elektron iki atom arasına, F'nin bağa katılmayan 3 çift (6 adet) elektronu ise F etrafına nokta olarak yerleştirildiğinde Lewis gösterimi doğru verilmiştir (E doğru)."
+  },
+  {
+    "id": "kim_03_orb_vis_005",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Yukarıda Lewis yapıları verilen moleküllerden hangileri polar yapılıdır?",
+    "gorsel": "img/kim_orb_p84_q6.jpg",
+    "siklar": [
+      "A) Yalnız II",
+      "B) I ve III",
+      "C) II ve III",
+      "D) I ve IV",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) II ve III",
+    "aciklama": "Bir molekülün polar mı apolar mı olduğunu anlamak için simetriye ve merkez atomda ortaklanmamış elektron çifti bulunup bulunmadığına bakarız:\n- I (CO₂): Merkez atom C üzerinde ortaklanmamış elektron çifti yoktur ve molekül doğrusal (simetrik) olduğundan çekim kuvvetleri birbirini dengeler; molekül apolardır.\n- II (NH₃): Merkez atom N üzerinde 1 çift ortaklanmamış elektron bulunduğu için üçgen piramit yapı simetrik değildir; molekül polardır.\n- III (HF): Farklı iki atomdan oluşan tüm iki atomlu moleküllerde yük dağılımı simetrik değildir; molekül polardır.\n- IV (Cl₂): Aynı iki atomdan oluşan molekülde elektronlar eşit çekilir; molekül apolardır.\nBu durumda polar yapılı olan moleküller II ve III'tür."
+  },
+  {
+    "id": "kim_03_orb_vis_006",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "A grubu elementleri olan X ve Y arasında oluşan XY₃ bileşiğinin Lewis yapısı yukarıdaki gibidir.\nBuna göre, aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_orb_p85_q8.jpg",
+    "siklar": [
+      "A) X, 5A grubu elementidir.",
+      "B) Merkez atom üzerinde 2 tane ortaklanmamış elektron çifti vardır.",
+      "C) X ve Y atomları oktetini tamamlamıştır.",
+      "D) Molekül içi bağlar polar kovalenttir.",
+      "E) Polar bir moleküldür."
+    ],
+    "cevap": "B) Merkez atom üzerinde 2 tane ortaklanmamış elektron çifti vardır.",
+    "aciklama": "XY₃ molekülünün Lewis yapısını inceleyelim:\n- Merkez atom X, 3 tane Y atomuyla birer elektron çifti paylaşarak 3 tekli bağ yapmış ve üzerinde 1 çift ortaklanmamış elektron bulundurmuştur. Buna göre X'in kendi değerlik elektron sayısı 3 + 2 = 5'tir; yani X, 5A grubu elementidir (A doğru).\n- Merkez atom X üzerinde 2 tane değil, yalnızca 1 tane ortaklanmamış elektron çifti (2 elektron) vardır (B yanlış).\n- Hem X atomunun etrafında (3 bağdan 6 + 1 ortaklanmamış çiftten 2 = 8) hem de her bir Y atomunun etrafında (1 bağdan 2 + 3 ortaklanmamış çiftten 6 = 8) toplam 8 elektron bulunduğu için atomlar oktetini tamamlamıştır (C doğru).\n- Bağlar farklı ametal atomları (X ve Y) arasında olduğu için polar kovalenttir (D doğru).\n- Merkez atom X üzerinde ortaklanmamış elektron çifti bulunduğundan molekül simetrik değildir, yani polar bir moleküldür (E doğru)."
+  },
+  {
+    "id": "kim_03_orb_vis_007",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Katman elektron dizilişleri yukarıda verilen X, Y ve Z elementleri ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "gorsel": "img/kim_orb_p85_q9.jpg",
+    "siklar": [
+      "A) X'in Lewis gösterimi Ẋ şeklindedir.",
+      "B) X ile Y arasında iyonik bağlı bileşik oluşur.",
+      "C) Y, 1 elektron alarak oktetini tamamlar.",
+      "D) Y ile Z arasında kovalent bağ oluşur.",
+      "E) Y₂ molekülünde atomlar arasında üçlü bağ bulunur."
+    ],
+    "cevap": "C) Y, 1 elektron alarak oktetini tamamlar.",
+    "aciklama": "Tablodaki katman elektron dizilimlerinden elementlerin türünü ve değerlik elektron sayılarını bulalım:\n- X (2-8-1): Son katmanında 1 elektron vardır (1A grubu metali). Lewis gösteriminde sembolün etrafına 1 nokta konur: Ẋ (A doğru).\n- Y (2-5): Son katmanında 5 elektron vardır (5A grubu ametali). Metal olan X ile ametal olan Y arasında elektron alışverişiyle iyonik bağlı bileşik oluşur (B doğru).\n- Y'nin son katmanında 5 elektron bulunduğu için kararlı oktete (8 elektrona) ulaşmak için 1 değil, 3 elektron alması gerekir (C yanlış).\n- Z (2-8-7): Son katmanında 7 elektron vardır (7A grubu ametali). İkisi de ametal olan Y ve Z arasında elektron ortaklaşmasıyla kovalent bağ oluşur (D doğru).\n- Y atomu oktetini tamamlamak için 3 bağ yapar; bu nedenle iki Y atomu arasında 3 çift elektron ortaklaşarak üçlü bağ oluşturur (E doğru)."
+  },
+  {
+    "id": "kim_03_orb_vis_008",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Yukarıda hidrojen ve flor atomlarının oluşturduğu HF molekülünün katman elektron dizilimi verilmiştir.\nBuna göre HF molekülündeki bağlayıcı elektron ve ortaklanmamış elektron sayıları aşağıdakilerden hangisinde doğru olarak verilmiştir? (Bağlayıcı elektron sayısı / Ortaklanmamış elektron sayısı)",
+    "gorsel": "img/kim_orb_p85_q12.jpg",
+    "siklar": [
+      "A) 2 / 2",
+      "B) 2 / 8",
+      "C) 4 / 6",
+      "D) 2 / 6",
+      "E) 4 / 8"
+    ],
+    "cevap": "D) 2 / 6",
+    "aciklama": "HF molekülünün katman elektron dizilimini inceleyelim:\n- İki atomun kesiştiği bölgede ortaklaşa kullanılan elektronlara \"bağlayıcı elektron\" denir. Şekilde kesişim bölgesinde 1 çift, yani 2 tane bağlayıcı elektron vardır.\n- Ortaklanmamış elektron sayısı, atomların son (değerlik) katmanlarında bağ yapımına katılmayan elektronların sayısıdır (iç katmandaki elektronlar bağ ve Lewis hesabına katılmaz). Şekilde H atomunun ortaklanmamış elektronu yoktur; F atomunun son katmanında ise ortaklaşma bölgesi dışında 6 tane (3 çift) elektron bulunur.\nDolayısıyla bağlayıcı elektron sayısı 2, ortaklanmamış elektron sayısı 6'dır."
+  },
+  {
+    "id": "kim_03_orb_vis_009",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Sıvı haldeki karbondisülfüre (CS₂) ait bağ türleri a ve b ile gösterilmiştir.\nBuna göre, aşağıdakilerden hangisi yanlıştır? (₆C, ₁₆S)",
+    "gorsel": "img/kim_orb_p86_q1.jpg",
+    "siklar": [
+      "A) a güçlü etkileşimdir.",
+      "B) b fiziksel özellikleri belirler.",
+      "C) CS₂ polar bir moleküldür.",
+      "D) Karbon ve kükürt arasında polar kovalent bağ bulunur.",
+      "E) b, 40 kJ/mol'den daha az bir enerjiyle kopar ve CS₂ gaz hale geçer."
+    ],
+    "cevap": "C) CS₂ polar bir moleküldür.",
+    "aciklama": "Görselde CS₂ (karbondisülfür) sıvısındaki iki farklı bağ gösterilmiştir:\n• a bağı: C ve S atomları arasındaki molekül içi kovalent bağdır. Atomlar arası olduğu için güçlü etkileşimdir (A doğru). Farklı ametal atomları (₆C ve ₁₆S) arasında kurulduğu için polar kovalent bağdır (D doğru).\n• b bağı: Farklı CS₂ molekülleri arasındaki zayıf etkileşimdir (London kuvveti). Zayıf etkileşimler maddenin fiziksel özelliklerini (erime-kaynama noktası vb.) belirler (B doğru) ve sıvıdan gaza geçerken 40 kJ/mol'den az enerjiyle kopar (E doğru).\n\nMolekül polarlığını belirlemek için merkez atom karbona (₆C: 2, 4) bakarız: Karbon 4 değerlik elektronunun tamamını iki kükürt atomuyla ikili bağlar (S=C=S) kurmak için kullanmıştır. Merkez atomda ortaklanmamış elektron çifti yoktur ve her iki tarafta aynı S atomları simetrik (doğrusal) dizilmiştir. Bu yüzden bağ dipolleri birbirini sıfırlar ve CS₂ apolar bir moleküldür. C şıkkı yanlıştır."
+  },
+  {
+    "id": "kim_03_orb_vis_010",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "₁H, ₇N ve ₁₇Cl atomları arasında oluşan NH₃, HCl ve NCl₃ moleküllerinin elektron nokta yapıları ile ilgili;\ngösterimlerden hangileri yanlıştır? (₁H, ₇N, ₁₇Cl)",
+    "gorsel": "img/kim_orb_p86_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Atomların elektron dağılımları ve yapacakları bağ sayıları:\n• ₁H (1): 1 değerlik elektronu vardır, dubletini tamamlamak için 1 bağ yapar.\n• ₇N (2, 5): 5 değerlik elektronu vardır, oktetini tamamlamak için 3 bağ yapar ve üzerinde 1 çift (2 adet) ortaklanmamış elektron kalır.\n• ₁₇Cl (2, 8, 7): 7 değerlik elektronu vardır, oktetini tamamlamak için 1 bağ yapar ve üzerinde 3 çift (6 adet) ortaklanmamış elektron kalır.\n\nGösterimleri inceleyelim:\n• I. NH₃: Azot (N) atomu 3 H ile bağ yapmıştır ancak N atomunun üzerinde bulunması gereken 1 çift ortaklanmamış elektron (2 nokta) çizilmemiştir. Bu yüzden N oktetini tamamlamamış görünmektedir; I yanlıştır.\n• II. HCl: H 2 elektrona, Cl ise 1 bağ + 3 ortaklanmamış çiftle 8 elektrona ulaşmıştır; doğrudur.\n• III. NCl₃: N üzerinde 1 ortaklanmamış çift ve 3 bağ (8 elektron), her Cl üzerinde 3 ortaklanmamış çift ve 1 bağ (8 elektron) eksiksiz gösterilmiştir; doğrudur."
+  },
+  {
+    "id": "kim_03_orb_vis_011",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "₆C ve ₈O atomları değerlik elektronlarını ortaklaşa kullanarak aşağıdaki şemada verilen bileşiği oluştururlar.\nBuna göre bileşikle ilgili,\nI. Apolar yapılı bileşiktir.\nII. Oluşan bileşiğin Lewis gösterimi, :Ö::C::Ö: şeklindedir.\nIII. C ve O atomları oktetlerini tamamlamamıştır.\nyukarıda verilen bilgilerden hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p87_q7.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "₆C (2, 4) atomunun 4, ₈O (2, 6) atomunun 6 değerlik elektronu vardır. Verilen katman şemasında ortadaki C atomu, her iki O atomuyla ikişer çift (4'er adet) elektronunu ortaklaşa kullanarak ikili bağlar oluşturmuş ve CO₂ (O=C=O) bileşiği meydana gelmiştir.\n• I. Merkez atom C üzerinde ortaklanmamış elektron çifti bulunmadığı ve iki yanında özdeş O atomları doğrusal simetrik dizildiği için molekül apolardır (Doğru).\n• II. Her C–O arasında 4 bağ elektronu (ikili bağ) ve her O atomu üzerinde 2 çift ortaklanmamış elektron vardır; Lewis gösterimi doğrudur (Doğru).\n• III. Şemadaki son katmanlar sayıldığında hem C hem de O atomlarının etrafında 8'er elektron bulunduğu, yani hepsinin oktetini tamamladığı görülür (Yanlış).\n\nBu nedenle I ve II doğrudur."
+  },
+  {
+    "id": "kim_03_orb_vis_012",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "H₂X molekülünün Lewis formülü şeklindedir.\nBuna göre aşağıdaki ifadelerden hangisi yanlıştır? (₁H)",
+    "gorsel": "img/kim_orb_p87_q8.jpg",
+    "siklar": [
+      "A) X atomunun değerlik elektron sayısı 6'dır.",
+      "B) H ve X arasında polar kovalent bağ bulunur.",
+      "C) X oktetini tamamlamıştır.",
+      "D) Apolar bir moleküldür.",
+      "E) X₂ molekülünde atomlar arasında ikili bağ bulunur."
+    ],
+    "cevap": "D) Apolar bir moleküldür.",
+    "aciklama": "Verilen Lewis yapısında merkez atom X, iki hidrojen atomuyla birer tekli bağ yapmış ve üzerinde 2 çift (4 adet) ortaklanmamış elektron bulundurmaktadır.\n• A) X'in 2 bağdan gelen 2 ve ortaklanmamış 4 elektronu olmak üzere toplam değerlik elektron sayısı 6'dır (Doğru).\n• B) H ve X farklı ametaller olduğundan aralarındaki bağ polar kovalenttir (Doğru).\n• C) X çevresinde 2 bağ (4 elektron) + 2 çift ortaklanmamış (4 elektron) = 8 elektron vardır; oktetini tamamlamıştır (Doğru).\n• D) Merkez atom X üzerinde ortaklanmamış elektron çiftleri bulunduğu için molekül kırık doğru (açısal) yapıdadır, elektron dağılımı simetrik değildir ve molekül POLARDIR. Bu nedenle \"Apolar bir moleküldür\" ifadesi yanlıştır.\n• E) 6A grubundaki X atomu oktetini tamamlamak için 2 bağ yapar; bu yüzden X₂ molekülünde atomlar arasında ikili bağ (X=X) bulunur (Doğru)."
+  },
+  {
+    "id": "kim_03_orb_vis_013",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki moleküllerden hangilerinin Lewis nokta yapıları doğru gösterilmiştir? (₁H, ₇N, ₈O, ₉F)",
+    "gorsel": "img/kim_orb_p87_q9.jpg",
+    "siklar": [
+      "A) Yalnız III",
+      "B) I ve II",
+      "C) I ve III",
+      "D) II ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) II ve III",
+    "aciklama": "Elementlerin değerlik elektron sayıları ve bağ yapma düzenleri:\n• ₁H (1): 1 bağ yapar (dublet).\n• ₇N (2, 5): 3 bağ yapar, üzerinde 1 çift ortaklanmamış elektron kalır (oktet).\n• ₈O (2, 6): 2 bağ yapar, üzerinde 2 çift ortaklanmamış elektron kalır (oktet).\n• ₉F (2, 7): 1 bağ yapar, üzerinde 3 çift ortaklanmamış elektron kalır (oktet).\n\nTablodaki yapıları kontrol edelim:\n• I. N₂: İki N atomu arasında üçlü bağ (6 ortaklanmış elektron) doğru verilmiştir; ancak her N atomunun üzerinde bulunması gereken birer çift ortaklanmamış elektron (2'şer nokta) gösterilmemiştir. Bu yüzden N atomları oktetini tamamlamamış görünür; I yanlıştır.\n• II. HF: H ve F arasında 1 bağ (2 elektron) ve F üzerinde 3 ortaklanmamış çift (6 elektron) doğru gösterilmiştir.\n• III. H₂O: O atomu 2 H ile birer tekli bağ kurmuş ve üzerinde 2 çift ortaklanmamış elektron taşımaktadır; doğrudur.\n\nDoğru gösterimler II ve III'tür."
+  },
+  {
+    "id": "kim_03_orb_vis_014",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki tabloda gösterilen X, Y, Z ve T elementlerinden hangi ikisi arasında kovalent bağlı bileşik oluşur?",
+    "gorsel": "img/kim_orb_p87_q10.jpg",
+    "siklar": [
+      "A) X ve Y",
+      "B) X ve Z",
+      "C) X ve T",
+      "D) Z ve T",
+      "E) Y ve Z"
+    ],
+    "cevap": "C) X ve T",
+    "aciklama": "Kovalent bağlı bileşikler ametal atomları arasında elektronların ortaklaşa kullanılmasıyla oluşur. Periyodik tablo kesitindeki elementlerin sınıflandırılması:\n• X: 1. periyot 1A grubundadır (Hidrojen, ₁H). 1A'da olmasına rağmen AMETALDİR.\n• Y: 3. periyot 1A grubundadır (alkali metal), METALDİR.\n• Z: B grubu (geçiş elementi) olduğu için METALDİR.\n• T: 2. periyot 6A grubundadır (Oksijen, ₈O), AMETALDİR.\n\nİkisi de ametal olan X ve T atomları arasında kovalent bağlı bileşik oluşur."
+  },
+  {
+    "id": "kim_03_orb_vis_015",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Yukarıda katman elektron dağılımları verilen X ve Y atomları ve bu atomlar arasında oluşabilecek bileşikle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "gorsel": "img/kim_orb_p87_q11.jpg",
+    "siklar": [
+      "A) X ve Y elementleri polar kovalent bağlı YX₃ bileşiğini oluştururlar.",
+      "B) Y elektron vererek, X ise elektron alarak aralarında bileşik oluştururlar.",
+      "C) X elementinin atom numarası 9, Y elementinin 15'tir.",
+      "D) X ve Y elementleri ametaldir.",
+      "E) X elementi halojendir."
+    ],
+    "cevap": "B) Y elektron vererek, X ise elektron alarak aralarında bileşik oluştururlar.",
+    "aciklama": "Katman elektron dağılımlarından atomların kimliklerini bulalım:\n• X atomu: 2 katmanlı olup elektron dağılımı 2, 7 şeklindedir. Atom numarası 2 + 7 = 9'dur (7A grubu, halojen, ametal).\n• Y atomu: 3 katmanlı olup elektron dağılımı 2, 8, 5 şeklindedir. Atom numarası 2 + 8 + 5 = 15'tir (5A grubu, ametal).\n\nŞıkları inceleyelim:\n• A) X ve Y farklı ametallerdir; Y 3 bağ, X 1 bağ yapabildiği için elektron ortaklaşmasıyla polar kovalent bağlı YX₃ bileşiğini oluştururlar (Doğru).\n• B) Her iki element de ametal olduğu için aralarında elektron alışverişi değil, elektron ortaklaşması gerçekleşir. \"Y elektron vererek, X ise elektron alarak...\" ifadesi iyonik bağ tanımıdır ve bu bileşik için YANLIŞTIR.\n• C) Atom numaraları X = 9, Y = 15'tir (Doğru).\n• D) İkisi de ametaldir (Doğru).\n• E) 7A grubunda yer alan X bir halojendir (Doğru)."
+  },
+  {
+    "id": "kim_03_orb_vis_016",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Periyodik tablonun 2. periyodunda yer alan X ve Y elementleri arasındaki bileşiğin Lewis formülü,\nşeklinde olduğuna göre bileşikle ilgili,\nI. Molekül formülü XY₃'dür.\nII. Bir molekülde toplam 26 elektron bulunur.\nIII. Moleküldeki bağ elektronları sayısı 3'tür.\nIV. Molekül polardır.\nverilen yargılardan hangileri doğrudur?",
+    "gorsel": "img/kim_orb_p87_q12.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) I ve II",
+      "C) I ve IV",
+      "D) II ve III",
+      "E) I, II ve IV"
+    ],
+    "cevap": "A) Yalnız I",
+    "aciklama": "Verilen Lewis formülüne göre 2. periyot elementlerinden:\n• Merkez atom X'in 3 tekli bağ yaptığı ve üzerinde ortaklanmamış elektron çifti bulunmadığı görülmektedir. 2. periyotta 3 değerlik elektronlu bu atom ₅B (Bor)'dur.\n• Her Y atomu 1 bağ yapmış ve üzerinde 3 çift ortaklanmamış elektron taşımaktadır (7 değerlik elektronu). 2. periyot 7A grubundaki bu atom ₉F (Flor)'dur. Dolayısıyla bileşik BF₃'tür.\n\nYargıları inceleyelim:\n• I. Formülde 1 adet X ve 3 adet Y bulunduğu için molekül formülü XY₃'dür (Doğru).\n• II. Bir BF₃ molekülünde toplam 5 + 3×9 = 32 elektron (değerlik elektronu olarak ise 3 + 3×7 = 24 elektron) vardır; 26 değildir (Yanlış).\n• III. 3 adet tekli kovalent bağ vardır; her bağ 2 elektron içerdiğinden bağ elektronları sayısı 3×2 = 6'dır (Yanlış).\n• IV. Merkez atom X üzerinde ortaklanmamış elektron çifti yoktur ve bağlı tüm Y atomları özdeştir. Düzlem üçgen (simetrik) yapıdaki molekül APOLARDIR (Yanlış).\n\n(Not: Kitabın basılı cevap anahtarında C görünse de şekil üzerinde merkez atomda ortaklanmamış elektron çifti bulunmadığından bilimsel olarak doğru yanıt A) Yalnız I'dir.)"
+  },
+  {
+    "id": "kim_03_orb_vis_017",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki tabloda adı verilen bileşiklerden hangilerinin formülü doğrudur?",
+    "gorsel": "img/kim_orb_p88_q4.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Bileşiklerin formülleri türlerine (kovalent veya iyonik) göre belirlenir:\n• I. Karbon disülfür: Karbon (C) ve kükürt (S) ametallerinden oluşan kovalent bağlı bir bileşiktir. \"di-\" ön eki 2 atom anlamına gelir. Bu nedenle 1 karbon ve 2 kükürt atomu içerir; formülü CS₂ olur. (Doğru)\n• II. Oksijen diflorür: Oksijen (O) ve flor (F) ametallerinden oluşan kovalent bağlı bileşiktir. 1 oksijen ve \"di-\" ön ekinden dolayı 2 flor atomu içerir; formülü OF₂ olur. (Doğru)\n• III. Sodyum oksit: Sodyum (Na) 1A grubu metali olup +1 yüklü katyon (Na⁺), oksijen ise -2 yüklü oksit anyonu (O²⁻) oluşturur. İyonik bileşik formülü yazılırken yükler çaprazlanır ve yük toplamı sıfır olacak şekilde Na₂O elde edilir. Tabloda NaO verildiği için yanlıştır.\nDoğru olanlar I ve II'dir."
+  },
+  {
+    "id": "kim_03_orb_vis_018",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Yukarıdaki tabloda formülü verilen bileşiklerden hangileri doğru adlandırılmıştır?",
+    "gorsel": "img/kim_orb_p88_q6.jpg",
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "Kovalent bağlı bileşikler adlandırılırken \"1. ametalin Latince sayısı + 1. ametalin adı + 2. ametalin Latince sayısı + 2. ametalin anyon adı\" kuralı uygulanır (ilk ametalin sayısı 1 ise \"mono-\" ön eki yazılmaz, ikinci ametalin sayısı 1 ise \"mono-\" mutlaka yazılır):\n• I. IF₇: 1 iyot ve 7 flor atomu içerir. 7 sayısının Latince karşılığı \"hepta-\"dır (\"heksa-\" 6 demektir). Doğru adı \"İyot heptaflorür\" olmalıdır; tabloda \"İyot heksaflorür\" yazıldığı için yanlıştır.\n• II. N₂O: 2 azot ve 1 oksijen atomu içerir. İkinci elementin sayısı 1 olduğunda \"mon(o)-\" ön eki kullanılmalıdır. Doğru adı \"Diazot monoksit\" olmalıdır; tabloda \"Diazot oksit\" yazıldığı için yanlıştır.\n• III. NI₃: 1 azot (ilk element 1 olduğu için mono- yazılmaz) ve 3 iyot (triiyodür) atomu içerir. Doğru adı \"Azot triiyodür\"dür. (Doğru)\nDoğru adlandırılan yalnız III'tür."
+  },
+  {
+    "id": "kim_03_orb_vis_019",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Aşağıda bazı metallerin erime noktaları verilmiştir. Buna göre Ni, Al ve Fe metallerinin metalik bağ kuvveti arasındaki ilişki aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+    "gorsel": "img/kim_orb_p90_q4.jpg",
+    "siklar": [
+      "A) I > II > III",
+      "B) III > I > II",
+      "C) III > II > I",
+      "D) II > III > I",
+      "E) II > I > III"
+    ],
+    "cevap": "B) III > I > II",
+    "aciklama": "Metal atomlarını bir arada tutan güçlü etkileşime metalik bağ denir. Bir metalin metalik bağ kuvveti arttıkça atomları birbirinden ayırmak zorlaşır ve bunun sonucunda metalin erime noktası yükselir. Tabloda verilen erime noktaları karşılaştırıldığında Fe (1538 °C) > Ni (1455 °C) > Al (660 °C) sıralaması elde edilir. Dolayısıyla metalik bağ kuvvetleri arasındaki ilişki de III > I > II şeklindedir."
+  },
+  {
+    "id": "kim_03_orb_vis_020",
+    "kaynak": "Orbital Yayınları TYT Kimya",
+    "konu": "3. Kimyasal Türler Arası Etkileşimler",
+    "seviye": "Orta",
+    "soru": "Periyodik tabloda yerleri belirtilen elementlerden kaç tanesinin atomları arasında metalik bağ vardır?",
+    "gorsel": "img/kim_orb_p91_q8.jpg",
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "B) 2",
+    "aciklama": "Metalik bağ, metal atomları arasında oluşan güçlü bir etkileşimdir; ametal ve yarı metal atomları arasında metalik bağ bulunmaz. Periyodik tabloda yerleri verilen elementleri inceleyelim:\n- X (1. periyot, 1A grubu): Hidrojen (H), bir ametaldir.\n- Y (3. periyot, 2A grubu): Toprak alkali metaldir (Mg), atomları arasında metalik bağ vardır.\n- Z (2. periyot, 3A grubu): Bor (B), bir yarı metaldir.\n- T (4. periyot, B grubu): Geçiş metalidir, atomları arasında metalik bağ vardır.\n- K (3. periyot, 7A grubu): Halojendir (Cl), bir ametaldir.\nBuna göre sadece Y ve T olmak üzere 2 elementin atomları arasında metalik bağ vardır."
   }
 ]
