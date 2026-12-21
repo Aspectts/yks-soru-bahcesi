@@ -1,0 +1,971 @@
+[
+  {
+    "id": "sos_02_bs_001",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Türkiye'nin güney ve batı kıyılarında etkili olan iklim koşullarının, aşağıdaki yerlerden hangisinde de görüldüğü söylenebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) ABD'de Kaliforniya Bölgesi",
+      "B) Fransa'da Atlas Okyanusu kıyıları",
+      "C) Kanada'nın orta kesimleri",
+      "D) Hint Yarımadası'nın güneyi",
+      "E) Avustralya'nın orta kesimleri"
+    ],
+    "cevap": "A) ABD'de Kaliforniya Bölgesi",
+    "aciklama": "Türkiye'nin güney ve batı kıyılarında yazları sıcak ve kurak, kışları ılık ve yağışlı geçen Akdeniz iklimi hâkimdir. Dünya üzerinde Akdeniz ikliminin görüldüğü başlıca alanlardan biri de ABD'nin Kaliforniya kıyılarıdır; Fransa'nın batısı okyanusal, Kanada'nın iç kesimleri karasal, Hint Yarımadası'nın güneyi muson, Avustralya'nın ortası ise çöl iklimine sahiptir."
+  },
+  {
+    "id": "sos_02_bs_002",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki bitki formasyonu ve tür eşleştirmelerinden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Tundra - Ot",
+      "B) Garig - Çalı",
+      "C) Psödomaki - Çalı",
+      "D) Savan - Geniş yapraklı orman",
+      "E) Tayga - İğne yapraklı orman"
+    ],
+    "cevap": "D) Savan - Geniş yapraklı orman",
+    "aciklama": "Savan bitki örtüsü tropikal bölgelerde görülen, yaz yağışlarıyla yeşeren uzun boylu ot topluluklarından oluşur ve ot formasyonuna girer. Geniş yapraklı orman grubunda değil ot formasyonu içinde değerlendirildiği için D seçeneğindeki eşleştirme yanlıştır."
+  },
+  {
+    "id": "sos_02_bs_003",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki alan ve bölge türü eşleştirmelerinden hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Batı Avrupa - Sık nüfuslu bölge",
+      "B) Rusya - Slav kültürü bölgesi",
+      "C) Grönland - Orman bölgesi",
+      "D) Güneydoğu Asya - Deprem bölgesi",
+      "E) ABD – Kanada sınırı - Göl bölgesi"
+    ],
+    "cevap": "C) Grönland - Orman bölgesi",
+    "aciklama": "Grönland büyük ölçüde buzullarla kaplı olduğu için soğuk iklim ve buzul bölgesine örnek oluşturur, orman bölgesi değildir. Batı Avrupa yoğun nüfuslu, Rusya Slav kültür bölgesi, Güneydoğu Asya aktif deprem kuşağı, ABD-Kanada sınırı ise Büyük Göller nedeniyle göl bölgesi özelliklerini taşır."
+  },
+  {
+    "id": "sos_02_bs_004",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "(I) Coğrafya bilimi temelde fiziki ve beşerî coğrafya şeklinde iki ana gruba ayrılır. (II) Fiziki coğrafya doğal süreçleri incelerken beşerî coğrafya nüfus, yerleşme ve insan etkinliklerini araştırır. (III) Coğrafya; olayları incelerken nedensellik, bağlantı ve dağılış ilkelerinden yararlanır. (IV) İncelenen unsurların harita üzerine aktarılarak yayılışının gösterilmesi bu bilimin temel özelliklerindendir. (V) Coğrafyayı diğer tüm bilimlerden ayıran en belirgin özellik, ele aldığı olgular arasında neden-sonuç bağı kurmasıdır.\n\nCoğrafya bilimiyle ilgili numaralanmış bu cümlelerin hangisinde bilgi yanlışı vardır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I",
+      "B) II",
+      "C) III",
+      "D) IV",
+      "E) V"
+    ],
+    "cevap": "E) V",
+    "aciklama": "Coğrafya bilimi fiziki ve beşerî olmak üzere iki ana dala ayrılır; incelemelerinde nedensellik, karşılıklı ilgi ve dağılış ilkelerini kullanır. Ancak neden-sonuç ilişkisi kurmak (nedensellik) tarih, fizik, biyoloji gibi pek çok bilimde de ortaktır; coğrafyayı diğer bilimlerden ayıran en özgün ilke olayları haritalayarak mekânsal yayılışını inceleyen \"dağılış ilkesi\"dir. Bu yüzden V. cümledeki bilgi hatalıdır."
+  },
+  {
+    "id": "sos_02_bs_005",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Uzun jeolojik dönemler boyunca deniz düzeyinde meydana gelen alçalma, o denize dökülen akarsuların aşındırma gücünü yükseltirken; deniz düzeyindeki yükselme ise akarsuların aşındırma gücünü düşürür.\n\nMetinde açıklanan bu durum, aşağıdaki iç kuvvetler ve yer şekli/olay eşleştirmelerinden hangisiyle doğrudan ilişkilidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Epirojenez - Transgresyon ve regresyon oluşumu",
+      "B) Orojenez - Horst ve graben oluşumu",
+      "C) Orojenez - Antiklinal ve senklinal oluşumu",
+      "D) Tektonik deprem - Fay ve tsunami oluşumu",
+      "E) Volkanizma - Kaldera ve maar oluşumu"
+    ],
+    "cevap": "A) Epirojenez - Transgresyon ve regresyon oluşumu",
+    "aciklama": "Epirojenez, yer kabuğunun geniş alanlı olarak yavaşça yükselmesi veya alçalmasıdır; bu süreçte karanın çökmesiyle deniz ilerlemesi (transgresyon), karanın yükselmesiyle de deniz gerilemesi (regresyon) meydana gelir. Deniz seviyesinin alçalması akarsuların yatak eğimini ve aşındırma gücünü artırırken, yükselmesi aşındırma gücünü azaltır."
+  },
+  {
+    "id": "sos_02_bs_006",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "I. Yerleşmenin toplu ya da dağınık dokuda olmasında doğal çevre şartları belirleyici rol oynar.\nII. Bir yerleşmenin varlığını sürdürebilmesi, ekonomik geçim kaynaklarının niteliğine bağlıdır.\nIII. Sahip olunan kaynaklar sadece yerel nüfusu değil, küresel ölçekte geniş kitleleri besleyecek kapasitededir.\n\nYukarıdaki ifadelerden hangileri Türkiye'deki kırsal yerleşmelerin genel özellikleri arasında yer almaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "Türkiye'deki kırsal yerleşmelerde su kaynakları ve yer şekilleri yerleşmenin toplu veya dağınık dokulu olmasını belirler; yerleşmenin kalıcılığı ise tarım, hayvancılık gibi geçim kaynaklarının sürekliliğine bağlıdır. Ancak kırsal yerleşmelerin ekonomik kaynakları genellikle yerel nüfusun temel ihtiyaçlarını karşılayacak ölçektedir, küresel ölçekte bir nüfusu besleyecek düzeyde değildir. Bu nedenle III. yargı yanlıştır."
+  },
+  {
+    "id": "sos_02_bs_007",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Doğal afetler üzerine hazırladığı sunumda öğrencilerle bazı bilgiler paylaşan Fuat, bu ifadelerden birinde hata yapmıştır.\n\nFuat'ın sunumundaki yanlış bilgi aşağıdakilerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Afetler hem doğal ortamı hem de insan yaşamını olumsuz etkiler.",
+      "B) Bir doğal afetin yaşanması başka bir doğal afeti tetikleyebilir.",
+      "C) Bütün doğal afetler gerçekleşmeden önce kesin biçimde öngörülebilir.",
+      "D) Afetlerin yol açacağı can ve mal kayıpları önlem alınarak düşürülebilir.",
+      "E) Doğa olayları alışılmış seyrinin dışına çıktığında afete dönüşebilir."
+    ],
+    "cevap": "C) Bütün doğal afetler gerçekleşmeden önce kesin biçimde öngörülebilir.",
+    "aciklama": "Doğal afetler doğal ve beşerî çevreyi etkiler, birbirini tetikleyebilir (örneğin depremin tsunami veya heyelan oluşturması) ve alınacak önlemlerle zararları azaltılabilir. Ancak başta depremler olmak üzere tüm doğal afetlerin gerçekleşeceği zaman ve şiddet önceden kesin olarak tahmin edilemez; bu nedenle C seçeneğindeki bilgi hatalıdır."
+  },
+  {
+    "id": "sos_02_bs_008",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Coğrafya dersinde \"Türkiye'nin İklim Özellikleri\" konusu işlenirken söz alan Fatih şu açıklamayı yapmıştır:\n\"Benim yaşadığım yerde yazlar sıcak ve kurak, kışlar soğuk ve kar yağışlı geçer. İlkbahar en yağışlı mevsimdir. Bu dönemde yeşeren kısa boylu otlar yaz aylarında kurur. Yıl içinde sıcaklık farkları 20°C'yi aşar.\"\nBuna göre Fatih'in yaşadığı yer aşağıdaki illerden hangisi olabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sakarya",
+      "B) Osmaniye",
+      "C) Muğla",
+      "D) Kayseri",
+      "E) Rize"
+    ],
+    "cevap": "D) Kayseri",
+    "aciklama": "Yazların sıcak ve kurak, kışların soğuk ve kar yağışlı geçtiği, en fazla yağışın ilkbaharda düştüğü ve bitki örtüsünün bozkır olduğu iklim tipi ılıman karasal iklimdir. Yıllık sıcaklık farkının 20°C'yi aşması da deniz etkisinden uzak karasal bir bölgeyi gösterir. Seçenekler arasında İç Anadolu Bölgesi'nde yer alan Kayseri bu iklim özelliklerine tam olarak uymaktadır."
+  },
+  {
+    "id": "sos_02_bs_009",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Aşağıdaki göllerden hangisi koy ya da körfezlerin önünün dalga ve akıntıların biriktirmesi sonucu kapatılması ile oluşmuştur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Durusu (İstanbul)",
+      "B) İznik (Bursa)",
+      "C) Sera (Trabzon)",
+      "D) Köyceğiz (Muğla)",
+      "E) Sapanca (Sakarya)"
+    ],
+    "cevap": "A) Durusu (İstanbul)",
+    "aciklama": "Koy ya da körfezlerin önünün dalga ve akıntıların getirdiği kum ve çakıllarla (kıyı okuyla) kapatılması sonucu kıyı set gölleri (lagün) oluşur. İstanbul'daki Durusu (Terkos), Büyükçekmece ve Küçükçekmece gölleri Türkiye'deki başlıca kıyı set gölleridir. İznik ve Sapanca tektonik, Sera heyelan set, Köyceğiz ise alüvyal set gölüdür."
+  },
+  {
+    "id": "sos_02_bs_010",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Bir ülke nüfusu içerisindeki yaşlı nüfus oranı belirgin şekilde artarsa aşağıdaki sonuçlardan hangisinin ortaya çıkması beklenmez?",
+    "gorsel": null,
+    "siklar": [
+      "A) Göçmen işçi ihtiyacı artar.",
+      "B) Doğal nüfus artış hızı yükselir.",
+      "C) Ortanca yaş yükselir.",
+      "D) Sosyal güvenlik kurumlarının gideri artar.",
+      "E) İnsan gücü bakımından ülke savunması zayıflar."
+    ],
+    "cevap": "B) Doğal nüfus artış hızı yükselir.",
+    "aciklama": "Bir ülkede yaşlı nüfus oranının belirgin biçimde artması, doğum oranlarının düşük ve ortalama yaşam süresinin uzun olduğunu gösterir. Bu durum iş gücü açığına (göçmen işçi ihtiyacına), ortanca yaşın yükselmesine, emekli/sağlık harcamalarının artmasına ve genç asker sayısının azalmasına yol açar. Ancak yaşlı nüfusun arttığı bir ülkede doğumlar azaldığı için doğal nüfus artış hızı yükselmez, tam tersine düşer."
+  },
+  {
+    "id": "sos_02_bs_011",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Aşağıda Akdeniz Havzası'ndaki ülkelerde etkili olan bazı yerel rüzgârlar verilmiştir:\nI. Hamsin\nII. Bora\nIII. Mistral\nIV. Fön\n\nBuna göre bu yerel rüzgârlardan hangileri etkili oldukları yerlerde sıcaklığı artırır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) I ve IV",
+      "C) II ve III",
+      "D) II ve IV",
+      "E) III ve IV"
+    ],
+    "cevap": "B) I ve IV",
+    "aciklama": "Akdeniz Havzası'ndaki yerel rüzgârlardan Hamsin, Kuzey Afrika çöllerinden kuzeye doğru estiği için sıcak ve kuru özellik taşır ve ulaştığı yerlerde sıcaklığı artırır. Fön rüzgârı ise dağ yamacından aşağıya doğru inerken sürtünme ve sıkışma nedeniyle ısınır, bu yüzden sıcaklığı yükseltir. Bora ve Mistral ise kuzeyden güneye doğru esen soğuk yerel rüzgârlardır."
+  },
+  {
+    "id": "sos_02_bs_012",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "- Yaz aylarının en sıcak geçtiği yerlerden biridir.\n- Kış aylarındaki yağış oranı en yüksek olan kentler arasında yer alır.\n- Yazlar sıcak ve kurak, kışlar soğuk ve kar yağışlı geçer.\n- Orman alt sınırının en alçakta olduğu yerlerden biridir.\n\nYukarıda verilenler göz önüne alınırsa, aşağıdaki yörelerden hangisiyle ilgili bir bilgi verilmediği söylenebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Rize",
+      "B) Sivas",
+      "C) Antalya",
+      "D) Ardahan",
+      "E) Mardin"
+    ],
+    "cevap": "D) Ardahan",
+    "aciklama": "Verilen özellikler tek tek illerle eşleştirildiğinde: yazların en sıcak geçtiği yerlerden biri Güneydoğu Anadolu'daki Mardin, en fazla yağışı kışın alan kent Akdeniz iklimindeki Antalya, yazları sıcak-kurak ve kışları soğuk-kar yağışlı olan yer karasal iklimdeki Sivas, nem ve yağış fazlalığı nedeniyle orman alt sınırının deniz seviyesine kadar indiği yer ise Rize'dir. Sert karasal iklimin görüldüğü ve en fazla yağışı yazın alan Ardahan ile ilgili bir bilgi verilmemiştir."
+  },
+  {
+    "id": "sos_02_bs_013",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "I. Muson\nII. Akdeniz\nIII. Ilıman okyanus\n\nYukarıda sıralanan iklim tiplerinin en fazla yağış aldığı mevsimler ile doğal bitki örtüleri hangi seçenekte doğru eşleştirilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I: Kış / Savan — II: Kış / Bozkır — III: Sonbahar / Orman",
+      "B) I: Yaz / Orman — II: Kış / Kızılçam ve maki — III: Yaz / Savan",
+      "C) I: Yaz / Orman — II: Kış / Kızılçam ve maki — III: Sonbahar / Orman",
+      "D) I: Yaz / Savan — II: Yaz / Kızılçam ve maki — III: Sonbahar / Tundra",
+      "E) I: İlkbahar / Tundra — II: Kış / Bozkır — III: Yaz / Savan"
+    ],
+    "cevap": "C) I: Yaz / Orman — II: Kış / Kızılçam ve maki — III: Sonbahar / Orman",
+    "aciklama": "Muson ikliminde yaz musonlarının getirdiği nem nedeniyle en fazla yağış yaz mevsiminde düşer ve doğal bitki örtüsü geniş yapraklı Muson ormanlarıdır. Akdeniz iklimi kışları yağışlı olup kızılçam ve maki bitki örtüsüne sahipken, Ilıman okyanus ikliminde en yağışlı dönem sonbahar ve bitki örtüsü ormandır."
+  },
+  {
+    "id": "sos_02_bs_014",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Bir araştırmacı inceleme yaptığı bölgede lapyalar, obruklar, mağaralar ve kanyon vadilerin oldukça yaygın bulunduğunu tespit etmiştir.\n\nBu gözleme dayanarak söz konusu inceleme alanı hakkında aşağıdaki yargılardan hangisinin kesinlikle doğru olduğu söylenebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Buzullar geniş yer tutar.",
+      "B) Volkanik araziler fazladır.",
+      "C) Akarsu havzalarında yağış azdır.",
+      "D) Tarım bölgelerinde verim fazladır.",
+      "E) Karstik araziler geniş yer tutar."
+    ],
+    "cevap": "E) Karstik araziler geniş yer tutar.",
+    "aciklama": "Lapya, obruk, mağara ve kanyon vadi gibi yer şekilleri kireç taşı (kalker), alçı taşı (jips) ve kaya tuzu gibi suda kolay çözünebilen kayaçların bulunduğu karstik arazilerde oluşur. Dolayısıyla bu yer şekillerinin yaygın görüldüğü bir bölgede karstik arazilerin geniş yer kapladığı kesin olarak söylenir."
+  },
+  {
+    "id": "sos_02_bs_015",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi, insanların doğal koşulların beşerî faaliyetlere olan olumsuz etkilerini azaltmak ve böylece hayatlarını kolaylaştırmak için yaptıkları çalışmalar arasında sayılamaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) İki şehir arasındaki sıradağın tünellerle delinerek birbirine bağlanması",
+      "B) Sıcak yaz döneminde bazı yerlerde yaylalara çıkılması",
+      "C) Sık sık taşarak tarım alanlarına zarar veren bir akarsuyun üzerine baraj ve göletler yapılması",
+      "D) Gelgit dalgalarının etkili olduğu yerlerde dalgaların etki alanında kalan kesimde yerleşime izin verilmemesi",
+      "E) Akarsu erozyonunun etkili olduğu bir yörede tarım alanlarının eğim yönünde sürülmesi"
+    ],
+    "cevap": "E) Akarsu erozyonunun etkili olduğu bir yörede tarım alanlarının eğim yönünde sürülmesi",
+    "aciklama": "Tünel açmak, baraj yapmak, yazın yaylaya çıkmak ve gelgit alanlarına yerleşmemek, insanların doğanın olumsuz etkilerinden korunmak için aldığı önlemlerdir. Buna karşılık tarım alanlarını eğim yönünde (eğime paralel) sürmek erozyonu azaltmaz; aksine yüzeysel akışı hızlandırarak toprak kaybını artırır."
+  },
+  {
+    "id": "sos_02_bs_016",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Dünya'nın şekli ve hareketleri ünitesinde söz alan bir öğrenci tahtaya aşağıdaki öncülleri yazmıştır:\n- Dünya'nın şekli küresel olduğu için kutuplardaki yer çekimi Ekvator'a göre daha fazladır.\n- Günlük sıcaklık ve basınç farkları sonucunda meltem rüzgârları oluşur.\n- Dünya'nın Güneş çevresindeki yörüngesi elips şeklinde olduğu için şubat ayı diğer aylardan kısa sürer.\n- Eksen eğikliği günümüzdekinden daha fazla olsaydı tropikal kuşak genişlerdi.\n- Aydınlanma çemberinin ortaya çıkmasında Dünya'nın şeklinin küresel olması belirleyici olmuştur.\nBuna göre öğrencinin tahtaya yazdığı bu öncüllerden kaç tanesi doğrudur?",
+    "gorsel": null,
+    "siklar": [
+      "A) 1",
+      "B) 2",
+      "C) 3",
+      "D) 4",
+      "E) 5"
+    ],
+    "cevap": "D) 4",
+    "aciklama": "Meltem rüzgârlarının günlük sıcaklık ve basınç farkıyla oluşması, elips yörünge nedeniyle şubat ayının kısa sürmesi, eksen eğikliğinin artmasıyla tropikal kuşağın genişlemesi ve aydınlanma çemberinin Dünya'nın küresel şeklinden kaynaklanması doğru bilgilerdir. Kutuplardaki yer çekiminin Ekvator'a göre fazla olması ise Dünya'nın küresel şeklinin değil, kutuplardan basık geoit şeklinin bir sonucu olduğu için ilk öncül yanlıştır ve toplam 4 öncül doğrudur."
+  },
+  {
+    "id": "sos_02_bs_017",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Bir grup coğrafyacı Karadeniz Bölgesi'nde araştırma yapmış ve bölgenin özellikleri ile ilgili şu saptamalarda bulunmuşlardır:\nI. Heyelan oluşumu fazladır.\nII. Akarsuların debisi fazladır.\nIII. Boyuna tipi kıyılar yaygındır.\nIV. Balıkçılık önemli bir geçim kaynağıdır.\nV. Kısa mesafelerde sıcaklık farklılıkları görülür.\nBu özelliklerden hangileri bölgenin yıl içinde çok yağış almasıyla açıklanabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) I ve III",
+      "C) II ve V",
+      "D) III ve IV",
+      "E) IV ve V"
+    ],
+    "cevap": "A) I ve II",
+    "aciklama": "Yıl boyunca bol yağış alan Karadeniz Bölgesi'nde toprağın suya doyması heyelan riskini artırırken, bol su beslenmesi de akarsuların debisini yükseltir. Boyuna kıyı tipi dağların uzanışıyla, balıkçılık deniz kıyısında bulunmayla, kısa mesafede sıcaklık değişimi ise yer şekilleri ve yükseltiyle ilgilidir."
+  },
+  {
+    "id": "sos_02_bs_018",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Erzurum'da Güneş'in Çanakkale'den önce doğması aşağıdakilerden hangisine kanıt gösterilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yükselti farkının Güneş'i görme açısını etkilediğine",
+      "B) Denize göre konumun gündüz süresine etkisine",
+      "C) Erzurum ve Çanakkale'nin aynı enlemlerde yer aldığına",
+      "D) Dünya'nın ekseni çevresindeki hareketini batıdan doğuya doğru yaptığına",
+      "E) Yer ekseninin yörünge düzlemine eğik olduğuna"
+    ],
+    "cevap": "D) Dünya'nın ekseni çevresindeki hareketini batıdan doğuya doğru yaptığına",
+    "aciklama": "Dünya kendi ekseni etrafında batıdan doğuya doğru döndüğü için doğudaki merkezler Güneş'in karşısına daha erken geçer. Erzurum, Çanakkale'ye göre daha doğuda yer aldığından Güneş Erzurum'da daha erken doğar."
+  },
+  {
+    "id": "sos_02_bs_019",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Ekvator'dan kutup bölgelerine gidildikçe sıcaklık değerlerinin düşmesi, enlemin sıcaklık üzerindeki etkisinden kaynaklanır.\n\nBuna göre aşağıdaki sıcaklık durumlarından hangisi enlem faktörüyle açıklanamaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Akdeniz Havzası'nda kuzeyden gelen rüzgârların sıcaklığı düşürmesi",
+      "B) İtalya kıyılarındaki sıcaklığın Norveç kıyılarından fazla olması",
+      "C) Baltık Denizi'ndeki su sıcaklığının Akdeniz'den düşük olması",
+      "D) Türkiye'de yıl içinde göllerin don olarak kalma süresinin Kanada'ya göre daha kısa olması",
+      "E) Kanada'nın doğu kıyılarındaki sıcaklığın Batı Avrupa kıyılarından düşük olması"
+    ],
+    "cevap": "E) Kanada'nın doğu kıyılarındaki sıcaklığın Batı Avrupa kıyılarından düşük olması",
+    "aciklama": "Benzer enlemlerde bulunmalarına karşın Batı Avrupa kıyılarının Kanada'nın doğu kıyılarından daha sıcak olması enlemle açıklanamaz. Bu farkın temel nedeni, Batı Avrupa'yı ısıtan Gulf Stream sıcak su akıntısı ile Kanada'nın doğusunu soğutan Labrador soğuk su akıntısıdır."
+  },
+  {
+    "id": "sos_02_bs_020",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Atmosferdeki nemin yeryüzünde yoğuşmasıyla meydana gelen ürünlerden biri kırağıdır. Kırağı, havanın aşırı derecede soğuduğu ortamlarda soğuk zeminler üzerinde buz kristalleri biçiminde oluşan yoğuşma türüdür ve sıcak bölgelerde görülmez.\n\nBuna göre aşağıdaki ülkelerden hangisinde kırağı oluşumuna uygun koşulların görülme ihtimali en düşüktür?",
+    "gorsel": null,
+    "siklar": [
+      "A) Brezilya",
+      "B) Rusya",
+      "C) Fransa",
+      "D) Çin",
+      "E) Kanada"
+    ],
+    "cevap": "A) Brezilya",
+    "aciklama": "Kırağı, sıcaklığın 0 °C'nin altına düştüğü soğuk ortamlarda su buharının doğrudan buz kristallerine dönüşmesiyle oluşur. Seçenekler arasında ekvatoral ve tropikal iklim kuşağında yer alan Brezilya yıl boyu yüksek sıcaklıklara sahip olduğundan kırağı oluşumuna en az elverişli ülkedir."
+  },
+  {
+    "id": "sos_02_bs_021",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Bir bölgede inşa edilen barajın çevresinde toprak erozyonunun ciddi bir tehdit oluşturduğu tespit edilmiş ve bunu engellemek için tedbir arayışına girilmiştir.\n\nErozyonu azaltarak barajın ömrünü uzatmayı hedefleyen bölge halkı aşağıdaki uygulamalardan hangisini gerçekleştirirse etkili bir çözüm üretmiş olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Baraj çevresinin yerleşime açılması",
+      "B) Akarsu yatağının kenarına setler yapılması",
+      "C) Baraj havzasının ağaçlandırılması",
+      "D) Yakın çevrede tarımın yasaklanması",
+      "E) Eğimli yamaçlardaki tarlaların eğim yönünde sürülmesi"
+    ],
+    "cevap": "C) Baraj havzasının ağaçlandırılması",
+    "aciklama": "Baraj havzasının ağaçlandırılması, bitki köklerinin toprağı tutmasını ve yüzeysel akışın yavaşlamasını sağlayarak erozyonu azaltır. Böylece baraj gölüne taşınan alüvyon (tortu) miktarı düşer ve barajın kullanım ömrü uzar."
+  },
+  {
+    "id": "sos_02_bs_022",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Aşağıdakilerden hangisi üzerinde sıcaklık koşullarının etkili olduğu söylenemez?",
+    "gorsel": null,
+    "siklar": [
+      "A) Ekvator ve kutuplarda yıl boyu bulunan basınç alanlarında",
+      "B) Yıl içindeki aydınlanma sürelerinde",
+      "C) Denizlerdeki tuzluluk oranının ekvator ile kutuplar arasında değişiminde",
+      "D) Bir dağ yamacındaki ağaç türlerinin yükseklere doğru kuşak oluşturmasında",
+      "E) Buğday hasadının aynı enlemdeki yerlerde farklı dönemlerde yapılmasında"
+    ],
+    "cevap": "B) Yıl içindeki aydınlanma sürelerinde",
+    "aciklama": "Yıl içindeki aydınlanma (gece-gündüz) sürelerinin değişmesi, sıcaklık koşullarının değil Dünya'nın eksen eğikliği ve Güneş etrafındaki yıllık hareketinin bir sonucudur. Ekvator ve kutuplardaki termik basınç alanları, denizlerin tuzluluk oranındaki enlemsel değişim, dağ yamaçlarındaki bitki kuşakları ve aynı enlemde hasat dönemlerinin farklılaşması ise doğrudan sıcaklık koşullarıyla ilgilidir."
+  },
+  {
+    "id": "sos_02_bs_023",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Öğretmen: Arkadaşlar! Güneş ışınlarının geliş açısı enleme göre değiştiğinden yıllık sıcaklık ortalamaları da Ekvator'dan kutba doğru azalır.\nSelçuk: O halde Antalya'dan Ankara'ya ve Ankara'dan da Samsun'a doğru sıcaklık ortalamaları düzenli olarak azalır.\nSelin: Hayır! Bu doğru değil. Çünkü; ----\n\nYukarıdaki diyalogda Selin konuşmasını aşağıdakilerden hangisiyle sürdürürse Selçuk'a doğru bilgi vermiş olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Antalya ve Samsun deniz kıyısında, Ankara kara içindedir. Karasallık-denizsellik ve yükselti etkisi enlem etkisini bozar.",
+      "B) Eksen eğikliği nedeniyle güneş ışınları bu şehirlere yıl içinde farklı açılarla gelir.",
+      "C) Akdeniz ve Karadeniz kıyılarında dağlar kıyıya paralel uzanırken Ankara'da böyle bir durum görülmez.",
+      "D) Bu şehirlerin boylam dereceleri farklıdır.",
+      "E) Bu şehirlerin hakim rüzgâr yönleri aynı değildir."
+    ],
+    "cevap": "A) Antalya ve Samsun deniz kıyısında, Ankara kara içindedir. Karasallık-denizsellik ve yükselti etkisi enlem etkisini bozar.",
+    "aciklama": "Normalde Ekvator'dan kutuplara gidildikçe enlem etkisiyle sıcaklığın azalması beklenir; buna göre Antalya > Ankara > Samsun sıralaması öngörülür. Ancak Antalya ve Samsun deniz kıyısında ve alçak iken Ankara karasal ve daha yüksek bir konumdadır; bu nedenle karasallık-denizsellik ve yükselti gibi özel konum faktörleri enlem etkisini bozarak Samsun'un yıllık ve özellikle kış sıcaklıklarının Ankara'dan yüksek olmasına yol açar."
+  },
+  {
+    "id": "sos_02_bs_024",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "• Nevşehir - Göreme\n• Balıkesir - Kapıdağ Yarımadası\n• Denizli - Pamukkale\n• Antalya - Manavgat\n\nAşağıdaki yer şekillerinden hangisi, yukarıda verilen yerlerde bulunmaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Şelale",
+      "B) Tombolo",
+      "C) Peri bacaları",
+      "D) Delta ovası",
+      "E) Traverten basamakları"
+    ],
+    "cevap": "D) Delta ovası",
+    "aciklama": "Verilen yerler Türkiye'nin önemli doğal yer şekilleriyle eşleşir: Nevşehir-Göreme'de peri bacaları, Balıkesir-Kapıdağ Yarımadası'nda kıyı okuyla karaya bağlanan tombolo, Denizli-Pamukkale'de karstik traverten basamakları ve Antalya-Manavgat'ta şelale bulunur. Bu merkezlerin hiçbirinde akarsu biriktirmesiyle oluşan bir delta ovası yer almaz."
+  },
+  {
+    "id": "sos_02_bs_025",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Yeryüzündeki sürekli termik ve dinamik basınç alanı durumundaki yerler arasında esen rüzgârlara sürekli rüzgârlar denir.\n\nBuna göre aşağıda coğrafi koordinatları verilen yerlerin hangisinde etkili olan sürekli rüzgâr diğerlerinden farklıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Enlem (Kuzey): 30° - 35°, Boylam (Doğu): 35° - 40°",
+      "B) Enlem (Kuzey): 55° - 60°, Boylam (Doğu): 70° - 75°",
+      "C) Enlem (Kuzey): 70° - 75°, Boylam (Doğu): 30° - 35°",
+      "D) Enlem (Kuzey): 50° - 55°, Boylam (Doğu): 55° - 60°",
+      "E) Enlem (Kuzey): 45° - 50°, Boylam (Doğu): 50° - 55°"
+    ],
+    "cevap": "C) Enlem (Kuzey): 70° - 75°, Boylam (Doğu): 30° - 35°",
+    "aciklama": "Sürekli rüzgârlar enlem kuşaklarına göre dağılır: 0°–30° enlemleri arasında Alizeler, 30°–60° enlemleri arasında Batı rüzgârları, 60°–90° enlemleri arasında ise Kutup rüzgârları etkilidir. A, B, D ve E seçeneklerindeki yerler 30°–60° Kuzey enlemleri arasında kaldığı için buralarda Batı rüzgârları eserken, C seçeneğindeki 70°–75° Kuzey enlemleri Kutup rüzgârlarının etki alanındadır."
+  },
+  {
+    "id": "sos_02_bs_026",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "I. Kestane renkli step\nII. Vertisol\nIII. Kahverengi orman\nIV. Çernezyom\nV. Hidromorfik\n\nYukarıda verilen topraklardan hangilerine Türkiye'de daha yaygın olarak rastlanır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve III",
+      "B) I ve IV",
+      "C) II ve III",
+      "D) II ve V",
+      "E) IV ve V"
+    ],
+    "cevap": "A) I ve III",
+    "aciklama": "Türkiye'de yarı kurak karasal iklimin geniş alan kaplaması nedeniyle kestane renkli step (bozkır) toprakları, nemli kıyı kesimlerinde (özellikle Karadeniz kıyılarında) ise kahverengi orman toprakları oldukça yaygındır. Vertisol, çernezyom ve hidromorfik topraklar ise ülkemizde daha sınırlı ve yerel alanlarda görülür."
+  },
+  {
+    "id": "sos_02_bs_027",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Yaklaşık 17 bin yıl önce, Marmara Denizi henüz bir göl iken ve bir buzul dönemi yaşarken, tarihin bilinen en büyük heyelanı Tuzla açıklarında gerçekleşti. Sualtındaki bu yer kaymasının büyük bir tsunamiye yol açtığı sanılırken, benzer doğa olaylarının tekrar yaşanması da olasılıklar dahilinde. Su altı heyelanı ve tsunami şöyle açıklanıyor:\n“Sualtı heyelanı; deniz tabanındaki büyük tortul kütlelerinin, genellikle büyük depremlerin tetiklemesi sonucunda dik yamaçlardan aşağıya doğru kaymasına verilen isim. Bu olay sonucu deniz tabanı şekil değiştirdiği için, su kütlesi yeni şekle uyum sağlarken, yüzeyinde dalgalar oluşturuyor. Heyelanı etkileyen temel faktörler ise eğim, tortunun yoğunluğu, yapışkanlığı, çevredeki faylar ve deniz dibindeki tortuların içine hapsolmuş suların basıncıdır.”\n-Gazete Haberi-\n\nYukarıdaki gazete haberine göre, aşağıdaki yargılardan hangisine kesin olarak ulaşılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Marmara Denizi'nin oluşumunda temel etken tsunami ve sualtı heyelanlarıdır.",
+      "B) Tsunami ve sualtı heyelanları yalnızca iç denizlerde görülür.",
+      "C) Türkiye'deki denizlerde sualtı heyelanları eski dönemlerde görülmekle birlikte günümüzde bu tür oluşumların görülmesi olanaksızdır.",
+      "D) Deniz dibi depremleri sualtı heyelanlarına, sualtı heyelanları ise tsunami oluşumuna neden olabilir.",
+      "E) Sualtı heyelanlarının oluşabilmesi için göçme depremlerinin olması şarttır."
+    ],
+    "cevap": "D) Deniz dibi depremleri sualtı heyelanlarına, sualtı heyelanları ise tsunami oluşumuna neden olabilir.",
+    "aciklama": "Gazete haberinde sualtı heyelanlarının genellikle büyük depremlerin tetiklemesiyle oluştuğu ve bu yer kaymasının deniz tabanını şekillendirerek yüzeyde tsunami dalgaları meydana getirdiği açıkça belirtilmektedir. Diğer seçeneklerde yer alan \"yalnızca iç denizlerde görülür\", \"günümüzde olanaksızdır\" veya \"göçme depremi şarttır\" gibi kesinleştirici ve hatalı yargılara parçadan ulaşılamaz."
+  },
+  {
+    "id": "sos_02_bs_028",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "İnsan aklının ürünü olmayan ve doğada kendiliğinden var olan unsurlara doğal unsur denir. Dağ, akarsu, göl, toprak, orman, hayvanlar, bulut gibi unsurlar doğal unsurlara örnektir.\n\nBuna göre doğal unsurların yeryüzünün her yerinde aynı olmaması aşağıdakilerden hangisini ortaya çıkarmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) İnsan faaliyetlerinin çeşitlilik ve farklılık göstermesini",
+      "B) Ülkelerdeki doğal nüfus artış hızlarının farklılık göstermesini",
+      "C) Doğal kaynaklarca zengin olan her ülkenin gelişmişlik düzeyinin yüksek olmasını",
+      "D) Beşerî faaliyetlerde doğal unsurların kullanımının azalmasını",
+      "E) Doğal afetlerin her ülkede aynı sonuçları doğurmasını"
+    ],
+    "cevap": "A) İnsan faaliyetlerinin çeşitlilik ve farklılık göstermesini",
+    "aciklama": "Yer şekilleri, iklim, toprak, su kaynakları ve bitki örtüsü gibi doğal unsurların yeryüzünde bölgeden bölgeye farklılık göstermesi, insanların geçim kaynaklarını, tarım ve sanayi faaliyetlerini, yerleşme biçimlerini doğrudan etkiler. Bu durum insan faaliyetlerinin çeşitlilik ve farklılık göstermesine yol açmıştır."
+  },
+  {
+    "id": "sos_02_bs_029",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Coğrafya öğretmeni Harun Bey, \"Topoğrafya ve Kayaçlar\" konusunu anlattıktan sonra öğrencilere tortul kayaçların temel özelliklerinin neler olduğunu sormuştur.\n\nBuna göre\nI. Tabakalı yapıdadırlar.\nII. İçlerinde fosil bulundurma olasılıkları fazladır.\nIII. Doğrudan volkanik olaylar sonucunda oluşurlar.\n\naçıklamalarından hangilerini yapan öğrenciler bu soruya doğru cevap vermiş olurlar?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Tortul kayaçlar dış kuvvetlerin aşındırıp taşıdığı malzemelerin üst üste birikmesiyle oluştuğu için tabakalı yapıdadırlar (I) ve bu birikme sırasında canlı kalıntılarını hapsedebildiklerinden fosil bulundurma olasılıkları yüksektir (II). Doğrudan volkanik olaylar sonucunda oluşan kayaçlar ise tortul değil, püskürük (magmatik) kayaçlardır (III yanlıştır)."
+  },
+  {
+    "id": "sos_02_bs_030",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Gelişmiş ülkeler ile geri kalmış ülkelerin nüfus yapılarında önemli farklılıklar görülür.\n\nAşağıdakilerden hangisi bu farklılıklardan biri değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Okullaşma oranı",
+      "B) Ortalama hayat süresi",
+      "C) Kişi başına düşen millî gelir",
+      "D) Cinsiyet oranı",
+      "E) Doğum ve ölüm oranları"
+    ],
+    "cevap": "D) Cinsiyet oranı",
+    "aciklama": "Gelişmiş ülkelerde okullaşma oranı, ortalama yaşam süresi ve kişi başına düşen millî gelir yüksek; doğum ve ölüm oranları ise genellikle düşüktür. Ancak kadın ve erkek nüfus arasındaki dağılımı ifade eden cinsiyet oranı, ülkelerin gelişmişlik düzeyini ayırt eden temel farklardan biri değildir."
+  },
+  {
+    "id": "sos_02_bs_031",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Ekonomik özelliklerine göre bölge sınıflandırması yapılırken, tarım, hayvancılık, sanayi, madencilik, ticaret, turizm, ulaşım gibi ölçütler esas alınır.\n\nBuna göre aşağıdaki ülkelerden hangisinde sanayi bölgesine örnek alanların daha az olması beklenir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Ukrayna",
+      "B) Gürcistan",
+      "C) Güney Kore",
+      "D) Fransa",
+      "E) Kanada"
+    ],
+    "cevap": "B) Gürcistan",
+    "aciklama": "Güney Kore, Fransa, Kanada ve Ukrayna (özellikle ağır sanayi ve metalürji bakımından) önemli sanayi bölgelerine sahip ülkelerdir. Gürcistan ise yüz ölçümü küçük, ekonomisi daha çok tarım, turizm ve transit ticarete dayalı bir ülke olduğundan sanayi bölgesine örnek alanların diğerlerine göre daha az olması beklenir."
+  },
+  {
+    "id": "sos_02_bs_032",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "I. Paralel ve meridyenler\nII. Lejant\nIII. Kullanım amacı\nIV. Küçültme oranı\nV. Harita alanı\n\nBir ülkenin ayrıntıları gösterme gücü aynı olan fiziki ve siyasi haritalarında yukarıda verilen özelliklerden hangileri farklıdır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) II ve III",
+      "C) II ve V",
+      "D) III ve IV",
+      "E) IV ve V"
+    ],
+    "cevap": "B) II ve III",
+    "aciklama": "Aynı ülkenin aynı ayrıntı düzeyine (yani aynı ölçeğe) sahip iki haritasında paralel-meridyen değerleri, küçültme oranı (ölçek) ve harita üzerinde kapladığı alan aynı kalır. Ancak haritalardan biri fiziki, diğeri siyasi harita olduğu için kullanım amaçları ile bu amaçlara göre değişen özel işaretler tablosu (lejant) birbirinden farklı olur."
+  },
+  {
+    "id": "sos_02_bs_033",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Yeryüzündeki fay hatları, volkanik araziler, sıcak su kaynakları ve levha sınırları paralellik gösterir.\n\nBuna göre dünyadaki başlıca fay hatları, volkanik araziler, sıcak su kaynakları ve levha sınırlarını bir arada gösteren bir haritada aşağıda verilen yerlerin hangisinde bu özelliklere rastlanmaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Finlandiya",
+      "B) Türkiye",
+      "C) Japonya",
+      "D) İtalya",
+      "E) Yeni Zelanda"
+    ],
+    "cevap": "A) Finlandiya",
+    "aciklama": "Türkiye, İtalya, Japonya ve Yeni Zelanda aktif levha sınırları üzerinde yer aldıkları için fay hatları, volkanik araziler ve sıcak su kaynakları bakımından oldukça zengindir. Finlandiya ise İskandinavya'daki yaşlı (masif) Baltık Kalkanı üzerinde, levha sınırlarından uzakta yer aldığından bu tektonik ve volkanik özelliklere rastlanmaz."
+  },
+  {
+    "id": "sos_02_bs_034",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Jeolojik, jeomorfolojik ve klimatik özellikleri göz önüne alınırsa, Batı Avrupa'daki İngiltere, Hollanda ve Belçika'da aşağıdaki doğal afetlerden hangisinin görülme riski en çoktur?",
+    "gorsel": null,
+    "siklar": [
+      "A) Tsunami",
+      "B) Tropikal siklon",
+      "C) Sel ve taşkın",
+      "D) Şiddetli kuraklık",
+      "E) Tektonik deprem"
+    ],
+    "cevap": "C) Sel ve taşkın",
+    "aciklama": "İngiltere, Hollanda ve Belçika ılıman okyanusal iklim etkisi altında bulunduğundan yıl boyunca düzenli ve bol yağış alır; ayrıca özellikle Hollanda ve Belçika yükseltisi çok az, hatta yer yer deniz seviyesinin altında kalan alçak düzlüklerden oluşur. Bu iklim ve yer şekli koşulları birleştiğinde bölgede görülme riski en yüksek doğal afet sel ve taşkınlardır."
+  },
+  {
+    "id": "sos_02_bs_035",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Çeşitli nedenlere bağlı olarak gerçekleşen göçlerin tarihi insanlık tarihi kadar eskiye dayanır. Birkaç bin yıl önceki geçmiş dönemlerde göçlerin temelindeki başlıca faktör, ----\n\nYukarıda verilen metindeki boşluk aşağıdakilerden hangisiyle tamamlanırsa verilen bilgi doğru olur?",
+    "gorsel": null,
+    "siklar": [
+      "A) iş olanakları fazla olan sanayi şehirlerine gitme isteğidir.",
+      "B) doğal afetlerin olmadığı yerler arama isteğidir.",
+      "C) yeni bulunan kıtalara yerleşme isteğidir.",
+      "D) elverişli tarım bölgelerini ele geçirme isteğidir.",
+      "E) ılıman kuşaktan tropikal kuşağa gitme isteğidir."
+    ],
+    "cevap": "D) elverişli tarım bölgelerini ele geçirme isteğidir.",
+    "aciklama": "Birkaç bin yıl önceki dönemlerde henüz sanayi şehirleri oluşmamış ve coğrafi keşiflerle yeni kıtalar bulunmamıştı. Bu dönemlerde insanlar geçimlerini doğrudan toprağa dayalı olarak sürdürdükleri için göçlerin temel nedeni daha elverişli tarım alanlarını ve verimli toprakları ele geçirme isteği olmuştur."
+  },
+  {
+    "id": "sos_02_bs_036",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Bir mekân parçasının bölge özelliğine sahip olabilmesi için o mekânda belirli olaylar arasında benzerliğin ve karşılıklı ilişkilerin olması gerekmektedir. Bölge tespitinde her şeyden önce bölgelere ayrılacak mekânın coğrafi birlik fikrini uyandıracak bazı özelliklerinin olması gerekir. Bu özelliklerin bazıları sabit, bazıları da değişken olabilir.\n\nBuna göre aşağıdakilerden hangisi bölge ayrımı yapılırken dikkate alınan değişken unsurlardan biri değildir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Sanayi",
+      "B) Tarım",
+      "C) Nüfus",
+      "D) Turizm",
+      "E) Toprak türü"
+    ],
+    "cevap": "E) Toprak türü",
+    "aciklama": "Bölge sınıflandırmasında sanayi, tarım, nüfus ve turizm gibi beşerî ve ekonomik faktörler zaman içinde hızlı değişim gösterebildiği için değişken unsurlar arasında sayılır. Buna karşılık yer şekilleri, iklim ve toprak türü gibi doğal özelliklerin oluşumu ve değişimi çok uzun jeolojik süreçler gerektirdiğinden bunlar sabit (kolay değişmeyen) unsurlar olarak kabul edilir."
+  },
+  {
+    "id": "sos_02_bs_037",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Yerleşme üst sınırını sıcaklık koşulları belirler.\n\nBuna göre aşağıdaki ülkelerden hangisinde yerleşme üst sınırı doğa koşullarına bağlı olarak daha yüksektir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Brezilya",
+      "B) Norveç",
+      "C) İtalya",
+      "D) Fransa",
+      "E) Macaristan"
+    ],
+    "cevap": "A) Brezilya",
+    "aciklama": "Dünya genelinde Ekvator'dan kutuplara doğru gidildikçe güneş ışınlarının geliş açısı küçülür ve sıcaklık azalır; buna bağlı olarak yerleşme üst sınırı da alçalır. Verilen ülkeler arasında Ekvator kuşağına en yakın ve en sıcak iklime sahip olan ülke Brezilya olduğu için insanlar burada doğa koşullarına bağlı olarak çok daha yüksek rakımlara yerleşebilmektedir."
+  },
+  {
+    "id": "sos_02_bs_038",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Aşağıda Türkiye'de bulunan bazı endemik bitki türleri verilmiştir:\n• Kasnak meşesi\n• Sığla ağacı\n• Istranca meşesi\n• Kazdağı köknarı\n\nBuna göre bu bitkiler ile aşağıdaki yerlerden hangisi arasında ilişki kurulamaz?",
+    "gorsel": null,
+    "siklar": [
+      "A) Zonguldak - Yenice Yöresi",
+      "B) Göller Yöresi",
+      "C) Kastamonu - Yozgat yöreleri",
+      "D) Balıkesir - Edremit körfezi civarı",
+      "E) Muğla - Köyceğiz Gölü çevresi"
+    ],
+    "cevap": "C) Kastamonu - Yozgat yöreleri",
+    "aciklama": "Türkiye'deki önemli endemik bitki türlerinden kasnak meşesi Göller Yöresi'nde (Isparta çevresi), sığla ağacı Muğla-Köyceğiz Gölü çevresinde, Kazdağı köknarı Balıkesir-Edremit Körfezi civarındaki Kaz Dağları'nda, Istranca meşesi ise Yıldız Dağları ve Batı Karadeniz'de (Zonguldak-Yenice yöresi) yayılış gösterir. Kastamonu ve Yozgat yöreleri İspir meşesi gibi türlerle öne çıkar ve verilen dört endemik bitki türüyle doğrudan eşleşmez."
+  },
+  {
+    "id": "sos_02_bs_039",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Aşağıda verilen ülkelerden hangisi;\n• iklim özelliklerine göre Akdeniz, subtropikal ve okyanusal iklim görülen bölge,\n• ekonomik özelliklerine göre madencilik bölgesi,\n• gelişmişlik düzeyine göre gelişmekte olan ülke\n\nolma özelliklerinin tümünü taşır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Cezayir",
+      "B) Güney Afrika Cumhuriyeti",
+      "C) İspanya",
+      "D) Endonezya",
+      "E) Çin Halk Cumhuriyeti"
+    ],
+    "cevap": "B) Güney Afrika Cumhuriyeti",
+    "aciklama": "Güney Afrika Cumhuriyeti, güney ucunda Akdeniz iklimi, doğu ve iç kesimlerinde ise subtropikal ve okyanusal iklim özelliklerinin bir arada görüldüğü bir ülkedir. Aynı zamanda altın, elmas, platin ve kömür gibi zengin yer altı kaynakları sayesinde önemli bir madencilik bölgesi olup gelişmişlik düzeyi bakımından gelişmekte olan ülkeler sınıfında yer alır."
+  },
+  {
+    "id": "sos_02_bs_040",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Zor",
+    "soru": "Normal sürecinde gerçekleşen yağmur ve kar yağışları yeryüzündeki canlılara hayat verir, toprağı yeşertir. Toprağı kullanarak ziraatla uğraşan insanlar besin maddelerini sağlar, ekonomik faaliyette bulunarak ticaret yapar.\n\nSu kütleleri bazı canlılar için doğal yaşam alanı iken insanlar için de balıkçılık, tarımsal sulama, enerji üretimi ve ulaşım faaliyetleri için olanak sağlar.\n\nYukarıdaki metinde verilenlere göre en kapsamlı yargı aşağıdakilerden hangisidir?",
+    "gorsel": null,
+    "siklar": [
+      "A) İnsanların ekonomik faaliyetlerinde hidrosferin katkısı en çoktur.",
+      "B) Yer yüzünü şekillendiren akarsu, rüzgâr ve buzulların kaynağı atmosferdir.",
+      "C) Ziraat faaliyetleri yalnızca litosferle ilişkilidir.",
+      "D) Yerküre’yi oluşturan doğal ortamlar etkileşim halindedir.",
+      "E) İnsanlar ekonomik faaliyetlerde yalnızca hidrosfer ve litosferden faydalanır."
+    ],
+    "cevap": "D) Yerküre’yi oluşturan doğal ortamlar etkileşim halindedir.",
+    "aciklama": "Metinde yağmur ve kar yağışları (atmosfer), toprak (litosfer), su kütleleri (hidrosfer) ile bitki, hayvan ve insanların (biyosfer) birbirini nasıl etkilediği anlatılmaktadır. Bu dört temel kürenin birbirinden bağımsız değil, sürekli etkileşim içinde olması parçadaki tüm örnekleri kapsayan en genel yargıdır."
+  },
+  {
+    "id": "sos_02_bs_041",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Zor",
+    "soru": "1990 yılında Hawaii, Kolombiya ve Japonya’da, 1991 yılında da Filipinler’de volkan püskürmesine bağlı olarak yaşanan çamur akıntısı meydana gelmiştir.\n\nBu olaylar;\nI. klimatik,\nII. hidrolojik,\nIII. jeolojik ve jeomorfolojik\nafetlerden hangilerine örnek gösterilebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız III",
+    "aciklama": "Volkan püskürmeleri yerin iç yapısındaki magma hareketlerinden kaynaklandığı için jeolojik kökenli doğa olaylarıdır. Volkanizmaya bağlı olarak yamaçlardan aşağıya doğru gerçekleşen çamur akıntısı (lahar) ise bir kütle hareketi olup yer şekilleriyle ilgili olduğu için jeomorfolojik afet sınıfına girer; dolayısıyla klimatik veya doğrudan hidrolojik değildir."
+  },
+  {
+    "id": "sos_02_bs_042",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Zor",
+    "soru": "Bir yerin matematiksel koordinatlarla belirlenen Ekvator'a ve Başlangıç Meridyeni'ne göre uzaklığının açı cinsinden değeri mutlak (matematiksel) konumunu verir. Deniz, yükselti, yer şekilleri gibi coğrafi unsurlar; madenler, ulaşım koşulları gibi özellikler, tarihsel süreçteki gelişmeler, önemli ülke ya da kuruluşlarla ilişki ve yakınlık vb. gibi değişkenler açısından bir yerin başka bir yere göre durumu ise göreceli (özel) konumu verir.\n\nAşağıdakilerden hangisi bir yerin hem özel hem de matematiksel konum özelliklerinden etkilenir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Gurup ve tan süreleri",
+      "B) Sıcaklık koşulları",
+      "C) Kömür rezervleri",
+      "D) Kütle hareketleri",
+      "E) Çizgisel hız"
+    ],
+    "cevap": "B) Sıcaklık koşulları",
+    "aciklama": "Gurup ve tan süreleri ile çizgisel hız yalnızca enleme bağlı olduğu için mutlak (matematiksel) konumun sonucudur; kömür rezervleri ve kütle hareketleri ise jeolojik yapı ve yer şekillerine bağlı olarak göreceli (özel) konumla ilgilidir. Sıcaklık koşulları ise hem enleme göre güneş ışınlarının geliş açısından (matematiksel konum) hem de yükselti, denize uzaklık, bakı ve okyanus akıntıları gibi etkenlerden (özel konum) etkilenir. Bu nedenle her iki konum özelliğinin ortak etkilediği unsur sıcaklık koşullarıdır."
+  },
+  {
+    "id": "sos_02_bs_043",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Zor",
+    "soru": "Ekonomik faaliyet kollarının kapsamları göz önüne alınırsa, aşağıdakilerden hangisi birincil ekonomik faaliyet kolunda yer alan meslekler arasında yer alır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Bankada çalışan iktisat uzmanı",
+      "B) Ortaöğretim kurumlarındaki öğretmenler",
+      "C) Hızlı tren kullanan makinist",
+      "D) Taş kömürü ocağında çalışan maden işçisi",
+      "E) Rafineride çalışan kimyager"
+    ],
+    "cevap": "D) Taş kömürü ocağında çalışan maden işçisi",
+    "aciklama": "Birincil ekonomik faaliyetler; tarım, hayvancılık, ormancılık, balıkçılık ve madencilik gibi doğrudan doğadan ham madde elde etmeye dayalı faaliyetlerdir. Taş kömürü ocağında çalışan maden işçisi doğrudan yer altından ham madde çıkardığı için birincil ekonomik faaliyet kolunda yer alır. Öğretmenlik, bankacılık ve ulaşım (makinist) üçüncül (hizmet), rafineride petrol işleme ise ikincil (sanayi) ekonomik faaliyettir."
+  },
+  {
+    "id": "sos_02_bs_044",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Türkiye'deki yer şekillerinin meydana gelmesinde iç kuvvetlerin yanı sıra dış kuvvetlerin aşındırma ve biriktirme süreçleri de rol oynamıştır.\\n\\nBuna göre Türkiye'deki yer şekillerinin oluşumunda aşağıdakilerden hangisinin payı en fazladır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Buzullar",
+      "B) Rüzgârlar",
+      "C) Orojenez",
+      "D) Volkanizma",
+      "E) Gelgit"
+    ],
+    "cevap": "C) Orojenez",
+    "aciklama": "Türkiye genç oluşumlu bir arazi yapısına sahip olup Alp-Himalaya kıvrım kuşağı üzerinde yer almaktadır. Ülkemizdeki başlıca dağ sıralarının ve genel yer şekillerinin ortaya çıkmasında iç kuvvetlerden orojenez (dağ oluşumu) en büyük paya sahiptir. Buzullar, rüzgârlar ve gelgit Türkiye'de çok daha dar alanlarda veya sınırlı ölçüde etkili olmuştur."
+  },
+  {
+    "id": "sos_02_bs_045",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Bir bölgede yer şekillerinin eğim ve engebesinin yüksek olmasının, o bölgede aşağıdaki doğal afetlerden hangisinin gerçekleşme olasılığını artıracağı söylenemez?\\n(Diğer etkenler göz ardı edilecektir)",
+    "gorsel": null,
+    "siklar": [
+      "A) Deprem",
+      "B) Erozyon",
+      "C) Çığ",
+      "D) Sel",
+      "E) Heyelan"
+    ],
+    "cevap": "A) Deprem",
+    "aciklama": "Eğim ve engebenin artması; toprak taşınmasını (erozyon), kar kütlesinin kaymasını (çığ), yüzey akış hızını (sel) ve yamaç dengesinin bozulmasını (heyelan) doğrudan artırır. Deprem ise yer kabuğundaki tektonik hareketler ve fay hatlarıyla ilgili bir iç kuvvet olayı olduğundan, yüzeydeki eğim ve engebenin fazlalığı deprem oluşma riskini artırmaz."
+  },
+  {
+    "id": "sos_02_bs_046",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Yeryüzünde birbirinden belirgin şekilde ayrılan birçok iklim tipi vardır. Bu iklim tipleri hem sıcaklık ve yağış koşulları bakımından hem de etkili olduğu alanların genişliği bakımından farklılık gösterir.\n\nBuna göre bu iklim tiplerinin etki alanlarının genişliği ve sınırları belirlenirken aşağıdakilerin hangisinden faydalanılır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Akarsu ağı",
+      "B) Yer şekilleri",
+      "C) Siyasi sınırlar",
+      "D) Doğal bitki örtüsü",
+      "E) Ekonomik etkinlikler"
+    ],
+    "cevap": "D) Doğal bitki örtüsü",
+    "aciklama": "Bir bölgedeki iklim koşullarını en doğrudan yansıtan doğal unsur o bölgenin doğal bitki örtüsüdür. Bu nedenle yeryüzündeki iklim tiplerinin etki alanları ve sınırları belirlenirken başta doğal bitki örtüsünün dağılışından yararlanılır."
+  },
+  {
+    "id": "sos_02_bs_047",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Kolay",
+    "soru": "Ekonomik faaliyet kollarının birincil, ikincil ve üçüncül olarak üç ana başlığa ayrıldığı göz önüne alınırsa, aşağıdakilerden hangisinde verilen ülke, bu ülkede en büyük paya sahip olan ekonomik faaliyet koluyla yanlış eşleştirilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Japonya - İkincil",
+      "B) Norveç - Üçüncül",
+      "C) Türkiye - Üçüncül",
+      "D) Nijerya - Birincil",
+      "E) Hollanda - Üçüncül"
+    ],
+    "cevap": "A) Japonya - İkincil",
+    "aciklama": "Gelişmiş ülkelerde çalışan nüfusun ve ekonomik faaliyetlerin en büyük payını üçüncül (hizmet) sektörü oluşturmaktadır. Japonya gelişmiş bir sanayi ve teknoloji ülkesi olmasına rağmen ekonomik faaliyet kolları içinde en büyük paya ikincil (sanayi) değil, üçüncül (hizmet) sektörü sahiptir; bu nedenle verilen eşleştirme yanlıştır."
+  },
+  {
+    "id": "sos_02_bs_048",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Bağıl nem; mutlak nemle doğru orantılı, hava kütlesinin sıcaklığı ile ters orantılıdır.\n\nBuna göre,\nI. Yaz aylarında Mardin'deki bağıl nem Kars'tan azdır.\nII. Kış aylarında Muğla kıyılarındaki bağıl nem Adana kıyılarından azdır.\nIII. Zonguldak'taki yıllık ortalama bağıl nem Ankara'dan fazladır.\nyargılarından hangilerine ulaşılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız II",
+      "B) Yalnız III",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "D) I ve III",
+    "aciklama": "Yaz aylarında Mardin çok sıcak ve kurak olduğu için bağıl nemi, daha serin ve yağışlı olan Kars'tan daha düşüktür; ayrıca Karadeniz kıyısındaki Zonguldak, karasal iklime sahip Ankara'ya göre yıl boyunca daha yüksek mutlak ve bağıl neme sahiptir. Kış aylarında ise Muğla kıyıları Adana kıyılarına göre daha serin ve bol yağışlı olduğundan Muğla'daki bağıl nem Adana'dan az değil, aksine daha yüksektir."
+  },
+  {
+    "id": "sos_02_bs_049",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Televizyondaki hava raporunda şöyle denilmiştir:\n\n\"Yurdumuz hafta sonunda subtropikal yüksek basıncın etkisine girecek, Karadeniz kıyıları ve Kuzeydoğu Anadolu dışında tüm yurtta sıcaklıklar mevsim normallerinin üzerine çıkacak, sıcak ve kurak bir hafta sonu olacaktır.\"\n\nHava raporunda verilen bilgilere göre aşağıdaki yargılardan hangisine ulaşılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Kuzeyli rüzgârlar etkisini artıracaktır.",
+      "B) Hava raporu kış mevsimindeki bir güne aittir.",
+      "C) Türkiye dinamik yüksek basınç alanının etkisine girecektir.",
+      "D) Karadeniz kıyıları ile Kuzeydoğu Anadolu'da kar yağışı beklenmektedir.",
+      "E) Hava sıcaklığı hafta sonunda geceli gündüzlü olarak 30 °C'nin üzerinde seyredecektir."
+    ],
+    "cevap": "C) Türkiye dinamik yüksek basınç alanının etkisine girecektir.",
+    "aciklama": "Subtropikal yüksek basınç kuşakları (30° enlemleri civarı) dünyanın günlük hareketine bağlı olarak oluşan dinamik yüksek basınç alanlarıdır; dolayısıyla Türkiye'nin bu basıncın etkisine girmesi dinamik yüksek basınç alanının etkisine gireceğini gösterir. Parçada rüzgâr yönü, mevsimin kış olduğu, kar yağışı beklendiği veya sıcaklığın gece gündüz 30 °C'nin üzerinde seyredeceği gibi bilgilere yer verilmemiştir."
+  },
+  {
+    "id": "sos_02_bs_050",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Dağların kıyıya dik uzandığı yerlerde görülür. Bu kıyılarda girinti ve çıkıntı fazladır. Kıta sahanlığı geniştir. İç kesimlerle ulaşım kolaydır. Limanların hinterlandı geniştir. Deniz etkisi iç kesimlere kadar sokulabilir.\n\nBuna göre yukarıda açıklanan kıyı tipi ile aşağıdaki yerlerden hangisindeki kıyılar oluşum türü açısından daha fazla benzerlik gösterir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Edremit - Kuşadası arası",
+      "B) Antalya - Mersin arası",
+      "C) İstanbul Boğazı ve Haliç Yöresi",
+      "D) Trabzon - Rize arası",
+      "E) Ordu - Giresun arası"
+    ],
+    "cevap": "A) Edremit - Kuşadası arası",
+    "aciklama": "Parçada özellikleri verilen kıyı tipi, dağların kıyıya dik uzandığı yerlerde oluşan enine kıyı tipidir. Türkiye'de enine kıyı tipi Ege kıyılarında yaygın olarak görüldüğü için Edremit - Kuşadası arası bu kıyı tipiyle en fazla benzerlik gösterir; Antalya - Mersin, Trabzon - Rize ve Ordu - Giresun arası boyuna kıyı, İstanbul Boğazı ve Haliç yöresi ise ria tipi kıyı özelliği taşır."
+  },
+  {
+    "id": "sos_02_bs_051",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Bitki tür ve topluluklarının temel özellikleri dikkate alındığında ağaç, çalı ve ot formasyonu olmak üzere üçe ayrılmaktadır.\n\nBuna göre aşağıdaki yerlerden hangisinde çalı formasyonuna ait bitkilerin daha yaygın olduğu söylenebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) İskandinav ülkeleri",
+      "B) Arap Yarımadası",
+      "C) Hint Yarımadası",
+      "D) Orta Afrika",
+      "E) Akdeniz ülkeleri"
+    ],
+    "cevap": "E) Akdeniz ülkeleri",
+    "aciklama": "Çalı formasyonu (maki ve garig gibi bodur ağaççık ve çalı toplulukları) karakteristik olarak Akdeniz ikliminin görüldüğü alanlarda yaygındır. İskandinav ülkeleri iğne yapraklı ormanlarla, Arap Yarımadası çöl bitkileriyle, Hint Yarımadası muson ormanlarıyla, Orta Afrika ise ekvatoral yağmur ormanları ve savanlarla öne çıkarken çalı formasyonu en yaygın olarak Akdeniz ülkelerinde görülür."
+  },
+  {
+    "id": "sos_02_bs_052",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Bir ülkede son 15 yılda genç nüfus oranıyla birlikte, kentleşme hızında ve doğal kaynakların tüketiminde de belirgin artışlar olduğu gözlenmiştir.\n\nBu gözlemden faydalanılarak ülkede;\nI. tarımsal nüfus oranı,\nII. nüfus artış hızı,\nIII. doğal kaynak potansiyeli\n\nözelliklerinden hangilerinde de artış olduğu söylenebilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) II ve III"
+    ],
+    "cevap": "B) Yalnız II",
+    "aciklama": "Bir ülkede genç nüfus oranının belirgin şekilde artması, doğum oranlarının ve dolayısıyla nüfus artış hızının yükseldiğini gösterir. Kentleşme hızının artması kırdan kente göçle tarımsal nüfus oranını azaltırken, doğal kaynak tüketiminin artması da doğal kaynak potansiyelinin arttığı anlamına gelmez."
+  },
+  {
+    "id": "sos_02_bs_053",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Süveyş Kanalı'nın açılması;\nI. Atlas Okyanusu,\nII. Kızıldeniz,\nIII. Akdeniz,\nIV. Basra Körfezi\n\nbölgelerinden öncelikle hangilerinin ticari hayattaki önemini artırmıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) I ve II",
+      "B) I ve III",
+      "C) II ve III",
+      "D) II ve IV",
+      "E) III ve IV"
+    ],
+    "cevap": "C) II ve III",
+    "aciklama": "1869 yılında açılan Süveyş Kanalı, Akdeniz ile Kızıldeniz'i doğrudan birbirine bağlayarak Avrupa ile Asya arasındaki deniz ulaşımını önemli ölçüde kısaltmıştır. Bu durum öncelikli olarak Kızıldeniz ve Akdeniz havzasının dünya ticaretindeki önemini yeniden artırmıştır."
+  },
+  {
+    "id": "sos_02_bs_054",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Aşağıdakilerden hangisi 21 Mart - 21 Haziran tarihleri arasında Anadolu'nun orta kesimlerinde yaşanması beklenen olağan olaylardan biridir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yılın en sıcak günlerinin yaşanması",
+      "B) Yılın en soğuk günlerinin yaşanması",
+      "C) Güneşlenme süresinin en uzun olduğu mevsimin yaşanması",
+      "D) Yıl içinde akarsu debilerinin en az olduğu dönemin yaşanması",
+      "E) Yıl içindeki en yağışlı günlerin yaşanması"
+    ],
+    "cevap": "E) Yıl içindeki en yağışlı günlerin yaşanması",
+    "aciklama": "21 Mart - 21 Haziran tarihleri arası Kuzey Yarım Küre'de ilkbahar mevsimine denk gelir. Anadolu'nun orta kesimlerinde karasal iklim hâkim olduğu için ısınan havanın yükselmesiyle oluşan konveksiyonel (kırkikindi) yağışlar nedeniyle yılın en yağışlı günleri bu dönemde yaşanır."
+  },
+  {
+    "id": "sos_02_bs_055",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Yayla terimi çoğu zaman plato ile eş anlamlı kullanılsa da bu iki kavram aynı anlama gelmez. Plato, akarsuların derine doğru yardığı yüksek düzlükleri ifade eden bir yer şekli terimidir. Yayla ise insanların yaz mevsiminde hayvanlarını otlatmak amacıyla geçici olarak konakladıkları ot bakımından zengin, serin ve yüksek alanları ifade eden geçici bir yerleşme yeridir. Ayrıca yaylalarda akarsular tarafından derine yarılmış geniş düzlüklerin bulunması zorunlu değildir.\n\nBu bilgilere göre,\nI. Plato fiziki coğrafyanın, yayla beşerî coğrafyanın konusudur.\nII. Platoların bulunduğu yerde vadiler de yer alır.\nIII. Plato ve yaylalarda görülen iklim tipleri farklıdır.\n\nyargılarından hangilerine kesin olarak ulaşılabilir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yalnız I",
+      "B) Yalnız II",
+      "C) I ve II",
+      "D) I ve III",
+      "E) I, II ve III"
+    ],
+    "cevap": "C) I ve II",
+    "aciklama": "Parçada platonun bir yer şekli olması nedeniyle fiziki coğrafyanın, yaylanın ise geçici bir yerleşme alanı olması nedeniyle beşerî coğrafyanın konusuna girdiği çıkarılabilir. Ayrıca platoların akarsular tarafından derine doğru yarılması bu alanlarda vadilerin de bulunduğunu kesin olarak gösterir; ancak iklim tiplerinin farklı olduğuna dair kesin bir yargıya ulaşılamaz."
+  },
+  {
+    "id": "sos_02_bs_056",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Türkiye'de orman üst sınırı, matematiksel ve özel konum koşullarına bağlı olarak bölgeler arasında değişiklik gösterir; kıyı kesimlerde matematiksel konum baskınken iç bölgelerde özel konum daha belirleyici olur. Buna göre Türkiye genelinde orman üst sınırının en yüksek çıktığı bölge ve bunun nedeni aşağıdakilerden hangisinde doğru verilmiştir?",
+    "gorsel": null,
+    "siklar": [
+      "A) Marmara Bölgesi'ndedir. Çünkü iklim çeşitliliği fazladır.",
+      "B) Karadeniz Bölgesi'ndedir. Çünkü her mevsim bol yağışlıdır.",
+      "C) Akdeniz Bölgesi'ndedir. Çünkü Ekvator'a yakındır.",
+      "D) Güneydoğu Anadolu Bölgesi'ndedir. Çünkü güneşlenme süresi uzundur.",
+      "E) Doğu Anadolu'nun Erzurum-Kars-Ardahan yörelerindedir. Çünkü karasallığın etkisiyle erken ısınma vardır."
+    ],
+    "cevap": "E) Doğu Anadolu'nun Erzurum-Kars-Ardahan yörelerindedir. Çünkü karasallığın etkisiyle erken ısınma vardır.",
+    "aciklama": "Türkiye'de orman üst sınırını belirleyen temel etken sıcaklıktır; kıyılarda enlem (matematiksel konum), iç kesimlerde ise karasallık ve yükselti gibi özel konum şartları daha etkilidir. Doğu Anadolu'nun Erzurum-Kars-Ardahan bölümünde karasallığın ve kütle etkisinin yol açtığı yaz ısınması nedeniyle orman üst sınırı ülke genelindeki en yüksek seviyeye ulaşır."
+  },
+  {
+    "id": "sos_02_bs_057",
+    "kaynak": "Bilgi Sarmal TYT Sosyal Deneme",
+    "konu": "2. Coğrafya",
+    "seviye": "Orta",
+    "soru": "Nüfus ve yerleşme özelliklerine ilişkin aşağıdaki yargılardan hangisi yanlıştır?",
+    "gorsel": null,
+    "siklar": [
+      "A) Yağışın az, yer şekillerinin genellikle düzlüklerden oluştuğu yörelerde toplu yerleşmeler yaygındır.",
+      "B) Nüfus artış hızı yüksek olan ülkelerde bağımlı nüfus oranı fazladır.",
+      "C) 15 - 65 yaş arasındaki nüfus içerisinde belli bir işte çalışan nüfusa aktif nüfus denir.",
+      "D) İnsanlar için yeryüzünde yerleşime en uygun yerler tropikal kuşaktaki alçak alanlardır.",
+      "E) Nüfus artış hızının en düşük olduğu kıta Avrupa'dır."
+    ],
+    "cevap": "D) İnsanlar için yeryüzünde yerleşime en uygun yerler tropikal kuşaktaki alçak alanlardır.",
+    "aciklama": "Tropikal kuşaktaki alçak alanlar aşırı sıcaklık, yüksek nem ve sık bitki örtüsü nedeniyle insan yaşamı ve yerleşmesi için elverişli değildir. Bu kuşakta yerleşmeler daha çok serin olan yüksek kesimlerde yoğunlaşırken, yeryüzünde yerleşime en uygun alanlar ılıman orta kuşak ovalarıdır."
+  }
+]

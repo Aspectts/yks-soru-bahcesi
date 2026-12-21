@@ -1,0 +1,156 @@
+[
+  {
+    "topic_id": 701,
+    "topic_name": "1. Tarih",
+    "title": "TYT Tarih — 3 Dakikada Hap Bilgiler 🏛️",
+    "icon": "🏛️",
+    "sections": [
+      {
+        "heading": "1. Tarih Bilimi & İlk Türk Devletleri",
+        "points": [
+          "<b>Tarih Öğrenme:</b> Belgeye dayalı, neden-sonuç ilişkili, yer ve zaman gösterir, deney-gözlem yapılamaz!",
+          "<b>İlk Türk Devletleri:</b> Kut anlayışı (yönetme yetkisi Tanrı'dan → taht kavgaları!), Kurultay (danışma meclisi), İkili teşkilat (doğu-batı), Töre (yazısız hukuk).",
+          "<b>Orhun Yazıtları:</b> Türk tarihinin ve edebiyatının ilk yazılı belgeleri (II. Göktürk / Kutluk)."
+        ]
+      },
+      {
+        "heading": "2. Osmanlı Devleti — Kritik Kavramlar",
+        "points": [
+          "<b>İskân & İstimalet:</b> Fethedilen Balkan topraklarına Türkmen yerleştirme (iskân) ve hoşgörü politikası (istimalet).",
+          "<b>Tımar Sistemi:</b> Vergi + asker (Cebelu) + üretim sürekliliği + taşra güvenliği (hazineye yük olmaz!).",
+          "<b>Tanzimat (1839):</b> Kanun üstünlüğü, herkes eşit. <b>Islahat (1856):</b> Gayrimüslimlere geniş haklar. <b>I. Meşrutiyet (1876):</b> İlk anayasa (Kanun-ı Esasi)."
+        ]
+      },
+      {
+        "heading": "3. Millî Mücadele & Atatürk İlkeleri",
+        "points": [
+          "<b>Amasya Genelgesi:</b> Kurtuluşun amacı, gerekçesi ve yöntemi ilk kez belirtildi ('Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır').",
+          "<b>Erzurum (Bölgesel karar, ulusal toplanış değil — toplanış bölgesel, kararlar ulusal!):</b> Manda-himaye ilk kez reddedildi, millî sınırlardan ilk kez bahsedildi.",
+          "<b>Sivas:</b> Tüm cemiyetler birleştirildi, manda-himaye kesin reddedildi.",
+          "<b>İlkeler:</b> Cumhuriyetçilik (egemenlik/seçim), Milliyetçilik (bağımsızlık/Türk), Halkçılık (eşitlik/toplum yararı), Laiklik (akıl-bilim/din-devlet ayrımı), Devletçilik (ekonomi), İnkılapçılık (çağdaşlaşma/dinamizm)."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Atatürk İlkeleri Anahtar Kelimeleri:</b> Seçim/TBMM = <b>Cumhuriyetçilik</b> | Eşitlik/Soyadı = <b>Halkçılık</b> | Ekonomi/Fabrika = <b>Devletçilik</b> | Akıl/Bilim = <b>Laiklik</b>!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> TYT Tarih soruları ezberden çok <b>metin yorumlama</b> sorusudur! 'Yalnızca bu parçaya göre' diyorsa kendi bilgini katma, şıkkı metindeki cümleyle eşleştir!"
+    ],
+    "motivation_quote": "TYT Tarihten 5 sorunun en az 4'ü dikkatli yorumla garanti! Çok rahat toplayacaksın aşkım! 🏛️🌸"
+  },
+  {
+    "topic_id": 702,
+    "topic_name": "2. Coğrafya",
+    "title": "TYT Coğrafya — 3 Dakikada Hap Bilgiler 🌍",
+    "icon": "🌍",
+    "sections": [
+      {
+        "heading": "1. Doğa ve İnsan & İklim Bilgisi",
+        "points": [
+          "<b>Coğrafyanın Alt Dalları:</b> Jeomorfoloji (yer şekilleri), Klimatoloji (iklim), Hidrografya (sular), Biyocoğrafya (canlılar), Kartografya (harita).",
+          "<b>Eksen Eğikliği (23°27'):</b> Mevsimler, gece-gündüz süresinin değişmesi, dönenceler, matematik iklim kuşakları.",
+          "<b>Akdeniz İklimi:</b> Yazları sıcak-kurak, kışları ılık-yağışlı; bitki örtüsü <b>maki</b> (Türkiye'de Ege-Akdeniz, ABD Kaliforniya, Güney Afrika Kap, Avustralya'nın güneybatısı)."
+        ]
+      },
+      {
+        "heading": "2. İç ve Dış Kuvvetler",
+        "points": [
+          "<b>İç Kuvvetler (enerjisini yerin içinden alır):</b> Orojenez (dağ), Epirojenez (kıta), Volkanizma, Deprem (seizma).",
+          "<b>Dış Kuvvetler (enerjisini Güneş'ten alır):</b> Akarsu (peribacası, delta, vadi), Rüzgâr (mantarkaya, barkan — kurak alan), Buzul, Dalga (falez, tombolo, lagün), Yeraltı suyu / Karstik (traverten, sarkıt, polye)."
+        ]
+      },
+      {
+        "heading": "3. Nüfus, Göç ve Doğal Afetler",
+        "points": [
+          "<b>Geniş Tabanlı Piramit:</b> Doğum oranı yüksek, genç nüfus fazla, gelişmemiş ülke.",
+          "<b>Dar Tabanlı / Çan / Arı Kovanı:</b> Doğum düşük, yaşlı nüfus fazla, gelişmiş ülke.",
+          "<b>İzmir/İstanbul/Ankara vs Doğu:</b> Doğal afetlerin hepsi aynı anda olmaz — deprem/volkanizma jeolojik; sel/kasırga/kuraklık klimatolojik kökenlidir!"
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Akdeniz İklimi Bölgeleri:</b> <b>K</b>aliforniya, <b>O</b>rta Şili, <b>K</b>ap (G. Afrika), <b>A</b>vustralya GB, <b>A</b>kdeniz havzası (30°–40° enlemleri)."
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> Türkiye'de <b>falez</b> en çok Doğu Karadeniz ve Akdeniz'de (dağlar kıyıya paralel!), <b>karstik şekiller</b> (traverten/mağara) en çok Akdeniz'de (Toroslar/Pamukkale) görülür!"
+    ],
+    "motivation_quote": "İç/dış kuvvetler ve iklimi bildin mi Coğrafyadan 4-5 net çok kolay bitanem! 🌍✨"
+  },
+  {
+    "topic_id": 703,
+    "topic_name": "3. Felsefe",
+    "title": "TYT Felsefe — 3 Dakikada Hap Bilgiler 🧠",
+    "icon": "🧠",
+    "sections": [
+      {
+        "heading": "1. Felsefenin Temel Özellikleri",
+        "points": [
+          "Refleksif (kendi üzerine düşünme), kümülatif (yığılımlı birikir ama bilimde olduğu gibi ilerlemez!), öznel, eleştirel, sorgulayıcı, evrenseldir.",
+          "Felsefede <b>kesinlik ve bitmişlik YOKTUR</b>; sorular cevaplardan daha önemlidir."
+        ]
+      },
+      {
+        "heading": "2. Temel Akımlar & Filozoflar (En Çok Sorulanlar)",
+        "points": [
+          "<b>Rasyonalizm (Akılcılık):</b> Sokrates, Platon, Aristoteles, Descartes, Hegel.",
+          "<b>Empirizm (Deneycilik):</b> John Locke ('boş levha / tabula rasa'), David Hume.",
+          "<b>Kritisizm (Eleştiricilik):</b> Kant ('akıl + deney birlikte' → ödev ahlakı!).",
+          "<b>Varoluşçuluk (Egzistansiyalizm):</b> Sartre ('varoluş özden önce gelir').",
+          "<b>Arkhe (İlk Madde):</b> Thales (su), Anaximenes (hava), Herakleitos (ateş / değişim), Demokritos (atom), Pythagoras (sayı)."
+        ]
+      },
+      {
+        "heading": "3. Bilgi, Varlık ve Ahlak Disiplinleri",
+        "points": [
+          "<b>Epistemoloji:</b> Bilgi felsefesi | <b>Ontoloji:</b> Varlık felsefesi | <b>Etik:</b> Ahlak felsefesi | <b>Estetik:</b> Sanat felsefesi."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>Akıl vs Deney:</b> <b>R</b>asyonalizm = <b>A</b>kıl | <b>E</b>mpirizm = <b>D</b>eney (John Locke'un boş levhası) | <b>K</b>ritisizm (Kant) = İkisinin <b>K</b>arışımı!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> TYT Felsefe soruları aslında 'zor kelimeli paragraf' sorusudur! Filozofun adını hiç duymamış olsan bile metindeki anahtar fikirden doğru şıkkı bulabilirsin."
+    ],
+    "motivation_quote": "Felsefe gözünü korkutmasın sevgilim; aslında en keyifli okuduğunu anlama soruları burada! 🧠❤️"
+  },
+  {
+    "topic_id": 704,
+    "topic_name": "4. Din Kültürü ve Ahlak Bilgisi",
+    "title": "TYT Din Kültürü — 3 Dakikada Hap Bilgiler 🌙",
+    "icon": "🌙",
+    "sections": [
+      {
+        "heading": "1. İnanç, İbadet ve Temel Kavramlar",
+        "points": [
+          "<b>İman:</b> Kalp ile tasdik, dil ile ikrar. <b>Salih Amel:</b> İmanla birlikte bilinçli yapılan iyi ve faydalı davranış.",
+          "<b>Tevekkül:</b> Önce tüm tedbirleri almak, sonra Allah'a güvenmek (tembellik değildir!).",
+          "<b>İhlâs:</b> İbadeti yalnızca Allah rızası için, gösterişsiz yapmak."
+        ]
+      },
+      {
+        "heading": "2. İslam'da Bilim, Düşünce & Ahlak İlkeleri",
+        "points": [
+          "<b>Zekât & İnfak:</b> Toplumsal yardımlaşma ve paylaşmayı sağlar.",
+          "<b>Tefekkür:</b> Evren ve olaylar üzerinde derin düşünmek.",
+          "<b>Emanet / Adalet / Merhamet:</b> Hz. Muhammed'in 'Muhammedü'l-Emin' (güvenilir) lakabı sık sorulur."
+        ]
+      },
+      {
+        "heading": "3. İslam Düşüncesinde Yorumlar & Mezhepler",
+        "points": [
+          "İslam'ın temel kaynakları Kur'an ve sünnettir; farklı yorumlar insan, kültür ve zaman şartlarından doğmuştur.",
+          "<b>İtikadi (İnanç):</b> Maturidilik, Eş'arilik. <b>Fıkhi (Ameli):</b> Hanefilik, Şafiilik, Malikilik, Hanbelilik."
+        ]
+      }
+    ],
+    "mnemonics": [
+      "💡 <b>İbadetin 3 Temel Şartı:</b> <b>N</b>iyet, <b>İ</b>hlâs (samimiyet) ve <b>K</b>ur'an-sünnete uygunluk!"
+    ],
+    "osym_traps": [
+      "⚠️ <b>ÖSYM Tuzağı:</b> 'Tevekkül' şıkkında 'çaba göstermeden beklemek' yazıyorsa KESİNLİKLE yanlıştır! Gerçek tevekkülde önce emek ve tedbir vardır."
+    ],
+    "motivation_quote": "Din Kültürü TYT'nin en hızlı ve en garanti 5 netlik hazinesidir! Hepsini toplarsın bitanem! 🌙🌸"
+  }
+]

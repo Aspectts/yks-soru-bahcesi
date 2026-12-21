@@ -11,6 +11,8 @@
 html, body {
   overflow-x: hidden;
   overscroll-behavior-y: contain;
+  min-height: 100dvh;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
@@ -28,14 +30,83 @@ input, select, textarea {
   font-size: 16px;
 }
 
-#quizQuestionText, #quizOptions, #quizExplanationText {
+.overflow-y-auto, .overflow-auto {
+  -webkit-overflow-scrolling: touch;
+}
+
+#quizQuestionText, #quizOptionsContainer, #quizFeedbackMessage {
   overflow-wrap: anywhere;
   word-break: break-word;
 }
 
+/* Açık tema (Bebek Mavisi, Papatya Krem, Nane Yeşili) kontrast düzeltmeleri */
+body.theme-light #quizFeedbackArea.feedback-correct {
+  background-color: rgba(16, 185, 129, 0.14);
+  color: #064e3b;
+  border-color: rgba(16, 185, 129, 0.45);
+}
+
+body.theme-light #quizFeedbackArea.feedback-wrong {
+  background-color: rgba(225, 29, 72, 0.11);
+  color: #881337;
+  border-color: rgba(225, 29, 72, 0.4);
+}
+
+body.theme-light #quizFeedbackArea .feedback-inner-box {
+  background-color: rgba(255, 255, 255, 0.72);
+  border-color: rgba(0, 0, 0, 0.1);
+}
+
+body.theme-light #quizHintBox {
+  background-color: rgba(245, 158, 11, 0.14);
+  color: #78350f;
+  border-color: rgba(217, 119, 6, 0.35);
+}
+
+body.theme-light #guestModeBanner {
+  background-color: rgba(245, 158, 11, 0.2);
+  color: #78350f;
+  border-color: rgba(217, 119, 6, 0.35);
+}
+
+body.theme-light .text-rose-300 { color: #be123c; }
+body.theme-light .text-amber-300 { color: #b45309; }
+body.theme-light .text-amber-200 { color: #92400e; }
+body.theme-light .text-emerald-300 { color: #047857; }
+body.theme-light .text-sky-300 { color: #0369a1; }
+
+body.theme-light #imgColorModeBtn,
+body.theme-light #quizImageWrapper button {
+  background-color: rgba(0, 0, 0, 0.06);
+  border-color: rgba(0, 0, 0, 0.12);
+  color: inherit;
+}
+
+/* Mobil erişilebilirlik: daha rahat dokunma hedefleri */
+@media (max-width: 640px) {
+  #quizOptionsContainer button {
+    min-height: 52px;
+    padding: 0.85rem 0.95rem;
+  }
+
+  #topicModal > div,
+  #summaryModal > div,
+  #denemeResultModal > div {
+    border-radius: 1.5rem;
+  }
+
+  #view-dashboard,
+  #view-quiz,
+  #view-wrong_notebook,
+  #view-analytics,
+  #view-pdf_upload {
+    padding: 1rem;
+  }
+}
+
 /* Animasyonlar */
 .fade-in {
-  animation: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
 @keyframes fadeIn {
@@ -44,12 +115,12 @@ input, select, textarea {
 }
 
 .pop-in {
-  animation: popIn 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
 }
 
 @keyframes popIn {
-  0% { transform: scale(0.92); opacity: 0; }
-  60% { transform: scale(1.03); opacity: 1; }
+  0% { transform: scale(0.94); opacity: 0; }
+  60% { transform: scale(1.02); opacity: 1; }
   100% { transform: scale(1); opacity: 1; }
 }
 
@@ -60,6 +131,16 @@ input, select, textarea {
 @keyframes pulseGlow {
   0%, 100% { opacity: 0.9; transform: scale(1); }
   50% { opacity: 1; transform: scale(1.02); filter: drop-shadow(0 0 10px rgba(244, 63, 94, 0.4)); }
+}
+
+/* Toast bildirimleri */
+.toast-pill {
+  animation: toastIn 0.22s ease-out forwards;
+}
+
+@keyframes toastIn {
+  from { opacity: 0; transform: translateY(-10px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
 }
 
 /* Scrollbar */
@@ -86,15 +167,24 @@ input, select, textarea {
   scrollbar-width: none;
 }
 
-/* Görsel Stilleri (Tema Uyumlu) */
+/* Görsel Stilleri (Tema Uyumlu + Orijinal Renk Seçeneği) */
 .question-img-dark {
-  filter: contrast(1.15) brightness(1.05) invert(1) hue-rotate(180deg);
+  filter: contrast(1.12) brightness(1.04) invert(1) hue-rotate(180deg);
   mix-blend-mode: screen;
 }
 
 .question-img-light {
   filter: contrast(1.05);
   mix-blend-mode: multiply;
+}
+
+.question-img-original {
+  background-color: #FFFFFF;
+  padding: 0.5rem;
+  border-radius: 0.75rem;
+  filter: none;
+  mix-blend-mode: normal;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
 }
 
 /* Confetti Canvas */
@@ -106,4 +196,12 @@ input, select, textarea {
   height: 100vh;
   pointer-events: none;
   z-index: 9999;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

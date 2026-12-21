@@ -154,6 +154,7 @@ const THEMES = {
 };
 
 let currentThemeKey = localStorage.getItem('gulsen_theme') || 'bordo';
+let currentImgMode = localStorage.getItem('gulsen_img_mode') || 'original'; // 'original' | 'auto'
 
 function getActiveTheme() {
   return THEMES[currentThemeKey] || THEMES.bordo;
@@ -166,6 +167,34 @@ function setTheme(themeKey) {
   applyThemeStyles();
 }
 
+function getQuestionImgClass(base = "max-h-60 w-auto max-w-full object-contain rounded-xl transition cursor-zoom-in") {
+  const t = getActiveTheme();
+  if (currentImgMode === 'original') {
+    return `${base} question-img-original`;
+  }
+  return `${base} ${t.isDark ? 'question-img-dark' : 'question-img-light'}`;
+}
+
+function applyQuestionImageStyle() {
+  const imgEl = document.getElementById('questionImage');
+  if (imgEl) {
+    imgEl.className = getQuestionImgClass("max-h-60 w-auto max-w-full object-contain rounded-xl transition cursor-zoom-in");
+  }
+  document.querySelectorAll('.notebook-question-img').forEach(el => {
+    el.className = getQuestionImgClass("notebook-question-img max-h-44 w-auto max-w-full object-contain rounded-lg transition cursor-zoom-in");
+  });
+  const modeBtn = document.getElementById('imgColorModeBtn');
+  if (modeBtn) {
+    const t = getActiveTheme();
+    if (!t.isDark) {
+      modeBtn.classList.add('hidden');
+    } else {
+      modeBtn.classList.remove('hidden');
+      modeBtn.innerText = currentImgMode === 'original' ? '🌙 Gece Uyumlu' : '🌓 Orijinal Renk';
+    }
+  }
+}
+
 function applyThemeStyles() {
   const t = getActiveTheme();
   document.documentElement.style.setProperty('--primary', t.headerBg);
@@ -176,12 +205,26 @@ function applyThemeStyles() {
 
   document.body.style.backgroundColor = t.bg;
   document.body.style.color = t.textMain;
+  document.body.classList.toggle('theme-light', !t.isDark);
+  document.body.classList.toggle('theme-dark', t.isDark);
+
+  // Mobil tarayıcı durum çubuğu rengi
+  const metaTheme = document.getElementById('themeColorMeta') || document.querySelector('meta[name="theme-color"]');
+  if (metaTheme) metaTheme.setAttribute('content', t.headerBg);
 
   // Header Box
   const header = document.getElementById('headerBox');
   if (header) {
     header.style.backgroundColor = t.headerBg;
     header.style.color = t.headerText;
+  }
+
+  // Bottom Navigation (Açık ve koyu temalarda okunaklı)
+  const nav = document.getElementById('bottomNav');
+  if (nav) {
+    nav.style.backgroundColor = t.isDark ? 'rgba(18, 18, 20, 0.88)' : 'rgba(255, 255, 255, 0.92)';
+    nav.style.borderColor = t.btnBorder;
+    nav.style.color = t.textMain;
   }
 
   // Cards
@@ -208,15 +251,8 @@ function applyThemeStyles() {
     }
   });
 
-  // Update question image style if present
-  const imgEl = document.getElementById('questionImage');
-  if (imgEl) {
-    if (t.isDark) {
-      imgEl.className = "max-h-64 w-auto object-contain rounded-xl transition question-img-dark";
-    } else {
-      imgEl.className = "max-h-64 w-auto object-contain rounded-xl transition question-img-light";
-    }
-  }
+  // Update question image styles
+  applyQuestionImageStyle();
 }
 
 // ---------------- SOUND SYNTHESIZER (No external MP3 required!) ----------------
@@ -225,6 +261,10 @@ class SoundFX {
     if (!this.ctx) {
       const AudioCtx = window.AudioContext || window.webkitAudioContext;
       if (AudioCtx) this.ctx = new AudioCtx();
+    }
+    // iOS Safari suspend fix
+    if (this.ctx && this.ctx.state === 'suspended') {
+      this.ctx.resume().catch(() => {});
     }
   }
 
@@ -277,6 +317,7 @@ class SoundFX {
 
 // ---------------- CONFETTI ANIMATION ----------------
 function triggerConfetti() {
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const canvas = document.getElementById('confettiCanvas');
   if (!canvas) return;
   const ctx = canvas.getContext('2d');
@@ -285,8 +326,9 @@ function triggerConfetti() {
 
   const pieces = [];
   const colors = ['#f43f5e', '#ec4899', '#8b5cf6', '#10b981', '#f59e0b', '#3b82f6'];
+  const count = window.innerWidth < 640 ? 40 : 70;
 
-  for (let i = 0; i < 70; i++) {
+  for (let i = 0; i < count; i++) {
     pieces.push({
       x: canvas.width / 2,
       y: canvas.height * 0.4,
