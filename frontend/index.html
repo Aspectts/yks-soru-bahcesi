@@ -2,11 +2,11 @@
 <html lang="tr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="theme-color" content="#722F37">
+  <meta id="themeColorMeta" name="theme-color" content="#722F37">
   <link rel="manifest" href="/manifest.json">
   <link rel="apple-touch-icon" href="/img/icon-512.svg">
   <title>Gülse'nin Soru Bahçesi 🌸 | YKS Hazırlık Sistemi</title>
@@ -22,65 +22,74 @@
   <!-- Custom CSS -->
   <link rel="stylesheet" href="/css/styles.css">
 </head>
-<body class="min-h-screen overflow-x-hidden flex flex-col items-center justify-start p-2 sm:p-4 pb-24 transition-colors duration-300">
+<body class="min-h-screen overflow-x-hidden flex flex-col items-center justify-start px-2 sm:px-4 pt-[calc(0.5rem+env(safe-area-inset-top))] pb-[calc(6.25rem+env(safe-area-inset-bottom))] transition-colors duration-300">
 
   <!-- Confetti Canvas -->
   <canvas id="confettiCanvas"></canvas>
 
+  <!-- Toast Bildirimleri (Non-blocking mobile feedback) -->
+  <div id="toastContainer" class="fixed top-[calc(0.75rem+env(safe-area-inset-top))] left-1/2 -translate-x-1/2 z-[100] flex flex-col items-center gap-2 pointer-events-none w-[92vw] max-w-sm"></div>
+
+  <!-- Çevrimdışı Bağlantı Uyarısı -->
+  <div id="offlineBanner" class="hidden fixed top-0 left-0 right-0 z-[95] px-4 py-2 pt-[calc(0.5rem+env(safe-area-inset-top))] bg-rose-600 text-white text-xs font-bold text-center shadow-lg">
+    📡 İnternet bağlantısı koptu — Bağlantı gelince otomatik devam edeceğiz.
+  </div>
+
   <!-- Main Container -->
-  <div id="mainContainer" class="w-full max-w-lg rounded-3xl shadow-2xl overflow-hidden flex flex-col transition-all duration-300 border mb-8">
+  <div id="mainContainer" class="w-full max-w-lg rounded-3xl shadow-2xl overflow-hidden flex flex-col transition-all duration-300 border mb-4">
     
     <!-- ==================== HEADER BOX ==================== -->
-    <header id="headerBox" class="p-5 text-white flex flex-col gap-3.5 shadow-md relative z-10 transition-colors duration-300">
-      <div class="flex justify-between items-center">
-        <div>
-          <h1 class="text-xl sm:text-2xl font-extrabold tracking-wide flex items-center gap-2">
+    <header id="headerBox" class="p-4 sm:p-5 text-white flex flex-col gap-3 shadow-md relative z-10 transition-colors duration-300">
+      <div class="flex flex-wrap justify-between items-center gap-2">
+        <div class="min-w-0 flex-1">
+          <h1 class="text-lg sm:text-2xl font-extrabold tracking-wide leading-tight truncate">
             Gülse'nin Soru Bahçesi 🌸
           </h1>
-          <p id="subTitle" class="text-xs sm:text-sm mt-1 opacity-90 flex items-center gap-2">
+          <p id="subTitle" class="text-[11px] sm:text-sm mt-1 opacity-90 flex items-center gap-1.5 flex-wrap">
             <span>YKS Hedefine Adım Adım</span>
-            <span id="streakBadge" class="bg-black/30 px-2.5 py-0.5 rounded-full text-[11px] font-semibold border border-white/20">
+            <span id="streakBadge" class="bg-black/30 px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-semibold border border-white/20 whitespace-nowrap">
               🔥 1 Günlük Seri
             </span>
           </p>
         </div>
 
-        <!-- Header Actions -->
+        <!-- Score Box (Sağ Üst) -->
+        <div id="scoreBox" class="text-right px-2.5 py-1 rounded-xl backdrop-blur-sm border border-white/20 bg-black/20 flex-shrink-0">
+          <div class="text-[9px] font-semibold uppercase tracking-wider opacity-80 leading-none">Doğru</div>
+          <div id="headerScoreDisplay" class="text-base sm:text-xl font-bold font-mono text-center leading-tight">0</div>
+        </div>
+      </div>
+
+      <!-- Header Actions Satırı (Dar telefonlarda taşmaz) -->
+      <div class="flex items-center justify-between gap-1.5">
         <div class="flex items-center gap-1.5">
           <!-- Profil Seçici (Gülse / Misafir) -->
-          <button id="profileToggleBtn" onclick="toggleProfile()" title="Profil Değiştir (Veriler Ayrı Tutulur)" class="px-2.5 h-9 rounded-xl text-[11px] font-bold flex items-center gap-1 bg-black/20 hover:bg-black/35 transition shadow-sm border border-white/20 whitespace-nowrap">
+          <button id="profileToggleBtn" onclick="toggleProfile()" title="Profil Değiştir (Veriler Ayrı Tutulur)" class="px-2.5 h-9 rounded-xl text-[11px] font-bold flex items-center gap-1 bg-black/20 hover:bg-black/35 active:scale-95 transition shadow-sm border border-white/20 whitespace-nowrap">
             🌸 Gülse
           </button>
 
           <!-- Ses Aç/Kapat Butonu -->
-          <button id="soundToggleBtn" title="Sesler Açık" class="w-9 h-9 rounded-xl text-base flex items-center justify-center bg-black/20 hover:bg-black/35 transition shadow-sm border border-white/20">
+          <button id="soundToggleBtn" title="Sesler Açık" class="w-9 h-9 rounded-xl text-base flex items-center justify-center bg-black/20 hover:bg-black/35 active:scale-95 transition shadow-sm border border-white/20">
             🔔
           </button>
           
           <!-- Sürpriz Sevgi Notu Butonu -->
-          <button onclick="toggleNoteModal()" title="Sürpriz Not 💌" class="w-9 h-9 rounded-xl text-base flex items-center justify-center bg-black/20 hover:bg-black/35 transition shadow-sm border border-white/20 relative group">
+          <button onclick="toggleNoteModal()" title="Sürpriz Not 💌" class="w-9 h-9 rounded-xl text-base flex items-center justify-center bg-black/20 hover:bg-black/35 active:scale-95 transition shadow-sm border border-white/20 relative group">
             💌
             <span class="absolute -top-1 -right-1 w-2.5 h-2.5 bg-rose-500 rounded-full border-2 border-white animate-ping"></span>
             <span class="absolute -top-1 -right-1 w-2.5 h-2.5 bg-rose-500 rounded-full border-2 border-white"></span>
           </button>
-
-          <!-- Doğru Sayısı Kutusu -->
-          <div id="scoreBox" class="text-right px-3 py-1 rounded-xl backdrop-blur-sm border border-white/20 bg-black/20">
-            <div class="text-[9px] sm:text-[10px] font-semibold uppercase tracking-wider opacity-80">Doğru</div>
-            <div id="headerScoreDisplay" class="text-lg sm:text-xl font-bold font-mono text-center">0</div>
-          </div>
         </div>
-      </div>
 
-      <!-- Tema Seçici Butonları -->
-      <div class="flex items-center gap-2 overflow-x-auto pb-1 pt-0.5 no-scrollbar justify-center sm:justify-start">
-        <span class="text-[11px] font-medium opacity-80 whitespace-nowrap mr-0.5">Tema:</span>
-        <button class="theme-selector-btn w-8 h-8 rounded-xl text-sm flex items-center justify-center bg-black/20 hover:bg-black/40 transition" data-theme="bordo" title="Bordo Gece">🍷</button>
-        <button class="theme-selector-btn w-8 h-8 rounded-xl text-sm flex items-center justify-center bg-black/20 hover:bg-black/40 transition" data-theme="yesil" title="Gece Yeşili">🌿</button>
-        <button class="theme-selector-btn w-8 h-8 rounded-xl text-sm flex items-center justify-center bg-black/20 hover:bg-black/40 transition" data-theme="mor" title="Gece Moru">💜</button>
-        <button class="theme-selector-btn w-8 h-8 rounded-xl text-sm flex items-center justify-center bg-black/20 hover:bg-black/40 transition" data-theme="bebek" title="Bebek Mavisi">🍼</button>
-        <button class="theme-selector-btn w-8 h-8 rounded-xl text-sm flex items-center justify-center bg-black/20 hover:bg-black/40 transition" data-theme="papatya" title="Papatya Krem">🌼</button>
-        <button class="theme-selector-btn w-8 h-8 rounded-xl text-sm flex items-center justify-center bg-black/20 hover:bg-black/40 transition" data-theme="nane" title="Nane Yeşili">🍃</button>
+        <!-- Tema Seçici Butonları -->
+        <div class="flex items-center gap-1 overflow-x-auto pb-0.5 pt-0.5 no-scrollbar">
+          <button class="theme-selector-btn w-8 h-8 rounded-xl text-sm flex items-center justify-center bg-black/20 hover:bg-black/40 active:scale-95 transition flex-shrink-0" data-theme="bordo" title="Bordo Gece">🍷</button>
+          <button class="theme-selector-btn w-8 h-8 rounded-xl text-sm flex items-center justify-center bg-black/20 hover:bg-black/40 active:scale-95 transition flex-shrink-0" data-theme="yesil" title="Gece Yeşili">🌿</button>
+          <button class="theme-selector-btn w-8 h-8 rounded-xl text-sm flex items-center justify-center bg-black/20 hover:bg-black/40 active:scale-95 transition flex-shrink-0" data-theme="mor" title="Gece Moru">💜</button>
+          <button class="theme-selector-btn w-8 h-8 rounded-xl text-sm flex items-center justify-center bg-black/20 hover:bg-black/40 active:scale-95 transition flex-shrink-0" data-theme="bebek" title="Bebek Mavisi">🍼</button>
+          <button class="theme-selector-btn w-8 h-8 rounded-xl text-sm flex items-center justify-center bg-black/20 hover:bg-black/40 active:scale-95 transition flex-shrink-0" data-theme="papatya" title="Papatya Krem">🌼</button>
+          <button class="theme-selector-btn w-8 h-8 rounded-xl text-sm flex items-center justify-center bg-black/20 hover:bg-black/40 active:scale-95 transition flex-shrink-0" data-theme="nane" title="Nane Yeşili">🍃</button>
+        </div>
       </div>
     </header>
 
@@ -129,6 +138,11 @@
             <span class="text-base">🧬</span>
             <span>Biyoloji Mini</span>
             <span class="text-[10px] opacity-85 font-normal">6 Soru • 7 dk</span>
+          </button>
+          <button onclick="startTytExam('tyt_sosyal_deneme')" class="col-span-2 p-3 rounded-2xl font-bold text-xs text-white shadow-lg transition transform active:scale-95 bg-amber-600 hover:bg-amber-500 flex items-center justify-center gap-2 text-center">
+            <span class="text-base">🌍</span>
+            <span>TYT Sosyal Denemesi</span>
+            <span class="text-[10px] opacity-90 font-normal">• 20 Soru (Tarih/Coğ/Fel/Din) • 20 dk</span>
           </button>
         </div>
       </div>
@@ -289,8 +303,16 @@
       </div>
 
       <!-- Soru Görsel Alanı (Şekilli Sorular) -->
-      <div id="quizImageWrapper" class="hidden mb-4 rounded-2xl overflow-hidden border flex flex-col items-center justify-center p-2.5 relative bg-black/10">
-        <img id="questionImage" src="" alt="Soru Şekli" class="max-h-60 w-auto object-contain rounded-xl cursor-pointer" onclick="window.open(this.src, '_blank')" title="Büyütmek için tıkla">
+      <div id="quizImageWrapper" class="hidden mb-4 rounded-2xl overflow-hidden border flex flex-col items-center justify-center p-2.5 gap-2 relative bg-black/10">
+        <img id="questionImage" src="" alt="Soru Şekli" class="max-h-60 w-auto max-w-full object-contain rounded-xl cursor-zoom-in" onclick="openImageLightbox(this.src)" title="Tam ekran büyütmek için dokun">
+        <div class="w-full flex items-center justify-between gap-2 px-1 text-[10px] font-semibold">
+          <button type="button" onclick="openImageLightbox(document.getElementById('questionImage').src)" class="px-2.5 py-1 rounded-lg bg-black/20 border border-white/15 opacity-85 hover:opacity-100 active:scale-95 transition">
+            🔍 Büyüt
+          </button>
+          <button type="button" id="imgColorModeBtn" onclick="toggleImageColorMode()" class="px-2.5 py-1 rounded-lg bg-black/20 border border-white/15 opacity-85 hover:opacity-100 active:scale-95 transition">
+            🌓 Orijinal Renk
+          </button>
+        </div>
       </div>
 
       <!-- Soru Metni -->
@@ -437,6 +459,7 @@
               <option value="3">⚗️ Kimya</option>
               <option value="4">⚡ Fizik</option>
               <option value="5">📖 Paragraf (TYT Türkçe)</option>
+              <option value="6">🌍 Sosyal Bilimler (TYT)</option>
             </select>
           </div>
           <div>
@@ -471,7 +494,7 @@
 
   <!-- ==================== KONU SEÇİCİ MODAL ==================== -->
   <div id="topicModal" class="hidden fixed inset-0 bg-black/75 backdrop-blur-sm z-50 flex items-center justify-center p-3 sm:p-4 fade-in">
-    <div class="theme-card w-full max-w-lg rounded-3xl p-5 sm:p-6 shadow-2xl border flex flex-col gap-4 max-h-[90vh] overflow-hidden pop-in relative">
+    <div class="theme-card w-full max-w-lg rounded-3xl p-4 sm:p-6 shadow-2xl border flex flex-col gap-4 max-h-[90dvh] overflow-hidden pop-in relative">
       
       <!-- Modal Header -->
       <div class="flex justify-between items-center border-b pb-3 border-black/10 dark:border-white/10">
@@ -503,6 +526,9 @@
         <button id="topicTabPara" onclick="switchTopicModalSubject(5)" class="flex-1 min-w-[90px] py-2 px-2 rounded-xl font-bold text-[11px] transition text-center opacity-70 hover:opacity-100">
           📖 Paragraf
         </button>
+        <button id="topicTabSos" onclick="switchTopicModalSubject(6)" class="flex-1 min-w-[80px] py-2 px-2 rounded-xl font-bold text-[11px] transition text-center opacity-70 hover:opacity-100">
+          🌍 Sosyal
+        </button>
       </div>
 
       <!-- Konular Listesi (Scrollable) -->
@@ -528,7 +554,7 @@
 
   <!-- ==================== HAP BİLGİ / KONU ÖZETİ MODALI ==================== -->
   <div id="summaryModal" class="hidden fixed inset-0 bg-black/80 backdrop-blur-md z-50 flex items-center justify-center p-3 sm:p-4 fade-in">
-    <div class="theme-card w-full max-w-xl rounded-3xl p-5 sm:p-6 shadow-2xl border flex flex-col gap-4 max-h-[92vh] overflow-hidden pop-in relative">
+    <div class="theme-card w-full max-w-xl rounded-3xl p-4 sm:p-6 shadow-2xl border flex flex-col gap-4 max-h-[92dvh] overflow-hidden pop-in relative">
       
       <!-- Modal Header -->
       <div class="flex justify-between items-center border-b pb-3 border-black/10 dark:border-white/10">
@@ -569,7 +595,7 @@
 
   <!-- ==================== TYT MİNİ DENEME SONUÇ MODALI ==================== -->
   <div id="denemeResultModal" class="hidden fixed inset-0 bg-black/85 backdrop-blur-md z-50 flex items-center justify-center p-3 sm:p-4 fade-in">
-    <div class="theme-card w-full max-w-lg rounded-3xl p-5 sm:p-6 shadow-2xl border flex flex-col gap-4 max-h-[92vh] overflow-hidden pop-in relative text-center">
+    <div class="theme-card w-full max-w-lg rounded-3xl p-4 sm:p-6 shadow-2xl border flex flex-col gap-4 max-h-[92dvh] overflow-hidden pop-in relative text-center">
       
       <div class="text-4xl animate-bounce">🏆</div>
       <div>
@@ -626,28 +652,49 @@
     </div>
   </div>
 
+  <!-- ==================== TAM EKRAN GÖRSEL ZOOM MODALI (LIGHTBOX) ==================== -->
+  <div id="imageLightboxModal" onclick="if (event.target === this) closeImageLightbox()" class="hidden fixed inset-0 z-[80] bg-black/90 backdrop-blur-md flex flex-col items-center justify-between p-4 pt-[calc(1rem+env(safe-area-inset-top))] pb-[calc(1rem+env(safe-area-inset-bottom))] fade-in">
+    <div class="w-full max-w-xl flex items-center justify-between gap-2 text-white">
+      <span class="text-xs font-semibold opacity-80">🤏 Parmaklarınla yakınlaştırabilirsin</span>
+      <div class="flex items-center gap-2">
+        <button type="button" id="lightboxBgToggle" onclick="toggleLightboxBg()" class="px-3 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-bold border border-white/20 active:scale-95 transition">
+          ⬜ Beyaz Arka Plan
+        </button>
+        <button type="button" onclick="closeImageLightbox()" aria-label="Kapat" class="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 text-white font-bold text-base flex items-center justify-center border border-white/20 active:scale-95 transition">
+          ✕
+        </button>
+      </div>
+    </div>
+    <div id="lightboxStage" class="flex-1 w-full max-w-2xl flex items-center justify-center overflow-auto my-3 rounded-2xl bg-white p-3">
+      <img id="lightboxImage" src="" alt="Büyütülmüş Soru Şekli" class="max-h-full max-w-full object-contain rounded-lg select-none">
+    </div>
+    <button type="button" onclick="closeImageLightbox()" class="w-full max-w-xs py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-bold text-xs border border-white/20 active:scale-95 transition">
+      Kapat ve Soruya Dön
+    </button>
+  </div>
+
   <!-- ==================== BOTTOM NAVIGATION (FIXED) ==================== -->
-  <nav class="fixed bottom-0 left-0 right-0 z-40 backdrop-blur-md border-t border-black/10 dark:border-white/10 bg-black/70 dark:bg-black/80 flex justify-center pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] px-3 shadow-2xl">
+  <nav id="bottomNav" class="fixed bottom-0 left-0 right-0 z-40 backdrop-blur-md border-t flex justify-center pt-1.5 pb-[calc(0.45rem+env(safe-area-inset-bottom))] px-2 shadow-2xl transition-colors duration-300">
     <div class="w-full max-w-lg flex justify-around items-center text-[10px] sm:text-xs">
-      <button onclick="switchView('dashboard')" data-view="dashboard" class="nav-item flex flex-col items-center gap-1 font-bold opacity-100 transition hover:opacity-100">
-        <span class="text-lg">🏠</span>
+      <button onclick="switchView('dashboard')" data-view="dashboard" class="nav-item flex-1 min-h-[48px] flex flex-col items-center justify-center gap-0.5 font-bold opacity-100 transition active:scale-95 hover:opacity-100">
+        <span class="text-lg leading-none">🏠</span>
         <span>Ana Sayfa</span>
       </button>
-      <button onclick="startSubjectQuiz(1)" data-view="quiz" class="nav-item flex flex-col items-center gap-1 opacity-60 transition hover:opacity-100">
-        <span class="text-lg">📝</span>
+      <button onclick="startSubjectQuiz(1)" data-view="quiz" class="nav-item flex-1 min-h-[48px] flex flex-col items-center justify-center gap-0.5 opacity-60 transition active:scale-95 hover:opacity-100">
+        <span class="text-lg leading-none">📝</span>
         <span>Soru Çöz</span>
       </button>
-      <button onclick="switchView('wrong_notebook')" data-view="wrong_notebook" class="nav-item flex flex-col items-center gap-1 opacity-60 transition hover:opacity-100">
-        <span class="text-lg">📕</span>
-        <span>Yanlışlarım</span>
+      <button onclick="switchView('wrong_notebook')" data-view="wrong_notebook" class="nav-item flex-1 min-h-[48px] flex flex-col items-center justify-center gap-0.5 opacity-60 transition active:scale-95 hover:opacity-100">
+        <span class="text-lg leading-none">📕</span>
+        <span>Defterim</span>
       </button>
-      <button onclick="switchView('analytics')" data-view="analytics" class="nav-item flex flex-col items-center gap-1 opacity-60 transition hover:opacity-100">
-        <span class="text-lg">📊</span>
+      <button onclick="switchView('analytics')" data-view="analytics" class="nav-item flex-1 min-h-[48px] flex flex-col items-center justify-center gap-0.5 opacity-60 transition active:scale-95 hover:opacity-100">
+        <span class="text-lg leading-none">📊</span>
         <span>Analiz</span>
       </button>
-      <button onclick="switchView('pdf_upload')" data-view="pdf_upload" class="nav-item flex flex-col items-center gap-1 opacity-60 transition hover:opacity-100">
-        <span class="text-lg">📄</span>
-        <span>PDF Aktar</span>
+      <button onclick="switchView('pdf_upload')" data-view="pdf_upload" class="nav-item flex-1 min-h-[48px] flex flex-col items-center justify-center gap-0.5 opacity-60 transition active:scale-95 hover:opacity-100">
+        <span class="text-lg leading-none">📄</span>
+        <span>PDF</span>
       </button>
     </div>
   </nav>
@@ -656,5 +703,12 @@
   <script src="/js/theme.js"></script>
   <script src="/js/api.js"></script>
   <script src="/js/app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js').catch(() => {});
+      });
+    }
+  </script>
 </body>
 </html>

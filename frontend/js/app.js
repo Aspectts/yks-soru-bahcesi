@@ -8,8 +8,11 @@ const appState = {
   quizIndex: 0,
   quizTimer: 0,
   quizTimerInterval: null,
+  quizDeadline: null,
+  quizStartTimestamp: null,
   questionStartTime: 0,
   isAnswerSubmitted: false,
+  isStartingQuiz: false,
   soundEnabled: true,
   notesList: [],
   // Sınırsız mod için
@@ -63,6 +66,111 @@ async function toggleProfile() {
   else switchView('dashboard');
 }
 
+function escapeHtml(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function showToast(message, type = 'info') {
+  const container = document.getElementById('toastContainer');
+  if (!container) return;
+  const el = document.createElement('div');
+  const colors = {
+    success: 'bg-emerald-600 text-white border-emerald-400/50',
+    error: 'bg-rose-600 text-white border-rose-400/50',
+    info: 'bg-neutral-900/95 text-white border-white/20',
+  };
+  el.className = `toast-pill px-4 py-2.5 rounded-2xl text-xs font-bold shadow-xl border backdrop-blur-md text-center ${colors[type] || colors.info}`;
+  el.innerText = message;
+  container.appendChild(el);
+  setTimeout(() => {
+    el.style.opacity = '0';
+    el.style.transition = 'opacity 0.25s ease';
+    setTimeout(() => el.remove(), 260);
+  }, 2400);
+}
+
+function updateOfflineBanner() {
+  const banner = document.getElementById('offlineBanner');
+  if (banner) banner.classList.toggle('hidden', navigator.onLine !== false);
+}
+
+function openImageLightbox(src) {
+  if (!src) return;
+  const modal = document.getElementById('imageLightboxModal');
+  const img = document.getElementById('lightboxImage');
+  if (!modal || !img) return;
+  img.src = src;
+  modal.classList.remove('hidden');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeImageLightbox() {
+  const modal = document.getElementById('imageLightboxModal');
+  if (!modal) return;
+  modal.classList.add('hidden');
+  document.body.style.overflow = '';
+}
+
+function toggleLightboxBg() {
+  const stage = document.getElementById('lightboxStage');
+  const btn = document.getElementById('lightboxBgToggle');
+  if (!stage || !btn) return;
+  const isWhite = stage.classList.contains('bg-white');
+  stage.classList.toggle('bg-white', !isWhite);
+  stage.classList.toggle('bg-neutral-900', isWhite);
+  btn.innerText = isWhite ? '⬜ Beyaz Arka Plan' : '⬛ Koyu Arka Plan';
+}
+
+function toggleImageColorMode() {
+  if (typeof currentImgMode === 'undefined') return;
+  currentImgMode = currentImgMode === 'original' ? 'auto' : 'original';
+  try { localStorage.setItem('gulsen_img_mode', currentImgMode); } catch {}
+  if (typeof applyQuestionImageStyle === 'function') applyQuestionImageStyle();
+  showToast(currentImgMode === 'original' ? '🎨 Şekiller orijinal renkte' : '🌙 Şekiller gece modunda');
+}
+
+function syncQuizTimerNow() {
+  if (!appState.activeQuiz || !appState.quizTimerInterval) return;
+  const timerEl = document.getElementById('quizTimerDisplay');
+  if (isExamModeActive() && appState.quizDeadline) {
+    const left = Math.max(0, Math.round((appState.quizDeadline - Date.now()) / 1000));
+    appState.quizTimer = left;
+    if (left <= 0) {
+      clearInterval(appState.quizTimerInterval);
+      appState.quizTimerInterval = null;
+      showToast('⏱️ Süre doldu! Karnen hazırlanıyor...', 'info');
+      finishQuizSession();
+      return;
+    }
+    if (timerEl) {
+      timerEl.innerText = formatClock(left);
+      if (left <= 60) timerEl.className = "text-rose-500 font-black font-mono animate-pulse";
+      else if (left <= 180) timerEl.className = "text-amber-400 font-bold font-mono";
+      else timerEl.className = "text-emerald-400 font-bold font-mono";
+    }
+  } else if (appState.quizStartTimestamp) {
+    appState.quizTimer = Math.max(0, Math.round((Date.now() - appState.quizStartTimestamp) / 1000));
+    if (timerEl) {
+      timerEl.innerText = formatClock(appState.quizTimer);
+      timerEl.className = "font-bold font-mono opacity-80";
+    }
+  }
+}
+
+function preloadNextQuestionImage() {
+  if (!appState.activeQuiz || !appState.activeQuiz.questions) return;
+  const nextQ = appState.activeQuiz.questions[appState.quizIndex + 1];
+  if (nextQ && nextQ.question_image) {
+    const pre = new Image();
+    pre.src = nextQ.question_image;
+  }
+}
+
 function setupEventListeners() {
   // Theme selector buttons
   document.querySelectorAll('.theme-selector-btn').forEach(btn => {
@@ -79,8 +187,31 @@ function setupEventListeners() {
       appState.soundEnabled = !appState.soundEnabled;
       soundBtn.innerText = appState.soundEnabled ? '🔔' : '🔕';
       soundBtn.title = appState.soundEnabled ? 'Sesler Açık' : 'Sesler Kapalı';
+      showToast(appState.soundEnabled ? '🔔 Sesler açıldı' : '🔕 Sesler kapatıldı');
     });
   }
+
+  // Offline / online durumu
+  window.addEventListener('online', () => {
+    updateOfflineBanner();
+    showToast('✅ İnternet bağlantısı geri geldi!', 'success');
+  });
+  window.addEventListener('offline', updateOfflineBanner);
+  updateOfflineBanner();
+
+  // Telefon ekranı kilitlenip açıldığında sayacı doğru zamana eşitle
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) syncQuizTimerNow();
+  });
+
+  // ESC tuşu ile açık modalları kapat
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      closeImageLightbox();
+      closeTopicModal();
+      closeSummaryModal();
+    }
+  });
 }
 
 // ---------------- VIEW ROUTING ----------------
@@ -270,6 +401,9 @@ function renderQuickStats(stats) {
 
 // ---------------- QUIZ ENGINE ----------------
 async function startSubjectQuiz(subjectId) {
+  if (appState.isStartingQuiz) return;
+  appState.isStartingQuiz = true;
+  showToast('Sorular hazırlanıyor...', 'info');
   appState.infiniteParams = { subject_id: subjectId, topic_id: null, difficulty: 'all', mode: 'standard' };
   appState.seenQuestionIds = [];
   const res = await api.startQuiz({
@@ -277,12 +411,13 @@ async function startSubjectQuiz(subjectId) {
     count: 10,
     mode: 'standard'
   });
+  appState.isStartingQuiz = false;
 
   if (res.success && res.questions && res.questions.length > 0) {
     appState.seenQuestionIds.push(...res.questions.map(q => q.id));
     setupQuizSession(res);
   } else {
-    alert("Bu derste henüz soru bulunamadı!");
+    showToast(res.error ? 'Bağlantı hatası, tekrar dene!' : 'Bu derste henüz soru bulunamadı!', 'error');
   }
 }
 
@@ -345,7 +480,7 @@ async function startReinforcementQuiz(subjectId = null) {
 
 function isExamModeActive() {
   if (!appState.activeQuiz) return false;
-  return Boolean(appState.activeQuiz.exam_mode) || ['tyt_mini_deneme', 'tyt_fen_deneme', 'tyt_mat_deneme', 'tyt_paragraf_deneme'].includes(appState.activeQuiz.mode);
+  return Boolean(appState.activeQuiz.exam_mode) || ['tyt_mini_deneme', 'tyt_fen_deneme', 'tyt_mat_deneme', 'tyt_paragraf_deneme', 'tyt_sosyal_deneme'].includes(appState.activeQuiz.mode);
 }
 
 function formatClock(totalSec) {
@@ -365,43 +500,26 @@ function setupQuizSession(quizData) {
 
   if (isExam) {
     appState.lastExamMode = quizData.mode || 'tyt_fen_deneme';
-    const limitSec = quizData.time_limit_seconds || (quizData.mode === 'tyt_mat_deneme' ? 1500 : (quizData.mode === 'tyt_fen_deneme' ? 1200 : (quizData.mode === 'tyt_paragraf_deneme' ? 900 : 420)));
+    const limitSec = quizData.time_limit_seconds || (quizData.mode === 'tyt_mat_deneme' ? 1500 : (quizData.mode === 'tyt_fen_deneme' || quizData.mode === 'tyt_sosyal_deneme' ? 1200 : (quizData.mode === 'tyt_paragraf_deneme' ? 900 : 420)));
     appState.quizTimer = limitSec;
+    appState.quizDeadline = Date.now() + limitSec * 1000;
+    appState.quizStartTimestamp = null;
     const timerEl = document.getElementById('quizTimerDisplay');
     if (timerEl) {
       timerEl.innerText = formatClock(appState.quizTimer);
       timerEl.className = "text-emerald-400 font-bold font-mono";
     }
-    appState.quizTimerInterval = setInterval(() => {
-      appState.quizTimer--;
-      if (appState.quizTimer <= 0) {
-        clearInterval(appState.quizTimerInterval);
-        alert("⏱️ Deneme Süresi Doldu! Kalan sorular boş bırakılarak karnen hazırlanıyor...");
-        finishQuizSession();
-        return;
-      }
-      const timerEl = document.getElementById('quizTimerDisplay');
-      if (timerEl) {
-        timerEl.innerText = formatClock(appState.quizTimer);
-        if (appState.quizTimer <= 60) {
-          timerEl.className = "text-rose-500 font-black font-mono animate-pulse";
-        } else if (appState.quizTimer <= 180) {
-          timerEl.className = "text-amber-400 font-bold font-mono";
-        } else {
-          timerEl.className = "text-emerald-400 font-bold font-mono";
-        }
-      }
-    }, 1000);
+    appState.quizTimerInterval = setInterval(syncQuizTimerNow, 1000);
   } else {
     appState.quizTimer = 0;
-    appState.quizTimerInterval = setInterval(() => {
-      appState.quizTimer++;
-      const timerEl = document.getElementById('quizTimerDisplay');
-      if (timerEl) {
-        timerEl.innerText = formatClock(appState.quizTimer);
-        timerEl.className = "font-bold font-mono opacity-80";
-      }
-    }, 1000);
+    appState.quizDeadline = null;
+    appState.quizStartTimestamp = Date.now();
+    const timerEl = document.getElementById('quizTimerDisplay');
+    if (timerEl) {
+      timerEl.innerText = '00:00';
+      timerEl.className = "font-bold font-mono opacity-80";
+    }
+    appState.quizTimerInterval = setInterval(syncQuizTimerNow, 1000);
   }
 
   switchView('quiz');
@@ -420,7 +538,7 @@ function renderCurrentQuestion() {
   appState.questionStartTime = Date.now();
 
   const isExam = isExamModeActive();
-  const subjectNames = { 1: 'Matematik', 2: 'Biyoloji', 3: 'Kimya', 4: 'Fizik', 5: 'Paragraf' };
+  const subjectNames = { 1: 'Matematik', 2: 'Biyoloji', 3: 'Kimya', 4: 'Fizik', 5: 'Paragraf', 6: 'Sosyal Bilimler' };
 
   // Question header tags
   const topicTag = document.getElementById('quizTopicTag');
@@ -499,10 +617,10 @@ function renderCurrentQuestion() {
     btn.dataset.option = opt;
 
     btn.innerHTML = `
-      <span class="w-8 h-8 rounded-full flex-shrink-0 flex items-center justify-center font-bold text-xs sm:text-sm mr-3.5 transition shadow-sm" style="background-color: var(--card-bg); border: 1px solid var(--border-color);">
+      <span class="w-8 h-8 rounded-full flex-shrink-0 flex items-center justify-center font-bold text-xs sm:text-sm mr-3 transition shadow-sm" style="background-color: var(--card-bg); border: 1px solid var(--border-color);">
         ${labels[idx]}
       </span>
-      <span class="flex-1 leading-snug">${opt}</span>
+      <span class="flex-1 leading-snug">${escapeHtml(opt)}</span>
     `;
 
     btn.addEventListener('click', () => handleOptionClick(opt, btn, q));
@@ -512,6 +630,11 @@ function renderCurrentQuestion() {
   // Hide feedback area & next button
   document.getElementById('quizFeedbackArea').classList.add('hidden');
   document.getElementById('quizNextBtn').classList.add('hidden');
+
+  // Bir sonraki sorunun şeklini arka planda önceden yükle (mobilde anında açılsın)
+  preloadNextQuestionImage();
+  // Yeni soruya geçince ekranı yumuşakça en üste kaydır
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function buildSpoilerFreeHint(explanation) {
@@ -551,6 +674,7 @@ async function toggleCurrentFavorite() {
       favBtn.classList.toggle('border-amber-400/60', Boolean(q.is_favorite));
       favBtn.classList.toggle('bg-amber-500/20', Boolean(q.is_favorite));
     }
+    showToast(q.is_favorite ? '⭐ Favorilere eklendi' : 'Favorilerden çıkarıldı');
   }
 }
 
@@ -656,20 +780,20 @@ async function handleOptionClick(selectedOpt, clickedBtn, question) {
   fbArea.classList.add('pop-in');
 
   if (isCorrect) {
-    fbArea.className = "p-4 rounded-2xl border bg-emerald-950/40 text-emerald-200 border-emerald-600/60 mb-4 text-left shadow-lg";
+    fbArea.className = "feedback-correct p-4 rounded-2xl border bg-emerald-950/40 text-emerald-200 border-emerald-600/60 mb-4 text-left shadow-lg pop-in";
     fbIcon.innerText = "🎉";
     fbTitle.innerText = "Harika! Doğru Yaptın";
-    fbMsg.innerHTML = `<p class="text-xs sm:text-sm mt-1 leading-relaxed">${res.explanation || 'Tebrikler, soru tam hedeften!'}</p>`;
+    fbMsg.innerHTML = `<p class="text-xs sm:text-sm mt-1 leading-relaxed whitespace-pre-line">${escapeHtml(res.explanation || 'Tebrikler, soru tam hedeften!')}</p>`;
   } else {
-    fbArea.className = "p-4 rounded-2xl border bg-rose-950/40 text-rose-200 border-rose-600/60 mb-4 text-left shadow-lg";
+    fbArea.className = "feedback-wrong p-4 rounded-2xl border bg-rose-950/40 text-rose-200 border-rose-600/60 mb-4 text-left shadow-lg pop-in";
     fbIcon.innerText = "❤️";
     fbTitle.innerText = "Canın Sağ Olsun Bitanem";
     fbMsg.innerHTML = `
       <div class="text-xs sm:text-sm mt-1 leading-relaxed space-y-2">
-        <p>Doğru cevap: <b class="text-emerald-400">${correctOpt}</b></p>
-        <div class="p-3 rounded-xl bg-black/30 border border-white/10 mt-2">
+        <p>Doğru cevap: <b class="text-emerald-400">${escapeHtml(correctOpt)}</b></p>
+        <div class="feedback-inner-box p-3 rounded-xl bg-black/30 border border-white/10 mt-2">
           <p class="font-bold text-xs uppercase tracking-wider text-rose-300 mb-1">💡 Sıfırdan Adım Adım Çözüm:</p>
-          <p class="whitespace-pre-line text-xs sm:text-sm opacity-90">${res.explanation || 'Bu soru yanlış defterine eklendi. Pekiştirme bölümünde tekrar pekiştireceğiz!'}</p>
+          <p class="whitespace-pre-line text-xs sm:text-sm opacity-90">${escapeHtml(res.explanation || 'Bu soru yanlış defterine eklendi. Pekiştirme bölümünde tekrar pekiştireceğiz!')}</p>
         </div>
       </div>
     `;
@@ -683,6 +807,11 @@ async function handleOptionClick(selectedOpt, clickedBtn, question) {
     appState.quizIndex++;
     renderCurrentQuestion();
   };
+
+  // Küçük telefon ekranlarında çözümü görünür alana kaydır
+  if (window.innerWidth < 768) {
+    setTimeout(() => fbArea.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 120);
+  }
 }
 
 async function finishQuizSession() {
@@ -698,7 +827,7 @@ async function finishQuizSession() {
 function renderQuizSummary(summaryData) {
   const quiz = summaryData.quiz;
 
-  if (quiz && ['tyt_mini_deneme', 'tyt_fen_deneme', 'tyt_mat_deneme', 'tyt_paragraf_deneme'].includes(quiz.mode)) {
+  if (quiz && ['tyt_mini_deneme', 'tyt_fen_deneme', 'tyt_mat_deneme', 'tyt_paragraf_deneme', 'tyt_sosyal_deneme'].includes(quiz.mode)) {
     renderDenemeResultModal(summaryData);
     return;
   }
@@ -804,6 +933,7 @@ function renderDenemeResultModal(data) {
     if (quiz.mode === 'tyt_fen_deneme') subTitle.innerText = '🧪 TYT FEN DENEMESİ (20 SORU) TAMAMLANDI';
     else if (quiz.mode === 'tyt_mat_deneme') subTitle.innerText = '📐 TYT MATEMATİK DENEMESİ (20 SORU) TAMAMLANDI';
     else if (quiz.mode === 'tyt_paragraf_deneme') subTitle.innerText = '📖 TYT PARAGRAF RUTİNİ (15 SORU) TAMAMLANDI';
+    else if (quiz.mode === 'tyt_sosyal_deneme') subTitle.innerText = '🌍 TYT SOSYAL DENEMESİ (20 SORU) TAMAMLANDI';
     else subTitle.innerText = '🧬 TYT BİYOLOJİ PROVASI (6 SORU) TAMAMLANDI';
   }
 
@@ -929,8 +1059,8 @@ async function loadWrongNotebookData() {
       </p>
 
       ${item.question_image ? `
-        <div class="max-h-48 overflow-hidden rounded-xl border flex justify-center p-2 bg-black/10">
-          <img src="${item.question_image}" class="max-h-44 object-contain">
+        <div class="max-h-52 overflow-hidden rounded-xl border flex justify-center p-2 bg-black/10">
+          <img src="${item.question_image}" loading="lazy" onclick="openImageLightbox(this.src)" class="${typeof getQuestionImgClass === 'function' ? getQuestionImgClass('notebook-question-img max-h-44 w-auto max-w-full object-contain rounded-lg transition cursor-zoom-in') : 'max-h-44 object-contain cursor-zoom-in'}" alt="Soru Şekli">
         </div>
       ` : ''}
 
@@ -1031,8 +1161,8 @@ async function loadFavoritesData() {
       </div>
       <p class="text-sm sm:text-base font-semibold leading-relaxed whitespace-pre-line">${item.question_text}</p>
       ${item.question_image ? `
-        <div class="max-h-48 overflow-hidden rounded-xl border flex justify-center p-2 bg-black/10">
-          <img src="${item.question_image}" class="max-h-44 object-contain">
+        <div class="max-h-52 overflow-hidden rounded-xl border flex justify-center p-2 bg-black/10">
+          <img src="${item.question_image}" loading="lazy" onclick="openImageLightbox(this.src)" class="${typeof getQuestionImgClass === 'function' ? getQuestionImgClass('notebook-question-img max-h-44 w-auto max-w-full object-contain rounded-lg transition cursor-zoom-in') : 'max-h-44 object-contain cursor-zoom-in'}" alt="Soru Şekli">
         </div>
       ` : ''}
       <div class="p-3.5 rounded-2xl bg-black/20 dark:bg-white/5 border border-black/10 dark:border-white/10 text-xs sm:text-sm">
@@ -1221,7 +1351,7 @@ async function saveSinglePdfQuestion(qData) {
   });
 
   if (res.success) {
-    alert("Soru başarıyla soru bankasına eklendi! 🎉");
+    showToast("Soru başarıyla soru bankasına eklendi! 🎉", "success");
   }
 }
 
@@ -1275,9 +1405,10 @@ function updateTopicModalTabs() {
   const chemTab = document.getElementById('topicTabChem');
   const physTab = document.getElementById('topicTabPhys');
   const paraTab = document.getElementById('topicTabPara');
+  const sosTab = document.getElementById('topicTabSos');
   const title = document.getElementById('topicModalTitle');
 
-  [mathTab, bioTab, chemTab, physTab, paraTab].forEach(tab => {
+  [mathTab, bioTab, chemTab, physTab, paraTab, sosTab].forEach(tab => {
     if (!tab) return;
     tab.style.backgroundColor = 'transparent';
     tab.style.color = 'inherit';
@@ -1312,6 +1443,13 @@ function updateTopicModalTabs() {
       paraTab.classList.remove('opacity-70');
     }
     if (title) title.innerText = "🎯 TYT Paragraf Konu & Seviye Seçimi";
+  } else if (currentModalSubjectId === 6) {
+    if (sosTab) {
+      sosTab.style.backgroundColor = '#B45309';
+      sosTab.style.color = '#FFFFFF';
+      sosTab.classList.remove('opacity-70');
+    }
+    if (title) title.innerText = "🎯 TYT Sosyal Bilimler Branş Seçimi";
   } else {
     if (bioTab) {
       bioTab.style.backgroundColor = 'var(--primary, #065F46)';

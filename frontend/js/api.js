@@ -20,22 +20,33 @@ const api = {
     return clean;
   },
 
+  async _fetchWithTimeout(url, options = {}, timeoutMs = 15000) {
+    const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    const timer = controller ? setTimeout(() => controller.abort(), timeoutMs) : null;
+    try {
+      return await fetch(url, controller ? { ...options, signal: controller.signal } : options);
+    } finally {
+      if (timer) clearTimeout(timer);
+    }
+  },
+
   async get(endpoint) {
     try {
-      const res = await fetch(`${API_BASE}${endpoint}`, {
+      const res = await this._fetchWithTimeout(`${API_BASE}${endpoint}`, {
         headers: { 'X-Profile': this.getProfile() }
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       return await res.json();
     } catch (err) {
-      console.warn(`[API GET Hata] ${endpoint}:`, err);
-      return { success: false, error: err.message };
+      const msg = err.name === 'AbortError' ? 'Bağlantı zaman aşımına uğradı.' : err.message;
+      console.warn(`[API GET Hata] ${endpoint}:`, msg);
+      return { success: false, error: msg };
     }
   },
 
   async post(endpoint, data = {}) {
     try {
-      const res = await fetch(`${API_BASE}${endpoint}`, {
+      const res = await this._fetchWithTimeout(`${API_BASE}${endpoint}`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -46,8 +57,9 @@ const api = {
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       return await res.json();
     } catch (err) {
-      console.warn(`[API POST Hata] ${endpoint}:`, err);
-      return { success: false, error: err.message };
+      const msg = err.name === 'AbortError' ? 'Bağlantı zaman aşımına uğradı.' : err.message;
+      console.warn(`[API POST Hata] ${endpoint}:`, msg);
+      return { success: false, error: msg };
     }
   },
 

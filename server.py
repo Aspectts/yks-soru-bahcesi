@@ -8,6 +8,7 @@ Harici pip kütüphanesine ihtiyaç duymadan, yerel SQLite veritabanı ve REST A
 import os
 import sys
 import json
+import gzip
 import random
 import sqlite3
 import threading
@@ -192,6 +193,7 @@ def init_db():
     cursor.execute("INSERT OR IGNORE INTO subjects (id, name, slug, icon, description) VALUES (3, 'Kimya', 'kimya', '⚗️', 'YKS TYT Kimya Soru Bankası (Orbital & Aydın)')")
     cursor.execute("INSERT OR IGNORE INTO subjects (id, name, slug, icon, description) VALUES (4, 'Fizik', 'fizik', '⚡', 'YKS TYT Fizik Soru Bankası')")
     cursor.execute("INSERT OR IGNORE INTO subjects (id, name, slug, icon, description) VALUES (5, 'Paragraf (TYT Türkçe)', 'paragraf', '📖', 'TYT Paragraf & Anlam Bilgisi (Kronometre & Paraf IQ)')")
+    cursor.execute("INSERT OR IGNORE INTO subjects (id, name, slug, icon, description) VALUES (6, 'Sosyal Bilimler (TYT)', 'sosyal', '🌍', 'TYT Tarih, Coğrafya, Felsefe ve Din Kültürü (Bilgi Sarmal & 3D)')")
 
     # Seed Default Love Notes
     initial_notes = [
@@ -216,7 +218,8 @@ def sync_json_questions():
         "biyoloji": 2,
         "kimya": 3,
         "fizik": 4,
-        "paragraf": 5
+        "paragraf": 5,
+        "sosyal": 6
     }
 
     # Önce yerel diskteki JSON dosyalarını belleğe yükle (çok hızlı)
@@ -322,9 +325,16 @@ class AppHandler(BaseHTTPRequestHandler):
         self.end_headers()
 
     def json_response(self, data, status=200):
+        payload = json.dumps(data, ensure_ascii=False).encode('utf-8')
+        accept_enc = self.headers.get('Accept-Encoding', '') if hasattr(self, 'headers') and self.headers else ''
+        use_gzip = 'gzip' in accept_enc and len(payload) > 512
+        if use_gzip:
+            payload = gzip.compress(payload, compresslevel=5)
         self.send_response(status)
         self.send_header('Content-Type', 'application/json; charset=utf-8')
-        payload = json.dumps(data, ensure_ascii=False).encode('utf-8')
+        if use_gzip:
+            self.send_header('Content-Encoding', 'gzip')
+            self.send_header('Vary', 'Accept-Encoding')
         self.send_header('Content-Length', str(len(payload)))
         self.end_headers()
         self.wfile.write(payload)
@@ -579,6 +589,7 @@ class AppHandler(BaseHTTPRequestHandler):
             "kimya_ozetler.json",
             "fizik_ozetler.json",
             "paragraf_ozetler.json",
+            "sosyal_ozetler.json",
         ]:
             fpath = os.path.join(DATA_DIR, "summaries", fname)
             if os.path.exists(fpath):
@@ -872,6 +883,48 @@ class AppHandler(BaseHTTPRequestHandler):
                     JOIN topics t ON q.topic_id = t.id
                     JOIN subjects s ON q.subject_id = s.id
                     WHERE q.subject_id = 5 AND q.id NOT IN ({placeholders})
+                    ORDER BY
+                        CASE WHEN q.id NOT IN (SELECT DISTINCT question_id FROM attempts WHERE COALESCE(profile, 'gulse') = ?) THEN 0 ELSE 1 END,
+                        RANDOM()
+                    LIMIT ?
+                """
+                fill_args = (*picked_ids, profile, rem) if picked_ids else (profile, rem)
+                cursor.execute(sql_fill, fill_args)
+                for row in cursor.fetchall():
+                    q_pool.append(dict(row))
+                    picked_ids.add(row["id"])
+        elif mode == "tyt_sosyal_deneme":
+            exam_mode = True
+            time_limit_seconds = 1200 # 20 dakika
+            # Gerçek TYT Sosyal dağılımı: Tarih (5), Coğrafya (5), Felsefe (5), Din (5) = 20 soru
+            cursor.execute("SELECT id FROM topics WHERE subject_id = 6 ORDER BY id ASC")
+            sos_topic_ids = [r["id"] for r in cursor.fetchall()]
+            picked_ids = set()
+            for tid in sos_topic_ids:
+                cursor.execute("""
+                    SELECT q.*, t.name as topic_name, s.name as subject_name
+                    FROM questions q
+                    JOIN topics t ON q.topic_id = t.id
+                    JOIN subjects s ON q.subject_id = s.id
+                    WHERE q.topic_id = ? AND q.subject_id = 6
+                    ORDER BY
+                        CASE WHEN q.id NOT IN (SELECT DISTINCT question_id FROM attempts WHERE COALESCE(profile, 'gulse') = ?) THEN 0 ELSE 1 END,
+                        RANDOM()
+                    LIMIT 5
+                """, (tid, profile))
+                for row in cursor.fetchall():
+                    if row["id"] not in picked_ids:
+                        q_pool.append(dict(row))
+                        picked_ids.add(row["id"])
+            if len(q_pool) < 20:
+                rem = 20 - len(q_pool)
+                placeholders = ",".join(["?"] * len(picked_ids)) if picked_ids else "''"
+                sql_fill = f"""
+                    SELECT q.*, t.name as topic_name, s.name as subject_name
+                    FROM questions q
+                    JOIN topics t ON q.topic_id = t.id
+                    JOIN subjects s ON q.subject_id = s.id
+                    WHERE q.subject_id = 6 AND q.id NOT IN ({placeholders})
                     ORDER BY
                         CASE WHEN q.id NOT IN (SELECT DISTINCT question_id FROM attempts WHERE COALESCE(profile, 'gulse') = ?) THEN 0 ELSE 1 END,
                         RANDOM()
@@ -1185,6 +1238,13 @@ class AppHandler(BaseHTTPRequestHandler):
                 custom_feedback = f"Çok güzel bir rutin bitanem! {net_score:.2f} net yaptın. Yanlış yaptığın soru tiplerinin taktiğine bak, her gün hızlanacaksın! 🌟🌸"
             else:
                 custom_feedback = f"Harika başlangıç sevgilim ({net_score:.2f} net). Önce soru kökünü okuma ve eleme taktiğini uygula; her gün 15 paragrafla netin roket gibi artacak! 💪❤️"
+        elif mode == "tyt_sosyal_deneme":
+            if net_score >= 15:
+                custom_feedback = f"MUHTEŞEMSİN AŞKIM! {net_score:.2f} TYT Sosyal neti seni 200k'nın çok üstüne uçurur! 🏆🌍"
+            elif net_score >= 10:
+                custom_feedback = f"Harika bir Sosyal denemesi bitanem! {net_score:.2f} net cepte! Yanlış yaptığın branşın hap özetine 1 dakika bakıp +5 net daha ekleyelim! 🌟🌸"
+            else:
+                custom_feedback = f"Çok güzel bir prova sevgilim ({net_score:.2f} net). Sosyalde en hızlı net artan yer burası, düzenli tekrarla 14+ nete uçacağız! 💪❤️"
         
         self.json_response({
             "success": True,
@@ -1502,7 +1562,7 @@ class AppHandler(BaseHTTPRequestHandler):
 
         cursor.execute('''
             SELECT COUNT(*) as cnt FROM quizzes
-            WHERE mode IN ('tyt_mini_deneme', 'tyt_fen_deneme', 'tyt_mat_deneme', 'tyt_paragraf_deneme')
+            WHERE mode IN ('tyt_mini_deneme', 'tyt_fen_deneme', 'tyt_mat_deneme', 'tyt_paragraf_deneme', 'tyt_sosyal_deneme')
               AND DATE(started_at) = ?
               AND COALESCE(profile, 'gulse') = ?
         ''', (today_str, profile))
@@ -1720,10 +1780,28 @@ class AppHandler(BaseHTTPRequestHandler):
         try:
             with open(full_path, "rb") as f:
                 content = f.read()
+
+            is_text = any(t in mime_type for t in ("text", "javascript", "json", "svg"))
+            accept_enc = self.headers.get('Accept-Encoding', '') if hasattr(self, 'headers') and self.headers else ''
+            use_gzip = is_text and 'gzip' in accept_enc and len(content) > 512
+            if use_gzip:
+                content = gzip.compress(content, compresslevel=5)
+
+            # Akıllı mobil önbellekleme: soru görselleri 7 gün saklanır, uygulama dosyaları güncel kalır
+            if clean_path.startswith("img/") and not clean_path.endswith(".svg"):
+                cache_hdr = "public, max-age=604800, immutable"
+            elif clean_path == "sw.js":
+                cache_hdr = "no-cache, must-revalidate"
+            else:
+                cache_hdr = "no-cache"
+
             self.send_response(200)
-            self.send_header('Content-Type', f"{mime_type}; charset=utf-8" if "text" in mime_type or "javascript" in mime_type or "json" in mime_type else mime_type)
+            self.send_header('Content-Type', f"{mime_type}; charset=utf-8" if ("text" in mime_type or "javascript" in mime_type or "json" in mime_type) else mime_type)
+            if use_gzip:
+                self.send_header('Content-Encoding', 'gzip')
+                self.send_header('Vary', 'Accept-Encoding')
             self.send_header('Content-Length', str(len(content)))
-            self.send_header('Cache-Control', 'no-cache')
+            self.send_header('Cache-Control', cache_hdr)
             self.end_headers()
             self.wfile.write(content)
         except Exception as e:
